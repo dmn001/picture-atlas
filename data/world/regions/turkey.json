@@ -2,7 +2,7 @@
   "slug": "turkey",
   "name": "Turkey",
   "nation": "Asia",
-  "tagline": "Asia · 101 Notable Landmarks",
+  "tagline": "Asia · 102 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Turkey (Asia) in 3D.",
   "bbox": [
     25.6689,
@@ -63,6 +63,69 @@
   ],
   "landmarks": [
     {
+      "id": "turkey-g-bekli-tepe",
+      "name": "Göbekli Tepe",
+      "built": -9500,
+      "yearDisplay": "c. 9500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.223056,
+      "lng": 38.9225,
+      "location": "Turkey, Asia",
+      "condition": "UNESCO World Heritage Site · Neolithic archaeological site in Turkey",
+      "summary": "Göbekli Tepe — UNESCO World Heritage Site · Neolithic archaeological site in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Göbekli_Tepe",
+      "notability": 153
+    },
+    {
+      "id": "turkey-atalh-y-k",
+      "name": "Çatalhöyük",
+      "built": -7500,
+      "yearDisplay": "c. 7500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.6675,
+      "lng": 32.828333,
+      "location": "Turkey, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site in Konya Province, Turkey",
+      "summary": "Çatalhöyük — UNESCO World Heritage Site · Archaeological site in Konya Province, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Çatalhöyük",
+      "notability": 139
+    },
+    {
+      "id": "turkey-arslantepe",
+      "name": "Arslantepe",
+      "built": -3500,
+      "yearDisplay": "4th millennium BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 38.381944,
+      "lng": 38.361111,
+      "location": "Turkey, Asia",
+      "condition": "UNESCO World Heritage Site · Archeological site in Turkey",
+      "summary": "Arslantepe — UNESCO World Heritage Site · Archeological site in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arslantepe",
+      "notability": 88
+    },
+    {
       "id": "turkey-troy",
       "name": "Troy",
       "built": -3000,
@@ -84,6 +147,27 @@
       "notability": 198
     },
     {
+      "id": "turkey-hattusa",
+      "name": "Hattusa",
+      "built": -1650,
+      "yearDisplay": "c. 1650 BC",
+      "ruinedYear": -1200,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.019722,
+      "lng": 34.615278,
+      "location": "Turkey, Asia",
+      "condition": "Capital of Hittite empire",
+      "summary": "Hattusa — Capital of Hittite empire in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hattusa",
+      "notability": 116
+    },
+    {
       "id": "turkey-obelisk-of-theodosius",
       "name": "Obelisk of Theodosius",
       "built": -1500,
@@ -102,6 +186,27 @@
       "summary": "Obelisk of Theodosius — Ancient Egyptian obelisk of Pharaoh Thutmose III re-erected in the Hippodrome of Constantinople (known today as At Meydanı or Sultanahmet Meydanı, in the modern city of Istanbul, Turkey) by the Roman emperor Theodosius I in the 4th century AD.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Obelisk_of_Theodosius",
       "notability": 66
+    },
+    {
+      "id": "turkey-sardis",
+      "name": "Sardis",
+      "built": -1500,
+      "yearDisplay": "1500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 38.488333,
+      "lng": 28.040278,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city in Anatolia, today an archaeological site at Sart, Turkey",
+      "summary": "Sardis — Ancient city in Anatolia, today an archaeological site at Sart, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardis",
+      "notability": 102
     },
     {
       "id": "turkey-halicarnassus",
@@ -144,6 +249,27 @@
       "summary": "Miletus — Ancient city of Ionia, in modern-day Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Miletus",
       "notability": 112
+    },
+    {
+      "id": "turkey-smyrna",
+      "name": "Smyrna",
+      "built": -1050,
+      "yearDisplay": "11th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 38.418611,
+      "lng": 27.142836,
+      "location": "Turkey, Asia",
+      "condition": "Ancient Greek city, located in present day İzmir, Turkey",
+      "summary": "Smyrna — Ancient Greek city, located in present day İzmir, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smyrna",
+      "notability": 72
     },
     {
       "id": "turkey-ephesus",
@@ -210,6 +336,47 @@
       "notability": 70
     },
     {
+      "id": "turkey-assos",
+      "name": "Assos",
+      "built": -950,
+      "yearDisplay": "10th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 39.490556,
+      "lng": 26.336667,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city of Troas in modern-day Turkey",
+      "summary": "Assos — Ancient city of Troas in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Assos",
+      "notability": 64
+    },
+    {
+      "id": "turkey-gordion",
+      "name": "Gordion",
+      "built": -850,
+      "yearDisplay": "9th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.650479,
+      "lng": 31.978483,
+      "location": "Turkey, Asia",
+      "condition": "UNESCO World Heritage Site · Capital city of ancient Phrygia",
+      "summary": "Gordion — UNESCO World Heritage Site · Capital city of ancient Phrygia in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gordion",
+      "notability": 98
+    },
+    {
       "id": "turkey-patara",
       "name": "Patara",
       "built": -800,
@@ -251,6 +418,70 @@
       "notability": 118
     },
     {
+      "id": "turkey-xanthos",
+      "name": "Xanthos",
+      "built": -750,
+      "yearDisplay": "8th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.357132,
+      "lng": 29.319255,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site",
+      "summary": "Xanthos — Ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xanthos",
+      "notability": 78
+    },
+    {
+      "id": "turkey-derinkuyu-underground-city",
+      "name": "Derinkuyu underground city",
+      "built": -650,
+      "yearDisplay": "8th–7th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 38.373403,
+      "lng": 34.735034,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city in Turkey",
+      "summary": "Derinkuyu underground city — Ancient city in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
+      "notability": 85
+    },
+    {
+      "id": "turkey-side",
+      "name": "Side",
+      "aliases": "Side, Turkey",
+      "built": -650,
+      "yearDisplay": "7th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.766667,
+      "lng": 31.388611,
+      "location": "Turkey, Asia",
+      "condition": "Mahalle (administrative quarter) in Manavgat, Antalya, southwestern Turkey",
+      "summary": "Side — Mahalle (administrative quarter) in Manavgat, Antalya, southwestern Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Side,_Turkey",
+      "notability": 86
+    },
+    {
       "id": "turkey-heraclea-pontica",
       "name": "Heraclea Pontica",
       "built": -558,
@@ -269,6 +500,26 @@
       "summary": "Heraclea Pontica — Ancient city of Bithynia in modern-day Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraclea_Pontica",
       "notability": 63
+    },
+    {
+      "id": "turkey-letoon",
+      "name": "Letoon",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.331944,
+      "lng": 29.289722,
+      "location": "Turkey, Asia",
+      "condition": "Ancient Lycian city and part of UNESCO World Heritage site in Turkey",
+      "summary": "Letoon — Ancient Lycian city and part of UNESCO World Heritage site in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Letoon",
+      "notability": 67
     },
     {
       "id": "turkey-serpent-column",
@@ -397,6 +648,90 @@
       "notability": 83
     },
     {
+      "id": "turkey-aphrodisias",
+      "name": "Aphrodisias",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.708333,
+      "lng": 28.723611,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city in Geyre, Aydın, Turkey",
+      "summary": "Aphrodisias — Ancient city in Geyre, Aydın, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aphrodisias",
+      "notability": 80
+    },
+    {
+      "id": "turkey-laodicea-on-the-lycus",
+      "name": "Laodicea on the Lycus",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.835833,
+      "lng": 29.1075,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city of Phrygia in modern-day Turkey",
+      "summary": "Laodicea on the Lycus — Ancient city of Phrygia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laodicea_on_the_Lycus",
+      "notability": 74
+    },
+    {
+      "id": "turkey-thyatira",
+      "name": "Thyatira",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 38.920833,
+      "lng": 27.841667,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city of Caria in modern-day Turkey",
+      "summary": "Thyatira — Ancient city of Caria in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thyatira",
+      "notability": 65
+    },
+    {
+      "id": "turkey-hierapolis",
+      "name": "Hierapolis",
+      "built": -150,
+      "yearDisplay": "2nd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.925,
+      "lng": 29.125833,
+      "location": "Turkey, Asia",
+      "condition": "Ancient city of Phrygia in modern-day Turkey",
+      "summary": "Hierapolis — Ancient city of Phrygia in modern-day Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hierapolis",
+      "notability": 96
+    },
+    {
       "id": "turkey-tigranocerta",
       "name": "Tigranocerta",
       "built": -78,
@@ -416,6 +751,28 @@
       "summary": "Tigranocerta — Capital of the ancient Kingdom of Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tigranocerta",
       "notability": 71
+    },
+    {
+      "id": "turkey-mount-nemrut",
+      "name": "Mount Nemrut",
+      "built": -62,
+      "yearDisplay": "62 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 37.980739,
+      "lng": 38.740831,
+      "location": "Turkey, Asia",
+      "condition": "Mountain and UNESCO World Heritage Site in Turkey",
+      "summary": "Mount Nemrut — Mountain and UNESCO World Heritage Site in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nemrut",
+      "notability": 123
     },
     {
       "id": "turkey-house-of-the-virgin-mary",
@@ -439,6 +796,27 @@
       "notability": 79
     },
     {
+      "id": "turkey-library-of-celsus",
+      "name": "Library of Celsus",
+      "built": 135,
+      "yearDisplay": "135",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.939139,
+      "lng": 27.34075,
+      "location": "Turkey, Asia",
+      "condition": "Library constructed over the burial of the Roman senator Ti. Iulius Celsus Polemaeanus in Ephesus",
+      "summary": "Library of Celsus — Library constructed over the burial of the Roman senator Ti. Iulius Celsus Polemaeanus in Ephesus, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Celsus",
+      "notability": 78
+    },
+    {
       "id": "turkey-hagia-irene",
       "name": "Hagia Irene",
       "built": 350,
@@ -458,6 +836,26 @@
       "summary": "Hagia Irene — Byzantine church building in Istanbul, Turkey now a hall and museum.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hagia_Irene",
       "notability": 75
+    },
+    {
+      "id": "turkey-great-palace-of-constantinople",
+      "name": "Great Palace of Constantinople",
+      "built": 350,
+      "yearDisplay": "4th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.006389,
+      "lng": 28.977778,
+      "location": "Turkey, Asia",
+      "condition": "Byzantine imperial palace complex",
+      "summary": "Great Palace of Constantinople — Byzantine imperial palace complex in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Palace_of_Constantinople",
+      "notability": 66
     },
     {
       "id": "turkey-hagia-sophia",
@@ -502,6 +900,48 @@
       "notability": 75
     },
     {
+      "id": "turkey-ani",
+      "name": "Ani",
+      "built": 450,
+      "yearDisplay": "5th century",
+      "ruinedYear": 1319,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.5075,
+      "lng": 43.572778,
+      "location": "Turkey, Asia",
+      "condition": "Ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site",
+      "summary": "Ani — Ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ani",
+      "notability": 121
+    },
+    {
+      "id": "turkey-walls-of-constantinople",
+      "name": "Walls of Constantinople",
+      "built": 450,
+      "yearDisplay": "4th–5th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 41.018056,
+      "lng": 28.923333,
+      "location": "Turkey, Asia",
+      "condition": "City walls of Constantinople (modern Istanbul, Turkey)",
+      "summary": "Walls of Constantinople — City walls of Constantinople (modern Istanbul, Turkey).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walls_of_Constantinople",
+      "notability": 82
+    },
+    {
       "id": "turkey-church-of-the-holy-apostles",
       "name": "Church of the Holy Apostles",
       "built": 501,
@@ -541,6 +981,27 @@
       "summary": "Little Hagia Sophia — Former Greek Eastern Orthodox church in Istanbul converted to a mosque in Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Hagia_Sophia",
       "notability": 72
+    },
+    {
+      "id": "turkey-basilica-cistern",
+      "name": "Basilica Cistern",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 41.008404,
+      "lng": 28.977921,
+      "location": "Turkey, Asia",
+      "condition": "Cistern of Byzantine Constantinople",
+      "summary": "Basilica Cistern — Cistern of Byzantine Constantinople in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_Cistern",
+      "notability": 82
     },
     {
       "id": "turkey-chora-church",
@@ -690,6 +1151,27 @@
       "notability": 68
     },
     {
+      "id": "turkey-grand-bazaar",
+      "name": "Grand Bazaar",
+      "built": 1461,
+      "yearDisplay": "1461",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 41.010581,
+      "lng": 28.967933,
+      "location": "Turkey, Asia",
+      "condition": "Covered market in Istanbul",
+      "summary": "Grand Bazaar — Covered market in Istanbul, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Bazaar,_Istanbul",
+      "notability": 79
+    },
+    {
       "id": "turkey-topkap-palace",
       "name": "Topkapı Palace",
       "built": 1465,
@@ -837,28 +1319,6 @@
       "notability": 127
     },
     {
-      "id": "turkey-new-mosque",
-      "name": "New Mosque",
-      "aliases": "New Mosque, Istanbul",
-      "built": 1665,
-      "yearDisplay": "1597–1665",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.016875,
-      "lng": 28.972141,
-      "location": "Turkey, Asia",
-      "condition": "Mosque in İstanbul, Turkey",
-      "summary": "New Mosque — Mosque in İstanbul, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Mosque,_Istanbul",
-      "notability": 73
-    },
-    {
       "id": "turkey-sultan-ahmed-mosque",
       "name": "Blue Mosque",
       "aliases": "Sultan Ahmed Mosque; Blue Mosque, Istanbul",
@@ -879,6 +1339,28 @@
       "summary": "Blue Mosque — Historic mosque located in Istanbul, Turkey, also known as Blue Mosque.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul",
       "notability": 135
+    },
+    {
+      "id": "turkey-new-mosque",
+      "name": "New Mosque",
+      "aliases": "New Mosque, Istanbul",
+      "built": 1665,
+      "yearDisplay": "1597–1665",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 41.016875,
+      "lng": 28.972141,
+      "location": "Turkey, Asia",
+      "condition": "Mosque in İstanbul, Turkey",
+      "summary": "New Mosque — Mosque in İstanbul, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Mosque,_Istanbul",
+      "notability": 73
     },
     {
       "id": "turkey-nuruosmaniye-mosque",
@@ -943,69 +1425,6 @@
       "notability": 94
     },
     {
-      "id": "turkey-ani",
-      "name": "Ani",
-      "built": 450,
-      "yearDisplay": "5th century",
-      "ruinedYear": 1319,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 40.5075,
-      "lng": 43.572778,
-      "location": "Turkey, Asia",
-      "condition": "Ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site",
-      "summary": "Ani — Ruined medieval Armenian city in Kars, Turkey, and UNESCO World Heritage Site.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ani",
-      "notability": 121
-    },
-    {
-      "id": "turkey-aphrodisias",
-      "name": "Aphrodisias",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.708333,
-      "lng": 28.723611,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city in Geyre, Aydın, Turkey",
-      "summary": "Aphrodisias — Ancient city in Geyre, Aydın, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aphrodisias",
-      "notability": 80
-    },
-    {
-      "id": "turkey-arslantepe",
-      "name": "Arslantepe",
-      "built": -3500,
-      "yearDisplay": "4th millennium BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 38.381944,
-      "lng": 38.361111,
-      "location": "Turkey, Asia",
-      "condition": "UNESCO World Heritage Site · Archeological site in Turkey",
-      "summary": "Arslantepe — UNESCO World Heritage Site · Archeological site in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arslantepe",
-      "notability": 88
-    },
-    {
       "id": "turkey-aspendos",
       "name": "Aspendos",
       "built": 1850,
@@ -1024,27 +1443,6 @@
       "summary": "Aspendos — Ancient Greco-Roman city in Antalya province of Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aspendos",
       "notability": 66
-    },
-    {
-      "id": "turkey-basilica-cistern",
-      "name": "Basilica Cistern",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.008404,
-      "lng": 28.977921,
-      "location": "Turkey, Asia",
-      "condition": "Cistern of Byzantine Constantinople",
-      "summary": "Basilica Cistern — Cistern of Byzantine Constantinople in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_Cistern",
-      "notability": 82
     },
     {
       "id": "turkey-cyzicus",
@@ -1067,89 +1465,6 @@
       "notability": 65
     },
     {
-      "id": "turkey-derinkuyu-underground-city",
-      "name": "Derinkuyu underground city",
-      "built": -650,
-      "yearDisplay": "8th–7th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 38.373403,
-      "lng": 34.735034,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city in Turkey",
-      "summary": "Derinkuyu underground city — Ancient city in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city",
-      "notability": 85
-    },
-    {
-      "id": "turkey-gordion",
-      "name": "Gordion",
-      "built": -850,
-      "yearDisplay": "9th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 39.650479,
-      "lng": 31.978483,
-      "location": "Turkey, Asia",
-      "condition": "UNESCO World Heritage Site · Capital city of ancient Phrygia",
-      "summary": "Gordion — UNESCO World Heritage Site · Capital city of ancient Phrygia in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gordion",
-      "notability": 98
-    },
-    {
-      "id": "turkey-great-palace-of-constantinople",
-      "name": "Great Palace of Constantinople",
-      "built": 350,
-      "yearDisplay": "4th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 41.006389,
-      "lng": 28.977778,
-      "location": "Turkey, Asia",
-      "condition": "Byzantine imperial palace complex",
-      "summary": "Great Palace of Constantinople — Byzantine imperial palace complex in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Palace_of_Constantinople",
-      "notability": 66
-    },
-    {
-      "id": "turkey-g-bekli-tepe",
-      "name": "Göbekli Tepe",
-      "built": -9500,
-      "yearDisplay": "c. 9500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.223056,
-      "lng": 38.9225,
-      "location": "Turkey, Asia",
-      "condition": "UNESCO World Heritage Site · Neolithic archaeological site in Turkey",
-      "summary": "Göbekli Tepe — UNESCO World Heritage Site · Neolithic archaeological site in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Göbekli_Tepe",
-      "notability": 153
-    },
-    {
       "id": "turkey-g-reme-national-park",
       "name": "Göreme National Park",
       "aliases": "Göreme Historical National Park",
@@ -1170,48 +1485,6 @@
       "summary": "Göreme National Park — National park in Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Göreme_Historical_National_Park",
       "notability": 69
-    },
-    {
-      "id": "turkey-hattusa",
-      "name": "Hattusa",
-      "built": -1650,
-      "yearDisplay": "c. 1650 BC",
-      "ruinedYear": -1200,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 40.019722,
-      "lng": 34.615278,
-      "location": "Turkey, Asia",
-      "condition": "Capital of Hittite empire",
-      "summary": "Hattusa — Capital of Hittite empire in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hattusa",
-      "notability": 116
-    },
-    {
-      "id": "turkey-hierapolis",
-      "name": "Hierapolis",
-      "built": -150,
-      "yearDisplay": "2nd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.925,
-      "lng": 29.125833,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city of Phrygia in modern-day Turkey",
-      "summary": "Hierapolis — Ancient city of Phrygia in modern-day Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hierapolis",
-      "notability": 96
     },
     {
       "id": "turkey-historic-areas-of-istanbul",
@@ -1256,90 +1529,6 @@
       "notability": 72
     },
     {
-      "id": "turkey-laodicea-on-the-lycus",
-      "name": "Laodicea on the Lycus",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.835833,
-      "lng": 29.1075,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city of Phrygia in modern-day Turkey",
-      "summary": "Laodicea on the Lycus — Ancient city of Phrygia in modern-day Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laodicea_on_the_Lycus",
-      "notability": 74
-    },
-    {
-      "id": "turkey-letoon",
-      "name": "Letoon",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.331944,
-      "lng": 29.289722,
-      "location": "Turkey, Asia",
-      "condition": "Ancient Lycian city and part of UNESCO World Heritage site in Turkey",
-      "summary": "Letoon — Ancient Lycian city and part of UNESCO World Heritage site in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Letoon",
-      "notability": 67
-    },
-    {
-      "id": "turkey-library-of-celsus",
-      "name": "Library of Celsus",
-      "built": 135,
-      "yearDisplay": "135",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.939139,
-      "lng": 27.34075,
-      "location": "Turkey, Asia",
-      "condition": "Library constructed over the burial of the Roman senator Ti. Iulius Celsus Polemaeanus in Ephesus",
-      "summary": "Library of Celsus — Library constructed over the burial of the Roman senator Ti. Iulius Celsus Polemaeanus in Ephesus, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Celsus",
-      "notability": 78
-    },
-    {
-      "id": "turkey-mount-nemrut",
-      "name": "Mount Nemrut",
-      "built": -62,
-      "yearDisplay": "62 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 37.980739,
-      "lng": 38.740831,
-      "location": "Turkey, Asia",
-      "condition": "Mountain and UNESCO World Heritage Site in Turkey",
-      "summary": "Mount Nemrut — Mountain and UNESCO World Heritage Site in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nemrut",
-      "notability": 123
-    },
-    {
       "id": "turkey-myra",
       "name": "Myra",
       "built": 1850,
@@ -1381,194 +1570,6 @@
       "notability": 66
     },
     {
-      "id": "turkey-rams-park",
-      "name": "Rams Park",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.103389,
-      "lng": 28.991,
-      "location": "Turkey, Asia",
-      "condition": "Football stadium of Galatasaray SK",
-      "summary": "Rams Park — Football stadium of Galatasaray SK in Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rams_Park",
-      "notability": 111
-    },
-    {
-      "id": "turkey-sardis",
-      "name": "Sardis",
-      "built": -1500,
-      "yearDisplay": "1500 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 38.488333,
-      "lng": 28.040278,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city in Anatolia, today an archaeological site at Sart, Turkey",
-      "summary": "Sardis — Ancient city in Anatolia, today an archaeological site at Sart, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardis",
-      "notability": 102
-    },
-    {
-      "id": "turkey-side",
-      "name": "Side",
-      "aliases": "Side, Turkey",
-      "built": -650,
-      "yearDisplay": "7th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 36.766667,
-      "lng": 31.388611,
-      "location": "Turkey, Asia",
-      "condition": "Mahalle (administrative quarter) in Manavgat, Antalya, southwestern Turkey",
-      "summary": "Side — Mahalle (administrative quarter) in Manavgat, Antalya, southwestern Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Side,_Turkey",
-      "notability": 86
-    },
-    {
-      "id": "turkey-smyrna",
-      "name": "Smyrna",
-      "built": -1050,
-      "yearDisplay": "11th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 38.418611,
-      "lng": 27.142836,
-      "location": "Turkey, Asia",
-      "condition": "Ancient Greek city, located in present day İzmir, Turkey",
-      "summary": "Smyrna — Ancient Greek city, located in present day İzmir, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smyrna",
-      "notability": 72
-    },
-    {
-      "id": "turkey-taksim-square",
-      "name": "Taksim Square",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.036944,
-      "lng": 28.985833,
-      "location": "Turkey, Asia",
-      "condition": "Square in Istanbul, Turkey",
-      "summary": "Taksim Square — Square in Istanbul, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taksim_Square",
-      "notability": 84
-    },
-    {
-      "id": "turkey-thyatira",
-      "name": "Thyatira",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 38.920833,
-      "lng": 27.841667,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city of Caria in modern-day Turkey",
-      "summary": "Thyatira — Ancient city of Caria in modern-day Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thyatira",
-      "notability": 65
-    },
-    {
-      "id": "turkey-walls-of-constantinople",
-      "name": "Walls of Constantinople",
-      "built": 450,
-      "yearDisplay": "4th–5th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.018056,
-      "lng": 28.923333,
-      "location": "Turkey, Asia",
-      "condition": "City walls of Constantinople (modern Istanbul, Turkey)",
-      "summary": "Walls of Constantinople — City walls of Constantinople (modern Istanbul, Turkey).",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Walls_of_Constantinople",
-      "notability": 82
-    },
-    {
-      "id": "turkey-xanthos",
-      "name": "Xanthos",
-      "built": -750,
-      "yearDisplay": "8th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 36.357132,
-      "lng": 29.319255,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site",
-      "summary": "Xanthos — Ancient city of lycia in modern-day Turkey and UNESCO World Heritage Site.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xanthos",
-      "notability": 78
-    },
-    {
-      "id": "turkey-atalh-y-k",
-      "name": "Çatalhöyük",
-      "built": -7500,
-      "yearDisplay": "c. 7500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.6675,
-      "lng": 32.828333,
-      "location": "Turkey, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site in Konya Province, Turkey",
-      "summary": "Çatalhöyük — UNESCO World Heritage Site · Archaeological site in Konya Province, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Çatalhöyük",
-      "notability": 139
-    },
-    {
       "id": "turkey-i-stiklal-avenue",
       "name": "İstiklal Avenue",
       "built": 1850,
@@ -1585,26 +1586,6 @@
       "summary": "İstiklal Avenue — Avenue in Beyoğlu, Istanbul, Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/İstiklal_Avenue",
       "notability": 70
-    },
-    {
-      "id": "turkey-assos",
-      "name": "Assos",
-      "built": -950,
-      "yearDisplay": "10th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 39.490556,
-      "lng": 26.336667,
-      "location": "Turkey, Asia",
-      "condition": "Ancient city of Troas in modern-day Turkey",
-      "summary": "Assos — Ancient city of Troas in modern-day Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Assos",
-      "notability": 64
     },
     {
       "id": "turkey-ortak-y-mosque",
@@ -1628,26 +1609,6 @@
       "notability": 71
     },
     {
-      "id": "turkey-ra-an-palace",
-      "name": "Çırağan Palace",
-      "built": 1867,
-      "yearDisplay": "1867",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 41.043444,
-      "lng": 29.015389,
-      "location": "Turkey, Asia",
-      "condition": "Former Ottoman palace (now a five-star hotel) in Istanbul, Turkey",
-      "summary": "Çırağan Palace — Former Ottoman palace (now a five-star hotel) in Istanbul, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Çırağan_Palace",
-      "notability": 66
-    },
-    {
       "id": "turkey-beylerbeyi-palace",
       "name": "Beylerbeyi Palace",
       "built": 1865,
@@ -1666,6 +1627,26 @@
       "summary": "Beylerbeyi Palace — Ottoman palace in Istanbul, Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beylerbeyi_Palace",
       "notability": 67
+    },
+    {
+      "id": "turkey-ra-an-palace",
+      "name": "Çırağan Palace",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 41.043444,
+      "lng": 29.015389,
+      "location": "Turkey, Asia",
+      "condition": "Former Ottoman palace (now a five-star hotel) in Istanbul, Turkey",
+      "summary": "Çırağan Palace — Former Ottoman palace (now a five-star hotel) in Istanbul, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Çırağan_Palace",
+      "notability": 66
     },
     {
       "id": "turkey-istanbul-archaeology-museums",
@@ -1727,6 +1708,26 @@
       "summary": "Museum of Anatolian Civilizations — Museum in Ankara, Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Anatolian_Civilizations",
       "notability": 70
+    },
+    {
+      "id": "turkey-taksim-square",
+      "name": "Taksim Square",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.036944,
+      "lng": 28.985833,
+      "location": "Turkey, Asia",
+      "condition": "Square in Istanbul, Turkey",
+      "summary": "Taksim Square — Square in Istanbul, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taksim_Square",
+      "notability": 84
     },
     {
       "id": "turkey-lake-bey-ehir",
@@ -2063,6 +2064,26 @@
       "summary": "Istanbul Park — Motor sports race track in Istanbul, Turkey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Istanbul_Park",
       "notability": 77
+    },
+    {
+      "id": "turkey-rams-park",
+      "name": "Rams Park",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.103389,
+      "lng": 28.991,
+      "location": "Turkey, Asia",
+      "condition": "Football stadium of Galatasaray SK",
+      "summary": "Rams Park — Football stadium of Galatasaray SK in Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rams_Park",
+      "notability": 111
     },
     {
       "id": "turkey-be-ikta-stadium",

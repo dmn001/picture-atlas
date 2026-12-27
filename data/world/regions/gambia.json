@@ -2,7 +2,7 @@
   "slug": "gambia",
   "name": "Gambia",
   "nation": "Africa",
-  "tagline": "Africa · 59 Notable Landmarks",
+  "tagline": "Africa · 60 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Gambia (Africa) in 3D.",
   "bbox": [
     -16.8248,
@@ -83,24 +83,24 @@
       "notability": 17
     },
     {
-      "id": "gambia-arch-22",
-      "name": "Arch 22",
-      "built": 1996,
-      "yearDisplay": "1996",
+      "id": "gambia-kunta-kinteh-island",
+      "name": "Kunta Kinteh Island",
+      "built": 1651,
+      "yearDisplay": "1651",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "modern",
-      "lat": 13.460294,
-      "lng": -16.582272,
+      "era": "renaissance",
+      "lat": 13.31753,
+      "lng": -16.36144,
       "location": "Gambia, Africa",
-      "condition": "Triumphal arch in Banjul, the Gambia",
-      "summary": "Arch 22 — Triumphal arch in Banjul, the Gambia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_22",
-      "notability": 35
+      "condition": "Island with the ruins of a fort of the slave trade",
+      "summary": "Kunta Kinteh Island — Island with the ruins of a fort of the slave trade in the Gambia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kunta_Kinteh_Island",
+      "notability": 78
     },
     {
       "id": "gambia-box-bar-stadium",
@@ -182,42 +182,6 @@
       "notability": 24
     },
     {
-      "id": "gambia-our-lady-of-the-assumption-cathedral-banjul",
-      "name": "Our Lady of the Assumption Cathedral, Banjul",
-      "built": 1916,
-      "yearDisplay": "1913–1916",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 13.451111,
-      "lng": -16.574444,
-      "location": "Gambia, Africa",
-      "condition": "Roman Catholic church located in Banjul the capital of the African country of Gambia",
-      "summary": "Our Lady of the Assumption Cathedral, Banjul — Roman Catholic church located in Banjul the capital of the African country of Gambia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Assumption_Cathedral,_Banjul",
-      "notability": 22
-    },
-    {
-      "id": "gambia-sir-dawda-kairaba-jawara-international-conference-center",
-      "name": "Sir Dawda Kairaba Jawara International Conference Center",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 13.437361,
-      "lng": -16.724028,
-      "location": "Gambia, Africa",
-      "condition": "Conference center in Gambia",
-      "summary": "Sir Dawda Kairaba Jawara International Conference Center — Conference center in Gambia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sir_Dawda_Kairaba_Jawara_International_Conference_Center",
-      "notability": 22
-    },
-    {
       "id": "gambia-state-house-of-the-gambia",
       "name": "State House of the Gambia",
       "aliases": "State House, Banjul",
@@ -235,6 +199,24 @@
       "summary": "State House of the Gambia — Official residence of the president of the Gambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/State_House,_Banjul",
       "notability": 25
+    },
+    {
+      "id": "gambia-our-lady-of-the-assumption-cathedral-banjul",
+      "name": "Our Lady of the Assumption Cathedral, Banjul",
+      "built": 1916,
+      "yearDisplay": "1913–1916",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 13.451111,
+      "lng": -16.574444,
+      "location": "Gambia, Africa",
+      "condition": "Roman Catholic church located in Banjul the capital of the African country of Gambia",
+      "summary": "Our Lady of the Assumption Cathedral, Banjul — Roman Catholic church located in Banjul the capital of the African country of Gambia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Assumption_Cathedral,_Banjul",
+      "notability": 22
     },
     {
       "id": "gambia-bamakuno-forest-park",
@@ -1172,6 +1154,26 @@
       "notability": 24
     },
     {
+      "id": "gambia-arch-22",
+      "name": "Arch 22",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 13.460294,
+      "lng": -16.582272,
+      "location": "Gambia, Africa",
+      "condition": "Triumphal arch in Banjul, the Gambia",
+      "summary": "Arch 22 — Triumphal arch in Banjul, the Gambia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_22",
+      "notability": 35
+    },
+    {
       "id": "gambia-bao-bolong-wetland-reserve",
       "name": "Bao Bolong Wetland Reserve",
       "built": 1996,
@@ -1228,6 +1230,24 @@
       "summary": "Senegambia bridge — Bridge in Gambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Senegambia_bridge",
       "notability": 33
+    },
+    {
+      "id": "gambia-sir-dawda-kairaba-jawara-international-conference-center",
+      "name": "Sir Dawda Kairaba Jawara International Conference Center",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 13.437361,
+      "lng": -16.724028,
+      "location": "Gambia, Africa",
+      "condition": "Conference center in Gambia",
+      "summary": "Sir Dawda Kairaba Jawara International Conference Center — Conference center in Gambia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sir_Dawda_Kairaba_Jawara_International_Conference_Center",
+      "notability": 22
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "united-arab-emirates",
   "name": "United Arab Emirates",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 102 Notable Landmarks",
   "description": "Explore 15 iconic landmarks in United Arab Emirates (Asia) in 3D.",
   "bbox": [
     51.5722,
@@ -771,6 +771,26 @@
       "notability": 64
     },
     {
+      "id": "united-arab-emirates-palm-islands",
+      "name": "Palm Islands",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.116944,
+      "lng": 55.131944,
+      "location": "United Arab Emirates, Asia",
+      "condition": "Artificial islands in the shape of palms in Dubai",
+      "summary": "Palm Islands — Artificial islands in the shape of palms in Dubai, United Arab Emirates.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palm_Islands",
+      "notability": 75
+    },
+    {
       "id": "united-arab-emirates-dubai-festival-city",
       "name": "Dubai Festival City",
       "built": 2003,
@@ -1056,6 +1076,26 @@
       "summary": "The Sevens — Rugby stadium in Dubai, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Sevens_Stadium",
       "notability": 42
+    },
+    {
+      "id": "united-arab-emirates-the-world",
+      "name": "The World",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.23557,
+      "lng": 55.164502,
+      "location": "United Arab Emirates, Asia",
+      "condition": "Artificial islands in the shape of a map of the world in Dubai",
+      "summary": "The World — Artificial islands in the shape of a map of the world in Dubai, United Arab Emirates.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_World_(archipelago)",
+      "notability": 73
     },
     {
       "id": "united-arab-emirates-almas-tower",

@@ -2,7 +2,7 @@
   "slug": "israel",
   "name": "Israel",
   "nation": "Asia",
-  "tagline": "Asia · 117 Notable Landmarks",
+  "tagline": "Asia · 118 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Israel (Asia) in 3D.",
   "bbox": [
     34.2453,
@@ -63,6 +63,48 @@
   ],
   "landmarks": [
     {
+      "id": "israel-tel-megiddo",
+      "name": "Tel Megiddo",
+      "built": -7000,
+      "yearDisplay": "7000 BC",
+      "ruinedYear": -586,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 32.585278,
+      "lng": 35.184444,
+      "location": "Israel, Asia",
+      "condition": "Site of an ancient city in northern Israel's Jezreel valley",
+      "summary": "Tel Megiddo — Site of an ancient city in northern Israel's Jezreel valley.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Megiddo",
+      "notability": 99
+    },
+    {
+      "id": "israel-sepphoris",
+      "name": "Sepphoris",
+      "built": -5000,
+      "yearDisplay": "5000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 32.753056,
+      "lng": 35.279167,
+      "location": "Israel, Asia",
+      "condition": "Ancient city in Israel",
+      "summary": "Sepphoris — Ancient city in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sepphoris",
+      "notability": 64
+    },
+    {
       "id": "israel-dan",
       "name": "Dan",
       "built": -4500,
@@ -81,6 +123,48 @@
       "summary": "Dan — Ancient city in northern Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dan_(ancient_city)",
       "notability": 64
+    },
+    {
+      "id": "israel-beit-she-an",
+      "name": "Beit She'an",
+      "built": -4500,
+      "yearDisplay": "5th millennium BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 32.496111,
+      "lng": 35.498889,
+      "location": "Israel, Asia",
+      "condition": "Ruins of a large Roman and Byzantine city",
+      "summary": "Beit She'an — Ruins of a large Roman and Byzantine city in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_She'an",
+      "notability": 89
+    },
+    {
+      "id": "israel-tel-hazor",
+      "name": "Tel Hazor",
+      "built": -1750,
+      "yearDisplay": "18th century BC",
+      "ruinedYear": -732,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 33.018333,
+      "lng": 35.569167,
+      "location": "Israel, Asia",
+      "condition": "Archeological site in Israel",
+      "summary": "Tel Hazor — Archeological site in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Hazor",
+      "notability": 80
     },
     {
       "id": "israel-acre",
@@ -105,6 +189,68 @@
       "notability": 171
     },
     {
+      "id": "israel-khirbet-qeiyafa",
+      "name": "Khirbet Qeiyafa",
+      "built": -950,
+      "yearDisplay": "10th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.6963,
+      "lng": 34.9575,
+      "location": "Israel, Asia",
+      "condition": "Archaeological site",
+      "summary": "Khirbet Qeiyafa — Archaeological site in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirbet_Qeiyafa",
+      "notability": 45
+    },
+    {
+      "id": "israel-abdah",
+      "name": "Abdah",
+      "aliases": "Avdat",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 30.795,
+      "lng": 34.775,
+      "location": "Israel, Asia",
+      "condition": "Archaeological site",
+      "summary": "Abdah — Archaeological site in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avdat",
+      "notability": 59
+    },
+    {
+      "id": "israel-incense-route-desert-cities-in-the-negev",
+      "name": "Incense Route – Desert Cities in the Negev",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 31.0975,
+      "lng": 34.657778,
+      "location": "Israel, Asia",
+      "condition": "UNESCO World Heritage Site · Itinerary",
+      "summary": "Incense Route – Desert Cities in the Negev — UNESCO World Heritage Site · Itinerary in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Incense_Route_–_Desert_Cities_in_the_Negev",
+      "notability": 81
+    },
+    {
       "id": "israel-capernaum",
       "name": "Capernaum",
       "built": -200,
@@ -124,6 +270,49 @@
       "summary": "Capernaum — Village at Lake Tiberias in the north of historical Judea, associated with Jesus in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Capernaum",
       "notability": 108
+    },
+    {
+      "id": "israel-mamshit",
+      "name": "Mamshit",
+      "aliases": "Mampsis",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 31.026111,
+      "lng": 35.063889,
+      "location": "Israel, Asia",
+      "condition": "Archeological site in Israel",
+      "summary": "Mamshit — Archeological site in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mampsis",
+      "notability": 50
+    },
+    {
+      "id": "israel-masada",
+      "name": "Masada",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 31.315556,
+      "lng": 35.353889,
+      "location": "Israel, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site in southeastern Israel",
+      "summary": "Masada — UNESCO World Heritage Site · Archaeological site in southeastern Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Masada",
+      "notability": 139
     },
     {
       "id": "israel-caesarea-maritima",
@@ -210,6 +399,26 @@
       "notability": 52
     },
     {
+      "id": "israel-daughters-of-jacob-bridge",
+      "name": "Daughters of Jacob Bridge",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 33.010283,
+      "lng": 35.628286,
+      "location": "Israel, Asia",
+      "condition": "Bridge in Israel",
+      "summary": "Daughters of Jacob Bridge — Bridge in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daughters_of_Jacob_Bridge",
+      "notability": 44
+    },
+    {
       "id": "israel-white-mosque",
       "name": "White mosque",
       "aliases": "White Mosque of Ramle",
@@ -229,6 +438,26 @@
       "summary": "White mosque — Mosque in Ramla, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Mosque_of_Ramle",
       "notability": 44
+    },
+    {
+      "id": "israel-antipatris",
+      "name": "Antipatris",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 32.105,
+      "lng": 34.930417,
+      "location": "Israel, Asia",
+      "condition": "Ancient human settlement",
+      "summary": "Antipatris — Ancient human settlement in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antipatris",
+      "notability": 53
     },
     {
       "id": "israel-greek-orthodox-church-of-the-annunciation",
@@ -292,27 +521,6 @@
       "notability": 49
     },
     {
-      "id": "israel-abdah",
-      "name": "Abdah",
-      "aliases": "Avdat",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 30.795,
-      "lng": 34.775,
-      "location": "Israel, Asia",
-      "condition": "Archaeological site",
-      "summary": "Abdah — Archaeological site in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avdat",
-      "notability": 59
-    },
-    {
       "id": "israel-akhziv-national-park",
       "name": "Akhziv National Park",
       "aliases": "Achziv",
@@ -332,46 +540,6 @@
       "summary": "Akhziv National Park — National park in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Achziv",
       "notability": 47
-    },
-    {
-      "id": "israel-antipatris",
-      "name": "Antipatris",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 32.105,
-      "lng": 34.930417,
-      "location": "Israel, Asia",
-      "condition": "Ancient human settlement",
-      "summary": "Antipatris — Ancient human settlement in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antipatris",
-      "notability": 53
-    },
-    {
-      "id": "israel-ariel-sharon-park",
-      "name": "Ariel Sharon Park",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 32.026925,
-      "lng": 34.824086,
-      "location": "Israel, Asia",
-      "condition": "Former waste dump located southeast of Tel Aviv, Israel",
-      "summary": "Ariel Sharon Park — Former waste dump located southeast of Tel Aviv, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ariel_Sharon_Park",
-      "notability": 44
     },
     {
       "id": "israel-arsuf",
@@ -415,46 +583,6 @@
       "summary": "Bahá'í World Centre buildings — UNESCO World Heritage Site · Buildings that are part of the Baháʼí World Centre in Haifa, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baháʼí_World_Centre_buildings",
       "notability": 72
-    },
-    {
-      "id": "israel-bloomfield-stadium",
-      "name": "Bloomfield Stadium",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 32.05173,
-      "lng": 34.76148,
-      "location": "Israel, Asia",
-      "condition": "Football stadium in Tel Aviv, Israel",
-      "summary": "Bloomfield Stadium — Football stadium in Tel Aviv, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bloomfield_Stadium",
-      "notability": 60
-    },
-    {
-      "id": "israel-daughters-of-jacob-bridge",
-      "name": "Daughters of Jacob Bridge",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 33.010283,
-      "lng": 35.628286,
-      "location": "Israel, Asia",
-      "condition": "Bridge in Israel",
-      "summary": "Daughters of Jacob Bridge — Bridge in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daughters_of_Jacob_Bridge",
-      "notability": 44
     },
     {
       "id": "israel-dora",
@@ -601,27 +729,6 @@
       "notability": 49
     },
     {
-      "id": "israel-incense-route-desert-cities-in-the-negev",
-      "name": "Incense Route – Desert Cities in the Negev",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 31.0975,
-      "lng": 34.657778,
-      "location": "Israel, Asia",
-      "condition": "UNESCO World Heritage Site · Itinerary",
-      "summary": "Incense Route – Desert Cities in the Negev — UNESCO World Heritage Site · Itinerary in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Incense_Route_–_Desert_Cities_in_the_Negev",
-      "notability": 81
-    },
-    {
       "id": "israel-kebara-cave",
       "name": "Kebara Cave",
       "built": 1850,
@@ -663,26 +770,6 @@
       "notability": 44
     },
     {
-      "id": "israel-khirbet-qeiyafa",
-      "name": "Khirbet Qeiyafa",
-      "built": -950,
-      "yearDisplay": "10th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.6963,
-      "lng": 34.9575,
-      "location": "Israel, Asia",
-      "condition": "Archaeological site",
-      "summary": "Khirbet Qeiyafa — Archaeological site in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirbet_Qeiyafa",
-      "notability": 45
-    },
-    {
       "id": "israel-lachish",
       "name": "Lachish",
       "aliases": "Tel Lachish",
@@ -704,28 +791,6 @@
       "notability": 60
     },
     {
-      "id": "israel-mamshit",
-      "name": "Mamshit",
-      "aliases": "Mampsis",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 31.026111,
-      "lng": 35.063889,
-      "location": "Israel, Asia",
-      "condition": "Archeological site in Israel",
-      "summary": "Mamshit — Archeological site in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mampsis",
-      "notability": 50
-    },
-    {
       "id": "israel-maresha",
       "name": "Maresha",
       "built": 1850,
@@ -745,27 +810,6 @@
       "summary": "Maresha — Ancient city and archaeological site (tell) in Southern District, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Maresha",
       "notability": 49
-    },
-    {
-      "id": "israel-masada",
-      "name": "Masada",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 31.315556,
-      "lng": 35.353889,
-      "location": "Israel, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site in southeastern Israel",
-      "summary": "Masada — UNESCO World Heritage Site · Archaeological site in southeastern Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Masada",
-      "notability": 139
     },
     {
       "id": "israel-nahal-me-arot-nature-reserve",
@@ -853,45 +897,6 @@
       "notability": 45
     },
     {
-      "id": "israel-sepphoris",
-      "name": "Sepphoris",
-      "built": -5000,
-      "yearDisplay": "5000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 32.753056,
-      "lng": 35.279167,
-      "location": "Israel, Asia",
-      "condition": "Ancient city in Israel",
-      "summary": "Sepphoris — Ancient city in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sepphoris",
-      "notability": 64
-    },
-    {
-      "id": "israel-shalom-meir-tower",
-      "name": "Shalom Meir Tower",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.064019,
-      "lng": 34.769772,
-      "location": "Israel, Asia",
-      "condition": "Government, Commercial, Residential in Tel Aviv, Israel",
-      "summary": "Shalom Meir Tower — Government, Commercial, Residential in Tel Aviv, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shalom_Meir_Tower",
-      "notability": 46
-    },
-    {
       "id": "israel-shivta",
       "name": "Shivta",
       "built": 1850,
@@ -909,27 +914,6 @@
       "condition": "Archeological site in Israel",
       "summary": "Shivta — Archeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shivta",
-      "notability": 55
-    },
-    {
-      "id": "israel-shrine-of-bah-u-ll-h",
-      "name": "Shrine of Bahá'u'lláh",
-      "aliases": "Shrine of Baháʼu'lláh",
-      "built": 1892,
-      "yearDisplay": "1892",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 32.943473,
-      "lng": 35.091877,
-      "location": "Israel, Asia",
-      "condition": "Tomb of the founder of the Báhá'í Faith in Bahjí near Acre, Israel",
-      "summary": "Shrine of Bahá'u'lláh — Tomb of the founder of the Báhá'í Faith in Bahjí near Acre, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_Baháʼu'lláh",
       "notability": 55
     },
     {
@@ -995,27 +979,6 @@
       "notability": 57
     },
     {
-      "id": "israel-tel-hazor",
-      "name": "Tel Hazor",
-      "built": -1750,
-      "yearDisplay": "18th century BC",
-      "ruinedYear": -732,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 33.018333,
-      "lng": 35.569167,
-      "location": "Israel, Asia",
-      "condition": "Archeological site in Israel",
-      "summary": "Tel Hazor — Archeological site in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Hazor",
-      "notability": 80
-    },
-    {
       "id": "israel-tel-jezreel",
       "name": "Tel Jezreel",
       "built": 1850,
@@ -1035,27 +998,6 @@
       "summary": "Tel Jezreel — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Jezreel",
       "notability": 47
-    },
-    {
-      "id": "israel-tel-megiddo",
-      "name": "Tel Megiddo",
-      "built": -7000,
-      "yearDisplay": "7000 BC",
-      "ruinedYear": -586,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 32.585278,
-      "lng": 35.184444,
-      "location": "Israel, Asia",
-      "condition": "Site of an ancient city in northern Israel's Jezreel valley",
-      "summary": "Tel Megiddo — Site of an ancient city in northern Israel's Jezreel valley.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tel_Megiddo",
-      "notability": 99
     },
     {
       "id": "israel-timna-valley",
@@ -1079,28 +1021,6 @@
       "notability": 67
     },
     {
-      "id": "israel-white-city",
-      "name": "White City",
-      "aliases": "White City, Tel Aviv",
-      "built": 1930,
-      "yearDisplay": "1930s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 32.077778,
-      "lng": 34.773889,
-      "location": "Israel, Asia",
-      "condition": "UNESCO World Heritage Site · Neighborhood of Tel Aviv, Israel",
-      "summary": "White City — UNESCO World Heritage Site · Neighborhood of Tel Aviv, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv",
-      "notability": 93
-    },
-    {
       "id": "israel-cenacle",
       "name": "Cenacle",
       "built": 1850,
@@ -1119,24 +1039,6 @@
       "summary": "Cenacle — In Christian tradition, the room in which the Last Supper was held in Jerusalem.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cenacle",
       "notability": 66
-    },
-    {
-      "id": "israel-jerusalem-chords-bridge",
-      "name": "Jerusalem Chords Bridge",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.788986,
-      "lng": 35.200108,
-      "location": "Israel, Asia",
-      "condition": "Bridge in Jerusalem",
-      "summary": "Jerusalem Chords Bridge — Bridge in Jerusalem.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chords_Bridge",
-      "notability": 53
     },
     {
       "id": "israel-jaffa-road",
@@ -1215,6 +1117,27 @@
       "summary": "Church of Saint George — Church building in Lod, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_George_(Lod)",
       "notability": 47
+    },
+    {
+      "id": "israel-shrine-of-bah-u-ll-h",
+      "name": "Shrine of Bahá'u'lláh",
+      "aliases": "Shrine of Baháʼu'lláh",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.943473,
+      "lng": 35.091877,
+      "location": "Israel, Asia",
+      "condition": "Tomb of the founder of the Báhá'í Faith in Bahjí near Acre, Israel",
+      "summary": "Shrine of Bahá'u'lláh — Tomb of the founder of the Báhá'í Faith in Bahjí near Acre, Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrine_of_Baháʼu'lláh",
+      "notability": 55
     },
     {
       "id": "israel-national-library-of-israel",
@@ -1332,6 +1255,28 @@
       "summary": "Zion Square — Public square in Jerusalem.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zion_Square",
       "notability": 43
+    },
+    {
+      "id": "israel-white-city",
+      "name": "White City",
+      "aliases": "White City, Tel Aviv",
+      "built": 1930,
+      "yearDisplay": "1930s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 32.077778,
+      "lng": 34.773889,
+      "location": "Israel, Asia",
+      "condition": "UNESCO World Heritage Site · Neighborhood of Tel Aviv, Israel",
+      "summary": "White City — UNESCO World Heritage Site · Neighborhood of Tel Aviv, Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv",
+      "notability": 93
     },
     {
       "id": "israel-independence-hall",
@@ -1912,6 +1857,27 @@
       "notability": 51
     },
     {
+      "id": "israel-heichal-shlomo",
+      "name": "Heichal Shlomo",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.775789,
+      "lng": 35.216911,
+      "location": "Israel, Asia",
+      "condition": "Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem",
+      "summary": "Heichal Shlomo — Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heichal_Shlomo",
+      "notability": 43
+    },
+    {
       "id": "israel-carmelit",
       "name": "Carmelit",
       "built": 1959,
@@ -1930,6 +1896,26 @@
       "summary": "Carmelit — An underground funicular railway in Haifa, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carmelit",
       "notability": 59
+    },
+    {
+      "id": "israel-bloomfield-stadium",
+      "name": "Bloomfield Stadium",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.05173,
+      "lng": 34.76148,
+      "location": "Israel, Asia",
+      "condition": "Football stadium in Tel Aviv, Israel",
+      "summary": "Bloomfield Stadium — Football stadium in Tel Aviv, Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bloomfield_Stadium",
+      "notability": 60
     },
     {
       "id": "israel-menora-mivtachim-arena",
@@ -1986,6 +1972,24 @@
       "summary": "Rabin Square — Public city square in the center of Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rabin_Square",
       "notability": 50
+    },
+    {
+      "id": "israel-shalom-meir-tower",
+      "name": "Shalom Meir Tower",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.064019,
+      "lng": 34.769772,
+      "location": "Israel, Asia",
+      "condition": "Government, Commercial, Residential in Tel Aviv, Israel",
+      "summary": "Shalom Meir Tower — Government, Commercial, Residential in Tel Aviv, Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shalom_Meir_Tower",
+      "notability": 46
     },
     {
       "id": "israel-israel-museum",
@@ -2221,27 +2225,6 @@
       "notability": 89
     },
     {
-      "id": "israel-heichal-shlomo",
-      "name": "Heichal Shlomo",
-      "built": 1958,
-      "yearDisplay": "1958",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.775789,
-      "lng": 35.216911,
-      "location": "Israel, Asia",
-      "condition": "Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem",
-      "summary": "Heichal Shlomo — Former seat of the Chief Rabbinate of Israel, located adjacent to the Great Synagogue on King George Street, Jerusalem.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heichal_Shlomo",
-      "notability": 43
-    },
-    {
       "id": "israel-azrieli-center",
       "name": "Azrieli Center",
       "built": 1999,
@@ -2258,24 +2241,6 @@
       "summary": "Azrieli Center — Skyscraper and mall complex in Tel Aviv, Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Azrieli_Center",
       "notability": 57
-    },
-    {
-      "id": "israel-moshe-aviv-tower",
-      "name": "Moshe Aviv Tower",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.083333,
-      "lng": 34.803889,
-      "location": "Israel, Asia",
-      "condition": "Skyscraper in Ramat Gan, Israel",
-      "summary": "Moshe Aviv Tower — Skyscraper in Ramat Gan, Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moshe_Aviv_Tower",
-      "notability": 49
     },
     {
       "aliases": "Belz Great Synagogue",
@@ -2317,6 +2282,24 @@
       "notability": 69
     },
     {
+      "id": "israel-moshe-aviv-tower",
+      "name": "Moshe Aviv Tower",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.083333,
+      "lng": 34.803889,
+      "location": "Israel, Asia",
+      "condition": "Skyscraper in Ramat Gan, Israel",
+      "summary": "Moshe Aviv Tower — Skyscraper in Ramat Gan, Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moshe_Aviv_Tower",
+      "notability": 49
+    },
+    {
       "aliases": "Garden of the Missing in Action",
       "id": "israel-garden-of-the-missing-soldiers",
       "name": "Garden of the Missing Soldiers",
@@ -2334,6 +2317,44 @@
       "summary": "Garden of the Missing Soldiers — Garden on Mount Herzl in Jerusalem, in memory of Israeli soldiers whose burial place is unknown.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Garden_of_the_Missing_in_Action",
       "notability": 44
+    },
+    {
+      "id": "israel-ariel-sharon-park",
+      "name": "Ariel Sharon Park",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.026925,
+      "lng": 34.824086,
+      "location": "Israel, Asia",
+      "condition": "Former waste dump located southeast of Tel Aviv, Israel",
+      "summary": "Ariel Sharon Park — Former waste dump located southeast of Tel Aviv, Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ariel_Sharon_Park",
+      "notability": 44
+    },
+    {
+      "id": "israel-jerusalem-chords-bridge",
+      "name": "Jerusalem Chords Bridge",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.788986,
+      "lng": 35.200108,
+      "location": "Israel, Asia",
+      "condition": "Bridge in Jerusalem",
+      "summary": "Jerusalem Chords Bridge — Bridge in Jerusalem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chords_Bridge",
+      "notability": 53
     },
     {
       "id": "israel-netanya-stadium",

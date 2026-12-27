@@ -2,7 +2,7 @@
   "slug": "cyprus",
   "name": "Cyprus",
   "nation": "Asia",
-  "tagline": "Asia · 89 Notable Landmarks",
+  "tagline": "Asia · 90 Notable Landmarks",
   "description": "Explore 3 iconic landmarks in Cyprus (Asia) in 3D.",
   "bbox": [
     32.301,
@@ -63,6 +63,47 @@
   ],
   "landmarks": [
     {
+      "id": "cyprus-tenta-cyprus",
+      "name": "Tenta, Cyprus",
+      "built": -8000,
+      "yearDisplay": "c. 8000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 34.7525,
+      "lng": 33.303056,
+      "location": "Cyprus, Asia",
+      "condition": "Neolithic settlement",
+      "summary": "Tenta, Cyprus — Neolithic settlement in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tenta,_Cyprus",
+      "notability": 25
+    },
+    {
+      "id": "cyprus-khirokitia",
+      "name": "Khirokitia",
+      "built": -7000,
+      "yearDisplay": "c. 7000 BC",
+      "ruinedYear": -4000,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.796725,
+      "lng": 33.343719,
+      "location": "Cyprus, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site in Cyprus",
+      "summary": "Khirokitia — UNESCO World Heritage Site · Archaeological site in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirokitia",
+      "notability": 103
+    },
+    {
       "id": "cyprus-idalion",
       "name": "Idalion",
       "built": -1200,
@@ -104,6 +145,26 @@
       "notability": 38
     },
     {
+      "id": "cyprus-basilica-of-panagia-limeniotissa",
+      "name": "Basilica of Panagia Limeniotissa",
+      "built": 450,
+      "yearDisplay": "5th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 34.75581,
+      "lng": 32.40784,
+      "location": "Cyprus, Asia",
+      "condition": "Ruin of basilica church, Paphos, Cyprus",
+      "summary": "Basilica of Panagia Limeniotissa — Ruin of basilica church, Paphos, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Panagia_Limeniotissa",
+      "notability": 19
+    },
+    {
       "id": "cyprus-church-of-saint-lazarus-larnaca",
       "name": "Church of Saint Lazarus, Larnaca",
       "built": 801,
@@ -124,6 +185,26 @@
       "notability": 58
     },
     {
+      "id": "cyprus-gialia-monastery",
+      "name": "Gialia Monastery",
+      "built": 950,
+      "yearDisplay": "10th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.0895,
+      "lng": 32.555,
+      "location": "Cyprus, Asia",
+      "condition": "Ruined Georgian Orthodox monastery from the medieval period",
+      "summary": "Gialia Monastery — Ruined Georgian Orthodox monastery from the medieval period in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gialia_Monastery",
+      "notability": 27
+    },
+    {
       "id": "cyprus-kykkos-monastery",
       "name": "Kykkos Monastery",
       "built": 1001,
@@ -142,6 +223,27 @@
       "summary": "Kykkos Monastery — Monastery in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kykkos_Monastery",
       "notability": 55
+    },
+    {
+      "id": "cyprus-painted-churches-in-the-tro-dos-region",
+      "name": "Painted Churches in the Troödos Region",
+      "built": 1050,
+      "yearDisplay": "11th–16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.920278,
+      "lng": 33.095833,
+      "location": "Cyprus, Asia",
+      "condition": "10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites",
+      "summary": "Painted Churches in the Troödos Region — 10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region",
+      "notability": 84
     },
     {
       "id": "cyprus-chrysoroyiatissa-monastery",
@@ -184,6 +286,26 @@
       "notability": 31
     },
     {
+      "id": "cyprus-larnaca-castle",
+      "name": "Larnaca Castle",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.910519,
+      "lng": 33.637686,
+      "location": "Cyprus, Asia",
+      "condition": "Castle in Larnaca, Cyprus",
+      "summary": "Larnaca Castle — Castle in Larnaca, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Larnaca_Castle",
+      "notability": 46
+    },
+    {
       "id": "cyprus-agios-neophytos-monastery",
       "name": "Agios Neophytos Monastery",
       "built": 1159,
@@ -204,6 +326,46 @@
       "notability": 33
     },
     {
+      "id": "cyprus-panagia-chrysopolitissa-church",
+      "name": "Panagia Chrysopolitissa Church",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.757845,
+      "lng": 32.414274,
+      "location": "Cyprus, Asia",
+      "condition": "Church, Paphos, Cyprus",
+      "summary": "Panagia Chrysopolitissa Church — Church, Paphos, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panagia_Chrysopolitissa",
+      "notability": 27
+    },
+    {
+      "id": "cyprus-paphos-castle",
+      "name": "Paphos Castle",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.753675,
+      "lng": 32.406959,
+      "location": "Cyprus, Asia",
+      "condition": "Building in Paphos, Cyprus",
+      "summary": "Paphos Castle — Building in Paphos, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paphos_Castle",
+      "notability": 50
+    },
+    {
       "id": "cyprus-kolossi-castle",
       "name": "Kolossi Castle",
       "built": 1454,
@@ -222,6 +384,26 @@
       "summary": "Kolossi Castle — Building in Limassol, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolossi_Castle",
       "notability": 51
+    },
+    {
+      "id": "cyprus-panagia-tou-sinti-monastery",
+      "name": "Panagia tou Sinti Monastery",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 34.8365,
+      "lng": 32.639,
+      "location": "Cyprus, Asia",
+      "condition": "Orthodox monastery in Cyprus",
+      "summary": "Panagia tou Sinti Monastery — Orthodox monastery in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panagia_tou_Sinti_Monastery",
+      "notability": 16
     },
     {
       "id": "cyprus-trooditissa-monastery",
@@ -285,24 +467,25 @@
       "notability": 60
     },
     {
-      "id": "cyprus-aek-arena-georgios-karapatakis",
-      "name": "AEK Arena - Georgios Karapatakis",
-      "built": 2016,
-      "yearDisplay": "2016",
+      "id": "cyprus-terra-santa-our-lady-of-grace-catholic-church",
+      "name": "Terra Santa Our Lady of Grace Catholic Church",
+      "aliases": "St. Mary's Church, Larnaca",
+      "built": 1848,
+      "yearDisplay": "1848",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
-        "attraction"
+        "historic"
       ],
-      "era": "modern",
-      "lat": 34.9263,
-      "lng": 33.597747,
+      "era": "industrial",
+      "lat": 34.923772,
+      "lng": 33.625666,
       "location": "Cyprus, Asia",
-      "condition": "AEK Larnaca's home ground",
-      "summary": "AEK Arena - Georgios Karapatakis — AEK Larnaca's home ground in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/AEK_Arena_–_Georgios_Karapatakis",
-      "notability": 43
+      "condition": "Church in Larnaka, Cyprus",
+      "summary": "Terra Santa Our Lady of Grace Catholic Church — Church in Larnaka, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Church,_Larnaca",
+      "notability": 19
     },
     {
       "id": "cyprus-amathus",
@@ -325,26 +508,6 @@
       "notability": 53
     },
     {
-      "id": "cyprus-ammochostos-epistrofi-stadium",
-      "name": "Ammochostos Epistrofi Stadium",
-      "built": 1992,
-      "yearDisplay": "1992",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.929818,
-      "lng": 33.613207,
-      "location": "Cyprus, Asia",
-      "condition": "Nea Salamina FC's home ground",
-      "summary": "Ammochostos Epistrofi Stadium — Nea Salamina FC's home ground in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ammochostos_Epistrofi_Stadium",
-      "notability": 43
-    },
-    {
       "id": "cyprus-armenian-genocide-memorial-in-larnaca",
       "name": "Armenian Genocide Memorial in Larnaca",
       "built": 1850,
@@ -361,26 +524,6 @@
       "summary": "Armenian Genocide Memorial in Larnaca — Monument in Larnaca, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Armenian_Genocide_Memorial_in_Larnaca",
       "notability": 21
-    },
-    {
-      "id": "cyprus-basilica-of-panagia-limeniotissa",
-      "name": "Basilica of Panagia Limeniotissa",
-      "built": 450,
-      "yearDisplay": "5th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 34.75581,
-      "lng": 32.40784,
-      "location": "Cyprus, Asia",
-      "condition": "Ruin of basilica church, Paphos, Cyprus",
-      "summary": "Basilica of Panagia Limeniotissa — Ruin of basilica church, Paphos, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Panagia_Limeniotissa",
-      "notability": 19
     },
     {
       "id": "cyprus-chrysosotiros-church",
@@ -443,26 +586,6 @@
       "notability": 42
     },
     {
-      "id": "cyprus-dasaki-stadium",
-      "name": "Dasaki Stadium",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.033889,
-      "lng": 33.765,
-      "location": "Cyprus, Asia",
-      "condition": "Stadium in Dasaki Achnas, Cyprus",
-      "summary": "Dasaki Stadium — Stadium in Dasaki Achnas, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dasaki_Stadium",
-      "notability": 31
-    },
-    {
       "id": "cyprus-dreamer-s-bay",
       "name": "Dreamer's Bay",
       "built": 1850,
@@ -481,84 +604,6 @@
       "summary": "Dreamer's Bay — Archaeological site in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dreamer's_Bay",
       "notability": 23
-    },
-    {
-      "id": "cyprus-evretou-dam",
-      "name": "Evretou Dam",
-      "built": 1986,
-      "yearDisplay": "1986",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.975675,
-      "lng": 32.473004,
-      "location": "Cyprus, Asia",
-      "condition": "Rock-filled embankment dam on the Stavros tis Psokas River, Cyprus",
-      "summary": "Evretou Dam — Rock-filled embankment dam on the Stavros tis Psokas River, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Evretou_Dam",
-      "notability": 17
-    },
-    {
-      "id": "cyprus-gialia-monastery",
-      "name": "Gialia Monastery",
-      "built": 950,
-      "yearDisplay": "10th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.0895,
-      "lng": 32.555,
-      "location": "Cyprus, Asia",
-      "condition": "Ruined Georgian Orthodox monastery from the medieval period",
-      "summary": "Gialia Monastery — Ruined Georgian Orthodox monastery from the medieval period in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gialia_Monastery",
-      "notability": 27
-    },
-    {
-      "id": "cyprus-holy-mother-of-god-cathedral",
-      "name": "Holy Mother of God Cathedral",
-      "aliases": "Holy Mother of God Cathedral, Nicosia",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 35.15242,
-      "lng": 33.36717,
-      "location": "Cyprus, Asia",
-      "condition": "Mother Cathedral of Armenian prelacy of Nicosia (Holy See of Cilicia)",
-      "summary": "Holy Mother of God Cathedral — Mother Cathedral of Armenian prelacy of Nicosia (Holy See of Cilicia) in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Mother_of_God_Cathedral,_Nicosia",
-      "notability": 28
-    },
-    {
-      "id": "cyprus-khirokitia",
-      "name": "Khirokitia",
-      "built": -7000,
-      "yearDisplay": "c. 7000 BC",
-      "ruinedYear": -4000,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 34.796725,
-      "lng": 33.343719,
-      "location": "Cyprus, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site in Cyprus",
-      "summary": "Khirokitia — UNESCO World Heritage Site · Archaeological site in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirokitia",
-      "notability": 103
     },
     {
       "id": "cyprus-klimonas",
@@ -602,24 +647,6 @@
       "notability": 27
     },
     {
-      "id": "cyprus-kouris-dam",
-      "name": "Kouris Dam",
-      "built": 1988,
-      "yearDisplay": "1988",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.727492,
-      "lng": 32.917593,
-      "location": "Cyprus, Asia",
-      "condition": "Earth-fill dam on the Kouris River, Cyprus",
-      "summary": "Kouris Dam — Earth-fill dam on the Kouris River, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kouris_Dam",
-      "notability": 29
-    },
-    {
       "id": "cyprus-kyperounda-community-stadium",
       "name": "Kyperounda Community Stadium",
       "built": 1850,
@@ -638,26 +665,6 @@
       "summary": "Kyperounda Community Stadium — Football stadium in Kyperounta, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyperounda_Community_Stadium",
       "notability": 17
-    },
-    {
-      "id": "cyprus-larnaca-castle",
-      "name": "Larnaca Castle",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.910519,
-      "lng": 33.637686,
-      "location": "Cyprus, Asia",
-      "condition": "Castle in Larnaca, Cyprus",
-      "summary": "Larnaca Castle — Castle in Larnaca, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Larnaca_Castle",
-      "notability": 46
     },
     {
       "id": "cyprus-larnaca-district-archaeological-museum",
@@ -742,87 +749,6 @@
       "notability": 21
     },
     {
-      "id": "cyprus-my-mall-limassol",
-      "name": "My mall Limassol",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.6525,
-      "lng": 32.996667,
-      "location": "Cyprus, Asia",
-      "condition": "Shopping centre in Zakaki, Cyprus",
-      "summary": "My mall Limassol — Shopping centre in Zakaki, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/My_Mall_Limassol",
-      "notability": 27
-    },
-    {
-      "id": "cyprus-nicosia-mall",
-      "name": "Nicosia Mall",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.134425,
-      "lng": 33.278879,
-      "location": "Cyprus, Asia",
-      "condition": "Shopping mall in Cyprus",
-      "summary": "Nicosia Mall — Shopping mall in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicosia_Mall",
-      "notability": 24
-    },
-    {
-      "id": "cyprus-painted-churches-in-the-tro-dos-region",
-      "name": "Painted Churches in the Troödos Region",
-      "built": 1050,
-      "yearDisplay": "11th–16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.920278,
-      "lng": 33.095833,
-      "location": "Cyprus, Asia",
-      "condition": "10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites",
-      "summary": "Painted Churches in the Troödos Region — 10 churches and monasteries designated as one of Cyprus' UNESCO World Heritage Sites.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Painted_Churches_in_the_Troodos_Region",
-      "notability": 84
-    },
-    {
-      "id": "cyprus-panagia-chrysopolitissa-church",
-      "name": "Panagia Chrysopolitissa Church",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.757845,
-      "lng": 32.414274,
-      "location": "Cyprus, Asia",
-      "condition": "Church, Paphos, Cyprus",
-      "summary": "Panagia Chrysopolitissa Church — Church, Paphos, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panagia_Chrysopolitissa",
-      "notability": 27
-    },
-    {
       "id": "cyprus-panagia-tis-angeloktistis",
       "name": "Panagia tis Angeloktistis",
       "built": 1850,
@@ -861,26 +787,6 @@
       "summary": "Panagia tou Araka — Byzantine church in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Panagia_tou_Araka",
       "notability": 38
-    },
-    {
-      "id": "cyprus-panagia-tou-sinti-monastery",
-      "name": "Panagia tou Sinti Monastery",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 34.8365,
-      "lng": 32.639,
-      "location": "Cyprus, Asia",
-      "condition": "Orthodox monastery in Cyprus",
-      "summary": "Panagia tou Sinti Monastery — Orthodox monastery in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panagia_tou_Sinti_Monastery",
-      "notability": 16
     },
     {
       "id": "cyprus-panagidia-galaktotrofousa-monastery",
@@ -922,46 +828,6 @@
       "summary": "Paphos Archaeological Museum — Archaeological museum in Paphos, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paphos_Archaeological_Museum",
       "notability": 25
-    },
-    {
-      "id": "cyprus-paphos-castle",
-      "name": "Paphos Castle",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.753675,
-      "lng": 32.406959,
-      "location": "Cyprus, Asia",
-      "condition": "Building in Paphos, Cyprus",
-      "summary": "Paphos Castle — Building in Paphos, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paphos_Castle",
-      "notability": 50
-    },
-    {
-      "id": "cyprus-parko-paliatso",
-      "name": "Parko Paliatso",
-      "built": 1999,
-      "yearDisplay": "1999",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.98555,
-      "lng": 33.99769,
-      "location": "Cyprus, Asia",
-      "condition": "Amusement park in Cyprus",
-      "summary": "Parko Paliatso — Amusement park in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parko_Paliatso",
-      "notability": 22
     },
     {
       "id": "cyprus-peyia-municipal-stadium",
@@ -1044,26 +910,6 @@
       "notability": 32
     },
     {
-      "id": "cyprus-st-catherine-s-church-limassol",
-      "name": "St. Catherine's Church, Limassol",
-      "built": 1879,
-      "yearDisplay": "1879",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 34.6794,
-      "lng": 33.0518,
-      "location": "Cyprus, Asia",
-      "condition": "Church in Limassol, Cyprus",
-      "summary": "St. Catherine's Church, Limassol — Church in Limassol, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Catherine's_Church,_Limassol",
-      "notability": 24
-    },
-    {
       "id": "cyprus-tamassos",
       "name": "Tamassos",
       "built": 1850,
@@ -1082,47 +928,6 @@
       "summary": "Tamassos — Iron age city-state on Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tamassos",
       "notability": 39
-    },
-    {
-      "id": "cyprus-tenta-cyprus",
-      "name": "Tenta, Cyprus",
-      "built": -8000,
-      "yearDisplay": "c. 8000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 34.7525,
-      "lng": 33.303056,
-      "location": "Cyprus, Asia",
-      "condition": "Neolithic settlement",
-      "summary": "Tenta, Cyprus — Neolithic settlement in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tenta,_Cyprus",
-      "notability": 25
-    },
-    {
-      "id": "cyprus-terra-santa-our-lady-of-grace-catholic-church",
-      "name": "Terra Santa Our Lady of Grace Catholic Church",
-      "aliases": "St. Mary's Church, Larnaca",
-      "built": 1848,
-      "yearDisplay": "1848",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 34.923772,
-      "lng": 33.625666,
-      "location": "Cyprus, Asia",
-      "condition": "Church in Larnaka, Cyprus",
-      "summary": "Terra Santa Our Lady of Grace Catholic Church — Church in Larnaka, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Church,_Larnaca",
-      "notability": 19
     },
     {
       "id": "cyprus-troodos-observatory",
@@ -1160,6 +965,26 @@
       "summary": "Xylophaghou Watch Tower — Building in Xylofagou, Larnaca District, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xylophagou_Tower",
       "notability": 11
+    },
+    {
+      "id": "cyprus-st-catherine-s-church-limassol",
+      "name": "St. Catherine's Church, Limassol",
+      "built": 1879,
+      "yearDisplay": "1879",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.6794,
+      "lng": 33.0518,
+      "location": "Cyprus, Asia",
+      "condition": "Church in Limassol, Cyprus",
+      "summary": "St. Catherine's Church, Limassol — Church in Limassol, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Catherine's_Church,_Limassol",
+      "notability": 24
     },
     {
       "id": "cyprus-paphos-lighthouse",
@@ -1543,6 +1368,26 @@
       "notability": 12
     },
     {
+      "id": "cyprus-larnaca-salt-lake",
+      "name": "Larnaca Salt Lake",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 34.9,
+      "lng": 33.616667,
+      "location": "Cyprus, Asia",
+      "condition": "Lake in Cyprus",
+      "summary": "Larnaca Salt Lake — Lake in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Larnaca_Salt_Lake",
+      "notability": 48
+    },
+    {
       "id": "cyprus-paphos-archaeological-park",
       "name": "Paphos Archaeological Park",
       "aliases": "Nea Paphos (ancient city)",
@@ -1583,6 +1428,45 @@
       "summary": "Tsirio Stadium — Multi-purpose stadium in Limassol, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsirio_Stadium",
       "notability": 44
+    },
+    {
+      "id": "cyprus-dasaki-stadium",
+      "name": "Dasaki Stadium",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.033889,
+      "lng": 33.765,
+      "location": "Cyprus, Asia",
+      "condition": "Stadium in Dasaki Achnas, Cyprus",
+      "summary": "Dasaki Stadium — Stadium in Dasaki Achnas, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dasaki_Stadium",
+      "notability": 31
+    },
+    {
+      "id": "cyprus-holy-mother-of-god-cathedral",
+      "name": "Holy Mother of God Cathedral",
+      "aliases": "Holy Mother of God Cathedral, Nicosia",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.15242,
+      "lng": 33.36717,
+      "location": "Cyprus, Asia",
+      "condition": "Mother Cathedral of Armenian prelacy of Nicosia (Holy See of Cilicia)",
+      "summary": "Holy Mother of God Cathedral — Mother Cathedral of Armenian prelacy of Nicosia (Holy See of Cilicia) in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Mother_of_God_Cathedral,_Nicosia",
+      "notability": 28
     },
     {
       "id": "cyprus-makario-stadium",
@@ -1667,6 +1551,24 @@
       "notability": 41
     },
     {
+      "id": "cyprus-evretou-dam",
+      "name": "Evretou Dam",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.975675,
+      "lng": 32.473004,
+      "location": "Cyprus, Asia",
+      "condition": "Rock-filled embankment dam on the Stavros tis Psokas River, Cyprus",
+      "summary": "Evretou Dam — Rock-filled embankment dam on the Stavros tis Psokas River, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Evretou_Dam",
+      "notability": 17
+    },
+    {
       "id": "cyprus-antonis-papadopoulos-stadium",
       "name": "Antonis Papadopoulos Stadium",
       "built": 1986,
@@ -1685,6 +1587,44 @@
       "summary": "Antonis Papadopoulos Stadium — Football stadium in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonis_Papadopoulos_Stadium",
       "notability": 41
+    },
+    {
+      "id": "cyprus-kouris-dam",
+      "name": "Kouris Dam",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.727492,
+      "lng": 32.917593,
+      "location": "Cyprus, Asia",
+      "condition": "Earth-fill dam on the Kouris River, Cyprus",
+      "summary": "Kouris Dam — Earth-fill dam on the Kouris River, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kouris_Dam",
+      "notability": 29
+    },
+    {
+      "id": "cyprus-ammochostos-epistrofi-stadium",
+      "name": "Ammochostos Epistrofi Stadium",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.929818,
+      "lng": 33.613207,
+      "location": "Cyprus, Asia",
+      "condition": "Nea Salamina FC's home ground",
+      "summary": "Ammochostos Epistrofi Stadium — Nea Salamina FC's home ground in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ammochostos_Epistrofi_Stadium",
+      "notability": 43
     },
     {
       "id": "cyprus-eleftheria-indoor-hall",
@@ -1724,6 +1664,26 @@
       "summary": "Sourp Amenapergitch — Jesus as Saviour a latin dedication of chapel in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Saviour_of_All_chapel,_Nicosia",
       "notability": 16
+    },
+    {
+      "id": "cyprus-parko-paliatso",
+      "name": "Parko Paliatso",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.98555,
+      "lng": 33.99769,
+      "location": "Cyprus, Asia",
+      "condition": "Amusement park in Cyprus",
+      "summary": "Parko Paliatso — Amusement park in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parko_Paliatso",
+      "notability": 22
     },
     {
       "id": "cyprus-gsp-stadium",
@@ -1784,6 +1744,46 @@
       "notability": 42
     },
     {
+      "id": "cyprus-my-mall-limassol",
+      "name": "My mall Limassol",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.6525,
+      "lng": 32.996667,
+      "location": "Cyprus, Asia",
+      "condition": "Shopping centre in Zakaki, Cyprus",
+      "summary": "My mall Limassol — Shopping centre in Zakaki, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/My_Mall_Limassol",
+      "notability": 27
+    },
+    {
+      "id": "cyprus-aek-arena-georgios-karapatakis",
+      "name": "AEK Arena - Georgios Karapatakis",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.9263,
+      "lng": 33.597747,
+      "location": "Cyprus, Asia",
+      "condition": "AEK Larnaca's home ground",
+      "summary": "AEK Arena - Georgios Karapatakis — AEK Larnaca's home ground in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/AEK_Arena_–_Georgios_Karapatakis",
+      "notability": 43
+    },
+    {
       "id": "cyprus-the-oval",
       "name": "The Oval",
       "built": 2017,
@@ -1800,6 +1800,26 @@
       "summary": "The Oval — High-rise building in Limassol, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Oval_(Limassol)",
       "notability": 25
+    },
+    {
+      "id": "cyprus-nicosia-mall",
+      "name": "Nicosia Mall",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.134425,
+      "lng": 33.278879,
+      "location": "Cyprus, Asia",
+      "condition": "Shopping mall in Cyprus",
+      "summary": "Nicosia Mall — Shopping mall in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicosia_Mall",
+      "notability": 24
     },
     {
       "id": "cyprus-the-one",

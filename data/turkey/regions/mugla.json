@@ -2,7 +2,7 @@
   "slug": "mugla",
   "name": "Muğla",
   "nation": "Aegean",
-  "tagline": "Aegean · 25 Notable Landmarks",
+  "tagline": "Aegean · 26 Notable Landmarks",
   "bbox": [
     27.2288,
     36.2936,
@@ -61,6 +61,46 @@
       "summary": "Knidos — Ancient city of Caria in modern-day Turkey."
     },
     {
+      "id": "mugla-kaunos",
+      "name": "Kaunos",
+      "built": -950,
+      "yearDisplay": "10th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 36.828275,
+      "lng": 28.625838,
+      "condition": "Ancient city in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunos",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Kaunos — Ancient city in Muğla, Turkey."
+    },
+    {
+      "id": "mugla-letoon",
+      "name": "Letoon",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.331944,
+      "lng": 29.289722,
+      "location": "Muğla, Aegean",
+      "condition": "Ancient Lycian city and part of UNESCO World Heritage site in Muğla, Turkey",
+      "summary": "Letoon — Ancient Lycian city and part of UNESCO World Heritage site in Muğla, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Letoon",
+      "notability": 67
+    },
+    {
       "id": "mugla-mausoleum-at-halicarnassus",
       "name": "Mausoleum at Halicarnassus",
       "built": -351,
@@ -80,6 +120,47 @@
       "summary": "Mausoleum at Halicarnassus — One of the Seven Wonders of the Ancient World in Muğla.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_at_Halicarnassus",
       "notability": 135
+    },
+    {
+      "id": "mugla-ancient-theatre-of-halicarnassus",
+      "name": "Ancient Theatre of Halicarnassus",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 37.040121,
+      "lng": 27.421543,
+      "condition": "Ancient Greek theatre of Halicarnassos, altered in Roman times, in Bodrum, Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatre_at_Halicarnassus",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Theatre at Halicarnassus",
+      "location": "Muğla, Aegean",
+      "summary": "Ancient Theatre of Halicarnassus — Ancient Greek theatre of Halicarnassos, altered in Roman times, in Bodrum, Muğla, Turkey."
+    },
+    {
+      "id": "mugla-temple-of-aphrodite-knidos",
+      "name": "Temple of Aphrodite, Knidos",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 36.688889,
+      "lng": 27.373333,
+      "condition": "A sanctuary in ancient Knidos dedicated to the goddess Aphrodite in Muğla, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Aphrodite,_Knidos",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Muğla, Aegean",
+      "summary": "Temple of Aphrodite, Knidos — A sanctuary in ancient Knidos dedicated to the goddess Aphrodite in Muğla, Turkey."
     },
     {
       "id": "mugla-bodrum-castle",
@@ -102,25 +183,25 @@
       "notability": 64
     },
     {
-      "id": "mugla-ancient-theatre-of-halicarnassus",
-      "name": "Ancient Theatre of Halicarnassus",
-      "built": -350,
-      "yearDisplay": "4th century BC",
+      "id": "mugla-kayak-y",
+      "name": "Kayaköy",
+      "built": 1750,
+      "yearDisplay": "18th century",
       "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 37.040121,
-      "lng": 27.421543,
-      "condition": "Ancient Greek theatre of Halicarnassos, altered in Roman times, in Bodrum, Muğla, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatre_at_Halicarnassus",
-      "notability": 30,
+      "status": "standing",
+      "category": "modern",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
-      "aliases": "Theatre at Halicarnassus",
+      "era": "renaissance",
+      "lat": 36.576667,
+      "lng": 29.086667,
       "location": "Muğla, Aegean",
-      "summary": "Ancient Theatre of Halicarnassus — Ancient Greek theatre of Halicarnassos, altered in Roman times, in Bodrum, Muğla, Turkey."
+      "condition": "Ghost town with hundreds of empty stone houses",
+      "summary": "Kayaköy — Ghost town with hundreds of empty stone houses in Muğla.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kayaköy",
+      "notability": 44
     },
     {
       "id": "mugla-caryanda",
@@ -223,26 +304,6 @@
       "summary": "Iasos — Ancient city of Caria in modern-day Turkey."
     },
     {
-      "id": "mugla-kaunos",
-      "name": "Kaunos",
-      "built": -950,
-      "yearDisplay": "10th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 36.828275,
-      "lng": 28.625838,
-      "condition": "Ancient city in Muğla, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunos",
-      "notability": 56,
-      "themes": [
-        "historic"
-      ],
-      "location": "Muğla, Aegean",
-      "summary": "Kaunos — Ancient city in Muğla, Turkey."
-    },
-    {
       "id": "mugla-labraunda",
       "name": "Labraunda",
       "built": 1850,
@@ -281,26 +342,6 @@
       ],
       "location": "Muğla, Aegean",
       "summary": "Lagina — Ancient city of Caria in modern-day Turkey."
-    },
-    {
-      "id": "mugla-letoon",
-      "name": "Letoon",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.331944,
-      "lng": 29.289722,
-      "location": "Muğla, Aegean",
-      "condition": "Ancient Lycian city and part of UNESCO World Heritage site in Muğla, Turkey",
-      "summary": "Letoon — Ancient Lycian city and part of UNESCO World Heritage site in Muğla, Turkey.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Letoon",
-      "notability": 67
     },
     {
       "id": "mugla-myndus",
@@ -421,26 +462,6 @@
       ],
       "location": "Muğla, Aegean",
       "summary": "Telmessos — Ancient city of Lycia in modern-day Turkey."
-    },
-    {
-      "id": "mugla-temple-of-aphrodite-knidos",
-      "name": "Temple of Aphrodite, Knidos",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 36.688889,
-      "lng": 27.373333,
-      "condition": "A sanctuary in ancient Knidos dedicated to the goddess Aphrodite in Muğla, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Aphrodite,_Knidos",
-      "notability": 31,
-      "themes": [
-        "historic"
-      ],
-      "location": "Muğla, Aegean",
-      "summary": "Temple of Aphrodite, Knidos — A sanctuary in ancient Knidos dedicated to the goddess Aphrodite in Muğla, Turkey."
     },
     {
       "id": "mugla-tlos",

@@ -2,7 +2,7 @@
   "slug": "egypt",
   "name": "Egypt",
   "nation": "Africa",
-  "tagline": "Africa · 100 Notable Landmarks",
+  "tagline": "Africa · 102 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Egypt (Africa) in 3D.",
   "bbox": [
     24.7032,
@@ -63,6 +63,49 @@
   ],
   "landmarks": [
     {
+      "id": "egypt-badari-culture",
+      "name": "Badari culture",
+      "aliases": "Badarian culture",
+      "built": -4350,
+      "yearDisplay": "44th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 27.0,
+      "lng": 31.41667,
+      "location": "Egypt, Africa",
+      "condition": "Culture in Upper Egypt during the Predynastic Era",
+      "summary": "Badari culture — Culture in Upper Egypt during the Predynastic Era.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badarian_culture",
+      "notability": 66
+    },
+    {
+      "id": "egypt-nekhen",
+      "name": "Nekhen",
+      "aliases": "Hierakonpolis",
+      "built": -3500,
+      "yearDisplay": "3500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.097222,
+      "lng": 32.779444,
+      "location": "Egypt, Africa",
+      "condition": "Religious and political capital of Upper Egypt in Ancient Egypt",
+      "summary": "Nekhen — Religious and political capital of Upper Egypt in Ancient Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hierakonpolis",
+      "notability": 75
+    },
+    {
       "id": "egypt-thebes",
       "name": "Thebes",
       "aliases": "Thebes, Egypt",
@@ -104,6 +147,71 @@
       "summary": "Asyut — City in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Asyut",
       "notability": 108
+    },
+    {
+      "id": "egypt-abydos",
+      "name": "Abydos",
+      "aliases": "Abydos, Egypt",
+      "built": -3100,
+      "yearDisplay": "c. 3100 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 26.185167,
+      "lng": 31.918889,
+      "location": "Egypt, Africa",
+      "condition": "City in ancient Egypt",
+      "summary": "Abydos — City in ancient Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
+      "notability": 99
+    },
+    {
+      "id": "egypt-memphis",
+      "name": "Memphis",
+      "aliases": "Memphis, Egypt",
+      "built": -3050,
+      "yearDisplay": "31st century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.844667,
+      "lng": 31.250917,
+      "location": "Egypt, Africa",
+      "condition": "Ancient capital of Egypt",
+      "summary": "Memphis — Ancient capital of Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
+      "notability": 134
+    },
+    {
+      "id": "egypt-elephantine",
+      "name": "Elephantine",
+      "built": -3000,
+      "yearDisplay": "3000 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 24.09,
+      "lng": 32.89,
+      "location": "Egypt, Africa",
+      "condition": "Island in the Nile with ancient temples",
+      "summary": "Elephantine — Island in the Nile with ancient temples in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elephantine",
+      "notability": 87
     },
     {
       "id": "egypt-bent-pyramid",
@@ -233,6 +341,47 @@
       "notability": 130
     },
     {
+      "id": "egypt-meidum",
+      "name": "Meidum",
+      "built": -2550,
+      "yearDisplay": "26th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 29.372448,
+      "lng": 31.172034,
+      "location": "Egypt, Africa",
+      "condition": "Village in Beni Suef Governorate, Egypt",
+      "summary": "Meidum — Village in Beni Suef Governorate, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meidum",
+      "notability": 69
+    },
+    {
+      "id": "egypt-pyramid-of-khafre",
+      "name": "Pyramid of Khafre",
+      "built": -2550,
+      "yearDisplay": "26th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.976,
+      "lng": 31.130972,
+      "location": "Egypt, Africa",
+      "condition": "Smooth-sided pyramid in Giza, Egypt",
+      "summary": "Pyramid of Khafre — Smooth-sided pyramid in Giza, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre",
+      "notability": 92
+    },
+    {
       "id": "egypt-pyramid-of-menkaure",
       "name": "Pyramid of Menkaure",
       "built": -2510,
@@ -254,6 +403,69 @@
       "notability": 83
     },
     {
+      "id": "egypt-giza-necropolis",
+      "name": "Giza Necropolis",
+      "built": -2500,
+      "yearDisplay": "c. 2600–2500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.983333,
+      "lng": 31.133333,
+      "location": "Egypt, Africa",
+      "condition": "Part of the archaeological site on the Giza plateau, near Cairo, Egypt",
+      "summary": "Giza Necropolis — Part of the archaeological site on the Giza plateau, near Cairo, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_Necropolis",
+      "notability": 117
+    },
+    {
+      "id": "egypt-giza-pyramid-complex",
+      "name": "Giza pyramid complex",
+      "built": -2500,
+      "yearDisplay": "c. 2600–2500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.976111,
+      "lng": 31.132778,
+      "location": "Egypt, Africa",
+      "condition": "Archaeological site on the Giza Plateau, Egypt",
+      "summary": "Giza pyramid complex — Archaeological site on the Giza Plateau, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+      "notability": 139
+    },
+    {
+      "id": "egypt-khufu-ship",
+      "name": "Khufu ship",
+      "built": -2500,
+      "yearDisplay": "c. 2500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.9781,
+      "lng": 31.1344,
+      "location": "Egypt, Africa",
+      "condition": "Intact vessel from Ancient Egypt",
+      "summary": "Khufu ship — Intact vessel from Ancient Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khufu_ship",
+      "notability": 70
+    },
+    {
       "id": "egypt-pyramid-of-sahure",
       "name": "Pyramid of Sahure",
       "built": -2480,
@@ -271,6 +483,26 @@
       "condition": "Smooth-sided pyramid",
       "summary": "Pyramid of Sahure — Smooth-sided pyramid in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure",
+      "notability": 58
+    },
+    {
+      "id": "egypt-pyramid-of-neferirkare",
+      "name": "Pyramid of Neferirkare",
+      "built": -2450,
+      "yearDisplay": "25th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 29.895028,
+      "lng": 31.202444,
+      "location": "Egypt, Africa",
+      "condition": "Second pyramid to be built at the necropolis site of Abusir",
+      "summary": "Pyramid of Neferirkare — Second pyramid to be built at the necropolis site of Abusir in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare",
       "notability": 58
     },
     {
@@ -294,6 +526,27 @@
       "notability": 65
     },
     {
+      "id": "egypt-deir-el-bahari",
+      "name": "Deir el-Bahari",
+      "built": -2050,
+      "yearDisplay": "21st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.7375,
+      "lng": 32.6075,
+      "location": "Egypt, Africa",
+      "condition": "Archaeological site",
+      "summary": "Deir el-Bahari — Archaeological site in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deir_el-Bahari",
+      "notability": 86
+    },
+    {
       "id": "egypt-karnak-temple-complex",
       "name": "Karnak Temple Complex",
       "built": -1900,
@@ -313,6 +566,90 @@
       "summary": "Karnak Temple Complex — Ancient Egyptian temple complex in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Karnak",
       "notability": 112
+    },
+    {
+      "id": "egypt-pyramid-of-amenemhat-iii",
+      "name": "Pyramid of Amenemhat III",
+      "aliases": "Black Pyramid",
+      "built": -1850,
+      "yearDisplay": "19th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 29.791667,
+      "lng": 31.223611,
+      "location": "Egypt, Africa",
+      "condition": "Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt",
+      "summary": "Pyramid of Amenemhat III — Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Pyramid",
+      "notability": 59
+    },
+    {
+      "id": "egypt-avaris",
+      "name": "Avaris",
+      "built": -1750,
+      "yearDisplay": "18th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 30.786228,
+      "lng": 31.82253,
+      "location": "Egypt, Africa",
+      "condition": "Archaeological site in Egypt",
+      "summary": "Avaris — Archaeological site in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avaris",
+      "notability": 75
+    },
+    {
+      "id": "egypt-deir-el-medina",
+      "name": "Deir el-Medina",
+      "built": -1550,
+      "yearDisplay": "16th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.728333,
+      "lng": 32.601389,
+      "location": "Egypt, Africa",
+      "condition": "Ancient Egyptian village in the Valley of the Kings",
+      "summary": "Deir el-Medina — Ancient Egyptian village in the Valley of the Kings, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deir_el-Medina",
+      "notability": 73
+    },
+    {
+      "id": "egypt-valley-of-the-kings",
+      "name": "Valley of the Kings",
+      "built": -1550,
+      "yearDisplay": "16th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.74025,
+      "lng": 32.602358,
+      "location": "Egypt, Africa",
+      "condition": "Necropolis in ancient Egypt",
+      "summary": "Valley of the Kings — Necropolis in ancient Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
+      "notability": 136
     },
     {
       "id": "egypt-luxor-temple",
@@ -357,6 +694,48 @@
       "notability": 96
     },
     {
+      "id": "egypt-colossi-of-memnon",
+      "name": "Colossi of Memnon",
+      "built": -1350,
+      "yearDisplay": "1350 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.720556,
+      "lng": 32.610556,
+      "location": "Egypt, Africa",
+      "condition": "Two Ancient Egyptian statues near Luxor",
+      "summary": "Colossi of Memnon — Two Ancient Egyptian statues near Luxor, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colossi_of_Memnon",
+      "notability": 80
+    },
+    {
+      "id": "egypt-tomb-of-tutankhamun",
+      "name": "Tomb of Tutankhamun",
+      "built": -1323,
+      "yearDisplay": "c. 1323 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.740361,
+      "lng": 32.601444,
+      "location": "Egypt, Africa",
+      "condition": "Tomb of Tutankhamun",
+      "summary": "Tomb of Tutankhamun — Tomb of Tutankhamun in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
+      "notability": 87
+    },
+    {
       "id": "egypt-pi-ramesses",
       "name": "Pi-Ramesses",
       "built": -1278,
@@ -397,6 +776,190 @@
       "summary": "Abu Simbel — UNESCO World Heritage Site in southern Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Simbel",
       "notability": 141
+    },
+    {
+      "id": "egypt-kv17",
+      "name": "KV17",
+      "aliases": "Tomb of Seti I",
+      "built": -1250,
+      "yearDisplay": "13th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 25.75,
+      "lng": 32.6143,
+      "location": "Egypt, Africa",
+      "condition": "Ancient Egyptian tomb",
+      "summary": "KV17 — Ancient Egyptian tomb in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Seti_I",
+      "notability": 58
+    },
+    {
+      "id": "egypt-ramesseum",
+      "name": "Ramesseum",
+      "built": -1250,
+      "yearDisplay": "13th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.727778,
+      "lng": 32.610556,
+      "location": "Egypt, Africa",
+      "condition": "Memorial temple of Ramesses II",
+      "summary": "Ramesseum — Memorial temple of Ramesses II in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramesseum",
+      "notability": 78
+    },
+    {
+      "id": "egypt-medinet-habu",
+      "name": "Medinet Habu",
+      "built": -1150,
+      "yearDisplay": "12th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 25.72,
+      "lng": 32.600833,
+      "location": "Egypt, Africa",
+      "condition": "Archaeological locality situated near the foot of the Theban Hills on the West Bank of the River Nile opposite the modern city of Luxor, Egypt",
+      "summary": "Medinet Habu — Archaeological locality situated near the foot of the Theban Hills on the West Bank of the River Nile opposite the modern city of Luxor, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medinet_Habu",
+      "notability": 62
+    },
+    {
+      "id": "egypt-lighthouse-of-alexandria",
+      "name": "Lighthouse of Alexandria",
+      "built": -280,
+      "yearDisplay": "280 BC",
+      "ruinedYear": 1323,
+      "status": "gone",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.214167,
+      "lng": 29.885,
+      "location": "Egypt, Africa",
+      "condition": "One of the Seven Wonders of the Ancient World, destroyed by earthquakes",
+      "summary": "Lighthouse of Alexandria — One of the Seven Wonders of the Ancient World, destroyed by earthquakes in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lighthouse_of_Alexandria",
+      "notability": 146
+    },
+    {
+      "id": "egypt-berenice-troglodytica",
+      "name": "Berenice Troglodytica",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 23.943056,
+      "lng": 35.489444,
+      "location": "Egypt, Africa",
+      "condition": "Ancient port in Egypt",
+      "summary": "Berenice Troglodytica — Ancient port in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berenice_Troglodytica",
+      "notability": 63
+    },
+    {
+      "id": "egypt-temple-of-edfu",
+      "name": "Temple of Edfu",
+      "built": -237,
+      "yearDisplay": "237–57 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 24.977778,
+      "lng": 32.873333,
+      "location": "Egypt, Africa",
+      "condition": "Ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt",
+      "summary": "Temple of Edfu — Ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Edfu",
+      "notability": 83
+    },
+    {
+      "id": "egypt-temple-of-kom-ombo",
+      "name": "Temple of Kom Ombo",
+      "built": -150,
+      "yearDisplay": "2nd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 24.451944,
+      "lng": 32.928056,
+      "location": "Egypt, Africa",
+      "condition": "Unusual double temple in the town of Kom Ombo in Aswan Governorate, Upper Egypt",
+      "summary": "Temple of Kom Ombo — Unusual double temple in the town of Kom Ombo in Aswan Governorate, Upper Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
+      "notability": 64
+    },
+    {
+      "id": "egypt-dendera-temple-complex",
+      "name": "Dendera Temple complex",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 26.141667,
+      "lng": 32.670278,
+      "location": "Egypt, Africa",
+      "condition": "Ancient Egyptian temple complex",
+      "summary": "Dendera Temple complex — Ancient Egyptian temple complex in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dendera_temple_complex",
+      "notability": 72
+    },
+    {
+      "id": "egypt-antino-polis",
+      "name": "Antinoöpolis",
+      "built": 130,
+      "yearDisplay": "130",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 27.8075,
+      "lng": 30.872778,
+      "location": "Egypt, Africa",
+      "condition": "Ancient city in Egypt",
+      "summary": "Antinoöpolis — Ancient city in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antinoöpolis",
+      "notability": 59
     },
     {
       "id": "egypt-catacombs-of-kom-el-shoqafa",
@@ -457,6 +1020,28 @@
       "condition": "UNESCO World Heritage Site · Town, monastery complex and Christian pilgrimage center in Late Antique Egypt. WHS#90",
       "summary": "Abu Mena — UNESCO World Heritage Site · Town, monastery complex and Christian pilgrimage center in Late Antique Egypt. WHS#90.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Mena",
+      "notability": 117
+    },
+    {
+      "id": "egypt-saint-catherine-monastery",
+      "name": "Saint Catherine's Monastery",
+      "aliases": "Saint Catherine Monastery",
+      "built": 565,
+      "yearDisplay": "565",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 28.555831,
+      "lng": 33.975561,
+      "location": "Egypt, Africa",
+      "condition": "Greek Orthodox monastery (the oldest) at the foot of Mount Sinai, Egypt",
+      "summary": "Saint Catherine's Monastery — Greek Orthodox monastery (the oldest) at the foot of Mount Sinai, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Catherine's_Monastery",
       "notability": 117
     },
     {
@@ -522,6 +1107,27 @@
       "notability": 83
     },
     {
+      "id": "egypt-islamic-cairo",
+      "name": "Islamic Cairo",
+      "built": 969,
+      "yearDisplay": "969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 30.046,
+      "lng": 31.2627,
+      "location": "Egypt, Africa",
+      "condition": "UNESCO World Heritage Site · Urban district",
+      "summary": "Islamic Cairo — UNESCO World Heritage Site · Urban district in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Islamic_Cairo",
+      "notability": 104
+    },
+    {
       "id": "egypt-al-azhar-mosque",
       "name": "Al-Azhar Mosque",
       "built": 971,
@@ -585,6 +1191,27 @@
       "notability": 65
     },
     {
+      "id": "egypt-mosque-of-amr-ibn-al-as",
+      "name": "Mosque of Amr ibn al-As",
+      "aliases": "Amr ibn al-As Mosque",
+      "built": 1796,
+      "yearDisplay": "1796",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 30.010139,
+      "lng": 31.233161,
+      "location": "Egypt, Africa",
+      "condition": "Mosque in Egypt",
+      "summary": "Mosque of Amr ibn al-As — Mosque in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque",
+      "notability": 65
+    },
+    {
       "id": "egypt-muhammad-ali-mosque",
       "name": "Muhammad Ali Mosque",
       "built": 1848,
@@ -626,28 +1253,6 @@
       "notability": 77
     },
     {
-      "id": "egypt-abydos",
-      "name": "Abydos",
-      "aliases": "Abydos, Egypt",
-      "built": -3100,
-      "yearDisplay": "c. 3100 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 26.185167,
-      "lng": 31.918889,
-      "location": "Egypt, Africa",
-      "condition": "City in ancient Egypt",
-      "summary": "Abydos — City in ancient Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abydos,_Egypt",
-      "notability": 99
-    },
-    {
       "id": "egypt-akhmim",
       "name": "Akhmim",
       "built": 1850,
@@ -669,68 +1274,6 @@
       "notability": 73
     },
     {
-      "id": "egypt-antino-polis",
-      "name": "Antinoöpolis",
-      "built": 130,
-      "yearDisplay": "130",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 27.8075,
-      "lng": 30.872778,
-      "location": "Egypt, Africa",
-      "condition": "Ancient city in Egypt",
-      "summary": "Antinoöpolis — Ancient city in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antinoöpolis",
-      "notability": 59
-    },
-    {
-      "id": "egypt-avaris",
-      "name": "Avaris",
-      "built": -1750,
-      "yearDisplay": "18th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 30.786228,
-      "lng": 31.82253,
-      "location": "Egypt, Africa",
-      "condition": "Archaeological site in Egypt",
-      "summary": "Avaris — Archaeological site in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avaris",
-      "notability": 75
-    },
-    {
-      "id": "egypt-badari-culture",
-      "name": "Badari culture",
-      "aliases": "Badarian culture",
-      "built": -4350,
-      "yearDisplay": "44th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 27.0,
-      "lng": 31.41667,
-      "location": "Egypt, Africa",
-      "condition": "Culture in Upper Egypt during the Predynastic Era",
-      "summary": "Badari culture — Culture in Upper Egypt during the Predynastic Era.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badarian_culture",
-      "notability": 66
-    },
-    {
       "id": "egypt-beni-hasan",
       "name": "Beni Hasan",
       "built": 1850,
@@ -749,26 +1292,6 @@
       "summary": "Beni Hasan — Village and archaeological site in Middle Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beni_Hasan",
       "notability": 68
-    },
-    {
-      "id": "egypt-berenice-troglodytica",
-      "name": "Berenice Troglodytica",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 23.943056,
-      "lng": 35.489444,
-      "location": "Egypt, Africa",
-      "condition": "Ancient port in Egypt",
-      "summary": "Berenice Troglodytica — Ancient port in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berenice_Troglodytica",
-      "notability": 63
     },
     {
       "id": "egypt-bubastis",
@@ -871,69 +1394,6 @@
       "notability": 60
     },
     {
-      "id": "egypt-colossi-of-memnon",
-      "name": "Colossi of Memnon",
-      "built": -1350,
-      "yearDisplay": "1350 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.720556,
-      "lng": 32.610556,
-      "location": "Egypt, Africa",
-      "condition": "Two Ancient Egyptian statues near Luxor",
-      "summary": "Colossi of Memnon — Two Ancient Egyptian statues near Luxor, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colossi_of_Memnon",
-      "notability": 80
-    },
-    {
-      "id": "egypt-deir-el-bahari",
-      "name": "Deir el-Bahari",
-      "built": -2050,
-      "yearDisplay": "21st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.7375,
-      "lng": 32.6075,
-      "location": "Egypt, Africa",
-      "condition": "Archaeological site",
-      "summary": "Deir el-Bahari — Archaeological site in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deir_el-Bahari",
-      "notability": 86
-    },
-    {
-      "id": "egypt-deir-el-medina",
-      "name": "Deir el-Medina",
-      "built": -1550,
-      "yearDisplay": "16th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.728333,
-      "lng": 32.601389,
-      "location": "Egypt, Africa",
-      "condition": "Ancient Egyptian village in the Valley of the Kings",
-      "summary": "Deir el-Medina — Ancient Egyptian village in the Valley of the Kings, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deir_el-Medina",
-      "notability": 73
-    },
-    {
       "id": "egypt-dendera",
       "name": "Dendera",
       "built": 1850,
@@ -953,27 +1413,6 @@
       "summary": "Dendera — Village in Qena Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dendera",
       "notability": 80
-    },
-    {
-      "id": "egypt-dendera-temple-complex",
-      "name": "Dendera Temple complex",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 26.141667,
-      "lng": 32.670278,
-      "location": "Egypt, Africa",
-      "condition": "Ancient Egyptian temple complex",
-      "summary": "Dendera Temple complex — Ancient Egyptian temple complex in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dendera_temple_complex",
-      "notability": 72
     },
     {
       "id": "egypt-el-quseir",
@@ -1036,48 +1475,6 @@
       "summary": "Girga — City in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Girga",
       "notability": 69
-    },
-    {
-      "id": "egypt-giza-necropolis",
-      "name": "Giza Necropolis",
-      "built": -2500,
-      "yearDisplay": "c. 2600–2500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 29.983333,
-      "lng": 31.133333,
-      "location": "Egypt, Africa",
-      "condition": "Part of the archaeological site on the Giza plateau, near Cairo, Egypt",
-      "summary": "Giza Necropolis — Part of the archaeological site on the Giza plateau, near Cairo, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_Necropolis",
-      "notability": 117
-    },
-    {
-      "id": "egypt-giza-pyramid-complex",
-      "name": "Giza pyramid complex",
-      "built": -2500,
-      "yearDisplay": "c. 2600–2500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 29.976111,
-      "lng": 31.132778,
-      "location": "Egypt, Africa",
-      "condition": "Archaeological site on the Giza Plateau, Egypt",
-      "summary": "Giza pyramid complex — Archaeological site on the Giza Plateau, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-      "notability": 139
     },
     {
       "id": "egypt-heliopolis",
@@ -1164,69 +1561,6 @@
       "notability": 75
     },
     {
-      "id": "egypt-islamic-cairo",
-      "name": "Islamic Cairo",
-      "built": 969,
-      "yearDisplay": "969",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 30.046,
-      "lng": 31.2627,
-      "location": "Egypt, Africa",
-      "condition": "UNESCO World Heritage Site · Urban district",
-      "summary": "Islamic Cairo — UNESCO World Heritage Site · Urban district in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Islamic_Cairo",
-      "notability": 104
-    },
-    {
-      "id": "egypt-kv17",
-      "name": "KV17",
-      "aliases": "Tomb of Seti I",
-      "built": -1250,
-      "yearDisplay": "13th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 25.75,
-      "lng": 32.6143,
-      "location": "Egypt, Africa",
-      "condition": "Ancient Egyptian tomb",
-      "summary": "KV17 — Ancient Egyptian tomb in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Seti_I",
-      "notability": 58
-    },
-    {
-      "id": "egypt-khufu-ship",
-      "name": "Khufu ship",
-      "built": -2500,
-      "yearDisplay": "c. 2500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 29.9781,
-      "lng": 31.1344,
-      "location": "Egypt, Africa",
-      "condition": "Intact vessel from Ancient Egypt",
-      "summary": "Khufu ship — Intact vessel from Ancient Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khufu_ship",
-      "notability": 70
-    },
-    {
       "id": "egypt-lisht",
       "name": "Lisht",
       "built": 1850,
@@ -1247,68 +1581,6 @@
       "notability": 58
     },
     {
-      "id": "egypt-medinet-habu",
-      "name": "Medinet Habu",
-      "built": -1150,
-      "yearDisplay": "12th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 25.72,
-      "lng": 32.600833,
-      "location": "Egypt, Africa",
-      "condition": "Archaeological locality situated near the foot of the Theban Hills on the West Bank of the River Nile opposite the modern city of Luxor, Egypt",
-      "summary": "Medinet Habu — Archaeological locality situated near the foot of the Theban Hills on the West Bank of the River Nile opposite the modern city of Luxor, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medinet_Habu",
-      "notability": 62
-    },
-    {
-      "id": "egypt-meidum",
-      "name": "Meidum",
-      "built": -2550,
-      "yearDisplay": "26th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 29.372448,
-      "lng": 31.172034,
-      "location": "Egypt, Africa",
-      "condition": "Village in Beni Suef Governorate, Egypt",
-      "summary": "Meidum — Village in Beni Suef Governorate, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Meidum",
-      "notability": 69
-    },
-    {
-      "id": "egypt-memphis",
-      "name": "Memphis",
-      "aliases": "Memphis, Egypt",
-      "built": -3050,
-      "yearDisplay": "31st century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 29.844667,
-      "lng": 31.250917,
-      "location": "Egypt, Africa",
-      "condition": "Ancient capital of Egypt",
-      "summary": "Memphis — Ancient capital of Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memphis,_Egypt",
-      "notability": 134
-    },
-    {
       "id": "egypt-mendes",
       "name": "Mendes",
       "built": 1850,
@@ -1327,27 +1599,6 @@
       "summary": "Mendes — Village and archaeological site in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mendes",
       "notability": 59
-    },
-    {
-      "id": "egypt-mosque-of-amr-ibn-al-as",
-      "name": "Mosque of Amr ibn al-As",
-      "aliases": "Amr ibn al-As Mosque",
-      "built": 1796,
-      "yearDisplay": "1796",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 30.010139,
-      "lng": 31.233161,
-      "location": "Egypt, Africa",
-      "condition": "Mosque in Egypt",
-      "summary": "Mosque of Amr ibn al-As — Mosque in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amr_ibn_al-As_Mosque",
-      "notability": 65
     },
     {
       "id": "egypt-naqada",
@@ -1388,28 +1639,6 @@
       "summary": "Naucratis — City of Ancient Egypt, on the Canopic branch of the Nile river.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Naucratis",
       "notability": 67
-    },
-    {
-      "id": "egypt-nekhen",
-      "name": "Nekhen",
-      "aliases": "Hierakonpolis",
-      "built": -3500,
-      "yearDisplay": "3500 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.097222,
-      "lng": 32.779444,
-      "location": "Egypt, Africa",
-      "condition": "Religious and political capital of Upper Egypt in Ancient Egypt",
-      "summary": "Nekhen — Religious and political capital of Upper Egypt in Ancient Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hierakonpolis",
-      "notability": 75
     },
     {
       "id": "egypt-oxyrhynchus",
@@ -1473,68 +1702,6 @@
       "notability": 59
     },
     {
-      "id": "egypt-pyramid-of-amenemhat-iii",
-      "name": "Pyramid of Amenemhat III",
-      "aliases": "Black Pyramid",
-      "built": -1850,
-      "yearDisplay": "19th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 29.791667,
-      "lng": 31.223611,
-      "location": "Egypt, Africa",
-      "condition": "Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt",
-      "summary": "Pyramid of Amenemhat III — Smooth-sided pyramid; The Black Pyramid was built by King Amenemhat III during the Middle Kingdom of Egypt. It is one of the five remaining pyramids of the original eleven pyramids at Dahshur in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Pyramid",
-      "notability": 59
-    },
-    {
-      "id": "egypt-pyramid-of-khafre",
-      "name": "Pyramid of Khafre",
-      "built": -2550,
-      "yearDisplay": "26th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 29.976,
-      "lng": 31.130972,
-      "location": "Egypt, Africa",
-      "condition": "Smooth-sided pyramid in Giza, Egypt",
-      "summary": "Pyramid of Khafre — Smooth-sided pyramid in Giza, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre",
-      "notability": 92
-    },
-    {
-      "id": "egypt-pyramid-of-neferirkare",
-      "name": "Pyramid of Neferirkare",
-      "built": -2450,
-      "yearDisplay": "25th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 29.895028,
-      "lng": 31.202444,
-      "location": "Egypt, Africa",
-      "condition": "Second pyramid to be built at the necropolis site of Abusir",
-      "summary": "Pyramid of Neferirkare — Second pyramid to be built at the necropolis site of Abusir in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare",
-      "notability": 58
-    },
-    {
       "id": "egypt-qift",
       "name": "Qift",
       "built": 1850,
@@ -1553,49 +1720,6 @@
       "summary": "Qift — Town in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qift",
       "notability": 60
-    },
-    {
-      "id": "egypt-ramesseum",
-      "name": "Ramesseum",
-      "built": -1250,
-      "yearDisplay": "13th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.727778,
-      "lng": 32.610556,
-      "location": "Egypt, Africa",
-      "condition": "Memorial temple of Ramesses II",
-      "summary": "Ramesseum — Memorial temple of Ramesses II in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramesseum",
-      "notability": 78
-    },
-    {
-      "id": "egypt-saint-catherine-monastery",
-      "name": "Saint Catherine's Monastery",
-      "aliases": "Saint Catherine Monastery",
-      "built": 565,
-      "yearDisplay": "565",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 28.555831,
-      "lng": 33.975561,
-      "location": "Egypt, Africa",
-      "condition": "Greek Orthodox monastery (the oldest) at the foot of Mount Sinai, Egypt",
-      "summary": "Saint Catherine's Monastery — Greek Orthodox monastery (the oldest) at the foot of Mount Sinai, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Catherine's_Monastery",
-      "notability": 117
     },
     {
       "id": "egypt-sais",
@@ -1641,26 +1765,6 @@
       "notability": 105
     },
     {
-      "id": "egypt-suez-canal",
-      "name": "Suez Canal",
-      "built": 1869,
-      "yearDisplay": "1869",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 30.705,
-      "lng": 32.344167,
-      "location": "Egypt, Africa",
-      "condition": "Artificial sea-level waterway in Egypt",
-      "summary": "Suez Canal — Artificial sea-level waterway in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suez_Canal",
-      "notability": 224
-    },
-    {
       "id": "egypt-tahrir-square",
       "name": "Tahrir Square",
       "built": 1850,
@@ -1700,47 +1804,6 @@
       "summary": "Tanis — Village and ancient city in Sharqia Governorate, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanis",
       "notability": 84
-    },
-    {
-      "id": "egypt-temple-of-edfu",
-      "name": "Temple of Edfu",
-      "built": -237,
-      "yearDisplay": "237–57 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 24.977778,
-      "lng": 32.873333,
-      "location": "Egypt, Africa",
-      "condition": "Ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt",
-      "summary": "Temple of Edfu — Ancient Egyptian temple, located on the west bank of the Nile in Edfu, Upper Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Edfu",
-      "notability": 83
-    },
-    {
-      "id": "egypt-temple-of-kom-ombo",
-      "name": "Temple of Kom Ombo",
-      "built": -150,
-      "yearDisplay": "2nd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 24.451944,
-      "lng": 32.928056,
-      "location": "Egypt, Africa",
-      "condition": "Unusual double temple in the town of Kom Ombo in Aswan Governorate, Upper Egypt",
-      "summary": "Temple of Kom Ombo — Unusual double temple in the town of Kom Ombo in Aswan Governorate, Upper Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
-      "notability": 64
     },
     {
       "id": "egypt-theban-necropolis",
@@ -1784,27 +1847,6 @@
       "notability": 64
     },
     {
-      "id": "egypt-valley-of-the-kings",
-      "name": "Valley of the Kings",
-      "built": -1550,
-      "yearDisplay": "16th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.74025,
-      "lng": 32.602358,
-      "location": "Egypt, Africa",
-      "condition": "Necropolis in ancient Egypt",
-      "summary": "Valley of the Kings — Necropolis in ancient Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Valley_of_the_Kings",
-      "notability": 136
-    },
-    {
       "id": "egypt-valley-of-the-queens",
       "name": "Valley of the Queens",
       "built": 1850,
@@ -1826,25 +1868,24 @@
       "notability": 83
     },
     {
-      "id": "egypt-tomb-of-tutankhamun",
-      "name": "Tomb of Tutankhamun",
-      "built": -1323,
-      "yearDisplay": "c. 1323 BC",
+      "id": "egypt-suez-canal",
+      "name": "Suez Canal",
+      "built": 1869,
+      "yearDisplay": "1869",
       "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
+      "status": "standing",
+      "category": "engineering",
       "themes": [
-        "historic",
-        "attraction"
+        "historic"
       ],
-      "era": "ancient",
-      "lat": 25.740361,
-      "lng": 32.601444,
+      "era": "industrial",
+      "lat": 30.705,
+      "lng": 32.344167,
       "location": "Egypt, Africa",
-      "condition": "Tomb of Tutankhamun",
-      "summary": "Tomb of Tutankhamun — Tomb of Tutankhamun in Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
-      "notability": 87
+      "condition": "Artificial sea-level waterway in Egypt",
+      "summary": "Suez Canal — Artificial sea-level waterway in Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "notability": 224
     },
     {
       "id": "egypt-abdeen-palace",
@@ -2007,25 +2048,6 @@
       "notability": 107
     },
     {
-      "id": "egypt-aswan-dam",
-      "name": "Aswan Dam",
-      "aliases": "Aswan High Dam",
-      "built": 1970,
-      "yearDisplay": "1970",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 23.971431,
-      "lng": 32.880192,
-      "location": "Egypt, Africa",
-      "condition": "Dam in Aswan, Egypt",
-      "summary": "Aswan Dam — Dam in Aswan, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
-      "notability": 140
-    },
-    {
       "id": "egypt-cairo-international-stadium",
       "name": "Cairo International Stadium",
       "built": 1960,
@@ -2062,6 +2084,25 @@
       "summary": "Cairo Tower — Free-standing concrete tower in Zamalek, Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cairo_Tower",
       "notability": 61
+    },
+    {
+      "id": "egypt-aswan-dam",
+      "name": "Aswan Dam",
+      "aliases": "Aswan High Dam",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.971431,
+      "lng": 32.880192,
+      "location": "Egypt, Africa",
+      "condition": "Dam in Aswan, Egypt",
+      "summary": "Aswan Dam — Dam in Aswan, Egypt.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aswan_High_Dam",
+      "notability": 140
     },
     {
       "id": "egypt-ras-muhammad-national-park",

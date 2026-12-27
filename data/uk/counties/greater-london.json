@@ -2,7 +2,7 @@
   "slug": "greater-london",
   "name": "Greater London",
   "nation": "England",
-  "tagline": "England · 223 Notable Landmarks",
+  "tagline": "England · 227 Notable Landmarks",
   "description": "Explore 60 historic and modern landmarks across Greater London, England, in 3D terrain.",
   "bbox": [
     -0.5097,
@@ -2352,6 +2352,26 @@
       "notability": 86
     },
     {
+      "id": "greater-london-the-crystal-palace",
+      "name": "The Crystal Palace",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": 1936,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.422294,
+      "lng": -0.075789,
+      "location": "Greater London, England",
+      "condition": "Glass and iron hall of the Great Exhibition in London, burnt down in 1936",
+      "summary": "The Crystal Palace — Glass and iron hall of the Great Exhibition in London, burnt down in 1936.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Crystal_Palace",
+      "notability": 84
+    },
+    {
       "id": "greater-london-crystal-palace-dinosaurs",
       "name": "Crystal Palace Dinosaurs",
       "built": 1852,
@@ -3326,6 +3346,26 @@
       "notability": 64
     },
     {
+      "id": "greater-london-old-wembley-stadium",
+      "name": "Old Wembley Stadium",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": 2003,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 51.555556,
+      "lng": -0.279722,
+      "location": "Greater London, England",
+      "condition": "Former stadium in London",
+      "summary": "Old Wembley Stadium — Former stadium in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
+      "notability": 76
+    },
+    {
       "id": "greater-london-selhurst-park",
       "name": "Selhurst Park",
       "built": 1924,
@@ -3919,6 +3959,26 @@
       "notability": 122
     },
     {
+      "id": "greater-london-london-museum",
+      "name": "London Museum",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.5179,
+      "lng": -0.1048,
+      "location": "Greater London, England",
+      "condition": "Museum of the history of London",
+      "summary": "London Museum — Museum of the history of London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/London_Museum",
+      "notability": 60
+    },
+    {
       "id": "greater-london-london-central-mosque",
       "name": "London Central Mosque",
       "built": 1977,
@@ -4096,6 +4156,26 @@
       "summary": "One Canada Square — Skyscraper in Canary Wharf, London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Canada_Square",
       "notability": 68
+    },
+    {
+      "id": "greater-london-canary-wharf",
+      "name": "Canary Wharf",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.505,
+      "lng": -0.019444,
+      "location": "Greater London, England",
+      "condition": "Business district with skyscrapers in London",
+      "summary": "Canary Wharf — Business district with skyscrapers in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canary_Wharf",
+      "notability": 78
     },
     {
       "id": "greater-london-the-den",

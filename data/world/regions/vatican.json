@@ -2,7 +2,7 @@
   "slug": "vatican",
   "name": "Vatican",
   "nation": "Europe",
-  "tagline": "Europe · 29 Notable Landmarks",
+  "tagline": "Europe · 30 Notable Landmarks",
   "description": "Explore 29 landmarks in Vatican in 3D.",
   "bbox": [
     12.4457,
@@ -144,6 +144,26 @@
       "summary": "Augustus of Prima Porta — Ancient Roman sculpture of the emperor Augustus in the Vatican.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Augustus_of_Prima_Porta",
       "notability": 70
+    },
+    {
+      "id": "vatican-circus-of-nero",
+      "name": "Circus of Nero",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 41.901667,
+      "lng": 12.455278,
+      "condition": "Ancient Roman circus on the site of today's Vatican City",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circus_of_Nero",
+      "notability": 56,
+      "themes": [
+        "historic"
+      ],
+      "location": "Vatican, Europe",
+      "summary": "Circus of Nero — Ancient Roman circus on the site of today's Vatican City."
     },
     {
       "id": "vatican-fontana-della-pigna",
@@ -356,6 +376,27 @@
       "summary": "Cortile del Belvedere — Former Vatican courtyard."
     },
     {
+      "id": "vatican-raphael-rooms",
+      "name": "Raphael Rooms",
+      "built": 1524,
+      "yearDisplay": "1524",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 41.903611,
+      "lng": 12.456389,
+      "location": "Vatican, Europe",
+      "condition": "Four rooms painted by Raphael in the Vatican",
+      "summary": "Raphael Rooms — Four rooms painted by Raphael in the Vatican.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raphael_Rooms",
+      "notability": 60
+    },
+    {
       "id": "vatican-gregorian-tower",
       "name": "Gregorian Tower",
       "built": 1578,
@@ -417,6 +458,28 @@
       "summary": "Cappella Paolina — Chapel in the Apostolic Palace, Vatican City."
     },
     {
+      "id": "vatican-saint-peter-s-square",
+      "name": "Saint Peter's Square",
+      "aliases": "St. Peter's Square",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 41.902183,
+      "lng": 12.457239,
+      "location": "Vatican, Europe",
+      "condition": "Piazza in Vatican City",
+      "summary": "Saint Peter's Square — Piazza in Vatican City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter's_Square",
+      "notability": 103
+    },
+    {
       "id": "vatican-the-vision-of-constantine",
       "name": "The Vision of Constantine",
       "built": 1670,
@@ -455,48 +518,6 @@
       ],
       "location": "Vatican, Europe",
       "summary": "Sant'Anna dei Palafrenieri — Parish church of Vatican City."
-    },
-    {
-      "id": "vatican-saint-peter-s-square",
-      "name": "Saint Peter's Square",
-      "aliases": "St. Peter's Square",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.902183,
-      "lng": 12.457239,
-      "location": "Vatican, Europe",
-      "condition": "Piazza in Vatican City",
-      "summary": "Saint Peter's Square — Piazza in Vatican City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter's_Square",
-      "notability": 103
-    },
-    {
-      "id": "vatican-circus-of-nero",
-      "name": "Circus of Nero",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 41.901667,
-      "lng": 12.455278,
-      "condition": "Ancient Roman circus on the site of today's Vatican City",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circus_of_Nero",
-      "notability": 56,
-      "themes": [
-        "historic"
-      ],
-      "location": "Vatican, Europe",
-      "summary": "Circus of Nero — Ancient Roman circus on the site of today's Vatican City."
     },
     {
       "id": "vatican-fountains-of-st-peter-s-square",

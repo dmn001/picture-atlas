@@ -2,7 +2,7 @@
   "slug": "balikesir",
   "name": "Balıkesir",
   "nation": "Marmara",
-  "tagline": "Marmara · 8 Notable Landmarks",
+  "tagline": "Marmara · 9 Notable Landmarks",
   "bbox": [
     26.6092,
     39.0502,
@@ -19,26 +19,6 @@
     "bearing": 0
   },
   "landmarks": [
-    {
-      "id": "balikesir-zagan-pasha-mosque",
-      "name": "Zagan Pasha Mosque",
-      "built": 1461,
-      "yearDisplay": "1461",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 39.648611,
-      "lng": 27.879722,
-      "condition": "Mosque in Balıkesir, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zagan_Pasha_Mosque",
-      "notability": 33,
-      "themes": [
-        "historic"
-      ],
-      "location": "Balıkesir, Marmara",
-      "summary": "Zagan Pasha Mosque — Mosque in Balıkesir, Turkey."
-    },
     {
       "id": "balikesir-adramyttion",
       "name": "Adramyttion",
@@ -59,6 +39,26 @@
       "aliases": "Adramyttium",
       "location": "Balıkesir, Marmara",
       "summary": "Adramyttion — Ancient city of Aeolis in modern-day Turkey."
+    },
+    {
+      "id": "balikesir-zagan-pasha-mosque",
+      "name": "Zagan Pasha Mosque",
+      "built": 1461,
+      "yearDisplay": "1461",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.648611,
+      "lng": 27.879722,
+      "condition": "Mosque in Balıkesir, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zagan_Pasha_Mosque",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Balıkesir, Marmara",
+      "summary": "Zagan Pasha Mosque — Mosque in Balıkesir, Turkey."
     },
     {
       "id": "balikesir-antandrus",
@@ -179,6 +179,26 @@
       ],
       "location": "Balıkesir, Marmara",
       "summary": "Lake Kuş — Lake in Balıkesir, Turkey."
+    },
+    {
+      "id": "balikesir-mount-ida",
+      "name": "Mount Ida",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 39.70442,
+      "lng": 26.82916,
+      "location": "Balıkesir, Marmara",
+      "condition": "Mountain of Greek myth near ancient Troy",
+      "summary": "Mount Ida — Mountain of Greek myth near ancient Troy in Balıkesir.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Ida_(Turkey)",
+      "notability": 58
     }
   ]
 }

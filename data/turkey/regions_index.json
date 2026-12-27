@@ -92,8 +92,8 @@
       "slug": "balikesir",
       "name": "Balıkesir",
       "nation": "Marmara",
-      "tagline": "Marmara · 8 Notable Landmarks",
-      "count": 8,
+      "tagline": "Marmara · 9 Notable Landmarks",
+      "count": 9,
       "area": 14500
     },
     {
@@ -180,8 +180,8 @@
       "slug": "diyarbakir",
       "name": "Diyarbakır",
       "nation": "Southeastern Anatolia",
-      "tagline": "Southeastern Anatolia · 12 Notable Landmarks",
-      "count": 12,
+      "tagline": "Southeastern Anatolia · 13 Notable Landmarks",
+      "count": 13,
       "area": 15100
     },
     {
@@ -284,8 +284,8 @@
       "slug": "istanbul",
       "name": "Istanbul",
       "nation": "Marmara",
-      "tagline": "Marmara · 50 Notable Landmarks",
-      "count": 50,
+      "tagline": "Marmara · 51 Notable Landmarks",
+      "count": 51,
       "area": 4800
     },
     {
@@ -444,8 +444,8 @@
       "slug": "mugla",
       "name": "Muğla",
       "nation": "Aegean",
-      "tagline": "Aegean · 25 Notable Landmarks",
-      "count": 25,
+      "tagline": "Aegean · 26 Notable Landmarks",
+      "count": 26,
       "area": 12900
     },
     {

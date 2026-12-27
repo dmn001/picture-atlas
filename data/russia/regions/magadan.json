@@ -2,7 +2,7 @@
   "slug": "magadan",
   "name": "Magadan",
   "nation": "Russian Far East",
-  "tagline": "Russian Far East · 3 Notable Landmarks",
+  "tagline": "Russian Far East · 4 Notable Landmarks",
   "bbox": [
     144.7186,
     58.8326,
@@ -36,6 +36,26 @@
       "themes": [],
       "location": "Magadan, Russian Far East",
       "summary": "Butugychag — Tin, gold and uranium mine in North-Eastern Russia."
+    },
+    {
+      "id": "magadan-kadykchan",
+      "name": "Kadykchan",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 63.083333,
+      "lng": 147.05,
+      "location": "Magadan, Russian Far East",
+      "condition": "Abandoned mining town in the Magadan Oblast",
+      "summary": "Kadykchan — Abandoned mining town in the Magadan Oblast.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kadykchan",
+      "notability": 52
     },
     {
       "id": "magadan-jack-london-lake",

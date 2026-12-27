@@ -2,7 +2,7 @@
   "slug": "oxfordshire",
   "name": "Oxfordshire",
   "nation": "England",
-  "tagline": "England · 60 Notable Landmarks",
+  "tagline": "England · 61 Notable Landmarks",
   "description": "Explore 57 historic and modern landmarks across Oxfordshire, England, in 3D terrain.",
   "bbox": [
     -1.71949,
@@ -62,6 +62,26 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "oxfordshire-wayland-s-smithy",
+      "name": "Wayland's Smithy",
+      "built": -3570,
+      "yearDisplay": "c. 3570 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 51.566781,
+      "lng": -1.596147,
+      "location": "Oxfordshire, England",
+      "condition": "Neolithic long barrow and chamber tomb site in Oxfordshire, England, UK",
+      "summary": "Wayland's Smithy — Neolithic long barrow and chamber tomb site in Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wayland's_Smithy",
+      "notability": 42
+    },
     {
       "id": "oxfordshire-uffington-white-horse",
       "name": "Uffington White Horse",
@@ -143,6 +163,26 @@
       "summary": "Wallingford Castle — Castle in Wallingford, Oxfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wallingford_Castle",
       "notability": 53
+    },
+    {
+      "id": "oxfordshire-oxford-castle",
+      "name": "Oxford Castle",
+      "built": 1073,
+      "yearDisplay": "1073",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 51.7518,
+      "lng": -1.26248,
+      "location": "Oxfordshire, England",
+      "condition": "Castle in Oxford incorporated into a now closed prison",
+      "summary": "Oxford Castle — Castle in Oxford incorporated into a now closed prison in Oxfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Castle",
+      "notability": 59
     },
     {
       "id": "oxfordshire-all-saints-church-sutton-courtenay",
@@ -265,6 +305,47 @@
       "notability": 67
     },
     {
+      "id": "oxfordshire-stonor-park",
+      "name": "Stonor Park",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 51.59701,
+      "lng": -0.92942,
+      "location": "Oxfordshire, England",
+      "condition": "Grade I listed country house in Oxfordshire, England, UK",
+      "summary": "Stonor Park — Grade I listed country house in Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stonor_Park",
+      "notability": 44
+    },
+    {
+      "id": "oxfordshire-the-abbey-sutton-courtenay",
+      "name": "The Abbey, Sutton Courtenay",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 51.6426,
+      "lng": -1.27494,
+      "location": "Oxfordshire, England",
+      "condition": "Grade I listed English country house in Sutton Courtenay, Vale of White Horse, Oxfordshire, England, UK",
+      "summary": "The Abbey, Sutton Courtenay — Grade I listed English country house in Sutton Courtenay, Vale of White Horse, Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Abbey,_Sutton_Courtenay",
+      "notability": 46
+    },
+    {
       "id": "oxfordshire-oriel-college",
       "name": "Oriel College",
       "aliases": "Oriel College, Oxford",
@@ -369,6 +450,90 @@
       "notability": 66
     },
     {
+      "id": "oxfordshire-kelmscott-manor",
+      "name": "Kelmscott Manor",
+      "built": 1570,
+      "yearDisplay": "1570",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 51.688,
+      "lng": -1.6382,
+      "location": "Oxfordshire, England",
+      "condition": "Grade I listed historic house museum in West Oxfordshire, England, UK",
+      "summary": "Kelmscott Manor — Grade I listed historic house museum in West Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelmscott_Manor",
+      "notability": 44
+    },
+    {
+      "id": "oxfordshire-mapledurham-house",
+      "name": "Mapledurham House",
+      "built": 1585,
+      "yearDisplay": "c. 1585",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 51.4848,
+      "lng": -1.0355,
+      "location": "Oxfordshire, England",
+      "condition": "An Elizabethan stately home in Mapledurham, Oxfordshire, England, UK",
+      "summary": "Mapledurham House — An Elizabethan stately home in Mapledurham, Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mapledurham_House",
+      "notability": 43
+    },
+    {
+      "id": "oxfordshire-bodleian-library",
+      "name": "Bodleian Library",
+      "built": 1602,
+      "yearDisplay": "1602",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 51.753972,
+      "lng": -1.255139,
+      "location": "Oxfordshire, England",
+      "condition": "Main research library of the University of Oxford",
+      "summary": "Bodleian Library — Main research library of the University of Oxford in Oxfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodleian_Library",
+      "notability": 90
+    },
+    {
+      "id": "oxfordshire-chastleton-house",
+      "name": "Chastleton House",
+      "built": 1612,
+      "yearDisplay": "1607–1612",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.95964,
+      "lng": -1.64012,
+      "location": "Oxfordshire, England",
+      "condition": "Grade I listed historic house museum in West Oxfordshire, England, UK",
+      "summary": "Chastleton House — Grade I listed historic house museum in West Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chastleton_House",
+      "notability": 41
+    },
+    {
       "id": "oxfordshire-university-of-oxford-botanic-garden",
       "name": "University of Oxford Botanic Garden",
       "built": 1621,
@@ -409,6 +574,66 @@
       "summary": "Pembroke College — Constituent college of the University of Oxford in Oxfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pembroke_College,_Oxford",
       "notability": 58
+    },
+    {
+      "id": "oxfordshire-rousham-house",
+      "name": "Rousham House",
+      "built": 1635,
+      "yearDisplay": "1635",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.913333,
+      "lng": -1.305,
+      "location": "Oxfordshire, England",
+      "condition": "Grade I listed English country house in West Oxfordshire, England, UK",
+      "summary": "Rousham House — Grade I listed English country house in West Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rousham_House",
+      "notability": 47
+    },
+    {
+      "id": "oxfordshire-braziers-park",
+      "name": "Braziers Park",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.5545,
+      "lng": -1.08482,
+      "location": "Oxfordshire, England",
+      "condition": "Country house in Ipsden, Oxfordshire, England, UK",
+      "summary": "Braziers Park — Country house in Ipsden, Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Braziers_Park",
+      "notability": 37
+    },
+    {
+      "id": "oxfordshire-garsington-manor",
+      "name": "Garsington Manor",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.71334,
+      "lng": -1.15873,
+      "location": "Oxfordshire, England",
+      "condition": "Country house in Garsington, Oxfordshire, England, UK",
+      "summary": "Garsington Manor — Country house in Garsington, Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garsington_Manor",
+      "notability": 38
     },
     {
       "id": "oxfordshire-ashdown-house",
@@ -475,6 +700,27 @@
       "notability": 124
     },
     {
+      "id": "oxfordshire-heythrop-house",
+      "name": "Heythrop House",
+      "aliases": "Heythrop Park",
+      "built": 1705,
+      "yearDisplay": "1705",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.9353,
+      "lng": -1.47209,
+      "location": "Oxfordshire, England",
+      "condition": "Country house hotel in Heythrop, Oxfordshire, England, UK",
+      "summary": "Heythrop House — Country house hotel in Heythrop, Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heythrop_Park",
+      "notability": 38
+    },
+    {
       "id": "oxfordshire-worcester-college",
       "name": "Worcester College",
       "aliases": "Worcester College, Oxford",
@@ -494,6 +740,27 @@
       "summary": "Worcester College — College of the University of Oxford in Oxfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Worcester_College,_Oxford",
       "notability": 58
+    },
+    {
+      "id": "oxfordshire-ditchley",
+      "name": "Ditchley",
+      "aliases": "Ditchley Park",
+      "built": 1720,
+      "yearDisplay": "1720",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.8879,
+      "lng": -1.43444,
+      "location": "Oxfordshire, England",
+      "condition": "Country house and estate, northeast of Charlbury in Oxfordshire, England, UK",
+      "summary": "Ditchley — Country house and estate, northeast of Charlbury in Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ditchley_Park",
+      "notability": 43
     },
     {
       "id": "oxfordshire-radcliffe-camera",
@@ -534,6 +801,66 @@
       "summary": "Swinford Toll Bridge — Bridge in Cumnor, Vale of White Horse, Oxfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Swinford_Toll_Bridge",
       "notability": 40
+    },
+    {
+      "id": "oxfordshire-oxford-canal",
+      "name": "Oxford Canal",
+      "built": 1790,
+      "yearDisplay": "1790",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.070084,
+      "lng": -1.334292,
+      "location": "Oxfordshire, England",
+      "condition": "Canal in the United Kingdom",
+      "summary": "Oxford Canal — Canal in Oxfordshire, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Canal",
+      "notability": 41
+    },
+    {
+      "id": "oxfordshire-bletchingdon-park",
+      "name": "Bletchingdon Park",
+      "built": 1792,
+      "yearDisplay": "1792",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.8586,
+      "lng": -1.2676,
+      "location": "Oxfordshire, England",
+      "condition": "Country house in Oxfordshire, England, UK",
+      "summary": "Bletchingdon Park — Country house in Oxfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bletchingdon_Park",
+      "notability": 38
+    },
+    {
+      "id": "oxfordshire-headington-hill-hall",
+      "name": "Headington Hill Hall",
+      "built": 1824,
+      "yearDisplay": "1824",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.7551,
+      "lng": -1.23113,
+      "location": "Oxfordshire, England",
+      "condition": "Building in Oxford, UK",
+      "summary": "Headington Hill Hall — Building in Oxford, Oxfordshire, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Headington_Hill_Hall",
+      "notability": 42
     },
     {
       "id": "oxfordshire-holy-trinity-church",
@@ -597,46 +924,6 @@
       "notability": 37
     },
     {
-      "id": "oxfordshire-bletchingdon-park",
-      "name": "Bletchingdon Park",
-      "built": 1792,
-      "yearDisplay": "1792",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.8586,
-      "lng": -1.2676,
-      "location": "Oxfordshire, England",
-      "condition": "Country house in Oxfordshire, England, UK",
-      "summary": "Bletchingdon Park — Country house in Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bletchingdon_Park",
-      "notability": 38
-    },
-    {
-      "id": "oxfordshire-braziers-park",
-      "name": "Braziers Park",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.5545,
-      "lng": -1.08482,
-      "location": "Oxfordshire, England",
-      "condition": "Country house in Ipsden, Oxfordshire, England, UK",
-      "summary": "Braziers Park — Country house in Ipsden, Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Braziers_Park",
-      "notability": 37
-    },
-    {
       "id": "oxfordshire-brightwell-manor",
       "name": "Brightwell Manor",
       "built": 1850,
@@ -678,27 +965,6 @@
       "notability": 52
     },
     {
-      "id": "oxfordshire-chastleton-house",
-      "name": "Chastleton House",
-      "built": 1612,
-      "yearDisplay": "1607–1612",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.95964,
-      "lng": -1.64012,
-      "location": "Oxfordshire, England",
-      "condition": "Grade I listed historic house museum in West Oxfordshire, England, UK",
-      "summary": "Chastleton House — Grade I listed historic house museum in West Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chastleton_House",
-      "notability": 41
-    },
-    {
       "id": "oxfordshire-cornbury-park",
       "name": "Cornbury Park",
       "built": 1850,
@@ -717,47 +983,6 @@
       "summary": "Cornbury Park — English country house near Charlbury, Oxfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cornbury_Park",
       "notability": 39
-    },
-    {
-      "id": "oxfordshire-ditchley",
-      "name": "Ditchley",
-      "aliases": "Ditchley Park",
-      "built": 1720,
-      "yearDisplay": "1720",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.8879,
-      "lng": -1.43444,
-      "location": "Oxfordshire, England",
-      "condition": "Country house and estate, northeast of Charlbury in Oxfordshire, England, UK",
-      "summary": "Ditchley — Country house and estate, northeast of Charlbury in Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ditchley_Park",
-      "notability": 43
-    },
-    {
-      "id": "oxfordshire-garsington-manor",
-      "name": "Garsington Manor",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.71334,
-      "lng": -1.15873,
-      "location": "Oxfordshire, England",
-      "condition": "Country house in Garsington, Oxfordshire, England, UK",
-      "summary": "Garsington Manor — Country house in Garsington, Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Garsington_Manor",
-      "notability": 38
     },
     {
       "id": "oxfordshire-hardwick-house",
@@ -801,68 +1026,6 @@
       "notability": 39
     },
     {
-      "id": "oxfordshire-headington-hill-hall",
-      "name": "Headington Hill Hall",
-      "built": 1824,
-      "yearDisplay": "1824",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.7551,
-      "lng": -1.23113,
-      "location": "Oxfordshire, England",
-      "condition": "Building in Oxford, UK",
-      "summary": "Headington Hill Hall — Building in Oxford, Oxfordshire, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Headington_Hill_Hall",
-      "notability": 42
-    },
-    {
-      "id": "oxfordshire-heythrop-house",
-      "name": "Heythrop House",
-      "aliases": "Heythrop Park",
-      "built": 1705,
-      "yearDisplay": "1705",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.9353,
-      "lng": -1.47209,
-      "location": "Oxfordshire, England",
-      "condition": "Country house hotel in Heythrop, Oxfordshire, England, UK",
-      "summary": "Heythrop House — Country house hotel in Heythrop, Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heythrop_Park",
-      "notability": 38
-    },
-    {
-      "id": "oxfordshire-kelmscott-manor",
-      "name": "Kelmscott Manor",
-      "built": 1570,
-      "yearDisplay": "1570",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 51.688,
-      "lng": -1.6382,
-      "location": "Oxfordshire, England",
-      "condition": "Grade I listed historic house museum in West Oxfordshire, England, UK",
-      "summary": "Kelmscott Manor — Grade I listed historic house museum in West Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelmscott_Manor",
-      "notability": 44
-    },
-    {
       "id": "oxfordshire-kiddington-hall",
       "name": "Kiddington Hall",
       "built": 1850,
@@ -901,87 +1064,6 @@
       "summary": "Kirtlington Park — Grade I listed building in Cherwell, Oxfordshire, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirtlington_Park",
       "notability": 38
-    },
-    {
-      "id": "oxfordshire-mapledurham-house",
-      "name": "Mapledurham House",
-      "built": 1585,
-      "yearDisplay": "c. 1585",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 51.4848,
-      "lng": -1.0355,
-      "location": "Oxfordshire, England",
-      "condition": "An Elizabethan stately home in Mapledurham, Oxfordshire, England, UK",
-      "summary": "Mapledurham House — An Elizabethan stately home in Mapledurham, Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mapledurham_House",
-      "notability": 43
-    },
-    {
-      "id": "oxfordshire-oxford-canal",
-      "name": "Oxford Canal",
-      "built": 1790,
-      "yearDisplay": "1790",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.070084,
-      "lng": -1.334292,
-      "location": "Oxfordshire, England",
-      "condition": "Canal in the United Kingdom",
-      "summary": "Oxford Canal — Canal in Oxfordshire, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Canal",
-      "notability": 41
-    },
-    {
-      "id": "oxfordshire-oxford-castle",
-      "name": "Oxford Castle",
-      "built": 1073,
-      "yearDisplay": "1073",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 51.7518,
-      "lng": -1.26248,
-      "location": "Oxfordshire, England",
-      "condition": "Castle in Oxford incorporated into a now closed prison",
-      "summary": "Oxford Castle — Castle in Oxford incorporated into a now closed prison in Oxfordshire.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Castle",
-      "notability": 59
-    },
-    {
-      "id": "oxfordshire-rousham-house",
-      "name": "Rousham House",
-      "built": 1635,
-      "yearDisplay": "1635",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.913333,
-      "lng": -1.305,
-      "location": "Oxfordshire, England",
-      "condition": "Grade I listed English country house in West Oxfordshire, England, UK",
-      "summary": "Rousham House — Grade I listed English country house in West Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rousham_House",
-      "notability": 47
     },
     {
       "id": "oxfordshire-shotover-park",
@@ -1024,47 +1106,6 @@
       "notability": 45
     },
     {
-      "id": "oxfordshire-stonor-park",
-      "name": "Stonor Park",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 51.59701,
-      "lng": -0.92942,
-      "location": "Oxfordshire, England",
-      "condition": "Grade I listed country house in Oxfordshire, England, UK",
-      "summary": "Stonor Park — Grade I listed country house in Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stonor_Park",
-      "notability": 44
-    },
-    {
-      "id": "oxfordshire-the-abbey-sutton-courtenay",
-      "name": "The Abbey, Sutton Courtenay",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 51.6426,
-      "lng": -1.27494,
-      "location": "Oxfordshire, England",
-      "condition": "Grade I listed English country house in Sutton Courtenay, Vale of White Horse, Oxfordshire, England, UK",
-      "summary": "The Abbey, Sutton Courtenay — Grade I listed English country house in Sutton Courtenay, Vale of White Horse, Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Abbey,_Sutton_Courtenay",
-      "notability": 46
-    },
-    {
       "id": "oxfordshire-uffington-castle",
       "name": "Uffington Castle",
       "built": 1850,
@@ -1082,26 +1123,6 @@
       "condition": "Hillfort in Oxfordshire, England, UK",
       "summary": "Uffington Castle — Hillfort in Oxfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uffington_Castle",
-      "notability": 42
-    },
-    {
-      "id": "oxfordshire-wayland-s-smithy",
-      "name": "Wayland's Smithy",
-      "built": -3570,
-      "yearDisplay": "c. 3570 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 51.566781,
-      "lng": -1.596147,
-      "location": "Oxfordshire, England",
-      "condition": "Neolithic long barrow and chamber tomb site in Oxfordshire, England, UK",
-      "summary": "Wayland's Smithy — Neolithic long barrow and chamber tomb site in Oxfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wayland's_Smithy",
       "notability": 42
     },
     {
@@ -1125,26 +1146,6 @@
       "notability": 38
     },
     {
-      "id": "oxfordshire-wolvercote-cemetery",
-      "name": "Wolvercote Cemetery",
-      "built": 1889,
-      "yearDisplay": "1889",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 51.791311,
-      "lng": -1.273211,
-      "location": "Oxfordshire, England",
-      "condition": "Cemetery in the parish of Wolvercote, Oxford",
-      "summary": "Wolvercote Cemetery — Cemetery in the parish of Wolvercote, Oxford in Oxfordshire.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wolvercote_Cemetery",
-      "notability": 38
-    },
-    {
       "id": "oxfordshire-wytham-abbey-and-attached-wall",
       "name": "Wytham Abbey And Attached Wall",
       "built": 1850,
@@ -1163,6 +1164,26 @@
       "summary": "Wytham Abbey And Attached Wall — Grade I listed building in Vale of White Horse, Oxfordshire, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wytham_Abbey",
       "notability": 40
+    },
+    {
+      "id": "oxfordshire-oxford-oratory",
+      "name": "Oxford Oratory",
+      "built": 1875,
+      "yearDisplay": "1875",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.7593,
+      "lng": -1.26176,
+      "location": "Oxfordshire, England",
+      "condition": "Roman Catholic church in Oxford, England",
+      "summary": "Oxford Oratory — Roman Catholic church in Oxford, Oxfordshire, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Oratory",
+      "notability": 38
     },
     {
       "id": "oxfordshire-st-stephen-s-house",
@@ -1206,6 +1227,26 @@
       "notability": 61
     },
     {
+      "id": "oxfordshire-wolvercote-cemetery",
+      "name": "Wolvercote Cemetery",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.791311,
+      "lng": -1.273211,
+      "location": "Oxfordshire, England",
+      "condition": "Cemetery in the parish of Wolvercote, Oxford",
+      "summary": "Wolvercote Cemetery — Cemetery in the parish of Wolvercote, Oxford in Oxfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wolvercote_Cemetery",
+      "notability": 38
+    },
+    {
       "id": "oxfordshire-friar-park",
       "name": "Friar Park",
       "built": 1889,
@@ -1242,26 +1283,6 @@
       "summary": "Headington Shark — Sculpture in Oxford, Oxfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Headington_Shark",
       "notability": 47
-    },
-    {
-      "id": "oxfordshire-oxford-oratory",
-      "name": "Oxford Oratory",
-      "built": 1875,
-      "yearDisplay": "1875",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 51.7593,
-      "lng": -1.26176,
-      "location": "Oxfordshire, England",
-      "condition": "Roman Catholic church in Oxford, England",
-      "summary": "Oxford Oratory — Roman Catholic church in Oxford, Oxfordshire, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Oratory",
-      "notability": 38
     },
     {
       "id": "oxfordshire-kassam-stadium",

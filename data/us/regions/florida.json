@@ -2,7 +2,7 @@
   "slug": "florida",
   "name": "Florida",
   "nation": "South",
-  "tagline": "South · 50 Notable Landmarks",
+  "tagline": "South · 51 Notable Landmarks",
   "description": "Explore 28 landmarks across Florida, United States, in 3D.",
   "bbox": [
     -87.6331,
@@ -488,6 +488,26 @@
       "summary": "Daytona International Speedway — Motorsport track in Florida, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Daytona_International_Speedway",
       "notability": 63
+    },
+    {
+      "id": "florida-kennedy-space-center",
+      "name": "Kennedy Space Center",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.524722,
+      "lng": -80.648611,
+      "location": "Florida, South",
+      "condition": "US space launch site in Florida",
+      "summary": "Kennedy Space Center — US space launch site in Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kennedy_Space_Center",
+      "notability": 113
     },
     {
       "id": "florida-vehicle-assembly-building",

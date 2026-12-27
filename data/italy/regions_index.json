@@ -12,8 +12,8 @@
       "slug": "aosta-valley",
       "name": "Aosta Valley",
       "nation": "Northwest Italy",
-      "tagline": "Northwest Italy · 38 Notable Landmarks",
-      "count": 38,
+      "tagline": "Northwest Italy · 39 Notable Landmarks",
+      "count": 39,
       "area": 3300
     },
     {
@@ -28,8 +28,8 @@
       "slug": "basilicata",
       "name": "Basilicata",
       "nation": "Southern Italy",
-      "tagline": "Southern Italy · 17 Notable Landmarks",
-      "count": 17,
+      "tagline": "Southern Italy · 18 Notable Landmarks",
+      "count": 18,
       "area": 10000
     },
     {
@@ -156,8 +156,8 @@
       "slug": "veneto",
       "name": "Veneto",
       "nation": "Northeast Italy",
-      "tagline": "Northeast Italy · 50 Notable Landmarks",
-      "count": 50,
+      "tagline": "Northeast Italy · 51 Notable Landmarks",
+      "count": 51,
       "area": 18000
     }
   ]

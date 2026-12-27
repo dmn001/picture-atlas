@@ -2,7 +2,7 @@
   "slug": "n-cyprus",
   "name": "N. Cyprus",
   "nation": "Asia",
-  "tagline": "Asia · 69 Notable Landmarks",
+  "tagline": "Asia · 70 Notable Landmarks",
   "description": "Explore 4 iconic landmarks in N. Cyprus (Asia) in 3D.",
   "bbox": [
     32.7127,
@@ -105,6 +105,26 @@
       "notability": 35
     },
     {
+      "id": "n-cyprus-saint-hilarion-castle",
+      "name": "Saint Hilarion Castle",
+      "built": 950,
+      "yearDisplay": "10th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.312139,
+      "lng": 33.281083,
+      "location": "N. Cyprus, Asia",
+      "condition": "Castle in Cyprus",
+      "summary": "Saint Hilarion Castle — Castle in Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Hilarion_Castle",
+      "notability": 56
+    },
+    {
       "id": "n-cyprus-acheiropoietos-monastery",
       "name": "Acheiropoietos Monastery",
       "built": 1001,
@@ -205,6 +225,49 @@
       "notability": 31
     },
     {
+      "id": "n-cyprus-saint-sophia-cathedral",
+      "name": "Saint Sophia Cathedral",
+      "aliases": "Selimiye Mosque, Nicosia",
+      "built": 1228,
+      "yearDisplay": "1209–1228",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.176389,
+      "lng": 33.364444,
+      "location": "N. Cyprus, Asia",
+      "condition": "Gothic-style mosque in Northern Cyprus",
+      "summary": "Saint Sophia Cathedral — Gothic-style mosque in Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selimiye_Mosque,_Nicosia",
+      "notability": 70
+    },
+    {
+      "id": "n-cyprus-church-of-saint-euphemianos",
+      "name": "Church of Saint Euphemianos",
+      "aliases": "Church of St. Euphemianos",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.0857,
+      "lng": 33.6647,
+      "location": "N. Cyprus, Asia",
+      "condition": "Church in Lysi, Cyprus",
+      "summary": "Church of Saint Euphemianos — Church in Lysi, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Euphemianos",
+      "notability": 20
+    },
+    {
       "id": "n-cyprus-haydar-pasha-mosque",
       "name": "Haydar Pasha Mosque",
       "built": 1301,
@@ -246,6 +309,67 @@
       "notability": 28
     },
     {
+      "id": "n-cyprus-akaki-castle",
+      "name": "Akaki Castle",
+      "built": 1310,
+      "yearDisplay": "c. 1310",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.133333,
+      "lng": 33.129167,
+      "location": "N. Cyprus, Asia",
+      "condition": "Castle in Akaki, Cyprus",
+      "summary": "Akaki Castle — Castle in Akaki, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akaki_Castle",
+      "notability": 18
+    },
+    {
+      "id": "n-cyprus-lala-mustafa-pasha-mosque",
+      "name": "Lala Mustafa Pasha Mosque",
+      "built": 1312,
+      "yearDisplay": "1298–1312",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.124889,
+      "lng": 33.942727,
+      "location": "N. Cyprus, Asia",
+      "condition": "Mosque in Northern Cyprus, former catholic cathedral",
+      "summary": "Lala Mustafa Pasha Mosque — Mosque in Northern Cyprus, former catholic cathedral.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lala_Mustafa_Pasha_Mosque",
+      "notability": 73
+    },
+    {
+      "id": "n-cyprus-kad-mente-mansion",
+      "name": "Kadı Menteş Mansion",
+      "built": 1329,
+      "yearDisplay": "1329",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.177222,
+      "lng": 33.363889,
+      "location": "N. Cyprus, Asia",
+      "condition": "Mansion in the Selimiye quarter of North Nicosia",
+      "summary": "Kadı Menteş Mansion — Mansion in the Selimiye quarter of North Nicosia in Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kadı_Menteş_Mansion",
+      "notability": 18
+    },
+    {
       "id": "n-cyprus-ganchvor-monastery",
       "name": "Ganchvor monastery",
       "built": 1346,
@@ -264,6 +388,127 @@
       "summary": "Ganchvor monastery — Armenian monastery in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganchvor_Monastery",
       "notability": 28
+    },
+    {
+      "id": "n-cyprus-othello-castle",
+      "name": "Othello Castle",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.127688,
+      "lng": 33.943239,
+      "location": "N. Cyprus, Asia",
+      "condition": "Castle in Famagusta, Cyprus",
+      "summary": "Othello Castle — Castle in Famagusta, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Othello_Castle",
+      "notability": 42
+    },
+    {
+      "id": "n-cyprus-lusignan-house",
+      "name": "Lusignan House",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.178152,
+      "lng": 33.366261,
+      "location": "N. Cyprus, Asia",
+      "condition": "Mansion, museum in North Nicosia, Northern Cyprus",
+      "summary": "Lusignan House — Mansion, museum in North Nicosia, Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lusignan_House",
+      "notability": 22
+    },
+    {
+      "id": "n-cyprus-arabahmet-mosque",
+      "name": "Arabahmet Mosque",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.1771,
+      "lng": 33.3579,
+      "location": "N. Cyprus, Asia",
+      "condition": "Mosque in Northern Cyprus",
+      "summary": "Arabahmet Mosque — Mosque in Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arab_Ahmet_Mosque",
+      "notability": 38
+    },
+    {
+      "id": "n-cyprus-kyrenia-castle",
+      "name": "Kyrenia Castle",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.34161,
+      "lng": 33.32236,
+      "location": "N. Cyprus, Asia",
+      "condition": "16th-century castle in the north of Cyprus",
+      "summary": "Kyrenia Castle — 16th-century castle in the north of Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyrenia_Castle",
+      "notability": 54
+    },
+    {
+      "id": "n-cyprus-kyrenia-gate",
+      "name": "Kyrenia Gate",
+      "built": 1567,
+      "yearDisplay": "1567",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.181389,
+      "lng": 33.361667,
+      "location": "N. Cyprus, Asia",
+      "condition": "Gate in the Nicosia walls, in North Nicosia, Northern Cyprus",
+      "summary": "Kyrenia Gate — Gate in the Nicosia walls, in North Nicosia, Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyrenia_Gate",
+      "notability": 38
+    },
+    {
+      "id": "n-cyprus-paphos-gate",
+      "name": "Paphos Gate",
+      "built": 1568,
+      "yearDisplay": "1568",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.173614,
+      "lng": 33.356747,
+      "location": "N. Cyprus, Asia",
+      "condition": "City gate in Nicosia",
+      "summary": "Paphos Gate — City gate in Nicosia, Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paphos_Gate",
+      "notability": 25
     },
     {
       "id": "n-cyprus-venetian-walls-of-nicosia",
@@ -367,45 +612,6 @@
       "notability": 22
     },
     {
-      "id": "n-cyprus-akaki-castle",
-      "name": "Akaki Castle",
-      "built": 1310,
-      "yearDisplay": "c. 1310",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.133333,
-      "lng": 33.129167,
-      "location": "N. Cyprus, Asia",
-      "condition": "Castle in Akaki, Cyprus",
-      "summary": "Akaki Castle — Castle in Akaki, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akaki_Castle",
-      "notability": 18
-    },
-    {
-      "id": "n-cyprus-akkavuk-masjid",
-      "name": "Akkavuk Masjid",
-      "aliases": "Akkavuk Mosque",
-      "built": 1902,
-      "yearDisplay": "1902",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 35.179722,
-      "lng": 33.364444,
-      "location": "N. Cyprus, Asia",
-      "condition": "Mosque in Nicosia",
-      "summary": "Akkavuk Masjid — Mosque in Nicosia, Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akkavuk_Mosque",
-      "notability": 22
-    },
-    {
       "id": "n-cyprus-aphrodisium-cyprus",
       "name": "Aphrodisium (Cyprus)",
       "built": 1850,
@@ -444,26 +650,6 @@
       "summary": "Apostolos Andreas Monastery — Holy building in Northern Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Apostolos_Andreas_Monastery",
       "notability": 48
-    },
-    {
-      "id": "n-cyprus-arabahmet-mosque",
-      "name": "Arabahmet Mosque",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 35.1771,
-      "lng": 33.3579,
-      "location": "N. Cyprus, Asia",
-      "condition": "Mosque in Northern Cyprus",
-      "summary": "Arabahmet Mosque — Mosque in Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arab_Ahmet_Mosque",
-      "notability": 38
     },
     {
       "id": "n-cyprus-atat-rk-square",
@@ -527,27 +713,6 @@
       "notability": 50
     },
     {
-      "id": "n-cyprus-church-of-saint-euphemianos",
-      "name": "Church of Saint Euphemianos",
-      "aliases": "Church of St. Euphemianos",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.0857,
-      "lng": 33.6647,
-      "location": "N. Cyprus, Asia",
-      "condition": "Church in Lysi, Cyprus",
-      "summary": "Church of Saint Euphemianos — Church in Lysi, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Euphemianos",
-      "notability": 20
-    },
-    {
       "id": "n-cyprus-egkomi-ammochostou",
       "name": "Egkomi Ammochostou",
       "aliases": "Enkomi",
@@ -567,26 +732,6 @@
       "summary": "Egkomi Ammochostou — Village near Famagusta in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Enkomi",
       "notability": 49
-    },
-    {
-      "id": "n-cyprus-eleftheria-square",
-      "name": "Eleftheria square",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.170253,
-      "lng": 33.359471,
-      "location": "N. Cyprus, Asia",
-      "condition": "Main square in central Nicosia, Cyprus",
-      "summary": "Eleftheria square — Main square in central Nicosia, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eleftheria_square",
-      "notability": 32
     },
     {
       "id": "n-cyprus-enkomi",
@@ -669,24 +814,6 @@
       "notability": 26
     },
     {
-      "id": "n-cyprus-ge-itk-y-dam",
-      "name": "Geçitköy Dam",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 35.329258,
-      "lng": 33.070928,
-      "location": "N. Cyprus, Asia",
-      "condition": "Dam in Lapithos",
-      "summary": "Geçitköy Dam — Dam in Lapithos, Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Geçitköy_Dam",
-      "notability": 24
-    },
-    {
       "id": "n-cyprus-golgoi",
       "name": "Golgoi",
       "built": 1850,
@@ -705,26 +832,6 @@
       "summary": "Golgoi — Ancient place on Cyprus with Aphrodite sanctuary in Northern Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Golgoi",
       "notability": 17
-    },
-    {
-      "id": "n-cyprus-kad-mente-mansion",
-      "name": "Kadı Menteş Mansion",
-      "built": 1329,
-      "yearDisplay": "1329",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.177222,
-      "lng": 33.363889,
-      "location": "N. Cyprus, Asia",
-      "condition": "Mansion in the Selimiye quarter of North Nicosia",
-      "summary": "Kadı Menteş Mansion — Mansion in the Selimiye quarter of North Nicosia in Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kadı_Menteş_Mansion",
-      "notability": 18
     },
     {
       "id": "n-cyprus-kantara-castle",
@@ -747,85 +854,6 @@
       "notability": 58
     },
     {
-      "id": "n-cyprus-kyrenia-castle",
-      "name": "Kyrenia Castle",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 35.34161,
-      "lng": 33.32236,
-      "location": "N. Cyprus, Asia",
-      "condition": "16th-century castle in the north of Cyprus",
-      "summary": "Kyrenia Castle — 16th-century castle in the north of Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyrenia_Castle",
-      "notability": 54
-    },
-    {
-      "id": "n-cyprus-kyrenia-gate",
-      "name": "Kyrenia Gate",
-      "built": 1567,
-      "yearDisplay": "1567",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 35.181389,
-      "lng": 33.361667,
-      "location": "N. Cyprus, Asia",
-      "condition": "Gate in the Nicosia walls, in North Nicosia, Northern Cyprus",
-      "summary": "Kyrenia Gate — Gate in the Nicosia walls, in North Nicosia, Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyrenia_Gate",
-      "notability": 38
-    },
-    {
-      "id": "n-cyprus-lala-mustafa-pasha-mosque",
-      "name": "Lala Mustafa Pasha Mosque",
-      "built": 1312,
-      "yearDisplay": "1298–1312",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 35.124889,
-      "lng": 33.942727,
-      "location": "N. Cyprus, Asia",
-      "condition": "Mosque in Northern Cyprus, former catholic cathedral",
-      "summary": "Lala Mustafa Pasha Mosque — Mosque in Northern Cyprus, former catholic cathedral.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lala_Mustafa_Pasha_Mosque",
-      "notability": 73
-    },
-    {
-      "id": "n-cyprus-ledra-palace-hotel",
-      "name": "Ledra Palace Hotel",
-      "built": 1949,
-      "yearDisplay": "1949",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 35.177912,
-      "lng": 33.354664,
-      "location": "N. Cyprus, Asia",
-      "condition": "Largest and most glamorous hotels of the capital",
-      "summary": "Ledra Palace Hotel — Largest and most glamorous hotels of the capital in Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ledra_Palace_Hotel",
-      "notability": 36
-    },
-    {
       "id": "n-cyprus-ledra-street",
       "name": "Ledra Street",
       "built": 1850,
@@ -842,27 +870,6 @@
       "summary": "Ledra Street — Shopping thoroughfare in Nicosia, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ledra_Street",
       "notability": 43
-    },
-    {
-      "id": "n-cyprus-lusignan-house",
-      "name": "Lusignan House",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 35.178152,
-      "lng": 33.366261,
-      "location": "N. Cyprus, Asia",
-      "condition": "Mansion, museum in North Nicosia, Northern Cyprus",
-      "summary": "Lusignan House — Mansion, museum in North Nicosia, Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lusignan_House",
-      "notability": 22
     },
     {
       "id": "n-cyprus-makarios-avenue",
@@ -923,26 +930,6 @@
       "notability": 23
     },
     {
-      "id": "n-cyprus-nicosia-atat-rk-stadium",
-      "name": "Nicosia Atatürk Stadium",
-      "built": 1990,
-      "yearDisplay": "1990",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.213611,
-      "lng": 33.337778,
-      "location": "N. Cyprus, Asia",
-      "condition": "Stadium in Northern Cyprus",
-      "summary": "Nicosia Atatürk Stadium — Stadium in Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicosia_Atatürk_Stadium",
-      "notability": 37
-    },
-    {
       "id": "n-cyprus-nitovikla",
       "name": "Nitovikla",
       "built": 1850,
@@ -962,26 +949,6 @@
       "summary": "Nitovikla — Archaeological site in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nitovikla",
       "notability": 17
-    },
-    {
-      "id": "n-cyprus-othello-castle",
-      "name": "Othello Castle",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.127688,
-      "lng": 33.943239,
-      "location": "N. Cyprus, Asia",
-      "condition": "Castle in Famagusta, Cyprus",
-      "summary": "Othello Castle — Castle in Famagusta, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Othello_Castle",
-      "notability": 42
     },
     {
       "id": "n-cyprus-palazzo-del-provveditore",
@@ -1024,104 +991,6 @@
       "notability": 21
     },
     {
-      "id": "n-cyprus-paphos-gate",
-      "name": "Paphos Gate",
-      "built": 1568,
-      "yearDisplay": "1568",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 35.173614,
-      "lng": 33.356747,
-      "location": "N. Cyprus, Asia",
-      "condition": "City gate in Nicosia",
-      "summary": "Paphos Gate — City gate in Nicosia, Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paphos_Gate",
-      "notability": 25
-    },
-    {
-      "id": "n-cyprus-saint-hilarion-castle",
-      "name": "Saint Hilarion Castle",
-      "built": 950,
-      "yearDisplay": "10th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.312139,
-      "lng": 33.281083,
-      "location": "N. Cyprus, Asia",
-      "condition": "Castle in Cyprus",
-      "summary": "Saint Hilarion Castle — Castle in Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Hilarion_Castle",
-      "notability": 56
-    },
-    {
-      "id": "n-cyprus-saint-sophia-cathedral",
-      "name": "Saint Sophia Cathedral",
-      "aliases": "Selimiye Mosque, Nicosia",
-      "built": 1228,
-      "yearDisplay": "1209–1228",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 35.176389,
-      "lng": 33.364444,
-      "location": "N. Cyprus, Asia",
-      "condition": "Gothic-style mosque in Northern Cyprus",
-      "summary": "Saint Sophia Cathedral — Gothic-style mosque in Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Selimiye_Mosque,_Nicosia",
-      "notability": 70
-    },
-    {
-      "id": "n-cyprus-saray-n-mosque",
-      "name": "Sarayönü Mosque",
-      "built": 1903,
-      "yearDisplay": "1903",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 35.1776,
-      "lng": 33.3607,
-      "location": "N. Cyprus, Asia",
-      "condition": "Mosque in Northern Cyprus",
-      "summary": "Sarayönü Mosque — Mosque in Northern Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarayönü_Mosque",
-      "notability": 28
-    },
-    {
-      "id": "n-cyprus-sourp-haroutiun-chapel-nicosia",
-      "name": "Sourp Haroutiun Chapel, Nicosia",
-      "built": 1938,
-      "yearDisplay": "1938",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 35.17601,
-      "lng": 33.35421,
-      "location": "N. Cyprus, Asia",
-      "condition": "Armenian Apostolic chapel in Ayios Dhometios, Nicosia, Cyprus",
-      "summary": "Sourp Haroutiun Chapel, Nicosia — Armenian Apostolic chapel in Ayios Dhometios, Nicosia, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sourp_Haroutiun_Chapel,_Nicosia",
-      "notability": 15
-    },
-    {
       "id": "n-cyprus-sourp-magar",
       "name": "Sourp Magar",
       "aliases": "Sourp Magar Monastery, Cyprus",
@@ -1141,24 +1010,6 @@
       "summary": "Sourp Magar — Armenian monastery in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sourp_Magar_Monastery,_Cyprus",
       "notability": 30
-    },
-    {
-      "id": "n-cyprus-tower-25",
-      "name": "Tower 25",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 35.1686,
-      "lng": 33.3605,
-      "location": "N. Cyprus, Asia",
-      "condition": "High-rise in Nicosia, Cyprus",
-      "summary": "Tower 25 — High-rise in Nicosia, Cyprus.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_25",
-      "notability": 26
     },
     {
       "id": "n-cyprus-zafer-stadium",
@@ -1244,6 +1095,43 @@
       "notability": 32
     },
     {
+      "id": "n-cyprus-akkavuk-masjid",
+      "name": "Akkavuk Masjid",
+      "aliases": "Akkavuk Mosque",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 35.179722,
+      "lng": 33.364444,
+      "location": "N. Cyprus, Asia",
+      "condition": "Mosque in Nicosia",
+      "summary": "Akkavuk Masjid — Mosque in Nicosia, Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akkavuk_Mosque",
+      "notability": 22
+    },
+    {
+      "id": "n-cyprus-saray-n-mosque",
+      "name": "Sarayönü Mosque",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 35.1776,
+      "lng": 33.3607,
+      "location": "N. Cyprus, Asia",
+      "condition": "Mosque in Northern Cyprus",
+      "summary": "Sarayönü Mosque — Mosque in Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarayönü_Mosque",
+      "notability": 28
+    },
+    {
       "id": "n-cyprus-law-courts",
       "name": "Law Courts",
       "aliases": "Law Courts, Nicosia",
@@ -1279,6 +1167,42 @@
       "summary": "Cyprus Library — National library in Northern Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyprus_Library",
       "notability": 33
+    },
+    {
+      "id": "n-cyprus-sourp-haroutiun-chapel-nicosia",
+      "name": "Sourp Haroutiun Chapel, Nicosia",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 35.17601,
+      "lng": 33.35421,
+      "location": "N. Cyprus, Asia",
+      "condition": "Armenian Apostolic chapel in Ayios Dhometios, Nicosia, Cyprus",
+      "summary": "Sourp Haroutiun Chapel, Nicosia — Armenian Apostolic chapel in Ayios Dhometios, Nicosia, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sourp_Haroutiun_Chapel,_Nicosia",
+      "notability": 15
+    },
+    {
+      "id": "n-cyprus-ledra-palace-hotel",
+      "name": "Ledra Palace Hotel",
+      "built": 1949,
+      "yearDisplay": "1949",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.177912,
+      "lng": 33.354664,
+      "location": "N. Cyprus, Asia",
+      "condition": "Largest and most glamorous hotels of the capital",
+      "summary": "Ledra Palace Hotel — Largest and most glamorous hotels of the capital in Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ledra_Palace_Hotel",
+      "notability": 36
     },
     {
       "id": "n-cyprus-cape-apostolos-andreas",
@@ -1398,6 +1322,26 @@
       "notability": 18
     },
     {
+      "id": "n-cyprus-varosha",
+      "name": "Varosha",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 35.110833,
+      "lng": 33.953611,
+      "location": "N. Cyprus, Asia",
+      "condition": "Abandoned beach resort in Famagusta, Cyprus",
+      "summary": "Varosha — Abandoned beach resort in Famagusta, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Varosha,_Famagusta",
+      "notability": 64
+    },
+    {
       "id": "n-cyprus-peristerona-stadium",
       "name": "Peristerona Stadium",
       "aliases": "Katokopia Stadium",
@@ -1419,6 +1363,26 @@
       "notability": 29
     },
     {
+      "id": "n-cyprus-nicosia-atat-rk-stadium",
+      "name": "Nicosia Atatürk Stadium",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.213611,
+      "lng": 33.337778,
+      "location": "N. Cyprus, Asia",
+      "condition": "Stadium in Northern Cyprus",
+      "summary": "Nicosia Atatürk Stadium — Stadium in Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicosia_Atatürk_Stadium",
+      "notability": 37
+    },
+    {
       "id": "n-cyprus-tasos-markou-stadium",
       "name": "Tasos Markou Stadium",
       "built": 1996,
@@ -1437,6 +1401,62 @@
       "summary": "Tasos Markou Stadium — Multi-purpose stadium in Paralimni, Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tasos_Markou_Stadium",
       "notability": 25
+    },
+    {
+      "id": "n-cyprus-tower-25",
+      "name": "Tower 25",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.1686,
+      "lng": 33.3605,
+      "location": "N. Cyprus, Asia",
+      "condition": "High-rise in Nicosia, Cyprus",
+      "summary": "Tower 25 — High-rise in Nicosia, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_25",
+      "notability": 26
+    },
+    {
+      "id": "n-cyprus-ge-itk-y-dam",
+      "name": "Geçitköy Dam",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.329258,
+      "lng": 33.070928,
+      "location": "N. Cyprus, Asia",
+      "condition": "Dam in Lapithos",
+      "summary": "Geçitköy Dam — Dam in Lapithos, Northern Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Geçitköy_Dam",
+      "notability": 24
+    },
+    {
+      "id": "n-cyprus-eleftheria-square",
+      "name": "Eleftheria square",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.170253,
+      "lng": 33.359471,
+      "location": "N. Cyprus, Asia",
+      "condition": "Main square in central Nicosia, Cyprus",
+      "summary": "Eleftheria square — Main square in central Nicosia, Cyprus.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eleftheria_square",
+      "notability": 32
     }
   ]
 }

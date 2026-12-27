@@ -2,7 +2,7 @@
   "slug": "diyarbakir",
   "name": "Diyarbakır",
   "nation": "Southeastern Anatolia",
-  "tagline": "Southeastern Anatolia · 12 Notable Landmarks",
+  "tagline": "Southeastern Anatolia · 13 Notable Landmarks",
   "bbox": [
     39.1149,
     37.3757,
@@ -41,6 +41,27 @@
       "notability": 71
     },
     {
+      "id": "diyarbakir-diyarbak-r-fortress",
+      "name": "Diyarbakır Fortress",
+      "built": 297,
+      "yearDisplay": "297",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "ancient",
+      "lat": 37.910861,
+      "lng": 40.227278,
+      "condition": "Fortress in the city of Diyarbakır, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Diyarbakır",
+      "notability": 62,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fortifications of Diyarbakır",
+      "location": "Diyarbakır, Southeastern Anatolia",
+      "summary": "Diyarbakır Fortress — Fortress in the city of Diyarbakır, Turkey."
+    },
+    {
       "id": "diyarbakir-meryem-ana-kilisesi",
       "name": "Meryem Ana Kilisesi",
       "built": 300,
@@ -60,6 +81,26 @@
       "aliases": "St. Mary Church, Diyarbakır",
       "location": "Diyarbakır, Southeastern Anatolia",
       "summary": "Meryem Ana Kilisesi — Church in Diyarbakır, Turkey."
+    },
+    {
+      "id": "diyarbakir-dicle-bridge",
+      "name": "Dicle Bridge",
+      "built": 1065,
+      "yearDisplay": "1065",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 37.88719,
+      "lng": 40.22882,
+      "condition": "Bridge in Diyarbakır, southeastern Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dicle_Bridge",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Diyarbakır, Southeastern Anatolia",
+      "summary": "Dicle Bridge — Bridge in Diyarbakır, southeastern Turkey."
     },
     {
       "id": "diyarbakir-great-mosque-of-diyarbak-r",
@@ -103,47 +144,6 @@
       "summary": "Şeyh Muhtar Mosque — Mosque in Diyarbakır, southeastern Turkey."
     },
     {
-      "id": "diyarbakir-dicle-bridge",
-      "name": "Dicle Bridge",
-      "built": 1065,
-      "yearDisplay": "1065",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "medieval",
-      "lat": 37.88719,
-      "lng": 40.22882,
-      "condition": "Bridge in Diyarbakır, southeastern Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dicle_Bridge",
-      "notability": 35,
-      "themes": [
-        "historic"
-      ],
-      "location": "Diyarbakır, Southeastern Anatolia",
-      "summary": "Dicle Bridge — Bridge in Diyarbakır, southeastern Turkey."
-    },
-    {
-      "id": "diyarbakir-diyarbak-r-fortress",
-      "name": "Diyarbakır Fortress",
-      "built": 297,
-      "yearDisplay": "297",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "ancient",
-      "lat": 37.910861,
-      "lng": 40.227278,
-      "condition": "Fortress in the city of Diyarbakır, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Diyarbakır",
-      "notability": 62,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Fortifications of Diyarbakır",
-      "location": "Diyarbakır, Southeastern Anatolia",
-      "summary": "Diyarbakır Fortress — Fortress in the city of Diyarbakır, Turkey."
-    },
-    {
       "id": "diyarbakir-st-giragos-armenian-church",
       "name": "St. Giragos Armenian Church",
       "built": 1850,
@@ -164,22 +164,25 @@
       "summary": "St. Giragos Armenian Church — Armenian Orthodox Church in Diyarbakır, Turkey."
     },
     {
-      "id": "diyarbakir-karakaya-dam",
-      "name": "Karakaya Dam",
-      "built": 1987,
-      "yearDisplay": "1987",
+      "id": "diyarbakir-hevsel-gardens",
+      "name": "Hevsel Gardens",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "natural",
+      "themes": [
+        "nature",
+        "historic"
+      ],
       "era": "modern",
-      "lat": 38.22652,
-      "lng": 39.1357,
-      "condition": "Dam in Euphrates, Diyarbakır, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karakaya_Dam",
-      "notability": 53,
-      "themes": [],
+      "lat": 37.9075,
+      "lng": 40.2475,
       "location": "Diyarbakır, Southeastern Anatolia",
-      "summary": "Karakaya Dam — Dam in Euphrates, Diyarbakır, Turkey."
+      "condition": "Ancient gardens between the walls of Diyarbakır and the Tigris",
+      "summary": "Hevsel Gardens — Ancient gardens between the walls of Diyarbakır and the Tigris.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hevsel_Gardens",
+      "notability": 50
     },
     {
       "id": "diyarbakir-diyarbak-r-prison",
@@ -200,22 +203,22 @@
       "summary": "Diyarbakır Prison — Prison in Diyarbakır, Turkey."
     },
     {
-      "id": "diyarbakir-batman-dam",
-      "name": "Batman Dam",
-      "built": 1999,
-      "yearDisplay": "1999",
+      "id": "diyarbakir-karakaya-dam",
+      "name": "Karakaya Dam",
+      "built": 1987,
+      "yearDisplay": "1987",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "era": "modern",
-      "lat": 38.16053,
-      "lng": 41.20252,
-      "condition": "Dam in Diyarbakır, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Batman_Dam",
-      "notability": 30,
+      "lat": 38.22652,
+      "lng": 39.1357,
+      "condition": "Dam in Euphrates, Diyarbakır, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karakaya_Dam",
+      "notability": 53,
       "themes": [],
       "location": "Diyarbakır, Southeastern Anatolia",
-      "summary": "Batman Dam — Dam in Diyarbakır, Turkey."
+      "summary": "Karakaya Dam — Dam in Euphrates, Diyarbakır, Turkey."
     },
     {
       "id": "diyarbakir-dicle-dam",
@@ -234,6 +237,24 @@
       "themes": [],
       "location": "Diyarbakır, Southeastern Anatolia",
       "summary": "Dicle Dam — Dam in Diyarbakır, Turkey."
+    },
+    {
+      "id": "diyarbakir-batman-dam",
+      "name": "Batman Dam",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 38.16053,
+      "lng": 41.20252,
+      "condition": "Dam in Diyarbakır, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Batman_Dam",
+      "notability": 30,
+      "themes": [],
+      "location": "Diyarbakır, Southeastern Anatolia",
+      "summary": "Batman Dam — Dam in Diyarbakır, Turkey."
     },
     {
       "id": "diyarbakir-diyarbak-r-stadium",

@@ -2,7 +2,7 @@
   "slug": "slovakia",
   "name": "Slovakia",
   "nation": "Europe",
-  "tagline": "Europe · 102 Notable Landmarks",
+  "tagline": "Europe · 103 Notable Landmarks",
   "description": "Explore 10 iconic landmarks in Slovakia (Europe) in 3D.",
   "bbox": [
     16.8654,
@@ -62,6 +62,47 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "slovakia-castra-gerulata",
+      "name": "Castra Gerulata",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 48.056111,
+      "lng": 17.149722,
+      "location": "Slovakia, Europe",
+      "condition": "Roman military camp in Rusovce, Bratislava, Slovakia",
+      "summary": "Castra Gerulata — Roman military camp in Rusovce, Bratislava, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gerulata",
+      "notability": 37
+    },
+    {
+      "id": "slovakia-bojnice-castle",
+      "name": "Bojnice Castle",
+      "built": 1113,
+      "yearDisplay": "1113",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.779963,
+      "lng": 18.577688,
+      "location": "Slovakia, Europe",
+      "condition": "Fairy-tale castle in Bojnice",
+      "summary": "Bojnice Castle — Fairy-tale castle in Bojnice, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bojnice_Castle",
+      "notability": 70
+    },
     {
       "id": "slovakia-beckov-castle",
       "name": "Beckov Castle",
@@ -183,6 +224,26 @@
       "summary": "Orava Castle — Castle in Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orava_Castle",
       "notability": 67
+    },
+    {
+      "id": "slovakia-ari-castle",
+      "name": "Šariš Castle",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 49.052222,
+      "lng": 21.176111,
+      "location": "Slovakia, Europe",
+      "condition": "Castle",
+      "summary": "Šariš Castle — Castle in Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Šariš_Castle",
+      "notability": 36
     },
     {
       "id": "slovakia-assumption-of-mary-church",
@@ -327,25 +388,25 @@
       "notability": 46
     },
     {
-      "id": "slovakia-saint-nicholas-concathedral",
-      "name": "Saint Nicholas Concathedral",
-      "aliases": "Co-Cathedral of Saint Nicholas, Prešov",
-      "built": 1515,
-      "yearDisplay": "1515",
+      "id": "slovakia-vlkol-nec",
+      "name": "Vlkolínec",
+      "built": 1376,
+      "yearDisplay": "1376",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "ancient",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
-      "era": "renaissance",
-      "lat": 48.998087,
-      "lng": 21.239847,
+      "era": "medieval",
+      "lat": 49.0397,
+      "lng": 19.2784,
       "location": "Slovakia, Europe",
-      "condition": "Co-cathedral in Prešov, Slovakia",
-      "summary": "Saint Nicholas Concathedral — Co-cathedral in Prešov, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Co-Cathedral_of_Saint_Nicholas,_Prešov",
-      "notability": 38
+      "condition": "UNESCO World Heritage Site · Slovak village",
+      "summary": "Vlkolínec — UNESCO World Heritage Site · Slovak village in Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vlkolínec",
+      "notability": 101
     },
     {
       "id": "slovakia-cathedral-of-st-elizabeth",
@@ -551,6 +612,48 @@
       "notability": 37
     },
     {
+      "id": "slovakia-saint-nicholas-concathedral",
+      "name": "Saint Nicholas Concathedral",
+      "aliases": "Co-Cathedral of Saint Nicholas, Prešov",
+      "built": 1515,
+      "yearDisplay": "1515",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 48.998087,
+      "lng": 21.239847,
+      "location": "Slovakia, Europe",
+      "condition": "Co-cathedral in Prešov, Slovakia",
+      "summary": "Saint Nicholas Concathedral — Co-cathedral in Prešov, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Co-Cathedral_of_Saint_Nicholas,_Prešov",
+      "notability": 38
+    },
+    {
+      "id": "slovakia-wooden-churches-of-the-slovak-carpathians",
+      "name": "Wooden churches of the Slovak Carpathians",
+      "built": 1550,
+      "yearDisplay": "16th–18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 49.336111,
+      "lng": 19.558333,
+      "location": "Slovakia, Europe",
+      "condition": "UNESCO World Heritage Site in Slovakia that consists of nine wooden churches",
+      "summary": "Wooden churches of the Slovak Carpathians — UNESCO World Heritage Site in Slovakia that consists of nine wooden churches.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wooden_churches_of_the_Slovak_Carpathians",
+      "notability": 89
+    },
+    {
       "id": "slovakia-nov-z-mok",
       "name": "Nový zámok",
       "built": 1571,
@@ -591,27 +694,6 @@
       "notability": 34
     },
     {
-      "id": "slovakia-summer-archbishop-s-palace",
-      "name": "Summer Archbishop's Palace",
-      "aliases": "Episcopal Summer Palace, Bratislava",
-      "built": 1765,
-      "yearDisplay": "1765",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 48.1525,
-      "lng": 17.109444,
-      "location": "Slovakia, Europe",
-      "condition": "Palace in Bratislava",
-      "summary": "Summer Archbishop's Palace — Palace in Bratislava, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Episcopal_Summer_Palace,_Bratislava",
-      "notability": 42
-    },
-    {
       "id": "slovakia-st-john-the-baptist-cathedral",
       "name": "St. John the Baptist Cathedral",
       "built": 1629,
@@ -630,6 +712,26 @@
       "summary": "St. John the Baptist Cathedral — Cathedral in Trnava, Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._John_the_Baptist_Cathedral_(Trnava)",
       "notability": 38
+    },
+    {
+      "id": "slovakia-chatam-sofer-memorial",
+      "name": "Chatam Sofer Memorial",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 48.14189,
+      "lng": 17.09188,
+      "location": "Slovakia, Europe",
+      "condition": "Cemetery in Bratislava, Slovakia",
+      "summary": "Chatam Sofer Memorial — Cemetery in Bratislava, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial",
+      "notability": 37
     },
     {
       "id": "slovakia-st-nicholas-church",
@@ -714,6 +816,27 @@
       "notability": 62
     },
     {
+      "id": "slovakia-summer-archbishop-s-palace",
+      "name": "Summer Archbishop's Palace",
+      "aliases": "Episcopal Summer Palace, Bratislava",
+      "built": 1765,
+      "yearDisplay": "1765",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 48.1525,
+      "lng": 17.109444,
+      "location": "Slovakia, Europe",
+      "condition": "Palace in Bratislava",
+      "summary": "Summer Archbishop's Palace — Palace in Bratislava, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Episcopal_Summer_Palace,_Bratislava",
+      "notability": 42
+    },
+    {
       "id": "slovakia-primate-s-palace",
       "name": "Primate's Palace",
       "aliases": "Primate's Palace, Bratislava",
@@ -776,64 +899,6 @@
       "notability": 48
     },
     {
-      "id": "slovakia-castra-gerulata",
-      "name": "Castra Gerulata",
-      "built": 150,
-      "yearDisplay": "2nd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 48.056111,
-      "lng": 17.149722,
-      "location": "Slovakia, Europe",
-      "condition": "Roman military camp in Rusovce, Bratislava, Slovakia",
-      "summary": "Castra Gerulata — Roman military camp in Rusovce, Bratislava, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gerulata",
-      "notability": 37
-    },
-    {
-      "id": "slovakia-chatam-sofer-memorial",
-      "name": "Chatam Sofer Memorial",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 48.14189,
-      "lng": 17.09188,
-      "location": "Slovakia, Europe",
-      "condition": "Cemetery in Bratislava, Slovakia",
-      "summary": "Chatam Sofer Memorial — Cemetery in Bratislava, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chatam_Sofer_Memorial",
-      "notability": 37
-    },
-    {
-      "id": "slovakia-eurovea-tower",
-      "name": "Eurovea Tower",
-      "built": 2023,
-      "yearDisplay": "2023",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 48.139808,
-      "lng": 17.12723,
-      "location": "Slovakia, Europe",
-      "condition": "First skyscraper in Bratislava",
-      "summary": "Eurovea Tower — First skyscraper in Bratislava, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurovea_Tower",
-      "notability": 36
-    },
-    {
       "id": "slovakia-havr-nok",
       "name": "Havránok",
       "built": 1850,
@@ -872,42 +937,6 @@
       "notability": 45
     },
     {
-      "id": "slovakia-slovak-radio-building",
-      "name": "Slovak Radio Building",
-      "built": 1983,
-      "yearDisplay": "1967–1983",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 48.154167,
-      "lng": 17.114167,
-      "location": "Slovakia, Europe",
-      "condition": "Inverted pyramid-shaped concert hall & broadcasting center",
-      "summary": "Slovak Radio Building — Inverted pyramid-shaped concert hall & broadcasting center in Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Slovak_Radio_Building",
-      "notability": 34
-    },
-    {
-      "id": "slovakia-star-most",
-      "name": "Starý most",
-      "built": 1945,
-      "yearDisplay": "1945",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 48.138361,
-      "lng": 17.117278,
-      "location": "Slovakia, Europe",
-      "condition": "Bridge over Danube in Bratislava",
-      "summary": "Starý most — Bridge over Danube in Bratislava, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Starý_most",
-      "notability": 36
-    },
-    {
       "id": "slovakia-tren-n-castle",
       "name": "Trenčín Castle",
       "built": 1850,
@@ -928,48 +957,6 @@
       "notability": 58
     },
     {
-      "id": "slovakia-vlkol-nec",
-      "name": "Vlkolínec",
-      "built": 1376,
-      "yearDisplay": "1376",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 49.0397,
-      "lng": 19.2784,
-      "location": "Slovakia, Europe",
-      "condition": "UNESCO World Heritage Site · Slovak village",
-      "summary": "Vlkolínec — UNESCO World Heritage Site · Slovak village in Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vlkolínec",
-      "notability": 101
-    },
-    {
-      "id": "slovakia-wooden-churches-of-the-slovak-carpathians",
-      "name": "Wooden churches of the Slovak Carpathians",
-      "built": 1550,
-      "yearDisplay": "16th–18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 49.336111,
-      "lng": 19.558333,
-      "location": "Slovakia, Europe",
-      "condition": "UNESCO World Heritage Site in Slovakia that consists of nine wooden churches",
-      "summary": "Wooden churches of the Slovak Carpathians — UNESCO World Heritage Site in Slovakia that consists of nine wooden churches.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wooden_churches_of_the_Slovak_Carpathians",
-      "notability": 89
-    },
-    {
       "id": "slovakia-erven-kame-castle",
       "name": "Červený Kameň Castle",
       "built": 1850,
@@ -988,88 +975,6 @@
       "summary": "Červený Kameň Castle — Castle in Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Červený_Kameň_Castle",
       "notability": 45
-    },
-    {
-      "id": "slovakia-ari-castle",
-      "name": "Šariš Castle",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 49.052222,
-      "lng": 21.176111,
-      "location": "Slovakia, Europe",
-      "condition": "Castle",
-      "summary": "Šariš Castle — Castle in Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Šariš_Castle",
-      "notability": 36
-    },
-    {
-      "id": "slovakia-tadi-n-1-fc-tatran-pre-ov",
-      "name": "Štadión 1. FC Tatran Prešov",
-      "aliases": "Futbal Tatran Arena",
-      "built": 1907,
-      "yearDisplay": "1907",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 49.006667,
-      "lng": 21.234444,
-      "location": "Slovakia, Europe",
-      "condition": "Football stadium",
-      "summary": "Štadión 1. FC Tatran Prešov — Football stadium in Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Futbal_Tatran_Arena",
-      "notability": 34
-    },
-    {
-      "id": "slovakia-tadi-n-pasienky",
-      "name": "Štadión Pasienky",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.166111,
-      "lng": 17.141111,
-      "location": "Slovakia, Europe",
-      "condition": "Multi-purpose stadium in Bratislava, Slovakia",
-      "summary": "Štadión Pasienky — Multi-purpose stadium in Bratislava, Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Štadión_Pasienky",
-      "notability": 43
-    },
-    {
-      "id": "slovakia-tadi-n-na-sihoti",
-      "name": "Štadión na Sihoti",
-      "aliases": "Štadión Sihoť",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.898611,
-      "lng": 18.044722,
-      "location": "Slovakia, Europe",
-      "condition": "Football stadium",
-      "summary": "Štadión na Sihoti — Football stadium in Slovakia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Štadión_Sihoť",
-      "notability": 35
     },
     {
       "id": "slovakia-dev-n-castle",
@@ -1171,6 +1076,27 @@
       "summary": "Rusovce mansion — Castle in Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rusovce_Mansion",
       "notability": 39
+    },
+    {
+      "id": "slovakia-tadi-n-1-fc-tatran-pre-ov",
+      "name": "Štadión 1. FC Tatran Prešov",
+      "aliases": "Futbal Tatran Arena",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.006667,
+      "lng": 21.234444,
+      "location": "Slovakia, Europe",
+      "condition": "Football stadium",
+      "summary": "Štadión 1. FC Tatran Prešov — Football stadium in Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Futbal_Tatran_Arena",
+      "notability": 34
     },
     {
       "id": "slovakia-church-of-st-elisabeth",
@@ -1315,6 +1241,24 @@
       "summary": "Skalnate Pleso observatory — Astronomical observatory in Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Skalnaté_pleso_Observatory",
       "notability": 38
+    },
+    {
+      "id": "slovakia-star-most",
+      "name": "Starý most",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 48.138361,
+      "lng": 17.117278,
+      "location": "Slovakia, Europe",
+      "condition": "Bridge over Danube in Bratislava",
+      "summary": "Starý most — Bridge over Danube in Bratislava, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Starý_most",
+      "notability": 36
     },
     {
       "id": "slovakia-slovak-national-gallery",
@@ -1660,6 +1604,27 @@
       "notability": 51
     },
     {
+      "id": "slovakia-tadi-n-na-sihoti",
+      "name": "Štadión na Sihoti",
+      "aliases": "Štadión Sihoť",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.898611,
+      "lng": 18.044722,
+      "location": "Slovakia, Europe",
+      "condition": "Football stadium",
+      "summary": "Štadión na Sihoti — Football stadium in Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Štadión_Sihoť",
+      "notability": 35
+    },
+    {
       "id": "slovakia-bratislava-zoo",
       "name": "Bratislava Zoo",
       "built": 1960,
@@ -1698,6 +1663,26 @@
       "summary": "Slovak National Museum — National museum of the Slovak Republic in Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Slovak_National_Museum",
       "notability": 54
+    },
+    {
+      "id": "slovakia-tadi-n-pasienky",
+      "name": "Štadión Pasienky",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.166111,
+      "lng": 17.141111,
+      "location": "Slovakia, Europe",
+      "condition": "Multi-purpose stadium in Bratislava, Slovakia",
+      "summary": "Štadión Pasienky — Multi-purpose stadium in Bratislava, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Štadión_Pasienky",
+      "notability": 43
     },
     {
       "id": "slovakia-zempl-nska-rava",
@@ -1780,6 +1765,24 @@
       "summary": "Low Tatras National Park — National park in Central Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Low_Tatras_National_Park",
       "notability": 51
+    },
+    {
+      "id": "slovakia-slovak-radio-building",
+      "name": "Slovak Radio Building",
+      "built": 1983,
+      "yearDisplay": "1967–1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 48.154167,
+      "lng": 17.114167,
+      "location": "Slovakia, Europe",
+      "condition": "Inverted pyramid-shaped concert hall & broadcasting center",
+      "summary": "Slovak Radio Building — Inverted pyramid-shaped concert hall & broadcasting center in Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Slovak_Radio_Building",
+      "notability": 34
     },
     {
       "id": "slovakia-mal-fatra-national-park",
@@ -2124,6 +2127,24 @@
       "summary": "Košice football arena — Football stadium in Košice, Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Košická_futbalová_aréna",
       "notability": 43
+    },
+    {
+      "id": "slovakia-eurovea-tower",
+      "name": "Eurovea Tower",
+      "built": 2023,
+      "yearDisplay": "2023",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 48.139808,
+      "lng": 17.12723,
+      "location": "Slovakia, Europe",
+      "condition": "First skyscraper in Bratislava",
+      "summary": "Eurovea Tower — First skyscraper in Bratislava, Slovakia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurovea_Tower",
+      "notability": 36
     }
   ]
 }

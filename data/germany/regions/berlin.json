@@ -2,7 +2,7 @@
   "slug": "berlin",
   "name": "Berlin",
   "nation": "Eastern Germany",
-  "tagline": "Eastern Germany · 50 Notable Landmarks",
+  "tagline": "Eastern Germany · 52 Notable Landmarks",
   "bbox": [
     13.0916,
     52.342,
@@ -19,6 +19,47 @@
     "bearing": 0
   },
   "landmarks": [
+    {
+      "id": "berlin-pergamon-altar",
+      "name": "Pergamon Altar",
+      "built": -150,
+      "yearDisplay": "2nd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 52.521111,
+      "lng": 13.396944,
+      "location": "Berlin, Eastern Germany",
+      "condition": "Ancient Greek building from Pergamon, today in the Antikensammlung Berlin",
+      "summary": "Pergamon Altar — Ancient Greek building from Pergamon, today in the Antikensammlung Berlin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pergamon_Altar",
+      "notability": 73
+    },
+    {
+      "id": "berlin-alexanderplatz",
+      "name": "Alexanderplatz",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.521667,
+      "lng": 13.413611,
+      "location": "Berlin, Eastern Germany",
+      "condition": "Square in Berlin, Germany",
+      "summary": "Alexanderplatz — Square in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexanderplatz",
+      "notability": 85
+    },
     {
       "id": "berlin-marienkirche-berlin-mitte",
       "name": "Marienkirche (Berlin-Mitte)",
@@ -62,6 +103,26 @@
       "notability": 84
     },
     {
+      "id": "berlin-kurf-rstendamm",
+      "name": "Kurfürstendamm",
+      "built": 1542,
+      "yearDisplay": "1542",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 52.500833,
+      "lng": 13.312778,
+      "condition": "Street in Berlin, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurfürstendamm",
+      "notability": 65,
+      "themes": [
+        "historic"
+      ],
+      "location": "Berlin, Eastern Germany",
+      "summary": "Kurfürstendamm — Street in Berlin, Germany."
+    },
+    {
       "id": "berlin-gro-er-tiergarten",
       "name": "Großer Tiergarten",
       "aliases": "Tiergarten (park)",
@@ -84,6 +145,48 @@
       "notability": 74
     },
     {
+      "id": "berlin-unter-den-linden",
+      "name": "Unter den Linden",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.51658,
+      "lng": 13.381,
+      "location": "Berlin, Eastern Germany",
+      "condition": "Street in Berlin, Germany",
+      "summary": "Unter den Linden — Street in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unter_den_Linden",
+      "notability": 85
+    },
+    {
+      "id": "berlin-gendarmenmarkt",
+      "name": "Gendarmenmarkt",
+      "built": 1688,
+      "yearDisplay": "1688",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.513611,
+      "lng": 13.392778,
+      "location": "Berlin, Eastern Germany",
+      "condition": "Square in Berlin, Germany",
+      "summary": "Gendarmenmarkt — Square in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gendarmenmarkt",
+      "notability": 71
+    },
+    {
       "id": "berlin-french-cathedral",
       "name": "French Cathedral",
       "built": 1701,
@@ -103,6 +206,28 @@
       "aliases": "French Cathedral, Berlin",
       "location": "Berlin, Eastern Germany",
       "summary": "French Cathedral — Church in Berlin, Germany."
+    },
+    {
+      "id": "berlin-charlottenburg-palace",
+      "name": "Charlottenburg Palace",
+      "aliases": "Schloss Charlottenburg",
+      "built": 1713,
+      "yearDisplay": "1695–1713",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.521111,
+      "lng": 13.295833,
+      "location": "Berlin, Eastern Germany",
+      "condition": "Baroque palace in Berlin, Germany",
+      "summary": "Charlottenburg Palace — Baroque palace in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schloss_Charlottenburg",
+      "notability": 87
     },
     {
       "id": "berlin-pariser-platz",
@@ -145,6 +270,27 @@
       ],
       "location": "Berlin, Eastern Germany",
       "summary": "Bebelplatz — Square in Berlin, Germany."
+    },
+    {
+      "id": "berlin-berlin-state-opera",
+      "name": "Berlin State Opera",
+      "built": 1742,
+      "yearDisplay": "1742",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.516667,
+      "lng": 13.394722,
+      "location": "Berlin, Eastern Germany",
+      "condition": "German opera house in Berlin",
+      "summary": "Berlin State Opera — German opera house in Berlin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_State_Opera",
+      "notability": 72
     },
     {
       "id": "berlin-invalids-cemetery",
@@ -252,28 +398,6 @@
       "notability": 134
     },
     {
-      "id": "berlin-charlottenburg-palace",
-      "name": "Charlottenburg Palace",
-      "aliases": "Schloss Charlottenburg",
-      "built": 1713,
-      "yearDisplay": "1695–1713",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.521111,
-      "lng": 13.295833,
-      "location": "Berlin, Eastern Germany",
-      "condition": "Baroque palace in Berlin, Germany",
-      "summary": "Charlottenburg Palace — Baroque palace in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schloss_Charlottenburg",
-      "notability": 87
-    },
-    {
       "id": "berlin-museum-f-r-naturkunde-leibniz-institute-for-evolution-and-bi",
       "name": "Museum für Naturkunde - Leibniz Institute for Evolution and Biodiversity Science",
       "built": 1810,
@@ -358,212 +482,6 @@
       "notability": 72
     },
     {
-      "id": "berlin-berlin-zoological-garden",
-      "name": "Berlin Zoological Garden",
-      "built": 1844,
-      "yearDisplay": "1844",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.508333,
-      "lng": 13.3375,
-      "location": "Berlin, Eastern Germany",
-      "condition": "Zoo in Berlin, Germany",
-      "summary": "Berlin Zoological Garden — Zoo in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_Zoo",
-      "notability": 87
-    },
-    {
-      "id": "berlin-avus",
-      "name": "AVUS",
-      "built": 1921,
-      "yearDisplay": "1921",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 52.480556,
-      "lng": 13.251389,
-      "condition": "Highway part and former race track in Berlin, Germany",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/AVUS",
-      "notability": 65,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Berlin, Eastern Germany",
-      "summary": "AVUS — Highway part and former race track in Berlin, Germany."
-    },
-    {
-      "id": "berlin-alexanderplatz",
-      "name": "Alexanderplatz",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 52.521667,
-      "lng": 13.413611,
-      "location": "Berlin, Eastern Germany",
-      "condition": "Square in Berlin, Germany",
-      "summary": "Alexanderplatz — Square in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexanderplatz",
-      "notability": 85
-    },
-    {
-      "id": "berlin-berlin-modernism-housing-estates",
-      "name": "Berlin Modernism Housing Estates",
-      "built": 1934,
-      "yearDisplay": "1913–1934",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.448333,
-      "lng": 13.45,
-      "location": "Berlin, Eastern Germany",
-      "condition": "UNESCO World Heritage Site · Six housing estates in Berlin, Germany",
-      "summary": "Berlin Modernism Housing Estates — UNESCO World Heritage Site · Six housing estates in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_Modernism_Housing_Estates",
-      "notability": 90
-    },
-    {
-      "id": "berlin-berlin-state-opera",
-      "name": "Berlin State Opera",
-      "built": 1742,
-      "yearDisplay": "1742",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.516667,
-      "lng": 13.394722,
-      "location": "Berlin, Eastern Germany",
-      "condition": "German opera house in Berlin",
-      "summary": "Berlin State Opera — German opera house in Berlin.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_State_Opera",
-      "notability": 72
-    },
-    {
-      "id": "berlin-deutsche-oper-berlin",
-      "name": "Deutsche Oper Berlin",
-      "built": 1912,
-      "yearDisplay": "1912",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 52.512778,
-      "lng": 13.308333,
-      "condition": "Opera house in Berlin, Germany",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deutsche_Oper_Berlin",
-      "notability": 60,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Berlin, Eastern Germany",
-      "summary": "Deutsche Oper Berlin — Opera house in Berlin, Germany."
-    },
-    {
-      "id": "berlin-gendarmenmarkt",
-      "name": "Gendarmenmarkt",
-      "built": 1688,
-      "yearDisplay": "1688",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.513611,
-      "lng": 13.392778,
-      "location": "Berlin, Eastern Germany",
-      "condition": "Square in Berlin, Germany",
-      "summary": "Gendarmenmarkt — Square in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gendarmenmarkt",
-      "notability": 71
-    },
-    {
-      "id": "berlin-kurf-rstendamm",
-      "name": "Kurfürstendamm",
-      "built": 1542,
-      "yearDisplay": "1542",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "renaissance",
-      "lat": 52.500833,
-      "lng": 13.312778,
-      "condition": "Street in Berlin, Germany",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurfürstendamm",
-      "notability": 65,
-      "themes": [
-        "historic"
-      ],
-      "location": "Berlin, Eastern Germany",
-      "summary": "Kurfürstendamm — Street in Berlin, Germany."
-    },
-    {
-      "id": "berlin-museum-island",
-      "name": "Museum Island",
-      "built": 1930,
-      "yearDisplay": "1830–1930",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.521389,
-      "lng": 13.395556,
-      "location": "Berlin, Eastern Germany",
-      "condition": "UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin",
-      "summary": "Museum Island — UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_Island",
-      "notability": 118
-    },
-    {
-      "id": "berlin-pfaueninsel",
-      "name": "Pfaueninsel",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "industrial",
-      "lat": 52.434444,
-      "lng": 13.130833,
-      "condition": "UNESCO World Heritage Site · Island in the River Havel in Berlin, Germany",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pfaueninsel",
-      "notability": 69,
-      "themes": [
-        "historic"
-      ],
-      "location": "Berlin, Eastern Germany",
-      "summary": "Pfaueninsel — UNESCO World Heritage Site · Island in the River Havel in Berlin, Germany."
-    },
-    {
       "id": "berlin-potsdamer-platz",
       "name": "Potsdamer Platz",
       "built": 1831,
@@ -585,10 +503,10 @@
       "notability": 86
     },
     {
-      "id": "berlin-unter-den-linden",
-      "name": "Unter den Linden",
-      "built": 1650,
-      "yearDisplay": "17th century",
+      "id": "berlin-berlin-zoological-garden",
+      "name": "Berlin Zoological Garden",
+      "built": 1844,
+      "yearDisplay": "1844",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -596,14 +514,34 @@
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
-      "lat": 52.51658,
-      "lng": 13.381,
+      "era": "industrial",
+      "lat": 52.508333,
+      "lng": 13.3375,
       "location": "Berlin, Eastern Germany",
-      "condition": "Street in Berlin, Germany",
-      "summary": "Unter den Linden — Street in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unter_den_Linden",
-      "notability": 85
+      "condition": "Zoo in Berlin, Germany",
+      "summary": "Berlin Zoological Garden — Zoo in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_Zoo",
+      "notability": 87
+    },
+    {
+      "id": "berlin-pfaueninsel",
+      "name": "Pfaueninsel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 52.434444,
+      "lng": 13.130833,
+      "condition": "UNESCO World Heritage Site · Island in the River Havel in Berlin, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pfaueninsel",
+      "notability": 69,
+      "themes": [
+        "historic"
+      ],
+      "location": "Berlin, Eastern Germany",
+      "summary": "Pfaueninsel — UNESCO World Heritage Site · Island in the River Havel in Berlin, Germany."
     },
     {
       "id": "berlin-neues-museum",
@@ -819,6 +757,88 @@
       "notability": 103
     },
     {
+      "id": "berlin-deutsche-oper-berlin",
+      "name": "Deutsche Oper Berlin",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.512778,
+      "lng": 13.308333,
+      "condition": "Opera house in Berlin, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deutsche_Oper_Berlin",
+      "notability": 60,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Berlin, Eastern Germany",
+      "summary": "Deutsche Oper Berlin — Opera house in Berlin, Germany."
+    },
+    {
+      "id": "berlin-avus",
+      "name": "AVUS",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 52.480556,
+      "lng": 13.251389,
+      "condition": "Highway part and former race track in Berlin, Germany",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/AVUS",
+      "notability": 65,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Berlin, Eastern Germany",
+      "summary": "AVUS — Highway part and former race track in Berlin, Germany."
+    },
+    {
+      "id": "berlin-museum-island",
+      "name": "Museum Island",
+      "built": 1930,
+      "yearDisplay": "1830–1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.521389,
+      "lng": 13.395556,
+      "location": "Berlin, Eastern Germany",
+      "condition": "UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin",
+      "summary": "Museum Island — UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_Island",
+      "notability": 118
+    },
+    {
+      "id": "berlin-berlin-modernism-housing-estates",
+      "name": "Berlin Modernism Housing Estates",
+      "built": 1934,
+      "yearDisplay": "1913–1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.448333,
+      "lng": 13.45,
+      "location": "Berlin, Eastern Germany",
+      "condition": "UNESCO World Heritage Site · Six housing estates in Berlin, Germany",
+      "summary": "Berlin Modernism Housing Estates — UNESCO World Heritage Site · Six housing estates in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_Modernism_Housing_Estates",
+      "notability": 90
+    },
+    {
       "id": "berlin-berlin-olympic-stadium",
       "name": "Berlin Olympic Stadium",
       "aliases": "Olympiastadion (Berlin)",
@@ -858,6 +878,26 @@
       ],
       "location": "Berlin, Eastern Germany",
       "summary": "Schwerbelastungskörper — Concrete cylinder in Berlin, Germany, built by Albert Speer during the Nazi era for test purposes."
+    },
+    {
+      "id": "berlin-f-hrerbunker",
+      "name": "Führerbunker",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": 1947,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 52.5125,
+      "lng": 13.3815,
+      "location": "Berlin, Eastern Germany",
+      "condition": "Underground bunker of Adolf Hitler in Berlin",
+      "summary": "Führerbunker — Underground bunker of Adolf Hitler in Berlin.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Führerbunker",
+      "notability": 79
     },
     {
       "id": "berlin-soviet-war-memorial-q32660126",

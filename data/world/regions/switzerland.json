@@ -2,7 +2,7 @@
   "slug": "switzerland",
   "name": "Switzerland",
   "nation": "Europe",
-  "tagline": "Europe · 102 Notable Landmarks",
+  "tagline": "Europe · 103 Notable Landmarks",
   "description": "Explore 11 iconic landmarks in Switzerland (Europe) in 3D.",
   "bbox": [
     5.9715,
@@ -267,24 +267,26 @@
       "notability": 86
     },
     {
-      "id": "switzerland-lausanne-cathedral",
-      "name": "Lausanne Cathedral",
-      "built": 1235,
-      "yearDisplay": "1170–1235",
+      "id": "switzerland-old-city-of-bern",
+      "name": "Old City of Bern",
+      "aliases": "Old City (Bern)",
+      "built": 1191,
+      "yearDisplay": "1191",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "ancient",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
       "era": "medieval",
-      "lat": 46.5225,
-      "lng": 6.635556,
+      "lat": 46.948056,
+      "lng": 7.450278,
       "location": "Switzerland, Europe",
-      "condition": "Cathedral of the Swiss Reformed Church",
-      "summary": "Lausanne Cathedral — Cathedral of the Swiss Reformed Church in Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lausanne_Cathedral",
-      "notability": 57
+      "condition": "Old town of Bern, Switzerland and UNESCO World Heritage Site",
+      "summary": "Old City of Bern — Old town of Bern, Switzerland and UNESCO World Heritage Site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_City_(Bern)",
+      "notability": 79
     },
     {
       "id": "switzerland-zytglogge",
@@ -305,6 +307,68 @@
       "summary": "Zytglogge — Medieval clock tower with astronomical clock and carillon in the city of Bern, Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zytglogge",
       "notability": 61
+    },
+    {
+      "id": "switzerland-lausanne-cathedral",
+      "name": "Lausanne Cathedral",
+      "built": 1235,
+      "yearDisplay": "1170–1235",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 46.5225,
+      "lng": 6.635556,
+      "location": "Switzerland, Europe",
+      "condition": "Cathedral of the Swiss Reformed Church",
+      "summary": "Lausanne Cathedral — Cathedral of the Swiss Reformed Church in Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lausanne_Cathedral",
+      "notability": 57
+    },
+    {
+      "id": "switzerland-three-castles-of-bellinzona",
+      "name": "Three Castles of Bellinzona",
+      "built": 1250,
+      "yearDisplay": "13th–15th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 46.192778,
+      "lng": 9.022222,
+      "location": "Switzerland, Europe",
+      "condition": "UNESCO World Heritage Site · Complex of multiple built objects",
+      "summary": "Three Castles of Bellinzona — UNESCO World Heritage Site · Complex of multiple built objects in Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castles_of_Bellinzona",
+      "notability": 76
+    },
+    {
+      "id": "switzerland-chapel-bridge",
+      "name": "Chapel Bridge",
+      "aliases": "Kapellbrücke",
+      "built": 1360,
+      "yearDisplay": "c. 1360",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 47.051633,
+      "lng": 8.307533,
+      "location": "Switzerland, Europe",
+      "condition": "Historic wooden bridge over the Reuss River in the city of Lucerne, Switzerland",
+      "summary": "Chapel Bridge — Historic wooden bridge over the Reuss River in the city of Lucerne, Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kapellbrücke",
+      "notability": 70
     },
     {
       "id": "switzerland-kunstmuseum-basel",
@@ -369,106 +433,6 @@
       "notability": 68
     },
     {
-      "id": "switzerland-brusio-spiral-viaduct",
-      "name": "Brusio spiral viaduct",
-      "built": 1908,
-      "yearDisplay": "1908",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 46.253889,
-      "lng": 10.127778,
-      "location": "Switzerland, Europe",
-      "condition": "Single-track nine-arched stone spiral Rhaetian railway viaduct, opened 1908 south of Brusio in the canton of Grisons in eastern Switzerland",
-      "summary": "Brusio spiral viaduct — Single-track nine-arched stone spiral Rhaetian railway viaduct, opened 1908 south of Brusio in the canton of Grisons in eastern Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brusio_spiral_viaduct",
-      "notability": 55
-    },
-    {
-      "id": "switzerland-chapel-bridge",
-      "name": "Chapel Bridge",
-      "aliases": "Kapellbrücke",
-      "built": 1360,
-      "yearDisplay": "c. 1360",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 47.051633,
-      "lng": 8.307533,
-      "location": "Switzerland, Europe",
-      "condition": "Historic wooden bridge over the Reuss River in the city of Lucerne, Switzerland",
-      "summary": "Chapel Bridge — Historic wooden bridge over the Reuss River in the city of Lucerne, Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kapellbrücke",
-      "notability": 70
-    },
-    {
-      "id": "switzerland-circuit-bremgarten",
-      "name": "Circuit Bremgarten",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 46.95,
-      "lng": 7.410833,
-      "location": "Switzerland, Europe",
-      "condition": "Swiss race track",
-      "summary": "Circuit Bremgarten — Swiss race track in Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Bremgarten",
-      "notability": 57
-    },
-    {
-      "id": "switzerland-contra-dam",
-      "name": "Contra Dam",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 46.1966,
-      "lng": 8.84824,
-      "location": "Switzerland, Europe",
-      "condition": "Dam in Ticino, Switzerland",
-      "summary": "Contra Dam — Dam in Ticino, Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Contra_Dam",
-      "notability": 50
-    },
-    {
-      "id": "switzerland-glarus-thrust",
-      "name": "Glarus thrust",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 46.91667,
-      "lng": 9.25,
-      "location": "Switzerland, Europe",
-      "condition": "UNESCO World Heritage Site · Thrust fault in the Glarus Alps, Switzerland",
-      "summary": "Glarus thrust — UNESCO World Heritage Site · Thrust fault in the Glarus Alps, Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glarus_thrust",
-      "notability": 78
-    },
-    {
       "id": "switzerland-lavaux",
       "name": "Lavaux",
       "built": 1850,
@@ -490,46 +454,6 @@
       "notability": 95
     },
     {
-      "id": "switzerland-l-tschberg-base-tunnel",
-      "name": "Lötschberg Base Tunnel",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 46.5794,
-      "lng": 7.64917,
-      "location": "Switzerland, Europe",
-      "condition": "34.6km tunnel opened in 2007",
-      "summary": "Lötschberg Base Tunnel — 34.6km tunnel opened in 2007 in Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lötschberg_Base_Tunnel",
-      "notability": 57
-    },
-    {
-      "id": "switzerland-old-city-of-bern",
-      "name": "Old City of Bern",
-      "aliases": "Old City (Bern)",
-      "built": 1191,
-      "yearDisplay": "1191",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 46.948056,
-      "lng": 7.450278,
-      "location": "Switzerland, Europe",
-      "condition": "Old town of Bern, Switzerland and UNESCO World Heritage Site",
-      "summary": "Old City of Bern — Old town of Bern, Switzerland and UNESCO World Heritage Site.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_City_(Bern)",
-      "notability": 79
-    },
-    {
       "id": "switzerland-the-architectural-work-of-le-corbusier",
       "name": "The Architectural Work of Le Corbusier",
       "built": 1850,
@@ -549,27 +473,6 @@
       "summary": "The Architectural Work of Le Corbusier — Serial World Heritage Site in seven countries around the world in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Architectural_Work_of_Le_Corbusier",
       "notability": 98
-    },
-    {
-      "id": "switzerland-three-castles-of-bellinzona",
-      "name": "Three Castles of Bellinzona",
-      "built": 1250,
-      "yearDisplay": "13th–15th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 46.192778,
-      "lng": 9.022222,
-      "location": "Switzerland, Europe",
-      "condition": "UNESCO World Heritage Site · Complex of multiple built objects",
-      "summary": "Three Castles of Bellinzona — UNESCO World Heritage Site · Complex of multiple built objects in Switzerland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castles_of_Bellinzona",
-      "notability": 76
     },
     {
       "id": "switzerland-villa-diodati",
@@ -713,6 +616,26 @@
       "notability": 62
     },
     {
+      "id": "switzerland-brusio-spiral-viaduct",
+      "name": "Brusio spiral viaduct",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 46.253889,
+      "lng": 10.127778,
+      "location": "Switzerland, Europe",
+      "condition": "Single-track nine-arched stone spiral Rhaetian railway viaduct, opened 1908 south of Brusio in the canton of Grisons in eastern Switzerland",
+      "summary": "Brusio spiral viaduct — Single-track nine-arched stone spiral Rhaetian railway viaduct, opened 1908 south of Brusio in the canton of Grisons in eastern Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brusio_spiral_viaduct",
+      "notability": 55
+    },
+    {
       "id": "switzerland-mus-e-d-art-et-d-histoire-gen-ve",
       "name": "Musée d’Art et d’Histoire Genève",
       "aliases": "Musée d'Art et d'Histoire (Geneva)",
@@ -776,6 +699,26 @@
       "notability": 64
     },
     {
+      "id": "switzerland-circuit-bremgarten",
+      "name": "Circuit Bremgarten",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 46.95,
+      "lng": 7.410833,
+      "location": "Switzerland, Europe",
+      "condition": "Swiss race track",
+      "summary": "Circuit Bremgarten — Swiss race track in Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Bremgarten",
+      "notability": 57
+    },
+    {
       "id": "switzerland-sphinx-observatory",
       "name": "Sphinx Observatory",
       "built": 1937,
@@ -833,6 +776,27 @@
       "summary": "National Redoubt — Defensive plan devised by the Swiss government against foreign invasion in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Redoubt_(Switzerland)",
       "notability": 53
+    },
+    {
+      "id": "switzerland-glarus-thrust",
+      "name": "Glarus thrust",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 46.91667,
+      "lng": 9.25,
+      "location": "Switzerland, Europe",
+      "condition": "UNESCO World Heritage Site · Thrust fault in the Glarus Alps, Switzerland",
+      "summary": "Glarus thrust — UNESCO World Heritage Site · Thrust fault in the Glarus Alps, Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glarus_thrust",
+      "notability": 78
     },
     {
       "id": "switzerland-aletsch-glacier",
@@ -1877,6 +1841,26 @@
       "notability": 52
     },
     {
+      "id": "switzerland-gotthard-pass",
+      "name": "Gotthard Pass",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 46.559167,
+      "lng": 8.561667,
+      "location": "Switzerland, Europe",
+      "condition": "High mountain pass in Switzerland",
+      "summary": "Gotthard Pass — High mountain pass in Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gotthard_Pass",
+      "notability": 77
+    },
+    {
       "id": "switzerland-grande-dixence-dam",
       "name": "Grande Dixence dam",
       "built": 1961,
@@ -1895,6 +1879,24 @@
       "summary": "Grande Dixence dam — Concrete gravity dam on the Dixence River in Hérémence in the canton of Valais, Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grande_Dixence_Dam",
       "notability": 53
+    },
+    {
+      "id": "switzerland-contra-dam",
+      "name": "Contra Dam",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 46.1966,
+      "lng": 8.84824,
+      "location": "Switzerland, Europe",
+      "condition": "Dam in Ticino, Switzerland",
+      "summary": "Contra Dam — Dam in Ticino, Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Contra_Dam",
+      "notability": 50
     },
     {
       "id": "switzerland-z-rich-opera-house",
@@ -2060,6 +2062,24 @@
       "summary": "Stadion Wankdorf — Association football stadium in Bern, Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Wankdorf",
       "notability": 79
+    },
+    {
+      "id": "switzerland-l-tschberg-base-tunnel",
+      "name": "Lötschberg Base Tunnel",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 46.5794,
+      "lng": 7.64917,
+      "location": "Switzerland, Europe",
+      "condition": "34.6km tunnel opened in 2007",
+      "summary": "Lötschberg Base Tunnel — 34.6km tunnel opened in 2007 in Switzerland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lötschberg_Base_Tunnel",
+      "notability": 57
     },
     {
       "id": "switzerland-letzigrund",

@@ -2,7 +2,7 @@
   "slug": "haiti",
   "name": "Haiti",
   "nation": "North America",
-  "tagline": "North America · 40 Notable Landmarks",
+  "tagline": "North America · 41 Notable Landmarks",
   "description": "Explore 4 iconic landmarks in Haiti (North America) in 3D.",
   "bbox": [
     -74.46,
@@ -83,6 +83,26 @@
       "notability": 21
     },
     {
+      "id": "haiti-our-lady-of-the-assumption-cathedral-les-cayes",
+      "name": "Our Lady of the Assumption Cathedral, Les Cayes",
+      "built": 1726,
+      "yearDisplay": "1726",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 18.193031,
+      "lng": -73.747933,
+      "location": "Haiti, North America",
+      "condition": "Church in Les Cayes, Haiti",
+      "summary": "Our Lady of the Assumption Cathedral, Les Cayes — Church in Les Cayes, Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Assumption_Cathedral,_Les_Cayes",
+      "notability": 22
+    },
+    {
       "id": "haiti-fort-dimanche",
       "name": "Fort Dimanche",
       "built": 1804,
@@ -103,40 +123,25 @@
       "notability": 35
     },
     {
-      "id": "haiti-al-fatiha-mosque",
-      "name": "Al Fatiha Mosque",
-      "built": 2004,
-      "yearDisplay": "2004",
+      "id": "haiti-citadelle-laferri-re",
+      "name": "Citadelle Laferrière",
+      "built": 1820,
+      "yearDisplay": "1820",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 18.554722,
-      "lng": -72.328361,
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 19.573611,
+      "lng": -72.243889,
       "location": "Haiti, North America",
-      "condition": "Mosque in Port-au-Prince, Ouest, Haiti",
-      "summary": "Al Fatiha Mosque — Mosque in Port-au-Prince, Ouest, Haiti.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Fatiha_Mosque",
-      "notability": 19
-    },
-    {
-      "id": "haiti-boukman-buhara-mosque",
-      "name": "Boukman Buhara Mosque",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 19.653833,
-      "lng": -72.0575,
-      "location": "Haiti, North America",
-      "condition": "Mosque in Nord-Est, Haiti",
-      "summary": "Boukman Buhara Mosque — Mosque in Nord-Est, Haiti.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boukman_Buhara_Mosque",
-      "notability": 20
+      "condition": "Large fortress on a mountain top in northern Haiti",
+      "summary": "Citadelle Laferrière — Large fortress on a mountain top in northern Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadelle_Laferrière",
+      "notability": 54
     },
     {
       "id": "haiti-christopher-hotel",
@@ -235,26 +240,6 @@
       "notability": 27
     },
     {
-      "id": "haiti-our-lady-of-the-assumption-cathedral-les-cayes",
-      "name": "Our Lady of the Assumption Cathedral, Les Cayes",
-      "built": 1726,
-      "yearDisplay": "1726",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 18.193031,
-      "lng": -73.747933,
-      "location": "Haiti, North America",
-      "condition": "Church in Les Cayes, Haiti",
-      "summary": "Our Lady of the Assumption Cathedral, Les Cayes — Church in Les Cayes, Haiti.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Assumption_Cathedral,_Les_Cayes",
-      "notability": 22
-    },
-    {
       "id": "haiti-parc-levelt",
       "name": "Parc Levelt",
       "built": 1850,
@@ -296,24 +281,6 @@
       "notability": 25
     },
     {
-      "id": "haiti-p-ligre-dam",
-      "name": "Péligre Dam",
-      "built": 1956,
-      "yearDisplay": "1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 18.9,
-      "lng": -72.039444,
-      "location": "Haiti, North America",
-      "condition": "Dam in Centre, Haiti",
-      "summary": "Péligre Dam — Dam in Centre, Haiti.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Péligre_Dam",
-      "notability": 29
-    },
-    {
       "id": "haiti-our-lady-of-the-assumption-cathedral-cap-ha-tien",
       "name": "Our Lady of the Assumption Cathedral, Cap-Haïtien",
       "built": 1861,
@@ -332,6 +299,25 @@
       "summary": "Our Lady of the Assumption Cathedral, Cap-Haïtien — Church building in Cap-Haïtien, Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Assumption_Cathedral,_Cap-Haïtien",
       "notability": 28
+    },
+    {
+      "id": "haiti-st-louis-king-of-france-cathedral",
+      "name": "St. Louis King of France Cathedral",
+      "aliases": "St. Louis King of France Cathedral, Jérémie",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 18.6447,
+      "lng": -74.1146,
+      "location": "Haiti, North America",
+      "condition": "Church in Jérémie, Haiti",
+      "summary": "St. Louis King of France Cathedral — Church in Jérémie, Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Louis_King_of_France_Cathedral,_Jérémie",
+      "notability": 22
     },
     {
       "id": "haiti-cathedral-of-our-lady-of-the-assumption",
@@ -353,25 +339,6 @@
       "summary": "Cathedral of Our Lady of the Assumption — Roman Catholic cathedral in Port-au-Prince, Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_the_Assumption,_Port-au-Prince",
       "notability": 46
-    },
-    {
-      "id": "haiti-st-louis-king-of-france-cathedral",
-      "name": "St. Louis King of France Cathedral",
-      "aliases": "St. Louis King of France Cathedral, Jérémie",
-      "built": 1901,
-      "yearDisplay": "1901",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 18.6447,
-      "lng": -74.1146,
-      "location": "Haiti, North America",
-      "condition": "Church in Jérémie, Haiti",
-      "summary": "St. Louis King of France Cathedral — Church in Jérémie, Haiti.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Louis_King_of_France_Cathedral,_Jérémie",
-      "notability": 22
     },
     {
       "id": "haiti-national-library-of-haiti",
@@ -771,6 +738,24 @@
       "notability": 62
     },
     {
+      "id": "haiti-p-ligre-dam",
+      "name": "Péligre Dam",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 18.9,
+      "lng": -72.039444,
+      "location": "Haiti, North America",
+      "condition": "Dam in Centre, Haiti",
+      "summary": "Péligre Dam — Dam in Centre, Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Péligre_Dam",
+      "notability": 29
+    },
+    {
       "id": "haiti-le-marron-inconnu",
       "name": "Le Marron Inconnu",
       "built": 1967,
@@ -848,6 +833,42 @@
       "summary": "Pic Macaya National Park — One of two national parks of the Republic of Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pic_Macaya_National_Park",
       "notability": 30
+    },
+    {
+      "id": "haiti-al-fatiha-mosque",
+      "name": "Al Fatiha Mosque",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 18.554722,
+      "lng": -72.328361,
+      "location": "Haiti, North America",
+      "condition": "Mosque in Port-au-Prince, Ouest, Haiti",
+      "summary": "Al Fatiha Mosque — Mosque in Port-au-Prince, Ouest, Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Fatiha_Mosque",
+      "notability": 19
+    },
+    {
+      "id": "haiti-boukman-buhara-mosque",
+      "name": "Boukman Buhara Mosque",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 19.653833,
+      "lng": -72.0575,
+      "location": "Haiti, North America",
+      "condition": "Mosque in Nord-Est, Haiti",
+      "summary": "Boukman Buhara Mosque — Mosque in Nord-Est, Haiti.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boukman_Buhara_Mosque",
+      "notability": 20
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "worcestershire",
   "name": "Worcestershire",
   "nation": "England",
-  "tagline": "England · 60 Notable Landmarks",
+  "tagline": "England · 61 Notable Landmarks",
   "description": "Explore 18 historic and modern landmarks across Worcestershire, England, in 3D terrain.",
   "bbox": [
     -2.66321,
@@ -206,10 +206,92 @@
       "notability": 35
     },
     {
-      "id": "worcestershire-st-swithun-s-church-worcester",
-      "name": "St Swithun's Church, Worcester",
-      "built": 1736,
-      "yearDisplay": "1736",
+      "id": "worcestershire-little-malvern-priory",
+      "name": "Little Malvern Priory",
+      "built": 1482,
+      "yearDisplay": "1480–1482",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.0613,
+      "lng": -2.33645,
+      "location": "Worcestershire, England",
+      "condition": "Grade I listed historic house museum in Malvern Hills, United Kingdom",
+      "summary": "Little Malvern Priory — Grade I listed historic house museum in Malvern Hills, Worcestershire, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Malvern_Priory",
+      "notability": 33
+    },
+    {
+      "id": "worcestershire-huddington-court",
+      "name": "Huddington Court",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 52.2138,
+      "lng": -2.08562,
+      "location": "Worcestershire, England",
+      "condition": "15th-century manor house in Huddington Worcestershire, England, UK",
+      "summary": "Huddington Court — 15th-century manor house in Huddington Worcestershire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huddington_Court",
+      "notability": 41
+    },
+    {
+      "id": "worcestershire-hindlip-hall",
+      "name": "Hindlip Hall",
+      "built": 1575,
+      "yearDisplay": "1575",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 52.2252,
+      "lng": -2.1754,
+      "location": "Worcestershire, England",
+      "condition": "House in Hindlip, Worcestershire, United Kingdom; West Mercia Police and Hereford and Worcester Fire and Rescue Service headquarters",
+      "summary": "Hindlip Hall — House in Hindlip, Worcestershire, United Kingdom; West Mercia Police and Hereford and Worcester Fire and Rescue Service headquarters.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hindlip_Hall",
+      "notability": 36
+    },
+    {
+      "id": "worcestershire-harvington-hall",
+      "name": "Harvington Hall",
+      "built": 1580,
+      "yearDisplay": "1580",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.3678,
+      "lng": -2.18083,
+      "location": "Worcestershire, England",
+      "condition": "Grade I listed historic house museum in Wyre Forest, United Kingdom",
+      "summary": "Harvington Hall — Grade I listed historic house museum in Wyre Forest, Worcestershire, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harvington_Hall",
+      "notability": 44
+    },
+    {
+      "id": "worcestershire-westwood-house",
+      "name": "Westwood House",
+      "built": 1650,
+      "yearDisplay": "17th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -217,13 +299,33 @@
         "historic"
       ],
       "era": "georgian",
-      "lat": 52.1926,
-      "lng": -2.2202,
+      "lat": 52.2736,
+      "lng": -2.1837,
       "location": "Worcestershire, England",
-      "condition": "Grade I listed church in Worcester, Worcestershire, West Midlands, England, UK",
-      "summary": "St Swithun's Church, Worcester — Grade I listed church in Worcester, Worcestershire, West Midlands, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Swithun's_Church,_Worcester",
-      "notability": 31
+      "condition": "Grade I listed building in Westwood, Worcestershire, England, UK",
+      "summary": "Westwood House — Grade I listed building in Westwood, Worcestershire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westwood_House",
+      "notability": 38
+    },
+    {
+      "id": "worcestershire-witley-court",
+      "name": "Witley Court",
+      "built": 1655,
+      "yearDisplay": "1655",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.2817,
+      "lng": -2.33895,
+      "location": "Worcestershire, England",
+      "condition": "Country house near Great Witley, Worcestershire, England, UK",
+      "summary": "Witley Court — Country house near Great Witley, Worcestershire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Witley_Court",
+      "notability": 50
     },
     {
       "id": "worcestershire-hanbury-hall",
@@ -247,6 +349,47 @@
       "notability": 39
     },
     {
+      "id": "worcestershire-guildhall",
+      "name": "Guildhall",
+      "aliases": "Worcester Guildhall",
+      "built": 1723,
+      "yearDisplay": "1723",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.1912,
+      "lng": -2.2208,
+      "location": "Worcestershire, England",
+      "condition": "Guildhall in Worcester, England, United Kingdom",
+      "summary": "Guildhall — Guildhall in Worcester, Worcestershire, England, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Worcester_Guildhall",
+      "notability": 34
+    },
+    {
+      "id": "worcestershire-st-swithun-s-church-worcester",
+      "name": "St Swithun's Church, Worcester",
+      "built": 1736,
+      "yearDisplay": "1736",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.1926,
+      "lng": -2.2202,
+      "location": "Worcestershire, England",
+      "condition": "Grade I listed church in Worcester, Worcestershire, West Midlands, England, UK",
+      "summary": "St Swithun's Church, Worcester — Grade I listed church in Worcester, Worcestershire, West Midlands, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Swithun's_Church,_Worcester",
+      "notability": 31
+    },
+    {
       "id": "worcestershire-st-mary-magdalene-s-church-croome-d-abitot",
       "name": "St Mary Magdalene's Church, Croome D'Abitot",
       "built": 1758,
@@ -265,6 +408,26 @@
       "summary": "St Mary Magdalene's Church, Croome D'Abitot — Church in Croome D'Abitot, Worcestershire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary_Magdalene's_Church,_Croome_D'Abitot",
       "notability": 30
+    },
+    {
+      "id": "worcestershire-wychbury-obelisk",
+      "name": "Wychbury Obelisk",
+      "built": 1758,
+      "yearDisplay": "1758",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.4327,
+      "lng": -2.11761,
+      "location": "Worcestershire, England",
+      "condition": "Obelisk in Hagley, Bromsgrove District, England, UK",
+      "summary": "Wychbury Obelisk — Obelisk in Hagley, Bromsgrove District, Worcestershire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wychbury_Obelisk",
+      "notability": 31
     },
     {
       "id": "worcestershire-croome-court",
@@ -327,6 +490,27 @@
       "summary": "Bewdley Bridge — Grade I listed bridge in Bewdley, Worcestershire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bewdley_Bridge",
       "notability": 34
+    },
+    {
+      "id": "worcestershire-broadway-tower",
+      "name": "Broadway Tower",
+      "built": 1798,
+      "yearDisplay": "1798",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 52.024211,
+      "lng": -1.835758,
+      "location": "Worcestershire, England",
+      "condition": "Folly tower in Broadway, Wychavon, Worcestershire, England, UK",
+      "summary": "Broadway Tower — Folly tower in Broadway, Wychavon, Worcestershire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broadway_Tower,_Worcestershire",
+      "notability": 63
     },
     {
       "id": "worcestershire-abberley-hall",
@@ -553,27 +737,6 @@
       "notability": 35
     },
     {
-      "id": "worcestershire-guildhall",
-      "name": "Guildhall",
-      "aliases": "Worcester Guildhall",
-      "built": 1723,
-      "yearDisplay": "1723",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.1912,
-      "lng": -2.2208,
-      "location": "Worcestershire, England",
-      "condition": "Guildhall in Worcester, England, United Kingdom",
-      "summary": "Guildhall — Guildhall in Worcester, Worcestershire, England, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Worcester_Guildhall",
-      "notability": 34
-    },
-    {
       "id": "worcestershire-hagley-park",
       "name": "Hagley Park",
       "aliases": "Hagley Park, Worcestershire",
@@ -596,47 +759,6 @@
       "notability": 27
     },
     {
-      "id": "worcestershire-harvington-hall",
-      "name": "Harvington Hall",
-      "built": 1580,
-      "yearDisplay": "1580",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 52.3678,
-      "lng": -2.18083,
-      "location": "Worcestershire, England",
-      "condition": "Grade I listed historic house museum in Wyre Forest, United Kingdom",
-      "summary": "Harvington Hall — Grade I listed historic house museum in Wyre Forest, Worcestershire, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harvington_Hall",
-      "notability": 44
-    },
-    {
-      "id": "worcestershire-hindlip-hall",
-      "name": "Hindlip Hall",
-      "built": 1575,
-      "yearDisplay": "1575",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 52.2252,
-      "lng": -2.1754,
-      "location": "Worcestershire, England",
-      "condition": "House in Hindlip, Worcestershire, United Kingdom; West Mercia Police and Hereford and Worcester Fire and Rescue Service headquarters",
-      "summary": "Hindlip Hall — House in Hindlip, Worcestershire, United Kingdom; West Mercia Police and Hereford and Worcester Fire and Rescue Service headquarters.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hindlip_Hall",
-      "notability": 36
-    },
-    {
       "id": "worcestershire-holt-castle",
       "name": "Holt Castle",
       "aliases": "Holt Castle, Worcestershire",
@@ -656,26 +778,6 @@
       "summary": "Holt Castle — Castle in Worcestershire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holt_Castle,_Worcestershire",
       "notability": 34
-    },
-    {
-      "id": "worcestershire-huddington-court",
-      "name": "Huddington Court",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 52.2138,
-      "lng": -2.08562,
-      "location": "Worcestershire, England",
-      "condition": "15th-century manor house in Huddington Worcestershire, England, UK",
-      "summary": "Huddington Court — 15th-century manor house in Huddington Worcestershire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huddington_Court",
-      "notability": 41
     },
     {
       "id": "worcestershire-inkberrow-castle",
@@ -716,27 +818,6 @@
       "summary": "Kemerton Court — House in Worcestershire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kemerton_Court",
       "notability": 28
-    },
-    {
-      "id": "worcestershire-little-malvern-priory",
-      "name": "Little Malvern Priory",
-      "built": 1482,
-      "yearDisplay": "1480–1482",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 52.0613,
-      "lng": -2.33645,
-      "location": "Worcestershire, England",
-      "condition": "Grade I listed historic house museum in Malvern Hills, United Kingdom",
-      "summary": "Little Malvern Priory — Grade I listed historic house museum in Malvern Hills, Worcestershire, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Malvern_Priory",
-      "notability": 33
     },
     {
       "id": "worcestershire-lygon-arms",
@@ -902,27 +983,6 @@
       "notability": 30
     },
     {
-      "id": "worcestershire-victoria-bridge",
-      "name": "Victoria Bridge",
-      "aliases": "Victoria Bridge, Worcestershire",
-      "built": 1862,
-      "yearDisplay": "1862",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 52.4108,
-      "lng": -2.34448,
-      "location": "Worcestershire, England",
-      "condition": "Bridge crossing the River Severn in Worcestershire, England, UK",
-      "summary": "Victoria Bridge — Bridge crossing the River Severn in Worcestershire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Worcestershire",
-      "notability": 33
-    },
-    {
       "id": "worcestershire-visit-worcestershire-new-road",
       "name": "Visit Worcestershire New Road",
       "aliases": "New Road, Worcester",
@@ -942,46 +1002,6 @@
       "summary": "Visit Worcestershire New Road — Cricket ground in Worcestershire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Road,_Worcester",
       "notability": 34
-    },
-    {
-      "id": "worcestershire-westwood-house",
-      "name": "Westwood House",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.2736,
-      "lng": -2.1837,
-      "location": "Worcestershire, England",
-      "condition": "Grade I listed building in Westwood, Worcestershire, England, UK",
-      "summary": "Westwood House — Grade I listed building in Westwood, Worcestershire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westwood_House",
-      "notability": 38
-    },
-    {
-      "id": "worcestershire-witley-court",
-      "name": "Witley Court",
-      "built": 1655,
-      "yearDisplay": "1655",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.2817,
-      "lng": -2.33895,
-      "location": "Worcestershire, England",
-      "condition": "Country house near Great Witley, Worcestershire, England, UK",
-      "summary": "Witley Court — Country house near Great Witley, Worcestershire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Witley_Court",
-      "notability": 50
     },
     {
       "id": "worcestershire-wood-norton-hall",
@@ -1024,24 +1044,25 @@
       "notability": 26
     },
     {
-      "id": "worcestershire-wychbury-obelisk",
-      "name": "Wychbury Obelisk",
-      "built": 1758,
-      "yearDisplay": "1758",
+      "id": "worcestershire-victoria-bridge",
+      "name": "Victoria Bridge",
+      "aliases": "Victoria Bridge, Worcestershire",
+      "built": 1862,
+      "yearDisplay": "1862",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "georgian",
-      "lat": 52.4327,
-      "lng": -2.11761,
+      "era": "victorian",
+      "lat": 52.4108,
+      "lng": -2.34448,
       "location": "Worcestershire, England",
-      "condition": "Obelisk in Hagley, Bromsgrove District, England, UK",
-      "summary": "Wychbury Obelisk — Obelisk in Hagley, Bromsgrove District, Worcestershire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wychbury_Obelisk",
-      "notability": 31
+      "condition": "Bridge crossing the River Severn in Worcestershire, England, UK",
+      "summary": "Victoria Bridge — Bridge crossing the River Severn in Worcestershire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Bridge,_Worcestershire",
+      "notability": 33
     },
     {
       "id": "worcestershire-st-wulstan-s-roman-catholic-church",

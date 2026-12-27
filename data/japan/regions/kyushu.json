@@ -2,7 +2,7 @@
   "slug": "kyushu",
   "name": "Kyushu",
   "nation": "Southern Japan",
-  "tagline": "Southern Japan · 50 Notable Landmarks",
+  "tagline": "Southern Japan · 51 Notable Landmarks",
   "bbox": [
     128.6004,
     29.4433,
@@ -58,6 +58,26 @@
       ],
       "location": "Kyushu, Southern Japan",
       "summary": "Yoshinogari site — Prehistoric site located in Yoshinogari, Saga, Japan."
+    },
+    {
+      "id": "kyushu-aso-shrine",
+      "name": "Aso Shrine",
+      "built": -281,
+      "yearDisplay": "281 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 32.947778,
+      "lng": 131.115972,
+      "condition": "Shinto shrine in Aso, Kumamoto prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aso_Shrine",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Aso Shrine — Shinto shrine in Aso, Kumamoto prefecture, Kyushu, Japan."
     },
     {
       "id": "kyushu-usa-jing",
@@ -160,46 +180,6 @@
       "summary": "Nagoya Castle — Japanese castle located in Hizen province (now Saga prefecture) in Japan."
     },
     {
-      "id": "kyushu-fukuoka-castle",
-      "name": "Fukuoka Castle",
-      "built": 1607,
-      "yearDisplay": "1601–1607",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "renaissance",
-      "lat": 33.584381,
-      "lng": 130.383103,
-      "condition": "Japanese castle in Fukuoka city in Kyushu, Japan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Castle",
-      "notability": 44,
-      "themes": [
-        "historic"
-      ],
-      "location": "Kyushu, Southern Japan",
-      "summary": "Fukuoka Castle — Japanese castle in Fukuoka city in Kyushu, Japan."
-    },
-    {
-      "id": "kyushu-kagoshima-castle",
-      "name": "Kagoshima Castle",
-      "built": 1606,
-      "yearDisplay": "1602–1606",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "renaissance",
-      "lat": 31.598485,
-      "lng": 130.554611,
-      "condition": "Castle in Kagoshima, Kagoshima prefecture, Kyushu, Japan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kagoshima_Castle",
-      "notability": 45,
-      "themes": [
-        "historic"
-      ],
-      "location": "Kyushu, Southern Japan",
-      "summary": "Kagoshima Castle — Castle in Kagoshima, Kagoshima prefecture, Kyushu, Japan."
-    },
-    {
       "id": "kyushu-kumamoto-castle",
       "name": "Kumamoto Castle",
       "built": 1601,
@@ -239,6 +219,46 @@
       ],
       "location": "Kyushu, Southern Japan",
       "summary": "Kokura Castle — Japanese castle in Kokura, Kitakyushu City, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-kagoshima-castle",
+      "name": "Kagoshima Castle",
+      "built": 1606,
+      "yearDisplay": "1602–1606",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 31.598485,
+      "lng": 130.554611,
+      "condition": "Castle in Kagoshima, Kagoshima prefecture, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kagoshima_Castle",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Kagoshima Castle — Castle in Kagoshima, Kagoshima prefecture, Kyushu, Japan."
+    },
+    {
+      "id": "kyushu-fukuoka-castle",
+      "name": "Fukuoka Castle",
+      "built": 1607,
+      "yearDisplay": "1601–1607",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 33.584381,
+      "lng": 130.383103,
+      "condition": "Japanese castle in Fukuoka city in Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fukuoka_Castle",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kyushu, Southern Japan",
+      "summary": "Fukuoka Castle — Japanese castle in Fukuoka city in Kyushu, Japan."
     },
     {
       "id": "kyushu-saga-castle",
@@ -342,26 +362,6 @@
       "summary": "Miike coal mine — Coal mine in Fukuoka, Kyushu, Japan."
     },
     {
-      "id": "kyushu-aso-shrine",
-      "name": "Aso Shrine",
-      "built": -281,
-      "yearDisplay": "281 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "ancient",
-      "lat": 32.947778,
-      "lng": 131.115972,
-      "condition": "Shinto shrine in Aso, Kumamoto prefecture, Kyushu, Japan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aso_Shrine",
-      "notability": 39,
-      "themes": [
-        "historic"
-      ],
-      "location": "Kyushu, Southern Japan",
-      "summary": "Aso Shrine — Shinto shrine in Aso, Kumamoto prefecture, Kyushu, Japan."
-    },
-    {
       "id": "kyushu-fukuoka-convention-center",
       "name": "Fukuoka Convention Center",
       "built": 1850,
@@ -380,27 +380,6 @@
       ],
       "location": "Kyushu, Southern Japan",
       "summary": "Fukuoka Convention Center — Convention center complex in Fukuoka, Kyushu, Japan."
-    },
-    {
-      "id": "kyushu-hakatanomori-football-stadium",
-      "name": "Hakatanomori Football Stadium",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 33.585888,
-      "lng": 130.460625,
-      "condition": "Multipurpose stadium in Fukuoka City, Kyushu, Japan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Best_Denki_Stadium",
-      "notability": 37,
-      "themes": [
-        "attraction"
-      ],
-      "aliases": "Best Denki Stadium",
-      "location": "Kyushu, Southern Japan",
-      "summary": "Hakatanomori Football Stadium — Multipurpose stadium in Fukuoka City, Kyushu, Japan."
     },
     {
       "id": "kyushu-hidden-christian-sites-in-the-nagasaki-region",
@@ -523,27 +502,6 @@
       "summary": "Sannō Shrine — Shinto shrine in Nagasaki Prefecture, Japan."
     },
     {
-      "id": "kyushu-yakushima",
-      "name": "Yakushima",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 30.358611,
-      "lng": 130.528611,
-      "location": "Kyushu, Southern Japan",
-      "condition": "UNESCO World Heritage Site · Island in Kagoshima, Kyushu, Japan",
-      "summary": "Yakushima — UNESCO World Heritage Site · Island in Kagoshima, Kyushu, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakushima",
-      "notability": 122
-    },
-    {
       "id": "kyushu-glover-garden",
       "name": "Glover Garden",
       "built": 1863,
@@ -585,6 +543,27 @@
       "summary": "Ōura Church — Roman Catholic church in Nagasaki, Japan."
     },
     {
+      "id": "kyushu-hashima-island",
+      "name": "Hashima Island",
+      "built": 1887,
+      "yearDisplay": "1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 32.627778,
+      "lng": 129.738333,
+      "location": "Kyushu, Southern Japan",
+      "condition": "Abandoned mining island near Nagasaki",
+      "summary": "Hashima Island — Abandoned mining island near Nagasaki, Kyushu.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hashima_Island",
+      "notability": 85
+    },
+    {
       "id": "kyushu-kirishima-kink-wan-national-park",
       "name": "Kirishima-Kinkōwan National Park",
       "built": 1934,
@@ -623,6 +602,27 @@
       ],
       "location": "Kyushu, Southern Japan",
       "summary": "Unzen-Amakusa National Park — National park of Japan."
+    },
+    {
+      "id": "kyushu-yakushima",
+      "name": "Yakushima",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 30.358611,
+      "lng": 130.528611,
+      "location": "Kyushu, Southern Japan",
+      "condition": "UNESCO World Heritage Site · Island in Kagoshima, Kyushu, Japan",
+      "summary": "Yakushima — UNESCO World Heritage Site · Island in Kagoshima, Kyushu, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakushima",
+      "notability": 122
     },
     {
       "id": "kyushu-aira-caldera",
@@ -924,6 +924,27 @@
       ],
       "location": "Kyushu, Southern Japan",
       "summary": "Huis Ten Bosch — Theme-park in Japan with rebuild buildings from the Netherlands."
+    },
+    {
+      "id": "kyushu-hakatanomori-football-stadium",
+      "name": "Hakatanomori Football Stadium",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 33.585888,
+      "lng": 130.460625,
+      "condition": "Multipurpose stadium in Fukuoka City, Kyushu, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Best_Denki_Stadium",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Best Denki Stadium",
+      "location": "Kyushu, Southern Japan",
+      "summary": "Hakatanomori Football Stadium — Multipurpose stadium in Fukuoka City, Kyushu, Japan."
     },
     {
       "id": "kyushu-tosu-stadium",

@@ -2,7 +2,7 @@
   "slug": "kansai",
   "name": "Kansai",
   "nation": "Central Japan",
-  "tagline": "Central Japan · 50 Notable Landmarks",
+  "tagline": "Central Japan · 51 Notable Landmarks",
   "bbox": [
     134.2568,
     33.4333,
@@ -40,6 +40,26 @@
       "summary": "Ise Jingū — Shinto shrine in Mie Prefecture, Kansai, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ise_Shrine",
       "notability": 90
+    },
+    {
+      "id": "kansai-shimogamo-shrine",
+      "name": "Shimogamo Shrine",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 35.039069,
+      "lng": 135.773012,
+      "condition": "Shinto shrine in Sakyō-ku, Kyōto, Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shimogamo_Shrine",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Shimogamo Shrine — Shinto shrine in Sakyō-ku, Kyōto, Kansai, Japan."
     },
     {
       "id": "kansai-shitenn-ji-temple",
@@ -81,6 +101,27 @@
       "summary": "Hōryū-ji Temple — Buddhist temple in Nara Prefecture, Kansai, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hōryū-ji",
       "notability": 99
+    },
+    {
+      "id": "kansai-buddhist-monuments-in-the-h-ry-ji-area",
+      "name": "Buddhist Monuments in the Hōryū-ji Area",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.614275,
+      "lng": 135.734236,
+      "location": "Kansai, Central Japan",
+      "condition": "World Heritage Site in Nara Prefecture, Kansai, Japan",
+      "summary": "Buddhist Monuments in the Hōryū-ji Area — World Heritage Site in Nara Prefecture, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhist_Monuments_in_the_Hōryū-ji_Area",
+      "notability": 76
     },
     {
       "id": "kansai-yasaka-shrine",
@@ -183,6 +224,27 @@
       "summary": "Fushimi Inari-taisha — Shinto shrines in Kyoto, Kansai, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
       "notability": 86
+    },
+    {
+      "id": "kansai-historic-monuments-of-ancient-nara",
+      "name": "Historic Monuments of Ancient Nara",
+      "built": 750,
+      "yearDisplay": "8th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.67556,
+      "lng": 135.83944,
+      "location": "Kansai, Central Japan",
+      "condition": "UNESCO World Heritage Site · Complex of eight historical sites in Nara, Kansai, Japan",
+      "summary": "Historic Monuments of Ancient Nara — UNESCO World Heritage Site · Complex of eight historical sites in Nara, Kansai, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Nara",
+      "notability": 90
     },
     {
       "id": "kansai-t-dai-ji-temple",
@@ -576,6 +638,26 @@
       "summary": "Fushimi Castle — Japanese castle in Kansai, Japan."
     },
     {
+      "id": "kansai-hikone-castle",
+      "name": "Hikone Castle",
+      "built": 1622,
+      "yearDisplay": "1603–1622",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.276389,
+      "lng": 136.251667,
+      "location": "Kansai, Central Japan",
+      "condition": "Japanese Edo-period castle",
+      "summary": "Hikone Castle — Japanese Edo-period castle in Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikone_Castle",
+      "notability": 68
+    },
+    {
       "id": "kansai-nij-castle",
       "name": "Nijō Castle",
       "built": 1626,
@@ -597,26 +679,6 @@
       "notability": 75
     },
     {
-      "id": "kansai-hikone-castle",
-      "name": "Hikone Castle",
-      "built": 1622,
-      "yearDisplay": "1603–1622",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 35.276389,
-      "lng": 136.251667,
-      "location": "Kansai, Central Japan",
-      "condition": "Japanese Edo-period castle",
-      "summary": "Hikone Castle — Japanese Edo-period castle in Kansai.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikone_Castle",
-      "notability": 68
-    },
-    {
       "id": "kansai-ancient-capitals-of-asuka-and-fujiwara",
       "name": "Ancient Capitals of Asuka and Fujiwara",
       "built": 1850,
@@ -635,27 +697,6 @@
       ],
       "location": "Kansai, Central Japan",
       "summary": "Ancient Capitals of Asuka and Fujiwara — World Heritage Site in Nara Prefecture, Kansai, Japan."
-    },
-    {
-      "id": "kansai-buddhist-monuments-in-the-h-ry-ji-area",
-      "name": "Buddhist Monuments in the Hōryū-ji Area",
-      "built": 650,
-      "yearDisplay": "7th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.614275,
-      "lng": 135.734236,
-      "location": "Kansai, Central Japan",
-      "condition": "World Heritage Site in Nara Prefecture, Kansai, Japan",
-      "summary": "Buddhist Monuments in the Hōryū-ji Area — World Heritage Site in Nara Prefecture, Kansai, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhist_Monuments_in_the_Hōryū-ji_Area",
-      "notability": 76
     },
     {
       "id": "kansai-historic-monuments-of-ancient-kyoto",
@@ -679,48 +720,6 @@
       "notability": 97
     },
     {
-      "id": "kansai-historic-monuments-of-ancient-nara",
-      "name": "Historic Monuments of Ancient Nara",
-      "built": 750,
-      "yearDisplay": "8th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.67556,
-      "lng": 135.83944,
-      "location": "Kansai, Central Japan",
-      "condition": "UNESCO World Heritage Site · Complex of eight historical sites in Nara, Kansai, Japan",
-      "summary": "Historic Monuments of Ancient Nara — UNESCO World Heritage Site · Complex of eight historical sites in Nara, Kansai, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Nara",
-      "notability": 90
-    },
-    {
-      "id": "kansai-nara-park",
-      "name": "Nara Park",
-      "built": 1880,
-      "yearDisplay": "1880",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 34.685453,
-      "lng": 135.843411,
-      "condition": "Park in Kansai, Japan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nara_Park",
-      "notability": 61,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Kansai, Central Japan",
-      "summary": "Nara Park — Park in Kansai, Japan."
-    },
-    {
       "id": "kansai-sacred-sites-and-pilgrimage-routes-in-the-kii-mountain-range",
       "name": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range",
       "built": 1850,
@@ -742,26 +741,6 @@
       "notability": 85
     },
     {
-      "id": "kansai-shimogamo-shrine",
-      "name": "Shimogamo Shrine",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 35.039069,
-      "lng": 135.773012,
-      "condition": "Shinto shrine in Sakyō-ku, Kyōto, Kansai, Japan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shimogamo_Shrine",
-      "notability": 60,
-      "themes": [
-        "historic"
-      ],
-      "location": "Kansai, Central Japan",
-      "summary": "Shimogamo Shrine — Shinto shrine in Sakyō-ku, Kyōto, Kansai, Japan."
-    },
-    {
       "id": "kansai-kyoto-prefecture",
       "name": "Kyoto Prefecture",
       "built": 1868,
@@ -781,6 +760,27 @@
       "summary": "Kyoto Prefecture — UNESCO World Heritage Site · Prefecture of Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyoto_Prefecture",
       "notability": 169
+    },
+    {
+      "id": "kansai-nara-park",
+      "name": "Nara Park",
+      "built": 1880,
+      "yearDisplay": "1880",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 34.685453,
+      "lng": 135.843411,
+      "condition": "Park in Kansai, Japan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nara_Park",
+      "notability": 61,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Kansai, Central Japan",
+      "summary": "Nara Park — Park in Kansai, Japan."
     },
     {
       "id": "kansai-heian-jing",
@@ -964,6 +964,26 @@
       ],
       "location": "Kansai, Central Japan",
       "summary": "Kyocera Dome Osaka — Baseball stadium in Osaka, Kansai, Japan."
+    },
+    {
+      "id": "kansai-kansai-international-airport",
+      "name": "Kansai International Airport",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.430556,
+      "lng": 135.230278,
+      "location": "Kansai, Central Japan",
+      "condition": "Airport on an artificial island in the bay of Osaka",
+      "summary": "Kansai International Airport — Airport on an artificial island in the bay of Osaka in Kansai.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+      "notability": 105
     },
     {
       "id": "kansai-akashi-kaiky-bridge",

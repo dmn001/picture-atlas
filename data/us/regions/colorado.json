@@ -2,7 +2,7 @@
   "slug": "colorado",
   "name": "Colorado",
   "nation": "West",
-  "tagline": "West · 50 Notable Landmarks",
+  "tagline": "West · 51 Notable Landmarks",
   "description": "Explore 28 landmarks across Colorado, United States, in 3D.",
   "bbox": [
     -109.0589,
@@ -63,28 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "colorado-cheesman-park",
-      "name": "Cheesman Park",
-      "aliases": "Cheesman Park, Denver",
-      "built": 1898,
-      "yearDisplay": "1898",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 39.732778,
-      "lng": -104.965833,
-      "location": "Colorado, West",
-      "condition": "Urban park in Colorado, US",
-      "summary": "Cheesman Park — Urban park in Colorado, US.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheesman_Park,_Denver",
-      "notability": 40
-    },
-    {
       "id": "colorado-cliff-palace",
       "name": "Cliff Palace",
       "built": 1200,
@@ -105,44 +83,44 @@
       "notability": 50
     },
     {
-      "id": "colorado-colorado-state-capitol",
-      "name": "Colorado State Capitol",
-      "built": 1901,
-      "yearDisplay": "1901",
+      "id": "colorado-the-stanley-hotel",
+      "name": "The Stanley Hotel",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 40.38286,
+      "lng": -105.51923,
+      "location": "Colorado, West",
+      "condition": "Historic hotel in Estes Park, Colorado",
+      "summary": "The Stanley Hotel — Historic hotel in Estes Park, Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Stanley_Hotel",
+      "notability": 57
+    },
+    {
+      "id": "colorado-glen-eyrie",
+      "name": "Glen Eyrie",
+      "built": 1871,
+      "yearDisplay": "1871",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
-      "lat": 39.739094,
-      "lng": -104.984897,
+      "era": "frontier",
+      "lat": 38.891667,
+      "lng": -104.884444,
       "location": "Colorado, West",
-      "condition": "State capitol building of the U.S. state of Colorado",
-      "summary": "Colorado State Capitol — State capitol building of the U.S. state of Colorado.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colorado_State_Capitol",
-      "notability": 49
-    },
-    {
-      "id": "colorado-coors-field",
-      "name": "Coors Field",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.756111,
-      "lng": -104.994167,
-      "location": "Colorado, West",
-      "condition": "Baseball stadium in Denver, Colorado, USA; home venue of the Colorado Rockies",
-      "summary": "Coors Field — Baseball stadium in Denver, Colorado, USA; home venue of the Colorado Rockies.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coors_Field",
-      "notability": 60
+      "condition": "Castle near Colorado Springs, Colorado",
+      "summary": "Glen Eyrie — Castle near Colorado Springs, Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glen_Eyrie",
+      "notability": 39
     },
     {
       "id": "colorado-durango-and-silverton-narrow-gauge-railroad",
@@ -166,84 +144,6 @@
       "notability": 52
     },
     {
-      "id": "colorado-falcon-stadium",
-      "name": "Falcon Stadium",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 38.996944,
-      "lng": -104.842222,
-      "location": "Colorado, West",
-      "condition": "American football stadium at the U.S. Air Force Academy",
-      "summary": "Falcon Stadium — American football stadium at the U.S. Air Force Academy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Falcon_Stadium",
-      "notability": 41
-    },
-    {
-      "id": "colorado-folsom-field",
-      "name": "Folsom Field",
-      "built": 1924,
-      "yearDisplay": "1924",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.009444,
-      "lng": -105.266944,
-      "location": "Colorado, West",
-      "condition": "Stadium in Colorado, USA",
-      "summary": "Folsom Field — Stadium in Colorado, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Folsom_Field",
-      "notability": 40
-    },
-    {
-      "id": "colorado-glen-eyrie",
-      "name": "Glen Eyrie",
-      "built": 1871,
-      "yearDisplay": "1871",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 38.891667,
-      "lng": -104.884444,
-      "location": "Colorado, West",
-      "condition": "Castle near Colorado Springs, Colorado",
-      "summary": "Glen Eyrie — Castle near Colorado Springs, Colorado.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glen_Eyrie",
-      "notability": 39
-    },
-    {
-      "id": "colorado-moffat-tunnel",
-      "name": "Moffat Tunnel",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 39.9024,
-      "lng": -105.646,
-      "location": "Colorado, West",
-      "condition": "Rail tunnel in Colorado, USA",
-      "summary": "Moffat Tunnel — Rail tunnel in Colorado, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moffat_Tunnel",
-      "notability": 48
-    },
-    {
       "id": "colorado-molly-brown-house",
       "name": "Molly Brown House",
       "built": 1889,
@@ -262,67 +162,6 @@
       "condition": "Historic property formerly belonging to Molly Brown in Denver, Colorado, United States",
       "summary": "Molly Brown House — Historic property formerly belonging to Molly Brown in Denver, Colorado, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Molly_Brown_House",
-      "notability": 40
-    },
-    {
-      "id": "colorado-pikes-peak-international-raceway",
-      "name": "Pikes Peak International Raceway",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 38.591611,
-      "lng": -104.676194,
-      "location": "Colorado, West",
-      "condition": "Motorsport track in the United States",
-      "summary": "Pikes Peak International Raceway — Motorsport track in Colorado, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pikes_Peak_International_Raceway",
-      "notability": 40
-    },
-    {
-      "id": "colorado-the-stanley-hotel",
-      "name": "The Stanley Hotel",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 40.38286,
-      "lng": -105.51923,
-      "location": "Colorado, West",
-      "condition": "Historic hotel in Estes Park, Colorado",
-      "summary": "The Stanley Hotel — Historic hotel in Estes Park, Colorado.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Stanley_Hotel",
-      "notability": 57
-    },
-    {
-      "id": "colorado-will-rogers-shrine-of-the-sun",
-      "name": "Will Rogers Shrine of the Sun",
-      "built": 1937,
-      "yearDisplay": "1937",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 38.772222,
-      "lng": -104.862222,
-      "location": "Colorado, West",
-      "condition": "Commemorative tower and chapel in Colorado Springs, Colorado",
-      "summary": "Will Rogers Shrine of the Sun — Commemorative tower and chapel in Colorado Springs, Colorado.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Will_Rogers_Shrine_of_the_Sun",
       "notability": 40
     },
     {
@@ -365,6 +204,48 @@
       "summary": "Denver Art Museum — Museum in Denver, Colorado, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Denver_Art_Museum",
       "notability": 56
+    },
+    {
+      "id": "colorado-cheesman-park",
+      "name": "Cheesman Park",
+      "aliases": "Cheesman Park, Denver",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 39.732778,
+      "lng": -104.965833,
+      "location": "Colorado, West",
+      "condition": "Urban park in Colorado, US",
+      "summary": "Cheesman Park — Urban park in Colorado, US.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheesman_Park,_Denver",
+      "notability": 40
+    },
+    {
+      "id": "colorado-colorado-state-capitol",
+      "name": "Colorado State Capitol",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 39.739094,
+      "lng": -104.984897,
+      "location": "Colorado, West",
+      "condition": "State capitol building of the U.S. state of Colorado",
+      "summary": "Colorado State Capitol — State capitol building of the U.S. state of Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colorado_State_Capitol",
+      "notability": 49
     },
     {
       "id": "colorado-mesa-verde-national-park",
@@ -489,6 +370,44 @@
       "notability": 45
     },
     {
+      "id": "colorado-folsom-field",
+      "name": "Folsom Field",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.009444,
+      "lng": -105.266944,
+      "location": "Colorado, West",
+      "condition": "Stadium in Colorado, USA",
+      "summary": "Folsom Field — Stadium in Colorado, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Folsom_Field",
+      "notability": 40
+    },
+    {
+      "id": "colorado-moffat-tunnel",
+      "name": "Moffat Tunnel",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 39.9024,
+      "lng": -105.646,
+      "location": "Colorado, West",
+      "condition": "Rail tunnel in Colorado, USA",
+      "summary": "Moffat Tunnel — Rail tunnel in Colorado, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moffat_Tunnel",
+      "notability": 48
+    },
+    {
       "id": "colorado-royal-gorge-bridge",
       "name": "Royal Gorge Bridge",
       "built": 1929,
@@ -527,6 +446,27 @@
       "summary": "Black Canyon of the Gunnison National Park — National park in Montrose County, Colorado, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Canyon_of_the_Gunnison_National_Park",
       "notability": 77
+    },
+    {
+      "id": "colorado-will-rogers-shrine-of-the-sun",
+      "name": "Will Rogers Shrine of the Sun",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.772222,
+      "lng": -104.862222,
+      "location": "Colorado, West",
+      "condition": "Commemorative tower and chapel in Colorado Springs, Colorado",
+      "summary": "Will Rogers Shrine of the Sun — Commemorative tower and chapel in Colorado Springs, Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Will_Rogers_Shrine_of_the_Sun",
+      "notability": 40
     },
     {
       "id": "colorado-granada-war-relocation-center",
@@ -910,6 +850,26 @@
       "notability": 50
     },
     {
+      "id": "colorado-falcon-stadium",
+      "name": "Falcon Stadium",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 38.996944,
+      "lng": -104.842222,
+      "location": "Colorado, West",
+      "condition": "American football stadium at the U.S. Air Force Academy",
+      "summary": "Falcon Stadium — American football stadium at the U.S. Air Force Academy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Falcon_Stadium",
+      "notability": 41
+    },
+    {
       "id": "colorado-united-states-air-force-academy-cadet-chapel",
       "name": "United States Air Force Academy Cadet Chapel",
       "built": 1962,
@@ -967,6 +927,64 @@
       "summary": "Republic Plaza — Skyscraper in Denver, Colorado.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Republic_Plaza_(Denver)",
       "notability": 46
+    },
+    {
+      "id": "colorado-adx-florence",
+      "name": "ADX Florence",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 38.356389,
+      "lng": -105.095278,
+      "location": "Colorado, West",
+      "condition": "Federal prison in Colorado",
+      "summary": "ADX Florence — Federal prison in Colorado.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ADX_Florence",
+      "notability": 53
+    },
+    {
+      "id": "colorado-coors-field",
+      "name": "Coors Field",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.756111,
+      "lng": -104.994167,
+      "location": "Colorado, West",
+      "condition": "Baseball stadium in Denver, Colorado, USA; home venue of the Colorado Rockies",
+      "summary": "Coors Field — Baseball stadium in Denver, Colorado, USA; home venue of the Colorado Rockies.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coors_Field",
+      "notability": 60
+    },
+    {
+      "id": "colorado-pikes-peak-international-raceway",
+      "name": "Pikes Peak International Raceway",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 38.591611,
+      "lng": -104.676194,
+      "location": "Colorado, West",
+      "condition": "Motorsport track in the United States",
+      "summary": "Pikes Peak International Raceway — Motorsport track in Colorado, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pikes_Peak_International_Raceway",
+      "notability": 40
     },
     {
       "id": "colorado-ball-arena",

@@ -2,7 +2,7 @@
   "slug": "namibia",
   "name": "Namibia",
   "nation": "Africa",
-  "tagline": "Africa · 96 Notable Landmarks",
+  "tagline": "Africa · 98 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Namibia (Africa) in 3D.",
   "bbox": [
     11.7431,
@@ -581,6 +581,27 @@
       "summary": "Etosha National Park — National park of Namibia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Etosha_National_Park",
       "notability": 82
+    },
+    {
+      "id": "namibia-kolmanskop",
+      "name": "Kolmanskop",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -26.704167,
+      "lng": 15.231667,
+      "location": "Namibia, Africa",
+      "condition": "Ghost town in the sand of the Namib desert",
+      "summary": "Kolmanskop — Ghost town in the sand of the Namib desert in Namibia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolmanskop",
+      "notability": 64
     },
     {
       "id": "namibia-altes-gef-ngnis",
@@ -1237,6 +1258,27 @@
       "summary": "Vingerklip — Rock in Namibia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vingerklip",
       "notability": 24
+    },
+    {
+      "id": "namibia-sossusvlei",
+      "name": "Sossusvlei",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -24.73983,
+      "lng": 15.28765,
+      "location": "Namibia, Africa",
+      "condition": "Salt and clay pan among high red dunes in the Namib desert",
+      "summary": "Sossusvlei — Salt and clay pan among high red dunes in the Namib desert in Namibia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sossusvlei",
+      "notability": 57
     },
     {
       "id": "namibia-ernest-oppenheimer-bridge",

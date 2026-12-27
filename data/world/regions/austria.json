@@ -2,7 +2,7 @@
   "slug": "austria",
   "name": "Austria",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Austria (Europe) in 3D.",
   "bbox": [
     9.524,
@@ -1878,6 +1878,26 @@
       "summary": "Zugspitze — Highest peak of the Wetterstein Mountains (Eastern Alps) in Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zugspitze",
       "notability": 115
+    },
+    {
+      "id": "austria-brenner-pass",
+      "name": "Brenner Pass",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 47.00707,
+      "lng": 11.50653,
+      "location": "Austria, Europe",
+      "condition": "Mountain pass at the international border between Austria and Italy",
+      "summary": "Brenner Pass — Mountain pass at the international border between Austria and Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brenner_Pass",
+      "notability": 86
     },
     {
       "id": "austria-donauturm",

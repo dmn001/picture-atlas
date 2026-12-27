@@ -2,7 +2,7 @@
   "slug": "afghanistan",
   "name": "Afghanistan",
   "nation": "Asia",
-  "tagline": "Asia · 98 Notable Landmarks",
+  "tagline": "Asia · 100 Notable Landmarks",
   "description": "Explore 9 iconic landmarks in Afghanistan (Asia) in 3D.",
   "bbox": [
     60.4857,
@@ -1655,6 +1655,26 @@
       "notability": 34
     },
     {
+      "id": "afghanistan-tora-bora",
+      "name": "Tora Bora",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 34.116667,
+      "lng": 70.216667,
+      "location": "Afghanistan, Asia",
+      "condition": "Cave complex, part of the Safed Koh mountain range of eastern Afghanistan",
+      "summary": "Tora Bora — Cave complex, part of the Safed Koh mountain range of eastern Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tora_Bora",
+      "notability": 51
+    },
+    {
       "id": "afghanistan-dahla-dam",
       "name": "Dahla Dam",
       "built": 1952,
@@ -1725,6 +1745,24 @@
       "summary": "Darunta Dam — Dam in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Darunta_Dam",
       "notability": 34
+    },
+    {
+      "id": "afghanistan-salang-tunnel",
+      "name": "Salang Tunnel",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.314444,
+      "lng": 69.036944,
+      "location": "Afghanistan, Asia",
+      "condition": "Road tunnel in northern Afghanistan",
+      "summary": "Salang Tunnel — Road tunnel in northern Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salang_Tunnel",
+      "notability": 54
     },
     {
       "id": "afghanistan-kabul-synagogue",

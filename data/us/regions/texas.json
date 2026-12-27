@@ -2,7 +2,7 @@
   "slug": "texas",
   "name": "Texas",
   "nation": "South",
-  "tagline": "South · 50 Notable Landmarks",
+  "tagline": "South · 51 Notable Landmarks",
   "description": "Explore 28 landmarks across Texas, United States, in 3D.",
   "bbox": [
     -106.6436,
@@ -84,26 +84,6 @@
       "notability": 79
     },
     {
-      "id": "texas-christopher-c-kraft-jr-mission-control-center",
-      "name": "Christopher C. Kraft Jr. Mission Control Center",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 29.558283,
-      "lng": -95.088847,
-      "location": "Texas, South",
-      "condition": "Spacecraft control center at Johnson Space Center, Houston, Texas",
-      "summary": "Christopher C. Kraft Jr. Mission Control Center — Spacecraft control center at Johnson Space Center, Houston, Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_C._Kraft_Jr._Mission_Control_Center",
-      "notability": 51
-    },
-    {
       "id": "texas-federal-prison-camp-bryan",
       "name": "Federal Prison Camp, Bryan",
       "built": 1850,
@@ -120,64 +100,6 @@
       "summary": "Federal Prison Camp, Bryan — Federal prison in Texas, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Federal_Prison_Camp,_Bryan",
       "notability": 54
-    },
-    {
-      "id": "texas-globe-life-field",
-      "name": "Globe Life Field",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 32.747361,
-      "lng": -97.084167,
-      "location": "Texas, South",
-      "condition": "Baseball park in Arlington, Texas, USA",
-      "summary": "Globe Life Field — Baseball park in Arlington, Texas, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Globe_Life_Field",
-      "notability": 55
-    },
-    {
-      "id": "texas-kyle-field",
-      "name": "Kyle Field",
-      "built": 1905,
-      "yearDisplay": "1905",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 30.60992,
-      "lng": -96.34052,
-      "location": "Texas, South",
-      "condition": "Football stadium in College Station, Texas",
-      "summary": "Kyle Field — Football stadium in College Station, Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyle_Field",
-      "notability": 51
-    },
-    {
-      "id": "texas-mcdonald-observatory",
-      "name": "McDonald Observatory",
-      "built": 1933,
-      "yearDisplay": "1933",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 30.6714,
-      "lng": -104.022,
-      "location": "Texas, South",
-      "condition": "Astronomical observatory in Texas",
-      "summary": "McDonald Observatory — Astronomical observatory in Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/McDonald_Observatory",
-      "notability": 52
     },
     {
       "id": "texas-san-antonio-missions",
@@ -221,66 +143,6 @@
       "notability": 66
     },
     {
-      "id": "texas-six-flags-over-texas",
-      "name": "Six Flags Over Texas",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 32.7551,
-      "lng": -97.0702,
-      "location": "Texas, South",
-      "condition": "Amusement park",
-      "summary": "Six Flags Over Texas — Amusement park in Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Six_Flags_Over_Texas",
-      "notability": 50
-    },
-    {
-      "id": "texas-texas-motor-speedway",
-      "name": "Texas Motor Speedway",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.0363,
-      "lng": -97.2816,
-      "location": "Texas, South",
-      "condition": "Motorsport track in the United States",
-      "summary": "Texas Motor Speedway — Motorsport track in Texas, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Texas_Motor_Speedway",
-      "notability": 49
-    },
-    {
-      "id": "texas-texas-school-book-depository",
-      "name": "Texas School Book Depository",
-      "built": 1901,
-      "yearDisplay": "1901",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 32.779722,
-      "lng": -96.808333,
-      "location": "Texas, South",
-      "condition": "Seven-floor building facing Dealey Plaza in Dallas, Texas",
-      "summary": "Texas School Book Depository — Seven-floor building facing Dealey Plaza in Dallas, Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Texas_School_Book_Depository",
-      "notability": 61
-    },
-    {
       "id": "texas-texas-state-cemetery",
       "name": "Texas State Cemetery",
       "built": 1851,
@@ -299,69 +161,6 @@
       "summary": "Texas State Cemetery — Historic cemetery in Austin, Texas, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Texas_State_Cemetery",
       "notability": 51
-    },
-    {
-      "id": "texas-uss-cavalla",
-      "name": "USS Cavalla",
-      "built": 1944,
-      "yearDisplay": "1944",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 29.334199,
-      "lng": -94.778847,
-      "location": "Texas, South",
-      "condition": "1943 Gato-class submarine",
-      "summary": "USS Cavalla — 1943 Gato-class submarine in Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Cavalla_(SS-244)",
-      "notability": 53
-    },
-    {
-      "id": "texas-uss-lexington",
-      "name": "USS Lexington",
-      "built": 1943,
-      "yearDisplay": "1943",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 27.814284,
-      "lng": -97.389814,
-      "location": "Texas, South",
-      "condition": "1942 Essex-class aircraft carrier",
-      "summary": "USS Lexington — 1942 Essex-class aircraft carrier in Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Lexington_(CV-16)",
-      "notability": 75
-    },
-    {
-      "id": "texas-uss-texas",
-      "name": "USS Texas",
-      "built": 1914,
-      "yearDisplay": "1914",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 29.31472,
-      "lng": -94.79556,
-      "location": "Texas, South",
-      "condition": "1912 New York-class battleship",
-      "summary": "USS Texas — 1912 New York-class battleship in Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Texas_(BB-35)",
-      "notability": 74
     },
     {
       "id": "texas-texas-governor-s-mansion",
@@ -424,6 +223,26 @@
       "notability": 57
     },
     {
+      "id": "texas-texas-school-book-depository",
+      "name": "Texas School Book Depository",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.779722,
+      "lng": -96.808333,
+      "location": "Texas, South",
+      "condition": "Seven-floor building facing Dealey Plaza in Dallas, Texas",
+      "summary": "Texas School Book Depository — Seven-floor building facing Dealey Plaza in Dallas, Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Texas_School_Book_Depository",
+      "notability": 61
+    },
+    {
       "id": "texas-dallas-museum-of-art",
       "name": "Dallas Museum of Art",
       "built": 1903,
@@ -442,6 +261,47 @@
       "summary": "Dallas Museum of Art — Art museum in Dallas, Texas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dallas_Museum_of_Art",
       "notability": 51
+    },
+    {
+      "id": "texas-kyle-field",
+      "name": "Kyle Field",
+      "built": 1905,
+      "yearDisplay": "1905",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 30.60992,
+      "lng": -96.34052,
+      "location": "Texas, South",
+      "condition": "Football stadium in College Station, Texas",
+      "summary": "Kyle Field — Football stadium in College Station, Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kyle_Field",
+      "notability": 51
+    },
+    {
+      "id": "texas-uss-texas",
+      "name": "USS Texas",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.31472,
+      "lng": -94.79556,
+      "location": "Texas, South",
+      "condition": "1912 New York-class battleship",
+      "summary": "USS Texas — 1912 New York-class battleship in Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Texas_(BB-35)",
+      "notability": 74
     },
     {
       "id": "texas-darrell-k-royal-texas-memorial-stadium",
@@ -484,6 +344,24 @@
       "notability": 65
     },
     {
+      "id": "texas-mcdonald-observatory",
+      "name": "McDonald Observatory",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 30.6714,
+      "lng": -104.022,
+      "location": "Texas, South",
+      "condition": "Astronomical observatory in Texas",
+      "summary": "McDonald Observatory — Astronomical observatory in Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McDonald_Observatory",
+      "notability": 52
+    },
+    {
       "id": "texas-san-jacinto-monument",
       "name": "San Jacinto Monument",
       "built": 1939,
@@ -522,6 +400,48 @@
       "summary": "Big Bend National Park — U.S. national park located in Southern Texas, bordering Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Bend_National_Park",
       "notability": 82
+    },
+    {
+      "id": "texas-uss-lexington",
+      "name": "USS Lexington",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 27.814284,
+      "lng": -97.389814,
+      "location": "Texas, South",
+      "condition": "1942 Essex-class aircraft carrier",
+      "summary": "USS Lexington — 1942 Essex-class aircraft carrier in Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Lexington_(CV-16)",
+      "notability": 75
+    },
+    {
+      "id": "texas-uss-cavalla",
+      "name": "USS Cavalla",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 29.334199,
+      "lng": -94.778847,
+      "location": "Texas, South",
+      "condition": "1943 Gato-class submarine",
+      "summary": "USS Cavalla — 1943 Gato-class submarine in Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Cavalla_(SS-244)",
+      "notability": 53
     },
     {
       "id": "texas-guadalupe-peak",
@@ -600,6 +520,46 @@
       "summary": "Lakewood Church — Church in Houston, Texas, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lakewood_Church",
       "notability": 58
+    },
+    {
+      "id": "texas-six-flags-over-texas",
+      "name": "Six Flags Over Texas",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.7551,
+      "lng": -97.0702,
+      "location": "Texas, South",
+      "condition": "Amusement park",
+      "summary": "Six Flags Over Texas — Amusement park in Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Six_Flags_Over_Texas",
+      "notability": 50
+    },
+    {
+      "id": "texas-christopher-c-kraft-jr-mission-control-center",
+      "name": "Christopher C. Kraft Jr. Mission Control Center",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 29.558283,
+      "lng": -95.088847,
+      "location": "Texas, South",
+      "condition": "Spacecraft control center at Johnson Space Center, Houston, Texas",
+      "summary": "Christopher C. Kraft Jr. Mission Control Center — Spacecraft control center at Johnson Space Center, Houston, Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_C._Kraft_Jr._Mission_Control_Center",
+      "notability": 51
     },
     {
       "id": "texas-astrodome",
@@ -836,10 +796,10 @@
       "notability": 55
     },
     {
-      "id": "texas-daikin-park",
-      "name": "Daikin Park",
-      "built": 2000,
-      "yearDisplay": "2000",
+      "id": "texas-texas-motor-speedway",
+      "name": "Texas Motor Speedway",
+      "built": 1996,
+      "yearDisplay": "1996",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -847,13 +807,13 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 29.756944,
-      "lng": -95.355556,
+      "lat": 33.0363,
+      "lng": -97.2816,
       "location": "Texas, South",
-      "condition": "Baseball stadium in Houston, Texas",
-      "summary": "Daikin Park — Baseball stadium in Houston, Texas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daikin_Park",
-      "notability": 67
+      "condition": "Motorsport track in the United States",
+      "summary": "Texas Motor Speedway — Motorsport track in Texas, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Texas_Motor_Speedway",
+      "notability": 49
     },
     {
       "id": "texas-george-bush-presidential-library",
@@ -875,6 +835,26 @@
       "summary": "George Bush Presidential Library — Library and museum in Texas, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/George_H._W._Bush_Presidential_Library_and_Museum",
       "notability": 49
+    },
+    {
+      "id": "texas-daikin-park",
+      "name": "Daikin Park",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 29.756944,
+      "lng": -95.355556,
+      "location": "Texas, South",
+      "condition": "Baseball stadium in Houston, Texas",
+      "summary": "Daikin Park — Baseball stadium in Houston, Texas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daikin_Park",
+      "notability": 67
     },
     {
       "id": "texas-american-airlines-center",
@@ -977,6 +957,24 @@
       "notability": 63
     },
     {
+      "id": "texas-at-t-stadium",
+      "name": "AT&T Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.74769,
+      "lng": -97.09288,
+      "location": "Texas, South",
+      "condition": "Stadium in Arlington, Texas, U.S.",
+      "summary": "AT&T Stadium — Stadium in Arlington, Texas, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/AT&T_Stadium",
+      "notability": 79
+    },
+    {
       "id": "texas-circuit-of-the-americas",
       "name": "Circuit of the Americas",
       "built": 2012,
@@ -1035,6 +1033,26 @@
       "summary": "George W. Bush Presidential Center — Presidential library and museum for U.S. President George W. Bush, located in Dallas, Texas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/George_W._Bush_Presidential_Center",
       "notability": 56
+    },
+    {
+      "id": "texas-globe-life-field",
+      "name": "Globe Life Field",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.747361,
+      "lng": -97.084167,
+      "location": "Texas, South",
+      "condition": "Baseball park in Arlington, Texas, USA",
+      "summary": "Globe Life Field — Baseball park in Arlington, Texas, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Globe_Life_Field",
+      "notability": 55
     },
     {
       "id": "texas-q2-stadium",

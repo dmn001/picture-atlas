@@ -2,7 +2,7 @@
   "slug": "ireland",
   "name": "Ireland",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 10 iconic landmarks in Ireland (Europe) in 3D.",
   "bbox": [
     -10.3902,
@@ -84,6 +84,67 @@
       "notability": 104
     },
     {
+      "id": "ireland-poulnabrone-dolmen",
+      "name": "Poulnabrone dolmen",
+      "built": -3500,
+      "yearDisplay": "c. 3500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 53.04869,
+      "lng": -9.140021,
+      "location": "Ireland, Europe",
+      "condition": "Dolmen (burial chamber) in County Clare, Ireland",
+      "summary": "Poulnabrone dolmen — Dolmen (burial chamber) in County Clare, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Poulnabrone_dolmen",
+      "notability": 58
+    },
+    {
+      "id": "ireland-dowth",
+      "name": "Dowth",
+      "built": -3200,
+      "yearDisplay": "c. 3200 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 53.702917,
+      "lng": -6.449167,
+      "location": "Ireland, Europe",
+      "condition": "Neolithic passage tomb located in the Boyne Valley, County Meath, Ireland",
+      "summary": "Dowth — Neolithic passage tomb located in the Boyne Valley, County Meath, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dowth",
+      "notability": 51
+    },
+    {
+      "id": "ireland-newgrange",
+      "name": "Newgrange",
+      "built": -3100,
+      "yearDisplay": "c. 3100 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 53.694725,
+      "lng": -6.475566,
+      "location": "Ireland, Europe",
+      "condition": "Neolithic monument in County Meath, Ireland",
+      "summary": "Newgrange — Neolithic monument in County Meath, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Newgrange",
+      "notability": 92
+    },
+    {
       "id": "ireland-clonmacnoise",
       "name": "Clonmacnoise",
       "built": 501,
@@ -102,6 +163,48 @@
       "summary": "Clonmacnoise — Monastery in County Offaly, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Clonmacnoise",
       "notability": 54
+    },
+    {
+      "id": "ireland-glendalough",
+      "name": "Glendalough",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 53.010278,
+      "lng": -6.3275,
+      "location": "Ireland, Europe",
+      "condition": "Monastery and glacial valley, Wicklow, Ireland",
+      "summary": "Glendalough — Monastery and glacial valley, Wicklow, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glendalough",
+      "notability": 72
+    },
+    {
+      "id": "ireland-skellig-michael",
+      "name": "Skellig Michael",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 51.771111,
+      "lng": -10.540556,
+      "location": "Ireland, Europe",
+      "condition": "UNESCO heritage island off coast of Kerry, Ireland",
+      "summary": "Skellig Michael — UNESCO heritage island off coast of Kerry, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Skellig_Michael",
+      "notability": 117
     },
     {
       "id": "ireland-christ-church-cathedral-dublin",
@@ -142,6 +245,67 @@
       "summary": "Cahir Castle — Castle in Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cahir_Castle",
       "notability": 51
+    },
+    {
+      "id": "ireland-dunsany-castle-and-demesne",
+      "name": "Dunsany Castle and Demesne",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 53.535556,
+      "lng": -6.620833,
+      "location": "Ireland, Europe",
+      "condition": "Castle begun 12th century, in continuous ownership, County Meath, Ireland",
+      "summary": "Dunsany Castle and Demesne — Castle begun 12th century, in continuous ownership, County Meath, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunsany_Castle_and_Demesne",
+      "notability": 43
+    },
+    {
+      "id": "ireland-rock-of-cashel",
+      "name": "Rock of Cashel",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.52,
+      "lng": -7.89,
+      "location": "Ireland, Europe",
+      "condition": "Walled enclosure in County Tipperary, Ireland, containing several churches and a castle",
+      "summary": "Rock of Cashel — Walled enclosure in County Tipperary, Ireland, containing several churches and a castle.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_of_Cashel",
+      "notability": 70
+    },
+    {
+      "id": "ireland-birr-castle",
+      "name": "Birr Castle",
+      "built": 1170,
+      "yearDisplay": "1170",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 53.095319,
+      "lng": -7.915542,
+      "location": "Ireland, Europe",
+      "condition": "17th century castle with demesne and historic telescope",
+      "summary": "Birr Castle — 17th century castle with demesne and historic telescope in Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Birr_Castle",
+      "notability": 46
     },
     {
       "id": "ireland-trim-castle",
@@ -348,6 +512,27 @@
       "notability": 46
     },
     {
+      "id": "ireland-kilkenny-castle",
+      "name": "Kilkenny Castle",
+      "built": 1260,
+      "yearDisplay": "1260",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.650278,
+      "lng": -7.249167,
+      "location": "Ireland, Europe",
+      "condition": "Castle in Kilkenny, Ireland",
+      "summary": "Kilkenny Castle — Castle in Kilkenny, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kilkenny_Castle",
+      "notability": 53
+    },
+    {
       "id": "ireland-muckross-abbey",
       "name": "Muckross Abbey",
       "built": 1401,
@@ -408,6 +593,26 @@
       "notability": 58
     },
     {
+      "id": "ireland-ross-castle",
+      "name": "Ross Castle",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 52.041,
+      "lng": -9.531,
+      "location": "Ireland, Europe",
+      "condition": "15th century castle in Killarney, Ireland",
+      "summary": "Ross Castle — 15th century castle in Killarney, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ross_Castle",
+      "notability": 49
+    },
+    {
       "id": "ireland-library-of-trinity-college-dublin",
       "name": "Library of Trinity College Dublin",
       "built": 1592,
@@ -426,6 +631,70 @@
       "summary": "Library of Trinity College Dublin — Library in Dublin, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Trinity_College_Dublin",
       "notability": 63
+    },
+    {
+      "id": "ireland-phoenix-park",
+      "name": "Phoenix Park",
+      "built": 1662,
+      "yearDisplay": "1662",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 53.355789,
+      "lng": -6.329792,
+      "location": "Ireland, Europe",
+      "condition": "Park in Dublin, Ireland",
+      "summary": "Phoenix Park — Park in Dublin, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenix_Park",
+      "notability": 63
+    },
+    {
+      "id": "ireland-saint-stephen-s-green",
+      "name": "Saint Stephen's Green",
+      "aliases": "St Stephen's Green",
+      "built": 1664,
+      "yearDisplay": "1664",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 53.338056,
+      "lng": -6.259167,
+      "location": "Ireland, Europe",
+      "condition": "Public park in central Dublin, Ireland",
+      "summary": "Saint Stephen's Green — Public park in central Dublin, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Stephen's_Green",
+      "notability": 61
+    },
+    {
+      "id": "ireland-irish-houses-of-parliament",
+      "name": "Irish Houses of Parliament",
+      "aliases": "Parliament House, Dublin",
+      "built": 1739,
+      "yearDisplay": "1739",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 53.344722,
+      "lng": -6.26,
+      "location": "Ireland, Europe",
+      "condition": "Former building housing the Parliament of Ireland",
+      "summary": "Irish Houses of Parliament — Former building housing the Parliament of Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parliament_House,_Dublin",
+      "notability": 42
     },
     {
       "id": "ireland-leinster-house",
@@ -490,26 +759,6 @@
       "notability": 57
     },
     {
-      "id": "ireland-royal-canal",
-      "name": "Royal Canal",
-      "built": 1817,
-      "yearDisplay": "1790–1817",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 53.35,
-      "lng": -6.233333,
-      "location": "Ireland, Europe",
-      "condition": "Canal in Ireland",
-      "summary": "Royal Canal — Canal in Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Canal",
-      "notability": 48
-    },
-    {
       "id": "ireland-o-connell-bridge",
       "name": "O'Connell Bridge",
       "built": 1794,
@@ -550,6 +799,46 @@
       "notability": 54
     },
     {
+      "id": "ireland-kilmainham-gaol",
+      "name": "Kilmainham Gaol",
+      "built": 1796,
+      "yearDisplay": "1796",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 53.341667,
+      "lng": -6.309444,
+      "location": "Ireland, Europe",
+      "condition": "Former prison in Ireland",
+      "summary": "Kilmainham Gaol — Former prison in Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kilmainham_Gaol",
+      "notability": 66
+    },
+    {
+      "id": "ireland-grand-canal",
+      "name": "Grand Canal",
+      "built": 1804,
+      "yearDisplay": "1804",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 53.316667,
+      "lng": -8.2,
+      "location": "Ireland, Europe",
+      "condition": "Canal in Ireland",
+      "summary": "Grand Canal — Canal in Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canal_(Ireland)",
+      "notability": 47
+    },
+    {
       "id": "ireland-ha-penny-bridge",
       "name": "Ha'penny Bridge",
       "built": 1816,
@@ -568,6 +857,26 @@
       "summary": "Ha'penny Bridge — Footbridge over the River Liffey, Dublin, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ha'penny_Bridge",
       "notability": 53
+    },
+    {
+      "id": "ireland-royal-canal",
+      "name": "Royal Canal",
+      "built": 1817,
+      "yearDisplay": "1790–1817",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 53.35,
+      "lng": -6.233333,
+      "location": "Ireland, Europe",
+      "condition": "Canal in Ireland",
+      "summary": "Royal Canal — Canal in Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Canal",
+      "notability": 48
     },
     {
       "id": "ireland-dublin-zoo",
@@ -631,26 +940,6 @@
       "notability": 53
     },
     {
-      "id": "ireland-st-mary-s-cathedral-killarney",
-      "name": "St Mary's Cathedral, Killarney",
-      "built": 1855,
-      "yearDisplay": "1855",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 52.059529,
-      "lng": -9.517998,
-      "location": "Ireland, Europe",
-      "condition": "Church in Co. Kerry, Ireland",
-      "summary": "St Mary's Cathedral, Killarney — Church in Co. Kerry, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Cathedral,_Killarney",
-      "notability": 44
-    },
-    {
       "id": "ireland-leviathan-of-parsonstown",
       "name": "Leviathan of Parsonstown",
       "built": 1845,
@@ -671,45 +960,6 @@
       "notability": 43
     },
     {
-      "id": "ireland-st-colman-s-cathedral",
-      "name": "St Colman's Cathedral",
-      "aliases": "St Colman's Cathedral, Cobh",
-      "built": 1919,
-      "yearDisplay": "1868–1919",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 51.851434,
-      "lng": -8.293498,
-      "location": "Ireland, Europe",
-      "condition": "Catholic cathedral in Cobh, Ireland",
-      "summary": "St Colman's Cathedral — Catholic cathedral in Cobh, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Colman's_Cathedral,_Cobh",
-      "notability": 44
-    },
-    {
-      "id": "ireland-birr-castle",
-      "name": "Birr Castle",
-      "built": 1170,
-      "yearDisplay": "1170",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 53.095319,
-      "lng": -7.915542,
-      "location": "Ireland, Europe",
-      "condition": "17th century castle with demesne and historic telescope",
-      "summary": "Birr Castle — 17th century castle with demesne and historic telescope in Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Birr_Castle",
-      "notability": 46
-    },
-    {
       "id": "ireland-carrowmore",
       "name": "Carrowmore",
       "built": 1850,
@@ -728,47 +978,6 @@
       "summary": "Carrowmore — Megalithic cemetery in County Sligo, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carrowmore",
       "notability": 44
-    },
-    {
-      "id": "ireland-croke-park",
-      "name": "Croke Park",
-      "built": 1884,
-      "yearDisplay": "1884",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.360833,
-      "lng": -6.251111,
-      "location": "Ireland, Europe",
-      "condition": "Sports venue in Dublin, Ireland",
-      "summary": "Croke Park — Sports venue in Dublin, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Croke_Park",
-      "notability": 78
-    },
-    {
-      "id": "ireland-dowth",
-      "name": "Dowth",
-      "built": -3200,
-      "yearDisplay": "c. 3200 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 53.702917,
-      "lng": -6.449167,
-      "location": "Ireland, Europe",
-      "condition": "Neolithic passage tomb located in the Boyne Valley, County Meath, Ireland",
-      "summary": "Dowth — Neolithic passage tomb located in the Boyne Valley, County Meath, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dowth",
-      "notability": 51
     },
     {
       "id": "ireland-dun-aengus",
@@ -792,26 +1001,6 @@
       "notability": 52
     },
     {
-      "id": "ireland-dunsany-castle-and-demesne",
-      "name": "Dunsany Castle and Demesne",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 53.535556,
-      "lng": -6.620833,
-      "location": "Ireland, Europe",
-      "condition": "Castle begun 12th century, in continuous ownership, County Meath, Ireland",
-      "summary": "Dunsany Castle and Demesne — Castle begun 12th century, in continuous ownership, County Meath, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunsany_Castle_and_Demesne",
-      "notability": 43
-    },
-    {
       "id": "ireland-gallarus-oratory",
       "name": "Gallarus Oratory",
       "built": 1850,
@@ -830,47 +1019,6 @@
       "summary": "Gallarus Oratory — Church in County Kerry, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gallarus_Oratory",
       "notability": 49
-    },
-    {
-      "id": "ireland-glendalough",
-      "name": "Glendalough",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 53.010278,
-      "lng": -6.3275,
-      "location": "Ireland, Europe",
-      "condition": "Monastery and glacial valley, Wicklow, Ireland",
-      "summary": "Glendalough — Monastery and glacial valley, Wicklow, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glendalough",
-      "notability": 72
-    },
-    {
-      "id": "ireland-grand-canal",
-      "name": "Grand Canal",
-      "built": 1804,
-      "yearDisplay": "1804",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 53.316667,
-      "lng": -8.2,
-      "location": "Ireland, Europe",
-      "condition": "Canal in Ireland",
-      "summary": "Grand Canal — Canal in Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canal_(Ireland)",
-      "notability": 47
     },
     {
       "id": "ireland-hill-of-tara",
@@ -892,68 +1040,6 @@
       "summary": "Hill of Tara — Archaeological complex between Navan and Dunshaughlin in County Meath, Leinster, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_of_Tara",
       "notability": 80
-    },
-    {
-      "id": "ireland-irish-houses-of-parliament",
-      "name": "Irish Houses of Parliament",
-      "aliases": "Parliament House, Dublin",
-      "built": 1739,
-      "yearDisplay": "1739",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 53.344722,
-      "lng": -6.26,
-      "location": "Ireland, Europe",
-      "condition": "Former building housing the Parliament of Ireland",
-      "summary": "Irish Houses of Parliament — Former building housing the Parliament of Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parliament_House,_Dublin",
-      "notability": 42
-    },
-    {
-      "id": "ireland-kilkenny-castle",
-      "name": "Kilkenny Castle",
-      "built": 1260,
-      "yearDisplay": "1260",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 52.650278,
-      "lng": -7.249167,
-      "location": "Ireland, Europe",
-      "condition": "Castle in Kilkenny, Ireland",
-      "summary": "Kilkenny Castle — Castle in Kilkenny, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kilkenny_Castle",
-      "notability": 53
-    },
-    {
-      "id": "ireland-kilmainham-gaol",
-      "name": "Kilmainham Gaol",
-      "built": 1796,
-      "yearDisplay": "1796",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 53.341667,
-      "lng": -6.309444,
-      "location": "Ireland, Europe",
-      "condition": "Former prison in Ireland",
-      "summary": "Kilmainham Gaol — Former prison in Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kilmainham_Gaol",
-      "notability": 66
     },
     {
       "id": "ireland-loughcrew",
@@ -1017,68 +1103,6 @@
       "notability": 42
     },
     {
-      "id": "ireland-newgrange",
-      "name": "Newgrange",
-      "built": -3100,
-      "yearDisplay": "c. 3100 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 53.694725,
-      "lng": -6.475566,
-      "location": "Ireland, Europe",
-      "condition": "Neolithic monument in County Meath, Ireland",
-      "summary": "Newgrange — Neolithic monument in County Meath, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Newgrange",
-      "notability": 92
-    },
-    {
-      "id": "ireland-phoenix-park",
-      "name": "Phoenix Park",
-      "built": 1662,
-      "yearDisplay": "1662",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 53.355789,
-      "lng": -6.329792,
-      "location": "Ireland, Europe",
-      "condition": "Park in Dublin, Ireland",
-      "summary": "Phoenix Park — Park in Dublin, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenix_Park",
-      "notability": 63
-    },
-    {
-      "id": "ireland-poulnabrone-dolmen",
-      "name": "Poulnabrone dolmen",
-      "built": -3500,
-      "yearDisplay": "c. 3500 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 53.04869,
-      "lng": -9.140021,
-      "location": "Ireland, Europe",
-      "condition": "Dolmen (burial chamber) in County Clare, Ireland",
-      "summary": "Poulnabrone dolmen — Dolmen (burial chamber) in County Clare, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Poulnabrone_dolmen",
-      "notability": 58
-    },
-    {
       "id": "ireland-rathcroghan",
       "name": "Rathcroghan",
       "built": 1850,
@@ -1097,90 +1121,6 @@
       "summary": "Rathcroghan — Archaeological site in Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rathcroghan",
       "notability": 51
-    },
-    {
-      "id": "ireland-rock-of-cashel",
-      "name": "Rock of Cashel",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 52.52,
-      "lng": -7.89,
-      "location": "Ireland, Europe",
-      "condition": "Walled enclosure in County Tipperary, Ireland, containing several churches and a castle",
-      "summary": "Rock of Cashel — Walled enclosure in County Tipperary, Ireland, containing several churches and a castle.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_of_Cashel",
-      "notability": 70
-    },
-    {
-      "id": "ireland-ross-castle",
-      "name": "Ross Castle",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 52.041,
-      "lng": -9.531,
-      "location": "Ireland, Europe",
-      "condition": "15th century castle in Killarney, Ireland",
-      "summary": "Ross Castle — 15th century castle in Killarney, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ross_Castle",
-      "notability": 49
-    },
-    {
-      "id": "ireland-saint-stephen-s-green",
-      "name": "Saint Stephen's Green",
-      "aliases": "St Stephen's Green",
-      "built": 1664,
-      "yearDisplay": "1664",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 53.338056,
-      "lng": -6.259167,
-      "location": "Ireland, Europe",
-      "condition": "Public park in central Dublin, Ireland",
-      "summary": "Saint Stephen's Green — Public park in central Dublin, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Stephen's_Green",
-      "notability": 61
-    },
-    {
-      "id": "ireland-skellig-michael",
-      "name": "Skellig Michael",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 51.771111,
-      "lng": -10.540556,
-      "location": "Ireland, Europe",
-      "condition": "UNESCO heritage island off coast of Kerry, Ireland",
-      "summary": "Skellig Michael — UNESCO heritage island off coast of Kerry, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Skellig_Michael",
-      "notability": 117
     },
     {
       "id": "ireland-spike-island",
@@ -1224,26 +1164,6 @@
       "notability": 44
     },
     {
-      "id": "ireland-tolka-park",
-      "name": "Tolka Park",
-      "built": 1924,
-      "yearDisplay": "1924",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.367514,
-      "lng": -6.251983,
-      "location": "Ireland, Europe",
-      "condition": "Football stadium in Dublin, Ireland",
-      "summary": "Tolka Park — Football stadium in Dublin, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tolka_Park",
-      "notability": 44
-    },
-    {
       "id": "ireland-turners-cross",
       "name": "Turners Cross",
       "built": 1850,
@@ -1264,10 +1184,10 @@
       "notability": 43
     },
     {
-      "id": "ireland-saint-fin-barre-s-cathedral",
-      "name": "Saint Fin Barre's Cathedral",
-      "built": 1879,
-      "yearDisplay": "1879",
+      "id": "ireland-st-mary-s-cathedral-killarney",
+      "name": "St Mary's Cathedral, Killarney",
+      "built": 1855,
+      "yearDisplay": "1855",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1275,13 +1195,13 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": 51.8944,
-      "lng": -8.48064,
+      "lat": 52.059529,
+      "lng": -9.517998,
       "location": "Ireland, Europe",
-      "condition": "Cathedral in Cork, Ireland",
-      "summary": "Saint Fin Barre's Cathedral — Cathedral in Cork, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Fin_Barre's_Cathedral",
-      "notability": 48
+      "condition": "Church in Co. Kerry, Ireland",
+      "summary": "St Mary's Cathedral, Killarney — Church in Co. Kerry, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Cathedral,_Killarney",
+      "notability": 44
     },
     {
       "id": "ireland-rds-arena",
@@ -1325,6 +1245,47 @@
       "notability": 53
     },
     {
+      "id": "ireland-saint-fin-barre-s-cathedral",
+      "name": "Saint Fin Barre's Cathedral",
+      "built": 1879,
+      "yearDisplay": "1879",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 51.8944,
+      "lng": -8.48064,
+      "location": "Ireland, Europe",
+      "condition": "Cathedral in Cork, Ireland",
+      "summary": "Saint Fin Barre's Cathedral — Cathedral in Cork, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Fin_Barre's_Cathedral",
+      "notability": 48
+    },
+    {
+      "id": "ireland-croke-park",
+      "name": "Croke Park",
+      "built": 1884,
+      "yearDisplay": "1884",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.360833,
+      "lng": -6.251111,
+      "location": "Ireland, Europe",
+      "condition": "Sports venue in Dublin, Ireland",
+      "summary": "Croke Park — Sports venue in Dublin, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Croke_Park",
+      "notability": 78
+    },
+    {
       "id": "ireland-fastnet-lighthouse-2nd",
       "name": "Fastnet Lighthouse (2nd)",
       "built": 1897,
@@ -1365,6 +1326,45 @@
       "notability": 54
     },
     {
+      "id": "ireland-abbey-theatre",
+      "name": "Abbey Theatre",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.348333,
+      "lng": -6.257222,
+      "location": "Ireland, Europe",
+      "condition": "Theatre in Dublin, Ireland",
+      "summary": "Abbey Theatre — Theatre in Dublin, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbey_Theatre",
+      "notability": 72
+    },
+    {
+      "id": "ireland-st-colman-s-cathedral",
+      "name": "St Colman's Cathedral",
+      "aliases": "St Colman's Cathedral, Cobh",
+      "built": 1919,
+      "yearDisplay": "1868–1919",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 51.851434,
+      "lng": -8.293498,
+      "location": "Ireland, Europe",
+      "condition": "Catholic cathedral in Cobh, Ireland",
+      "summary": "St Colman's Cathedral — Catholic cathedral in Cobh, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Colman's_Cathedral,_Cobh",
+      "notability": 44
+    },
+    {
       "id": "ireland-kylemore-abbey",
       "name": "Kylemore Abbey",
       "built": 1920,
@@ -1381,6 +1381,26 @@
       "summary": "Kylemore Abbey — Abbey in Galway, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kylemore_Abbey",
       "notability": 55
+    },
+    {
+      "id": "ireland-tolka-park",
+      "name": "Tolka Park",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.367514,
+      "lng": -6.251983,
+      "location": "Ireland, Europe",
+      "condition": "Football stadium in Dublin, Ireland",
+      "summary": "Tolka Park — Football stadium in Dublin, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tolka_Park",
+      "notability": 44
     },
     {
       "id": "ireland-killarney-national-park",
@@ -1982,26 +2002,6 @@
       "notability": 45
     },
     {
-      "id": "ireland-tallaght-stadium",
-      "name": "Tallaght Stadium",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.2835,
-      "lng": -6.37374,
-      "location": "Ireland, Europe",
-      "condition": "Soccer stadium in the suburbs of Dublin, Ireland",
-      "summary": "Tallaght Stadium — Soccer stadium in the suburbs of Dublin, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tallaght_Stadium",
-      "notability": 53
-    },
-    {
       "id": "ireland-james-joyce-bridge",
       "name": "James Joyce Bridge",
       "built": 2003,
@@ -2038,10 +2038,10 @@
       "notability": 70
     },
     {
-      "id": "ireland-aviva-stadium",
-      "name": "Aviva Stadium",
-      "built": 2010,
-      "yearDisplay": "2007–2010",
+      "id": "ireland-tallaght-stadium",
+      "name": "Tallaght Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -2049,13 +2049,13 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 53.334956,
-      "lng": -6.228253,
+      "lat": 53.2835,
+      "lng": -6.37374,
       "location": "Ireland, Europe",
-      "condition": "Football and rugby stadium in Dublin",
-      "summary": "Aviva Stadium — Football and rugby stadium in Dublin, Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aviva_Stadium",
-      "notability": 87
+      "condition": "Soccer stadium in the suburbs of Dublin, Ireland",
+      "summary": "Tallaght Stadium — Soccer stadium in the suburbs of Dublin, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tallaght_Stadium",
+      "notability": 53
     },
     {
       "id": "ireland-samuel-beckett-bridge",
@@ -2074,6 +2074,26 @@
       "summary": "Samuel Beckett Bridge — Cable-stayed bridge in Dublin, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Samuel_Beckett_Bridge",
       "notability": 61
+    },
+    {
+      "id": "ireland-aviva-stadium",
+      "name": "Aviva Stadium",
+      "built": 2010,
+      "yearDisplay": "2007–2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.334956,
+      "lng": -6.228253,
+      "location": "Ireland, Europe",
+      "condition": "Football and rugby stadium in Dublin",
+      "summary": "Aviva Stadium — Football and rugby stadium in Dublin, Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aviva_Stadium",
+      "notability": 87
     }
   ]
 }

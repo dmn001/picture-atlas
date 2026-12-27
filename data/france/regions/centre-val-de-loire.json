@@ -2,7 +2,7 @@
   "slug": "centre-val-de-loire",
   "name": "Centre-Val de Loire",
   "nation": "Western France",
-  "tagline": "Western France · 50 Notable Landmarks",
+  "tagline": "Western France · 51 Notable Landmarks",
   "bbox": [
     0.0668,
     46.3509,
@@ -19,6 +19,27 @@
     "bearing": 0
   },
   "landmarks": [
+    {
+      "id": "centre-val-de-loire-roman-amphitheatre-of-tours",
+      "name": "Roman amphitheatre of Tours",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 47.3954,
+      "lng": 0.6964,
+      "condition": "Roman amphitheatre in Tours, Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tours_Amphitheatre",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Tours Amphitheatre",
+      "location": "Centre-Val de Loire, Western France",
+      "summary": "Roman amphitheatre of Tours — Roman amphitheatre in Tours, Centre-Val de Loire, France."
+    },
     {
       "id": "centre-val-de-loire-basilica-of-st-martin-tours",
       "name": "Basilica of St. Martin, Tours",
@@ -121,6 +142,27 @@
       "summary": "Trinity Abbey, Vendôme — Abbey located in Loir-et-Cher, in Centre-Val de Loire, France."
     },
     {
+      "id": "centre-val-de-loire-ch-teau-de-tours",
+      "name": "Château de Tours",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 47.3971,
+      "lng": 0.6936,
+      "condition": "Castle in Tours, Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Tours",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Centre-Val de Loire, Western France",
+      "summary": "Château de Tours — Castle in Tours, Centre-Val de Loire, France."
+    },
+    {
       "id": "centre-val-de-loire-ch-teau-de-loches",
       "name": "Château de Loches",
       "built": 1100,
@@ -141,25 +183,26 @@
       "summary": "Château de Loches — Castle in Centre-Val de Loire, France."
     },
     {
-      "id": "centre-val-de-loire-chartres-cathedral",
-      "name": "Chartres Cathedral",
-      "built": 1252,
-      "yearDisplay": "1194–1252",
+      "id": "centre-val-de-loire-chinon-castle",
+      "name": "Chinon Castle",
+      "aliases": "Château de Chinon",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "castle",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "medieval",
-      "lat": 48.447778,
-      "lng": 1.487778,
+      "lat": 47.168056,
+      "lng": 0.236111,
       "location": "Centre-Val de Loire, Western France",
-      "condition": "UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, Centre-Val de Loire, France",
-      "summary": "Chartres Cathedral — UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, Centre-Val de Loire, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
-      "notability": 138
+      "condition": "Castle in Centre-Val de Loire, France",
+      "summary": "Chinon Castle — Castle in Centre-Val de Loire, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chinon",
+      "notability": 70
     },
     {
       "id": "centre-val-de-loire-ch-teau-de-ch-teaudun",
@@ -203,27 +246,6 @@
       "summary": "Tours Cathedral — Cathedral located in Indre-et-Loire, in Centre-Val de Loire, France."
     },
     {
-      "id": "centre-val-de-loire-bourges-cathedral",
-      "name": "Bourges Cathedral",
-      "built": 1230,
-      "yearDisplay": "1195–1230",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 47.08222,
-      "lng": 2.39917,
-      "location": "Centre-Val de Loire, Western France",
-      "condition": "UNESCO World Heritage Site · Cathedral in Bourges, Cher, Centre-Val de Loire, France",
-      "summary": "Bourges Cathedral — UNESCO World Heritage Site · Cathedral in Bourges, Cher, Centre-Val de Loire, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bourges_Cathedral",
-      "notability": 107
-    },
-    {
       "id": "centre-val-de-loire-castle-of-meung-sur-loire",
       "name": "Château de Meung-sur-Loire",
       "built": 1200,
@@ -264,6 +286,48 @@
       ],
       "location": "Centre-Val de Loire, Western France",
       "summary": "Château de Mehun-sur-Yèvre — Castle in Centre-Val de Loire, France."
+    },
+    {
+      "id": "centre-val-de-loire-bourges-cathedral",
+      "name": "Bourges Cathedral",
+      "built": 1230,
+      "yearDisplay": "1195–1230",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 47.08222,
+      "lng": 2.39917,
+      "location": "Centre-Val de Loire, Western France",
+      "condition": "UNESCO World Heritage Site · Cathedral in Bourges, Cher, Centre-Val de Loire, France",
+      "summary": "Bourges Cathedral — UNESCO World Heritage Site · Cathedral in Bourges, Cher, Centre-Val de Loire, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bourges_Cathedral",
+      "notability": 107
+    },
+    {
+      "id": "centre-val-de-loire-chartres-cathedral",
+      "name": "Chartres Cathedral",
+      "built": 1252,
+      "yearDisplay": "1194–1252",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.447778,
+      "lng": 1.487778,
+      "location": "Centre-Val de Loire, Western France",
+      "condition": "UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, Centre-Val de Loire, France",
+      "summary": "Chartres Cathedral — UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, Centre-Val de Loire, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+      "notability": 138
     },
     {
       "id": "centre-val-de-loire-ch-teau-de-meillant",
@@ -366,6 +430,27 @@
       "summary": "Château de Troussay — Castle in Centre-Val de Loire, France."
     },
     {
+      "id": "centre-val-de-loire-house-of-george-sand",
+      "name": "House of George Sand",
+      "built": 1452,
+      "yearDisplay": "1452",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "medieval",
+      "lat": 46.625083,
+      "lng": 1.975389,
+      "condition": "Museum in Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_George_Sand",
+      "notability": 40,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Centre-Val de Loire, Western France",
+      "summary": "House of George Sand — Museum in Centre-Val de Loire, France."
+    },
+    {
       "id": "centre-val-de-loire-ch-teau-d-ainay-le-vieil",
       "name": "Château d'Ainay-le-Vieil",
       "built": 1500,
@@ -384,6 +469,87 @@
       ],
       "location": "Centre-Val de Loire, Western France",
       "summary": "Château d'Ainay-le-Vieil — Medieval cobblestone castle in Centre-Val de Loire, France."
+    },
+    {
+      "id": "centre-val-de-loire-ch-teau-de-talcy",
+      "name": "Château de Talcy",
+      "built": 1520,
+      "yearDisplay": "1520",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 47.769722,
+      "lng": 1.444444,
+      "condition": "Castle in Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Talcy",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Centre-Val de Loire, Western France",
+      "summary": "Château de Talcy — Castle in Centre-Val de Loire, France."
+    },
+    {
+      "id": "centre-val-de-loire-ch-teau-de-chenonceau",
+      "name": "Château de Chenonceau",
+      "built": 1521,
+      "yearDisplay": "1521",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 47.325,
+      "lng": 1.0706,
+      "location": "Centre-Val de Loire, Western France",
+      "condition": "Castle spanning the River Cher in the Loire Valley, France",
+      "summary": "Château de Chenonceau — Castle spanning the River Cher in the Loire Valley, Centre-Val de Loire, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chenonceau",
+      "notability": 75
+    },
+    {
+      "id": "centre-val-de-loire-saint-louis-cathedral-of-blois",
+      "name": "Saint Louis Cathedral of Blois",
+      "built": 1544,
+      "yearDisplay": "1544–1700",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 47.588492,
+      "lng": 1.336522,
+      "condition": "Catholic cathedral located in Loir-et-Cher, Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Louis_Cathedral_of_Blois",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Centre-Val de Loire, Western France",
+      "summary": "Saint Louis Cathedral of Blois — Catholic cathedral located in Loir-et-Cher, Centre-Val de Loire, France."
+    },
+    {
+      "id": "centre-val-de-loire-ch-teau-de-beauregard-loire-valley",
+      "name": "Château de Beauregard, Loire Valley",
+      "built": 1545,
+      "yearDisplay": "1545",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 47.536944,
+      "lng": 1.383611,
+      "condition": "Castle in Cellettes, Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Beauregard,_Loire_Valley",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Centre-Val de Loire, Western France",
+      "summary": "Château de Beauregard, Loire Valley — Castle in Cellettes, Centre-Val de Loire, France."
     },
     {
       "id": "centre-val-de-loire-ch-teau-de-chambord",
@@ -407,44 +573,46 @@
       "notability": 119
     },
     {
-      "id": "centre-val-de-loire-ch-teau-de-talcy",
-      "name": "Château de Talcy",
-      "built": 1520,
-      "yearDisplay": "1520",
+      "id": "centre-val-de-loire-castle-of-saint-georges-motel",
+      "name": "Castle of Saint-Georges-Motel",
+      "built": 1650,
+      "yearDisplay": "17th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "era": "renaissance",
-      "lat": 47.769722,
-      "lng": 1.444444,
-      "condition": "Castle in Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Talcy",
-      "notability": 44,
+      "lat": 48.7884,
+      "lng": 1.36715,
+      "condition": "Château in Saint-Georges-Motel, Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_Saint-Georges_Motel",
+      "notability": 33,
       "themes": [
         "historic"
       ],
+      "aliases": "Château Saint-Georges Motel",
       "location": "Centre-Val de Loire, Western France",
-      "summary": "Château de Talcy — Castle in Centre-Val de Loire, France."
+      "summary": "Castle of Saint-Georges-Motel — Château in Saint-Georges-Motel, Centre-Val de Loire, France."
     },
     {
-      "id": "centre-val-de-loire-saint-louis-cathedral-of-blois",
-      "name": "Saint Louis Cathedral of Blois",
-      "built": 1544,
-      "yearDisplay": "1544–1700",
+      "id": "centre-val-de-loire-pont-jacques-gabriel-blois",
+      "name": "Pont Jacques-Gabriel (Blois)",
+      "built": 1724,
+      "yearDisplay": "1724",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "engineering",
       "era": "renaissance",
-      "lat": 47.588492,
-      "lng": 1.336522,
-      "condition": "Catholic cathedral located in Loir-et-Cher, Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Louis_Cathedral_of_Blois",
-      "notability": 43,
+      "lat": 47.5852,
+      "lng": 1.33741,
+      "condition": "18th-century bridge in Blois, Centre-Val de Loire, France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jacques-Gabriel_Bridge",
+      "notability": 33,
       "themes": [
         "historic"
       ],
+      "aliases": "Jacques-Gabriel Bridge",
       "location": "Centre-Val de Loire, Western France",
-      "summary": "Saint Louis Cathedral of Blois — Catholic cathedral located in Loir-et-Cher, Centre-Val de Loire, France."
+      "summary": "Pont Jacques-Gabriel (Blois) — 18th-century bridge in Blois, Centre-Val de Loire, France."
     },
     {
       "id": "centre-val-de-loire-george-v-bridge-orl-ans",
@@ -548,48 +716,6 @@
       "summary": "Avaricum — Oppidum in ancient Gaul, near what is now the city of Bourges in Centre-Val de Loire, France."
     },
     {
-      "id": "centre-val-de-loire-beaune-la-rolande-concentration-camp",
-      "name": "Beaune-la-Rolande concentration camp",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 48.071667,
-      "lng": 2.434722,
-      "condition": "WWII internment camp for Jews in Nazi occupied France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaune-la-Rolande_internment_camp",
-      "notability": 34,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Beaune-la-Rolande internment camp",
-      "location": "Centre-Val de Loire, Western France",
-      "summary": "Beaune-la-Rolande concentration camp — WWII internment camp for Jews in Nazi occupied France."
-    },
-    {
-      "id": "centre-val-de-loire-castle-of-saint-georges-motel",
-      "name": "Castle of Saint-Georges-Motel",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "renaissance",
-      "lat": 48.7884,
-      "lng": 1.36715,
-      "condition": "Château in Saint-Georges-Motel, Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_Saint-Georges_Motel",
-      "notability": 33,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Château Saint-Georges Motel",
-      "location": "Centre-Val de Loire, Western France",
-      "summary": "Castle of Saint-Georges-Motel — Château in Saint-Georges-Motel, Centre-Val de Loire, France."
-    },
-    {
       "id": "centre-val-de-loire-cenabum",
       "name": "Cenabum",
       "built": 1850,
@@ -608,48 +734,6 @@
       ],
       "location": "Centre-Val de Loire, Western France",
       "summary": "Cenabum — Ancient capital city of the Carnutes in Gaul, Centre-Val de Loire."
-    },
-    {
-      "id": "centre-val-de-loire-chinon-castle",
-      "name": "Chinon Castle",
-      "aliases": "Château de Chinon",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 47.168056,
-      "lng": 0.236111,
-      "location": "Centre-Val de Loire, Western France",
-      "condition": "Castle in Centre-Val de Loire, France",
-      "summary": "Chinon Castle — Castle in Centre-Val de Loire, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chinon",
-      "notability": 70
-    },
-    {
-      "id": "centre-val-de-loire-ch-teau-de-beauregard-loire-valley",
-      "name": "Château de Beauregard, Loire Valley",
-      "built": 1545,
-      "yearDisplay": "1545",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "renaissance",
-      "lat": 47.536944,
-      "lng": 1.383611,
-      "condition": "Castle in Cellettes, Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Beauregard,_Loire_Valley",
-      "notability": 44,
-      "themes": [
-        "historic"
-      ],
-      "location": "Centre-Val de Loire, Western France",
-      "summary": "Château de Beauregard, Loire Valley — Castle in Cellettes, Centre-Val de Loire, France."
     },
     {
       "id": "centre-val-de-loire-ch-teau-de-foug-res-sur-bi-vre",
@@ -813,27 +897,6 @@
       "summary": "Château des Stuarts — Castle in Centre-Val de Loire, France."
     },
     {
-      "id": "centre-val-de-loire-house-of-george-sand",
-      "name": "House of George Sand",
-      "built": 1452,
-      "yearDisplay": "1452",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "medieval",
-      "lat": 46.625083,
-      "lng": 1.975389,
-      "condition": "Museum in Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_George_Sand",
-      "notability": 40,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Centre-Val de Loire, Western France",
-      "summary": "House of George Sand — Museum in Centre-Val de Loire, France."
-    },
-    {
       "id": "centre-val-de-loire-plaincourault-chapel",
       "name": "Plaincourault Chapel",
       "built": 1850,
@@ -852,69 +915,6 @@
       ],
       "location": "Centre-Val de Loire, Western France",
       "summary": "Plaincourault Chapel — Chapel located in Indre, in Centre-Val de Loire, France."
-    },
-    {
-      "id": "centre-val-de-loire-pont-jacques-gabriel-blois",
-      "name": "Pont Jacques-Gabriel (Blois)",
-      "built": 1724,
-      "yearDisplay": "1724",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "renaissance",
-      "lat": 47.5852,
-      "lng": 1.33741,
-      "condition": "18th-century bridge in Blois, Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jacques-Gabriel_Bridge",
-      "notability": 33,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Jacques-Gabriel Bridge",
-      "location": "Centre-Val de Loire, Western France",
-      "summary": "Pont Jacques-Gabriel (Blois) — 18th-century bridge in Blois, Centre-Val de Loire, France."
-    },
-    {
-      "id": "centre-val-de-loire-roman-amphitheatre-of-tours",
-      "name": "Roman amphitheatre of Tours",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 47.3954,
-      "lng": 0.6964,
-      "condition": "Roman amphitheatre in Tours, Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tours_Amphitheatre",
-      "notability": 33,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Tours Amphitheatre",
-      "location": "Centre-Val de Loire, Western France",
-      "summary": "Roman amphitheatre of Tours — Roman amphitheatre in Tours, Centre-Val de Loire, France."
-    },
-    {
-      "id": "centre-val-de-loire-ch-teau-de-tours",
-      "name": "Château de Tours",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "medieval",
-      "lat": 47.3971,
-      "lng": 0.6936,
-      "condition": "Castle in Tours, Centre-Val de Loire, France",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Tours",
-      "notability": 40,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Centre-Val de Loire, Western France",
-      "summary": "Château de Tours — Castle in Tours, Centre-Val de Loire, France."
     },
     {
       "id": "centre-val-de-loire-basilica-of-our-lady-of-the-children",
@@ -956,6 +956,27 @@
       ],
       "location": "Centre-Val de Loire, Western France",
       "summary": "Maison Picassiette — Museum in Chartres, in Centre-Val de Loire, France."
+    },
+    {
+      "id": "centre-val-de-loire-beaune-la-rolande-concentration-camp",
+      "name": "Beaune-la-Rolande concentration camp",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 48.071667,
+      "lng": 2.434722,
+      "condition": "WWII internment camp for Jews in Nazi occupied France",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaune-la-Rolande_internment_camp",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Beaune-la-Rolande internment camp",
+      "location": "Centre-Val de Loire, Western France",
+      "summary": "Beaune-la-Rolande concentration camp — WWII internment camp for Jews in Nazi occupied France."
     },
     {
       "id": "centre-val-de-loire-for-t-d-orl-ans",

@@ -2,7 +2,7 @@
   "slug": "bihar",
   "name": "Bihar",
   "nation": "East India",
-  "tagline": "East India · 48 Notable Landmarks",
+  "tagline": "East India · 49 Notable Landmarks",
   "bbox": [
     83.323,
     24.3017,
@@ -59,6 +59,27 @@
       "summary": "Vaishali — Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
       "notability": 78
+    },
+    {
+      "id": "bihar-bodhi-tree",
+      "name": "Bodhi tree",
+      "built": -288,
+      "yearDisplay": "288 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 24.695914,
+      "lng": 84.991469,
+      "location": "Bihar, East India",
+      "condition": "Sacred fig tree at the place where the Buddha found enlightenment",
+      "summary": "Bodhi tree — Sacred fig tree at the place where the Buddha found enlightenment in Bihar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodhi_tree",
+      "notability": 81
     },
     {
       "id": "bihar-barabar-caves",

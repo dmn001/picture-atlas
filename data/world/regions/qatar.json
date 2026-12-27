@@ -1436,24 +1436,6 @@
       "notability": 25
     },
     {
-      "id": "qatar-qatar-bahrain-causeway",
-      "name": "Qatar Bahrain Causeway",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 26.022778,
-      "lng": 50.802222,
-      "location": "Qatar, Asia",
-      "condition": "Planned causeway between Qatar and Bahrain",
-      "summary": "Qatar Bahrain Causeway — Planned causeway between Qatar and Bahrain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qatar–Bahrain_Causeway",
-      "notability": 40
-    },
-    {
       "id": "qatar-doha-festival-city",
       "name": "Doha Festival City",
       "built": 2017,
@@ -1668,6 +1650,26 @@
       "summary": "Lawh Wa Qalam — Museum in Qatar dedicated to M. F. Husain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lawh_Wa_Qalam",
       "notability": 21
+    },
+    {
+      "id": "qatar-qatar-bahrain-causeway",
+      "name": "Qatar Bahrain Causeway",
+      "built": 2040,
+      "yearDisplay": "Planned",
+      "ruinedYear": null,
+      "status": "planned",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 26.022778,
+      "lng": 50.802222,
+      "location": "Qatar, Asia",
+      "condition": "Planned causeway between Qatar and Bahrain",
+      "summary": "Qatar Bahrain Causeway — Planned causeway between Qatar and Bahrain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qatar–Bahrain_Causeway",
+      "notability": 40
     },
     {
       "id": "qatar-doha-convention-center-tower",

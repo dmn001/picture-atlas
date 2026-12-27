@@ -160,7 +160,12 @@ def future_fields(entry: dict, themes: list[str]) -> dict:
     """What an entry of data/future-places.json changes about a place, which has these themes now"""
     status, year = entry["status"], entry.get("year")
     if status == "open":
-        return {"status": "standing", "built": year, "yearDisplay": str(year), "themes": [name for name in themes if name != "future"]}
+        gone = entry.get("ruinedYear")
+        text = entry.get("text") or (NATURE_YEAR_TEXT if year is None else f"{-year} BC" if year < 0 else str(year))
+        return {
+            "status": "gone" if gone else "standing", "built": NATURE_YEAR if year is None else year, "yearDisplay": text,
+            "themes": [name for name in themes if name != "future"], **({"ruinedYear": gone} if gone else {}),
+        }
     dated = {"building": f"Expected {year}", "planned": f"Planned for {year}"}
     text = entry.get("text") or (dated[status] if year else FUTURE_TEXTS[status])
     return {"status": status, "built": year or FUTURE_YEAR, "yearDisplay": text, "themes": [] if status == "never-built" else ["future"]}

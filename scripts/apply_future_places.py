@@ -14,7 +14,10 @@ that the atlas has keeps its name, location and description (unless "redescribed
 had that of an earlier plan. New ones go to the region that they are in: the best known
 to its main places, the others to the lesser ones. Railways and roads have one pin, at a station or on the route.
 
-pipeline/export_atlas.py uses the same file for the places it exports; run this after it to add the others. Running it again
+data/added-places.json has well-known places that the atlas lacked, in the same form: all are "open", a natural place has no
+year, and one that is gone has its "ruinedYear". "in" names the country of a place far outside its borders on the map.
+
+pipeline/export_atlas.py uses the same files for the places it exports; run this after it to add the others. Running it again
 changes nothing. To undo it, take the former data out of Git.
 
     python scripts/apply_future_places.py [--dry-run]
@@ -151,7 +154,9 @@ def main() -> None:
                 continue
             lat, lng = entry["at"]
             spot = Point(lng, lat)
-            region = min(shapes, key=lambda name: shapes[name].distance(spot))
+            if "in" in entry and slug != "world":
+                continue
+            region = entry.get("in") or min(shapes, key=lambda name: shapes[name].distance(spot))
             if region not in names:
                 print(f"{slug}: {title} is in {region}, which has no places")
                 continue
@@ -169,7 +174,7 @@ def main() -> None:
             text = place_text(condition, names[region], slug)
             fields = future_fields(entry, entry.get("themes") or [])
             place = {
-                "id": place_id, "name": entry["name"], "built": fields["built"], "yearDisplay": fields["yearDisplay"], "ruinedYear": None,
+                "id": place_id, "name": entry["name"], "built": fields["built"], "yearDisplay": fields["yearDisplay"], "ruinedYear": fields.get("ruinedYear"),
                 "status": fields["status"], "category": entry["category"], "themes": fields["themes"], "era": era_for_atlas(slug, fields["built"]),
                 "lat": lat, "lng": lng,
             }

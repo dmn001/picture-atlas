@@ -2,7 +2,7 @@
   "slug": "aosta-valley",
   "name": "Aosta Valley",
   "nation": "Northwest Italy",
-  "tagline": "Northwest Italy · 38 Notable Landmarks",
+  "tagline": "Northwest Italy · 39 Notable Landmarks",
   "bbox": [
     6.782,
     45.4663,
@@ -19,6 +19,28 @@
     "bearing": 0
   },
   "landmarks": [
+    {
+      "id": "aosta-valley-roman-theatre-of-aosta",
+      "name": "Roman Theatre of Aosta",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 45.73841,
+      "lng": 7.3223,
+      "condition": "Ancient Roman theatre or odeon in Aosta, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre,_Aosta",
+      "notability": 33,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Roman Theatre, Aosta",
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Roman Theatre of Aosta — Ancient Roman theatre or odeon in Aosta, Aosta Valley, Italy."
+    },
     {
       "id": "aosta-valley-pont-d-a-l",
       "name": "Pont d'Aël",
@@ -38,6 +60,26 @@
       ],
       "location": "Aosta Valley, Northwest Italy",
       "summary": "Pont d'Aël — Roman aqueduct in Aymavilles, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-sarriod-de-la-tour-castle",
+      "name": "Sarriod de la Tour Castle",
+      "built": 950,
+      "yearDisplay": "10th–12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.70611,
+      "lng": 7.225192,
+      "condition": "Castle in the town of Saint-Pierre in Northwestern Italy's Aosta Valley",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarriod_de_la_Tour_Castle",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Sarriod de la Tour Castle — Castle in the town of Saint-Pierre in Northwestern Italy's Aosta Valley."
     },
     {
       "id": "aosta-valley-ch-tel-argent",
@@ -119,6 +161,68 @@
       ],
       "location": "Aosta Valley, Northwest Italy",
       "summary": "Aymavilles Castle — Castle located in Aymavilles, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-verr-s-castle",
+      "name": "Verrès Castle",
+      "built": 1390,
+      "yearDisplay": "1390",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.669815,
+      "lng": 7.695612,
+      "condition": "Fortification in Verrès, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verrès_Castle",
+      "notability": 42,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Verrès Castle — Fortification in Verrès, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-f-nis-castle",
+      "name": "Fénis Castle",
+      "built": 1420,
+      "yearDisplay": "1420",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 45.736902,
+      "lng": 7.489013,
+      "condition": "Fortification and museum in Fénis, Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fénis_Castle",
+      "notability": 52,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Fénis Castle — Fortification and museum in Fénis, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-issogne-castle",
+      "name": "Issogne Castle",
+      "built": 1509,
+      "yearDisplay": "1509",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 45.654424,
+      "lng": 7.685492,
+      "condition": "Castle in Aosta Valley, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Issogne_Castle",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Aosta Valley, Northwest Italy",
+      "summary": "Issogne Castle — Castle in Aosta Valley, Italy."
     },
     {
       "id": "aosta-valley-sarre-royal-castle",
@@ -204,47 +308,6 @@
       "summary": "Arch of Augustus — Triumphal arch in Aosta, Aosta Valley, Italy."
     },
     {
-      "id": "aosta-valley-f-nis-castle",
-      "name": "Fénis Castle",
-      "built": 1420,
-      "yearDisplay": "1420",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 45.736902,
-      "lng": 7.489013,
-      "condition": "Fortification and museum in Fénis, Aosta Valley, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fénis_Castle",
-      "notability": 52,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Aosta Valley, Northwest Italy",
-      "summary": "Fénis Castle — Fortification and museum in Fénis, Aosta Valley, Italy."
-    },
-    {
-      "id": "aosta-valley-issogne-castle",
-      "name": "Issogne Castle",
-      "built": 1509,
-      "yearDisplay": "1509",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "renaissance",
-      "lat": 45.654424,
-      "lng": 7.685492,
-      "condition": "Castle in Aosta Valley, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Issogne_Castle",
-      "notability": 36,
-      "themes": [
-        "historic"
-      ],
-      "location": "Aosta Valley, Northwest Italy",
-      "summary": "Issogne Castle — Castle in Aosta Valley, Italy."
-    },
-    {
       "id": "aosta-valley-megamuseo",
       "name": "MegaMuseo",
       "built": 1850,
@@ -265,48 +328,6 @@
       "aliases": "Saint-Martin-de-Corléans Megalithic Area",
       "location": "Aosta Valley, Northwest Italy",
       "summary": "MegaMuseo — Megalithic site and museum in Aosta, Aosta Valley, Italy."
-    },
-    {
-      "id": "aosta-valley-roman-theatre-of-aosta",
-      "name": "Roman Theatre of Aosta",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 45.73841,
-      "lng": 7.3223,
-      "condition": "Ancient Roman theatre or odeon in Aosta, Aosta Valley, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre,_Aosta",
-      "notability": 33,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "aliases": "Roman Theatre, Aosta",
-      "location": "Aosta Valley, Northwest Italy",
-      "summary": "Roman Theatre of Aosta — Ancient Roman theatre or odeon in Aosta, Aosta Valley, Italy."
-    },
-    {
-      "id": "aosta-valley-sarriod-de-la-tour-castle",
-      "name": "Sarriod de la Tour Castle",
-      "built": 950,
-      "yearDisplay": "10th–12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 45.70611,
-      "lng": 7.225192,
-      "condition": "Castle in the town of Saint-Pierre in Northwestern Italy's Aosta Valley",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarriod_de_la_Tour_Castle",
-      "notability": 32,
-      "themes": [
-        "historic"
-      ],
-      "location": "Aosta Valley, Northwest Italy",
-      "summary": "Sarriod de la Tour Castle — Castle in the town of Saint-Pierre in Northwestern Italy's Aosta Valley."
     },
     {
       "id": "aosta-valley-savoy-castle",
@@ -348,27 +369,6 @@
       ],
       "location": "Aosta Valley, Northwest Italy",
       "summary": "Ussel Castle — Castle in Aosta Valley, Italy."
-    },
-    {
-      "id": "aosta-valley-verr-s-castle",
-      "name": "Verrès Castle",
-      "built": 1390,
-      "yearDisplay": "1390",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 45.669815,
-      "lng": 7.695612,
-      "condition": "Fortification in Verrès, Aosta Valley, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verrès_Castle",
-      "notability": 42,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Aosta Valley, Northwest Italy",
-      "summary": "Verrès Castle — Fortification in Verrès, Aosta Valley, Italy."
     },
     {
       "id": "aosta-valley-aiguille-noire-de-peuterey",
@@ -793,6 +793,26 @@
       ],
       "location": "Aosta Valley, Northwest Italy",
       "summary": "Mont Brouillard — Mountain in the Mont Blanc massif in the Alps, Aosta Valley, Italy."
+    },
+    {
+      "id": "aosta-valley-great-st-bernard-pass",
+      "name": "Great St Bernard Pass",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 45.869053,
+      "lng": 7.170409,
+      "location": "Aosta Valley, Northwest Italy",
+      "condition": "Mountain pass with a hospice, home of the Saint Bernard dogs",
+      "summary": "Great St Bernard Pass — Mountain pass with a hospice, home of the Saint Bernard dogs in Aosta Valley.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_St_Bernard_Pass",
+      "notability": 70
     }
   ]
 }

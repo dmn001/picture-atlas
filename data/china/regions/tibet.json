@@ -2,7 +2,7 @@
   "slug": "tibet",
   "name": "Tibet",
   "nation": "Southwest China",
-  "tagline": "Southwest China · 50 Notable Landmarks",
+  "tagline": "Southwest China · 51 Notable Landmarks",
   "bbox": [
     78.381,
     27.3124,
@@ -100,6 +100,26 @@
       ],
       "location": "Tibet, Southwest China",
       "summary": "Samye — Buddhist monastery in Samye, Zhanang, Shannan, Tibet, China."
+    },
+    {
+      "id": "tibet-tsaparang",
+      "name": "Tsaparang",
+      "built": 950,
+      "yearDisplay": "9th–10th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 31.466151,
+      "lng": 79.670603,
+      "condition": "Capital of the ancient kingdom Guge in Zanda County, Ngari, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsaparang",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Tsaparang — Capital of the ancient kingdom Guge in Zanda County, Ngari, Tibet, China."
     },
     {
       "id": "tibet-reting-monastery",
@@ -202,26 +222,6 @@
       "summary": "Drepung Monastery — Monastery in Jinzhuxilu, Chengguan District, Lhasa, Tibet, China."
     },
     {
-      "id": "tibet-palcho-monastery",
-      "name": "Palcho Monastery",
-      "built": 1428,
-      "yearDisplay": "1418–1428",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 28.923931,
-      "lng": 89.595324,
-      "condition": "Buddhist monastery in Gyantsé county, Shigatse, Tibet, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palcho_Monastery",
-      "notability": 44,
-      "themes": [
-        "historic"
-      ],
-      "location": "Tibet, Southwest China",
-      "summary": "Palcho Monastery — Buddhist monastery in Gyantsé county, Shigatse, Tibet, China."
-    },
-    {
       "id": "tibet-sera-monastery",
       "name": "Sera Monastery",
       "built": 1419,
@@ -240,6 +240,26 @@
       ],
       "location": "Tibet, Southwest China",
       "summary": "Sera Monastery — Monastery in Nyangrain, Chengguan District, Lhasa, Tibet, China."
+    },
+    {
+      "id": "tibet-palcho-monastery",
+      "name": "Palcho Monastery",
+      "built": 1428,
+      "yearDisplay": "1418–1428",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 28.923931,
+      "lng": 89.595324,
+      "condition": "Buddhist monastery in Gyantsé county, Shigatse, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palcho_Monastery",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tibet, Southwest China",
+      "summary": "Palcho Monastery — Buddhist monastery in Gyantsé county, Shigatse, Tibet, China."
     },
     {
       "id": "tibet-tashilhunpo-monastery",
@@ -304,26 +324,6 @@
       "summary": "Lhasa Great Mosque — Mosque in Lhasa district, Tibet, China."
     },
     {
-      "id": "tibet-rongbuk-monastery",
-      "name": "Rongbuk Monastery",
-      "built": 1800,
-      "yearDisplay": "1800",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "renaissance",
-      "lat": 28.195214,
-      "lng": 86.827904,
-      "condition": "Buddhist monastery in Tingri county Shigatse, Tibet, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rongbuk_Monastery",
-      "notability": 50,
-      "themes": [
-        "historic"
-      ],
-      "location": "Tibet, Southwest China",
-      "summary": "Rongbuk Monastery — Buddhist monastery in Tingri county Shigatse, Tibet, China."
-    },
-    {
       "id": "tibet-norbulingka",
       "name": "Norbulingka",
       "built": 1755,
@@ -345,24 +345,24 @@
       "notability": 72
     },
     {
-      "id": "tibet-tsaparang",
-      "name": "Tsaparang",
-      "built": 950,
-      "yearDisplay": "9th–10th century",
+      "id": "tibet-rongbuk-monastery",
+      "name": "Rongbuk Monastery",
+      "built": 1800,
+      "yearDisplay": "1800",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
-      "era": "medieval",
-      "lat": 31.466151,
-      "lng": 79.670603,
-      "condition": "Capital of the ancient kingdom Guge in Zanda County, Ngari, Tibet, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsaparang",
-      "notability": 43,
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 28.195214,
+      "lng": 86.827904,
+      "condition": "Buddhist monastery in Tingri county Shigatse, Tibet, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rongbuk_Monastery",
+      "notability": 50,
       "themes": [
         "historic"
       ],
       "location": "Tibet, Southwest China",
-      "summary": "Tsaparang — Capital of the ancient kingdom Guge in Zanda County, Ngari, Tibet, China."
+      "summary": "Rongbuk Monastery — Buddhist monastery in Tingri county Shigatse, Tibet, China."
     },
     {
       "id": "tibet-changtse",
@@ -1025,6 +1025,26 @@
       ],
       "location": "Tibet, Southwest China",
       "summary": "Yarlung Tsangpo Grand Canyon — Canyon in Tibet, China."
+    },
+    {
+      "id": "tibet-nathu-la",
+      "name": "Nathu La",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.386806,
+      "lng": 88.830944,
+      "location": "Tibet, Southwest China",
+      "condition": "Mountain pass between Sikkim and Tibet",
+      "summary": "Nathu La — Mountain pass between Sikkim and Tibet.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nathu_La",
+      "notability": 70
     }
   ]
 }

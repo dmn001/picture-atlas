@@ -2,7 +2,7 @@
   "slug": "new-york",
   "name": "New York",
   "nation": "Northeast",
-  "tagline": "Northeast · 158 Notable Landmarks",
+  "tagline": "Northeast · 161 Notable Landmarks",
   "description": "Explore 28 landmarks across New York, United States, in 3D.",
   "bbox": [
     -79.7628,
@@ -267,6 +267,26 @@
       "summary": "Erie Canal — Canal in New York State.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Erie_Canal",
       "notability": 112
+    },
+    {
+      "id": "new-york-sing-sing",
+      "name": "Sing Sing",
+      "built": 1826,
+      "yearDisplay": "1826",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 41.151667,
+      "lng": -73.868889,
+      "location": "New York, Northeast",
+      "condition": "Maximum-security prison in Ossining, New York",
+      "summary": "Sing Sing — Maximum-security prison in Ossining, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sing_Sing",
+      "notability": 58
     },
     {
       "id": "new-york-washington-square-park",
@@ -2503,6 +2523,26 @@
       "notability": 67
     },
     {
+      "id": "new-york-world-trade-center-2",
+      "name": "World Trade Center",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": 2001,
+      "status": "gone",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 40.711389,
+      "lng": -74.0125,
+      "location": "New York, Northeast",
+      "condition": "Twin skyscrapers in New York, destroyed in the attacks of 11 September 2001",
+      "summary": "World Trade Center — Twin skyscrapers in New York, destroyed in the attacks of 11 September 2001.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_Trade_Center_(1973–2001)",
+      "notability": 156
+    },
+    {
       "id": "new-york-33-thomas-street",
       "name": "33 Thomas Street",
       "built": 1974,
@@ -3134,6 +3174,24 @@
       "summary": "30 Hudson Yards — Supertall skyscraper in New York City.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/30_Hudson_Yards",
       "notability": 61
+    },
+    {
+      "id": "new-york-central-park-tower",
+      "name": "Central Park Tower",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.766333,
+      "lng": -73.980944,
+      "location": "New York, Northeast",
+      "condition": "Residential skyscraper in Manhattan, New York",
+      "summary": "Central Park Tower — Residential skyscraper in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Park_Tower",
+      "notability": 53
     },
     {
       "id": "new-york-ubs-arena",

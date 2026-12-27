@@ -20,24 +20,6 @@
   },
   "landmarks": [
     {
-      "id": "riau-malacca-strait-bridge",
-      "name": "Malacca Strait Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
-      "lat": 2.25,
-      "lng": 101.75,
-      "condition": "Planned bridge between Malaysia and Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malacca_Strait_Bridge",
-      "notability": 32,
-      "themes": [],
-      "location": "Riau, Sumatra",
-      "summary": "Malacca Strait Bridge — Planned bridge between Malaysia and Indonesia."
-    },
-    {
       "id": "riau-siak-sri-indrapura-palace",
       "name": "Siak Sri Indrapura palace",
       "built": 1893,
@@ -97,6 +79,26 @@
       ],
       "location": "Riau, Sumatra",
       "summary": "Tesso Nilo National Park — National park in Riau Province, Sumatra, Indonesia."
+    },
+    {
+      "id": "riau-malacca-strait-bridge",
+      "name": "Malacca Strait Bridge",
+      "built": 2040,
+      "yearDisplay": "Planned",
+      "ruinedYear": null,
+      "status": "planned",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 2.25,
+      "lng": 101.75,
+      "condition": "Planned bridge between Malaysia and Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malacca_Strait_Bridge",
+      "notability": 32,
+      "themes": [
+        "future"
+      ],
+      "location": "Riau, Sumatra",
+      "summary": "Malacca Strait Bridge — Planned bridge between Malaysia and Indonesia."
     }
   ]
 }

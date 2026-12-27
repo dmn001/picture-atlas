@@ -2,7 +2,7 @@
   "slug": "spain",
   "name": "Spain",
   "nation": "Europe",
-  "tagline": "Europe · 106 Notable Landmarks",
+  "tagline": "Europe · 108 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Spain (Europe) in 3D.",
   "bbox": [
     -18.1605,
@@ -84,6 +84,27 @@
       "notability": 81
     },
     {
+      "id": "spain-tarraco",
+      "name": "Tarraco",
+      "built": -218,
+      "yearDisplay": "218 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 41.116478,
+      "lng": 1.255231,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Ancient city on the site of modern Tarragona, Catalonia, Spain",
+      "summary": "Tarraco — UNESCO World Heritage Site · Ancient city on the site of modern Tarragona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarraco",
+      "notability": 88
+    },
+    {
       "id": "spain-italica",
       "name": "Italica",
       "built": -206,
@@ -103,6 +124,48 @@
       "summary": "Italica — Ancient city of Hispania Baetica in Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Italica",
       "notability": 79
+    },
+    {
+      "id": "spain-temple-of-debod",
+      "name": "Temple of Debod",
+      "built": -200,
+      "yearDisplay": "200 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.424053,
+      "lng": -3.717778,
+      "location": "Spain, Europe",
+      "condition": "Egyptian temple in Madrid, Spain",
+      "summary": "Temple of Debod — Egyptian temple in Madrid, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Debod",
+      "notability": 73
+    },
+    {
+      "id": "spain-las-m-dulas",
+      "name": "Las Médulas",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 42.458699,
+      "lng": -6.759002,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Historic gold-mining site in León, Spain",
+      "summary": "Las Médulas — UNESCO World Heritage Site · Historic gold-mining site in León, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Las_Médulas",
+      "notability": 99
     },
     {
       "id": "spain-tower-of-hercules",
@@ -126,6 +189,27 @@
       "notability": 116
     },
     {
+      "id": "spain-alc-ntara-bridge",
+      "name": "Alcántara Bridge",
+      "built": 106,
+      "yearDisplay": "106",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.7225,
+      "lng": -6.8925,
+      "location": "Spain, Europe",
+      "condition": "Roman bridge over the Tagus in Extremadura",
+      "summary": "Alcántara Bridge — Roman bridge over the Tagus in Extremadura, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcántara_Bridge",
+      "notability": 73
+    },
+    {
       "id": "spain-aqueduct-of-segovia",
       "name": "Aqueduct of Segovia",
       "built": 200,
@@ -145,6 +229,48 @@
       "summary": "Aqueduct of Segovia — Aqueduct bridge in Segovia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqueduct_of_Segovia",
       "notability": 103
+    },
+    {
+      "id": "spain-roman-walls-of-lugo",
+      "name": "Roman walls of Lugo",
+      "built": 276,
+      "yearDisplay": "263–276",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 43.014194,
+      "lng": -7.559889,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Defensive fortification in Lugo, Spain",
+      "summary": "Roman walls of Lugo — UNESCO World Heritage Site · Defensive fortification in Lugo, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_walls_of_Lugo",
+      "notability": 87
+    },
+    {
+      "id": "spain-monasteries-of-san-mill-n-de-la-cogolla",
+      "name": "Monasteries of San Millán de la Cogolla",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.325833,
+      "lng": -2.86505,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Religious institution in Spain",
+      "summary": "Monasteries of San Millán de la Cogolla — UNESCO World Heritage Site · Religious institution in Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monasteries_of_San_Millán_de_la_Cogolla",
+      "notability": 73
     },
     {
       "id": "spain-mosque-cathedral-of-cordoba",
@@ -168,25 +294,47 @@
       "notability": 129
     },
     {
-      "id": "spain-santiago-de-compostela-cathedral",
-      "name": "Santiago de Compostela Cathedral",
-      "built": 1075,
-      "yearDisplay": "1075–1211",
+      "id": "spain-way-of-saint-james",
+      "name": "Camino de Santiago",
+      "aliases": "Way of Saint James",
+      "built": 850,
+      "yearDisplay": "9th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "medieval",
-      "lat": 42.880556,
-      "lng": -8.544444,
+      "lat": 42.880561,
+      "lng": -8.543889,
       "location": "Spain, Europe",
-      "condition": "Roman Catholic cathedral of the archdiocese of Santiago de Compostela in Galicia, Spain",
-      "summary": "Santiago de Compostela Cathedral — Roman Catholic cathedral of the archdiocese of Santiago de Compostela in Galicia, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral",
-      "notability": 111
+      "condition": "Catholic pilgrimage to Santiago de Compostela, Spain",
+      "summary": "Camino de Santiago — Catholic pilgrimage to Santiago de Compostela, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
+      "notability": 133
+    },
+    {
+      "id": "spain-palmeral-of-elche",
+      "name": "Palmeral of Elche",
+      "built": 950,
+      "yearDisplay": "10th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 38.269444,
+      "lng": -0.698333,
+      "location": "Spain, Europe",
+      "condition": "Historic palm grove in Elche, Spain, inscribed as a UNESCO World Heritage Site in 2000",
+      "summary": "Palmeral of Elche — Historic palm grove in Elche, Spain, inscribed as a UNESCO World Heritage Site in 2000.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palmeral_of_Elche",
+      "notability": 88
     },
     {
       "id": "spain-madinat-al-zahra",
@@ -208,6 +356,48 @@
       "summary": "Madinat al-Zahra — UNESCO World Heritage Site · Archeological site of Moorish palace in Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Madinat_al-Zahra",
       "notability": 99
+    },
+    {
+      "id": "spain-aljafer-a",
+      "name": "Aljafería",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 41.65649,
+      "lng": -0.89708,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Fortified palace in Zaragoza, Spain",
+      "summary": "Aljafería — UNESCO World Heritage Site · Fortified palace in Zaragoza, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aljafería",
+      "notability": 91
+    },
+    {
+      "id": "spain-santiago-de-compostela-cathedral",
+      "name": "Santiago de Compostela Cathedral",
+      "built": 1075,
+      "yearDisplay": "1075–1211",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.880556,
+      "lng": -8.544444,
+      "location": "Spain, Europe",
+      "condition": "Roman Catholic cathedral of the archdiocese of Santiago de Compostela in Galicia, Spain",
+      "summary": "Santiago de Compostela Cathedral — Roman Catholic cathedral of the archdiocese of Santiago de Compostela in Galicia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santiago_de_Compostela_Cathedral",
+      "notability": 111
     },
     {
       "id": "spain-poblet-abbey",
@@ -272,6 +462,27 @@
       "summary": "Teruel Cathedral — UNESCO World Heritage Site · Roman Catholic church in Teruel, Aragon, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teruel_Cathedral",
       "notability": 73
+    },
+    {
+      "id": "spain-giralda",
+      "name": "Giralda",
+      "built": 1198,
+      "yearDisplay": "1198",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 37.38614,
+      "lng": -5.99238,
+      "location": "Spain, Europe",
+      "condition": "Bell tower of Seville Cathedral, once a minaret",
+      "summary": "Giralda — Bell tower of Seville Cathedral, once a minaret in Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giralda",
+      "notability": 74
     },
     {
       "id": "spain-royal-alc-zar-of-segovia",
@@ -400,6 +611,27 @@
       "notability": 150
     },
     {
+      "id": "spain-generalife",
+      "name": "Generalife",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 37.176944,
+      "lng": -3.585278,
+      "location": "Spain, Europe",
+      "condition": "Palace in Granada, Spain",
+      "summary": "Generalife — Palace in Granada, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Generalife",
+      "notability": 87
+    },
+    {
       "id": "spain-valencia-cathedral",
       "name": "Valencia Cathedral",
       "built": 1262,
@@ -440,6 +672,27 @@
       "summary": "Barcelona Cathedral — Gothic cathedral and seat of the Archbishop of Barcelona, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barcelona_Cathedral",
       "notability": 90
+    },
+    {
+      "id": "spain-royal-monastery-of-saint-mary-of-guadalupe",
+      "name": "Royal Monastery of Saint Mary of Guadalupe",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 39.452778,
+      "lng": -5.3275,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Roman Catholic monastery in Guadalupe, Extremadura, Spain",
+      "summary": "Royal Monastery of Saint Mary of Guadalupe — UNESCO World Heritage Site · Roman Catholic monastery in Guadalupe, Extremadura, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Mary_of_Guadalupe",
+      "notability": 89
     },
     {
       "id": "spain-reales-alc-zares",
@@ -506,27 +759,6 @@
       "notability": 148
     },
     {
-      "id": "spain-cathedral-of-la-laguna",
-      "name": "Cathedral of La Laguna",
-      "built": 1915,
-      "yearDisplay": "1915",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 28.488889,
-      "lng": -16.316111,
-      "location": "Spain, Europe",
-      "condition": "Catholic church in Tenerife, Spain",
-      "summary": "Cathedral of La Laguna — Catholic church in Tenerife, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_La_Laguna",
-      "notability": 72
-    },
-    {
       "id": "spain-cathedral-basilica-of-the-virgin-of-incarnation",
       "name": "Cathedral Basilica of the Virgin of Incarnation",
       "aliases": "Málaga Cathedral",
@@ -568,6 +800,48 @@
       "summary": "University of Granada — Spanish university in Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/University_of_Granada",
       "notability": 70
+    },
+    {
+      "id": "spain-lonja-de-la-seda",
+      "name": "Lonja de la Seda",
+      "built": 1533,
+      "yearDisplay": "1482–1533",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 39.474444,
+      "lng": -0.378333,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Late Gothic civil building in Valencia, Spain",
+      "summary": "Lonja de la Seda — UNESCO World Heritage Site · Late Gothic civil building in Valencia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lonja_de_la_Seda",
+      "notability": 97
+    },
+    {
+      "id": "spain-royal-palace-of-aranjuez",
+      "name": "Royal Palace of Aranjuez",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 40.036364,
+      "lng": -3.608181,
+      "location": "Spain, Europe",
+      "condition": "Royal palace of Spain",
+      "summary": "Royal Palace of Aranjuez — Royal palace of Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Aranjuez",
+      "notability": 80
     },
     {
       "id": "spain-el-escorial",
@@ -632,6 +906,27 @@
       "summary": "Palace of Zarzuela — Private residence of the Spanish royal family in Madrid, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Zarzuela",
       "notability": 71
+    },
+    {
+      "id": "spain-melilla-la-vieja",
+      "name": "Melilla la Vieja",
+      "built": 1650,
+      "yearDisplay": "16th–17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 35.294,
+      "lng": -2.934,
+      "location": "Spain, Europe",
+      "condition": "Citadel in the Spanish city of Melilla",
+      "summary": "Melilla la Vieja — Citadel in the Spanish city of Melilla.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Melilla_la_Vieja",
+      "notability": 83
     },
     {
       "id": "spain-parque-del-buen-retiro",
@@ -740,6 +1035,27 @@
       "notability": 78
     },
     {
+      "aliases": "Royal Walls of Ceuta",
+      "id": "spain-royal-walls",
+      "name": "Royal Walls",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 35.888611,
+      "lng": -5.318889,
+      "location": "Spain, Europe",
+      "condition": "Set of fortifications in the Spanish city of Ceuta",
+      "summary": "Royal Walls — Set of fortifications in the Spanish city of Ceuta.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Walls_of_Ceuta",
+      "notability": 44
+    },
+    {
       "id": "spain-royal-palace-of-madrid",
       "name": "Royal Palace of Madrid",
       "built": 1755,
@@ -803,68 +1119,6 @@
       "notability": 130
     },
     {
-      "id": "spain-abanca-bala-dos-stadium",
-      "name": "Abanca Balaídos Stadium",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 42.211861,
-      "lng": -8.740328,
-      "location": "Spain, Europe",
-      "condition": "Football stadium in Vigo, Spain",
-      "summary": "Abanca Balaídos Stadium — Football stadium in Vigo, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balaídos_Stadium",
-      "notability": 72
-    },
-    {
-      "id": "spain-alc-ntara-bridge",
-      "name": "Alcántara Bridge",
-      "built": 106,
-      "yearDisplay": "106",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 39.7225,
-      "lng": -6.8925,
-      "location": "Spain, Europe",
-      "condition": "Roman bridge over the Tagus in Extremadura",
-      "summary": "Alcántara Bridge — Roman bridge over the Tagus in Extremadura, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcántara_Bridge",
-      "notability": 73
-    },
-    {
-      "id": "spain-aljafer-a",
-      "name": "Aljafería",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 41.65649,
-      "lng": -0.89708,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Fortified palace in Zaragoza, Spain",
-      "summary": "Aljafería — UNESCO World Heritage Site · Fortified palace in Zaragoza, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aljafería",
-      "notability": 91
-    },
-    {
       "id": "spain-antequera-dolmens-site",
       "name": "Antequera Dolmens Site",
       "built": 1850,
@@ -907,90 +1161,6 @@
       "notability": 86
     },
     {
-      "id": "spain-bernab-u",
-      "name": "Bernabéu",
-      "built": 1947,
-      "yearDisplay": "1947",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.45306,
-      "lng": -3.68835,
-      "location": "Spain, Europe",
-      "condition": "Real Madrid's home ground, stadium in Madrid",
-      "summary": "Bernabéu — Real Madrid's home ground, stadium in Madrid, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bernabéu_(stadium)",
-      "notability": 126
-    },
-    {
-      "id": "spain-way-of-saint-james",
-      "name": "Camino de Santiago",
-      "aliases": "Way of Saint James",
-      "built": 850,
-      "yearDisplay": "9th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 42.880561,
-      "lng": -8.543889,
-      "location": "Spain, Europe",
-      "condition": "Catholic pilgrimage to Santiago de Compostela, Spain",
-      "summary": "Camino de Santiago — Catholic pilgrimage to Santiago de Compostela, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camino_de_Santiago",
-      "notability": 133
-    },
-    {
-      "id": "spain-camp-nou",
-      "name": "Camp Nou",
-      "built": 1957,
-      "yearDisplay": "1957",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.380833,
-      "lng": 2.122778,
-      "location": "Spain, Europe",
-      "condition": "Football stadium in Barcelona, Catalonia, Spain",
-      "summary": "Camp Nou — Football stadium in Barcelona, Catalonia, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camp_Nou",
-      "notability": 138
-    },
-    {
-      "id": "spain-casa-vicens",
-      "name": "Casa Vicens",
-      "built": 1885,
-      "yearDisplay": "1883–1885",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.403487,
-      "lng": 2.150643,
-      "location": "Spain, Europe",
-      "condition": "Family residence in Barcelona (Catalonia, Spain), designed by Antoni Gaudí",
-      "summary": "Casa Vicens — Family residence in Barcelona (Catalonia, Spain), designed by Antoni Gaudí.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Vicens",
-      "notability": 74
-    },
-    {
       "id": "spain-cave-of-altamira",
       "name": "Cave of Altamira",
       "built": 1850,
@@ -1010,27 +1180,6 @@
       "summary": "Cave of Altamira — UNESCO World Heritage Site · Cave with prehistoric paintings in Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Altamira",
       "notability": 140
-    },
-    {
-      "id": "spain-generalife",
-      "name": "Generalife",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 37.176944,
-      "lng": -3.585278,
-      "location": "Spain, Europe",
-      "condition": "Palace in Granada, Spain",
-      "summary": "Generalife — Palace in Granada, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Generalife",
-      "notability": 87
     },
     {
       "id": "spain-heritage-of-mercury-almad-n-and-idrija",
@@ -1076,130 +1225,6 @@
       "notability": 79
     },
     {
-      "id": "spain-las-m-dulas",
-      "name": "Las Médulas",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 42.458699,
-      "lng": -6.759002,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Historic gold-mining site in León, Spain",
-      "summary": "Las Médulas — UNESCO World Heritage Site · Historic gold-mining site in León, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Las_Médulas",
-      "notability": 99
-    },
-    {
-      "id": "spain-lonja-de-la-seda",
-      "name": "Lonja de la Seda",
-      "built": 1533,
-      "yearDisplay": "1482–1533",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 39.474444,
-      "lng": -0.378333,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Late Gothic civil building in Valencia, Spain",
-      "summary": "Lonja de la Seda — UNESCO World Heritage Site · Late Gothic civil building in Valencia, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lonja_de_la_Seda",
-      "notability": 97
-    },
-    {
-      "id": "spain-monasteries-of-san-mill-n-de-la-cogolla",
-      "name": "Monasteries of San Millán de la Cogolla",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 42.325833,
-      "lng": -2.86505,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Religious institution in Spain",
-      "summary": "Monasteries of San Millán de la Cogolla — UNESCO World Heritage Site · Religious institution in Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monasteries_of_San_Millán_de_la_Cogolla",
-      "notability": 73
-    },
-    {
-      "id": "spain-palau-de-la-m-sica-catalana",
-      "name": "Palau de la Música Catalana",
-      "built": 1908,
-      "yearDisplay": "1908",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.387667,
-      "lng": 2.175278,
-      "location": "Spain, Europe",
-      "condition": "Concert hall in Barcelona, Spain",
-      "summary": "Palau de la Música Catalana — Concert hall in Barcelona, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palau_de_la_Música_Catalana",
-      "notability": 86
-    },
-    {
-      "id": "spain-palmeral-of-elche",
-      "name": "Palmeral of Elche",
-      "built": 950,
-      "yearDisplay": "10th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 38.269444,
-      "lng": -0.698333,
-      "location": "Spain, Europe",
-      "condition": "Historic palm grove in Elche, Spain, inscribed as a UNESCO World Heritage Site in 2000",
-      "summary": "Palmeral of Elche — Historic palm grove in Elche, Spain, inscribed as a UNESCO World Heritage Site in 2000.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palmeral_of_Elche",
-      "notability": 88
-    },
-    {
-      "id": "spain-park-g-ell",
-      "name": "Park Güell",
-      "built": 1914,
-      "yearDisplay": "1900–1914",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.413611,
-      "lng": 2.152778,
-      "location": "Spain, Europe",
-      "condition": "Public park system in Barcelona, Spain",
-      "summary": "Park Güell — Public park system in Barcelona, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Park_Güell",
-      "notability": 102
-    },
-    {
       "id": "spain-pyramids-of-g-mar",
       "name": "Pyramids of Güímar",
       "built": 1850,
@@ -1242,132 +1267,6 @@
       "notability": 89
     },
     {
-      "id": "spain-roman-walls-of-lugo",
-      "name": "Roman walls of Lugo",
-      "built": 276,
-      "yearDisplay": "263–276",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 43.014194,
-      "lng": -7.559889,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Defensive fortification in Lugo, Spain",
-      "summary": "Roman walls of Lugo — UNESCO World Heritage Site · Defensive fortification in Lugo, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_walls_of_Lugo",
-      "notability": 87
-    },
-    {
-      "id": "spain-royal-monastery-of-saint-mary-of-guadalupe",
-      "name": "Royal Monastery of Saint Mary of Guadalupe",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 39.452778,
-      "lng": -5.3275,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Roman Catholic monastery in Guadalupe, Extremadura, Spain",
-      "summary": "Royal Monastery of Saint Mary of Guadalupe — UNESCO World Heritage Site · Roman Catholic monastery in Guadalupe, Extremadura, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Mary_of_Guadalupe",
-      "notability": 89
-    },
-    {
-      "id": "spain-royal-palace-of-aranjuez",
-      "name": "Royal Palace of Aranjuez",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 40.036364,
-      "lng": -3.608181,
-      "location": "Spain, Europe",
-      "condition": "Royal palace of Spain",
-      "summary": "Royal Palace of Aranjuez — Royal palace of Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Aranjuez",
-      "notability": 80
-    },
-    {
-      "id": "spain-tarraco",
-      "name": "Tarraco",
-      "built": -218,
-      "yearDisplay": "218 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.116478,
-      "lng": 1.255231,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Ancient city on the site of modern Tarragona, Catalonia, Spain",
-      "summary": "Tarraco — UNESCO World Heritage Site · Ancient city on the site of modern Tarragona, Catalonia, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarraco",
-      "notability": 88
-    },
-    {
-      "id": "spain-temple-of-debod",
-      "name": "Temple of Debod",
-      "built": -200,
-      "yearDisplay": "200 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 40.424053,
-      "lng": -3.717778,
-      "location": "Spain, Europe",
-      "condition": "Egyptian temple in Madrid, Spain",
-      "summary": "Temple of Debod — Egyptian temple in Madrid, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Debod",
-      "notability": 73
-    },
-    {
-      "id": "spain-vizcaya-bridge",
-      "name": "Vizcaya Bridge",
-      "built": 1893,
-      "yearDisplay": "1893",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 43.323056,
-      "lng": -3.016944,
-      "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Transporter bridge between Portugalete and Getxo, Spain",
-      "summary": "Vizcaya Bridge — UNESCO World Heritage Site · Transporter bridge between Portugalete and Getxo, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vizcaya_Bridge",
-      "notability": 103
-    },
-    {
       "id": "spain-historic-centre-of-c-rdoba",
       "name": "Historic centre of Córdoba",
       "built": 1850,
@@ -1387,69 +1286,6 @@
       "summary": "Historic centre of Córdoba — World Heritage Site in Córdoba, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_centre_of_Córdoba",
       "notability": 79
-    },
-    {
-      "aliases": "Hernandez Park",
-      "id": "spain-parque-hern-ndez",
-      "name": "Parque Hernández",
-      "built": 1902,
-      "yearDisplay": "1902",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 35.291944,
-      "lng": -2.940833,
-      "location": "Spain, Europe",
-      "condition": "Park in Melilla, Spain",
-      "summary": "Parque Hernández — Park in Melilla, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hernandez_Park",
-      "notability": 38
-    },
-    {
-      "id": "spain-melilla-la-vieja",
-      "name": "Melilla la Vieja",
-      "built": 1650,
-      "yearDisplay": "16th–17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 35.294,
-      "lng": -2.934,
-      "location": "Spain, Europe",
-      "condition": "Citadel in the Spanish city of Melilla",
-      "summary": "Melilla la Vieja — Citadel in the Spanish city of Melilla.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Melilla_la_Vieja",
-      "notability": 83
-    },
-    {
-      "aliases": "Royal Walls of Ceuta",
-      "id": "spain-royal-walls",
-      "name": "Royal Walls",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 35.888611,
-      "lng": -5.318889,
-      "location": "Spain, Europe",
-      "condition": "Set of fortifications in the Spanish city of Ceuta",
-      "summary": "Royal Walls — Set of fortifications in the Spanish city of Ceuta.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Walls_of_Ceuta",
-      "notability": 44
     },
     {
       "id": "spain-casa-batll",
@@ -1516,6 +1352,27 @@
       "notability": 79
     },
     {
+      "id": "spain-casa-vicens",
+      "name": "Casa Vicens",
+      "built": 1885,
+      "yearDisplay": "1883–1885",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.403487,
+      "lng": 2.150643,
+      "location": "Spain, Europe",
+      "condition": "Family residence in Barcelona (Catalonia, Spain), designed by Antoni Gaudí",
+      "summary": "Casa Vicens — Family residence in Barcelona (Catalonia, Spain), designed by Antoni Gaudí.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Vicens",
+      "notability": 74
+    },
+    {
       "id": "spain-palau-g-ell",
       "name": "Palau Güell",
       "built": 1890,
@@ -1535,6 +1392,109 @@
       "summary": "Palau Güell — Mansion in Barcelona, Spain, designed by Antoni Gaudi.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palau_Güell",
       "notability": 74
+    },
+    {
+      "id": "spain-vizcaya-bridge",
+      "name": "Vizcaya Bridge",
+      "built": 1893,
+      "yearDisplay": "1893",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.323056,
+      "lng": -3.016944,
+      "location": "Spain, Europe",
+      "condition": "UNESCO World Heritage Site · Transporter bridge between Portugalete and Getxo, Spain",
+      "summary": "Vizcaya Bridge — UNESCO World Heritage Site · Transporter bridge between Portugalete and Getxo, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vizcaya_Bridge",
+      "notability": 103
+    },
+    {
+      "aliases": "Hernandez Park",
+      "id": "spain-parque-hern-ndez",
+      "name": "Parque Hernández",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.291944,
+      "lng": -2.940833,
+      "location": "Spain, Europe",
+      "condition": "Park in Melilla, Spain",
+      "summary": "Parque Hernández — Park in Melilla, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hernandez_Park",
+      "notability": 38
+    },
+    {
+      "id": "spain-palau-de-la-m-sica-catalana",
+      "name": "Palau de la Música Catalana",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.387667,
+      "lng": 2.175278,
+      "location": "Spain, Europe",
+      "condition": "Concert hall in Barcelona, Spain",
+      "summary": "Palau de la Música Catalana — Concert hall in Barcelona, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palau_de_la_Música_Catalana",
+      "notability": 86
+    },
+    {
+      "id": "spain-park-g-ell",
+      "name": "Park Güell",
+      "built": 1914,
+      "yearDisplay": "1900–1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.413611,
+      "lng": 2.152778,
+      "location": "Spain, Europe",
+      "condition": "Public park system in Barcelona, Spain",
+      "summary": "Park Güell — Public park system in Barcelona, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Park_Güell",
+      "notability": 102
+    },
+    {
+      "id": "spain-cathedral-of-la-laguna",
+      "name": "Cathedral of La Laguna",
+      "built": 1915,
+      "yearDisplay": "1915",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 28.488889,
+      "lng": -16.316111,
+      "location": "Spain, Europe",
+      "condition": "Catholic church in Tenerife, Spain",
+      "summary": "Cathedral of La Laguna — Catholic church in Tenerife, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_La_Laguna",
+      "notability": 72
     },
     {
       "id": "spain-estadio-de-la-cer-mica",
@@ -1575,6 +1535,26 @@
       "summary": "Mestalla Stadium — Stadium at Valencia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mestalla_Stadium",
       "notability": 88
+    },
+    {
+      "id": "spain-abanca-bala-dos-stadium",
+      "name": "Abanca Balaídos Stadium",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.211861,
+      "lng": -8.740328,
+      "location": "Spain, Europe",
+      "condition": "Football stadium in Vigo, Spain",
+      "summary": "Abanca Balaídos Stadium — Football stadium in Vigo, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balaídos_Stadium",
+      "notability": 72
     },
     {
       "id": "spain-plaza-de-espa-a",
@@ -1662,6 +1642,26 @@
       "notability": 71
     },
     {
+      "id": "spain-belchite",
+      "name": "Belchite",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 41.306545,
+      "lng": -0.754636,
+      "location": "Spain, Europe",
+      "condition": "Village left in ruins since the Spanish Civil War",
+      "summary": "Belchite — Village left in ruins since the Spanish Civil War in Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belchite",
+      "notability": 75
+    },
+    {
       "id": "spain-valley-of-cuelgamuros",
       "name": "Valley of Cuelgamuros",
       "aliases": "Valley of the Fallen",
@@ -1703,6 +1703,26 @@
       "summary": "Estadio Municipal de Abanca Riazor — Multi-purpose stadium in A Coruña, Galicia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Riazor",
       "notability": 73
+    },
+    {
+      "id": "spain-bernab-u",
+      "name": "Bernabéu",
+      "built": 1947,
+      "yearDisplay": "1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.45306,
+      "lng": -3.68835,
+      "location": "Spain, Europe",
+      "condition": "Real Madrid's home ground, stadium in Madrid",
+      "summary": "Bernabéu — Real Madrid's home ground, stadium in Madrid, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bernabéu_(stadium)",
+      "notability": 126
     },
     {
       "id": "spain-aneto",
@@ -1886,6 +1906,27 @@
       "notability": 74
     },
     {
+      "id": "spain-camp-nou",
+      "name": "Camp Nou",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.380833,
+      "lng": 2.122778,
+      "location": "Spain, Europe",
+      "condition": "Football stadium in Barcelona, Catalonia, Spain",
+      "summary": "Camp Nou — Football stadium in Barcelona, Catalonia, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camp_Nou",
+      "notability": 138
+    },
+    {
       "id": "spain-ram-n-s-nchez-pizju-n-stadium",
       "name": "Ramón Sánchez Pizjuán Stadium",
       "built": 1958,
@@ -2026,26 +2067,6 @@
       "notability": 82
     },
     {
-      "id": "spain-anoeta-stadium",
-      "name": "Anoeta Stadium",
-      "built": 1993,
-      "yearDisplay": "1993",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 43.301378,
-      "lng": -1.973617,
-      "location": "Spain, Europe",
-      "condition": "Football stadium in San Sebastián, Spain",
-      "summary": "Anoeta Stadium — Football stadium in San Sebastián, Spain.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anoeta_Stadium",
-      "notability": 74
-    },
-    {
       "id": "spain-metropolitano-stadium",
       "name": "Metropolitano Stadium",
       "built": 1992,
@@ -2105,6 +2126,26 @@
       "summary": "Thyssen-Bornemisza Museum — Art museum in Madrid, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thyssen-Bornemisza_Museum",
       "notability": 73
+    },
+    {
+      "id": "spain-anoeta-stadium",
+      "name": "Anoeta Stadium",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.301378,
+      "lng": -1.973617,
+      "location": "Spain, Europe",
+      "condition": "Football stadium in San Sebastián, Spain",
+      "summary": "Anoeta Stadium — Football stadium in San Sebastián, Spain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anoeta_Stadium",
+      "notability": 74
     },
     {
       "id": "spain-guggenheim-museum-bilbao",

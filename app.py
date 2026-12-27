@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import unquote
 from flask import Flask, Response, jsonify, render_template, send_file
 
+from pipeline.facts import shards as facts_shards
 from pipeline.place_pages import place_pages
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -310,6 +311,13 @@ def place_page(slug):
     return Response(page, mimetype="text/html") if page else ("There is no page for this place", 404)
 
 
+@app.route("/facts/<int:shard>.json")
+def facts_file(shard):
+    """The facts of one in 64 places, for the card: see pipeline/facts.py"""
+    files = facts_shards()
+    return jsonify(files[shard]) if shard < len(files) else ("Not found", 404)
+
+
 @app.route("/country/<slug>")
 def country_page(slug):
     page = place_pages().render_country(slug)
@@ -487,6 +495,27 @@ def api_atlas_short_list(atlas, kind):
     link = fields.index("wikipediaUrl")
     rows = [row for tile in tiles.values() for row in tile if wanted(dict(zip(fields, row)))]
     return jsonify({"fields": fields, "places": rows, "photos": [photo_of(row[link]) for row in rows]})
+
+
+@app.route("/api/atlas/world/collections")
+def api_collections():
+    """The extra places that are in a collection: see scripts/build_collections.py"""
+    fields, tiles = load_extra_tiles("world")
+    wanted = {place[0] for one in json.loads((Path(app.root_path) / "static" / "collections.json").read_text(encoding="utf-8")) for place in one["places"]}
+    at, link = fields.index("id"), fields.index("wikipediaUrl")
+    rows = [row for tile in tiles.values() for row in tile if row[at] in wanted]
+    return jsonify({"fields": fields, "places": rows, "photos": [photo_of(row[link]) for row in rows]})
+
+
+@app.route("/collections")
+def collections_page():
+    return Response(place_pages().render_collections(), mimetype="text/html")
+
+
+@app.route("/collection/<slug>")
+def collection_page(slug):
+    page = place_pages().render_collection(slug)
+    return Response(page, mimetype="text/html") if page else ("There is no such collection", 404)
 
 
 @app.route("/api/atlas/<atlas>/dated/<slug>")

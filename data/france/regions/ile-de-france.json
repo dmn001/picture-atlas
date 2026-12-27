@@ -2,7 +2,7 @@
   "slug": "ile-de-france",
   "name": "Île-de-France",
   "nation": "Northern France",
-  "tagline": "Northern France · 50 Notable Landmarks",
+  "tagline": "Northern France · 51 Notable Landmarks",
   "bbox": [
     1.4435,
     48.1217,
@@ -83,6 +83,27 @@
       "notability": 109
     },
     {
+      "id": "ile-de-france-palace-of-fontainebleau",
+      "name": "Palace of Fontainebleau",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.402222,
+      "lng": 2.700556,
+      "location": "Île-de-France, Northern France",
+      "condition": "UNESCO World Heritage Site · Palace in Fontainebleau, Île-de-France, France",
+      "summary": "Palace of Fontainebleau — UNESCO World Heritage Site · Palace in Fontainebleau, Île-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Fontainebleau",
+      "notability": 119
+    },
+    {
       "id": "ile-de-france-notre-dame-de-paris",
       "name": "Notre-Dame de Paris",
       "built": 1163,
@@ -146,25 +167,24 @@
       "notability": 107
     },
     {
-      "id": "ile-de-france-ch-teau-de-vincennes",
-      "name": "Château de Vincennes",
-      "built": 1410,
-      "yearDisplay": "1340–1410",
+      "id": "ile-de-france-conciergerie",
+      "name": "Conciergerie",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "castle",
+      "category": "modern",
       "themes": [
-        "historic",
-        "attraction"
+        "historic"
       ],
       "era": "medieval",
-      "lat": 48.842778,
-      "lng": 2.435833,
+      "lat": 48.856389,
+      "lng": 2.345556,
       "location": "Île-de-France, Northern France",
-      "condition": "Former fortress and royal residence in Val-de-Marne, France",
-      "summary": "Château de Vincennes — Former fortress and royal residence in Val-de-Marne, Île-de-France, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Vincennes",
-      "notability": 85
+      "condition": "Medieval building in Paris, Île-de-France, France",
+      "summary": "Conciergerie — Medieval building in Paris, Île-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conciergerie",
+      "notability": 89
     },
     {
       "id": "ile-de-france-h-tel-de-ville-paris",
@@ -186,6 +206,47 @@
       "summary": "Hôtel de Ville, Paris — Town hall of Paris, Île-de-France, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hôtel_de_Ville,_Paris",
       "notability": 83
+    },
+    {
+      "id": "ile-de-france-bastille",
+      "name": "Bastille",
+      "built": 1370,
+      "yearDisplay": "1370",
+      "ruinedYear": 1789,
+      "status": "gone",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 48.853333,
+      "lng": 2.369167,
+      "location": "Île-de-France, Northern France",
+      "condition": "Former fortress and prison in Paris, stormed on 14 July 1789",
+      "summary": "Bastille — Former fortress and prison in Paris, stormed on 14 July 1789 in Île-de-France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bastille",
+      "notability": 129
+    },
+    {
+      "id": "ile-de-france-ch-teau-de-vincennes",
+      "name": "Château de Vincennes",
+      "built": 1410,
+      "yearDisplay": "1340–1410",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.842778,
+      "lng": 2.435833,
+      "location": "Île-de-France, Northern France",
+      "condition": "Former fortress and royal residence in Val-de-Marne, France",
+      "summary": "Château de Vincennes — Former fortress and royal residence in Val-de-Marne, Île-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Vincennes",
+      "notability": 85
     },
     {
       "id": "ile-de-france-tuileries-garden",
@@ -377,27 +438,6 @@
       "notability": 113
     },
     {
-      "id": "ile-de-france-panth-on",
-      "name": "Panthéon",
-      "built": 1790,
-      "yearDisplay": "1758–1790",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 48.846198,
-      "lng": 2.346105,
-      "location": "Île-de-France, Northern France",
-      "condition": "Mausoleum in Paris for the most distinguished French people in Île-de-France",
-      "summary": "Panthéon — Mausoleum in Paris for the most distinguished French people in Île-de-France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panthéon",
-      "notability": 112
-    },
-    {
       "id": "ile-de-france-place-de-la-concorde",
       "name": "Place de la Concorde",
       "built": 1772,
@@ -419,25 +459,25 @@
       "notability": 110
     },
     {
-      "id": "ile-de-france-catacombs-of-paris",
-      "name": "Catacombs of Paris",
-      "built": 1810,
-      "yearDisplay": "1810",
+      "id": "ile-de-france-panth-on",
+      "name": "Panthéon",
+      "built": 1790,
+      "yearDisplay": "1758–1790",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "industrial",
-      "lat": 48.83397,
-      "lng": 2.33245,
+      "era": "renaissance",
+      "lat": 48.846198,
+      "lng": 2.346105,
       "location": "Île-de-France, Northern France",
-      "condition": "Underground ossuary in Paris, Île-de-France, France",
-      "summary": "Catacombs of Paris — Underground ossuary in Paris, Île-de-France, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
-      "notability": 94
+      "condition": "Mausoleum in Paris for the most distinguished French people in Île-de-France",
+      "summary": "Panthéon — Mausoleum in Paris for the most distinguished French people in Île-de-France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panthéon",
+      "notability": 112
     },
     {
       "id": "ile-de-france-louvre-museum",
@@ -500,6 +540,27 @@
       "summary": "Père Lachaise Cemetery — Cemetery in Paris, Île-de-France, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Père_Lachaise_Cemetery",
       "notability": 121
+    },
+    {
+      "id": "ile-de-france-catacombs-of-paris",
+      "name": "Catacombs of Paris",
+      "built": 1810,
+      "yearDisplay": "1810",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.83397,
+      "lng": 2.33245,
+      "location": "Île-de-France, Northern France",
+      "condition": "Underground ossuary in Paris, Île-de-France, France",
+      "summary": "Catacombs of Paris — Underground ossuary in Paris, Île-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
+      "notability": 94
     },
     {
       "id": "ile-de-france-montparnasse-cemetery",
@@ -606,47 +667,6 @@
       "notability": 96
     },
     {
-      "id": "ile-de-france-conciergerie",
-      "name": "Conciergerie",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 48.856389,
-      "lng": 2.345556,
-      "location": "Île-de-France, Northern France",
-      "condition": "Medieval building in Paris, Île-de-France, France",
-      "summary": "Conciergerie — Medieval building in Paris, Île-de-France, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conciergerie",
-      "notability": 89
-    },
-    {
-      "id": "ile-de-france-palace-of-fontainebleau",
-      "name": "Palace of Fontainebleau",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 48.402222,
-      "lng": 2.700556,
-      "location": "Île-de-France, Northern France",
-      "condition": "UNESCO World Heritage Site · Palace in Fontainebleau, Île-de-France, France",
-      "summary": "Palace of Fontainebleau — UNESCO World Heritage Site · Palace in Fontainebleau, Île-de-France, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Fontainebleau",
-      "notability": 119
-    },
-    {
       "id": "ile-de-france-bois-de-boulogne",
       "name": "Bois de Boulogne",
       "built": 1853,
@@ -666,27 +686,6 @@
       "summary": "Bois de Boulogne — Large public park the western edge of Paris, Île-de-France, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bois_de_Boulogne",
       "notability": 85
-    },
-    {
-      "id": "ile-de-france-palais-garnier",
-      "name": "Palais Garnier",
-      "built": 1875,
-      "yearDisplay": "1875",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 48.871944,
-      "lng": 2.331667,
-      "location": "Île-de-France, Northern France",
-      "condition": "Opera house in Paris, Île-de-France, France",
-      "summary": "Palais Garnier — Opera house in Paris, Île-de-France, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_Garnier",
-      "notability": 112
     },
     {
       "id": "ile-de-france-bataclan",
@@ -731,26 +730,25 @@
       "notability": 84
     },
     {
-      "id": "ile-de-france-sacr-c-ur",
-      "name": "Sacré-Cœur",
-      "aliases": "Sacré-Cœur, Paris",
-      "built": 1914,
-      "yearDisplay": "1875–1914",
+      "id": "ile-de-france-palais-garnier",
+      "name": "Palais Garnier",
+      "built": 1875,
+      "yearDisplay": "1875",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 48.88665,
-      "lng": 2.34295,
+      "lat": 48.871944,
+      "lng": 2.331667,
       "location": "Île-de-France, Northern France",
-      "condition": "Roman Catholic church in Paris, Île-de-France, France",
-      "summary": "Sacré-Cœur — Roman Catholic church in Paris, Île-de-France, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacré-Cœur,_Paris",
-      "notability": 111
+      "condition": "Opera house in Paris, Île-de-France, France",
+      "summary": "Palais Garnier — Opera house in Paris, Île-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_Garnier",
+      "notability": 112
     },
     {
       "id": "ile-de-france-eiffel-tower",
@@ -877,6 +875,28 @@
       "summary": "Petit Palais — Building housing the Museum of Fine Arts of the City of Paris in Île-de-France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Petit_Palais",
       "notability": 90
+    },
+    {
+      "id": "ile-de-france-sacr-c-ur",
+      "name": "Sacré-Cœur",
+      "aliases": "Sacré-Cœur, Paris",
+      "built": 1914,
+      "yearDisplay": "1875–1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.88665,
+      "lng": 2.34295,
+      "location": "Île-de-France, Northern France",
+      "condition": "Roman Catholic church in Paris, Île-de-France, France",
+      "summary": "Sacré-Cœur — Roman Catholic church in Paris, Île-de-France, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacré-Cœur,_Paris",
+      "notability": 111
     },
     {
       "id": "ile-de-france-grand-mosque-of-paris",

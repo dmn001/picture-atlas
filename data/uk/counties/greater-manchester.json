@@ -83,23 +83,43 @@
       "notability": 42
     },
     {
-      "id": "greater-manchester-st-mary-s-church-stockport",
-      "name": "St Mary's Church, Stockport",
-      "built": 1817,
-      "yearDisplay": "1817",
+      "id": "greater-manchester-bramall-hall",
+      "name": "Bramall Hall",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "georgian",
-      "lat": 53.411234,
-      "lng": -2.155514,
+      "era": "medieval",
+      "lat": 53.374028,
+      "lng": -2.166583,
       "location": "Greater Manchester, England",
-      "condition": "Grade I listed parish church in Stockport, Greater Manchester, England, UK",
-      "summary": "St Mary's Church, Stockport — Grade I listed parish church in Stockport, Greater Manchester, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Stockport",
+      "condition": "Tudor manor house in Bramhall, Stockport, Greater Manchester, England, UK",
+      "summary": "Bramall Hall — Tudor manor house in Bramhall, Stockport, Greater Manchester, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bramall_Hall",
+      "notability": 48
+    },
+    {
+      "id": "greater-manchester-smithills-hall",
+      "name": "Smithills Hall",
+      "built": 1350,
+      "yearDisplay": "14th–19th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 53.6025,
+      "lng": -2.4555,
+      "location": "Greater Manchester, England",
+      "condition": "Country house in Bolton, Greater Manchester, England, UK",
+      "summary": "Smithills Hall — Country house in Bolton, Greater Manchester, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smithills_Hall",
       "notability": 37
     },
     {
@@ -123,6 +143,88 @@
       "notability": 64
     },
     {
+      "id": "greater-manchester-wardley-hall",
+      "name": "Wardley Hall",
+      "built": 1500,
+      "yearDisplay": "c. 1500",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 53.515742,
+      "lng": -2.366951,
+      "location": "Greater Manchester, England",
+      "condition": "Grade I listed English country house in Wardley, Greater Manchester, United Kingdom",
+      "summary": "Wardley Hall — Grade I listed English country house in Wardley, Greater Manchester, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wardley_Hall",
+      "notability": 37
+    },
+    {
+      "id": "greater-manchester-dunham-massey-hall",
+      "name": "Dunham Massey Hall",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 53.383,
+      "lng": -2.40003,
+      "location": "Greater Manchester, England",
+      "condition": "Grade I listed building in Trafford, Greater Manchester, England, UK",
+      "summary": "Dunham Massey Hall — Grade I listed building in Trafford, Greater Manchester, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunham_Massey_Hall",
+      "notability": 43
+    },
+    {
+      "id": "greater-manchester-canal-street",
+      "name": "Canal Street",
+      "aliases": "Canal Street, Manchester",
+      "built": 1804,
+      "yearDisplay": "1804",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 53.477778,
+      "lng": -2.235625,
+      "location": "Greater Manchester, England",
+      "condition": "Street in Manchester",
+      "summary": "Canal Street — Street in Manchester, Greater Manchester.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_Street,_Manchester",
+      "notability": 38
+    },
+    {
+      "id": "greater-manchester-st-mary-s-church-stockport",
+      "name": "St Mary's Church, Stockport",
+      "built": 1817,
+      "yearDisplay": "1817",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 53.411234,
+      "lng": -2.155514,
+      "location": "Greater Manchester, England",
+      "condition": "Grade I listed parish church in Stockport, Greater Manchester, England, UK",
+      "summary": "St Mary's Church, Stockport — Grade I listed parish church in Stockport, Greater Manchester, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Stockport",
+      "notability": 37
+    },
+    {
       "id": "greater-manchester-manchester-art-gallery",
       "name": "Manchester Art Gallery",
       "built": 1824,
@@ -142,6 +244,26 @@
       "summary": "Manchester Art Gallery — Publicly owned art gallery in Manchester, Greater Manchester, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manchester_Art_Gallery",
       "notability": 59
+    },
+    {
+      "id": "greater-manchester-broughton-suspension-bridge",
+      "name": "Broughton Suspension Bridge",
+      "built": 1826,
+      "yearDisplay": "1826",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 53.496111,
+      "lng": -2.27,
+      "location": "Greater Manchester, England",
+      "condition": "1826 bridge in England",
+      "summary": "Broughton Suspension Bridge — 1826 bridge in Greater Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broughton_Suspension_Bridge",
+      "notability": 38
     },
     {
       "id": "greater-manchester-abney-hall",
@@ -205,88 +327,6 @@
       "notability": 45
     },
     {
-      "id": "greater-manchester-bramall-hall",
-      "name": "Bramall Hall",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 53.374028,
-      "lng": -2.166583,
-      "location": "Greater Manchester, England",
-      "condition": "Tudor manor house in Bramhall, Stockport, Greater Manchester, England, UK",
-      "summary": "Bramall Hall — Tudor manor house in Bramhall, Stockport, Greater Manchester, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bramall_Hall",
-      "notability": 48
-    },
-    {
-      "id": "greater-manchester-broughton-suspension-bridge",
-      "name": "Broughton Suspension Bridge",
-      "built": 1826,
-      "yearDisplay": "1826",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 53.496111,
-      "lng": -2.27,
-      "location": "Greater Manchester, England",
-      "condition": "1826 bridge in England",
-      "summary": "Broughton Suspension Bridge — 1826 bridge in Greater Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broughton_Suspension_Bridge",
-      "notability": 38
-    },
-    {
-      "id": "greater-manchester-canal-street",
-      "name": "Canal Street",
-      "aliases": "Canal Street, Manchester",
-      "built": 1804,
-      "yearDisplay": "1804",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 53.477778,
-      "lng": -2.235625,
-      "location": "Greater Manchester, England",
-      "condition": "Street in Manchester",
-      "summary": "Canal Street — Street in Manchester, Greater Manchester.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_Street,_Manchester",
-      "notability": 38
-    },
-    {
-      "id": "greater-manchester-dunham-massey-hall",
-      "name": "Dunham Massey Hall",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 53.383,
-      "lng": -2.40003,
-      "location": "Greater Manchester, England",
-      "condition": "Grade I listed building in Trafford, Greater Manchester, England, UK",
-      "summary": "Dunham Massey Hall — Grade I listed building in Trafford, Greater Manchester, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunham_Massey_Hall",
-      "notability": 43
-    },
-    {
       "id": "greater-manchester-hall-i-th-wood",
       "name": "Hall i' th' Wood",
       "built": 1850,
@@ -328,47 +368,6 @@
       "notability": 41
     },
     {
-      "id": "greater-manchester-manchester-arena",
-      "name": "Manchester Arena",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.488056,
-      "lng": -2.243889,
-      "location": "Greater Manchester, England",
-      "condition": "Event arena in Manchester, England",
-      "summary": "Manchester Arena — Event arena in Manchester, Greater Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manchester_Arena",
-      "notability": 78
-    },
-    {
-      "id": "greater-manchester-new-trafford",
-      "name": "New Trafford",
-      "aliases": "New Trafford Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 53.465278,
-      "lng": -2.302222,
-      "location": "Greater Manchester, England",
-      "condition": "Planned football stadium in Manchester, England",
-      "summary": "New Trafford — Planned football stadium in Manchester, Greater Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Trafford_Stadium",
-      "notability": 42
-    },
-    {
       "id": "greater-manchester-north-road",
       "name": "North Road",
       "aliases": "North Road, Manchester",
@@ -388,46 +387,6 @@
       "summary": "North Road — Football stadium and cricket field in Newton Heath, Manchester, Greater Manchester, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Road,_Manchester",
       "notability": 41
-    },
-    {
-      "id": "greater-manchester-o2-apollo-manchester",
-      "name": "O2 Apollo Manchester",
-      "built": 1938,
-      "yearDisplay": "1938",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.469416,
-      "lng": -2.221949,
-      "location": "Greater Manchester, England",
-      "condition": "Music venue and former cinema in Ardwick, Manchester, England",
-      "summary": "O2 Apollo Manchester — Music venue and former cinema in Ardwick, Manchester, Greater Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/O2_Apollo_Manchester",
-      "notability": 44
-    },
-    {
-      "id": "greater-manchester-old-trafford",
-      "name": "Old Trafford",
-      "built": 1910,
-      "yearDisplay": "1910",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 53.463056,
-      "lng": -2.291389,
-      "location": "Greater Manchester, England",
-      "condition": "Football stadium in Manchester, England",
-      "summary": "Old Trafford — Football stadium in Manchester, Greater Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Trafford",
-      "notability": 129
     },
     {
       "id": "greater-manchester-ordsall-hall",
@@ -492,46 +451,6 @@
       "notability": 37
     },
     {
-      "id": "greater-manchester-smithills-hall",
-      "name": "Smithills Hall",
-      "built": 1350,
-      "yearDisplay": "14th–19th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 53.6025,
-      "lng": -2.4555,
-      "location": "Greater Manchester, England",
-      "condition": "Country house in Bolton, Greater Manchester, England, UK",
-      "summary": "Smithills Hall — Country house in Bolton, Greater Manchester, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Smithills_Hall",
-      "notability": 37
-    },
-    {
-      "id": "greater-manchester-wardley-hall",
-      "name": "Wardley Hall",
-      "built": 1500,
-      "yearDisplay": "c. 1500",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 53.515742,
-      "lng": -2.366951,
-      "location": "Greater Manchester, England",
-      "condition": "Grade I listed English country house in Wardley, Greater Manchester, United Kingdom",
-      "summary": "Wardley Hall — Grade I listed English country house in Wardley, Greater Manchester, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wardley_Hall",
-      "notability": 37
-    },
-    {
       "id": "greater-manchester-free-trade-hall",
       "name": "Free Trade Hall",
       "built": 1856,
@@ -550,26 +469,6 @@
       "summary": "Free Trade Hall — Public hall constructed in 1853–6 on St Peter's Fields, the site of the Peterloo Massacre and is now a Radisson hotel in Greater Manchester.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Free_Trade_Hall",
       "notability": 44
-    },
-    {
-      "id": "greater-manchester-rochdale-town-hall",
-      "name": "Rochdale Town Hall",
-      "built": 1871,
-      "yearDisplay": "1871",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 53.6156,
-      "lng": -2.1594,
-      "location": "Greater Manchester, England",
-      "condition": "Grade I listed seat of local government in Rochdale, Greater Manchester, England, UK",
-      "summary": "Rochdale Town Hall — Grade I listed seat of local government in Rochdale, Greater Manchester, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rochdale_Town_Hall",
-      "notability": 42
     },
     {
       "id": "greater-manchester-manchester-museum",
@@ -613,24 +512,24 @@
       "notability": 43
     },
     {
-      "id": "greater-manchester-church-of-the-holy-name-of-jesus-manchester",
-      "name": "Church of the Holy Name of Jesus, Manchester",
-      "built": 1928,
-      "yearDisplay": "1871–1928",
+      "id": "greater-manchester-rochdale-town-hall",
+      "name": "Rochdale Town Hall",
+      "built": 1871,
+      "yearDisplay": "1871",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "modern",
-      "lat": 53.4645,
-      "lng": -2.2311,
+      "era": "victorian",
+      "lat": 53.6156,
+      "lng": -2.1594,
       "location": "Greater Manchester, England",
-      "condition": "Church on Oxford Road, Manchester, England",
-      "summary": "Church of the Holy Name of Jesus, Manchester — Church on Oxford Road, Manchester, Greater Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Name_of_Jesus,_Manchester",
-      "notability": 41
+      "condition": "Grade I listed seat of local government in Rochdale, Greater Manchester, England, UK",
+      "summary": "Rochdale Town Hall — Grade I listed seat of local government in Rochdale, Greater Manchester, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rochdale_Town_Hall",
+      "notability": 42
     },
     {
       "id": "greater-manchester-gorton-monastery",
@@ -838,6 +737,26 @@
       "notability": 54
     },
     {
+      "id": "greater-manchester-old-trafford",
+      "name": "Old Trafford",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 53.463056,
+      "lng": -2.291389,
+      "location": "Greater Manchester, England",
+      "condition": "Football stadium in Manchester, England",
+      "summary": "Old Trafford — Football stadium in Manchester, Greater Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Trafford",
+      "notability": 129
+    },
+    {
       "id": "greater-manchester-moss-lane",
       "name": "Moss Lane",
       "built": 1910,
@@ -899,6 +818,46 @@
       "summary": "Royal Exchange — Theatre and shopping centre complex in Manchester, Greater Manchester, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Exchange,_Manchester",
       "notability": 42
+    },
+    {
+      "id": "greater-manchester-church-of-the-holy-name-of-jesus-manchester",
+      "name": "Church of the Holy Name of Jesus, Manchester",
+      "built": 1928,
+      "yearDisplay": "1871–1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 53.4645,
+      "lng": -2.2311,
+      "location": "Greater Manchester, England",
+      "condition": "Church on Oxford Road, Manchester, England",
+      "summary": "Church of the Holy Name of Jesus, Manchester — Church on Oxford Road, Manchester, Greater Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Name_of_Jesus,_Manchester",
+      "notability": 41
+    },
+    {
+      "id": "greater-manchester-o2-apollo-manchester",
+      "name": "O2 Apollo Manchester",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.469416,
+      "lng": -2.221949,
+      "location": "Greater Manchester, England",
+      "condition": "Music venue and former cinema in Ardwick, Manchester, England",
+      "summary": "O2 Apollo Manchester — Music venue and former cinema in Ardwick, Manchester, Greater Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/O2_Apollo_Manchester",
+      "notability": 44
     },
     {
       "id": "greater-manchester-saddleworth-moor",
@@ -1022,6 +981,26 @@
       "notability": 43
     },
     {
+      "id": "greater-manchester-manchester-arena",
+      "name": "Manchester Arena",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.488056,
+      "lng": -2.243889,
+      "location": "Greater Manchester, England",
+      "condition": "Event arena in Manchester, England",
+      "summary": "Manchester Arena — Event arena in Manchester, Greater Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manchester_Arena",
+      "notability": 78
+    },
+    {
       "id": "greater-manchester-toughsheet-community-stadium",
       "name": "Toughsheet Community Stadium",
       "built": 1996,
@@ -1082,26 +1061,6 @@
       "notability": 69
     },
     {
-      "id": "greater-manchester-etihad-stadium",
-      "name": "Etihad Stadium",
-      "built": 2002,
-      "yearDisplay": "2002",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.483056,
-      "lng": -2.200278,
-      "location": "Greater Manchester, England",
-      "condition": "Stadium in Manchester, England",
-      "summary": "Etihad Stadium — Stadium in Manchester, Greater Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etihad_Stadium",
-      "notability": 108
-    },
-    {
       "id": "greater-manchester-lowry-hotel",
       "name": "Lowry Hotel",
       "built": 2001,
@@ -1138,6 +1097,26 @@
       "summary": "National Football Museum — Sports museum in Manchester, Greater Manchester, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Football_Museum",
       "notability": 43
+    },
+    {
+      "id": "greater-manchester-etihad-stadium",
+      "name": "Etihad Stadium",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.483056,
+      "lng": -2.200278,
+      "location": "Greater Manchester, England",
+      "condition": "Stadium in Manchester, England",
+      "summary": "Etihad Stadium — Stadium in Manchester, Greater Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etihad_Stadium",
+      "notability": 108
     },
     {
       "id": "greater-manchester-imperial-war-museum-north",
@@ -1278,6 +1257,27 @@
       "summary": "Co-op Live — Indoor arena in Manchester, Greater Manchester, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Co-op_Live",
       "notability": 52
+    },
+    {
+      "id": "greater-manchester-new-trafford",
+      "name": "New Trafford",
+      "aliases": "New Trafford Stadium",
+      "built": 2040,
+      "yearDisplay": "Planned",
+      "ruinedYear": null,
+      "status": "planned",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 53.465278,
+      "lng": -2.302222,
+      "location": "Greater Manchester, England",
+      "condition": "Planned football stadium in Manchester, England",
+      "summary": "New Trafford — Planned football stadium in Manchester, Greater Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Trafford_Stadium",
+      "notability": 42
     }
   ]
 }

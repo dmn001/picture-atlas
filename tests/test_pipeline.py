@@ -490,7 +490,7 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertEqual(client.get("/country/atlantis").status_code, 404)
         self.assertIn('href="/country/egypt"', client.get("/countries").get_data(as_text=True))
         sitemap = client.get("/sitemap.xml").get_data(as_text=True)
-        self.assertEqual(sitemap.count("<loc>https://pictureatlas.org/"), len(pages.pages) + len(pages.countries) + 2)
+        self.assertEqual(sitemap.count("<loc>https://pictureatlas.org/"), len(pages.pages) + len(pages.countries) + len(pages.collections) + 3)
         self.assertLess(sitemap.count("<loc>"), 50_000)  # the most that a search engine takes in one file
         self.assertIn("https://pictureatlas.org/sitemap.xml", client.get("/robots.txt").get_data(as_text=True))
         listed = client.get("/place-pages.json").get_json()
@@ -647,7 +647,7 @@ class ServedExtrasTest(unittest.TestCase):
         client = app.test_client()
         for slug, country, count, best in (
             ("monaco", "france", 24, ["Circuit de Monaco", "Monte Carlo Casino", "Prince's Palace of Monaco"]),
-            ("vatican", "italy", 29, ["St. Peter's Basilica", "Sistine Chapel", "Vatican Museums", "Laocoön and His Sons"]),
+            ("vatican", "italy", 30, ["St. Peter's Basilica", "Sistine Chapel", "Vatican Museums", "Laocoön and His Sons"]),
         ):
             region = client.get(f"/api/atlas/world/region/{slug}").get_json()
             west, south, east, north = json.loads(Path(f"data/world/regions/{slug}.json").read_text(encoding="utf-8"))["bbox"]
@@ -940,6 +940,46 @@ class NamingTest(unittest.TestCase):
         self.assertEqual(client.get("/api/atlas/world/photos/atlantis").status_code, 404)
         tile = client.get("/api/atlas/world/extras/38_26").get_json()
         self.assertEqual(len(tile["photos"]), len(tile["places"]))
+
+
+
+class TestFactsAndCollections(unittest.TestCase):
+    def test_facts_in_words(self):
+        from pipeline.facts import SHARDS, lines, load_facts, shard, shards
+
+        self.assertEqual(lines({"height": 330.0, "architects": ["A", "B", "C"], "style": "art deco"}), ["330 m high", "designed by A, B and C", "Art deco"])
+        self.assertEqual(lines({"length": 1991}), ["1,991 m long"])
+        self.assertEqual(lines({"length": 164800, "seats": 81044}), ["165 km long", "81,044 seats"])
+        files = shards()
+        self.assertEqual(len(files), SHARDS)
+        self.assertEqual(files[shard("Eiffel Tower")]["Eiffel Tower"][0], "330 m high")
+        for title, fact in load_facts().items():
+            self.assertLessEqual(fact.get("height", 0), 1000, title)
+            self.assertLessEqual(fact.get("elevation", 0), 8849, title)
+
+    def test_every_collection_has_its_places(self):
+        import app as web
+        from pipeline.place_pages import COLLECTIONS_FILE, PlacePages
+
+        pages = PlacePages()
+        made = json.loads(COLLECTIONS_FILE.read_text(encoding="utf-8"))
+        self.assertEqual(len({one["slug"] for one in made}), len(made))
+        client = web.app.test_client()
+        extras = {row[0] for row in client.get("/api/atlas/world/collections").get_json()["places"]}
+        main = {place["id"] for path in (web.DATA_DIR / "world" / "regions").glob("*.json") for place in json.loads(path.read_text(encoding="utf-8"))["landmarks"]}
+        for one in made:
+            ids = [place[0] for place in one["places"]]
+            self.assertEqual(len(set(ids)), len(ids), one["slug"])
+            self.assertFalse(set(ids) - main - extras, one["slug"])  # the map can show all of them
+            self.assertGreaterEqual(len(ids), 10, one["slug"])
+            page = client.get(f"/collection/{one['slug']}")
+            self.assertEqual(page.status_code, 200)
+            self.assertNotIn("{{", page.get_data(as_text=True))
+        self.assertEqual(client.get("/collections").status_code, 200)
+        self.assertEqual(client.get("/collection/nope").status_code, 404)
+        self.assertEqual(client.get("/facts/64.json").status_code, 404)
+        tallest = next(one for one in made if one["slug"] == "tallest-skyscrapers")
+        self.assertEqual(pages.by_id[tallest["places"][0][0]], "Burj Khalifa")
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
   "slug": "japan",
   "name": "Japan",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 102 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Japan (Asia) in 3D.",
   "bbox": [
     123.6798,
@@ -168,6 +168,27 @@
       "notability": 71
     },
     {
+      "id": "japan-buddhist-monuments-in-the-h-ry-ji-area",
+      "name": "Buddhist Monuments in the Hōryū-ji Area",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.614275,
+      "lng": 135.734236,
+      "location": "Japan, Asia",
+      "condition": "World Heritage Site in Nara Prefecture, Japan",
+      "summary": "Buddhist Monuments in the Hōryū-ji Area — World Heritage Site in Nara Prefecture, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhist_Monuments_in_the_Hōryū-ji_Area",
+      "notability": 76
+    },
+    {
       "id": "japan-yasaka-shrine",
       "name": "Yasaka Shrine",
       "built": 656,
@@ -289,6 +310,27 @@
       "summary": "Fushimi Inari-taisha — Shinto shrines in Kyoto, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha",
       "notability": 86
+    },
+    {
+      "id": "japan-historic-monuments-of-ancient-nara",
+      "name": "Historic Monuments of Ancient Nara",
+      "built": 750,
+      "yearDisplay": "8th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.67556,
+      "lng": 135.83944,
+      "location": "Japan, Asia",
+      "condition": "UNESCO World Heritage Site · Complex of eight historical sites in Nara, Japan",
+      "summary": "Historic Monuments of Ancient Nara — UNESCO World Heritage Site · Complex of eight historical sites in Nara, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Nara",
+      "notability": 90
     },
     {
       "id": "japan-t-dai-ji-temple",
@@ -414,6 +456,49 @@
       "summary": "Byōdō-in Temple — Buddhist temple in Kyoto Prefecture, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Byōdō-in",
       "notability": 80
+    },
+    {
+      "id": "japan-gusuku-sites-and-related-properties-of-the-kingdom-of-ryukyu",
+      "name": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
+      "built": 1150,
+      "yearDisplay": "12th–17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 26.2086,
+      "lng": 127.683,
+      "location": "Japan, Asia",
+      "condition": "World Heritage Site in Okinawa Prefecture, Japan",
+      "summary": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu — World Heritage Site in Okinawa Prefecture, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gusuku_Sites_and_Related_Properties_of_the_Kingdom_of_Ryukyu",
+      "notability": 79
+    },
+    {
+      "id": "japan-hiraizumi-temples-gardens-and-archaeological-sites-represent",
+      "name": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land",
+      "aliases": "Historic Monuments and Sites of Hiraizumi",
+      "built": 1150,
+      "yearDisplay": "11th–12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 38.988611,
+      "lng": 141.110278,
+      "location": "Japan, Asia",
+      "condition": "UNESCO World Heritage Site in Iwate Prefecture, Japan",
+      "summary": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land — UNESCO World Heritage Site in Iwate Prefecture, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_and_Sites_of_Hiraizumi",
+      "notability": 79
     },
     {
       "id": "japan-sanj-sangen-d-temple",
@@ -729,25 +814,25 @@
       "notability": 78
     },
     {
-      "id": "japan-nij-castle",
-      "name": "Nijō Castle",
-      "built": 1626,
-      "yearDisplay": "1626",
+      "id": "japan-sado-mine",
+      "name": "Sado Mine",
+      "built": 1601,
+      "yearDisplay": "1601",
       "ruinedYear": null,
       "status": "standing",
-      "category": "castle",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "renaissance",
-      "lat": 35.014167,
-      "lng": 135.7475,
+      "lat": 38.0416,
+      "lng": 138.256,
       "location": "Japan, Asia",
-      "condition": "Castle in Kyoto, Japan",
-      "summary": "Nijō Castle — Castle in Kyoto, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nijō_Castle",
-      "notability": 75
+      "condition": "UNESCO World Heritage Site · Gold and silver mine on the island of Sado in Niigata Prefecture, Japan",
+      "summary": "Sado Mine — UNESCO World Heritage Site · Gold and silver mine on the island of Sado in Niigata Prefecture, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sado_mine",
+      "notability": 70
     },
     {
       "id": "japan-hikone-castle",
@@ -770,46 +855,46 @@
       "notability": 68
     },
     {
-      "id": "japan-buddhist-monuments-in-the-h-ry-ji-area",
-      "name": "Buddhist Monuments in the Hōryū-ji Area",
-      "built": 650,
-      "yearDisplay": "7th century",
+      "id": "japan-nij-castle",
+      "name": "Nijō Castle",
+      "built": 1626,
+      "yearDisplay": "1626",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "castle",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "medieval",
-      "lat": 34.614275,
-      "lng": 135.734236,
+      "era": "renaissance",
+      "lat": 35.014167,
+      "lng": 135.7475,
       "location": "Japan, Asia",
-      "condition": "World Heritage Site in Nara Prefecture, Japan",
-      "summary": "Buddhist Monuments in the Hōryū-ji Area — World Heritage Site in Nara Prefecture, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhist_Monuments_in_the_Hōryū-ji_Area",
-      "notability": 76
+      "condition": "Castle in Kyoto, Japan",
+      "summary": "Nijō Castle — Castle in Kyoto, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nijō_Castle",
+      "notability": 75
     },
     {
-      "id": "japan-gusuku-sites-and-related-properties-of-the-kingdom-of-ryukyu",
-      "name": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
-      "built": 1150,
-      "yearDisplay": "12th–17th century",
+      "id": "japan-shrines-and-temples-of-nikk",
+      "name": "Shrines and Temples of Nikkō",
+      "built": 1650,
+      "yearDisplay": "17th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "ancient",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "medieval",
-      "lat": 26.2086,
-      "lng": 127.683,
+      "era": "renaissance",
+      "lat": 36.7565,
+      "lng": 139.5994,
       "location": "Japan, Asia",
-      "condition": "World Heritage Site in Okinawa Prefecture, Japan",
-      "summary": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu — World Heritage Site in Okinawa Prefecture, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gusuku_Sites_and_Related_Properties_of_the_Kingdom_of_Ryukyu",
-      "notability": 79
+      "condition": "UNESCO World Heritage Site in Kantō region, Japan",
+      "summary": "Shrines and Temples of Nikkō — UNESCO World Heritage Site in Kantō region, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrines_and_Temples_of_Nikkō",
+      "notability": 86
     },
     {
       "id": "japan-hidden-christian-sites-in-the-nagasaki-region",
@@ -833,28 +918,6 @@
       "notability": 83
     },
     {
-      "id": "japan-hiraizumi-temples-gardens-and-archaeological-sites-represent",
-      "name": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land",
-      "aliases": "Historic Monuments and Sites of Hiraizumi",
-      "built": 1150,
-      "yearDisplay": "11th–12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 38.988611,
-      "lng": 141.110278,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site in Iwate Prefecture, Japan",
-      "summary": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land — UNESCO World Heritage Site in Iwate Prefecture, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_and_Sites_of_Hiraizumi",
-      "notability": 79
-    },
-    {
       "id": "japan-historic-monuments-of-ancient-kyoto",
       "name": "Historic Monuments of Ancient Kyoto",
       "built": 1850,
@@ -874,27 +937,6 @@
       "summary": "Historic Monuments of Ancient Kyoto — World Heritage Site in Kyoto, Uji and Ōtsu, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Kyoto_(Kyoto,_Uji_and_Otsu_Cities)",
       "notability": 97
-    },
-    {
-      "id": "japan-historic-monuments-of-ancient-nara",
-      "name": "Historic Monuments of Ancient Nara",
-      "built": 750,
-      "yearDisplay": "8th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.67556,
-      "lng": 135.83944,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site · Complex of eight historical sites in Nara, Japan",
-      "summary": "Historic Monuments of Ancient Nara — UNESCO World Heritage Site · Complex of eight historical sites in Nara, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Nara",
-      "notability": 90
     },
     {
       "id": "japan-historic-villages-of-shirakawa-g-and-gokayama",
@@ -918,26 +960,6 @@
       "notability": 101
     },
     {
-      "id": "japan-japan-national-stadium",
-      "name": "Japan National Stadium",
-      "built": 2019,
-      "yearDisplay": "2019",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.6778,
-      "lng": 139.7145,
-      "location": "Japan, Asia",
-      "condition": "Stadium in Kasumigaoka, Tokyo, Japan",
-      "summary": "Japan National Stadium — Stadium in Kasumigaoka, Tokyo, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japan_National_Stadium",
-      "notability": 78
-    },
-    {
       "id": "japan-j-mon-prehistoric-sites-in-northern-japan",
       "name": "Jōmon Prehistoric Sites in Northern Japan",
       "built": 1850,
@@ -956,50 +978,6 @@
       "summary": "Jōmon Prehistoric Sites in Northern Japan — World Heritage site in Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jōmon_Prehistoric_Sites_in_Northern_Japan",
       "notability": 69
-    },
-    {
-      "id": "japan-mikasa",
-      "name": "Mikasa",
-      "aliases": "Japanese battleship Mikasa",
-      "built": 1902,
-      "yearDisplay": "1902",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 35.285,
-      "lng": 139.674167,
-      "location": "Japan, Asia",
-      "condition": "1900 pre-dreadnought battleship",
-      "summary": "Mikasa — 1900 pre-dreadnought battleship in Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japanese_battleship_Mikasa",
-      "notability": 65
-    },
-    {
-      "id": "japan-ogasawara-archipelago",
-      "name": "Ogasawara Archipelago",
-      "aliases": "Ogasawara Islands",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 27.0,
-      "lng": 142.16667,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site · The geographical description of Tokyo's Ogasawara Subprefecture, including the Bonin and Volcano island groups along with three isolated islands, chiefly as a calque of the Japanese 'Ogasawara-Shotō'",
-      "summary": "Ogasawara Archipelago — UNESCO World Heritage Site · The geographical description of Tokyo's Ogasawara Subprefecture, including the Bonin and Volcano island groups along with three isolated islands, chiefly as a calque of the Japanese 'Ogasawara-Shotō' in Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ogasawara_Islands",
-      "notability": 75
     },
     {
       "id": "japan-sacred-island-of-okinoshima-and-associated-sites-in-the-muna",
@@ -1043,90 +1021,6 @@
       "notability": 85
     },
     {
-      "id": "japan-sado-mine",
-      "name": "Sado Mine",
-      "built": 1601,
-      "yearDisplay": "1601",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 38.0416,
-      "lng": 138.256,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site · Gold and silver mine on the island of Sado in Niigata Prefecture, Japan",
-      "summary": "Sado Mine — UNESCO World Heritage Site · Gold and silver mine on the island of Sado in Niigata Prefecture, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sado_mine",
-      "notability": 70
-    },
-    {
-      "id": "japan-shirakami-sanchi",
-      "name": "Shirakami-Sanchi",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 40.47,
-      "lng": 140.13,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site in Japan",
-      "summary": "Shirakami-Sanchi — UNESCO World Heritage Site in Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shirakami-Sanchi",
-      "notability": 106
-    },
-    {
-      "id": "japan-shiretoko-peninsula",
-      "name": "Shiretoko Peninsula",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 44.05,
-      "lng": 145.1,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site · Peninsula in Hokkaido, Japan",
-      "summary": "Shiretoko Peninsula — UNESCO World Heritage Site · Peninsula in Hokkaido, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shiretoko_Peninsula",
-      "notability": 82
-    },
-    {
-      "id": "japan-shrines-and-temples-of-nikk",
-      "name": "Shrines and Temples of Nikkō",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 36.7565,
-      "lng": 139.5994,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site in Kantō region, Japan",
-      "summary": "Shrines and Temples of Nikkō — UNESCO World Heritage Site in Kantō region, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shrines_and_Temples_of_Nikkō",
-      "notability": 86
-    },
-    {
       "id": "japan-sites-of-japan-s-meiji-industrial-revolution-iron-and-steel-",
       "name": "Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining",
       "built": 1850,
@@ -1146,27 +1040,6 @@
       "summary": "Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining — World Heritage Site in Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sites_of_Japan's_Meiji_Industrial_Revolution:_Iron_and_Steel,_Shipbuilding_and_Coal_Mining",
       "notability": 85
-    },
-    {
-      "id": "japan-yakushima",
-      "name": "Yakushima",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 30.358611,
-      "lng": 130.528611,
-      "location": "Japan, Asia",
-      "condition": "UNESCO World Heritage Site · Island in Kagoshima, Japan",
-      "summary": "Yakushima — UNESCO World Heritage Site · Island in Kagoshima, Japan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakushima",
-      "notability": 122
     },
     {
       "id": "japan-kyoto-prefecture",
@@ -1275,6 +1148,49 @@
       "notability": 69
     },
     {
+      "id": "japan-hashima-island",
+      "name": "Hashima Island",
+      "built": 1887,
+      "yearDisplay": "1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 32.627778,
+      "lng": 129.738333,
+      "location": "Japan, Asia",
+      "condition": "Abandoned mining island near Nagasaki",
+      "summary": "Hashima Island — Abandoned mining island near Nagasaki, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hashima_Island",
+      "notability": 85
+    },
+    {
+      "id": "japan-mikasa",
+      "name": "Mikasa",
+      "aliases": "Japanese battleship Mikasa",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.285,
+      "lng": 139.674167,
+      "location": "Japan, Asia",
+      "condition": "1900 pre-dreadnought battleship",
+      "summary": "Mikasa — 1900 pre-dreadnought battleship in Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japanese_battleship_Mikasa",
+      "notability": 65
+    },
+    {
       "id": "japan-hiroshima-peace-memorial",
       "name": "Hiroshima Peace Memorial",
       "built": 1915,
@@ -1373,6 +1289,91 @@
       "summary": "National Diet Library — National library in Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Diet_Library",
       "notability": 99
+    },
+    {
+      "id": "japan-ogasawara-archipelago",
+      "name": "Ogasawara Archipelago",
+      "aliases": "Ogasawara Islands",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.0,
+      "lng": 142.16667,
+      "location": "Japan, Asia",
+      "condition": "UNESCO World Heritage Site · The geographical description of Tokyo's Ogasawara Subprefecture, including the Bonin and Volcano island groups along with three isolated islands, chiefly as a calque of the Japanese 'Ogasawara-Shotō'",
+      "summary": "Ogasawara Archipelago — UNESCO World Heritage Site · The geographical description of Tokyo's Ogasawara Subprefecture, including the Bonin and Volcano island groups along with three isolated islands, chiefly as a calque of the Japanese 'Ogasawara-Shotō' in Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ogasawara_Islands",
+      "notability": 75
+    },
+    {
+      "id": "japan-shirakami-sanchi",
+      "name": "Shirakami-Sanchi",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 40.47,
+      "lng": 140.13,
+      "location": "Japan, Asia",
+      "condition": "UNESCO World Heritage Site in Japan",
+      "summary": "Shirakami-Sanchi — UNESCO World Heritage Site in Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shirakami-Sanchi",
+      "notability": 106
+    },
+    {
+      "id": "japan-shiretoko-peninsula",
+      "name": "Shiretoko Peninsula",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 44.05,
+      "lng": 145.1,
+      "location": "Japan, Asia",
+      "condition": "UNESCO World Heritage Site · Peninsula in Hokkaido, Japan",
+      "summary": "Shiretoko Peninsula — UNESCO World Heritage Site · Peninsula in Hokkaido, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shiretoko_Peninsula",
+      "notability": 82
+    },
+    {
+      "id": "japan-yakushima",
+      "name": "Yakushima",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 30.358611,
+      "lng": 130.528611,
+      "location": "Japan, Asia",
+      "condition": "UNESCO World Heritage Site · Island in Kagoshima, Japan",
+      "summary": "Yakushima — UNESCO World Heritage Site · Island in Kagoshima, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakushima",
+      "notability": 122
     },
     {
       "id": "japan-aokigahara",
@@ -1953,6 +1954,26 @@
       "notability": 78
     },
     {
+      "id": "japan-kansai-international-airport",
+      "name": "Kansai International Airport",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.430556,
+      "lng": 135.230278,
+      "location": "Japan, Asia",
+      "condition": "Airport on an artificial island in the bay of Osaka",
+      "summary": "Kansai International Airport — Airport on an artificial island in the bay of Osaka in Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kansai_International_Airport",
+      "notability": 105
+    },
+    {
       "id": "japan-akashi-kaiky-bridge",
       "name": "Akashi Kaikyō Bridge",
       "built": 1998,
@@ -2111,6 +2132,26 @@
       "summary": "Abeno Harukas — Skyscraper in Osaka, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abeno_Harukas",
       "notability": 98
+    },
+    {
+      "id": "japan-japan-national-stadium",
+      "name": "Japan National Stadium",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.6778,
+      "lng": 139.7145,
+      "location": "Japan, Asia",
+      "condition": "Stadium in Kasumigaoka, Tokyo, Japan",
+      "summary": "Japan National Stadium — Stadium in Kasumigaoka, Tokyo, Japan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japan_National_Stadium",
+      "notability": 78
     }
   ]
 }

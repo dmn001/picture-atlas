@@ -9,6 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from pipeline.facts import shards  # noqa: E402
 from pipeline.place_pages import PlacePages  # noqa: E402
 
 
@@ -24,8 +25,15 @@ def main() -> None:
     (out / "country").mkdir(exist_ok=True)
     for slug in pages.countries:
         (out / "country" / f"{slug}.html").write_text(pages.render_country(slug), encoding="utf-8", newline="\n")
+    (out / "collection").mkdir(exist_ok=True)
+    for one in pages.collections:
+        (out / "collection" / f"{one['slug']}.html").write_text(pages.render_collection(one["slug"]), encoding="utf-8", newline="\n")
+    (out / "collections.html").write_text(pages.render_collections(), encoding="utf-8", newline="\n")
     (out / "countries.html").write_text(pages.render_countries(), encoding="utf-8", newline="\n")
     (out / "sitemap.xml").write_text(pages.sitemap(), encoding="utf-8", newline="\n")
+    (out / "facts").mkdir(exist_ok=True)
+    for number, facts in enumerate(shards()):
+        (out / "facts" / f"{number}.json").write_text(json.dumps(facts, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
     (out / "place-pages.json").write_text(json.dumps(pages.short_list(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Built {len(pages.by_slug):,} pages of landmarks and {len(pages.countries)} of countries")
 

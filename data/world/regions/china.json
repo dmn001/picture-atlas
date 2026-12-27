@@ -2,7 +2,7 @@
   "slug": "china",
   "name": "China",
   "nation": "Asia",
-  "tagline": "Asia · 119 Notable Landmarks",
+  "tagline": "Asia · 121 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in China (Asia) in 3D.",
   "bbox": [
     73.6073,
@@ -63,6 +63,48 @@
   ],
   "landmarks": [
     {
+      "id": "china-yinxu",
+      "name": "Yinxu",
+      "built": -1250,
+      "yearDisplay": "c. 1250 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.1225,
+      "lng": 114.318611,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Archeological site of the last capital of China's Shang dynasty",
+      "summary": "Yinxu — UNESCO World Heritage Site · Archeological site of the last capital of China's Shang dynasty.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yinxu",
+      "notability": 107
+    },
+    {
+      "id": "china-sanxingdui",
+      "name": "Sanxingdui",
+      "built": -1050,
+      "yearDisplay": "12th–11th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 30.993719,
+      "lng": 104.199826,
+      "location": "China, Asia",
+      "condition": "Archaeological site in modern Guanghan, Sichuan, China",
+      "summary": "Sanxingdui — Archaeological site in modern Guanghan, Sichuan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanxingdui",
+      "notability": 71
+    },
+    {
       "id": "china-great-wall-of-china",
       "name": "Great Wall of China",
       "built": -700,
@@ -84,6 +126,47 @@
       "notability": 251
     },
     {
+      "id": "china-grand-canal",
+      "name": "Grand Canal",
+      "built": -450,
+      "yearDisplay": "5th c. BC–609",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 30.261389,
+      "lng": 120.223889,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Longest canal or artificial river in the world located in China",
+      "summary": "Grand Canal — UNESCO World Heritage Site · Longest canal or artificial river in the world located in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canal_(China)",
+      "notability": 136
+    },
+    {
+      "id": "china-dujiangyan",
+      "name": "Dujiangyan",
+      "built": -256,
+      "yearDisplay": "256 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.00925,
+      "lng": 103.604417,
+      "location": "China, Asia",
+      "condition": "Irrigation system in Dujiangyan City, Sichuan, China",
+      "summary": "Dujiangyan — Irrigation system in Dujiangyan City, Sichuan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dujiangyan",
+      "notability": 78
+    },
+    {
       "id": "china-terracotta-army",
       "name": "Terracotta Army",
       "built": -248,
@@ -103,6 +186,91 @@
       "summary": "Terracotta Army — Collection of ancient Chinese military statues in China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Terracotta_Army",
       "notability": 141
+    },
+    {
+      "id": "china-mausoleum-of-qin-shi-huang",
+      "name": "Mausoleum of Qin Shi Huang",
+      "built": -208,
+      "yearDisplay": "246–208 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.381667,
+      "lng": 109.253889,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Mausoleum near Xi'an, Shaanxi, China",
+      "summary": "Mausoleum of Qin Shi Huang — UNESCO World Heritage Site · Mausoleum near Xi'an, Shaanxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang",
+      "notability": 105
+    },
+    {
+      "id": "china-chang-an",
+      "name": "Chang'an",
+      "built": -202,
+      "yearDisplay": "202 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.308333,
+      "lng": 108.858333,
+      "location": "China, Asia",
+      "condition": "Ancient capital and city of China",
+      "summary": "Chang'an — Ancient capital and city of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chang'an",
+      "notability": 86
+    },
+    {
+      "id": "china-capital-cities-and-tombs-of-the-ancient-koguryo-kingdom",
+      "name": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
+      "built": -37,
+      "yearDisplay": "37 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 41.156944,
+      "lng": 126.187222,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site in China",
+      "summary": "Capital Cities and Tombs of the Ancient Koguryo Kingdom — UNESCO World Heritage Site in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capital_Cities_and_Tombs_of_the_Ancient_Koguryo_Kingdom",
+      "notability": 84
+    },
+    {
+      "id": "china-mogao-caves",
+      "name": "Mogao Caves",
+      "built": 366,
+      "yearDisplay": "366",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 40.037222,
+      "lng": 94.804167,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Caves in Dunhuang City, Gansu, China",
+      "summary": "Mogao Caves — UNESCO World Heritage Site · Caves in Dunhuang City, Gansu, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mogao_Caves",
+      "notability": 129
     },
     {
       "id": "china-xuankong-temple",
@@ -127,6 +295,27 @@
       "notability": 73
     },
     {
+      "id": "china-longmen-grottoes",
+      "name": "Longmen Grottoes",
+      "built": 493,
+      "yearDisplay": "493–1127",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.555556,
+      "lng": 112.469722,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Cave in People's Republic of China",
+      "summary": "Longmen Grottoes — UNESCO World Heritage Site · Cave in People's Republic of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Longmen_Grottoes",
+      "notability": 113
+    },
+    {
       "id": "china-shaolin-monastery",
       "name": "Shaolin Monastery",
       "built": 495,
@@ -146,6 +335,27 @@
       "summary": "Shaolin Monastery — Chan Buddhist temple in Dengfeng county, Henan, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shaolin_Monastery",
       "notability": 106
+    },
+    {
+      "id": "china-yungang-grottoes",
+      "name": "Yungang Grottoes",
+      "built": 550,
+      "yearDisplay": "5th–6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 40.109722,
+      "lng": 113.122222,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Ancient Chinese Buddhist temple grottoes in Shanxi",
+      "summary": "Yungang Grottoes — UNESCO World Heritage Site · Ancient Chinese Buddhist temple grottoes in Shanxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yungang_Grottoes",
+      "notability": 111
     },
     {
       "id": "china-potala-palace",
@@ -211,6 +421,27 @@
       "notability": 77
     },
     {
+      "id": "china-dazu-rock-carvings",
+      "name": "Dazu Rock Carvings",
+      "built": 650,
+      "yearDisplay": "7th–13th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 29.713333,
+      "lng": 105.706944,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Rock carvings in Dazu, Chongqing, China",
+      "summary": "Dazu Rock Carvings — UNESCO World Heritage Site · Rock carvings in Dazu, Chongqing, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dazu_Rock_Carvings",
+      "notability": 103
+    },
+    {
       "id": "china-leshan-giant-buddha",
       "name": "Leshan Giant Buddha",
       "built": 803,
@@ -253,6 +484,70 @@
       "notability": 80
     },
     {
+      "id": "china-central-axis-of-beijing",
+      "name": "Central Axis of Beijing",
+      "aliases": "Beijing Central Axis",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 39.899639,
+      "lng": 116.391608,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Street in People's Republic of China",
+      "summary": "Central Axis of Beijing — UNESCO World Heritage Site · Street in People's Republic of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beijing_Central_Axis",
+      "notability": 71
+    },
+    {
+      "id": "china-tusi-sites",
+      "name": "Tusi Sites",
+      "built": 1250,
+      "yearDisplay": "13th–20th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 28.998611,
+      "lng": 109.966944,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site in China",
+      "summary": "Tusi Sites — UNESCO World Heritage Site in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tusi_Sites",
+      "notability": 88
+    },
+    {
+      "id": "china-shangdu",
+      "name": "Shangdu",
+      "built": 1256,
+      "yearDisplay": "1252–1256",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.358021,
+      "lng": 116.185159,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty",
+      "summary": "Shangdu — UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shangdu",
+      "notability": 113
+    },
+    {
       "id": "china-shanhai-pass",
       "name": "Shanhai Pass",
       "built": 1381,
@@ -272,6 +567,27 @@
       "summary": "Shanhai Pass — Pass in the Great Wall of China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanhai_Pass",
       "notability": 84
+    },
+    {
+      "id": "china-great-mosque-of-xi-an",
+      "name": "Great Mosque of Xi'an",
+      "built": 1392,
+      "yearDisplay": "1392",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.263386,
+      "lng": 108.936656,
+      "location": "China, Asia",
+      "condition": "Mosque in China",
+      "summary": "Great Mosque of Xi'an — Mosque in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Xi'an",
+      "notability": 79
     },
     {
       "id": "china-tiananmen-square",
@@ -316,699 +632,6 @@
       "notability": 158
     },
     {
-      "id": "china-mukden-palace",
-      "name": "Mukden Palace",
-      "built": 1625,
-      "yearDisplay": "1625",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 41.795833,
-      "lng": 123.45,
-      "location": "China, Asia",
-      "condition": "Former imperial palace of the early Manchu-led Qing dynasty",
-      "summary": "Mukden Palace — Former imperial palace of the early Manchu-led Qing dynasty in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mukden_Palace",
-      "notability": 76
-    },
-    {
-      "id": "china-badain-jaran-desert",
-      "name": "Badain Jaran Desert",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 40.0725,
-      "lng": 102.21,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Desert in China",
-      "summary": "Badain Jaran Desert — UNESCO World Heritage Site · Desert in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badain_Jaran_Desert",
-      "notability": 96
-    },
-    {
-      "id": "china-beijing-national-aquatics-center",
-      "name": "Beijing National Aquatics Center",
-      "aliases": "Water Cube",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.991667,
-      "lng": 116.384167,
-      "location": "China, Asia",
-      "condition": "Sports venue in Olympic Green, Beijing, China",
-      "summary": "Beijing National Aquatics Center — Sports venue in Olympic Green, Beijing, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Water_Cube",
-      "notability": 71
-    },
-    {
-      "id": "china-beijing-national-stadium",
-      "name": "Beijing National Stadium",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.991544,
-      "lng": 116.390478,
-      "location": "China, Asia",
-      "condition": "Stadium at Beijing, China",
-      "summary": "Beijing National Stadium — Stadium at Beijing, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beijing_National_Stadium",
-      "notability": 102
-    },
-    {
-      "id": "china-capital-cities-and-tombs-of-the-ancient-koguryo-kingdom",
-      "name": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
-      "built": -37,
-      "yearDisplay": "37 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.156944,
-      "lng": 126.187222,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site in China",
-      "summary": "Capital Cities and Tombs of the Ancient Koguryo Kingdom — UNESCO World Heritage Site in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capital_Cities_and_Tombs_of_the_Ancient_Koguryo_Kingdom",
-      "notability": 84
-    },
-    {
-      "id": "china-central-axis-of-beijing",
-      "name": "Central Axis of Beijing",
-      "aliases": "Beijing Central Axis",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 39.899639,
-      "lng": 116.391608,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Street in People's Republic of China",
-      "summary": "Central Axis of Beijing — UNESCO World Heritage Site · Street in People's Republic of China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beijing_Central_Axis",
-      "notability": 71
-    },
-    {
-      "id": "china-chang-an",
-      "name": "Chang'an",
-      "built": -202,
-      "yearDisplay": "202 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 34.308333,
-      "lng": 108.858333,
-      "location": "China, Asia",
-      "condition": "Ancient capital and city of China",
-      "summary": "Chang'an — Ancient capital and city of China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chang'an",
-      "notability": 86
-    },
-    {
-      "id": "china-chengde-mountain-resort",
-      "name": "Chengde Mountain Resort",
-      "built": 1792,
-      "yearDisplay": "1703–1792",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 40.9875,
-      "lng": 117.9375,
-      "location": "China, Asia",
-      "condition": "UNESCO culture heritage of Chengde, Hebei Province, China",
-      "summary": "Chengde Mountain Resort — UNESCO culture heritage of Chengde, Hebei Province, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengde_Mountain_Resort",
-      "notability": 98
-    },
-    {
-      "id": "china-china-danxia",
-      "name": "China Danxia",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 28.4219,
-      "lng": 106.043,
-      "location": "China, Asia",
-      "condition": "Collective name of six areas of Danxia landform inscribed on the World Heritage Site",
-      "summary": "China Danxia — Collective name of six areas of Danxia landform inscribed on the World Heritage Site, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/China_Danxia",
-      "notability": 75
-    },
-    {
-      "id": "china-dazu-rock-carvings",
-      "name": "Dazu Rock Carvings",
-      "built": 650,
-      "yearDisplay": "7th–13th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 29.713333,
-      "lng": 105.706944,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Rock carvings in Dazu, Chongqing, China",
-      "summary": "Dazu Rock Carvings — UNESCO World Heritage Site · Rock carvings in Dazu, Chongqing, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dazu_Rock_Carvings",
-      "notability": 103
-    },
-    {
-      "id": "china-dengfeng",
-      "name": "Dengfeng",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.46031,
-      "lng": 113.02803,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · County-level city in Henan, China",
-      "summary": "Dengfeng — UNESCO World Heritage Site · County-level city in Henan, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dengfeng",
-      "notability": 103
-    },
-    {
-      "id": "china-dujiangyan",
-      "name": "Dujiangyan",
-      "built": -256,
-      "yearDisplay": "256 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.00925,
-      "lng": 103.604417,
-      "location": "China, Asia",
-      "condition": "Irrigation system in Dujiangyan City, Sichuan, China",
-      "summary": "Dujiangyan — Irrigation system in Dujiangyan City, Sichuan, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dujiangyan",
-      "notability": 78
-    },
-    {
-      "id": "china-fujian-tulou-sites",
-      "name": "Fujian Tulou sites",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 24.6587,
-      "lng": 116.975,
-      "location": "China, Asia",
-      "condition": "Chinese rural dwellings and a world heritage site",
-      "summary": "Fujian Tulou sites — Chinese rural dwellings and a world heritage site in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fujian_tulou",
-      "notability": 101
-    },
-    {
-      "id": "china-grand-canal",
-      "name": "Grand Canal",
-      "built": -450,
-      "yearDisplay": "5th c. BC–609",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 30.261389,
-      "lng": 120.223889,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Longest canal or artificial river in the world located in China",
-      "summary": "Grand Canal — UNESCO World Heritage Site · Longest canal or artificial river in the world located in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canal_(China)",
-      "notability": 136
-    },
-    {
-      "id": "china-great-mosque-of-xi-an",
-      "name": "Great Mosque of Xi'an",
-      "built": 1392,
-      "yearDisplay": "1392",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.263386,
-      "lng": 108.936656,
-      "location": "China, Asia",
-      "condition": "Mosque in China",
-      "summary": "Great Mosque of Xi'an — Mosque in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Xi'an",
-      "notability": 79
-    },
-    {
-      "id": "china-hoh-xil",
-      "name": "Hoh Xil",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 35.15,
-      "lng": 91.0,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Plateau in China",
-      "summary": "Hoh Xil — UNESCO World Heritage Site · Plateau in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoh_Xil",
-      "notability": 86
-    },
-    {
-      "id": "china-honghe-hani-rice-terraces",
-      "name": "Honghe Hani Rice Terraces",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 23.09328,
-      "lng": 102.77997,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Terraces in Honghe Prefecture, Yunnan, China",
-      "summary": "Honghe Hani Rice Terraces — UNESCO World Heritage Site · Terraces in Honghe Prefecture, Yunnan, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Honghe_Hani_Rice_Terraces",
-      "notability": 94
-    },
-    {
-      "id": "china-humble-administrator-s-garden",
-      "name": "Humble Administrator's Garden",
-      "built": 1513,
-      "yearDisplay": "1513",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 31.325833,
-      "lng": 120.624444,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Chinese garden in Suzhou",
-      "summary": "Humble Administrator's Garden — UNESCO World Heritage Site · Chinese garden in Suzhou, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Humble_Administrator's_Garden",
-      "notability": 80
-    },
-    {
-      "id": "china-imperial-tombs-of-the-ming-and-qing-dynasties",
-      "name": "Imperial Tombs of the Ming and Qing Dynasties",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 31.016667,
-      "lng": 112.65,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site including 14 tombs or groups of tombs in China",
-      "summary": "Imperial Tombs of the Ming and Qing Dynasties — UNESCO World Heritage Site including 14 tombs or groups of tombs in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Tombs_of_the_Ming_and_Qing_Dynasties",
-      "notability": 92
-    },
-    {
-      "id": "china-longmen-grottoes",
-      "name": "Longmen Grottoes",
-      "built": 493,
-      "yearDisplay": "493–1127",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 34.555556,
-      "lng": 112.469722,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Cave in People's Republic of China",
-      "summary": "Longmen Grottoes — UNESCO World Heritage Site · Cave in People's Republic of China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Longmen_Grottoes",
-      "notability": 113
-    },
-    {
-      "id": "china-mausoleum-of-mao-zedong",
-      "name": "Mausoleum of Mao Zedong",
-      "aliases": "Chairman Mao Memorial Hall",
-      "built": 1977,
-      "yearDisplay": "1977",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 39.901025,
-      "lng": 116.391581,
-      "location": "China, Asia",
-      "condition": "Final resting place of Mao Zedong, former Chairman of the Chinese Communist Party, in Beijing, China",
-      "summary": "Mausoleum of Mao Zedong — Final resting place of Mao Zedong, former Chairman of the Chinese Communist Party, in Beijing, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chairman_Mao_Memorial_Hall",
-      "notability": 74
-    },
-    {
-      "id": "china-mausoleum-of-qin-shi-huang",
-      "name": "Mausoleum of Qin Shi Huang",
-      "built": -208,
-      "yearDisplay": "246–208 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 34.381667,
-      "lng": 109.253889,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Mausoleum near Xi'an, Shaanxi, China",
-      "summary": "Mausoleum of Qin Shi Huang — UNESCO World Heritage Site · Mausoleum near Xi'an, Shaanxi, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang",
-      "notability": 105
-    },
-    {
-      "id": "china-ming-tombs",
-      "name": "Ming tombs",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 40.253333,
-      "lng": 116.2175,
-      "location": "China, Asia",
-      "condition": "Collection of mausoleums built by the emperors of the Ming dynasty of China",
-      "summary": "Ming tombs — Collection of mausoleums built by the emperors of the Ming dynasty of China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ming_tombs",
-      "notability": 85
-    },
-    {
-      "id": "china-mogao-caves",
-      "name": "Mogao Caves",
-      "built": 366,
-      "yearDisplay": "366",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 40.037222,
-      "lng": 94.804167,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Caves in Dunhuang City, Gansu, China",
-      "summary": "Mogao Caves — UNESCO World Heritage Site · Caves in Dunhuang City, Gansu, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mogao_Caves",
-      "notability": 129
-    },
-    {
-      "id": "china-mount-wutai",
-      "name": "Mount Wutai",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "industrial",
-      "lat": 39.081389,
-      "lng": 113.566944,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Mountain in Shanxi, China",
-      "summary": "Mount Wutai — UNESCO World Heritage Site · Mountain in Shanxi, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wutai",
-      "notability": 106
-    },
-    {
-      "id": "china-norbulingka",
-      "name": "Norbulingka",
-      "built": 1755,
-      "yearDisplay": "1755",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 29.652342,
-      "lng": 91.095322,
-      "location": "China, Asia",
-      "condition": "Palace in Lhasa, Tibet",
-      "summary": "Norbulingka — Palace in Lhasa, Tibet, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norbulingka",
-      "notability": 72
-    },
-    {
-      "id": "china-old-summer-palace",
-      "name": "Old Summer Palace",
-      "built": 1707,
-      "yearDisplay": "1707",
-      "ruinedYear": 1860,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "renaissance",
-      "lat": 40.012045,
-      "lng": 116.306793,
-      "location": "China, Asia",
-      "condition": "Razed Qing-era complex of palaces and gardens in Beijing which were made up of three gardens",
-      "summary": "Old Summer Palace — Razed Qing-era complex of palaces and gardens in Beijing which were made up of three gardens in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Summer_Palace",
-      "notability": 78
-    },
-    {
-      "id": "china-rock-paintings-of-hua-mountain",
-      "name": "Rock Paintings of Hua Mountain",
-      "aliases": "Zuojiang Huashan Rock Art",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 22.248327,
-      "lng": 107.042276,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Rock paintings on cliffs in Ningming County, Guangxi, China",
-      "summary": "Rock Paintings of Hua Mountain — UNESCO World Heritage Site · Rock paintings on cliffs in Ningming County, Guangxi, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zuojiang_Huashan_Rock_Art",
-      "notability": 84
-    },
-    {
-      "id": "china-sanxingdui",
-      "name": "Sanxingdui",
-      "built": -1050,
-      "yearDisplay": "12th–11th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 30.993719,
-      "lng": 104.199826,
-      "location": "China, Asia",
-      "condition": "Archaeological site in modern Guanghan, Sichuan, China",
-      "summary": "Sanxingdui — Archaeological site in modern Guanghan, Sichuan, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanxingdui",
-      "notability": 71
-    },
-    {
-      "id": "china-shangdu",
-      "name": "Shangdu",
-      "built": 1256,
-      "yearDisplay": "1252–1256",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 42.358021,
-      "lng": 116.185159,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty",
-      "summary": "Shangdu — UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shangdu",
-      "notability": 113
-    },
-    {
-      "id": "china-silk-roads-the-routes-network-of-chang-an-tianshan-corridor",
-      "name": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.3044,
-      "lng": 108.8572,
-      "location": "China, Asia",
-      "condition": "Serial World Heritage Site in China, Kazakhstan and Kyrgyzstan",
-      "summary": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor — Serial World Heritage Site in China, Kazakhstan and Kyrgyzstan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Silk_Roads:_the_Routes_Network_of_Chang'an-Tianshan_Corridor",
-      "notability": 88
-    },
-    {
-      "id": "china-south-china-karst",
-      "name": "South China Karst",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 25.220833,
-      "lng": 107.975,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Karst landscapes in southern China",
-      "summary": "South China Karst — UNESCO World Heritage Site · Karst landscapes in southern China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/South_China_Karst",
-      "notability": 92
-    },
-    {
-      "id": "china-summer-palace",
-      "name": "Summer Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 39.9975,
-      "lng": 116.2689,
-      "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Ensemble of lakes, gardens and palaces in Beijing, China",
-      "summary": "Summer Palace — UNESCO World Heritage Site · Ensemble of lakes, gardens and palaces in Beijing, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Summer_Palace",
-      "notability": 127
-    },
-    {
       "id": "china-temple-of-heaven",
       "name": "Temple of Heaven",
       "built": 1420,
@@ -1051,46 +674,66 @@
       "notability": 84
     },
     {
-      "id": "china-tusi-sites",
-      "name": "Tusi Sites",
-      "built": 1250,
-      "yearDisplay": "13th–20th century",
+      "id": "china-zhongnanhai",
+      "name": "Zhongnanhai",
+      "built": 1421,
+      "yearDisplay": "1421",
       "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
+      "status": "standing",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "medieval",
-      "lat": 28.998611,
-      "lng": 109.966944,
+      "lat": 39.911389,
+      "lng": 116.380556,
       "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site in China",
-      "summary": "Tusi Sites — UNESCO World Heritage Site in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tusi_Sites",
-      "notability": 88
+      "condition": "Imperial garden in central Beijing, China",
+      "summary": "Zhongnanhai — Imperial garden in central Beijing, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhongnanhai",
+      "notability": 86
     },
     {
-      "id": "china-yinxu",
-      "name": "Yinxu",
-      "built": -1250,
-      "yearDisplay": "c. 1250 BC",
+      "id": "china-ming-tombs",
+      "name": "Ming tombs",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 40.253333,
+      "lng": 116.2175,
+      "location": "China, Asia",
+      "condition": "Collection of mausoleums built by the emperors of the Ming dynasty of China",
+      "summary": "Ming tombs — Collection of mausoleums built by the emperors of the Ming dynasty of China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ming_tombs",
+      "notability": 85
+    },
+    {
+      "id": "china-humble-administrator-s-garden",
+      "name": "Humble Administrator's Garden",
+      "built": 1513,
+      "yearDisplay": "1513",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "ancient",
-      "lat": 36.1225,
-      "lng": 114.318611,
+      "era": "renaissance",
+      "lat": 31.325833,
+      "lng": 120.624444,
       "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Archeological site of the last capital of China's Shang dynasty",
-      "summary": "Yinxu — UNESCO World Heritage Site · Archeological site of the last capital of China's Shang dynasty.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yinxu",
-      "notability": 107
+      "condition": "UNESCO World Heritage Site · Chinese garden in Suzhou",
+      "summary": "Humble Administrator's Garden — UNESCO World Heritage Site · Chinese garden in Suzhou, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Humble_Administrator's_Garden",
+      "notability": 80
     },
     {
       "id": "china-yu-garden",
@@ -1114,10 +757,10 @@
       "notability": 72
     },
     {
-      "id": "china-yungang-grottoes",
-      "name": "Yungang Grottoes",
-      "built": 550,
-      "yearDisplay": "5th–6th century",
+      "id": "china-mukden-palace",
+      "name": "Mukden Palace",
+      "built": 1625,
+      "yearDisplay": "1625",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1125,20 +768,42 @@
         "historic",
         "attraction"
       ],
-      "era": "medieval",
-      "lat": 40.109722,
-      "lng": 113.122222,
+      "era": "renaissance",
+      "lat": 41.795833,
+      "lng": 123.45,
       "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Ancient Chinese Buddhist temple grottoes in Shanxi",
-      "summary": "Yungang Grottoes — UNESCO World Heritage Site · Ancient Chinese Buddhist temple grottoes in Shanxi, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yungang_Grottoes",
-      "notability": 111
+      "condition": "Former imperial palace of the early Manchu-led Qing dynasty",
+      "summary": "Mukden Palace — Former imperial palace of the early Manchu-led Qing dynasty in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mukden_Palace",
+      "notability": 76
     },
     {
-      "id": "china-zhongnanhai",
-      "name": "Zhongnanhai",
-      "built": 1421,
-      "yearDisplay": "1421",
+      "id": "china-old-summer-palace",
+      "name": "Old Summer Palace",
+      "built": 1707,
+      "yearDisplay": "1707",
+      "ruinedYear": 1860,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "renaissance",
+      "lat": 40.012045,
+      "lng": 116.306793,
+      "location": "China, Asia",
+      "condition": "Razed Qing-era complex of palaces and gardens in Beijing which were made up of three gardens",
+      "summary": "Old Summer Palace — Razed Qing-era complex of palaces and gardens in Beijing which were made up of three gardens in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Summer_Palace",
+      "notability": 78
+    },
+    {
+      "id": "china-norbulingka",
+      "name": "Norbulingka",
+      "built": 1755,
+      "yearDisplay": "1755",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1146,14 +811,205 @@
         "historic",
         "attraction"
       ],
-      "era": "medieval",
-      "lat": 39.911389,
-      "lng": 116.380556,
+      "era": "renaissance",
+      "lat": 29.652342,
+      "lng": 91.095322,
       "location": "China, Asia",
-      "condition": "Imperial garden in central Beijing, China",
-      "summary": "Zhongnanhai — Imperial garden in central Beijing, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhongnanhai",
-      "notability": 86
+      "condition": "Palace in Lhasa, Tibet",
+      "summary": "Norbulingka — Palace in Lhasa, Tibet, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norbulingka",
+      "notability": 72
+    },
+    {
+      "id": "china-chengde-mountain-resort",
+      "name": "Chengde Mountain Resort",
+      "built": 1792,
+      "yearDisplay": "1703–1792",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 40.9875,
+      "lng": 117.9375,
+      "location": "China, Asia",
+      "condition": "UNESCO culture heritage of Chengde, Hebei Province, China",
+      "summary": "Chengde Mountain Resort — UNESCO culture heritage of Chengde, Hebei Province, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengde_Mountain_Resort",
+      "notability": 98
+    },
+    {
+      "id": "china-dengfeng",
+      "name": "Dengfeng",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.46031,
+      "lng": 113.02803,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · County-level city in Henan, China",
+      "summary": "Dengfeng — UNESCO World Heritage Site · County-level city in Henan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dengfeng",
+      "notability": 103
+    },
+    {
+      "id": "china-fujian-tulou-sites",
+      "name": "Fujian Tulou sites",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 24.6587,
+      "lng": 116.975,
+      "location": "China, Asia",
+      "condition": "Chinese rural dwellings and a world heritage site",
+      "summary": "Fujian Tulou sites — Chinese rural dwellings and a world heritage site in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fujian_tulou",
+      "notability": 101
+    },
+    {
+      "id": "china-honghe-hani-rice-terraces",
+      "name": "Honghe Hani Rice Terraces",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 23.09328,
+      "lng": 102.77997,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Terraces in Honghe Prefecture, Yunnan, China",
+      "summary": "Honghe Hani Rice Terraces — UNESCO World Heritage Site · Terraces in Honghe Prefecture, Yunnan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Honghe_Hani_Rice_Terraces",
+      "notability": 94
+    },
+    {
+      "id": "china-imperial-tombs-of-the-ming-and-qing-dynasties",
+      "name": "Imperial Tombs of the Ming and Qing Dynasties",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 31.016667,
+      "lng": 112.65,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site including 14 tombs or groups of tombs in China",
+      "summary": "Imperial Tombs of the Ming and Qing Dynasties — UNESCO World Heritage Site including 14 tombs or groups of tombs in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Tombs_of_the_Ming_and_Qing_Dynasties",
+      "notability": 92
+    },
+    {
+      "id": "china-mount-wutai",
+      "name": "Mount Wutai",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 39.081389,
+      "lng": 113.566944,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Mountain in Shanxi, China",
+      "summary": "Mount Wutai — UNESCO World Heritage Site · Mountain in Shanxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Wutai",
+      "notability": 106
+    },
+    {
+      "id": "china-rock-paintings-of-hua-mountain",
+      "name": "Rock Paintings of Hua Mountain",
+      "aliases": "Zuojiang Huashan Rock Art",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 22.248327,
+      "lng": 107.042276,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Rock paintings on cliffs in Ningming County, Guangxi, China",
+      "summary": "Rock Paintings of Hua Mountain — UNESCO World Heritage Site · Rock paintings on cliffs in Ningming County, Guangxi, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zuojiang_Huashan_Rock_Art",
+      "notability": 84
+    },
+    {
+      "id": "china-silk-roads-the-routes-network-of-chang-an-tianshan-corridor",
+      "name": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.3044,
+      "lng": 108.8572,
+      "location": "China, Asia",
+      "condition": "Serial World Heritage Site in China, Kazakhstan and Kyrgyzstan",
+      "summary": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor — Serial World Heritage Site in China, Kazakhstan and Kyrgyzstan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Silk_Roads:_the_Routes_Network_of_Chang'an-Tianshan_Corridor",
+      "notability": 88
+    },
+    {
+      "id": "china-summer-palace",
+      "name": "Summer Palace",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 39.9975,
+      "lng": 116.2689,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Ensemble of lakes, gardens and palaces in Beijing, China",
+      "summary": "Summer Palace — UNESCO World Heritage Site · Ensemble of lakes, gardens and palaces in Beijing, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Summer_Palace",
+      "notability": 127
     },
     {
       "id": "china-zhoukoudian-peking-man-site",
@@ -1177,28 +1033,6 @@
       "notability": 101
     },
     {
-      "aliases": "Soviet aircraft carrier Minsk",
-      "id": "china-minsk",
-      "name": "Minsk",
-      "built": 1978,
-      "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.803958,
-      "lng": 120.990392,
-      "location": "China, Asia",
-      "condition": "1978 Kiev-class aircraft carrier in China",
-      "summary": "Minsk — 1978 Kiev-class aircraft carrier in China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet_aircraft_carrier_Minsk",
-      "notability": 53
-    },
-    {
       "id": "china-national-library-of-china",
       "name": "National Library of China",
       "built": 1909,
@@ -1217,6 +1051,90 @@
       "summary": "National Library of China — Library in Beijing, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_China",
       "notability": 83
+    },
+    {
+      "id": "china-badain-jaran-desert",
+      "name": "Badain Jaran Desert",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 40.0725,
+      "lng": 102.21,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Desert in China",
+      "summary": "Badain Jaran Desert — UNESCO World Heritage Site · Desert in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badain_Jaran_Desert",
+      "notability": 96
+    },
+    {
+      "id": "china-china-danxia",
+      "name": "China Danxia",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 28.4219,
+      "lng": 106.043,
+      "location": "China, Asia",
+      "condition": "Collective name of six areas of Danxia landform inscribed on the World Heritage Site",
+      "summary": "China Danxia — Collective name of six areas of Danxia landform inscribed on the World Heritage Site, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/China_Danxia",
+      "notability": 75
+    },
+    {
+      "id": "china-hoh-xil",
+      "name": "Hoh Xil",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 35.15,
+      "lng": 91.0,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Plateau in China",
+      "summary": "Hoh Xil — UNESCO World Heritage Site · Plateau in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoh_Xil",
+      "notability": 86
+    },
+    {
+      "id": "china-south-china-karst",
+      "name": "South China Karst",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 25.220833,
+      "lng": 107.975,
+      "location": "China, Asia",
+      "condition": "UNESCO World Heritage Site · Karst landscapes in southern China",
+      "summary": "South China Karst — UNESCO World Heritage Site · Karst landscapes in southern China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/South_China_Karst",
+      "notability": 92
     },
     {
       "id": "china-changbai-mountains",
@@ -2148,6 +2066,87 @@
       "notability": 114
     },
     {
+      "id": "china-nathu-la",
+      "name": "Nathu La",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 27.386806,
+      "lng": 88.830944,
+      "location": "China, Asia",
+      "condition": "Mountain pass between Sikkim and Tibet",
+      "summary": "Nathu La — Mountain pass between Sikkim and Tibet in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nathu_La",
+      "notability": 70
+    },
+    {
+      "id": "china-great-hall-of-the-people-2",
+      "name": "Great Hall of the People",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 39.903333,
+      "lng": 116.3875,
+      "location": "China, Asia",
+      "condition": "Seat of the Chinese parliament on Tiananmen Square in Beijing",
+      "summary": "Great Hall of the People — Seat of the Chinese parliament on Tiananmen Square in Beijing, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Hall_of_the_People",
+      "notability": 72
+    },
+    {
+      "id": "china-mausoleum-of-mao-zedong",
+      "name": "Mausoleum of Mao Zedong",
+      "aliases": "Chairman Mao Memorial Hall",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 39.901025,
+      "lng": 116.391581,
+      "location": "China, Asia",
+      "condition": "Final resting place of Mao Zedong, former Chairman of the Chinese Communist Party, in Beijing, China",
+      "summary": "Mausoleum of Mao Zedong — Final resting place of Mao Zedong, former Chairman of the Chinese Communist Party, in Beijing, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chairman_Mao_Memorial_Hall",
+      "notability": 74
+    },
+    {
+      "aliases": "Soviet aircraft carrier Minsk",
+      "id": "china-minsk",
+      "name": "Minsk",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.803958,
+      "lng": 120.990392,
+      "location": "China, Asia",
+      "condition": "1978 Kiev-class aircraft carrier in China",
+      "summary": "Minsk — 1978 Kiev-class aircraft carrier in China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet_aircraft_carrier_Minsk",
+      "notability": 53
+    },
+    {
       "id": "china-jiuzhaigou",
       "name": "Jiuzhaigou",
       "built": 1978,
@@ -2207,6 +2206,26 @@
       "notability": 152
     },
     {
+      "id": "china-oriental-pearl-tower",
+      "name": "Oriental Pearl Tower",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.241669,
+      "lng": 121.494717,
+      "location": "China, Asia",
+      "condition": "TV tower in Shanghai, China",
+      "summary": "Oriental Pearl Tower — TV tower in Shanghai, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower",
+      "notability": 91
+    },
+    {
       "id": "china-shun-hing-square",
       "name": "Shun Hing Square",
       "built": 1996,
@@ -2247,26 +2266,6 @@
       "notability": 88
     },
     {
-      "id": "china-oriental-pearl-tower",
-      "name": "Oriental Pearl Tower",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.241669,
-      "lng": 121.494717,
-      "location": "China, Asia",
-      "condition": "TV tower in Shanghai, China",
-      "summary": "Oriental Pearl Tower — TV tower in Shanghai, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oriental_Pearl_Tower",
-      "notability": 91
-    },
-    {
       "id": "china-national-museum-of-china",
       "name": "National Museum of China",
       "built": 2003,
@@ -2305,6 +2304,47 @@
       "summary": "Shanghai International Circuit — Motorsport track in China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit",
       "notability": 78
+    },
+    {
+      "id": "china-beijing-national-aquatics-center",
+      "name": "Beijing National Aquatics Center",
+      "aliases": "Water Cube",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.991667,
+      "lng": 116.384167,
+      "location": "China, Asia",
+      "condition": "Sports venue in Olympic Green, Beijing, China",
+      "summary": "Beijing National Aquatics Center — Sports venue in Olympic Green, Beijing, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Water_Cube",
+      "notability": 71
+    },
+    {
+      "id": "china-beijing-national-stadium",
+      "name": "Beijing National Stadium",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.991544,
+      "lng": 116.390478,
+      "location": "China, Asia",
+      "condition": "Stadium at Beijing, China",
+      "summary": "Beijing National Stadium — Stadium at Beijing, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beijing_National_Stadium",
+      "notability": 102
     },
     {
       "id": "china-mount-sanqing",

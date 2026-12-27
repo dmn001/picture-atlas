@@ -584,7 +584,8 @@ PLACE_FIXES = json.loads(PLACE_FIXES_FILE.read_text(encoding="utf-8"))
 
 # What is being built now, or was planned: when it should be ready. See scripts/apply_future_places.py
 FUTURE_PLACES_FILE = Path(__file__).resolve().parent.parent / "data" / "future-places.json"
-FUTURE_PLACES = json.loads(FUTURE_PLACES_FILE.read_text(encoding="utf-8"))
+ADDED_PLACES_FILE = FUTURE_PLACES_FILE.with_name("added-places.json")  # well-known places that the pipeline leaves out, in the same form
+FUTURE_PLACES = {**json.loads(ADDED_PLACES_FILE.read_text(encoding="utf-8")), **json.loads(FUTURE_PLACES_FILE.read_text(encoding="utf-8"))}
 
 # Default spatial deduplication radius in meters (~150m collapses castle + castle museum).
 DEFAULT_DEDUP_METERS = 150.0

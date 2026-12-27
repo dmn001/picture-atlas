@@ -2,7 +2,7 @@
   "slug": "pakistan",
   "name": "Pakistan",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 101 Notable Landmarks",
   "description": "Explore 16 iconic landmarks in Pakistan (Asia) in 3D.",
   "bbox": [
     60.8434,
@@ -63,6 +63,131 @@
   ],
   "landmarks": [
     {
+      "id": "pakistan-mehrgarh",
+      "name": "Mehrgarh",
+      "built": -7000,
+      "yearDisplay": "7000 BC",
+      "ruinedYear": -2600,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 29.38333,
+      "lng": 67.61667,
+      "location": "Pakistan, Asia",
+      "condition": "Neolithic archaeological site in Balochistan, Pakistan",
+      "summary": "Mehrgarh — Neolithic archaeological site in Balochistan, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mehrgarh",
+      "notability": 97
+    },
+    {
+      "id": "pakistan-amri",
+      "name": "Amri",
+      "aliases": "Amri, Sindh",
+      "built": -3600,
+      "yearDisplay": "3600 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 25.909722,
+      "lng": 67.923611,
+      "location": "Pakistan, Asia",
+      "condition": "Ancient settlement in Sindh province of Pakistan",
+      "summary": "Amri — Ancient settlement in Sindh province of Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amri,_Sindh",
+      "notability": 44
+    },
+    {
+      "id": "pakistan-harappa",
+      "name": "Harappa",
+      "built": -3300,
+      "yearDisplay": "c. 3300 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 30.633333,
+      "lng": 72.866667,
+      "location": "Pakistan, Asia",
+      "condition": "Archaeological site in Punjab, Pakistan",
+      "summary": "Harappa — Archaeological site in Punjab, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harappa",
+      "notability": 121
+    },
+    {
+      "id": "pakistan-mohenjo-daro",
+      "name": "Mohenjo-daro",
+      "built": -2500,
+      "yearDisplay": "c. 2500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 27.329167,
+      "lng": 68.138889,
+      "location": "Pakistan, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site in the province of Sindh, Pakistan",
+      "summary": "Mohenjo-daro — UNESCO World Heritage Site · Archaeological site in the province of Sindh, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+      "notability": 167
+    },
+    {
+      "id": "pakistan-pushkalavati",
+      "name": "Pushkalavati",
+      "built": -1400,
+      "yearDisplay": "c. 1400 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 34.168,
+      "lng": 71.736,
+      "location": "Pakistan, Asia",
+      "condition": "Archaeological site in Pakistan, former capital of the Gandhara kingdom",
+      "summary": "Pushkalavati — Archaeological site in Pakistan, former capital of the Gandhara kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pushkalavati",
+      "notability": 47
+    },
+    {
+      "id": "pakistan-taxila",
+      "name": "Taxila",
+      "built": -1000,
+      "yearDisplay": "c. 1000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 33.745833,
+      "lng": 72.7875,
+      "location": "Pakistan, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site of the ancient Indian subcontinent, at Taxila, Punjab, Pakistan",
+      "summary": "Taxila — UNESCO World Heritage Site · Archaeological site of the ancient Indian subcontinent, at Taxila, Punjab, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taxila",
+      "notability": 139
+    },
+    {
       "id": "pakistan-ranikot-fort",
       "name": "Ranikot Fort",
       "built": -450,
@@ -81,6 +206,127 @@
       "summary": "Ranikot Fort — Historical fort near Sann, Jamshoro District, Sindh, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranikot_Fort",
       "notability": 65
+    },
+    {
+      "id": "pakistan-banbhore",
+      "name": "Banbhore",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 24.752229,
+      "lng": 67.521983,
+      "location": "Pakistan, Asia",
+      "condition": "Archaeological site in Sindh, Pakistan",
+      "summary": "Banbhore — Archaeological site in Sindh, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banbhore",
+      "notability": 51
+    },
+    {
+      "id": "pakistan-sirkap",
+      "name": "Sirkap",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.756111,
+      "lng": 72.829167,
+      "location": "Pakistan, Asia",
+      "condition": "Archaeological site near Taxila, Punjab, Pakistan",
+      "summary": "Sirkap — Archaeological site near Taxila, Punjab, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirkap",
+      "notability": 49
+    },
+    {
+      "id": "pakistan-takht-i-bahi",
+      "name": "Takht-i-Bahi",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.286111,
+      "lng": 71.946667,
+      "location": "Pakistan, Asia",
+      "condition": "Archaeological site of an ancient Buddhist monastery in Pakistan",
+      "summary": "Takht-i-Bahi — Archaeological site of an ancient Buddhist monastery in Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht-i-Bahi",
+      "notability": 83
+    },
+    {
+      "id": "pakistan-dharmarajika-stupa",
+      "name": "Dharmarajika Stupa",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.744722,
+      "lng": 72.841944,
+      "location": "Pakistan, Asia",
+      "condition": "Archaeological site in Punjab, Pakistan",
+      "summary": "Dharmarajika Stupa — Archaeological site in Punjab, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dharmarajika_Stupa",
+      "notability": 45
+    },
+    {
+      "id": "pakistan-katas-raj-temples",
+      "name": "Katas Raj Temples",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 32.723611,
+      "lng": 72.951667,
+      "location": "Pakistan, Asia",
+      "condition": "Complex of several Hindu temples in Punjab, Pakistan",
+      "summary": "Katas Raj Temples — Complex of several Hindu temples in Punjab, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katas_Raj_Temples",
+      "notability": 51
+    },
+    {
+      "id": "pakistan-tomb-of-shah-rukn-e-alam",
+      "name": "Tomb of Shah Rukn-e-Alam",
+      "built": 1324,
+      "yearDisplay": "1324",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 30.1989,
+      "lng": 71.4714,
+      "location": "Pakistan, Asia",
+      "condition": "Mausoleum of the Sufi saint Sheikh Rukn-ud-Din Abul Fateh in Multan, Pakistan",
+      "summary": "Tomb of Shah Rukn-e-Alam — Mausoleum of the Sufi saint Sheikh Rukn-ud-Din Abul Fateh in Multan, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Shah_Rukn-e-Alam",
+      "notability": 51
     },
     {
       "id": "pakistan-rohtas-fort",
@@ -102,6 +348,27 @@
       "summary": "Rohtas Fort — UNESCO World Heritage Site · Fort in Punjab, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rohtas_Fort",
       "notability": 107
+    },
+    {
+      "id": "pakistan-lahore-fort",
+      "name": "Lahore Fort",
+      "built": 1566,
+      "yearDisplay": "1566",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 31.590278,
+      "lng": 74.309722,
+      "location": "Pakistan, Asia",
+      "condition": "Citadel in Lahore, Pakistan",
+      "summary": "Lahore Fort — Citadel in Lahore, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lahore_Fort",
+      "notability": 92
     },
     {
       "id": "pakistan-attock-fort",
@@ -204,26 +471,6 @@
       "notability": 61
     },
     {
-      "id": "pakistan-tomb-of-asif-khan",
-      "name": "Tomb of Asif Khan",
-      "built": 1645,
-      "yearDisplay": "1645",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 31.6225,
-      "lng": 74.2975,
-      "location": "Pakistan, Asia",
-      "condition": "17th-century monument in Lahore, Pakistan",
-      "summary": "Tomb of Asif Khan — 17th-century monument in Lahore, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Asif_Khan",
-      "notability": 44
-    },
-    {
       "id": "pakistan-wazir-khan-mosque",
       "name": "Wazir Khan Mosque",
       "built": 1641,
@@ -265,6 +512,46 @@
       "summary": "Shalamar Gardens — Garden complex in Lahore, Punjab, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shalamar_Gardens,_Lahore",
       "notability": 89
+    },
+    {
+      "id": "pakistan-tomb-of-asif-khan",
+      "name": "Tomb of Asif Khan",
+      "built": 1645,
+      "yearDisplay": "1645",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 31.6225,
+      "lng": 74.2975,
+      "location": "Pakistan, Asia",
+      "condition": "17th-century monument in Lahore, Pakistan",
+      "summary": "Tomb of Asif Khan — 17th-century monument in Lahore, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Asif_Khan",
+      "notability": 44
+    },
+    {
+      "id": "pakistan-tomb-of-nur-jahan",
+      "name": "Tomb of Nur Jahan",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 31.6209,
+      "lng": 74.2947,
+      "location": "Pakistan, Asia",
+      "condition": "Mausoleum in Lahore, Pakistan",
+      "summary": "Tomb of Nur Jahan — Mausoleum in Lahore, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Nur_Jahan",
+      "notability": 48
     },
     {
       "id": "pakistan-shah-jahan-mosque",
@@ -330,45 +617,6 @@
       "notability": 110
     },
     {
-      "id": "pakistan-aiwan-e-sadr",
-      "name": "Aiwan-e-Sadr",
-      "built": 1981,
-      "yearDisplay": "1981",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.7322,
-      "lng": 73.0983,
-      "location": "Pakistan, Asia",
-      "condition": "Official residence of the President of Pakistan",
-      "summary": "Aiwan-e-Sadr — Official residence of the President of Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiwan-e-Sadr",
-      "notability": 44
-    },
-    {
-      "id": "pakistan-amri",
-      "name": "Amri",
-      "aliases": "Amri, Sindh",
-      "built": -3600,
-      "yearDisplay": "3600 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 25.909722,
-      "lng": 67.923611,
-      "location": "Pakistan, Asia",
-      "condition": "Ancient settlement in Sindh province of Pakistan",
-      "summary": "Amri — Ancient settlement in Sindh province of Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amri,_Sindh",
-      "notability": 44
-    },
-    {
       "id": "pakistan-bala-hisar-fort",
       "name": "Bala Hisar Fort",
       "aliases": "Bala Hissar, Peshawar",
@@ -408,26 +656,6 @@
       "summary": "Baltit Fort — Fort in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baltit_Fort",
       "notability": 45
-    },
-    {
-      "id": "pakistan-banbhore",
-      "name": "Banbhore",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 24.752229,
-      "lng": 67.521983,
-      "location": "Pakistan, Asia",
-      "condition": "Archaeological site in Sindh, Pakistan",
-      "summary": "Banbhore — Archaeological site in Sindh, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banbhore",
-      "notability": 51
     },
     {
       "id": "pakistan-chaukhandi-tombs",
@@ -511,47 +739,6 @@
       "notability": 61
     },
     {
-      "id": "pakistan-dharmarajika-stupa",
-      "name": "Dharmarajika Stupa",
-      "built": 150,
-      "yearDisplay": "2nd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.744722,
-      "lng": 72.841944,
-      "location": "Pakistan, Asia",
-      "condition": "Archaeological site in Punjab, Pakistan",
-      "summary": "Dharmarajika Stupa — Archaeological site in Punjab, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dharmarajika_Stupa",
-      "notability": 45
-    },
-    {
-      "id": "pakistan-harappa",
-      "name": "Harappa",
-      "built": -3300,
-      "yearDisplay": "c. 3300 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 30.633333,
-      "lng": 72.866667,
-      "location": "Pakistan, Asia",
-      "condition": "Archaeological site in Punjab, Pakistan",
-      "summary": "Harappa — Archaeological site in Punjab, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harappa",
-      "notability": 121
-    },
-    {
       "id": "pakistan-hinglaj-mata",
       "name": "Hinglaj Mata",
       "aliases": "Hinglaj Mata Temple",
@@ -573,46 +760,6 @@
       "notability": 61
     },
     {
-      "id": "pakistan-katas-raj-temples",
-      "name": "Katas Raj Temples",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 32.723611,
-      "lng": 72.951667,
-      "location": "Pakistan, Asia",
-      "condition": "Complex of several Hindu temples in Punjab, Pakistan",
-      "summary": "Katas Raj Temples — Complex of several Hindu temples in Punjab, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katas_Raj_Temples",
-      "notability": 51
-    },
-    {
-      "id": "pakistan-khewra-salt-mine",
-      "name": "Khewra Salt Mine",
-      "built": 1872,
-      "yearDisplay": "1872",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 32.653056,
-      "lng": 73.01,
-      "location": "Pakistan, Asia",
-      "condition": "Salt mine in Punjab, Pakistan",
-      "summary": "Khewra Salt Mine — Salt mine in Punjab, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khewra_Salt_Mine",
-      "notability": 54
-    },
-    {
       "id": "pakistan-kot-diji",
       "name": "Kot Diji",
       "built": 1850,
@@ -631,89 +778,6 @@
       "summary": "Kot Diji — Archeological site that predates the Indus Civilization in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kot_Diji",
       "notability": 51
-    },
-    {
-      "id": "pakistan-lahore-fort",
-      "name": "Lahore Fort",
-      "built": 1566,
-      "yearDisplay": "1566",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 31.590278,
-      "lng": 74.309722,
-      "location": "Pakistan, Asia",
-      "condition": "Citadel in Lahore, Pakistan",
-      "summary": "Lahore Fort — Citadel in Lahore, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lahore_Fort",
-      "notability": 92
-    },
-    {
-      "id": "pakistan-mehrgarh",
-      "name": "Mehrgarh",
-      "built": -7000,
-      "yearDisplay": "7000 BC",
-      "ruinedYear": -2600,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 29.38333,
-      "lng": 67.61667,
-      "location": "Pakistan, Asia",
-      "condition": "Neolithic archaeological site in Balochistan, Pakistan",
-      "summary": "Mehrgarh — Neolithic archaeological site in Balochistan, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mehrgarh",
-      "notability": 97
-    },
-    {
-      "id": "pakistan-mohenjo-daro",
-      "name": "Mohenjo-daro",
-      "built": -2500,
-      "yearDisplay": "c. 2500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 27.329167,
-      "lng": 68.138889,
-      "location": "Pakistan, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site in the province of Sindh, Pakistan",
-      "summary": "Mohenjo-daro — UNESCO World Heritage Site · Archaeological site in the province of Sindh, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohenjo-daro",
-      "notability": 167
-    },
-    {
-      "id": "pakistan-pushkalavati",
-      "name": "Pushkalavati",
-      "built": -1400,
-      "yearDisplay": "c. 1400 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 34.168,
-      "lng": 71.736,
-      "location": "Pakistan, Asia",
-      "condition": "Archaeological site in Pakistan, former capital of the Gandhara kingdom",
-      "summary": "Pushkalavati — Archaeological site in Pakistan, former capital of the Gandhara kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pushkalavati",
-      "notability": 47
     },
     {
       "id": "pakistan-seri-bahlol",
@@ -756,68 +820,6 @@
       "notability": 50
     },
     {
-      "id": "pakistan-sirkap",
-      "name": "Sirkap",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.756111,
-      "lng": 72.829167,
-      "location": "Pakistan, Asia",
-      "condition": "Archaeological site near Taxila, Punjab, Pakistan",
-      "summary": "Sirkap — Archaeological site near Taxila, Punjab, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirkap",
-      "notability": 49
-    },
-    {
-      "id": "pakistan-takht-i-bahi",
-      "name": "Takht-i-Bahi",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 34.286111,
-      "lng": 71.946667,
-      "location": "Pakistan, Asia",
-      "condition": "Archaeological site of an ancient Buddhist monastery in Pakistan",
-      "summary": "Takht-i-Bahi — Archaeological site of an ancient Buddhist monastery in Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht-i-Bahi",
-      "notability": 83
-    },
-    {
-      "id": "pakistan-taxila",
-      "name": "Taxila",
-      "built": -1000,
-      "yearDisplay": "c. 1000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 33.745833,
-      "lng": 72.7875,
-      "location": "Pakistan, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site of the ancient Indian subcontinent, at Taxila, Punjab, Pakistan",
-      "summary": "Taxila — UNESCO World Heritage Site · Archaeological site of the ancient Indian subcontinent, at Taxila, Punjab, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taxila",
-      "notability": 139
-    },
-    {
       "id": "pakistan-tomb-of-allama-iqbal",
       "name": "Tomb of Allama Iqbal",
       "built": 1850,
@@ -836,46 +838,6 @@
       "summary": "Tomb of Allama Iqbal — Mausoleum in Lahore, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Allama_Iqbal",
       "notability": 46
-    },
-    {
-      "id": "pakistan-tomb-of-nur-jahan",
-      "name": "Tomb of Nur Jahan",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 31.6209,
-      "lng": 74.2947,
-      "location": "Pakistan, Asia",
-      "condition": "Mausoleum in Lahore, Pakistan",
-      "summary": "Tomb of Nur Jahan — Mausoleum in Lahore, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Nur_Jahan",
-      "notability": 48
-    },
-    {
-      "id": "pakistan-tomb-of-shah-rukn-e-alam",
-      "name": "Tomb of Shah Rukn-e-Alam",
-      "built": 1324,
-      "yearDisplay": "1324",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 30.1989,
-      "lng": 71.4714,
-      "location": "Pakistan, Asia",
-      "condition": "Mausoleum of the Sufi saint Sheikh Rukn-ud-Din Abul Fateh in Multan, Pakistan",
-      "summary": "Tomb of Shah Rukn-e-Alam — Mausoleum of the Sufi saint Sheikh Rukn-ud-Din Abul Fateh in Multan, Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Shah_Rukn-e-Alam",
-      "notability": 51
     },
     {
       "id": "pakistan-tomb-of-bibi-jawindi",
@@ -917,6 +879,26 @@
       "summary": "Lahore Museum — Museum in Lahore, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lahore_Museum",
       "notability": 56
+    },
+    {
+      "id": "pakistan-khewra-salt-mine",
+      "name": "Khewra Salt Mine",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.653056,
+      "lng": 73.01,
+      "location": "Pakistan, Asia",
+      "condition": "Salt mine in Punjab, Pakistan",
+      "summary": "Khewra Salt Mine — Salt mine in Punjab, Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khewra_Salt_Mine",
+      "notability": 54
     },
     {
       "id": "pakistan-noor-mahal",
@@ -1720,6 +1702,26 @@
       "notability": 46
     },
     {
+      "id": "pakistan-khyber-pass",
+      "name": "Khyber Pass",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 34.11,
+      "lng": 71.111667,
+      "location": "Pakistan, Asia",
+      "condition": "Mountain pass connecting Afghanistan and Pakistan",
+      "summary": "Khyber Pass — Mountain pass connecting Afghanistan and Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khyber_Pass",
+      "notability": 107
+    },
+    {
       "id": "pakistan-national-stadium",
       "name": "National Stadium",
       "aliases": "National Stadium, Karachi",
@@ -1761,24 +1763,6 @@
       "notability": 59
     },
     {
-      "id": "pakistan-mangla-dam",
-      "name": "Mangla Dam",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.128736,
-      "lng": 73.645213,
-      "location": "Pakistan, Asia",
-      "condition": "Dam in Pakistan",
-      "summary": "Mangla Dam — Dam in Pakistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangla_Dam",
-      "notability": 58
-    },
-    {
       "id": "pakistan-lal-masjid",
       "name": "Lal Masjid",
       "aliases": "Lal Masjid, Islamabad",
@@ -1796,6 +1780,24 @@
       "summary": "Lal Masjid — Mosque in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lal_Masjid,_Islamabad",
       "notability": 60
+    },
+    {
+      "id": "pakistan-mangla-dam",
+      "name": "Mangla Dam",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.128736,
+      "lng": 73.645213,
+      "location": "Pakistan, Asia",
+      "condition": "Dam in Pakistan",
+      "summary": "Mangla Dam — Dam in Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangla_Dam",
+      "notability": 58
     },
     {
       "id": "pakistan-minar-e-pakistan",
@@ -1872,6 +1874,24 @@
       "summary": "Kirthar National Park — National park in Sindh, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kirthar_National_Park",
       "notability": 46
+    },
+    {
+      "id": "pakistan-aiwan-e-sadr",
+      "name": "Aiwan-e-Sadr",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.7322,
+      "lng": 73.0983,
+      "location": "Pakistan, Asia",
+      "condition": "Official residence of the President of Pakistan",
+      "summary": "Aiwan-e-Sadr — Official residence of the President of Pakistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiwan-e-Sadr",
+      "notability": 44
     },
     {
       "id": "pakistan-ayubia-national-park",

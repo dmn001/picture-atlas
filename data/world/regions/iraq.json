@@ -2,7 +2,7 @@
   "slug": "iraq",
   "name": "Iraq",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Iraq (Asia) in 3D.",
   "bbox": [
     38.7735,
@@ -62,6 +62,89 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "iraq-jarmo",
+      "name": "Jarmo",
+      "built": -7090,
+      "yearDisplay": "c. 7090 BC",
+      "ruinedYear": -4950,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.555797,
+      "lng": 44.930292,
+      "location": "Iraq, Asia",
+      "condition": "Archeological site located in northern Iraq",
+      "summary": "Jarmo — Archeological site located in northern Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jarmo",
+      "notability": 67
+    },
+    {
+      "id": "iraq-nineveh",
+      "name": "Nineveh",
+      "built": -6000,
+      "yearDisplay": "c. 6000 BC",
+      "ruinedYear": -612,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.366667,
+      "lng": 43.15,
+      "location": "Iraq, Asia",
+      "condition": "Ancient Assyrian city, capital of the Neo-Assyrian Empire",
+      "summary": "Nineveh — Ancient Assyrian city, capital of the Neo-Assyrian Empire in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nineveh",
+      "notability": 135
+    },
+    {
+      "id": "iraq-eridu",
+      "name": "Eridu",
+      "built": -5400,
+      "yearDisplay": "c. 5400 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 30.82604,
+      "lng": 45.994627,
+      "location": "Iraq, Asia",
+      "condition": "Archaeological site in Iraq",
+      "summary": "Eridu — Archaeological site in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eridu",
+      "notability": 96
+    },
+    {
+      "id": "iraq-citadel-of-erbil",
+      "name": "Citadel of Erbil",
+      "built": -4500,
+      "yearDisplay": "5th millennium BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.191,
+      "lng": 44.009,
+      "location": "Iraq, Asia",
+      "condition": "UNESCO World Heritage Site · Citadel and archaeological settlement hill in Erbil, Iraqi Kurdistan",
+      "summary": "Citadel of Erbil — UNESCO World Heritage Site · Citadel and archaeological settlement hill in Erbil, Iraqi Kurdistan, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Erbil",
+      "notability": 95
+    },
     {
       "id": "iraq-der",
       "name": "Der",
@@ -124,6 +207,46 @@
       "notability": 42
     },
     {
+      "id": "iraq-eanna",
+      "name": "Eanna",
+      "built": -3400,
+      "yearDisplay": "3400–3100 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.322222,
+      "lng": 45.636111,
+      "location": "Iraq, Asia",
+      "condition": "Ancient Sumerian temple in Uruk",
+      "summary": "Eanna — Ancient Sumerian temple in Uruk, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eanna",
+      "notability": 60
+    },
+    {
+      "id": "iraq-jemdet-nasr",
+      "name": "Jemdet Nasr",
+      "built": -3250,
+      "yearDisplay": "c. 3250 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 32.717778,
+      "lng": 44.779444,
+      "location": "Iraq, Asia",
+      "condition": "Archaeological site in Iraq",
+      "summary": "Jemdet Nasr — Archaeological site in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jemdet_Nasr",
+      "notability": 52
+    },
+    {
       "id": "iraq-uruk",
       "name": "Uruk",
       "built": -3200,
@@ -143,6 +266,48 @@
       "summary": "Uruk — Ancient city of Sumer and Babylonia in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uruk",
       "notability": 123
+    },
+    {
+      "id": "iraq-eshnunna",
+      "name": "Eshnunna",
+      "built": -3000,
+      "yearDisplay": "3000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 33.48417,
+      "lng": 44.72833,
+      "location": "Iraq, Asia",
+      "condition": "Sumerian city-state",
+      "summary": "Eshnunna — Sumerian city-state in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eshnunna",
+      "notability": 74
+    },
+    {
+      "id": "iraq-shuruppak",
+      "name": "Shuruppak",
+      "built": -3000,
+      "yearDisplay": "3000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 31.777364,
+      "lng": 45.509761,
+      "location": "Iraq, Asia",
+      "condition": "Archaeological site in Iraq",
+      "summary": "Shuruppak — Archaeological site in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shuruppak",
+      "notability": 73
     },
     {
       "id": "iraq-ram-in-a-thicket",
@@ -207,6 +372,26 @@
       "notability": 176
     },
     {
+      "id": "iraq-lion-of-babylon",
+      "name": "Lion of Babylon",
+      "built": -1595,
+      "yearDisplay": "c. 1595 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 32.544912,
+      "lng": 44.421237,
+      "location": "Iraq, Asia",
+      "condition": "Stone sculpture in the ancient city of Babylon, Iraq",
+      "summary": "Lion of Babylon — Stone sculpture in the ancient city of Babylon, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lion_of_Babylon_(statue)",
+      "notability": 39
+    },
+    {
       "id": "iraq-nimrud",
       "name": "Nimrud",
       "built": -1300,
@@ -269,6 +454,27 @@
       "notability": 80
     },
     {
+      "id": "iraq-library-of-ashurbanipal",
+      "name": "Library of Ashurbanipal",
+      "built": -650,
+      "yearDisplay": "7th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.3594,
+      "lng": 43.1528,
+      "location": "Iraq, Asia",
+      "condition": "7th-century-BC archaeological collection of clay tablets in Iraq",
+      "summary": "Library of Ashurbanipal — 7th-century-BC archaeological collection of clay tablets in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
+      "notability": 89
+    },
+    {
       "id": "iraq-ishtar-gate",
       "name": "Ishtar Gate",
       "built": -575,
@@ -288,6 +494,27 @@
       "summary": "Ishtar Gate — Eighth gate to the inner city of Babylon in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ishtar_Gate",
       "notability": 97
+    },
+    {
+      "id": "iraq-etemenanki",
+      "name": "Etemenanki",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 32.536389,
+      "lng": 44.420833,
+      "location": "Iraq, Asia",
+      "condition": "Ruined ziggurat",
+      "summary": "Etemenanki — Ruined ziggurat in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etemenanki",
+      "notability": 74
     },
     {
       "id": "iraq-seleucia",
@@ -311,6 +538,27 @@
       "notability": 83
     },
     {
+      "id": "iraq-hatra",
+      "name": "Hatra",
+      "built": -150,
+      "yearDisplay": "3rd–2nd century BC",
+      "ruinedYear": 241,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 35.588056,
+      "lng": 42.718333,
+      "location": "Iraq, Asia",
+      "condition": "UNESCO World Heritage Site · Ancient city in northern Iraq",
+      "summary": "Hatra — UNESCO World Heritage Site · Ancient city in northern Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hatra",
+      "notability": 126
+    },
+    {
       "id": "iraq-ctesiphon",
       "name": "Ctesiphon",
       "built": -120,
@@ -330,6 +578,108 @@
       "summary": "Ctesiphon — Capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ctesiphon",
       "notability": 116
+    },
+    {
+      "id": "iraq-al-hirah",
+      "name": "Al-Hirah",
+      "built": 250,
+      "yearDisplay": "3rd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.98,
+      "lng": 44.39,
+      "location": "Iraq, Asia",
+      "condition": "Ancient city in Mesopotamia",
+      "summary": "Al-Hirah — Ancient city in Mesopotamia, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Hira",
+      "notability": 67
+    },
+    {
+      "id": "iraq-taq-i-kisra",
+      "name": "Taq-i Kisra",
+      "aliases": "Taq Kasra",
+      "built": 250,
+      "yearDisplay": "3rd–6th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.093722,
+      "lng": 44.580722,
+      "location": "Iraq, Asia",
+      "condition": "Sassanid-era Persian monument in modern Iraq",
+      "summary": "Taq-i Kisra — Sassanid-era Persian monument in modern Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taq_Kasra",
+      "notability": 70
+    },
+    {
+      "id": "iraq-mar-behnam-monastery",
+      "name": "Mar Behnam Monastery",
+      "built": 350,
+      "yearDisplay": "4th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.137778,
+      "lng": 43.406389,
+      "location": "Iraq, Asia",
+      "condition": "Syriac Catholic Monastery in Iraq",
+      "summary": "Mar Behnam Monastery — Syriac Catholic Monastery in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mar_Behnam_Monastery",
+      "notability": 38
+    },
+    {
+      "id": "iraq-mar-mattai-monastery",
+      "name": "Mar Mattai monastery",
+      "aliases": "Mor Mattai Monastery",
+      "built": 363,
+      "yearDisplay": "363",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.49,
+      "lng": 43.442778,
+      "location": "Iraq, Asia",
+      "condition": "Monastery in Iraq",
+      "summary": "Mar Mattai monastery — Monastery in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mor_Mattai_Monastery",
+      "notability": 46
+    },
+    {
+      "id": "iraq-nahrawan-canal",
+      "name": "Nahrawan Canal",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.521389,
+      "lng": 43.784167,
+      "location": "Iraq, Asia",
+      "condition": "Ancient Persian irrigation system in modern-day Iraq",
+      "summary": "Nahrawan Canal — Ancient Persian irrigation system in modern-day Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nahrawan_Canal",
+      "notability": 41
     },
     {
       "id": "iraq-dair-mar-elia",
@@ -353,6 +703,48 @@
       "notability": 47
     },
     {
+      "id": "iraq-great-mosque-of-kufa",
+      "name": "Great Mosque of Kufa",
+      "built": 670,
+      "yearDisplay": "670",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 32.028611,
+      "lng": 44.400833,
+      "location": "Iraq, Asia",
+      "condition": "Historic mosque in Kufa, Iraq — home to the mihrab of Imam Ali and the shrines of Muslim ibn Aqil and Hani ibn Urwah",
+      "summary": "Great Mosque of Kufa — Historic mosque in Kufa, Iraq — home to the mihrab of Imam Ali and the shrines of Muslim ibn Aqil and Hani ibn Urwah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kufa",
+      "notability": 56
+    },
+    {
+      "id": "iraq-imam-husayn-mausoleum",
+      "name": "Imam Husayn Mausoleum",
+      "aliases": "Imam Husayn Shrine",
+      "built": 680,
+      "yearDisplay": "680",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 32.616389,
+      "lng": 44.0325,
+      "location": "Iraq, Asia",
+      "condition": "Burial site of Husayn ibn Ali, the third Imam of Islam, in the city of Karbala, Iraq",
+      "summary": "Imam Husayn Mausoleum — Burial site of Husayn ibn Ali, the third Imam of Islam, in the city of Karbala, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imam_Husayn_Shrine",
+      "notability": 77
+    },
+    {
       "id": "iraq-al-abbas-mosque",
       "name": "Al Abbas Mosque",
       "aliases": "Al-Abbas Shrine",
@@ -374,6 +766,47 @@
       "notability": 50
     },
     {
+      "id": "iraq-wasit",
+      "name": "Wasit",
+      "built": 750,
+      "yearDisplay": "8th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 32.189111,
+      "lng": 46.281722,
+      "location": "Iraq, Asia",
+      "condition": "Extinct city in Iraq",
+      "summary": "Wasit — Extinct city in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wasit",
+      "notability": 52
+    },
+    {
+      "id": "iraq-al-kadhimiya-mosque",
+      "name": "Al-Kadhimiya Mosque",
+      "aliases": "Al-Kazimiyya Mosque",
+      "built": 760,
+      "yearDisplay": "760s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 33.37997,
+      "lng": 44.33796,
+      "location": "Iraq, Asia",
+      "condition": "Shrine mosque of Imams Musa al-Kadhim and Muhammad al-Jawad in Kadhimiya, Baghdad",
+      "summary": "Al-Kadhimiya Mosque — Shrine mosque of Imams Musa al-Kadhim and Muhammad al-Jawad in Kadhimiya, Baghdad, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Kazimiyya_Mosque",
+      "notability": 62
+    },
+    {
       "id": "iraq-al-ukhaidir-fortress",
       "name": "Al-Ukhaidir Fortress",
       "built": 800,
@@ -392,6 +825,27 @@
       "summary": "Al-Ukhaidir Fortress — Ancient fortress built in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Ukhaidir_Fortress",
       "notability": 51
+    },
+    {
+      "id": "iraq-samarra",
+      "name": "Samarra",
+      "built": 836,
+      "yearDisplay": "836",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.1959,
+      "lng": 43.88568,
+      "location": "Iraq, Asia",
+      "condition": "UNESCO World Heritage Site · City in Iraq",
+      "summary": "Samarra — UNESCO World Heritage Site · City in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samarra",
+      "notability": 158
     },
     {
       "id": "iraq-great-mosque-of-samarra",
@@ -479,6 +933,26 @@
       "notability": 89
     },
     {
+      "id": "iraq-abu-hanifa-mosque",
+      "name": "Abu Hanifa Mosque",
+      "built": 1067,
+      "yearDisplay": "1067",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 33.371981,
+      "lng": 44.358406,
+      "location": "Iraq, Asia",
+      "condition": "Ancient Abbasid mosque in Baghdad, Iraq",
+      "summary": "Abu Hanifa Mosque — Ancient Abbasid mosque in Baghdad, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Hanifa_Mosque",
+      "notability": 56
+    },
+    {
       "id": "iraq-ezekiel-s-tomb",
       "name": "Ezekiel's Tomb",
       "built": 1316,
@@ -499,6 +973,27 @@
       "notability": 46
     },
     {
+      "id": "iraq-mosque-of-the-prophet-yunus",
+      "name": "Mosque of the Prophet Yunus",
+      "aliases": "Al-Nabi Yunus Mosque",
+      "built": 1365,
+      "yearDisplay": "1365",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 36.347953,
+      "lng": 43.159535,
+      "location": "Iraq, Asia",
+      "condition": "Mosque in Nineveh, Mosul",
+      "summary": "Mosque of the Prophet Yunus — Mosque in Nineveh, Mosul, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Nabi_Yunus_Mosque",
+      "notability": 47
+    },
+    {
       "id": "iraq-abbasid-samarra",
       "name": "Abbasid Samarra",
       "built": 1850,
@@ -517,26 +1012,6 @@
       "summary": "Abbasid Samarra — Abbasid capital city in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbasid_Samarra",
       "notability": 44
-    },
-    {
-      "id": "iraq-abu-hanifa-mosque",
-      "name": "Abu Hanifa Mosque",
-      "built": 1067,
-      "yearDisplay": "1067",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 33.371981,
-      "lng": 44.358406,
-      "location": "Iraq, Asia",
-      "condition": "Ancient Abbasid mosque in Baghdad, Iraq",
-      "summary": "Abu Hanifa Mosque — Ancient Abbasid mosque in Baghdad, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Hanifa_Mosque",
-      "notability": 56
     },
     {
       "id": "iraq-adab",
@@ -578,85 +1053,6 @@
       "summary": "Ahwar of Southern Iraq — World Heritage Site in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahwar_of_Southern_Iraq",
       "notability": 77
-    },
-    {
-      "id": "iraq-al-faw-palace",
-      "name": "Al-Faw Palace",
-      "built": 1990,
-      "yearDisplay": "1990s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.284,
-      "lng": 44.256083,
-      "location": "Iraq, Asia",
-      "condition": "Palace in Baghdad, Iraq",
-      "summary": "Al-Faw Palace — Palace in Baghdad, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Faw_Palace",
-      "notability": 37
-    },
-    {
-      "id": "iraq-al-hirah",
-      "name": "Al-Hirah",
-      "built": 250,
-      "yearDisplay": "3rd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.98,
-      "lng": 44.39,
-      "location": "Iraq, Asia",
-      "condition": "Ancient city in Mesopotamia",
-      "summary": "Al-Hirah — Ancient city in Mesopotamia, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Hira",
-      "notability": 67
-    },
-    {
-      "id": "iraq-al-kadhimiya-mosque",
-      "name": "Al-Kadhimiya Mosque",
-      "aliases": "Al-Kazimiyya Mosque",
-      "built": 760,
-      "yearDisplay": "760s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 33.37997,
-      "lng": 44.33796,
-      "location": "Iraq, Asia",
-      "condition": "Shrine mosque of Imams Musa al-Kadhim and Muhammad al-Jawad in Kadhimiya, Baghdad",
-      "summary": "Al-Kadhimiya Mosque — Shrine mosque of Imams Musa al-Kadhim and Muhammad al-Jawad in Kadhimiya, Baghdad, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Kazimiyya_Mosque",
-      "notability": 62
-    },
-    {
-      "id": "iraq-al-shaab-stadium",
-      "name": "Al-Shaab Stadium",
-      "built": 1966,
-      "yearDisplay": "1966",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.324906,
-      "lng": 44.435438,
-      "location": "Iraq, Asia",
-      "condition": "Multi-purpose stadium",
-      "summary": "Al-Shaab Stadium — Multi-purpose stadium in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Shaab_Stadium",
-      "notability": 38
     },
     {
       "id": "iraq-anah",
@@ -719,24 +1115,6 @@
       "notability": 44
     },
     {
-      "id": "iraq-as-salam-palace",
-      "name": "As-Salam Palace",
-      "built": 1999,
-      "yearDisplay": "1999",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.300848,
-      "lng": 44.361334,
-      "location": "Iraq, Asia",
-      "condition": "An Iraqi military base",
-      "summary": "As-Salam Palace — An Iraqi military base in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/As-Salam_Palace",
-      "notability": 40
-    },
-    {
       "id": "iraq-bad-tibira",
       "name": "Bad-tibira",
       "built": 1850,
@@ -797,45 +1175,6 @@
       "notability": 65
     },
     {
-      "id": "iraq-camp-cropper",
-      "name": "Camp Cropper",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.244861,
-      "lng": 44.219042,
-      "location": "Iraq, Asia",
-      "condition": "Prison in Iraq",
-      "summary": "Camp Cropper — Prison in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camp_Cropper",
-      "notability": 40
-    },
-    {
-      "id": "iraq-citadel-of-erbil",
-      "name": "Citadel of Erbil",
-      "built": -4500,
-      "yearDisplay": "5th millennium BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 36.191,
-      "lng": 44.009,
-      "location": "Iraq, Asia",
-      "condition": "UNESCO World Heritage Site · Citadel and archaeological settlement hill in Erbil, Iraqi Kurdistan",
-      "summary": "Citadel of Erbil — UNESCO World Heritage Site · Citadel and archaeological settlement hill in Erbil, Iraqi Kurdistan, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Erbil",
-      "notability": 95
-    },
-    {
       "id": "iraq-dilbat",
       "name": "Dilbat",
       "built": 1850,
@@ -876,47 +1215,6 @@
       "notability": 64
     },
     {
-      "id": "iraq-eanna",
-      "name": "Eanna",
-      "built": -3400,
-      "yearDisplay": "3400–3100 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.322222,
-      "lng": 45.636111,
-      "location": "Iraq, Asia",
-      "condition": "Ancient Sumerian temple in Uruk",
-      "summary": "Eanna — Ancient Sumerian temple in Uruk, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eanna",
-      "notability": 60
-    },
-    {
-      "id": "iraq-eridu",
-      "name": "Eridu",
-      "built": -5400,
-      "yearDisplay": "c. 5400 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 30.82604,
-      "lng": 45.994627,
-      "location": "Iraq, Asia",
-      "condition": "Archaeological site in Iraq",
-      "summary": "Eridu — Archaeological site in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eridu",
-      "notability": 96
-    },
-    {
       "id": "iraq-esagila",
       "name": "Esagila",
       "built": 1850,
@@ -935,48 +1233,6 @@
       "summary": "Esagila — Temple of Marduk in Iraq (Babylon).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Esagila",
       "notability": 62
-    },
-    {
-      "id": "iraq-eshnunna",
-      "name": "Eshnunna",
-      "built": -3000,
-      "yearDisplay": "3000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 33.48417,
-      "lng": 44.72833,
-      "location": "Iraq, Asia",
-      "condition": "Sumerian city-state",
-      "summary": "Eshnunna — Sumerian city-state in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eshnunna",
-      "notability": 74
-    },
-    {
-      "id": "iraq-etemenanki",
-      "name": "Etemenanki",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 32.536389,
-      "lng": 44.420833,
-      "location": "Iraq, Asia",
-      "condition": "Ruined ziggurat",
-      "summary": "Etemenanki — Ruined ziggurat in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etemenanki",
-      "notability": 74
     },
     {
       "id": "iraq-firdos-square",
@@ -1019,69 +1275,6 @@
       "notability": 66
     },
     {
-      "id": "iraq-great-mosque-of-kufa",
-      "name": "Great Mosque of Kufa",
-      "built": 670,
-      "yearDisplay": "670",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 32.028611,
-      "lng": 44.400833,
-      "location": "Iraq, Asia",
-      "condition": "Historic mosque in Kufa, Iraq — home to the mihrab of Imam Ali and the shrines of Muslim ibn Aqil and Hani ibn Urwah",
-      "summary": "Great Mosque of Kufa — Historic mosque in Kufa, Iraq — home to the mihrab of Imam Ali and the shrines of Muslim ibn Aqil and Hani ibn Urwah.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kufa",
-      "notability": 56
-    },
-    {
-      "id": "iraq-hatra",
-      "name": "Hatra",
-      "built": -150,
-      "yearDisplay": "3rd–2nd century BC",
-      "ruinedYear": 241,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 35.588056,
-      "lng": 42.718333,
-      "location": "Iraq, Asia",
-      "condition": "UNESCO World Heritage Site · Ancient city in northern Iraq",
-      "summary": "Hatra — UNESCO World Heritage Site · Ancient city in northern Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hatra",
-      "notability": 126
-    },
-    {
-      "id": "iraq-imam-husayn-mausoleum",
-      "name": "Imam Husayn Mausoleum",
-      "aliases": "Imam Husayn Shrine",
-      "built": 680,
-      "yearDisplay": "680",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 32.616389,
-      "lng": 44.0325,
-      "location": "Iraq, Asia",
-      "condition": "Burial site of Husayn ibn Ali, the third Imam of Islam, in the city of Karbala, Iraq",
-      "summary": "Imam Husayn Mausoleum — Burial site of Husayn ibn Ali, the third Imam of Islam, in the city of Karbala, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imam_Husayn_Shrine",
-      "notability": 77
-    },
-    {
       "id": "iraq-isin",
       "name": "Isin",
       "built": 1850,
@@ -1101,46 +1294,6 @@
       "summary": "Isin — Ancient city in Mesopotamia, Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Isin",
       "notability": 77
-    },
-    {
-      "id": "iraq-jarmo",
-      "name": "Jarmo",
-      "built": -7090,
-      "yearDisplay": "c. 7090 BC",
-      "ruinedYear": -4950,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 35.555797,
-      "lng": 44.930292,
-      "location": "Iraq, Asia",
-      "condition": "Archeological site located in northern Iraq",
-      "summary": "Jarmo — Archeological site located in northern Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jarmo",
-      "notability": 67
-    },
-    {
-      "id": "iraq-jemdet-nasr",
-      "name": "Jemdet Nasr",
-      "built": -3250,
-      "yearDisplay": "c. 3250 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 32.717778,
-      "lng": 44.779444,
-      "location": "Iraq, Asia",
-      "condition": "Archaeological site in Iraq",
-      "summary": "Jemdet Nasr — Archaeological site in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jemdet_Nasr",
-      "notability": 52
     },
     {
       "id": "iraq-kutha",
@@ -1185,88 +1338,6 @@
       "notability": 81
     },
     {
-      "id": "iraq-library-of-ashurbanipal",
-      "name": "Library of Ashurbanipal",
-      "built": -650,
-      "yearDisplay": "7th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 36.3594,
-      "lng": 43.1528,
-      "location": "Iraq, Asia",
-      "condition": "7th-century-BC archaeological collection of clay tablets in Iraq",
-      "summary": "Library of Ashurbanipal — 7th-century-BC archaeological collection of clay tablets in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
-      "notability": 89
-    },
-    {
-      "id": "iraq-lion-of-babylon",
-      "name": "Lion of Babylon",
-      "built": -1595,
-      "yearDisplay": "c. 1595 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 32.544912,
-      "lng": 44.421237,
-      "location": "Iraq, Asia",
-      "condition": "Stone sculpture in the ancient city of Babylon, Iraq",
-      "summary": "Lion of Babylon — Stone sculpture in the ancient city of Babylon, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lion_of_Babylon_(statue)",
-      "notability": 39
-    },
-    {
-      "id": "iraq-mar-behnam-monastery",
-      "name": "Mar Behnam Monastery",
-      "built": 350,
-      "yearDisplay": "4th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.137778,
-      "lng": 43.406389,
-      "location": "Iraq, Asia",
-      "condition": "Syriac Catholic Monastery in Iraq",
-      "summary": "Mar Behnam Monastery — Syriac Catholic Monastery in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mar_Behnam_Monastery",
-      "notability": 38
-    },
-    {
-      "id": "iraq-mar-mattai-monastery",
-      "name": "Mar Mattai monastery",
-      "aliases": "Mor Mattai Monastery",
-      "built": 363,
-      "yearDisplay": "363",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.49,
-      "lng": 43.442778,
-      "location": "Iraq, Asia",
-      "condition": "Monastery in Iraq",
-      "summary": "Mar Mattai monastery — Monastery in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mor_Mattai_Monastery",
-      "notability": 46
-    },
-    {
       "id": "iraq-marad",
       "name": "Marad",
       "built": 1850,
@@ -1285,68 +1356,6 @@
       "summary": "Marad — Archaeological site in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marad",
       "notability": 42
-    },
-    {
-      "id": "iraq-mosque-of-the-prophet-yunus",
-      "name": "Mosque of the Prophet Yunus",
-      "aliases": "Al-Nabi Yunus Mosque",
-      "built": 1365,
-      "yearDisplay": "1365",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 36.347953,
-      "lng": 43.159535,
-      "location": "Iraq, Asia",
-      "condition": "Mosque in Nineveh, Mosul",
-      "summary": "Mosque of the Prophet Yunus — Mosque in Nineveh, Mosul, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Nabi_Yunus_Mosque",
-      "notability": 47
-    },
-    {
-      "id": "iraq-nahrawan-canal",
-      "name": "Nahrawan Canal",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.521389,
-      "lng": 43.784167,
-      "location": "Iraq, Asia",
-      "condition": "Ancient Persian irrigation system in modern-day Iraq",
-      "summary": "Nahrawan Canal — Ancient Persian irrigation system in modern-day Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nahrawan_Canal",
-      "notability": 41
-    },
-    {
-      "id": "iraq-nineveh",
-      "name": "Nineveh",
-      "built": -6000,
-      "yearDisplay": "c. 6000 BC",
-      "ruinedYear": -612,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 36.366667,
-      "lng": 43.15,
-      "location": "Iraq, Asia",
-      "condition": "Ancient Assyrian city, capital of the Neo-Assyrian Empire",
-      "summary": "Nineveh — Ancient Assyrian city, capital of the Neo-Assyrian Empire in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nineveh",
-      "notability": 135
     },
     {
       "id": "iraq-nippur",
@@ -1410,27 +1419,6 @@
       "notability": 51
     },
     {
-      "id": "iraq-samarra",
-      "name": "Samarra",
-      "built": 836,
-      "yearDisplay": "836",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.1959,
-      "lng": 43.88568,
-      "location": "Iraq, Asia",
-      "condition": "UNESCO World Heritage Site · City in Iraq",
-      "summary": "Samarra — UNESCO World Heritage Site · City in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samarra",
-      "notability": 158
-    },
-    {
       "id": "iraq-shanidar-cave",
       "name": "Shanidar Cave",
       "built": 1850,
@@ -1474,27 +1462,6 @@
       "notability": 39
     },
     {
-      "id": "iraq-shuruppak",
-      "name": "Shuruppak",
-      "built": -3000,
-      "yearDisplay": "3000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 31.777364,
-      "lng": 45.509761,
-      "location": "Iraq, Asia",
-      "condition": "Archaeological site in Iraq",
-      "summary": "Shuruppak — Archaeological site in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shuruppak",
-      "notability": 73
-    },
-    {
       "id": "iraq-sippar",
       "name": "Sippar",
       "built": 1850,
@@ -1514,27 +1481,6 @@
       "summary": "Sippar — Archaeological site in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sippar",
       "notability": 77
-    },
-    {
-      "id": "iraq-taq-i-kisra",
-      "name": "Taq-i Kisra",
-      "aliases": "Taq Kasra",
-      "built": 250,
-      "yearDisplay": "3rd–6th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.093722,
-      "lng": 44.580722,
-      "location": "Iraq, Asia",
-      "condition": "Sassanid-era Persian monument in modern Iraq",
-      "summary": "Taq-i Kisra — Sassanid-era Persian monument in modern Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taq_Kasra",
-      "notability": 70
     },
     {
       "id": "iraq-tell-arpachiyah",
@@ -1616,26 +1562,6 @@
       "summary": "Umma — Ancient Human Settlement in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Umma",
       "notability": 76
-    },
-    {
-      "id": "iraq-wasit",
-      "name": "Wasit",
-      "built": 750,
-      "yearDisplay": "8th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 32.189111,
-      "lng": 46.281722,
-      "location": "Iraq, Asia",
-      "condition": "Extinct city in Iraq",
-      "summary": "Wasit — Extinct city in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wasit",
-      "notability": 52
     },
     {
       "id": "iraq-zabala",
@@ -1837,24 +1763,6 @@
       "notability": 43
     },
     {
-      "id": "iraq-dukan-dam",
-      "name": "Dukan Dam",
-      "built": 1959,
-      "yearDisplay": "1959",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 35.954167,
-      "lng": 44.952778,
-      "location": "Iraq, Asia",
-      "condition": "Dam in Iraqi Kurdistan",
-      "summary": "Dukan Dam — Dam in Iraqi Kurdistan, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dukan_Dam",
-      "notability": 38
-    },
-    {
       "id": "iraq-franso-hariri-stadium",
       "name": "Franso Hariri Stadium",
       "built": 1956,
@@ -1894,6 +1802,44 @@
       "notability": 43
     },
     {
+      "id": "iraq-dukan-dam",
+      "name": "Dukan Dam",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.954167,
+      "lng": 44.952778,
+      "location": "Iraq, Asia",
+      "condition": "Dam in Iraqi Kurdistan",
+      "summary": "Dukan Dam — Dam in Iraqi Kurdistan, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dukan_Dam",
+      "notability": 38
+    },
+    {
+      "id": "iraq-abu-ghraib-prison",
+      "name": "Abu Ghraib prison",
+      "built": 1960,
+      "yearDisplay": "1960s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 33.2925,
+      "lng": 44.065,
+      "location": "Iraq, Asia",
+      "condition": "Former prison in Abu Ghraib, Iraq",
+      "summary": "Abu Ghraib prison — Former prison in Abu Ghraib, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Ghraib_prison",
+      "notability": 71
+    },
+    {
       "id": "iraq-sulaymaniyah-museum",
       "name": "Sulaymaniyah Museum",
       "built": 1961,
@@ -1912,6 +1858,26 @@
       "summary": "Sulaymaniyah Museum — Archaeological museum in Kurdistan Region, Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sulaymaniyah_Museum",
       "notability": 42
+    },
+    {
+      "id": "iraq-al-shaab-stadium",
+      "name": "Al-Shaab Stadium",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.324906,
+      "lng": 44.435438,
+      "location": "Iraq, Asia",
+      "condition": "Multi-purpose stadium",
+      "summary": "Al-Shaab Stadium — Multi-purpose stadium in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Shaab_Stadium",
+      "notability": 38
     },
     {
       "id": "iraq-baghdad-zoo",
@@ -1934,22 +1900,22 @@
       "notability": 39
     },
     {
-      "id": "iraq-haditha-dam",
-      "name": "Haditha Dam",
-      "built": 1987,
-      "yearDisplay": "1987",
+      "id": "iraq-al-shaheed-monument",
+      "name": "Al-Shaheed Monument",
+      "built": 1983,
+      "yearDisplay": "1983",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "modern",
       "themes": [],
       "era": "modern",
-      "lat": 34.206944,
-      "lng": 42.355,
+      "lat": 33.3433,
+      "lng": 44.4459,
       "location": "Iraq, Asia",
-      "condition": "Dam in Al Anbar, Iraq",
-      "summary": "Haditha Dam — Dam in Al Anbar, Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haditha_Dam",
-      "notability": 42
+      "condition": "Monument commemorating martyrs in Iraq",
+      "summary": "Al-Shaheed Monument — Monument commemorating martyrs in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Shaheed_Monument",
+      "notability": 45
     },
     {
       "id": "iraq-mosul-dam",
@@ -1970,22 +1936,22 @@
       "notability": 57
     },
     {
-      "id": "iraq-al-shaheed-monument",
-      "name": "Al-Shaheed Monument",
-      "built": 1983,
-      "yearDisplay": "1983",
+      "id": "iraq-haditha-dam",
+      "name": "Haditha Dam",
+      "built": 1987,
+      "yearDisplay": "1987",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 33.3433,
-      "lng": 44.4459,
+      "lat": 34.206944,
+      "lng": 42.355,
       "location": "Iraq, Asia",
-      "condition": "Monument commemorating martyrs in Iraq",
-      "summary": "Al-Shaheed Monument — Monument commemorating martyrs in Iraq.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Shaheed_Monument",
-      "notability": 45
+      "condition": "Dam in Al Anbar, Iraq",
+      "summary": "Haditha Dam — Dam in Al Anbar, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haditha_Dam",
+      "notability": 42
     },
     {
       "id": "iraq-victory-arch",
@@ -2008,6 +1974,24 @@
       "notability": 52
     },
     {
+      "id": "iraq-al-faw-palace",
+      "name": "Al-Faw Palace",
+      "built": 1990,
+      "yearDisplay": "1990s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.284,
+      "lng": 44.256083,
+      "location": "Iraq, Asia",
+      "condition": "Palace in Baghdad, Iraq",
+      "summary": "Al-Faw Palace — Palace in Baghdad, Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Faw_Palace",
+      "notability": 37
+    },
+    {
       "id": "iraq-baghdad-tower",
       "name": "Baghdad Tower",
       "built": 1994,
@@ -2026,6 +2010,24 @@
       "notability": 39
     },
     {
+      "id": "iraq-as-salam-palace",
+      "name": "As-Salam Palace",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.300848,
+      "lng": 44.361334,
+      "location": "Iraq, Asia",
+      "condition": "An Iraqi military base",
+      "summary": "As-Salam Palace — An Iraqi military base in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/As-Salam_Palace",
+      "notability": 40
+    },
+    {
       "id": "iraq-umm-al-qura-mosque",
       "name": "Umm al-Qura Mosque",
       "built": 2001,
@@ -2042,6 +2044,24 @@
       "summary": "Umm al-Qura Mosque — Mosque in Baghdad, Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Umm_al-Qura_Mosque",
       "notability": 44
+    },
+    {
+      "id": "iraq-camp-cropper",
+      "name": "Camp Cropper",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.244861,
+      "lng": 44.219042,
+      "location": "Iraq, Asia",
+      "condition": "Prison in Iraq",
+      "summary": "Camp Cropper — Prison in Iraq.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Camp_Cropper",
+      "notability": 40
     },
     {
       "id": "iraq-basra-sports-city",

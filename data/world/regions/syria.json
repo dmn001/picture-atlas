@@ -2,7 +2,7 @@
   "slug": "syria",
   "name": "Syria",
   "nation": "Asia",
-  "tagline": "Asia · 108 Notable Landmarks",
+  "tagline": "Asia · 109 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Syria (Asia) in 3D.",
   "bbox": [
     35.7645,
@@ -63,6 +63,166 @@
   ],
   "landmarks": [
     {
+      "id": "syria-tell-abu-hureyra",
+      "name": "Tell Abu Hureyra",
+      "built": -11000,
+      "yearDisplay": "c. 11000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.8667,
+      "lng": 38.4,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Tell Abu Hureyra — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Abu_Hureyra",
+      "notability": 55
+    },
+    {
+      "id": "syria-tell-qaramel",
+      "name": "Tell Qaramel",
+      "built": -10650,
+      "yearDisplay": "10650 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.378,
+      "lng": 37.275,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Tell Qaramel — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Qaramel",
+      "notability": 49
+    },
+    {
+      "id": "syria-tell-aswad",
+      "name": "Tell Aswad",
+      "built": -8700,
+      "yearDisplay": "c. 8700 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.4,
+      "lng": 36.55,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Tell Aswad — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Aswad",
+      "notability": 37
+    },
+    {
+      "id": "syria-tell-halaf",
+      "name": "Tell Halaf",
+      "built": -6100,
+      "yearDisplay": "c. 6100 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.826785,
+      "lng": 40.03967,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Tell Halaf — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Halaf",
+      "notability": 54
+    },
+    {
+      "id": "syria-chagar-bazar",
+      "name": "Chagar Bazar",
+      "built": -6000,
+      "yearDisplay": "c. 6000 BC",
+      "ruinedYear": -1999,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.874497,
+      "lng": 40.89817,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Chagar Bazar — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chagar_Bazar",
+      "notability": 39
+    },
+    {
+      "id": "syria-tell-leilan",
+      "name": "Tell Leilan",
+      "built": -5000,
+      "yearDisplay": "5000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.9572,
+      "lng": 41.5053,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Tell Leilan — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Leilan",
+      "notability": 51
+    },
+    {
+      "id": "syria-hamoukar",
+      "name": "Hamoukar",
+      "built": -4500,
+      "yearDisplay": "4500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.811944,
+      "lng": 41.955833,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Hamoukar — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamoukar",
+      "notability": 47
+    },
+    {
+      "id": "syria-ebla",
+      "name": "Ebla",
+      "built": -3500,
+      "yearDisplay": "3500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.798056,
+      "lng": 36.798611,
+      "location": "Syria, Asia",
+      "condition": "Ancient city whose palace held thousands of clay tablets",
+      "summary": "Ebla — Ancient city whose palace held thousands of clay tablets in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ebla",
+      "notability": 94
+    },
+    {
       "id": "syria-qatna",
       "name": "Qatna",
       "built": -3300,
@@ -103,6 +263,28 @@
       "summary": "Mari — Ancient Sumerian and Amorite city in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mari,_Syria",
       "notability": 102
+    },
+    {
+      "id": "syria-ancient-city-of-damascus",
+      "name": "Ancient City of Damascus",
+      "aliases": "Old city of Damascus",
+      "built": -2500,
+      "yearDisplay": "3rd millennium BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 33.511112,
+      "lng": 36.30639,
+      "location": "Syria, Asia",
+      "condition": "UNESCO World Heritage Site · Historic city centre in Damascus, Syria",
+      "summary": "Ancient City of Damascus — UNESCO World Heritage Site · Historic city centre in Damascus, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_city_of_Damascus",
+      "notability": 82
     },
     {
       "id": "syria-carchemish",
@@ -146,6 +328,27 @@
       "notability": 41
     },
     {
+      "id": "syria-palmyra",
+      "name": "Palmyra",
+      "built": -1800,
+      "yearDisplay": "2nd millennium BC",
+      "ruinedYear": 1929,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 34.550381,
+      "lng": 38.269791,
+      "location": "Syria, Asia",
+      "condition": "UNESCO World Heritage Site · Ancient city in Homs Governorate, Syria",
+      "summary": "Palmyra — UNESCO World Heritage Site · Ancient city in Homs Governorate, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palmyra",
+      "notability": 175
+    },
+    {
       "id": "syria-ain-dara",
       "name": "Ain Dara",
       "built": -1300,
@@ -164,6 +367,26 @@
       "summary": "Ain Dara — Archaeological site in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ain_Dara_(archaeological_site)",
       "notability": 44
+    },
+    {
+      "id": "syria-resafa",
+      "name": "Resafa",
+      "built": -850,
+      "yearDisplay": "9th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.627778,
+      "lng": 38.756389,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in Syria",
+      "summary": "Resafa — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Resafa",
+      "notability": 50
     },
     {
       "id": "syria-apamea",
@@ -209,6 +432,127 @@
       "notability": 81
     },
     {
+      "id": "syria-banias",
+      "name": "Banias",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.247222,
+      "lng": 35.693889,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in the Golan Heights, Syria",
+      "summary": "Banias — Archaeological site in the Golan Heights, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banias",
+      "notability": 58
+    },
+    {
+      "id": "syria-caesarea-philippi",
+      "name": "Caesarea Philippi",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.246111,
+      "lng": 35.693333,
+      "location": "Syria, Asia",
+      "condition": "Ancient Roman city in Syria",
+      "summary": "Caesarea Philippi — Ancient Roman city in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caesarea_Philippi",
+      "notability": 46
+    },
+    {
+      "id": "syria-gamla",
+      "name": "Gamla",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 32.902778,
+      "lng": 35.740556,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site in the occupied Golan Heights in Syria",
+      "summary": "Gamla — Archaeological site in the occupied Golan Heights in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gamla",
+      "notability": 49
+    },
+    {
+      "id": "syria-temple-of-bel",
+      "name": "Temple of Bel",
+      "built": 32,
+      "yearDisplay": "32",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 34.547,
+      "lng": 38.274,
+      "location": "Syria, Asia",
+      "condition": "Ruins of a temple to Bel located in Palmyra, Syria",
+      "summary": "Temple of Bel — Ruins of a temple to Bel located in Palmyra, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Bel",
+      "notability": 68
+    },
+    {
+      "id": "syria-dead-cities",
+      "name": "Dead Cities",
+      "built": 50,
+      "yearDisplay": "1st–7th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.334167,
+      "lng": 36.844167,
+      "location": "Syria, Asia",
+      "condition": "UNESCO World Heritage Site · Group of abandoned settlements in northwest Syria",
+      "summary": "Dead Cities — UNESCO World Heritage Site · Group of abandoned settlements in northwest Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dead_Cities",
+      "notability": 103
+    },
+    {
+      "id": "syria-temple-of-jupiter-damascus",
+      "name": "Temple of Jupiter, Damascus",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.5116,
+      "lng": 36.3038,
+      "location": "Syria, Asia",
+      "condition": "Roman temple of Damascus",
+      "summary": "Temple of Jupiter, Damascus — Roman temple of Damascus in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Jupiter,_Damascus",
+      "notability": 44
+    },
+    {
       "id": "syria-lion-of-al-l-t",
       "name": "Lion of Al-lāt",
       "built": 100,
@@ -227,6 +571,87 @@
       "summary": "Lion of Al-lāt — 1st-century statue from Palmyra, Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lion_of_Al-lāt",
       "notability": 47
+    },
+    {
+      "id": "syria-temple-of-baalshamin",
+      "name": "Temple of Baalshamin",
+      "built": 131,
+      "yearDisplay": "131",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 34.553297,
+      "lng": 38.270467,
+      "location": "Syria, Asia",
+      "condition": "Temple in Palmyra, Syria",
+      "summary": "Temple of Baalshamin — Temple in Palmyra, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Baalshamin",
+      "notability": 56
+    },
+    {
+      "id": "syria-bosra",
+      "name": "Bosra",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 32.516667,
+      "lng": 36.483333,
+      "location": "Syria, Asia",
+      "condition": "UNESCO World Heritage Site · Town in Daraa, Syria",
+      "summary": "Bosra — UNESCO World Heritage Site · Town in Daraa, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bosra",
+      "notability": 122
+    },
+    {
+      "id": "syria-mariamite-cathedral-of-damascus",
+      "name": "Mariamite Cathedral of Damascus",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.509444,
+      "lng": 36.311389,
+      "location": "Syria, Asia",
+      "condition": "Patriarchal cathedral in Damascus",
+      "summary": "Mariamite Cathedral of Damascus — Patriarchal cathedral in Damascus, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariamite_Cathedral_of_Damascus",
+      "notability": 50
+    },
+    {
+      "id": "syria-bab-sharqi",
+      "name": "Bab Sharqi",
+      "built": 200,
+      "yearDisplay": "c. 200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.509444,
+      "lng": 36.317778,
+      "location": "Syria, Asia",
+      "condition": "Ancient city gate of Damascus",
+      "summary": "Bab Sharqi — Ancient city gate of Damascus in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Sharqi",
+      "notability": 42
     },
     {
       "id": "syria-christian-building-dura-europos",
@@ -270,6 +695,67 @@
       "notability": 39
     },
     {
+      "id": "syria-bara",
+      "name": "Bara",
+      "aliases": "Bara, Syria",
+      "built": 350,
+      "yearDisplay": "4th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.683333,
+      "lng": 36.533333,
+      "location": "Syria, Asia",
+      "condition": "One of the former \"Dead Cities\" in northwestern Syria",
+      "summary": "Bara — One of the former \"Dead Cities\" in northwestern Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bara,_Syria",
+      "notability": 44
+    },
+    {
+      "id": "syria-saint-anania-s-house",
+      "name": "Saint Anania's House",
+      "built": 450,
+      "yearDisplay": "5th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 33.511389,
+      "lng": 36.3175,
+      "location": "Syria, Asia",
+      "condition": "Church in Ancient City, Damascus, Syria",
+      "summary": "Saint Anania's House — Church in Ancient City, Damascus, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Ananias_House",
+      "notability": 39
+    },
+    {
+      "id": "syria-serjilla",
+      "name": "Serjilla",
+      "built": 473,
+      "yearDisplay": "c. 473",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.6925,
+      "lng": 36.485278,
+      "location": "Syria, Asia",
+      "condition": "Archaeological site",
+      "summary": "Serjilla — Archaeological site in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serjilla",
+      "notability": 41
+    },
+    {
       "id": "syria-our-lady-of-saidnaya-monastery",
       "name": "Our Lady of Saidnaya Monastery",
       "built": 501,
@@ -288,6 +774,26 @@
       "summary": "Our Lady of Saidnaya Monastery — Monastery in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Saidnaya_Monastery",
       "notability": 46
+    },
+    {
+      "id": "syria-monastery-of-saint-moses-the-abyssinian",
+      "name": "Monastery of Saint Moses the Abyssinian",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.021728,
+      "lng": 36.842344,
+      "location": "Syria, Asia",
+      "condition": "Former Syriac Orthodox and current Syriac Catholic monastery in Syria",
+      "summary": "Monastery of Saint Moses the Abyssinian — Former Syriac Orthodox and current Syriac Catholic monastery in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Moses_the_Abyssinian",
+      "notability": 40
     },
     {
       "id": "syria-umayyad-mosque",
@@ -309,6 +815,27 @@
       "summary": "Umayyad Mosque — Mosque in Damascus, Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Umayyad_Mosque",
       "notability": 122
+    },
+    {
+      "id": "syria-great-mosque-of-aleppo",
+      "name": "Great Mosque of Aleppo",
+      "built": 715,
+      "yearDisplay": "715",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 36.199492,
+      "lng": 37.156911,
+      "location": "Syria, Asia",
+      "condition": "Mosque in Syria",
+      "summary": "Great Mosque of Aleppo — Mosque in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Aleppo",
+      "notability": 79
     },
     {
       "id": "syria-qasr-al-hayr-al-gharbi",
@@ -349,6 +876,48 @@
       "summary": "Qasr al-Hayr al-Sharqi — Archaeological site in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qasr_al-Hayr_al-Sharqi",
       "notability": 50
+    },
+    {
+      "id": "syria-central-synagogue-of-aleppo",
+      "name": "Central Synagogue of Aleppo",
+      "built": 850,
+      "yearDisplay": "9th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 36.20196,
+      "lng": 37.1497,
+      "location": "Syria, Asia",
+      "condition": "Synagogue in Syria",
+      "summary": "Central Synagogue of Aleppo — Synagogue in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Synagogue_of_Aleppo",
+      "notability": 40
+    },
+    {
+      "id": "syria-citadel-of-salah-ed-din",
+      "name": "Citadel of Salah Ed-Din",
+      "aliases": "Sahyun Castle",
+      "built": 950,
+      "yearDisplay": "10th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 35.595833,
+      "lng": 36.057222,
+      "location": "Syria, Asia",
+      "condition": "Medieval castle in northwestern Syria",
+      "summary": "Citadel of Salah Ed-Din — Medieval castle in northwestern Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sahyun_Castle",
+      "notability": 77
     },
     {
       "id": "syria-krak-des-chevaliers",
@@ -432,6 +1001,28 @@
       "notability": 65
     },
     {
+      "id": "syria-ancient-city-of-aleppo",
+      "name": "Ancient City of Aleppo",
+      "aliases": "Ancient Aleppo",
+      "built": 1150,
+      "yearDisplay": "12th–16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 36.2025,
+      "lng": 37.162778,
+      "location": "Syria, Asia",
+      "condition": "UNESCO World Heritage Site · Historic city centre of Aleppo, Syria",
+      "summary": "Ancient City of Aleppo — UNESCO World Heritage Site · Historic city centre of Aleppo, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Aleppo",
+      "notability": 90
+    },
+    {
       "id": "syria-qal-at-ja-bar",
       "name": "Qal'at Ja'bar",
       "built": 1168,
@@ -450,6 +1041,48 @@
       "summary": "Qal'at Ja'bar — Castle in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qal'at_Ja'bar",
       "notability": 48
+    },
+    {
+      "aliases": "Nimrod Castle",
+      "id": "syria-nimrod-fortress",
+      "name": "Nimrod Fortress",
+      "built": 1228,
+      "yearDisplay": "1228",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "era": "medieval",
+      "lat": 33.252778,
+      "lng": 35.714722,
+      "location": "Syria, Asia",
+      "condition": "Medieval fortress situated in the occupied Golan Heights in Syria",
+      "summary": "Nimrod Fortress — Medieval fortress situated in the occupied Golan Heights in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimrod_Castle",
+      "notability": 44
+    },
+    {
+      "id": "syria-norias-of-hama",
+      "name": "Norias of Hama",
+      "built": 1361,
+      "yearDisplay": "1361",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.135278,
+      "lng": 36.753056,
+      "location": "Syria, Asia",
+      "condition": "Group of norias in Syria",
+      "summary": "Norias of Hama — Group of norias in Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norias_of_Hama",
+      "notability": 49
     },
     {
       "id": "syria-nabi-habeel-mosque",
@@ -512,50 +1145,6 @@
       "notability": 45
     },
     {
-      "id": "syria-ancient-city-of-aleppo",
-      "name": "Ancient City of Aleppo",
-      "aliases": "Ancient Aleppo",
-      "built": 1150,
-      "yearDisplay": "12th–16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 36.2025,
-      "lng": 37.162778,
-      "location": "Syria, Asia",
-      "condition": "UNESCO World Heritage Site · Historic city centre of Aleppo, Syria",
-      "summary": "Ancient City of Aleppo — UNESCO World Heritage Site · Historic city centre of Aleppo, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Aleppo",
-      "notability": 90
-    },
-    {
-      "id": "syria-ancient-city-of-damascus",
-      "name": "Ancient City of Damascus",
-      "aliases": "Old city of Damascus",
-      "built": -2500,
-      "yearDisplay": "3rd millennium BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 33.511112,
-      "lng": 36.30639,
-      "location": "Syria, Asia",
-      "condition": "UNESCO World Heritage Site · Historic city centre in Damascus, Syria",
-      "summary": "Ancient City of Damascus — UNESCO World Heritage Site · Historic city centre in Damascus, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_city_of_Damascus",
-      "notability": 82
-    },
-    {
       "id": "syria-arpad",
       "name": "Arpad",
       "aliases": "Arpad, Syria",
@@ -596,26 +1185,6 @@
       "summary": "Arwad — Island in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arwad",
       "notability": 83
-    },
-    {
-      "id": "syria-bab-sharqi",
-      "name": "Bab Sharqi",
-      "built": 200,
-      "yearDisplay": "c. 200",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.509444,
-      "lng": 36.317778,
-      "location": "Syria, Asia",
-      "condition": "Ancient city gate of Damascus",
-      "summary": "Bab Sharqi — Ancient city gate of Damascus in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Sharqi",
-      "notability": 42
     },
     {
       "id": "syria-bab-tuma",
@@ -676,27 +1245,6 @@
       "notability": 45
     },
     {
-      "id": "syria-bara",
-      "name": "Bara",
-      "aliases": "Bara, Syria",
-      "built": 350,
-      "yearDisplay": "4th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 35.683333,
-      "lng": 36.533333,
-      "location": "Syria, Asia",
-      "condition": "One of the former \"Dead Cities\" in northwestern Syria",
-      "summary": "Bara — One of the former \"Dead Cities\" in northwestern Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bara,_Syria",
-      "notability": 44
-    },
-    {
       "id": "syria-barisha",
       "name": "Barisha",
       "aliases": "Barisha, Harem District",
@@ -718,67 +1266,6 @@
       "notability": 41
     },
     {
-      "id": "syria-bosra",
-      "name": "Bosra",
-      "built": 150,
-      "yearDisplay": "2nd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 32.516667,
-      "lng": 36.483333,
-      "location": "Syria, Asia",
-      "condition": "UNESCO World Heritage Site · Town in Daraa, Syria",
-      "summary": "Bosra — UNESCO World Heritage Site · Town in Daraa, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bosra",
-      "notability": 122
-    },
-    {
-      "id": "syria-central-synagogue-of-aleppo",
-      "name": "Central Synagogue of Aleppo",
-      "built": 850,
-      "yearDisplay": "9th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 36.20196,
-      "lng": 37.1497,
-      "location": "Syria, Asia",
-      "condition": "Synagogue in Syria",
-      "summary": "Central Synagogue of Aleppo — Synagogue in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Synagogue_of_Aleppo",
-      "notability": 40
-    },
-    {
-      "id": "syria-chagar-bazar",
-      "name": "Chagar Bazar",
-      "built": -6000,
-      "yearDisplay": "c. 6000 BC",
-      "ruinedYear": -1999,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.874497,
-      "lng": 40.89817,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Chagar Bazar — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chagar_Bazar",
-      "notability": 39
-    },
-    {
       "id": "syria-circesium",
       "name": "Circesium",
       "built": 1850,
@@ -797,49 +1284,6 @@
       "summary": "Circesium — Archaeological site in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Circesium",
       "notability": 40
-    },
-    {
-      "id": "syria-citadel-of-salah-ed-din",
-      "name": "Citadel of Salah Ed-Din",
-      "aliases": "Sahyun Castle",
-      "built": 950,
-      "yearDisplay": "10th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 35.595833,
-      "lng": 36.057222,
-      "location": "Syria, Asia",
-      "condition": "Medieval castle in northwestern Syria",
-      "summary": "Citadel of Salah Ed-Din — Medieval castle in northwestern Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sahyun_Castle",
-      "notability": 77
-    },
-    {
-      "id": "syria-dead-cities",
-      "name": "Dead Cities",
-      "built": 50,
-      "yearDisplay": "1st–7th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 36.334167,
-      "lng": 36.844167,
-      "location": "Syria, Asia",
-      "condition": "UNESCO World Heritage Site · Group of abandoned settlements in northwest Syria",
-      "summary": "Dead Cities — UNESCO World Heritage Site · Group of abandoned settlements in northwest Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dead_Cities",
-      "notability": 103
     },
     {
       "id": "syria-deir-ez-zor-camps",
@@ -880,47 +1324,6 @@
       "summary": "Emar — Archaeological site in northern Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Emar",
       "notability": 52
-    },
-    {
-      "id": "syria-great-mosque-of-aleppo",
-      "name": "Great Mosque of Aleppo",
-      "built": 715,
-      "yearDisplay": "715",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 36.199492,
-      "lng": 37.156911,
-      "location": "Syria, Asia",
-      "condition": "Mosque in Syria",
-      "summary": "Great Mosque of Aleppo — Mosque in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Aleppo",
-      "notability": 79
-    },
-    {
-      "id": "syria-hamoukar",
-      "name": "Hamoukar",
-      "built": -4500,
-      "yearDisplay": "4500 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.811944,
-      "lng": 41.955833,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Hamoukar — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamoukar",
-      "notability": 47
     },
     {
       "id": "syria-jabiyah",
@@ -1049,26 +1452,6 @@
       "notability": 81
     },
     {
-      "id": "syria-mariamite-cathedral-of-damascus",
-      "name": "Mariamite Cathedral of Damascus",
-      "built": 150,
-      "yearDisplay": "2nd century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.509444,
-      "lng": 36.311389,
-      "location": "Syria, Asia",
-      "condition": "Patriarchal cathedral in Damascus",
-      "summary": "Mariamite Cathedral of Damascus — Patriarchal cathedral in Damascus, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariamite_Cathedral_of_Damascus",
-      "notability": 50
-    },
-    {
       "id": "syria-marjeh-square",
       "name": "Marjeh Square",
       "built": 1850,
@@ -1109,46 +1492,6 @@
       "notability": 47
     },
     {
-      "id": "syria-monastery-of-saint-moses-the-abyssinian",
-      "name": "Monastery of Saint Moses the Abyssinian",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.021728,
-      "lng": 36.842344,
-      "location": "Syria, Asia",
-      "condition": "Former Syriac Orthodox and current Syriac Catholic monastery in Syria",
-      "summary": "Monastery of Saint Moses the Abyssinian — Former Syriac Orthodox and current Syriac Catholic monastery in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Moses_the_Abyssinian",
-      "notability": 40
-    },
-    {
-      "id": "syria-norias-of-hama",
-      "name": "Norias of Hama",
-      "built": 1361,
-      "yearDisplay": "1361",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.135278,
-      "lng": 36.753056,
-      "location": "Syria, Asia",
-      "condition": "Group of norias in Syria",
-      "summary": "Norias of Hama — Group of norias in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norias_of_Hama",
-      "notability": 49
-    },
-    {
       "id": "syria-our-lady-of-the-assumption-cathedral",
       "name": "Our Lady of the Assumption Cathedral",
       "aliases": "Cathedral of Our Lady of the Dormition",
@@ -1168,27 +1511,6 @@
       "summary": "Our Lady of the Assumption Cathedral — Melkite Greek Catholic cathedral in Damascus, Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Our_Lady_of_the_Dormition",
       "notability": 43
-    },
-    {
-      "id": "syria-palmyra",
-      "name": "Palmyra",
-      "built": -1800,
-      "yearDisplay": "2nd millennium BC",
-      "ruinedYear": 1929,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 34.550381,
-      "lng": 38.269791,
-      "location": "Syria, Asia",
-      "condition": "UNESCO World Heritage Site · Ancient city in Homs Governorate, Syria",
-      "summary": "Palmyra — UNESCO World Heritage Site · Ancient city in Homs Governorate, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palmyra",
-      "notability": 175
     },
     {
       "id": "syria-qalb-loze",
@@ -1271,26 +1593,6 @@
       "notability": 46
     },
     {
-      "id": "syria-resafa",
-      "name": "Resafa",
-      "built": -850,
-      "yearDisplay": "9th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 35.627778,
-      "lng": 38.756389,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Resafa — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Resafa",
-      "notability": 50
-    },
-    {
       "id": "syria-saidnaya",
       "name": "Saidnaya",
       "built": 1850,
@@ -1309,26 +1611,6 @@
       "summary": "Saidnaya — Village in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saidnaya",
       "notability": 50
-    },
-    {
-      "id": "syria-saint-anania-s-house",
-      "name": "Saint Anania's House",
-      "built": 450,
-      "yearDisplay": "5th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.511389,
-      "lng": 36.3175,
-      "location": "Syria, Asia",
-      "condition": "Church in Ancient City, Damascus, Syria",
-      "summary": "Saint Anania's House — Church in Ancient City, Damascus, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Ananias_House",
-      "notability": 39
     },
     {
       "id": "syria-saint-george-cathedral-in-damascus",
@@ -1370,45 +1652,6 @@
       "summary": "Salkhad — City in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Salkhad",
       "notability": 46
-    },
-    {
-      "id": "syria-sayyidah-ruqayya-mosque",
-      "name": "Sayyidah Ruqayya Mosque",
-      "aliases": "Sayyida Ruqayya Mosque",
-      "built": 1985,
-      "yearDisplay": "1985",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.513333,
-      "lng": 36.307222,
-      "location": "Syria, Asia",
-      "condition": "Shrine of Ruqayya bint Husayn in Damascus, Syria",
-      "summary": "Sayyidah Ruqayya Mosque — Shrine of Ruqayya bint Husayn in Damascus, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sayyida_Ruqayya_Mosque",
-      "notability": 41
-    },
-    {
-      "id": "syria-serjilla",
-      "name": "Serjilla",
-      "built": 473,
-      "yearDisplay": "c. 473",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 35.6925,
-      "lng": 36.485278,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site",
-      "summary": "Serjilla — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Serjilla",
-      "notability": 41
     },
     {
       "id": "syria-shahba",
@@ -1472,46 +1715,6 @@
       "notability": 88
     },
     {
-      "id": "syria-tell-abu-hureyra",
-      "name": "Tell Abu Hureyra",
-      "built": -11000,
-      "yearDisplay": "c. 11000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 35.8667,
-      "lng": 38.4,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Tell Abu Hureyra — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Abu_Hureyra",
-      "notability": 55
-    },
-    {
-      "id": "syria-tell-aswad",
-      "name": "Tell Aswad",
-      "built": -8700,
-      "yearDisplay": "c. 8700 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.4,
-      "lng": 36.55,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Tell Aswad — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Aswad",
-      "notability": 37
-    },
-    {
       "id": "syria-tell-bi-a",
       "name": "Tell Bi'a",
       "aliases": "Tuttul",
@@ -1531,66 +1734,6 @@
       "summary": "Tell Bi'a — Archaeological site in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tuttul",
       "notability": 46
-    },
-    {
-      "id": "syria-tell-halaf",
-      "name": "Tell Halaf",
-      "built": -6100,
-      "yearDisplay": "c. 6100 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.826785,
-      "lng": 40.03967,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Tell Halaf — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Halaf",
-      "notability": 54
-    },
-    {
-      "id": "syria-tell-leilan",
-      "name": "Tell Leilan",
-      "built": -5000,
-      "yearDisplay": "5000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.9572,
-      "lng": 41.5053,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Tell Leilan — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Leilan",
-      "notability": 51
-    },
-    {
-      "id": "syria-tell-qaramel",
-      "name": "Tell Qaramel",
-      "built": -10650,
-      "yearDisplay": "10650 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.378,
-      "lng": 37.275,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in Syria",
-      "summary": "Tell Qaramel — Archaeological site in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Qaramel",
-      "notability": 49
     },
     {
       "id": "syria-tell-rifaat",
@@ -1632,66 +1775,6 @@
       "summary": "Tell el Fakhariya — Archaeological site in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tell_Fekheriye",
       "notability": 39
-    },
-    {
-      "id": "syria-temple-of-baalshamin",
-      "name": "Temple of Baalshamin",
-      "built": 131,
-      "yearDisplay": "131",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 34.553297,
-      "lng": 38.270467,
-      "location": "Syria, Asia",
-      "condition": "Temple in Palmyra, Syria",
-      "summary": "Temple of Baalshamin — Temple in Palmyra, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Baalshamin",
-      "notability": 56
-    },
-    {
-      "id": "syria-temple-of-bel",
-      "name": "Temple of Bel",
-      "built": 32,
-      "yearDisplay": "32",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 34.547,
-      "lng": 38.274,
-      "location": "Syria, Asia",
-      "condition": "Ruins of a temple to Bel located in Palmyra, Syria",
-      "summary": "Temple of Bel — Ruins of a temple to Bel located in Palmyra, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Bel",
-      "notability": 68
-    },
-    {
-      "id": "syria-temple-of-jupiter-damascus",
-      "name": "Temple of Jupiter, Damascus",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.5116,
-      "lng": 36.3038,
-      "location": "Syria, Asia",
-      "condition": "Roman temple of Damascus",
-      "summary": "Temple of Jupiter, Damascus — Roman temple of Damascus in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Jupiter,_Damascus",
-      "notability": 44
     },
     {
       "id": "syria-terqa",
@@ -1756,26 +1839,6 @@
       "notability": 52
     },
     {
-      "id": "syria-banias",
-      "name": "Banias",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.247222,
-      "lng": 35.693889,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in the Golan Heights, Syria",
-      "summary": "Banias — Archaeological site in the Golan Heights, Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banias",
-      "notability": 58
-    },
-    {
       "id": "syria-bethsaida",
       "name": "Bethsaida",
       "built": 1850,
@@ -1795,68 +1858,6 @@
       "summary": "Bethsaida — Archaeological site in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bethsaida",
       "notability": 86
-    },
-    {
-      "id": "syria-caesarea-philippi",
-      "name": "Caesarea Philippi",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 33.246111,
-      "lng": 35.693333,
-      "location": "Syria, Asia",
-      "condition": "Ancient Roman city in Syria",
-      "summary": "Caesarea Philippi — Ancient Roman city in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caesarea_Philippi",
-      "notability": 46
-    },
-    {
-      "id": "syria-gamla",
-      "name": "Gamla",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 32.902778,
-      "lng": 35.740556,
-      "location": "Syria, Asia",
-      "condition": "Archaeological site in the occupied Golan Heights in Syria",
-      "summary": "Gamla — Archaeological site in the occupied Golan Heights in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gamla",
-      "notability": 49
-    },
-    {
-      "aliases": "Nimrod Castle",
-      "id": "syria-nimrod-fortress",
-      "name": "Nimrod Fortress",
-      "built": 1228,
-      "yearDisplay": "1228",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "nature"
-      ],
-      "era": "medieval",
-      "lat": 33.252778,
-      "lng": 35.714722,
-      "location": "Syria, Asia",
-      "condition": "Medieval fortress situated in the occupied Golan Heights in Syria",
-      "summary": "Nimrod Fortress — Medieval fortress situated in the occupied Golan Heights in Syria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nimrod_Castle",
-      "notability": 44
     },
     {
       "id": "syria-rujm-el-hiri",
@@ -2152,6 +2153,25 @@
       "summary": "National Library of Syria — National library of Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Syria",
       "notability": 39
+    },
+    {
+      "id": "syria-sayyidah-ruqayya-mosque",
+      "name": "Sayyidah Ruqayya Mosque",
+      "aliases": "Sayyida Ruqayya Mosque",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.513333,
+      "lng": 36.307222,
+      "location": "Syria, Asia",
+      "condition": "Shrine of Ruqayya bint Husayn in Damascus, Syria",
+      "summary": "Sayyidah Ruqayya Mosque — Shrine of Ruqayya bint Husayn in Damascus, Syria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sayyida_Ruqayya_Mosque",
+      "notability": 41
     },
     {
       "id": "syria-people-s-palace-damascus",

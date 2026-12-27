@@ -18,6 +18,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from .export_atlas import FUTURE_TEXTS
+from .facts import lines as fact_lines, load_facts
 from .naming import _TAKES_THE, FULL_REGION_NAMES
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +28,7 @@ TEMPLATE = ROOT / "templates" / "place.html"
 LIST_TEMPLATE = ROOT / "templates" / "places.html"  # of a country, and of all countries
 SITE = "https://pictureatlas.org"  # the address that search engines and link previews get
 PHOTO_WIDTHS = (960, 330)  # sizes that Wikimedia has ready
+COLLECTIONS_FILE = ROOT / "static" / "collections.json"
 NEAR = 6
 SAME_TIME = 6  # built around the same time in the country, within so many years:
 SAME_TIME_YEARS = 60
@@ -142,6 +144,9 @@ class PlacePages:
         self.pages = {title: page for title, page in stored.items() if title in self.places}
         self.by_slug = {page["slug"]: title for title, page in self.pages.items()}
         self.template = TEMPLATE.read_text(encoding="utf-8")
+        self.facts = load_facts()
+        self.collections = json.loads(COLLECTIONS_FILE.read_text(encoding="utf-8")) if COLLECTIONS_FILE.exists() else []
+        self.by_id = {place["id"]: title for title, place in self.places.items()}
         self.list_template = LIST_TEMPLATE.read_text(encoding="utf-8")
         self.countries = defaultdict(list)  # the best known first
         for title in sorted(self.pages, key=lambda title: (-self.places[title]["notability"], title)):
@@ -201,7 +206,7 @@ class PlacePages:
 
     def addresses(self) -> list[str]:
         """Every page, for the list that search engines get"""
-        return ["/", "/countries", *(f"/country/{slug}" for slug in sorted(self.countries)), *(f"/place/{slug}" for slug in sorted(self.by_slug))]
+        return ["/", "/countries", "/collections", *(f"/collection/{one['slug']}" for one in self.collections), *(f"/country/{slug}" for slug in sorted(self.countries)), *(f"/place/{slug}" for slug in sorted(self.by_slug))]
 
     def sitemap(self) -> str:
         rows = "\n".join(f"<url><loc>{SITE}{address}</loc></url>" for address in self.addresses())
@@ -235,6 +240,39 @@ class PlacePages:
                 else f"{known} in {where}, with photos and on the map."
             ),
             "address": f"{SITE}/country/{slug}", "image": e(image), "map": f"/#world/{slug}", "lists": lists,
+        })
+
+    def render_collection(self, slug: str) -> str | None:
+        one = next((one for one in self.collections if one["slug"] == slug), None)
+        if not one:
+            return None
+        cards = []
+        for id_, *number in one["places"]:
+            title = self.by_id[id_]
+            place = self.places[title]
+            note = " · ".join([*number, place["country"]])
+            if title in self.pages:
+                cards.append(self.card(title, note))
+            else:
+                cards.append(f'<li><a href="{html.escape(map_link(place))}"><span><b>{html.escape(place["name"])}</b><small>{html.escape(note)}</small></span></a></li>')
+        rows = "\n        ".join(cards)
+        return self.fill(self.list_template, {
+            "title": html.escape(one["name"]), "description": html.escape(one["text"]), "address": f"{SITE}/collection/{slug}",
+            "image": html.escape(photo_url(self.pages[self.by_id[one["coverId"]]], PHOTO_WIDTHS[0])), "map": f"/#world?kind=c-{slug}",
+            "lists": f'<section>\n      <ul class="cards">\n        {rows}\n      </ul>\n    </section>',
+        })
+
+    def render_collections(self) -> str:
+        groups = defaultdict(list)
+        for one in self.collections:
+            photo = photo_url(self.pages[self.by_id[one["coverId"]]], PHOTO_WIDTHS[1])
+            groups[one["group"]].append(
+                f'<li><a href="/collection/{one["slug"]}"><img src="{html.escape(photo)}" alt="" loading="lazy" /><span><b>{html.escape(one["name"])}</b><small>{len(one["places"])} places</small></span></a></li>'
+            )
+        lists = "\n    ".join(f'<section>\n      <h2>{html.escape(name)}</h2>\n      <ul class="cards">\n        ' + "\n        ".join(cards) + "\n      </ul>\n    </section>" for name, cards in groups.items())
+        return self.fill(self.list_template, {
+            "title": "Collections of landmarks", "description": "The tallest, the highest, the oldest, and the most remarkable places in the world, with photos and on the map.",
+            "address": f"{SITE}/collections", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "lists": lists,
         })
 
     def render_countries(self) -> str:
@@ -304,6 +342,7 @@ class PlacePages:
             "what": e(what[:1].upper() + what[1:]),
             "description": e(re.sub(r"\s+", " ", text)[:300]),
             "text": e(text),
+            "facts": f'<p class="measures">{e(" · ".join(facts))}</p>\n        ' if (facts := fact_lines(self.facts.get(title, {}))) else "",
             "wikipedia": e(place["wikipediaUrl"]),
             "address": f"{SITE}/place/{slug}",
             "image": e(large or f"{SITE}/preview.jpg?v=2"),

@@ -2,7 +2,7 @@
   "slug": "tonga",
   "name": "Tonga",
   "nation": "Oceania",
-  "tagline": "Oceania · 17 Notable Landmarks",
+  "tagline": "Oceania · 18 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Tonga (Oceania) in 3D.",
   "bbox": [
     -175.3624,
@@ -81,27 +81,6 @@
       "summary": "'Ene'io Botanical Garden — Botanical garden in Tonga.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/ʻEneʻio_Botanical_Garden",
       "notability": 21
-    },
-    {
-      "id": "tonga-basilica-of-st-anthony-of-padua",
-      "name": "Basilica of St. Anthony of Padua",
-      "aliases": "Basilica of St. Anthony of Padua, Tonga",
-      "built": 1980,
-      "yearDisplay": "1980",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": -21.136667,
-      "lng": -175.201944,
-      "location": "Tonga, Oceania",
-      "condition": "Church in Nukualofa, Tonga",
-      "summary": "Basilica of St. Anthony of Padua — Church in Nukualofa, Tonga.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_St._Anthony_of_Padua,_Tonga",
-      "notability": 22
     },
     {
       "id": "tonga-church-of-tonga",
@@ -364,6 +343,26 @@
       "notability": 20
     },
     {
+      "id": "tonga-hunga-tonga-hunga-ha-apai",
+      "name": "Hunga Tonga–Hunga Haʻapai",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.545,
+      "lng": -175.3925,
+      "location": "Tonga, Oceania",
+      "condition": "Volcano in Tonga",
+      "summary": "Hunga Tonga–Hunga Haʻapai — Volcano in Tonga.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hunga_Tonga–Hunga_Haʻapai",
+      "notability": 65
+    },
+    {
       "id": "tonga-international-dateline-hotel",
       "name": "International Dateline Hotel",
       "built": 1964,
@@ -380,6 +379,27 @@
       "summary": "International Dateline Hotel — Hotel in Nukuʻalofa, Tonga.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Dateline_Hotel",
       "notability": 19
+    },
+    {
+      "id": "tonga-basilica-of-st-anthony-of-padua",
+      "name": "Basilica of St. Anthony of Padua",
+      "aliases": "Basilica of St. Anthony of Padua, Tonga",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": -21.136667,
+      "lng": -175.201944,
+      "location": "Tonga, Oceania",
+      "condition": "Church in Nukualofa, Tonga",
+      "summary": "Basilica of St. Anthony of Padua — Church in Nukualofa, Tonga.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_St._Anthony_of_Padua,_Tonga",
+      "notability": 22
     },
     {
       "id": "tonga-al-khadeejah-mosque",

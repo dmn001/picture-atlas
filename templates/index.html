@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0a1017" />
   <title>Picture Atlas | 3D World Landmarks Map</title>
-  <meta name="description" content="Explore 53,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
+  <meta name="description" content="Explore 54,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
   <link rel="canonical" href="https://pictureatlas.org/" />
   <link rel="icon" type="image/png" href="{{ url_for('static', filename='icon-64.png') }}?v=1" />
   <link rel="apple-touch-icon" href="{{ url_for('static', filename='icon-180.png') }}?v=1" />
@@ -18,7 +18,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Picture Atlas" />
   <meta property="og:title" content="Picture Atlas | 3D World Landmarks Map" />
-  <meta property="og:description" content="Explore 53,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
+  <meta property="og:description" content="Explore 54,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
   <meta property="og:url" content="https://pictureatlas.org/" />
   <meta property="og:image" content="https://pictureatlas.org/preview.jpg?v=2" />
   <meta property="og:image:width" content="1200" />
@@ -26,7 +26,7 @@
   <meta property="og:image:alt" content="Picture Atlas: a globe full of landmarks, with photos of five of them joined to their places" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Picture Atlas | 3D World Landmarks Map" />
-  <meta name="twitter:description" content="Explore 53,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
+  <meta name="twitter:description" content="Explore 54,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
   <meta name="twitter:image" content="https://pictureatlas.org/preview.jpg?v=2" />
 
   <script>
@@ -57,7 +57,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=74" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=75" />
 </head>
 <body>
   <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
@@ -223,6 +223,10 @@
           <button id="hoverCardsBtn" class="action-btn switch" type="button" title="Open the card of a place when the mouse rests on it. Off: click a place to open its card">Hover cards</button>
         </div>
 
+        <button id="collectionsBtn" class="action-btn collections-btn" type="button" aria-controls="collectionsPanel" aria-expanded="false" aria-label="Collections" title="Tallest skyscrapers, natural wonders, castles and more">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg>
+          <span class="bar-label">Collections</span>
+        </button>
         <button id="todayBtn" class="action-btn today-btn hidden" type="button">
           <span class="today-tile" aria-hidden="true"></span>
           <span class="bar-label">Today</span>
@@ -314,6 +318,10 @@
         <span class="tour-progress" aria-hidden="true"><span id="tourProgress"></span></span>
       </div>
 
+      <!-- Lists of places by theme, and the one that is on -->
+      <section id="collectionsPanel" class="favorites-panel collections-panel hidden" aria-label="Collections"></section>
+      <div id="collectionChip" class="collection-chip hidden"><b></b><button type="button" title="Show all places again" aria-label="Close this collection">×</button></div>
+
       <!-- Today's landmark, until it has been visited or closed. After that it is still in the bar -->
       <section id="todayCard" class="today-card hidden" aria-label="Today's landmark"></section>
 
@@ -402,6 +410,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=12"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=106"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=107"></script>
 </body>
 </html>

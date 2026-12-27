@@ -3,7 +3,7 @@
 [![CI](https://github.com/dmn001/picture-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/dmn001/picture-atlas/actions/workflows/ci.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
-Explore 53,000 landmarks in 236 countries and territories, on a map full of photos. Free, open source, and without an account.
+Explore 54,000 landmarks in 236 countries and territories, on a map full of photos. Free, open source, and without an account.
 
 **[Open the map: pictureatlas.org](https://pictureatlas.org)**
 
@@ -15,6 +15,7 @@ Explore 53,000 landmarks in 236 countries and territories, on a map full of phot
 
 - **Photos on the map.** The best-known places in view show their photo, on the map or around its edge, with a line to the exact spot. More places appear as you zoom in.
 - **Play history.** Watch the landmarks of the world, a country or a region appear in the order in which they were built, from 3500 BC to today, and on to what is being built now.
+- **Collections.** 36 lists, such as the tallest skyscrapers, the deepest lakes, castles, abandoned towns, and the buildings of Gaudí. Each has an address of its own to share.
 - **New.** Some 250 places that opened this year or last year, such as the Grand Egyptian Museum.
 - **Future.** About 400 places that are being built now, such as Jeddah Tower and High Speed 2, and when each should be ready. Railways and tunnels show their whole route.
 - **Country cards.** Flag, facts and best-known landmarks of each country, and the national anthem of most.

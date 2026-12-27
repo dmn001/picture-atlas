@@ -1,0 +1,73 @@
+{
+ "AT&T Stadium": {
+  "seats": 80000
+ },
+ "Cairo International Stadium": {
+  "seats": 75000
+ },
+ "Christ the Redeemer (statue)": {
+  "height": 38
+ },
+ "City of Rock": {
+  "seats": null
+ },
+ "Education City Stadium": {
+  "seats": 44667
+ },
+ "Eiffel Tower": {
+  "architects": [
+   "Stephen Sauvestre"
+  ]
+ },
+ "Empire State Building": {
+  "height": 443
+ },
+ "Estadio Azteca": {
+  "seats": 87523
+ },
+ "Hoover Dam": {
+  "height": 221
+ },
+ "Jinping-I Dam": {
+  "height": 305
+ },
+ "Lake Kucherla": {
+  "depth": null
+ },
+ "Lake Tanganyika": {
+  "depth": 1470
+ },
+ "Lake Titicaca": {
+  "depth": 281
+ },
+ "Lake Toba": {
+  "depth": 505
+ },
+ "Mjøsa": {
+  "depth": 453
+ },
+ "Mount Everest": {
+  "elevation": 8849
+ },
+ "Sagrada Família": {
+  "seats": null
+ },
+ "Spring Temple Buddha": {
+  "height": 153
+ },
+ "Statue of Liberty": {
+  "height": 93
+ },
+ "Sutong Yangtze River Bridge": {
+  "length": 8206
+ },
+ "The Link (building)": {
+  "height": null
+ },
+ "The Motherland Calls": {
+  "height": 85
+ },
+ "Ushiku Daibutsu": {
+  "height": 120
+ }
+}

@@ -2,7 +2,7 @@
   "slug": "india",
   "name": "India",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in India (Asia) in 3D.",
   "bbox": [
     68.165,
@@ -63,6 +63,48 @@
   ],
   "landmarks": [
     {
+      "id": "india-bhimbetka-rock-shelters",
+      "name": "Bhimbetka rock shelters",
+      "built": -10000,
+      "yearDisplay": "c. 10,000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 22.938633,
+      "lng": 77.614381,
+      "location": "India, Asia",
+      "condition": "30,000+ years old archaeological World Heritage site in Madhya Pradesh, India",
+      "summary": "Bhimbetka rock shelters — 30,000+ years old archaeological World Heritage site in Madhya Pradesh, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
+      "notability": 122
+    },
+    {
+      "id": "india-dholavira",
+      "name": "Dholavira",
+      "built": -2650,
+      "yearDisplay": "c. 2650 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 23.886111,
+      "lng": 70.216667,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site in Kutch, Gujarat in western India",
+      "summary": "Dholavira — UNESCO World Heritage Site · Archaeological site in Kutch, Gujarat in western India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dholavira",
+      "notability": 110
+    },
+    {
       "id": "india-lothal",
       "name": "Lothal",
       "built": -2400,
@@ -82,6 +124,111 @@
       "summary": "Lothal — Prominent city of the ancient Indus valley civilization (present-day Gujarat, India).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lothal",
       "notability": 89
+    },
+    {
+      "id": "india-vaishali",
+      "name": "Vaishali",
+      "built": -450,
+      "yearDisplay": "5th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.986594,
+      "lng": 85.125592,
+      "location": "India, Asia",
+      "condition": "Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India",
+      "summary": "Vaishali — Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
+      "notability": 78
+    },
+    {
+      "id": "india-bodhi-tree",
+      "name": "Bodhi tree",
+      "built": -288,
+      "yearDisplay": "288 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 24.695914,
+      "lng": 84.991469,
+      "location": "India, Asia",
+      "condition": "Sacred fig tree at the place where the Buddha found enlightenment",
+      "summary": "Bodhi tree — Sacred fig tree at the place where the Buddha found enlightenment in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodhi_tree",
+      "notability": 81
+    },
+    {
+      "id": "india-mahabodhi-temple",
+      "name": "Mahabodhi Temple",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 24.696004,
+      "lng": 84.991358,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India",
+      "summary": "Mahabodhi Temple — UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+      "notability": 133
+    },
+    {
+      "id": "india-sanchi-stupa",
+      "name": "Sanchi Stupa",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 23.479444,
+      "lng": 77.739722,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Buddhist complex, famous for its Great Stupa, in Madhya Pradesh, India",
+      "summary": "Sanchi Stupa — UNESCO World Heritage Site · Buddhist complex, famous for its Great Stupa, in Madhya Pradesh, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+      "notability": 120
+    },
+    {
+      "id": "india-sarnath",
+      "name": "Sarnath",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.381111,
+      "lng": 83.021389,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Town in Varanasi district, Uttar Pradesh, India",
+      "summary": "Sarnath — UNESCO World Heritage Site · Town in Varanasi district, Uttar Pradesh, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarnath",
+      "notability": 127
     },
     {
       "id": "india-ajanta-caves",
@@ -126,6 +273,48 @@
       "notability": 70
     },
     {
+      "id": "india-nalanda-mahavihara",
+      "name": "Nalanda mahavihara",
+      "built": 427,
+      "yearDisplay": "427",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.136797,
+      "lng": 85.443828,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India",
+      "summary": "Nalanda mahavihara — UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+      "notability": 139
+    },
+    {
+      "id": "india-hill-forts-of-rajasthan",
+      "name": "Hill Forts of Rajasthan",
+      "built": 450,
+      "yearDisplay": "5th–18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 24.883306,
+      "lng": 74.646111,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site in India",
+      "summary": "Hill Forts of Rajasthan — UNESCO World Heritage Site in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_Forts_of_Rajasthan",
+      "notability": 104
+    },
+    {
       "id": "india-iron-pillar-of-delhi",
       "name": "Iron pillar of Delhi",
       "built": 500,
@@ -166,6 +355,71 @@
       "summary": "Padmanabhaswamy Temple — Temple in Thiruvananthapuram, Kerala, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Padmanabhaswamy_Temple",
       "notability": 70
+    },
+    {
+      "id": "india-ellora-caves",
+      "name": "Ellora Caves",
+      "built": 600,
+      "yearDisplay": "600–1000",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "medieval",
+      "lat": 20.026389,
+      "lng": 75.179167,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India",
+      "summary": "Ellora Caves — UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ellora_Caves",
+      "notability": 144
+    },
+    {
+      "id": "india-chittorgarh-fort",
+      "name": "Chittorgarh Fort",
+      "aliases": "Chittor Fort",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 24.887222,
+      "lng": 74.646944,
+      "location": "India, Asia",
+      "condition": "Historic fort in Rajasthan, India",
+      "summary": "Chittorgarh Fort — Historic fort in Rajasthan, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chittor_Fort",
+      "notability": 76
+    },
+    {
+      "id": "india-group-of-monuments-at-mahabalipuram",
+      "name": "Group of monuments at Mahabalipuram",
+      "built": 750,
+      "yearDisplay": "7th–8th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 12.616667,
+      "lng": 80.191667,
+      "location": "India, Asia",
+      "condition": "UNESCO world heritage site at Mahabalipuram, Tamil Nadu, India",
+      "summary": "Group of monuments at Mahabalipuram — UNESCO world heritage site at Mahabalipuram, Tamil Nadu, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
+      "notability": 87
     },
     {
       "id": "india-kailasa-temple-ellora",
@@ -210,6 +464,27 @@
       "notability": 111
     },
     {
+      "id": "india-ranganathaswamy-temple-srirangam",
+      "name": "Ranganathaswamy Temple, Srirangam",
+      "built": 950,
+      "yearDisplay": "10th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 10.8621,
+      "lng": 78.6901,
+      "location": "India, Asia",
+      "condition": "Hindu temple in Tamil Nadu, India",
+      "summary": "Ranganathaswamy Temple, Srirangam — Hindu temple in Tamil Nadu, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
+      "notability": 73
+    },
+    {
       "id": "india-prahadisvarar-temple",
       "name": "Brihadisvara Temple",
       "aliases": "Prahadisvarar Temple",
@@ -230,6 +505,133 @@
       "summary": "Brihadisvara Temple — 11th century Tamil Chola Dynasty Temple and UNESCO World Heritage Site in India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Brihadisvara_Temple",
       "notability": 102
+    },
+    {
+      "id": "india-golconda",
+      "name": "Golconda",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 17.383336,
+      "lng": 78.404169,
+      "location": "India, Asia",
+      "condition": "Fortified citadel and former city in central Hyderabad, Telangana, India",
+      "summary": "Golconda — Fortified citadel and former city in central Hyderabad, Telangana, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golconda",
+      "notability": 85
+    },
+    {
+      "id": "india-khajuraho-group-of-monuments",
+      "name": "Khajuraho Group of Monuments",
+      "built": 1050,
+      "yearDisplay": "10th–11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 24.85,
+      "lng": 79.933333,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Historical temples located in India",
+      "summary": "Khajuraho Group of Monuments — UNESCO World Heritage Site · Historical temples located in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+      "notability": 98
+    },
+    {
+      "id": "india-rani-ki-vav",
+      "name": "Rani ki Vav",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 23.85892,
+      "lng": 72.10162,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Stepwell in Patan, Gujarat built during the reign of the Chaulukya king Bhima",
+      "summary": "Rani ki Vav — UNESCO World Heritage Site · Stepwell in Patan, Gujarat built during the reign of the Chaulukya king Bhima in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+      "notability": 111
+    },
+    {
+      "id": "india-sabarimala-temple-complex",
+      "name": "Sabarimala temple complex",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 9.4375,
+      "lng": 77.0805,
+      "location": "India, Asia",
+      "condition": "Temple complex in Pathanamthitta District, Kerala, India",
+      "summary": "Sabarimala temple complex — Temple complex in Pathanamthitta District, Kerala, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sabarimala_Temple",
+      "notability": 75
+    },
+    {
+      "id": "india-great-living-chola-temples",
+      "name": "Great Living Chola Temples",
+      "built": 1150,
+      "yearDisplay": "11th–12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 10.783056,
+      "lng": 79.1325,
+      "location": "India, Asia",
+      "condition": "10th to 12th centuries shaivism Hindu temples, UNESCO World Heritage sites situated in India",
+      "summary": "Great Living Chola Temples — 10th to 12th centuries shaivism Hindu temples, UNESCO World Heritage sites situated in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Living_Chola_Temples",
+      "notability": 104
+    },
+    {
+      "id": "india-jagannath-temple",
+      "name": "Jagannath Temple",
+      "aliases": "Jagannath Temple, Puri",
+      "built": 1161,
+      "yearDisplay": "1161",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 19.804722,
+      "lng": 85.818333,
+      "location": "India, Asia",
+      "condition": "Temple at Puri, Odisha",
+      "summary": "Jagannath Temple — Temple at Puri, Odisha, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",
+      "notability": 82
     },
     {
       "id": "india-meenakshi-temple",
@@ -272,6 +674,132 @@
       "summary": "Konark Sun Temple — 13th century Surya Temple and UNESCO world heritage site in Odisha, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Konark_Sun_Temple",
       "notability": 124
+    },
+    {
+      "id": "india-ramappa-temple",
+      "name": "Ramappa Temple",
+      "built": 1213,
+      "yearDisplay": "1213",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 18.259444,
+      "lng": 79.9425,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · 13th century Kakatiya temple in Telangana",
+      "summary": "Ramappa Temple — UNESCO World Heritage Site · 13th century Kakatiya temple in Telangana, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramappa_Temple",
+      "notability": 96
+    },
+    {
+      "id": "india-qutb-minar",
+      "name": "Qutb Minar",
+      "built": 1220,
+      "yearDisplay": "1199–1220",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 28.524355,
+      "lng": 77.185248,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India",
+      "summary": "Qutb Minar — UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qutb_Minar",
+      "notability": 141
+    },
+    {
+      "id": "india-sacred-ensembles-of-the-hoysalas",
+      "name": "Sacred Ensembles of the Hoysalas",
+      "built": 1250,
+      "yearDisplay": "12th–13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 13.212453,
+      "lng": 75.994072,
+      "location": "India, Asia",
+      "condition": "World Heritage Site in India",
+      "summary": "Sacred Ensembles of the Hoysalas — World Heritage Site in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Ensembles_of_the_Hoysalas",
+      "notability": 75
+    },
+    {
+      "id": "india-hampi",
+      "name": "Hampi",
+      "built": 1336,
+      "yearDisplay": "1336–1570",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 15.334547,
+      "lng": 76.462162,
+      "location": "India, Asia",
+      "condition": "Ancient and medieval monuments, a UNESCO World Heritage Site in Karnataka, India",
+      "summary": "Hampi — Ancient and medieval monuments, a UNESCO World Heritage Site in Karnataka, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hampi",
+      "notability": 136
+    },
+    {
+      "id": "india-mehrangarh-fort",
+      "name": "Mehrangarh Fort",
+      "built": 1459,
+      "yearDisplay": "1459",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 26.298056,
+      "lng": 73.018889,
+      "location": "India, Asia",
+      "condition": "Fort in Jodhpur, Rajasthan, India",
+      "summary": "Mehrangarh Fort — Fort in Jodhpur, Rajasthan, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mehrangarh",
+      "notability": 73
+    },
+    {
+      "id": "india-churches-and-convents-of-goa",
+      "name": "Churches and convents of Goa",
+      "built": 1550,
+      "yearDisplay": "16th–18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 15.5024,
+      "lng": 73.9117,
+      "location": "India, Asia",
+      "condition": "Indian World Heritage site",
+      "summary": "Churches and convents of Goa — Indian World Heritage site in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa",
+      "notability": 74
     },
     {
       "id": "india-humayun-s-tomb",
@@ -443,27 +971,6 @@
       "notability": 71
     },
     {
-      "id": "india-taj-mahal",
-      "name": "Taj Mahal",
-      "built": 1653,
-      "yearDisplay": "1631–1653",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 27.175,
-      "lng": 78.041944,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Marble mausoleum in Agra, India",
-      "summary": "Taj Mahal — UNESCO World Heritage Site · Marble mausoleum in Agra, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taj_Mahal",
-      "notability": 263
-    },
-    {
       "id": "india-red-fort",
       "name": "Red Fort",
       "built": 1648,
@@ -483,6 +990,48 @@
       "summary": "Red Fort — UNESCO World Heritage Site · Historic fortress in Delhi, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Fort",
       "notability": 143
+    },
+    {
+      "id": "india-maratha-military-landscapes-of-india",
+      "name": "Maratha Military Landscapes of India",
+      "built": 1650,
+      "yearDisplay": "17th–19th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 20.7225,
+      "lng": 73.9425,
+      "location": "India, Asia",
+      "condition": "World Heritage Site in India",
+      "summary": "Maratha Military Landscapes of India — World Heritage Site in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maratha_Military_Landscapes_of_India",
+      "notability": 76
+    },
+    {
+      "id": "india-taj-mahal",
+      "name": "Taj Mahal",
+      "built": 1653,
+      "yearDisplay": "1631–1653",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 27.175,
+      "lng": 78.041944,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Marble mausoleum in Agra, India",
+      "summary": "Taj Mahal — UNESCO World Heritage Site · Marble mausoleum in Agra, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taj_Mahal",
+      "notability": 263
     },
     {
       "id": "india-gol-gumbaz",
@@ -525,6 +1074,27 @@
       "summary": "Jama Masjid, Delhi — Mosque in Delhi, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi",
       "notability": 101
+    },
+    {
+      "id": "india-bibi-ka-maqbara",
+      "name": "Bibi Ka Maqbara",
+      "built": 1668,
+      "yearDisplay": "1668",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 19.901389,
+      "lng": 75.320833,
+      "location": "India, Asia",
+      "condition": "Tomb in Chhatrapati Sambhajinagar, Maharashtra",
+      "summary": "Bibi Ka Maqbara — Tomb in Chhatrapati Sambhajinagar, Maharashtra, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+      "notability": 72
     },
     {
       "id": "india-jantar-mantar-q2045115",
@@ -592,6 +1162,27 @@
       "notability": 110
     },
     {
+      "id": "india-kashi-vishwanath-temple",
+      "name": "Kashi Vishwanath Temple",
+      "built": 1780,
+      "yearDisplay": "1780",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 25.310775,
+      "lng": 83.010614,
+      "location": "India, Asia",
+      "condition": "Hindu temple in Varanasi, Uttar Pradesh, India",
+      "summary": "Kashi Vishwanath Temple — Hindu temple in Varanasi, Uttar Pradesh, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+      "notability": 77
+    },
+    {
       "id": "india-hawa-mahal",
       "name": "Hawa Mahal",
       "built": 1799,
@@ -654,68 +1245,6 @@
       "notability": 70
     },
     {
-      "id": "india-bhimbetka-rock-shelters",
-      "name": "Bhimbetka rock shelters",
-      "built": -10000,
-      "yearDisplay": "c. 10,000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 22.938633,
-      "lng": 77.614381,
-      "location": "India, Asia",
-      "condition": "30,000+ years old archaeological World Heritage site in Madhya Pradesh, India",
-      "summary": "Bhimbetka rock shelters — 30,000+ years old archaeological World Heritage site in Madhya Pradesh, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters",
-      "notability": 122
-    },
-    {
-      "id": "india-bibi-ka-maqbara",
-      "name": "Bibi Ka Maqbara",
-      "built": 1668,
-      "yearDisplay": "1668",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 19.901389,
-      "lng": 75.320833,
-      "location": "India, Asia",
-      "condition": "Tomb in Chhatrapati Sambhajinagar, Maharashtra",
-      "summary": "Bibi Ka Maqbara — Tomb in Chhatrapati Sambhajinagar, Maharashtra, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
-      "notability": 72
-    },
-    {
-      "id": "india-buddh-international-circuit",
-      "name": "Buddh International Circuit",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 28.350556,
-      "lng": 77.535,
-      "location": "India, Asia",
-      "condition": "Motorsport track in India",
-      "summary": "Buddh International Circuit — Motorsport track in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddh_International_Circuit",
-      "notability": 79
-    },
-    {
       "id": "india-champaner-pavagadh-archaeological-park",
       "name": "Champaner-Pavagadh Archaeological Park",
       "built": 1850,
@@ -735,345 +1264,6 @@
       "summary": "Champaner-Pavagadh Archaeological Park — UNESCO World Heritage Site located in Panchmahal district in Gujarat, India, around the historical city of Champaner, a city which was built by Sultan Mahmud Begada of Gujarat.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Champaner-Pavagadh_Archaeological_Park",
       "notability": 98
-    },
-    {
-      "id": "india-chhatrapati-shivaji-terminus",
-      "name": "Chhatrapati Shivaji Terminus",
-      "built": 1887,
-      "yearDisplay": "1878–1887",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 18.9398,
-      "lng": 72.8355,
-      "location": "India, Asia",
-      "condition": "Railway station and UNESCO World Heritage Site in Mumbai",
-      "summary": "Chhatrapati Shivaji Terminus — Railway station and UNESCO World Heritage Site in Mumbai, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus",
-      "notability": 122
-    },
-    {
-      "id": "india-chittorgarh-fort",
-      "name": "Chittorgarh Fort",
-      "aliases": "Chittor Fort",
-      "built": 650,
-      "yearDisplay": "7th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 24.887222,
-      "lng": 74.646944,
-      "location": "India, Asia",
-      "condition": "Historic fort in Rajasthan, India",
-      "summary": "Chittorgarh Fort — Historic fort in Rajasthan, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chittor_Fort",
-      "notability": 76
-    },
-    {
-      "id": "india-churches-and-convents-of-goa",
-      "name": "Churches and convents of Goa",
-      "built": 1550,
-      "yearDisplay": "16th–18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 15.5024,
-      "lng": 73.9117,
-      "location": "India, Asia",
-      "condition": "Indian World Heritage site",
-      "summary": "Churches and convents of Goa — Indian World Heritage site in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Churches_and_convents_of_Goa",
-      "notability": 74
-    },
-    {
-      "id": "india-dholavira",
-      "name": "Dholavira",
-      "built": -2650,
-      "yearDisplay": "c. 2650 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 23.886111,
-      "lng": 70.216667,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site in Kutch, Gujarat in western India",
-      "summary": "Dholavira — UNESCO World Heritage Site · Archaeological site in Kutch, Gujarat in western India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dholavira",
-      "notability": 110
-    },
-    {
-      "id": "india-ellora-caves",
-      "name": "Ellora Caves",
-      "built": 600,
-      "yearDisplay": "600–1000",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "medieval",
-      "lat": 20.026389,
-      "lng": 75.179167,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India",
-      "summary": "Ellora Caves — UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ellora_Caves",
-      "notability": 144
-    },
-    {
-      "id": "india-golconda",
-      "name": "Golconda",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 17.383336,
-      "lng": 78.404169,
-      "location": "India, Asia",
-      "condition": "Fortified citadel and former city in central Hyderabad, Telangana, India",
-      "summary": "Golconda — Fortified citadel and former city in central Hyderabad, Telangana, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golconda",
-      "notability": 85
-    },
-    {
-      "id": "india-great-living-chola-temples",
-      "name": "Great Living Chola Temples",
-      "built": 1150,
-      "yearDisplay": "11th–12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 10.783056,
-      "lng": 79.1325,
-      "location": "India, Asia",
-      "condition": "10th to 12th centuries shaivism Hindu temples, UNESCO World Heritage sites situated in India",
-      "summary": "Great Living Chola Temples — 10th to 12th centuries shaivism Hindu temples, UNESCO World Heritage sites situated in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Living_Chola_Temples",
-      "notability": 104
-    },
-    {
-      "id": "india-group-of-monuments-at-mahabalipuram",
-      "name": "Group of monuments at Mahabalipuram",
-      "built": 750,
-      "yearDisplay": "7th–8th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 12.616667,
-      "lng": 80.191667,
-      "location": "India, Asia",
-      "condition": "UNESCO world heritage site at Mahabalipuram, Tamil Nadu, India",
-      "summary": "Group of monuments at Mahabalipuram — UNESCO world heritage site at Mahabalipuram, Tamil Nadu, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram",
-      "notability": 87
-    },
-    {
-      "id": "india-hampi",
-      "name": "Hampi",
-      "built": 1336,
-      "yearDisplay": "1336–1570",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 15.334547,
-      "lng": 76.462162,
-      "location": "India, Asia",
-      "condition": "Ancient and medieval monuments, a UNESCO World Heritage Site in Karnataka, India",
-      "summary": "Hampi — Ancient and medieval monuments, a UNESCO World Heritage Site in Karnataka, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hampi",
-      "notability": 136
-    },
-    {
-      "id": "india-hill-forts-of-rajasthan",
-      "name": "Hill Forts of Rajasthan",
-      "built": 450,
-      "yearDisplay": "5th–18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 24.883306,
-      "lng": 74.646111,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site in India",
-      "summary": "Hill Forts of Rajasthan — UNESCO World Heritage Site in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_Forts_of_Rajasthan",
-      "notability": 104
-    },
-    {
-      "id": "india-jagannath-temple",
-      "name": "Jagannath Temple",
-      "aliases": "Jagannath Temple, Puri",
-      "built": 1161,
-      "yearDisplay": "1161",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 19.804722,
-      "lng": 85.818333,
-      "location": "India, Asia",
-      "condition": "Temple at Puri, Odisha",
-      "summary": "Jagannath Temple — Temple at Puri, Odisha, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",
-      "notability": 82
-    },
-    {
-      "id": "india-kashi-vishwanath-temple",
-      "name": "Kashi Vishwanath Temple",
-      "built": 1780,
-      "yearDisplay": "1780",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 25.310775,
-      "lng": 83.010614,
-      "location": "India, Asia",
-      "condition": "Hindu temple in Varanasi, Uttar Pradesh, India",
-      "summary": "Kashi Vishwanath Temple — Hindu temple in Varanasi, Uttar Pradesh, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
-      "notability": 77
-    },
-    {
-      "id": "india-khajuraho-group-of-monuments",
-      "name": "Khajuraho Group of Monuments",
-      "built": 1050,
-      "yearDisplay": "10th–11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 24.85,
-      "lng": 79.933333,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Historical temples located in India",
-      "summary": "Khajuraho Group of Monuments — UNESCO World Heritage Site · Historical temples located in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
-      "notability": 98
-    },
-    {
-      "id": "india-mahabodhi-temple",
-      "name": "Mahabodhi Temple",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 24.696004,
-      "lng": 84.991358,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India",
-      "summary": "Mahabodhi Temple — UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
-      "notability": 133
-    },
-    {
-      "id": "india-maratha-military-landscapes-of-india",
-      "name": "Maratha Military Landscapes of India",
-      "built": 1650,
-      "yearDisplay": "17th–19th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 20.7225,
-      "lng": 73.9425,
-      "location": "India, Asia",
-      "condition": "World Heritage Site in India",
-      "summary": "Maratha Military Landscapes of India — World Heritage Site in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maratha_Military_Landscapes_of_India",
-      "notability": 76
-    },
-    {
-      "id": "india-mehrangarh-fort",
-      "name": "Mehrangarh Fort",
-      "built": 1459,
-      "yearDisplay": "1459",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 26.298056,
-      "lng": 73.018889,
-      "location": "India, Asia",
-      "condition": "Fort in Jodhpur, Rajasthan, India",
-      "summary": "Mehrangarh Fort — Fort in Jodhpur, Rajasthan, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mehrangarh",
-      "notability": 73
     },
     {
       "id": "india-moidam",
@@ -1097,27 +1287,6 @@
       "notability": 74
     },
     {
-      "id": "india-nalanda-mahavihara",
-      "name": "Nalanda mahavihara",
-      "built": 427,
-      "yearDisplay": "427",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.136797,
-      "lng": 85.443828,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India",
-      "summary": "Nalanda mahavihara — UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
-      "notability": 139
-    },
-    {
       "id": "india-pushkar",
       "name": "Pushkar",
       "built": 1850,
@@ -1137,27 +1306,6 @@
       "summary": "Pushkar — Pilgrimage and cattle fair city in Rajasthan, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pushkar",
       "notability": 96
-    },
-    {
-      "id": "india-qutb-minar",
-      "name": "Qutb Minar",
-      "built": 1220,
-      "yearDisplay": "1199–1220",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 28.524355,
-      "lng": 77.185248,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India",
-      "summary": "Qutb Minar — UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qutb_Minar",
-      "notability": 141
     },
     {
       "id": "india-qutb-minar-complex",
@@ -1181,173 +1329,6 @@
       "notability": 91
     },
     {
-      "id": "india-ramappa-temple",
-      "name": "Ramappa Temple",
-      "built": 1213,
-      "yearDisplay": "1213",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 18.259444,
-      "lng": 79.9425,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · 13th century Kakatiya temple in Telangana",
-      "summary": "Ramappa Temple — UNESCO World Heritage Site · 13th century Kakatiya temple in Telangana, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramappa_Temple",
-      "notability": 96
-    },
-    {
-      "id": "india-ranganathaswamy-temple-srirangam",
-      "name": "Ranganathaswamy Temple, Srirangam",
-      "built": 950,
-      "yearDisplay": "10th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 10.8621,
-      "lng": 78.6901,
-      "location": "India, Asia",
-      "condition": "Hindu temple in Tamil Nadu, India",
-      "summary": "Ranganathaswamy Temple, Srirangam — Hindu temple in Tamil Nadu, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ranganathaswamy_Temple,_Srirangam",
-      "notability": 73
-    },
-    {
-      "id": "india-rani-ki-vav",
-      "name": "Rani ki Vav",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 23.85892,
-      "lng": 72.10162,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Stepwell in Patan, Gujarat built during the reign of the Chaulukya king Bhima",
-      "summary": "Rani ki Vav — UNESCO World Heritage Site · Stepwell in Patan, Gujarat built during the reign of the Chaulukya king Bhima in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rani_ki_Vav",
-      "notability": 111
-    },
-    {
-      "id": "india-sabarimala-temple-complex",
-      "name": "Sabarimala temple complex",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 9.4375,
-      "lng": 77.0805,
-      "location": "India, Asia",
-      "condition": "Temple complex in Pathanamthitta District, Kerala, India",
-      "summary": "Sabarimala temple complex — Temple complex in Pathanamthitta District, Kerala, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sabarimala_Temple",
-      "notability": 75
-    },
-    {
-      "id": "india-sacred-ensembles-of-the-hoysalas",
-      "name": "Sacred Ensembles of the Hoysalas",
-      "built": 1250,
-      "yearDisplay": "12th–13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 13.212453,
-      "lng": 75.994072,
-      "location": "India, Asia",
-      "condition": "World Heritage Site in India",
-      "summary": "Sacred Ensembles of the Hoysalas — World Heritage Site in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Ensembles_of_the_Hoysalas",
-      "notability": 75
-    },
-    {
-      "id": "india-salt-lake-stadium",
-      "name": "Salt Lake Stadium",
-      "built": 1984,
-      "yearDisplay": "1984",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.568889,
-      "lng": 88.409167,
-      "location": "India, Asia",
-      "condition": "Multipurpose stadium in Bidhannagar, India",
-      "summary": "Salt Lake Stadium — Multipurpose stadium in Bidhannagar, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salt_Lake_Stadium",
-      "notability": 71
-    },
-    {
-      "id": "india-sanchi-stupa",
-      "name": "Sanchi Stupa",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 23.479444,
-      "lng": 77.739722,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Buddhist complex, famous for its Great Stupa, in Madhya Pradesh, India",
-      "summary": "Sanchi Stupa — UNESCO World Heritage Site · Buddhist complex, famous for its Great Stupa, in Madhya Pradesh, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanchi_Stupa",
-      "notability": 120
-    },
-    {
-      "id": "india-sarnath",
-      "name": "Sarnath",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.381111,
-      "lng": 83.021389,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Town in Varanasi district, Uttar Pradesh, India",
-      "summary": "Sarnath — UNESCO World Heritage Site · Town in Varanasi district, Uttar Pradesh, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarnath",
-      "notability": 127
-    },
-    {
       "id": "india-shravasti",
       "name": "Shravasti",
       "built": 1850,
@@ -1369,69 +1350,6 @@
       "notability": 72
     },
     {
-      "id": "india-vaishali",
-      "name": "Vaishali",
-      "built": -450,
-      "yearDisplay": "5th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.986594,
-      "lng": 85.125592,
-      "location": "India, Asia",
-      "condition": "Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India",
-      "summary": "Vaishali — Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
-      "notability": 78
-    },
-    {
-      "id": "india-victorian-gothic-and-art-deco-ensembles-of-mumbai",
-      "name": "Victorian Gothic and Art Deco Ensembles of Mumbai",
-      "built": 1950,
-      "yearDisplay": "19th–20th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 18.929806,
-      "lng": 72.830083,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, India",
-      "summary": "Victorian Gothic and Art Deco Ensembles of Mumbai — UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victorian_Gothic_and_Art_Deco_Ensembles_of_Mumbai",
-      "notability": 81
-    },
-    {
-      "id": "india-western-ghats",
-      "name": "Western Ghats",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 10.169722,
-      "lng": 77.061111,
-      "location": "India, Asia",
-      "condition": "UNESCO World Heritage Site · Mountain range along the western coast of India",
-      "summary": "Western Ghats — UNESCO World Heritage Site · Mountain range along the western coast of India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Ghats",
-      "notability": 150
-    },
-    {
       "id": "india-santiniketan",
       "name": "Santiniketan",
       "built": 1863,
@@ -1451,6 +1369,27 @@
       "summary": "Santiniketan — World Heritage Site in Birbhum, West Bengal, India, known for Tagore's university.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santiniketan",
       "notability": 105
+    },
+    {
+      "id": "india-chhatrapati-shivaji-terminus",
+      "name": "Chhatrapati Shivaji Terminus",
+      "built": 1887,
+      "yearDisplay": "1878–1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 18.9398,
+      "lng": 72.8355,
+      "location": "India, Asia",
+      "condition": "Railway station and UNESCO World Heritage Site in Mumbai",
+      "summary": "Chhatrapati Shivaji Terminus — Railway station and UNESCO World Heritage Site in Mumbai, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus",
+      "notability": 122
     },
     {
       "id": "india-taj-mahal-palace-hotel",
@@ -1636,6 +1575,48 @@
       "summary": "Howrah Bridge — Cantilever bridge in Kolkata, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Howrah_Bridge",
       "notability": 71
+    },
+    {
+      "id": "india-victorian-gothic-and-art-deco-ensembles-of-mumbai",
+      "name": "Victorian Gothic and Art Deco Ensembles of Mumbai",
+      "built": 1950,
+      "yearDisplay": "19th–20th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 18.929806,
+      "lng": 72.830083,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, India",
+      "summary": "Victorian Gothic and Art Deco Ensembles of Mumbai — UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victorian_Gothic_and_Art_Deco_Ensembles_of_Mumbai",
+      "notability": 81
+    },
+    {
+      "id": "india-western-ghats",
+      "name": "Western Ghats",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 10.169722,
+      "lng": 77.061111,
+      "location": "India, Asia",
+      "condition": "UNESCO World Heritage Site · Mountain range along the western coast of India",
+      "summary": "Western Ghats — UNESCO World Heritage Site · Mountain range along the western coast of India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Ghats",
+      "notability": 150
     },
     {
       "id": "india-aburaj",
@@ -1979,6 +1960,26 @@
       "notability": 77
     },
     {
+      "id": "india-salt-lake-stadium",
+      "name": "Salt Lake Stadium",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.568889,
+      "lng": 88.409167,
+      "location": "India, Asia",
+      "condition": "Multipurpose stadium in Bidhannagar, India",
+      "summary": "Salt Lake Stadium — Multipurpose stadium in Bidhannagar, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salt_Lake_Stadium",
+      "notability": 71
+    },
+    {
       "id": "india-great-himalayan-national-park",
       "name": "Great Himalayan National Park",
       "built": 1984,
@@ -2100,6 +2101,26 @@
       "summary": "Antilia — Skyscraper mansion in Mumbai, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antilia_(building)",
       "notability": 73
+    },
+    {
+      "id": "india-buddh-international-circuit",
+      "name": "Buddh International Circuit",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.350556,
+      "lng": 77.535,
+      "location": "India, Asia",
+      "condition": "Motorsport track in India",
+      "summary": "Buddh International Circuit — Motorsport track in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddh_International_Circuit",
+      "notability": 79
     },
     {
       "id": "india-statue-of-unity",

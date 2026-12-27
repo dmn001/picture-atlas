@@ -2,7 +2,7 @@
   "slug": "georgia",
   "name": "Georgia",
   "nation": "South",
-  "tagline": "South · 50 Notable Landmarks",
+  "tagline": "South · 51 Notable Landmarks",
   "description": "Explore 28 landmarks across Georgia, United States, in 3D.",
   "bbox": [
     -85.6067,
@@ -84,6 +84,26 @@
       "notability": 44
     },
     {
+      "id": "georgia-fort-james-jackson",
+      "name": "Fort James Jackson",
+      "built": 1812,
+      "yearDisplay": "1808–1812",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 32.081944,
+      "lng": -81.036111,
+      "location": "Georgia, South",
+      "condition": "Historic fort",
+      "summary": "Fort James Jackson — Historic fort in Georgia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_James_Jackson",
+      "notability": 42
+    },
+    {
       "id": "georgia-fort-pulaski-national-monument",
       "name": "Fort Pulaski National Monument",
       "built": 1829,
@@ -146,46 +166,6 @@
       "notability": 42
     },
     {
-      "id": "georgia-atlanta-motor-speedway",
-      "name": "Atlanta Motor Speedway",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.383494,
-      "lng": -84.317856,
-      "location": "Georgia, South",
-      "condition": "Motorsport track in the United States",
-      "summary": "Atlanta Motor Speedway — Motorsport track in Georgia, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlanta_Motor_Speedway",
-      "notability": 49
-    },
-    {
-      "id": "georgia-ebenezer-baptist-church",
-      "name": "Ebenezer Baptist Church",
-      "built": 1886,
-      "yearDisplay": "1886",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 33.755278,
-      "lng": -84.374167,
-      "location": "Georgia, South",
-      "condition": "Church in Atlanta, Georgia, USA",
-      "summary": "Ebenezer Baptist Church — Church in Atlanta, Georgia, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ebenezer_Baptist_Church",
-      "notability": 46
-    },
-    {
       "id": "georgia-etowah-indian-mounds",
       "name": "Etowah Indian Mounds",
       "built": 1850,
@@ -206,125 +186,6 @@
       "notability": 51
     },
     {
-      "id": "georgia-fort-gordon",
-      "name": "Fort Gordon",
-      "built": 1941,
-      "yearDisplay": "1941",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 33.413333,
-      "lng": -82.135278,
-      "location": "Georgia, South",
-      "condition": "United States Army installation in Georgia",
-      "summary": "Fort Gordon — United States Army installation in Georgia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Gordon",
-      "notability": 46
-    },
-    {
-      "id": "georgia-fort-james-jackson",
-      "name": "Fort James Jackson",
-      "built": 1812,
-      "yearDisplay": "1808–1812",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 32.081944,
-      "lng": -81.036111,
-      "location": "Georgia, South",
-      "condition": "Historic fort",
-      "summary": "Fort James Jackson — Historic fort in Georgia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_James_Jackson",
-      "notability": 42
-    },
-    {
-      "id": "georgia-fox-theatre",
-      "name": "Fox Theatre",
-      "built": 1929,
-      "yearDisplay": "1929",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 33.772633,
-      "lng": -84.38565,
-      "location": "Georgia, South",
-      "condition": "Movie theater in Atlanta, Georgia, United States",
-      "summary": "Fox Theatre — Movie theater in Atlanta, Georgia, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta)",
-      "notability": 50
-    },
-    {
-      "id": "georgia-gas-south-arena",
-      "name": "Gas South Arena",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.991389,
-      "lng": -84.094167,
-      "location": "Georgia, South",
-      "condition": "Indoor arena in Duluth, Georgia, U.S",
-      "summary": "Gas South Arena — Indoor arena in Duluth, Georgia, U.S.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gas_South_Arena",
-      "notability": 45
-    },
-    {
-      "id": "georgia-georgia-state-capitol",
-      "name": "Georgia State Capitol",
-      "built": 1889,
-      "yearDisplay": "1889",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 33.749056,
-      "lng": -84.388139,
-      "location": "Georgia, South",
-      "condition": "State capitol building of the U.S. state of Georgia",
-      "summary": "Georgia State Capitol — State capitol building of the U.S. state of Georgia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Georgia_State_Capitol",
-      "notability": 60
-    },
-    {
-      "id": "georgia-georgia-world-congress-center",
-      "name": "Georgia World Congress Center",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.7587,
-      "lng": -84.3984,
-      "location": "Georgia, South",
-      "condition": "Convention and exhibition centre in Atlanta, Georgia, U.S.",
-      "summary": "Georgia World Congress Center — Convention and exhibition centre in Atlanta, Georgia, U.S.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Georgia_World_Congress_Center",
-      "notability": 41
-    },
-    {
       "id": "georgia-kolomoki-mounds-state-park",
       "name": "Kolomoki Mounds State Park",
       "built": 1850,
@@ -343,26 +204,6 @@
       "summary": "Kolomoki Mounds State Park — Archaeological site and state park in Blakely, Georgia, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolomoki_Mounds",
       "notability": 42
-    },
-    {
-      "id": "georgia-mercedes-benz-stadium",
-      "name": "Mercedes-Benz Stadium",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.755278,
-      "lng": -84.400833,
-      "location": "Georgia, South",
-      "condition": "Stadium in Atlanta, Georgia, U.S.",
-      "summary": "Mercedes-Benz Stadium — Stadium in Atlanta, Georgia, U.S.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium",
-      "notability": 87
     },
     {
       "id": "georgia-oakland-cemetery",
@@ -405,65 +246,6 @@
       "notability": 47
     },
     {
-      "id": "georgia-rock-city",
-      "name": "Rock City",
-      "built": 1932,
-      "yearDisplay": "1932",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.9739,
-      "lng": -85.3486,
-      "location": "Georgia, South",
-      "condition": "Tourist attraction in Lookout Mountain, Georgia",
-      "summary": "Rock City — Tourist attraction in Lookout Mountain, Georgia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_City_(attraction)",
-      "notability": 40
-    },
-    {
-      "id": "georgia-swan-house",
-      "name": "Swan House",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 33.840278,
-      "lng": -84.388056,
-      "location": "Georgia, South",
-      "condition": "Listed on the NRHP in Georgia",
-      "summary": "Swan House — Listed on the NRHP in Georgia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Swan_House_(Atlanta)",
-      "notability": 45
-    },
-    {
-      "id": "georgia-truist-park",
-      "name": "Truist Park",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.8912,
-      "lng": -84.4683,
-      "location": "Georgia, South",
-      "condition": "Baseball park in Atlanta metropolitan area",
-      "summary": "Truist Park — Baseball park in Atlanta metropolitan area in Georgia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Truist_Park",
-      "notability": 53
-    },
-    {
       "id": "georgia-underground-atlanta",
       "name": "Underground Atlanta",
       "built": 1850,
@@ -504,6 +286,46 @@
       "summary": "Cathedral of St. John the Baptist — Church in Georgia, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_St._John_the_Baptist_(Savannah,_Georgia)",
       "notability": 45
+    },
+    {
+      "id": "georgia-ebenezer-baptist-church",
+      "name": "Ebenezer Baptist Church",
+      "built": 1886,
+      "yearDisplay": "1886",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 33.755278,
+      "lng": -84.374167,
+      "location": "Georgia, South",
+      "condition": "Church in Atlanta, Georgia, USA",
+      "summary": "Ebenezer Baptist Church — Church in Atlanta, Georgia, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ebenezer_Baptist_Church",
+      "notability": 46
+    },
+    {
+      "id": "georgia-georgia-state-capitol",
+      "name": "Georgia State Capitol",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 33.749056,
+      "lng": -84.388139,
+      "location": "Georgia, South",
+      "condition": "State capitol building of the U.S. state of Georgia",
+      "summary": "Georgia State Capitol — State capitol building of the U.S. state of Georgia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Georgia_State_Capitol",
+      "notability": 60
     },
     {
       "id": "georgia-zoo-atlanta",
@@ -588,6 +410,45 @@
       "notability": 44
     },
     {
+      "id": "georgia-swan-house",
+      "name": "Swan House",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 33.840278,
+      "lng": -84.388056,
+      "location": "Georgia, South",
+      "condition": "Listed on the NRHP in Georgia",
+      "summary": "Swan House — Listed on the NRHP in Georgia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Swan_House_(Atlanta)",
+      "notability": 45
+    },
+    {
+      "id": "georgia-fox-theatre",
+      "name": "Fox Theatre",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 33.772633,
+      "lng": -84.38565,
+      "location": "Georgia, South",
+      "condition": "Movie theater in Atlanta, Georgia, United States",
+      "summary": "Fox Theatre — Movie theater in Atlanta, Georgia, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fox_Theatre_(Atlanta)",
+      "notability": 50
+    },
+    {
       "id": "georgia-sanford-stadium",
       "name": "Sanford Stadium",
       "built": 1929,
@@ -606,6 +467,27 @@
       "summary": "Sanford Stadium — Stadium in Athens, Georgia US.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanford_Stadium",
       "notability": 52
+    },
+    {
+      "id": "georgia-rock-city",
+      "name": "Rock City",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.9739,
+      "lng": -85.3486,
+      "location": "Georgia, South",
+      "condition": "Tourist attraction in Lookout Mountain, Georgia",
+      "summary": "Rock City — Tourist attraction in Lookout Mountain, Georgia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_City_(attraction)",
+      "notability": 40
     },
     {
       "id": "georgia-little-white-house",
@@ -668,6 +550,26 @@
       "summary": "Okefenokee National Wildlife Refuge — UNESCO World Heritage Site · Nature center in Folkston, Georgia, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Okefenokee_National_Wildlife_Refuge",
       "notability": 69
+    },
+    {
+      "id": "georgia-fort-gordon",
+      "name": "Fort Gordon",
+      "built": 1941,
+      "yearDisplay": "1941",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.413333,
+      "lng": -82.135278,
+      "location": "Georgia, South",
+      "condition": "United States Army installation in Georgia",
+      "summary": "Fort Gordon — United States Army installation in Georgia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Gordon",
+      "notability": 46
     },
     {
       "id": "georgia-amicalola-falls",
@@ -830,6 +732,26 @@
       "notability": 41
     },
     {
+      "id": "georgia-atlanta-motor-speedway",
+      "name": "Atlanta Motor Speedway",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.383494,
+      "lng": -84.317856,
+      "location": "Georgia, South",
+      "condition": "Motorsport track in the United States",
+      "summary": "Atlanta Motor Speedway — Motorsport track in Georgia, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlanta_Motor_Speedway",
+      "notability": 49
+    },
+    {
       "id": "georgia-jimmy-carter-house",
       "name": "Jimmy Carter House",
       "built": 1961,
@@ -868,6 +790,24 @@
       "notability": 43
     },
     {
+      "id": "georgia-georgia-world-congress-center",
+      "name": "Georgia World Congress Center",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.7587,
+      "lng": -84.3984,
+      "location": "Georgia, South",
+      "condition": "Convention and exhibition centre in Atlanta, Georgia, U.S.",
+      "summary": "Georgia World Congress Center — Convention and exhibition centre in Atlanta, Georgia, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Georgia_World_Congress_Center",
+      "notability": 41
+    },
+    {
       "id": "georgia-westin-peachtree-plaza-hotel",
       "name": "Westin Peachtree Plaza Hotel",
       "built": 1976,
@@ -884,6 +824,44 @@
       "summary": "Westin Peachtree Plaza Hotel — Hotel in downtown Atlanta in Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Westin_Peachtree_Plaza_Hotel",
       "notability": 42
+    },
+    {
+      "id": "georgia-georgia-guidestones",
+      "name": "Georgia Guidestones",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": 2022,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.231984,
+      "lng": -82.894506,
+      "location": "Georgia, South",
+      "condition": "Former granite monument in Georgia, United States",
+      "summary": "Georgia Guidestones — Former granite monument in Georgia, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Georgia_Guidestones",
+      "notability": 58
+    },
+    {
+      "id": "georgia-atlanta-marriott-marquis",
+      "name": "Atlanta Marriott Marquis",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.761561,
+      "lng": -84.384783,
+      "location": "Georgia, South",
+      "condition": "Second-tallest hotel in Atlanta, Georgia, U.S.A.",
+      "summary": "Atlanta Marriott Marquis — Second-tallest hotel in Atlanta, Georgia, U.S.A.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlanta_Marriott_Marquis",
+      "notability": 41
     },
     {
       "id": "georgia-jimmy-carter-library-and-museum",
@@ -904,24 +882,6 @@
       "summary": "Jimmy Carter Library and Museum — Library in Atlanta, Georgia, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jimmy_Carter_Library_and_Museum",
       "notability": 45
-    },
-    {
-      "id": "georgia-atlanta-marriott-marquis",
-      "name": "Atlanta Marriott Marquis",
-      "built": 1985,
-      "yearDisplay": "1985",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.761561,
-      "lng": -84.384783,
-      "location": "Georgia, South",
-      "condition": "Second-tallest hotel in Atlanta, Georgia, U.S.A.",
-      "summary": "Atlanta Marriott Marquis — Second-tallest hotel in Atlanta, Georgia, U.S.A.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atlanta_Marriott_Marquis",
-      "notability": 41
     },
     {
       "id": "georgia-one-atlantic-center",
@@ -1039,6 +999,26 @@
       "notability": 76
     },
     {
+      "id": "georgia-gas-south-arena",
+      "name": "Gas South Arena",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.991389,
+      "lng": -84.094167,
+      "location": "Georgia, South",
+      "condition": "Indoor arena in Duluth, Georgia, U.S",
+      "summary": "Gas South Arena — Indoor arena in Duluth, Georgia, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gas_South_Arena",
+      "notability": 45
+    },
+    {
       "id": "georgia-georgia-aquarium",
       "name": "Georgia Aquarium",
       "built": 2005,
@@ -1057,6 +1037,46 @@
       "summary": "Georgia Aquarium — Aquarium in Atlanta, Georgia, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Georgia_Aquarium",
       "notability": 64
+    },
+    {
+      "id": "georgia-mercedes-benz-stadium",
+      "name": "Mercedes-Benz Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.755278,
+      "lng": -84.400833,
+      "location": "Georgia, South",
+      "condition": "Stadium in Atlanta, Georgia, U.S.",
+      "summary": "Mercedes-Benz Stadium — Stadium in Atlanta, Georgia, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mercedes-Benz_Stadium",
+      "notability": 87
+    },
+    {
+      "id": "georgia-truist-park",
+      "name": "Truist Park",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.8912,
+      "lng": -84.4683,
+      "location": "Georgia, South",
+      "condition": "Baseball park in Atlanta metropolitan area",
+      "summary": "Truist Park — Baseball park in Atlanta metropolitan area in Georgia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Truist_Park",
+      "notability": 53
     }
   ]
 }

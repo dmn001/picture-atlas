@@ -2,7 +2,7 @@
   "slug": "hawaii",
   "name": "Hawaii",
   "nation": "West",
-  "tagline": "West · 50 Notable Landmarks",
+  "tagline": "West · 51 Notable Landmarks",
   "description": "Explore 13 landmarks across Hawaii, United States, in 3D.",
   "bbox": [
     -159.7644,
@@ -998,6 +998,24 @@
       "summary": "Subaru Telescope — Japanese telescope and observatory in Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Subaru_Telescope",
       "notability": 64
+    },
+    {
+      "id": "hawaii-gemini-observatory",
+      "name": "Gemini Observatory",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 19.823806,
+      "lng": -155.46906,
+      "location": "Hawaii, West",
+      "condition": "Observatory with twin telescopes in Hawaii and Chile",
+      "summary": "Gemini Observatory — Observatory with twin telescopes in Hawaii and Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gemini_Observatory",
+      "notability": 53
     },
     {
       "id": "hawaii-pan-starrs",

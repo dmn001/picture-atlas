@@ -2,7 +2,7 @@
   "slug": "wyoming",
   "name": "Wyoming",
   "nation": "West",
-  "tagline": "West · 50 Notable Landmarks",
+  "tagline": "West · 51 Notable Landmarks",
   "description": "Explore 28 landmarks across Wyoming, United States, in 3D.",
   "bbox": [
     -111.0525,
@@ -63,26 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "wyoming-dale-creek-crossing",
-      "name": "Dale Creek Crossing",
-      "built": 1868,
-      "yearDisplay": "1868",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 41.103889,
-      "lng": -105.454722,
-      "location": "Wyoming, West",
-      "condition": "Former rail bridge in Wyoming, US",
-      "summary": "Dale Creek Crossing — Former rail bridge in Wyoming, US.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dale_Creek_Crossing",
-      "notability": 36
-    },
-    {
       "id": "wyoming-expedition-island",
       "name": "Expedition Island",
       "built": 1850,
@@ -102,46 +82,6 @@
       "summary": "Expedition Island — Park in Green River, Wyoming, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Expedition_Island",
       "notability": 32
-    },
-    {
-      "id": "wyoming-fort-caspar",
-      "name": "Fort Caspar",
-      "built": 1859,
-      "yearDisplay": "1859",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 42.836667,
-      "lng": -106.371111,
-      "location": "Wyoming, West",
-      "condition": "Wyoming, a former US Army military post on the National Register of historic Places",
-      "summary": "Fort Caspar — Wyoming, a former US Army military post on the National Register of historic Places.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Caspar",
-      "notability": 38
-    },
-    {
-      "id": "wyoming-fort-fetterman",
-      "name": "Fort Fetterman",
-      "built": 1867,
-      "yearDisplay": "1867",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 42.8403,
-      "lng": -105.48,
-      "location": "Wyoming, West",
-      "condition": "Fort in Wyoming",
-      "summary": "Fort Fetterman — Fort in Wyoming.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Fetterman",
-      "notability": 36
     },
     {
       "id": "wyoming-mummy-cave",
@@ -164,46 +104,6 @@
       "notability": 34
     },
     {
-      "id": "wyoming-obsidian-cliff",
-      "name": "Obsidian Cliff",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "industrial",
-      "lat": 44.821667,
-      "lng": -110.727778,
-      "location": "Wyoming, West",
-      "condition": "Archaeological site",
-      "summary": "Obsidian Cliff — Archaeological site in Wyoming.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Obsidian_Cliff",
-      "notability": 42
-    },
-    {
-      "id": "wyoming-sheridan-inn",
-      "name": "Sheridan Inn",
-      "built": 1893,
-      "yearDisplay": "1893",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 44.805833,
-      "lng": -106.953333,
-      "location": "Wyoming, West",
-      "condition": "Historic hotel in Wyoming",
-      "summary": "Sheridan Inn — Historic hotel in Wyoming.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheridan_Inn",
-      "notability": 38
-    },
-    {
       "id": "wyoming-smith-mansion",
       "name": "Smith Mansion",
       "built": 1850,
@@ -224,44 +124,24 @@
       "notability": 39
     },
     {
-      "id": "wyoming-war-memorial-stadium",
-      "name": "War Memorial Stadium",
-      "built": 1950,
-      "yearDisplay": "1950",
+      "id": "wyoming-fort-caspar",
+      "name": "Fort Caspar",
+      "built": 1859,
+      "yearDisplay": "1859",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.311667,
-      "lng": -105.568333,
-      "location": "Wyoming, West",
-      "condition": "In Laramie, Wyoming",
-      "summary": "War Memorial Stadium — In Laramie, Wyoming.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/War_Memorial_Stadium_(Wyoming)",
-      "notability": 35
-    },
-    {
-      "id": "wyoming-wyoming-territorial-prison-state-historic-site",
-      "name": "Wyoming Territorial Prison State Historic Site",
-      "built": 1872,
-      "yearDisplay": "1872",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
+      "category": "castle",
       "themes": [
         "historic"
       ],
       "era": "frontier",
-      "lat": 41.3125,
-      "lng": -105.609,
+      "lat": 42.836667,
+      "lng": -106.371111,
       "location": "Wyoming, West",
-      "condition": "US historic site",
-      "summary": "Wyoming Territorial Prison State Historic Site — US historic site.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wyoming_Territorial_Prison_State_Historic_Site",
-      "notability": 35
+      "condition": "Wyoming, a former US Army military post on the National Register of historic Places",
+      "summary": "Fort Caspar — Wyoming, a former US Army military post on the National Register of historic Places.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Caspar",
+      "notability": 38
     },
     {
       "id": "wyoming-fort-reno",
@@ -304,6 +184,46 @@
       "notability": 50
     },
     {
+      "id": "wyoming-fort-fetterman",
+      "name": "Fort Fetterman",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 42.8403,
+      "lng": -105.48,
+      "location": "Wyoming, West",
+      "condition": "Fort in Wyoming",
+      "summary": "Fort Fetterman — Fort in Wyoming.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Fetterman",
+      "notability": 36
+    },
+    {
+      "id": "wyoming-dale-creek-crossing",
+      "name": "Dale Creek Crossing",
+      "built": 1868,
+      "yearDisplay": "1868",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 41.103889,
+      "lng": -105.454722,
+      "location": "Wyoming, West",
+      "condition": "Former rail bridge in Wyoming, US",
+      "summary": "Dale Creek Crossing — Former rail bridge in Wyoming, US.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dale_Creek_Crossing",
+      "notability": 36
+    },
+    {
       "id": "wyoming-fort-washakie",
       "name": "Fort Washakie",
       "built": 1869,
@@ -322,6 +242,26 @@
       "summary": "Fort Washakie — Historic district in Wyoming, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Washakie",
       "notability": 34
+    },
+    {
+      "id": "wyoming-wyoming-territorial-prison-state-historic-site",
+      "name": "Wyoming Territorial Prison State Historic Site",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 41.3125,
+      "lng": -105.609,
+      "location": "Wyoming, West",
+      "condition": "US historic site",
+      "summary": "Wyoming Territorial Prison State Historic Site — US historic site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wyoming_Territorial_Prison_State_Historic_Site",
+      "notability": 35
     },
     {
       "id": "wyoming-yellowstone-national-park",
@@ -382,6 +322,26 @@
       "summary": "Wyoming State Capitol — State capitol building of the U.S. state of Wyoming.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wyoming_State_Capitol",
       "notability": 53
+    },
+    {
+      "id": "wyoming-sheridan-inn",
+      "name": "Sheridan Inn",
+      "built": 1893,
+      "yearDisplay": "1893",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 44.805833,
+      "lng": -106.953333,
+      "location": "Wyoming, West",
+      "condition": "Historic hotel in Wyoming",
+      "summary": "Sheridan Inn — Historic hotel in Wyoming.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheridan_Inn",
+      "notability": 38
     },
     {
       "id": "wyoming-devils-tower",
@@ -522,6 +482,46 @@
       "summary": "Heart Mountain Relocation Center — American concentration camp in Wyoming, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heart_Mountain_Relocation_Center",
       "notability": 44
+    },
+    {
+      "id": "wyoming-obsidian-cliff",
+      "name": "Obsidian Cliff",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 44.821667,
+      "lng": -110.727778,
+      "location": "Wyoming, West",
+      "condition": "Archaeological site",
+      "summary": "Obsidian Cliff — Archaeological site in Wyoming.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Obsidian_Cliff",
+      "notability": 42
+    },
+    {
+      "id": "wyoming-war-memorial-stadium",
+      "name": "War Memorial Stadium",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.311667,
+      "lng": -105.568333,
+      "location": "Wyoming, West",
+      "condition": "In Laramie, Wyoming",
+      "summary": "War Memorial Stadium — In Laramie, Wyoming.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/War_Memorial_Stadium_(Wyoming)",
+      "notability": 35
     },
     {
       "id": "wyoming-bighorn-national-forest",
@@ -1023,6 +1023,27 @@
       "summary": "Yellowstone Lake — Lake in Teton County, Wyoming, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellowstone_Lake",
       "notability": 63
+    },
+    {
+      "id": "wyoming-old-faithful",
+      "name": "Old Faithful",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.460472,
+      "lng": -110.828139,
+      "location": "Wyoming, West",
+      "condition": "Geyser in Yellowstone National Park in Wyoming, United States",
+      "summary": "Old Faithful — Geyser in Yellowstone National Park in Wyoming, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Faithful",
+      "notability": 59
     },
     {
       "id": "wyoming-fossil-butte-national-monument",

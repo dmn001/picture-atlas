@@ -7,6 +7,7 @@
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
   const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
+  const COLLECTIONS_URL = new URL("collections.json?v=1", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=5", document.currentScript.src);
   const ROUTES_URL = new URL("routes.json?v=1", document.currentScript.src);
   const PNG_PHOTOS_URL = new URL("png-photos.json?v=1", document.currentScript.src);
@@ -113,7 +114,7 @@
     timelineStops: [],
     // "natural" was a category pill before the Nature button replaced it
     filter: saved.filter && saved.filter !== "natural" ? saved.filter : "all",
-    placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature", "new", "future"].includes(saved.placeGroup) ? saved.placeGroup : "all",
+    placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature", "new", "future"].includes(saved.placeGroup) || /^c-[a-z0-9-]+$/.test(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     // Hidden until asked for: the photos are on the map. A phone has no room for that: there they are in the strip, unless
@@ -454,7 +455,7 @@
   let placePagesFile = null;
 
   function loadPlacePages() {
-    placePagesFile ??= fetchJson("/place-pages.json?v=1")
+    placePagesFile ??= fetchJson("/place-pages.json?v=2")
       .then(({ also, without, other }) => (placePages = { also: new Set(also), without: new Set(without), other }))
       .catch((e) => {
         placePagesFile = null; // links lead straight to the map until then
@@ -473,7 +474,8 @@
   copyLinkBtn.addEventListener("click", async () => {
     if (!mlMap || !state.region) return;
     const slug = !historyRun && !quizRunning() && state.selectedId ? pageOf(findPlace(state.selectedId)) : null;
-    const url = new URL(slug ? AtlasLinks.pageLink(slug, currentLink()) : currentLink(), location.href).href;
+    const page = slug ? AtlasLinks.pageLink(slug, currentLink()) : activeCollection() && !historyRun && !quizRunning() ? `/collection/${collectionSlug()}?map=${currentLink().replace(/^#/, "")}` : currentLink();
+    const url = new URL(page, location.href).href;
     try {
       await navigator.clipboard.writeText(url);
     } catch (_) {
@@ -608,7 +610,7 @@
       const castleLabel = state.atlas === "us" ? "Forts & Mon." : "Castles";
       const estateLabel = state.atlas === "us" || state.atlas === "uk" ? "Estates & Kirks" : "Palaces & Sacred";
       // Nature places are nearly all one category, and new and future ones are few, so there is nothing to narrow down
-      const pills = ["nature", "new", "future"].includes(state.placeGroup) ? [] : [
+      const pills = ["nature", "new", "future"].includes(state.placeGroup) || collectionSlug() ? [] : [
         ["castle", castleLabel, "dot-castle"],
         ["ancient", "Ancient", "dot-ancient"],
         ["estate", estateLabel, "dot-estate"],
@@ -638,6 +640,7 @@
       b.setAttribute("aria-checked", String(on));
     });
     filterPillsEl.classList.toggle("hidden", !filterPillsEl.childElementCount);
+    syncCollection();
 
     filterPillsEl.querySelectorAll(".pill").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -833,7 +836,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=29`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=30`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -901,7 +904,34 @@
   const NEW_YEARS = 1; // "New" is this year and so many before it. Keep in sync with app.py and build-worker-assets.mjs
   const shortLists = new Map(); // "atlas/new" or "atlas/future" -> Promise of the lesser places
   const wantsFuture = () => state.placeGroup === "future" && state.atlas !== "vegas" && !roundMap;
-  const wantsShortList = () => (wantsFuture() || state.placeGroup === "new") && state.atlas !== "vegas" && !roundMap;
+  const wantsShortList = () => (wantsFuture() || state.placeGroup === "new" || Boolean(collectionSlug())) && state.atlas !== "vegas" && !roundMap;
+
+  /* Collections, such as the tallest skyscrapers: static/collections.json has the places of each, in order, with a number
+     to show. One takes the place of the buttons above: placeGroup is then "c-" and its name. They are of the whole world */
+  let collections = null; // slug -> { slug, name, text, group, cover, spots: Map of id -> [position, "828 m"] }
+  let collectionsFile = null;
+
+  const collectionSlug = () => (state.atlas === "world" && state.placeGroup.startsWith("c-") ? state.placeGroup.slice(2) : null);
+  const activeCollection = () => (collectionSlug() && collections?.get(collectionSlug())) || null;
+  const spotIn = (item) => activeCollection()?.spots.get(item.id);
+  const numberOf = (item) => spotIn(item)?.[1] || "";
+
+  function loadCollections() {
+    collectionsFile ??= fetchJson(COLLECTIONS_URL)
+      .then((file) => {
+        collections = new Map(file.map((one) => [one.slug, { ...one, spots: new Map(one.places.map(([id, number = ""], at) => [id, [at, number]])) }]));
+        if (!collectionSlug()) return;
+        if (!activeCollection()) state.placeGroup = "all"; // it is not there any more
+        renderFilterPills();
+        renderAll();
+        refreshExtras();
+      })
+      .catch((e) => {
+        collectionsFile = null;
+        console.warn("Collections not loaded:", e);
+      });
+    return collectionsFile;
+  }
   const isNew = (item) => item.status === "standing" && item.category !== "natural" && item.built >= posToYear(1000) - NEW_YEARS;
 
   function loadShortList(kind) {
@@ -909,7 +939,7 @@
     if (!meta || meta.atlas !== atlas) return Promise.resolve([]);
     const key = `${atlas}/${kind}`;
     if (!shortLists.has(key)) {
-      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/${kind}?v=5`)
+      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/${kind}?v=6`)
         .then((file) => readExtras(file, atlas, meta))
         .catch((e) => {
           shortLists.delete(key); // try again on the next move
@@ -936,7 +966,8 @@
     const wantTiles = Boolean(state.styleReady && state.atlas !== "vegas" && !roundMap && mlMap.getZoom() >= EXTRA_MIN_ZOOM);
     const short = wantsShortList();
     if (!wantTiles && !short && !state.extras.length) return;
-    const tiles = short ? [await loadShortList(state.placeGroup)] : wantTiles ? await extraTilesInView() : [];
+    if (collectionSlug()) await loadCollections();
+    const tiles = short ? [await loadShortList(collectionSlug() ? "collections" : state.placeGroup)] : wantTiles ? await extraTilesInView() : [];
     if (run !== extraRun || region !== state.region) return;
     const extras = extrasToShow(tiles);
     const old = state.extras;
@@ -960,7 +991,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=28`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=29`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -1087,6 +1118,7 @@
   // The Historic / Attractions / Nature / New / Future buttons and the category pills
   function matchesPlaceFilters(item) {
     if (state.placeGroup === "new" && !isNew(item)) return false;
+    if (state.placeGroup.startsWith("c-")) return Boolean(spotIn(item));
     if (!["all", "new"].includes(state.placeGroup) && !(item.themes || []).includes(state.placeGroup)) return false;
     if (state.filter === "all") return true;
     return state.filter === "ruins" ? item.status === "ruined" : item.category === state.filter;
@@ -1156,7 +1188,11 @@
       _displayRank: state.rankMode === "top3-unit" ? unitRankMap.get(item.id) : viewRankMap.get(item.id),
     }));
 
-    if (state.sortMode === "rank") {
+    const collection = activeCollection();
+    if (collection && state.sortMode === "rank") {
+      enriched.sort((a, b) => spotIn(a)[0] - spotIn(b)[0]);
+      enriched.forEach((item) => (item._displayRank = collection.ranked ? spotIn(item)[0] + 1 : null));
+    } else if (state.sortMode === "rank") {
       enriched.sort((a, b) => a._viewRank - b._viewRank);
     } else {
       const newest = wantsShortList() && state.placeGroup === "new"; // most are of the same two years, so the best known of each goes first
@@ -3110,7 +3146,7 @@
   // Main landmarks rarely change while panning or zooming; cache their name zooms and GeoJSON features
   // so adding or clearing nearby extra places does not recompute 15,000+ world landmarks.
   function gpuFeaturesFor(visible) {
-    const key = [state.atlas, state.rankMode, state.theme, Boolean(roundMap), wantsShortList() && state.placeGroup].join("|");
+    const key = [state.atlas, collections && 1, state.rankMode, state.theme, Boolean(roundMap), wantsShortList() && state.placeGroup].join("|");
     const main = [];
     const extras = [];
     for (const item of visible) (item.isExtra && !wantsShortList() ? extras : main).push(item);
@@ -3272,6 +3308,9 @@
   const nameSizes = new Map();
   let nameMeasureEl = null;
 
+  // In a collection with numbers those are at the name too: "Burj Khalifa · 828 m"
+  const photoName = (item) => [item.name, numberOf(item).replaceAll(" ", "\u00a0")].filter(Boolean).join(" ·\u00a0");
+
   function measurePhotoName(name, narrow) {
     const key = `${narrow ? "narrow" : "wide"}|${name}`;
     if (!nameSizes.has(key)) {
@@ -3387,7 +3426,8 @@
     const visible = getMapLandmarks();
     const isSelected = (item) => item.id === state.selectedId;
     const items = tourActive ? visible.filter(isSelected) : [...visible];
-    items.sort((a, b) => isSelected(b) - isSelected(a) || a._viewRank - b._viewRank);
+    const place = (item) => (activeCollection()?.ranked ? spotIn(item)?.[0] : null) ?? item._viewRank; // the tallest first
+    items.sort((a, b) => isSelected(b) - isSelected(a) || place(a) - place(b));
     return { selected: state.selectedId, tour: tourActive, items, coords: computeDisplayCoords(visible) };
   }
 
@@ -3395,7 +3435,7 @@
   // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
   function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar", ".system-corner", ...(MOBILE_QUERY.matches ? [".map-trail", ".quiz-btn", ".favorites-btn", ".surprise-btn", ".today-btn", ".detail-card", ".phone-note"] : [])]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".collection-chip", ".compact-panel .atlas-switcher", ".compact-panel .sidebar", ".system-corner", ...(MOBILE_QUERY.matches ? [".map-trail", ".quiz-btn", ".favorites-btn", ".surprise-btn", ".today-btn", ".detail-card", ".phone-note"] : [])]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -3432,7 +3472,7 @@
         at,
         x,
         y,
-        name: measurePhotoName(item.name, spread),
+        name: measurePhotoName(photoName(item), spread),
         pin: spread && mlMarkers.has(item.id) ? PIN_BOX : null,
         before: photoPins.get(item.id)?.layout,
         first: isSelected(item),
@@ -3592,7 +3632,7 @@
     el.innerHTML = `
       <div class="frame-photo-card">
         <img src="${escapeHtml(src)}" alt="" draggable="false" />
-        <span><b>${escapeHtml(item.name)}</b></span>
+        <span><b>${escapeHtml(item.name)}</b>${numberOf(item) ? `<em>${escapeHtml(numberOf(item))}</em>` : ""}</span>
       </div>`;
     const group = document.createElementNS(SVG, "g");
     group.style.setProperty("--pin-color", markerColor(item));
@@ -3683,7 +3723,7 @@
         <div class="photo-pin-card">
           <img src="${escapeHtml(src)}" alt="" draggable="false" />
         </div>
-        <div class="photo-pin-name"><span>${escapeHtml(item.name)}</span></div>
+        <div class="photo-pin-name"><span>${escapeHtml(photoName(item))}</span></div>
       </div>`;
     itemOf.set(el, item);
     watchPhotoError(el, src);
@@ -3881,7 +3921,7 @@
     const inView = state.viewOnly && state.viewIds;
     // The header total also counts places that only load when zoomed in, so say which ones are listed here
     const kind = !inView && state.meta && state.meta.extraTiles && state.meta.extraTiles.length ? "main " : "";
-    visibleCountEl.textContent = `${visible.length.toLocaleString()} ${kind}site${visible.length === 1 ? "" : "s"}${inView ? " in view" : ""}`;
+    visibleCountEl.textContent = activeCollection() ? `${visible.length} places` : `${visible.length.toLocaleString()} ${kind}site${visible.length === 1 ? "" : "s"}${inView ? " in view" : ""}`;
     if (!visible.length && inView) {
       landmarkListEl.innerHTML = `
         <div class="empty-state">
@@ -3905,10 +3945,7 @@
         .map((item) => {
           const tag = tagInfo(item);
           const selectedCls = item.id === state.selectedId ? "selected" : "";
-          const sub =
-            spansRegions() && item.regionName
-              ? `${item.yearDisplay} · ${item.regionName}`
-              : item.yearDisplay;
+          const sub = [numberOf(item), item.yearDisplay, spansRegions() && item.regionName].filter(Boolean).join(" · ");
           return `
             <article class="landmark-item ${selectedCls}" data-id="${item.id}" role="listitem" tabindex="0">
               ${thumbImageHtml(item, showRankBadge ? item._displayRank : null, "landmark-thumb")}
@@ -4046,7 +4083,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=14`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=16`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -4246,6 +4283,34 @@
     document.title = !place && state.region.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${place || state.region.name} | Picture Atlas`;
   }
 
+  /* Height, length, architect and so on, when they are known. They are in 64 small files, by the title of the article:
+     see pipeline/facts.py, whose shard has the same sum */
+  const factFiles = new Map(); // number -> the facts in it, or the promise of them
+
+  function factFileOf(item) {
+    const title = item.wikipediaUrl?.includes("/wiki/") ? decodeURIComponent(item.wikipediaUrl.split("/wiki/")[1]).replaceAll("_", " ") : null;
+    if (!title) return {};
+    let total = 0;
+    for (let i = 0; i < title.length; i++) total = (total * 31 + title.charCodeAt(i)) % 65521;
+    return { title, number: total % 64 };
+  }
+
+  function knownFacts(item) {
+    const { title, number } = factFileOf(item);
+    if (!title) return "";
+    const file = factFiles.get(number);
+    if (file && !(file instanceof Promise)) return (file[title] || []).join(" · ");
+    if (!file)
+      factFiles.set(number, fetchJson(`/facts/${number}.json?v=1`)
+        .then((facts) => {
+          factFiles.set(number, facts);
+          const [line, now] = [document.getElementById("detailFacts"), findPlace(state.selectedId)];
+          if (line && now) line.textContent = knownFacts(now); // another place may be open by now
+        })
+        .catch(() => factFiles.delete(number))); // asked for again with the next card
+    return "";
+  }
+
   function renderDetailCard() {
     if (state.selectedId) loadPlacePages(); // for "Copy link"
     const visible = getFilteredLandmarks();
@@ -4279,7 +4344,8 @@
     // By name, as a position alone would open without its hours and reviews
     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([item.name.replace(/\s*\([^)]+\)/g, ""), state.atlas === "vegas" ? "Las Vegas" : regName].filter(Boolean).join(", "))}`;
     const showRegionJump = Boolean(state.atlas !== "vegas" && spansRegions() && item.regionSlug);
-    const rankLabel = item._viewRank && state.viewOnly
+    const collection = activeCollection();
+    const rankLabel = collection ? (collection.ranked && spotIn(item) ? `#${spotIn(item)[0] + 1} · ${collection.name}` : null) : item._viewRank && state.viewOnly
       ? `#${item._viewRank} in this view`
       : item._unitRank
       ? state.region && state.region.isOverview
@@ -4312,9 +4378,10 @@
       <div class="detail-badges">
         <span class="status-tag ${tag.cls}">${tag.text}</span>
         ${item.yearDisplay === tag.text ? "" : `<span class="detail-chip">${escapeHtml(item.yearDisplay)}</span>`}
-        ${rankLabel ? `<span class="detail-chip" title="Ranked by how well known the place is">★ ${escapeHtml(rankLabel)}</span>` : ""}
+        ${rankLabel ? `<span class="detail-chip" title="${collection ? "Its place in this collection" : "Ranked by how well known the place is"}">★ ${escapeHtml(rankLabel)}</span>` : ""}
         ${item.rooms ? `<span class="detail-chip">${item.rooms.toLocaleString()} rooms</span>` : ""}
       </div>
+      <p id="detailFacts" class="detail-facts">${escapeHtml(knownFacts(item))}</p>
       <p class="detail-summary">${escapeHtml(item.summary)}</p>
       ${disputed ? `<div class="detail-disputed"><b>Disputed territory · ${escapeHtml(disputed.name)}</b>${escapeHtml(disputed.note)}</div>` : ""}
       <div class="detail-grid">
@@ -4995,6 +5062,75 @@
     openFavorites();
   });
 
+  /* ---------------- COLLECTIONS ---------------- */
+
+  const collectionsBtn = document.getElementById("collectionsBtn");
+  const collectionsPanel = document.getElementById("collectionsPanel");
+  const collectionChip = document.getElementById("collectionChip");
+  const collectionsOpen = () => !collectionsPanel.classList.contains("hidden");
+
+  // Which one is on, above the map
+  function syncCollection() {
+    const one = activeCollection();
+    collectionsBtn.classList.toggle("is-active", Boolean(one));
+    collectionChip.classList.toggle("hidden", !one);
+    if (one) collectionChip.querySelector("b").textContent = one.name;
+  }
+
+  async function openCollections() {
+    if (quiz) stopQuiz();
+    setOptionsOpen(false);
+    if (favoritesShown) closeFavorites();
+    await loadCollections();
+    if (!collections) return;
+    const groups = [...new Set([...collections.values()].map((one) => one.group))];
+    collectionsPanel.innerHTML = `
+      <h2>Collections</h2>
+      <button type="button" class="quiz-close" data-close title="Close (Esc)" aria-label="Close collections">×</button>
+      <div class="collections-list">${groups
+        .map((group) => `<h3>${escapeHtml(group)}</h3><div class="collections-grid">${[...collections.values()]
+          .filter((one) => one.group === group)
+          .map((one) => `<button type="button" class="collection-card${one.slug === collectionSlug() ? " active" : ""}" data-slug="${one.slug}" title="${escapeHtml(one.text)}">
+            <span class="collection-photo"><img src="${escapeHtml(PhotoAddress.expand(one.cover))}" alt="" loading="lazy" /></span>
+            <b>${escapeHtml(one.name)}</b><small>${one.places.length} places</small></button>`)
+          .join("")}</div>`)
+        .join("")}</div>`;
+    collectionsPanel.classList.remove("hidden");
+    collectionsBtn.setAttribute("aria-expanded", "true");
+  }
+
+  function closeCollections() {
+    collectionsPanel.classList.add("hidden");
+    collectionsBtn.setAttribute("aria-expanded", "false");
+  }
+
+  async function chooseCollection(slug) {
+    closeCollections();
+    if (state.selectedId) closeDetailBtn.click();
+    if (state.atlas !== "world" || state.region?.slug !== "all-world") {
+      if (!(await goToPlace("world", "all-world", {}))) return;
+    }
+    Object.assign(state, { placeGroup: slug ? `c-${slug}` : "all", filter: "all", eraFilter: "all", sortMode: slug ? "rank" : state.sortMode, listLimit: 120 });
+    renderFilterPills();
+    syncToolbarFromState();
+    savePrefs();
+    renderAll();
+    refreshExtras();
+    landmarkListEl.scrollTop = 0;
+  }
+
+  collectionsBtn.addEventListener("click", () => (collectionsOpen() ? closeCollections() : openCollections()));
+  collectionsPanel.addEventListener("error", (e) => e.target.remove(), { capture: true }); // a photo that is gone
+  collectionsPanel.addEventListener("click", (e) => {
+    const card = e.target.closest("[data-slug]");
+    if (card) chooseCollection(card.dataset.slug);
+    else if (e.target.closest("[data-close]")) closeCollections();
+  });
+  collectionChip.querySelector("button").addEventListener("click", () => chooseCollection(null));
+  document.addEventListener("click", (e) => {
+    if (collectionsOpen() && !e.target.closest("#collectionsPanel, #collectionsBtn")) closeCollections();
+  });
+
   favoritesBtn.addEventListener("click", () => (favoritesShown ? closeFavorites() : openFavorites()));
   favoritesPanel.addEventListener("error", (e) => e.target.remove(), { capture: true }); // a photo that is gone
   favoritesPanel.addEventListener("click", (e) => {
@@ -5316,7 +5452,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=28`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=29`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -5380,7 +5516,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=22`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=23`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -5804,7 +5940,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=27")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=28")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -5987,7 +6123,7 @@
     const key = `${atlas}/${region.slug}`;
     if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
     try {
-      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=7`;
+      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=8`;
       const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
       datedExtras.set(key, readExtras(file, atlas, meta));
     } catch (e) {
@@ -7426,10 +7562,7 @@
     thumbStripEl.innerHTML = slice
       .map((item) => {
         const selectedCls = item.id === state.selectedId ? "selected" : "";
-        const sub =
-          spansRegions() && item.regionName
-            ? `${item.regionName} · ${item.yearDisplay}`
-            : item.yearDisplay;
+        const sub = numberOf(item) || [spansRegions() && item.regionName, item.yearDisplay].filter(Boolean).join(" · ");
         return `
           <button type="button" class="thumb-card ${selectedCls}" data-id="${item.id}" role="listitem" title="${escapeHtml(item.name)}">
             ${thumbImageHtml(item, state.sortMode === "rank" && !follows ? item._displayRank : null)}
@@ -7712,6 +7845,7 @@
     setOptionsOpen(false);
     if (historyRun && !state.selectedId) stopHistory();
     else if (historyRun) closeDetailBtn.click();
+    else if (collectionsOpen()) closeCollections();
     else if (favoritesShown) closeFavorites();
     else if (quiz) stopQuiz();
     else if (tourActive) stopTour();

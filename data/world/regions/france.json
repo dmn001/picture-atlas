@@ -2,7 +2,7 @@
   "slug": "france",
   "name": "France",
   "nation": "Europe",
-  "tagline": "Europe · 162 Notable Landmarks",
+  "tagline": "Europe · 165 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in France (Europe) in 3D.",
   "bbox": [
     -61.7594,
@@ -63,6 +63,48 @@
   ],
   "landmarks": [
     {
+      "id": "france-chauvet-cave",
+      "name": "Chauvet Cave",
+      "built": -30000,
+      "yearDisplay": "c. 30,000 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 44.388122,
+      "lng": 4.416141,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Cave in France",
+      "summary": "Chauvet Cave — UNESCO World Heritage Site · Cave in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chauvet_Cave",
+      "notability": 126
+    },
+    {
+      "id": "france-carnac-stones",
+      "name": "Carnac stones",
+      "built": -4500,
+      "yearDisplay": "4500–3300 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 47.593333,
+      "lng": -3.079722,
+      "location": "France, Europe",
+      "condition": "Stone rows in Carnac, France",
+      "summary": "Carnac stones — Stone rows in Carnac, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carnac_stones",
+      "notability": 80
+    },
+    {
       "id": "france-luxor-obelisk",
       "name": "Luxor Obelisk",
       "aliases": "Luxor Obelisks",
@@ -83,6 +125,27 @@
       "summary": "Luxor Obelisk — Ancient Egyptian obelisk in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Luxor_Obelisks",
       "notability": 75
+    },
+    {
+      "id": "france-lutetia",
+      "name": "Lutetia",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 48.854722,
+      "lng": 2.3475,
+      "location": "France, Europe",
+      "condition": "Roman city, predecessor of Paris",
+      "summary": "Lutetia — Roman city, predecessor of Paris in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lutetia",
+      "notability": 81
     },
     {
       "id": "france-winged-victory-of-samothrace",
@@ -148,6 +211,48 @@
       "notability": 77
     },
     {
+      "id": "france-alesia",
+      "name": "Alesia",
+      "built": -52,
+      "yearDisplay": "52 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 47.539167,
+      "lng": 4.500556,
+      "location": "France, Europe",
+      "condition": "Antique Gallo-Roman town",
+      "summary": "Alesia — Antique Gallo-Roman town in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alesia_(city)",
+      "notability": 78
+    },
+    {
+      "id": "france-maison-carr-e",
+      "name": "Maison carrée",
+      "built": 7,
+      "yearDisplay": "4–7",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 43.838194,
+      "lng": 4.356111,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Ancient Roman temple in Nîmes, southern France",
+      "summary": "Maison carrée — UNESCO World Heritage Site · Ancient Roman temple in Nîmes, southern France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maison_carrée",
+      "notability": 101
+    },
+    {
       "id": "france-pont-du-gard",
       "name": "Pont du Gard",
       "built": 50,
@@ -167,6 +272,27 @@
       "summary": "Pont du Gard — UNESCO World Heritage Site · Ancient Roman aqueduct bridge that crosses the Gardon River in Vers-Pont-du-Gard, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_du_Gard",
       "notability": 123
+    },
+    {
+      "id": "france-cit-de-carcassonne",
+      "name": "Cité de Carcassonne",
+      "built": 350,
+      "yearDisplay": "4th–13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 43.206439,
+      "lng": 2.363788,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Medieval citadel in Carcassonne, France",
+      "summary": "Cité de Carcassonne — UNESCO World Heritage Site · Medieval citadel in Carcassonne, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cité_de_Carcassonne",
+      "notability": 97
     },
     {
       "id": "france-laon-cathedral",
@@ -381,25 +507,47 @@
       "notability": 93
     },
     {
-      "id": "france-chartres-cathedral",
-      "name": "Chartres Cathedral",
-      "built": 1252,
-      "yearDisplay": "1194–1252",
+      "id": "france-chinon-castle",
+      "name": "Chinon Castle",
+      "aliases": "Château de Chinon",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "castle",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "medieval",
-      "lat": 48.447778,
-      "lng": 1.487778,
+      "lat": 47.168056,
+      "lng": 0.236111,
       "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, France",
-      "summary": "Chartres Cathedral — UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
-      "notability": 138
+      "condition": "Castle in France",
+      "summary": "Chinon Castle — Castle in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chinon",
+      "notability": 70
+    },
+    {
+      "id": "france-palace-of-fontainebleau",
+      "name": "Palace of Fontainebleau",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.402222,
+      "lng": 2.700556,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Palace in Fontainebleau, France",
+      "summary": "Palace of Fontainebleau — UNESCO World Heritage Site · Palace in Fontainebleau, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Fontainebleau",
+      "notability": 119
     },
     {
       "id": "france-notre-dame-de-paris",
@@ -465,27 +613,6 @@
       "notability": 86
     },
     {
-      "id": "france-bourges-cathedral",
-      "name": "Bourges Cathedral",
-      "built": 1230,
-      "yearDisplay": "1195–1230",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 47.08222,
-      "lng": 2.39917,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Cathedral in Bourges, Cher, France",
-      "summary": "Bourges Cathedral — UNESCO World Heritage Site · Cathedral in Bourges, Cher, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bourges_Cathedral",
-      "notability": 107
-    },
-    {
       "id": "france-reims-cathedral",
       "name": "Reims Cathedral",
       "built": 1211,
@@ -528,10 +655,10 @@
       "notability": 119
     },
     {
-      "id": "france-beauvais-cathedral",
-      "name": "Beauvais Cathedral",
-      "built": 1272,
-      "yearDisplay": "1225–1272",
+      "id": "france-bourges-cathedral",
+      "name": "Bourges Cathedral",
+      "built": 1230,
+      "yearDisplay": "1195–1230",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -540,13 +667,13 @@
         "attraction"
       ],
       "era": "medieval",
-      "lat": 49.4325,
-      "lng": 2.081389,
+      "lat": 47.08222,
+      "lng": 2.39917,
       "location": "France, Europe",
-      "condition": "Incomplete Roman Catholic cathedral located in Beauvais, France",
-      "summary": "Beauvais Cathedral — Incomplete Roman Catholic cathedral located in Beauvais, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beauvais_Cathedral",
-      "notability": 80
+      "condition": "UNESCO World Heritage Site · Cathedral in Bourges, Cher, France",
+      "summary": "Bourges Cathedral — UNESCO World Heritage Site · Cathedral in Bourges, Cher, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bourges_Cathedral",
+      "notability": 107
     },
     {
       "id": "france-sainte-chapelle",
@@ -570,6 +697,48 @@
       "notability": 107
     },
     {
+      "id": "france-chartres-cathedral",
+      "name": "Chartres Cathedral",
+      "built": 1252,
+      "yearDisplay": "1194–1252",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.447778,
+      "lng": 1.487778,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, France",
+      "summary": "Chartres Cathedral — UNESCO World Heritage Site · Medieval Catholic cathedral in Chartres, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+      "notability": 138
+    },
+    {
+      "id": "france-beauvais-cathedral",
+      "name": "Beauvais Cathedral",
+      "built": 1272,
+      "yearDisplay": "1225–1272",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.4325,
+      "lng": 2.081389,
+      "location": "France, Europe",
+      "condition": "Incomplete Roman Catholic cathedral located in Beauvais, France",
+      "summary": "Beauvais Cathedral — Incomplete Roman Catholic cathedral located in Beauvais, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beauvais_Cathedral",
+      "notability": 80
+    },
+    {
       "id": "france-albi-cathedral",
       "name": "Albi Cathedral",
       "built": 1282,
@@ -591,25 +760,45 @@
       "notability": 71
     },
     {
-      "id": "france-ch-teau-de-vincennes",
-      "name": "Château de Vincennes",
-      "built": 1410,
-      "yearDisplay": "1340–1410",
+      "id": "france-conciergerie",
+      "name": "Conciergerie",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "castle",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 48.856389,
+      "lng": 2.345556,
+      "location": "France, Europe",
+      "condition": "Medieval building in Paris, France",
+      "summary": "Conciergerie — Medieval building in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conciergerie",
+      "notability": 89
+    },
+    {
+      "id": "france-palais-des-papes",
+      "name": "Palais des Papes",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "medieval",
-      "lat": 48.842778,
-      "lng": 2.435833,
+      "lat": 43.9508,
+      "lng": 4.8075,
       "location": "France, Europe",
-      "condition": "Former fortress and royal residence in Val-de-Marne, France",
-      "summary": "Château de Vincennes — Former fortress and royal residence in Val-de-Marne, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Vincennes",
-      "notability": 85
+      "condition": "Palace and museum in Avignon, France",
+      "summary": "Palais des Papes — Palace and museum in Avignon, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_des_Papes",
+      "notability": 90
     },
     {
       "id": "france-h-tel-de-ville-paris",
@@ -633,6 +822,47 @@
       "notability": 83
     },
     {
+      "id": "france-bastille-2",
+      "name": "Bastille",
+      "built": 1370,
+      "yearDisplay": "1370",
+      "ruinedYear": 1789,
+      "status": "gone",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 48.853333,
+      "lng": 2.369167,
+      "location": "France, Europe",
+      "condition": "Former fortress and prison in Paris, stormed on 14 July 1789",
+      "summary": "Bastille — Former fortress and prison in Paris, stormed on 14 July 1789 in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bastille",
+      "notability": 129
+    },
+    {
+      "id": "france-ch-teau-de-vincennes",
+      "name": "Château de Vincennes",
+      "built": 1410,
+      "yearDisplay": "1340–1410",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.842778,
+      "lng": 2.435833,
+      "location": "France, Europe",
+      "condition": "Former fortress and royal residence in Val-de-Marne, France",
+      "summary": "Château de Vincennes — Former fortress and royal residence in Val-de-Marne, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Vincennes",
+      "notability": 85
+    },
+    {
       "id": "france-nantes-cathedral",
       "name": "Nantes Cathedral",
       "built": 1434,
@@ -654,25 +884,25 @@
       "notability": 72
     },
     {
-      "id": "france-ch-teau-de-chambord",
-      "name": "Château de Chambord",
-      "built": 1547,
-      "yearDisplay": "1519–1547",
+      "id": "france-ch-teau-de-chenonceau",
+      "name": "Château de Chenonceau",
+      "built": 1521,
+      "yearDisplay": "1521",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "renaissance",
-      "lat": 47.616111,
-      "lng": 1.517222,
+      "lat": 47.325,
+      "lng": 1.0706,
       "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Castle in Chambord, Centre-Val de Loire, France",
-      "summary": "Château de Chambord — UNESCO World Heritage Site · Castle in Chambord, Centre-Val de Loire, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chambord",
-      "notability": 119
+      "condition": "Castle spanning the River Cher in the Loire Valley, France",
+      "summary": "Château de Chenonceau — Castle spanning the River Cher in the Loire Valley, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chenonceau",
+      "notability": 75
     },
     {
       "id": "france-ch-teau-d-if",
@@ -718,6 +948,48 @@
       "notability": 75
     },
     {
+      "id": "france-ch-teau-de-chambord",
+      "name": "Château de Chambord",
+      "built": 1547,
+      "yearDisplay": "1519–1547",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 47.616111,
+      "lng": 1.517222,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Castle in Chambord, Centre-Val de Loire, France",
+      "summary": "Château de Chambord — UNESCO World Heritage Site · Castle in Chambord, Centre-Val de Loire, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chambord",
+      "notability": 119
+    },
+    {
+      "id": "france-vieux-lyon",
+      "name": "Vieux Lyon",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 45.763056,
+      "lng": 4.828056,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Renaissance district of Lyon, France",
+      "summary": "Vieux Lyon — UNESCO World Heritage Site · Renaissance district of Lyon, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vieux_Lyon",
+      "notability": 72
+    },
+    {
       "id": "france-tuileries-garden",
       "name": "Tuileries Garden",
       "built": 1564,
@@ -739,27 +1011,6 @@
       "notability": 92
     },
     {
-      "id": "france-pont-neuf",
-      "name": "Pont Neuf",
-      "built": 1607,
-      "yearDisplay": "1578–1607",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 48.8575,
-      "lng": 2.341667,
-      "location": "France, Europe",
-      "condition": "Bridge across the Seine in Paris, France",
-      "summary": "Pont Neuf — Bridge across the Seine in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_Neuf",
-      "notability": 88
-    },
-    {
       "id": "france-place-des-vosges",
       "name": "Place des Vosges",
       "built": 1605,
@@ -779,6 +1030,27 @@
       "summary": "Place des Vosges — Square in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Place_des_Vosges",
       "notability": 82
+    },
+    {
+      "id": "france-pont-neuf",
+      "name": "Pont Neuf",
+      "built": 1607,
+      "yearDisplay": "1578–1607",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 48.8575,
+      "lng": 2.341667,
+      "location": "France, Europe",
+      "condition": "Bridge across the Seine in Paris, France",
+      "summary": "Pont Neuf — Bridge across the Seine in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_Neuf",
+      "notability": 88
     },
     {
       "id": "france-jardin-du-luxembourg",
@@ -865,27 +1137,6 @@
       "notability": 74
     },
     {
-      "id": "france-palais-royal",
-      "name": "Palais-Royal",
-      "built": 1639,
-      "yearDisplay": "1639",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 48.863333,
-      "lng": 2.336944,
-      "location": "France, Europe",
-      "condition": "Palace and an associated garden located in the 1st arrondissement of Paris",
-      "summary": "Palais-Royal — Palace and an associated garden located in the 1st arrondissement of Paris in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais-Royal",
-      "notability": 95
-    },
-    {
       "id": "france-jardin-des-plantes",
       "name": "Jardin des plantes",
       "built": 1635,
@@ -905,6 +1156,27 @@
       "summary": "Jardin des plantes — Urban park in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jardin_des_Plantes",
       "notability": 74
+    },
+    {
+      "id": "france-palais-royal",
+      "name": "Palais-Royal",
+      "built": 1639,
+      "yearDisplay": "1639",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 48.863333,
+      "lng": 2.336944,
+      "location": "France, Europe",
+      "condition": "Palace and an associated garden located in the 1st arrondissement of Paris",
+      "summary": "Palais-Royal — Palace and an associated garden located in the 1st arrondissement of Paris in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais-Royal",
+      "notability": 95
     },
     {
       "id": "france-church-of-saint-sulpice",
@@ -948,6 +1220,27 @@
       "summary": "Beaux-Arts de Paris — National school of fine arts in France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaux-Arts_de_Paris",
       "notability": 72
+    },
+    {
+      "id": "france-fortifications-of-vauban",
+      "name": "Fortifications of Vauban",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 50.2825,
+      "lng": 2.758889,
+      "location": "France, Europe",
+      "condition": "World Heritage site in France",
+      "summary": "Fortifications of Vauban — World Heritage site in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Vauban",
+      "notability": 91
     },
     {
       "id": "france-palace-of-versailles",
@@ -1055,6 +1348,48 @@
       "notability": 108
     },
     {
+      "id": "france-canal-du-midi",
+      "name": "Canal du Midi",
+      "built": 1681,
+      "yearDisplay": "1681",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 43.611111,
+      "lng": 1.418333,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Canal in Southern France",
+      "summary": "Canal du Midi — UNESCO World Heritage Site · Canal in Southern France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_du_Midi",
+      "notability": 119
+    },
+    {
+      "id": "france-neuf-brisach",
+      "name": "Neuf-Brisach",
+      "built": 1698,
+      "yearDisplay": "1698",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 48.018056,
+      "lng": 7.528333,
+      "location": "France, Europe",
+      "condition": "Commune in Haut-Rhin, France",
+      "summary": "Neuf-Brisach — Commune in Haut-Rhin, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuf-Brisach",
+      "notability": 94
+    },
+    {
       "id": "france-place-vend-me",
       "name": "Place Vendôme",
       "built": 1699,
@@ -1074,6 +1409,27 @@
       "summary": "Place Vendôme — Square in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Place_Vendôme",
       "notability": 79
+    },
+    {
+      "id": "france-lys-e-palace",
+      "name": "Élysée Palace",
+      "built": 1722,
+      "yearDisplay": "1722",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 48.870278,
+      "lng": 2.316389,
+      "location": "France, Europe",
+      "condition": "Official residence of the President of France",
+      "summary": "Élysée Palace — Official residence of the President of France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Élysée_Palace",
+      "notability": 113
     },
     {
       "id": "france-h-tel-matignon",
@@ -1118,27 +1474,6 @@
       "notability": 78
     },
     {
-      "id": "france-lys-e-palace",
-      "name": "Élysée Palace",
-      "built": 1722,
-      "yearDisplay": "1722",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 48.870278,
-      "lng": 2.316389,
-      "location": "France, Europe",
-      "condition": "Official residence of the President of France",
-      "summary": "Élysée Palace — Official residence of the President of France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Élysée_Palace",
-      "notability": 113
-    },
-    {
       "id": "france-cole-militaire",
       "name": "École Militaire",
       "built": 1751,
@@ -1181,27 +1516,6 @@
       "notability": 70
     },
     {
-      "id": "france-panth-on",
-      "name": "Panthéon",
-      "built": 1790,
-      "yearDisplay": "1758–1790",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 48.846198,
-      "lng": 2.346105,
-      "location": "France, Europe",
-      "condition": "Mausoleum in Paris for the most distinguished French people",
-      "summary": "Panthéon — Mausoleum in Paris for the most distinguished French people in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panthéon",
-      "notability": 112
-    },
-    {
       "id": "france-place-de-la-concorde",
       "name": "Place de la Concorde",
       "built": 1772,
@@ -1223,25 +1537,25 @@
       "notability": 110
     },
     {
-      "id": "france-catacombs-of-paris",
-      "name": "Catacombs of Paris",
-      "built": 1810,
-      "yearDisplay": "1810",
+      "id": "france-panth-on",
+      "name": "Panthéon",
+      "built": 1790,
+      "yearDisplay": "1758–1790",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "industrial",
-      "lat": 48.83397,
-      "lng": 2.33245,
+      "era": "renaissance",
+      "lat": 48.846198,
+      "lng": 2.346105,
       "location": "France, Europe",
-      "condition": "Underground ossuary in Paris, France",
-      "summary": "Catacombs of Paris — Underground ossuary in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
-      "notability": 94
+      "condition": "Mausoleum in Paris for the most distinguished French people",
+      "summary": "Panthéon — Mausoleum in Paris for the most distinguished French people in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panthéon",
+      "notability": 112
     },
     {
       "id": "france-place-de-la-bastille",
@@ -1329,27 +1643,6 @@
       "notability": 83
     },
     {
-      "id": "france-pont-des-arts",
-      "name": "Pont des Arts",
-      "built": 1984,
-      "yearDisplay": "1984",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.858333,
-      "lng": 2.337778,
-      "location": "France, Europe",
-      "condition": "Bridge across the Seine in Paris",
-      "summary": "Pont des Arts — Bridge across the Seine in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_des_Arts",
-      "notability": 77
-    },
-    {
       "id": "france-p-re-lachaise-cemetery",
       "name": "Père Lachaise Cemetery",
       "built": 1804,
@@ -1391,6 +1684,27 @@
       "notability": 74
     },
     {
+      "id": "france-catacombs-of-paris",
+      "name": "Catacombs of Paris",
+      "built": 1810,
+      "yearDisplay": "1810",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.83397,
+      "lng": 2.33245,
+      "location": "France, Europe",
+      "condition": "Underground ossuary in Paris, France",
+      "summary": "Catacombs of Paris — Underground ossuary in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
+      "notability": 94
+    },
+    {
       "id": "france-montparnasse-cemetery",
       "name": "Montparnasse Cemetery",
       "built": 1824,
@@ -1429,6 +1743,26 @@
       "summary": "Montmartre Cemetery — Cemetery located in Paris, in France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Montmartre_Cemetery",
       "notability": 83
+    },
+    {
+      "id": "france-canal-saint-martin",
+      "name": "Canal Saint-Martin",
+      "built": 1825,
+      "yearDisplay": "1825",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.847222,
+      "lng": 2.366667,
+      "location": "France, Europe",
+      "condition": "Canal in Paris",
+      "summary": "Canal Saint-Martin — Canal in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_Saint-Martin",
+      "notability": 78
     },
     {
       "id": "france-arc-de-triomphe",
@@ -1474,132 +1808,6 @@
       "notability": 91
     },
     {
-      "id": "france-alesia",
-      "name": "Alesia",
-      "built": -52,
-      "yearDisplay": "52 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 47.539167,
-      "lng": 4.500556,
-      "location": "France, Europe",
-      "condition": "Antique Gallo-Roman town",
-      "summary": "Alesia — Antique Gallo-Roman town in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alesia_(city)",
-      "notability": 78
-    },
-    {
-      "id": "france-canadian-national-vimy-memorial",
-      "name": "Canadian National Vimy Memorial",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 50.379444,
-      "lng": 2.773611,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in France",
-      "summary": "Canadian National Vimy Memorial — UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canadian_National_Vimy_Memorial",
-      "notability": 75
-    },
-    {
-      "id": "france-canal-saint-martin",
-      "name": "Canal Saint-Martin",
-      "built": 1825,
-      "yearDisplay": "1825",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 48.847222,
-      "lng": 2.366667,
-      "location": "France, Europe",
-      "condition": "Canal in Paris",
-      "summary": "Canal Saint-Martin — Canal in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_Saint-Martin",
-      "notability": 78
-    },
-    {
-      "id": "france-canal-du-midi",
-      "name": "Canal du Midi",
-      "built": 1681,
-      "yearDisplay": "1681",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 43.611111,
-      "lng": 1.418333,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Canal in Southern France",
-      "summary": "Canal du Midi — UNESCO World Heritage Site · Canal in Southern France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_du_Midi",
-      "notability": 119
-    },
-    {
-      "id": "france-carnac-stones",
-      "name": "Carnac stones",
-      "built": -4500,
-      "yearDisplay": "4500–3300 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 47.593333,
-      "lng": -3.079722,
-      "location": "France, Europe",
-      "condition": "Stone rows in Carnac, France",
-      "summary": "Carnac stones — Stone rows in Carnac, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carnac_stones",
-      "notability": 80
-    },
-    {
-      "id": "france-chaillot-palace",
-      "name": "Chaillot Palace",
-      "aliases": "Palais de Chaillot",
-      "built": 1937,
-      "yearDisplay": "1937",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 48.86234,
-      "lng": 2.28807,
-      "location": "France, Europe",
-      "condition": "Museum and former capitol building in Paris, France",
-      "summary": "Chaillot Palace — Museum and former capitol building in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_de_Chaillot",
-      "notability": 76
-    },
-    {
       "id": "france-champ-de-mars",
       "name": "Champ de Mars",
       "built": 1850,
@@ -1619,132 +1827,6 @@
       "summary": "Champ de Mars — Large public green space in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Champ_de_Mars",
       "notability": 96
-    },
-    {
-      "id": "france-chauvet-cave",
-      "name": "Chauvet Cave",
-      "built": -30000,
-      "yearDisplay": "c. 30,000 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 44.388122,
-      "lng": 4.416141,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Cave in France",
-      "summary": "Chauvet Cave — UNESCO World Heritage Site · Cave in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chauvet_Cave",
-      "notability": 126
-    },
-    {
-      "id": "france-chinon-castle",
-      "name": "Chinon Castle",
-      "aliases": "Château de Chinon",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 47.168056,
-      "lng": 0.236111,
-      "location": "France, Europe",
-      "condition": "Castle in France",
-      "summary": "Chinon Castle — Castle in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Chinon",
-      "notability": 70
-    },
-    {
-      "id": "france-cit-de-carcassonne",
-      "name": "Cité de Carcassonne",
-      "built": 350,
-      "yearDisplay": "4th–13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 43.206439,
-      "lng": 2.363788,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Medieval citadel in Carcassonne, France",
-      "summary": "Cité de Carcassonne — UNESCO World Heritage Site · Medieval citadel in Carcassonne, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cité_de_Carcassonne",
-      "notability": 97
-    },
-    {
-      "id": "france-conciergerie",
-      "name": "Conciergerie",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 48.856389,
-      "lng": 2.345556,
-      "location": "France, Europe",
-      "condition": "Medieval building in Paris, France",
-      "summary": "Conciergerie — Medieval building in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conciergerie",
-      "notability": 89
-    },
-    {
-      "id": "france-fort-douaumont",
-      "name": "Fort Douaumont",
-      "built": 1913,
-      "yearDisplay": "1885–1913",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 49.216667,
-      "lng": 5.438889,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Fort protecting the city of Verdun, France",
-      "summary": "Fort Douaumont — UNESCO World Heritage Site · Fort protecting the city of Verdun, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Douaumont",
-      "notability": 78
-    },
-    {
-      "id": "france-fortifications-of-vauban",
-      "name": "Fortifications of Vauban",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 50.2825,
-      "lng": 2.758889,
-      "location": "France, Europe",
-      "condition": "World Heritage site in France",
-      "summary": "Fortifications of Vauban — World Heritage site in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Vauban",
-      "notability": 91
     },
     {
       "id": "france-lascaux",
@@ -1768,110 +1850,6 @@
       "notability": 119
     },
     {
-      "id": "france-le-chat-noir",
-      "name": "Le Chat Noir",
-      "built": 1881,
-      "yearDisplay": "1881",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 48.88359,
-      "lng": 2.33413,
-      "location": "France, Europe",
-      "condition": "19th-century cabaret in Paris, France",
-      "summary": "Le Chat Noir — 19th-century cabaret in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Le_Chat_Noir",
-      "notability": 72
-    },
-    {
-      "id": "france-lutetia",
-      "name": "Lutetia",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 48.854722,
-      "lng": 2.3475,
-      "location": "France, Europe",
-      "condition": "Roman city, predecessor of Paris",
-      "summary": "Lutetia — Roman city, predecessor of Paris in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lutetia",
-      "notability": 81
-    },
-    {
-      "id": "france-maison-carr-e",
-      "name": "Maison carrée",
-      "built": 7,
-      "yearDisplay": "4–7",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 43.838194,
-      "lng": 4.356111,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Ancient Roman temple in Nîmes, southern France",
-      "summary": "Maison carrée — UNESCO World Heritage Site · Ancient Roman temple in Nîmes, southern France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maison_carrée",
-      "notability": 101
-    },
-    {
-      "id": "france-natzweiler-struthof-concentration-camp",
-      "name": "Natzweiler-Struthof concentration camp",
-      "built": 1941,
-      "yearDisplay": "1941",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 48.455,
-      "lng": 7.2546,
-      "location": "France, Europe",
-      "condition": "Nazi concentration camp in the Alsace region, France (1941-1944)",
-      "summary": "Natzweiler-Struthof concentration camp — Nazi concentration camp in the Alsace region, France (1941-1944).",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Natzweiler-Struthof_concentration_camp",
-      "notability": 74
-    },
-    {
-      "id": "france-neuf-brisach",
-      "name": "Neuf-Brisach",
-      "built": 1698,
-      "yearDisplay": "1698",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 48.018056,
-      "lng": 7.528333,
-      "location": "France, Europe",
-      "condition": "Commune in Haut-Rhin, France",
-      "summary": "Neuf-Brisach — Commune in Haut-Rhin, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuf-Brisach",
-      "notability": 94
-    },
-    {
       "id": "france-nord-pas-de-calais-mining-basin",
       "name": "Nord-Pas de Calais Mining Basin",
       "built": 1850,
@@ -1891,48 +1869,6 @@
       "summary": "Nord-Pas de Calais Mining Basin — UNESCO World Heritage Site · Former coal mining region in northern France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nord-Pas_de_Calais_Mining_Basin",
       "notability": 79
-    },
-    {
-      "id": "france-palace-of-fontainebleau",
-      "name": "Palace of Fontainebleau",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 48.402222,
-      "lng": 2.700556,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Palace in Fontainebleau, France",
-      "summary": "Palace of Fontainebleau — UNESCO World Heritage Site · Palace in Fontainebleau, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Fontainebleau",
-      "notability": 119
-    },
-    {
-      "id": "france-palais-des-papes",
-      "name": "Palais des Papes",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 43.9508,
-      "lng": 4.8075,
-      "location": "France, Europe",
-      "condition": "Palace and museum in Avignon, France",
-      "summary": "Palais des Papes — Palace and museum in Avignon, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_des_Papes",
-      "notability": 90
     },
     {
       "id": "france-port-de-la-lune",
@@ -1975,47 +1911,6 @@
       "summary": "Prehistoric Sites and Decorated Caves of the Vézère Valley — UNESCO World Heritage Site of prehistoric decorated caves in the Vézère Valley, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prehistoric_Sites_and_Decorated_Caves_of_the_Vézère_Valley",
       "notability": 78
-    },
-    {
-      "id": "france-stade-bollaert-delelis",
-      "name": "Stade Bollaert-Delelis",
-      "built": 1933,
-      "yearDisplay": "1933",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 50.4329,
-      "lng": 2.81491,
-      "location": "France, Europe",
-      "condition": "Football stadium in Lens, France",
-      "summary": "Stade Bollaert-Delelis — Football stadium in Lens, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis",
-      "notability": 80
-    },
-    {
-      "id": "france-vieux-lyon",
-      "name": "Vieux Lyon",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 45.763056,
-      "lng": 4.828056,
-      "location": "France, Europe",
-      "condition": "UNESCO World Heritage Site · Renaissance district of Lyon, France",
-      "summary": "Vieux Lyon — UNESCO World Heritage Site · Renaissance district of Lyon, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vieux_Lyon",
-      "notability": 72
     },
     {
       "id": "france-way-of-saint-james-unesco-world-heritage-sites-in-france",
@@ -2081,27 +1976,6 @@
       "notability": 76
     },
     {
-      "id": "france-notre-dame-de-la-garde",
-      "name": "Notre-Dame de la Garde",
-      "built": 1864,
-      "yearDisplay": "1864",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 43.28395,
-      "lng": 5.371232,
-      "location": "France, Europe",
-      "condition": "Basilica located in Bouches-du-Rhône, in France",
-      "summary": "Notre-Dame de la Garde — Basilica located in Bouches-du-Rhône, in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde",
-      "notability": 73
-    },
-    {
       "id": "france-bois-de-boulogne",
       "name": "Bois de Boulogne",
       "built": 1853,
@@ -2144,25 +2018,25 @@
       "notability": 78
     },
     {
-      "id": "france-palais-garnier",
-      "name": "Palais Garnier",
-      "built": 1875,
-      "yearDisplay": "1875",
+      "id": "france-notre-dame-de-la-garde",
+      "name": "Notre-Dame de la Garde",
+      "built": 1864,
+      "yearDisplay": "1864",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 48.871944,
-      "lng": 2.331667,
+      "lat": 43.28395,
+      "lng": 5.371232,
       "location": "France, Europe",
-      "condition": "Opera house in Paris, France",
-      "summary": "Palais Garnier — Opera house in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_Garnier",
-      "notability": 112
+      "condition": "Basilica located in Bouches-du-Rhône, in France",
+      "summary": "Notre-Dame de la Garde — Basilica located in Bouches-du-Rhône, in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde",
+      "notability": 73
     },
     {
       "id": "france-bataclan",
@@ -2228,26 +2102,46 @@
       "notability": 84
     },
     {
-      "id": "france-sacr-c-ur",
-      "name": "Sacré-Cœur",
-      "aliases": "Sacré-Cœur, Paris",
-      "built": 1914,
-      "yearDisplay": "1875–1914",
+      "id": "france-palais-garnier",
+      "name": "Palais Garnier",
+      "built": 1875,
+      "yearDisplay": "1875",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 48.88665,
-      "lng": 2.34295,
+      "lat": 48.871944,
+      "lng": 2.331667,
       "location": "France, Europe",
-      "condition": "Roman Catholic church in Paris, France",
-      "summary": "Sacré-Cœur — Roman Catholic church in Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacré-Cœur,_Paris",
-      "notability": 111
+      "condition": "Opera house in Paris, France",
+      "summary": "Palais Garnier — Opera house in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_Garnier",
+      "notability": 112
+    },
+    {
+      "id": "france-le-chat-noir",
+      "name": "Le Chat Noir",
+      "built": 1881,
+      "yearDisplay": "1881",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.88359,
+      "lng": 2.33413,
+      "location": "France, Europe",
+      "condition": "19th-century cabaret in Paris, France",
+      "summary": "Le Chat Noir — 19th-century cabaret in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Le_Chat_Noir",
+      "notability": 72
     },
     {
       "id": "france-eiffel-tower",
@@ -2440,6 +2334,27 @@
       "notability": 75
     },
     {
+      "id": "france-fort-douaumont",
+      "name": "Fort Douaumont",
+      "built": 1913,
+      "yearDisplay": "1885–1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.216667,
+      "lng": 5.438889,
+      "location": "France, Europe",
+      "condition": "UNESCO World Heritage Site · Fort protecting the city of Verdun, France",
+      "summary": "Fort Douaumont — UNESCO World Heritage Site · Fort protecting the city of Verdun, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Douaumont",
+      "notability": 78
+    },
+    {
       "id": "france-stade-de-gerland",
       "name": "Stade de Gerland",
       "built": 1913,
@@ -2480,6 +2395,28 @@
       "summary": "Théâtre des Champs-Élysées — Theatre in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Théâtre_des_Champs-Élysées",
       "notability": 70
+    },
+    {
+      "id": "france-sacr-c-ur",
+      "name": "Sacré-Cœur",
+      "aliases": "Sacré-Cœur, Paris",
+      "built": 1914,
+      "yearDisplay": "1875–1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.88665,
+      "lng": 2.34295,
+      "location": "France, Europe",
+      "condition": "Roman Catholic church in Paris, France",
+      "summary": "Sacré-Cœur — Roman Catholic church in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacré-Cœur,_Paris",
+      "notability": 111
     },
     {
       "id": "france-mus-e-rodin",
@@ -2649,6 +2586,26 @@
       "notability": 71
     },
     {
+      "id": "france-stade-bollaert-delelis",
+      "name": "Stade Bollaert-Delelis",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.4329,
+      "lng": 2.81491,
+      "location": "France, Europe",
+      "condition": "Football stadium in Lens, France",
+      "summary": "Stade Bollaert-Delelis — Football stadium in Lens, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Bollaert-Delelis",
+      "notability": 80
+    },
+    {
       "id": "france-mus-e-marmottan-monet",
       "name": "Musée Marmottan Monet",
       "built": 1934,
@@ -2669,24 +2626,25 @@
       "notability": 72
     },
     {
-      "id": "france-stade-v-lodrome",
-      "name": "Stade Vélodrome",
-      "built": 1937,
-      "yearDisplay": "1935–1937",
+      "id": "france-canadian-national-vimy-memorial",
+      "name": "Canadian National Vimy Memorial",
+      "built": 1936,
+      "yearDisplay": "1936",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "ancient",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 43.269241,
-      "lng": 5.394907,
+      "lat": 50.379444,
+      "lng": 2.773611,
       "location": "France, Europe",
-      "condition": "Football stadium in Marseille, France",
-      "summary": "Stade Vélodrome — Football stadium in Marseille, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Vélodrome",
-      "notability": 93
+      "condition": "UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in France",
+      "summary": "Canadian National Vimy Memorial — UNESCO World Heritage Site · Memorial located in Pas-de-Calais, in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canadian_National_Vimy_Memorial",
+      "notability": 75
     },
     {
       "id": "france-stadium-municipal",
@@ -2710,6 +2668,48 @@
       "notability": 74
     },
     {
+      "id": "france-chaillot-palace",
+      "name": "Chaillot Palace",
+      "aliases": "Palais de Chaillot",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.86234,
+      "lng": 2.28807,
+      "location": "France, Europe",
+      "condition": "Museum and former capitol building in Paris, France",
+      "summary": "Chaillot Palace — Museum and former capitol building in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_de_Chaillot",
+      "notability": 76
+    },
+    {
+      "id": "france-stade-v-lodrome",
+      "name": "Stade Vélodrome",
+      "built": 1937,
+      "yearDisplay": "1935–1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.269241,
+      "lng": 5.394907,
+      "location": "France, Europe",
+      "condition": "Football stadium in Marseille, France",
+      "summary": "Stade Vélodrome — Football stadium in Marseille, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Vélodrome",
+      "notability": 93
+    },
+    {
       "id": "france-palais-de-tokyo",
       "name": "Palais de Tokyo",
       "built": 1937,
@@ -2729,6 +2729,46 @@
       "summary": "Palais de Tokyo — Building dedicated to modern and contemporary art in France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_de_Tokyo",
       "notability": 73
+    },
+    {
+      "id": "france-natzweiler-struthof-concentration-camp",
+      "name": "Natzweiler-Struthof concentration camp",
+      "built": 1941,
+      "yearDisplay": "1941",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.455,
+      "lng": 7.2546,
+      "location": "France, Europe",
+      "condition": "Nazi concentration camp in the Alsace region, France (1941-1944)",
+      "summary": "Natzweiler-Struthof concentration camp — Nazi concentration camp in the Alsace region, France (1941-1944).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Natzweiler-Struthof_concentration_camp",
+      "notability": 74
+    },
+    {
+      "id": "france-oradour-sur-glane",
+      "name": "Oradour-sur-Glane",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 45.931944,
+      "lng": 1.031667,
+      "location": "France, Europe",
+      "condition": "Village kept as it was after the massacre of 1944",
+      "summary": "Oradour-sur-Glane — Village kept as it was after the massacre of 1944 in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oradour-sur-Glane",
+      "notability": 93
     },
     {
       "id": "france-aiguille-du-midi",
@@ -3051,27 +3091,6 @@
       "notability": 85
     },
     {
-      "id": "france-louvre-pyramid",
-      "name": "Louvre Pyramid",
-      "built": 1989,
-      "yearDisplay": "1989",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.861,
-      "lng": 2.335861,
-      "location": "France, Europe",
-      "condition": "Glass and metal pyramid in the main courtyard of the Louvre Palace",
-      "summary": "Louvre Pyramid — Glass and metal pyramid in the main courtyard of the Louvre Palace in France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
-      "notability": 81
-    },
-    {
       "id": "france-stade-de-la-beaujoire",
       "name": "Stade de la Beaujoire",
       "built": 1982,
@@ -3091,6 +3110,27 @@
       "summary": "Stade de la Beaujoire — Stadium in Nantes, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_la_Beaujoire",
       "notability": 74
+    },
+    {
+      "id": "france-pont-des-arts",
+      "name": "Pont des Arts",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.858333,
+      "lng": 2.337778,
+      "location": "France, Europe",
+      "condition": "Bridge across the Seine in Paris",
+      "summary": "Pont des Arts — Bridge across the Seine in Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_des_Arts",
+      "notability": 77
     },
     {
       "id": "france-accor-arena",
@@ -3152,6 +3192,27 @@
       "summary": "Musée d'Orsay — Art museum in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Musée_d'Orsay",
       "notability": 163
+    },
+    {
+      "id": "france-louvre-pyramid",
+      "name": "Louvre Pyramid",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.861,
+      "lng": 2.335861,
+      "location": "France, Europe",
+      "condition": "Glass and metal pyramid in the main courtyard of the Louvre Palace",
+      "summary": "Louvre Pyramid — Glass and metal pyramid in the main courtyard of the Louvre Palace in France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
+      "notability": 81
     },
     {
       "id": "france-grande-arche",
@@ -3341,47 +3402,6 @@
       "notability": 77
     },
     {
-      "id": "france-parc-olympique-lyonnais",
-      "name": "Parc Olympique Lyonnais",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 45.765224,
-      "lng": 4.982131,
-      "location": "France, Europe",
-      "condition": "Multi-purpose stadium in Lyon, France",
-      "summary": "Parc Olympique Lyonnais — Multi-purpose stadium in Lyon, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais",
-      "notability": 86
-    },
-    {
-      "id": "france-plenitude-arena",
-      "name": "Plenitude Arena",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.89565,
-      "lng": 2.229554,
-      "location": "France, Europe",
-      "condition": "Multi-use domed stadium near Paris",
-      "summary": "Plenitude Arena — Multi-use domed stadium near Paris, France.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plenitude_Arena",
-      "notability": 74
-    },
-    {
       "id": "france-louis-vuitton-foundation",
       "name": "Louis Vuitton Foundation",
       "built": 2014,
@@ -3440,6 +3460,47 @@
       "summary": "Stade Atlantique — Football stadium in France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Atlantique",
       "notability": 80
+    },
+    {
+      "id": "france-parc-olympique-lyonnais",
+      "name": "Parc Olympique Lyonnais",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 45.765224,
+      "lng": 4.982131,
+      "location": "France, Europe",
+      "condition": "Multi-purpose stadium in Lyon, France",
+      "summary": "Parc Olympique Lyonnais — Multi-purpose stadium in Lyon, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais",
+      "notability": 86
+    },
+    {
+      "id": "france-plenitude-arena",
+      "name": "Plenitude Arena",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.89565,
+      "lng": 2.229554,
+      "location": "France, Europe",
+      "condition": "Multi-use domed stadium near Paris",
+      "summary": "Plenitude Arena — Multi-use domed stadium near Paris, France.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plenitude_Arena",
+      "notability": 74
     }
   ]
 }

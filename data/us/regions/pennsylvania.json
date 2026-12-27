@@ -2,7 +2,7 @@
   "slug": "pennsylvania",
   "name": "Pennsylvania",
   "nation": "Northeast",
-  "tagline": "Northeast · 50 Notable Landmarks",
+  "tagline": "Northeast · 52 Notable Landmarks",
   "description": "Explore 28 landmarks across Pennsylvania, United States, in 3D.",
   "bbox": [
     -80.5186,
@@ -63,6 +63,27 @@
   ],
   "landmarks": [
     {
+      "id": "pennsylvania-rittenhouse-square",
+      "name": "Rittenhouse Square",
+      "built": 1683,
+      "yearDisplay": "1683",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "colonial",
+      "lat": 39.949482,
+      "lng": -75.171875,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Public park in Philadelphia, Pennsylvania, United States",
+      "summary": "Rittenhouse Square — Public park in Philadelphia, Pennsylvania, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rittenhouse_Square",
+      "notability": 48
+    },
+    {
       "id": "pennsylvania-ephrata-cloister",
       "name": "Ephrata Cloister",
       "built": 1701,
@@ -81,6 +102,27 @@
       "condition": "Historic monastery in Ephrata, Pennsylvania, USA",
       "summary": "Ephrata Cloister — Historic monastery in Ephrata, Pennsylvania, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ephrata_Cloister",
+      "notability": 46
+    },
+    {
+      "id": "pennsylvania-bartram-s-garden",
+      "name": "Bartram's Garden",
+      "built": 1728,
+      "yearDisplay": "1728",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "colonial",
+      "lat": 39.930556,
+      "lng": -75.2125,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Historic house in Pennsylvania, United States",
+      "summary": "Bartram's Garden — Historic house in Pennsylvania, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bartram's_Garden",
       "notability": 46
     },
     {
@@ -143,27 +185,6 @@
       "summary": "Fort Mifflin — On the Delaware River below Philadelphia, Pennsylvania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Mifflin",
       "notability": 47
-    },
-    {
-      "id": "pennsylvania-pennsylvania-academy-of-the-fine-arts",
-      "name": "Pennsylvania Academy of the Fine Arts",
-      "built": 1876,
-      "yearDisplay": "1871–1876",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 39.955237,
-      "lng": -75.163669,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Museum and art school in Philadelphia, Pennsylvania",
-      "summary": "Pennsylvania Academy of the Fine Arts — Museum and art school in Philadelphia, Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
-      "notability": 64
     },
     {
       "id": "pennsylvania-walnut-street-theatre",
@@ -250,91 +271,10 @@
       "notability": 59
     },
     {
-      "id": "pennsylvania-cathedral-basilica-of-saints-peter-and-paul",
-      "name": "Cathedral Basilica of Saints Peter and Paul",
-      "built": 1864,
-      "yearDisplay": "1846–1864",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 39.9575,
-      "lng": -75.168611,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Historic church in Pennsylvania, United States",
-      "summary": "Cathedral Basilica of Saints Peter and Paul — Historic church in Pennsylvania, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Saints_Peter_and_Paul_(Philadelphia)",
-      "notability": 49
-    },
-    {
-      "id": "pennsylvania-acrisure-stadium",
-      "name": "Acrisure Stadium",
-      "built": 2001,
-      "yearDisplay": "2001",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.446667,
-      "lng": -80.015833,
-      "location": "Pennsylvania, Northeast",
-      "condition": "American football stadium that is home to the Pittsburgh Steelers and Pittsburgh Panthers",
-      "summary": "Acrisure Stadium — American football stadium that is home to the Pittsburgh Steelers and Pittsburgh Panthers in Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acrisure_Stadium",
-      "notability": 69
-    },
-    {
-      "id": "pennsylvania-bartram-s-garden",
-      "name": "Bartram's Garden",
-      "built": 1728,
-      "yearDisplay": "1728",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "colonial",
-      "lat": 39.930556,
-      "lng": -75.2125,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Historic house in Pennsylvania, United States",
-      "summary": "Bartram's Garden — Historic house in Pennsylvania, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bartram's_Garden",
-      "notability": 46
-    },
-    {
-      "id": "pennsylvania-citizens-bank-park",
-      "name": "Citizens Bank Park",
-      "built": 2004,
-      "yearDisplay": "2004",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.905833,
-      "lng": -75.166667,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Baseball park in Philadelphia, Pennsylvania",
-      "summary": "Citizens Bank Park — Baseball park in Philadelphia, Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citizens_Bank_Park",
-      "notability": 61
-    },
-    {
-      "id": "pennsylvania-kennywood",
-      "name": "Kennywood",
-      "built": 1898,
-      "yearDisplay": "1898",
+      "id": "pennsylvania-eastern-state-penitentiary",
+      "name": "Eastern State Penitentiary",
+      "built": 1829,
+      "yearDisplay": "1829",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -343,13 +283,13 @@
         "attraction"
       ],
       "era": "frontier",
-      "lat": 40.3875,
-      "lng": -79.863333,
+      "lat": 39.9683,
+      "lng": -75.1725,
       "location": "Pennsylvania, Northeast",
-      "condition": "Amusement park in Pennsylvania",
-      "summary": "Kennywood — Amusement park in Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kennywood",
-      "notability": 50
+      "condition": "Former prison in Philadelphia, now a museum",
+      "summary": "Eastern State Penitentiary — Former prison in Philadelphia, now a museum in Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eastern_State_Penitentiary",
+      "notability": 52
     },
     {
       "id": "pennsylvania-laurel-hill-cemetery",
@@ -372,43 +312,24 @@
       "notability": 47
     },
     {
-      "id": "pennsylvania-liberty-place",
-      "name": "Liberty Place",
-      "built": 1987,
-      "yearDisplay": "1987",
+      "id": "pennsylvania-centralia",
+      "name": "Centralia",
+      "built": 1841,
+      "yearDisplay": "1841",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 39.951944,
-      "lng": -75.167778,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Architectural structure (skyscraper) in Philadelphia, Pennsylvania",
-      "summary": "Liberty Place — Architectural structure (skyscraper) in Philadelphia, Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liberty_Place",
-      "notability": 54
-    },
-    {
-      "id": "pennsylvania-loews-philadelphia-hotel",
-      "name": "Loews Philadelphia Hotel",
-      "aliases": "PSFS Building",
-      "built": 1932,
-      "yearDisplay": "1932",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
-      "lat": 39.951667,
-      "lng": -75.160556,
+      "era": "frontier",
+      "lat": 40.803333,
+      "lng": -76.341667,
       "location": "Pennsylvania, Northeast",
-      "condition": "Skyscraper in Philadelphia, Pennsylvania",
-      "summary": "Loews Philadelphia Hotel — Skyscraper in Philadelphia, Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/PSFS_Building",
-      "notability": 52
+      "condition": "Near-ghost town above a coal fire that has burned since 1962",
+      "summary": "Centralia — Near-ghost town above a coal fire that has burned since 1962 in Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania",
+      "notability": 78
     },
     {
       "id": "pennsylvania-meadowcroft-rockshelter",
@@ -432,88 +353,6 @@
       "notability": 55
     },
     {
-      "id": "pennsylvania-memorial-hall",
-      "name": "Memorial Hall",
-      "built": 1876,
-      "yearDisplay": "1876",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 39.979167,
-      "lng": -75.209722,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Beaux-Arts style building in the Centennial District of West Fairmount Park, Philadelphia, Pennsylvania",
-      "summary": "Memorial Hall — Beaux-Arts style building in the Centennial District of West Fairmount Park, Philadelphia, Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
-      "notability": 45
-    },
-    {
-      "id": "pennsylvania-pnc-park",
-      "name": "PNC Park",
-      "built": 2001,
-      "yearDisplay": "2001",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.446944,
-      "lng": -80.005833,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Baseball stadium in Pittsburgh, Pennsylvania, United States",
-      "summary": "PNC Park — Baseball stadium in Pittsburgh, Pennsylvania, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/PNC_Park",
-      "notability": 61
-    },
-    {
-      "id": "pennsylvania-pocono-raceway",
-      "name": "Pocono Raceway",
-      "built": 1969,
-      "yearDisplay": "1969",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.0554,
-      "lng": -75.5115,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Motorsport track in the United States",
-      "summary": "Pocono Raceway — Motorsport track in Pennsylvania, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pocono_Raceway",
-      "notability": 45
-    },
-    {
-      "id": "pennsylvania-rittenhouse-square",
-      "name": "Rittenhouse Square",
-      "built": 1683,
-      "yearDisplay": "1683",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "colonial",
-      "lat": 39.949482,
-      "lng": -75.171875,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Public park in Philadelphia, Pennsylvania, United States",
-      "summary": "Rittenhouse Square — Public park in Philadelphia, Pennsylvania, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rittenhouse_Square",
-      "notability": 48
-    },
-    {
       "id": "pennsylvania-the-20th-century-architecture-of-frank-lloyd-wright",
       "name": "The 20th-Century Architecture of Frank Lloyd Wright",
       "built": 1850,
@@ -533,48 +372,6 @@
       "summary": "The 20th-Century Architecture of Frank Lloyd Wright — World Heritage site in Pennsylvania, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/20th-Century_Architecture_of_Frank_Lloyd_Wright",
       "notability": 85
-    },
-    {
-      "id": "pennsylvania-uss-becuna",
-      "name": "USS Becuna",
-      "built": 1944,
-      "yearDisplay": "1944",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 39.9436,
-      "lng": -75.1412,
-      "location": "Pennsylvania, Northeast",
-      "condition": "1944 Balao-class submarine",
-      "summary": "USS Becuna — 1944 Balao-class submarine in Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Becuna",
-      "notability": 49
-    },
-    {
-      "id": "pennsylvania-uss-olympia",
-      "name": "USS Olympia",
-      "built": 1892,
-      "yearDisplay": "1892",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 39.943502,
-      "lng": -75.140983,
-      "location": "Pennsylvania, Northeast",
-      "condition": "1892 protected cruiser",
-      "summary": "USS Olympia — 1892 protected cruiser in Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)",
-      "notability": 64
     },
     {
       "id": "pennsylvania-academy-of-music",
@@ -598,28 +395,6 @@
       "notability": 50
     },
     {
-      "id": "pennsylvania-wanamaker-s",
-      "name": "Wanamaker’s",
-      "aliases": "John Wanamaker Store",
-      "built": 1911,
-      "yearDisplay": "1861–1911",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 39.951661,
-      "lng": -75.162169,
-      "location": "Pennsylvania, Northeast",
-      "condition": "Department store",
-      "summary": "Wanamaker’s — Department store in Pennsylvania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Wanamaker_Store",
-      "notability": 49
-    },
-    {
       "id": "pennsylvania-m-tter-museum",
       "name": "Mütter Museum",
       "built": 1863,
@@ -641,6 +416,26 @@
       "notability": 46
     },
     {
+      "id": "pennsylvania-cathedral-basilica-of-saints-peter-and-paul",
+      "name": "Cathedral Basilica of Saints Peter and Paul",
+      "built": 1864,
+      "yearDisplay": "1846–1864",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 39.9575,
+      "lng": -75.168611,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Historic church in Pennsylvania, United States",
+      "summary": "Cathedral Basilica of Saints Peter and Paul — Historic church in Pennsylvania, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Saints_Peter_and_Paul_(Philadelphia)",
+      "notability": 49
+    },
+    {
       "id": "pennsylvania-philadelphia-zoo",
       "name": "Philadelphia Zoo",
       "built": 1874,
@@ -660,6 +455,48 @@
       "summary": "Philadelphia Zoo — Zoo in Philadelphia, Pennsylvania, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Philadelphia_Zoo",
       "notability": 46
+    },
+    {
+      "id": "pennsylvania-pennsylvania-academy-of-the-fine-arts",
+      "name": "Pennsylvania Academy of the Fine Arts",
+      "built": 1876,
+      "yearDisplay": "1871–1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 39.955237,
+      "lng": -75.163669,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Museum and art school in Philadelphia, Pennsylvania",
+      "summary": "Pennsylvania Academy of the Fine Arts — Museum and art school in Philadelphia, Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pennsylvania_Academy_of_the_Fine_Arts",
+      "notability": 64
+    },
+    {
+      "id": "pennsylvania-memorial-hall",
+      "name": "Memorial Hall",
+      "built": 1876,
+      "yearDisplay": "1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 39.979167,
+      "lng": -75.209722,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Beaux-Arts style building in the Centennial District of West Fairmount Park, Philadelphia, Pennsylvania",
+      "summary": "Memorial Hall — Beaux-Arts style building in the Centennial District of West Fairmount Park, Philadelphia, Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_Hall_(Philadelphia)",
+      "notability": 45
     },
     {
       "id": "pennsylvania-philadelphia-museum-of-art",
@@ -705,6 +542,27 @@
       "notability": 45
     },
     {
+      "id": "pennsylvania-uss-olympia",
+      "name": "USS Olympia",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 39.943502,
+      "lng": -75.140983,
+      "location": "Pennsylvania, Northeast",
+      "condition": "1892 protected cruiser",
+      "summary": "USS Olympia — 1892 protected cruiser in Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Olympia_(C-6)",
+      "notability": 64
+    },
+    {
       "id": "pennsylvania-carnegie-museum-of-natural-history",
       "name": "Carnegie Museum of Natural History",
       "built": 1896,
@@ -724,6 +582,27 @@
       "summary": "Carnegie Museum of Natural History — Natural history museum in Pittsburgh, Pennsylvania, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carnegie_Museum_of_Natural_History",
       "notability": 53
+    },
+    {
+      "id": "pennsylvania-kennywood",
+      "name": "Kennywood",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.3875,
+      "lng": -79.863333,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Amusement park in Pennsylvania",
+      "summary": "Kennywood — Amusement park in Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kennywood",
+      "notability": 50
     },
     {
       "id": "pennsylvania-allegheny-observatory",
@@ -807,6 +686,28 @@
       "notability": 61
     },
     {
+      "id": "pennsylvania-wanamaker-s",
+      "name": "Wanamaker’s",
+      "aliases": "John Wanamaker Store",
+      "built": 1911,
+      "yearDisplay": "1861–1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 39.951661,
+      "lng": -75.162169,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Department store",
+      "summary": "Wanamaker’s — Department store in Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Wanamaker_Store",
+      "notability": 49
+    },
+    {
       "id": "pennsylvania-barnes-foundation",
       "name": "Barnes Foundation",
       "built": 1922,
@@ -865,6 +766,27 @@
       "notability": 59
     },
     {
+      "id": "pennsylvania-loews-philadelphia-hotel",
+      "name": "Loews Philadelphia Hotel",
+      "aliases": "PSFS Building",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 39.951667,
+      "lng": -75.160556,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Skyscraper in Philadelphia, Pennsylvania",
+      "summary": "Loews Philadelphia Hotel — Skyscraper in Philadelphia, Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/PSFS_Building",
+      "notability": 52
+    },
+    {
       "id": "pennsylvania-fallingwater",
       "name": "Fallingwater",
       "built": 1936,
@@ -884,6 +806,27 @@
       "summary": "Fallingwater — House designed by architect Frank Lloyd Wright in Pennsylvania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fallingwater",
       "notability": 116
+    },
+    {
+      "id": "pennsylvania-uss-becuna",
+      "name": "USS Becuna",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 39.9436,
+      "lng": -75.1412,
+      "location": "Pennsylvania, Northeast",
+      "condition": "1944 Balao-class submarine",
+      "summary": "USS Becuna — 1944 Balao-class submarine in Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Becuna",
+      "notability": 49
     },
     {
       "id": "pennsylvania-longwood-gardens",
@@ -968,6 +911,26 @@
       "notability": 50
     },
     {
+      "id": "pennsylvania-pocono-raceway",
+      "name": "Pocono Raceway",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.0554,
+      "lng": -75.5115,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Motorsport track in the United States",
+      "summary": "Pocono Raceway — Motorsport track in Pennsylvania, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pocono_Raceway",
+      "notability": 45
+    },
+    {
       "id": "pennsylvania-u-s-steel-tower",
       "name": "U.S. Steel Tower",
       "built": 1971,
@@ -984,6 +947,24 @@
       "summary": "U.S. Steel Tower — Skyscraper in Pittsburgh, Pennsylvania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/U.S._Steel_Tower",
       "notability": 50
+    },
+    {
+      "id": "pennsylvania-liberty-place",
+      "name": "Liberty Place",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 39.951944,
+      "lng": -75.167778,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Architectural structure (skyscraper) in Philadelphia, Pennsylvania",
+      "summary": "Liberty Place — Architectural structure (skyscraper) in Philadelphia, Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liberty_Place",
+      "notability": 54
     },
     {
       "id": "pennsylvania-andy-warhol-museum",
@@ -1025,6 +1006,66 @@
       "summary": "Xfinity Mobile Arena — Multi-purpose indoor arena located in Philadelphia, Pennsylvania, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xfinity_Mobile_Arena",
       "notability": 81
+    },
+    {
+      "id": "pennsylvania-acrisure-stadium",
+      "name": "Acrisure Stadium",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.446667,
+      "lng": -80.015833,
+      "location": "Pennsylvania, Northeast",
+      "condition": "American football stadium that is home to the Pittsburgh Steelers and Pittsburgh Panthers",
+      "summary": "Acrisure Stadium — American football stadium that is home to the Pittsburgh Steelers and Pittsburgh Panthers in Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acrisure_Stadium",
+      "notability": 69
+    },
+    {
+      "id": "pennsylvania-pnc-park",
+      "name": "PNC Park",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.446944,
+      "lng": -80.005833,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Baseball stadium in Pittsburgh, Pennsylvania, United States",
+      "summary": "PNC Park — Baseball stadium in Pittsburgh, Pennsylvania, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/PNC_Park",
+      "notability": 61
+    },
+    {
+      "id": "pennsylvania-citizens-bank-park",
+      "name": "Citizens Bank Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.905833,
+      "lng": -75.166667,
+      "location": "Pennsylvania, Northeast",
+      "condition": "Baseball park in Philadelphia, Pennsylvania",
+      "summary": "Citizens Bank Park — Baseball park in Philadelphia, Pennsylvania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citizens_Bank_Park",
+      "notability": 61
     },
     {
       "id": "pennsylvania-comcast-center",

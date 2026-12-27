@@ -2,7 +2,7 @@
   "slug": "germany",
   "name": "Germany",
   "nation": "Europe",
-  "tagline": "Europe · 142 Notable Landmarks",
+  "tagline": "Europe · 145 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Germany (Europe) in 3D.",
   "bbox": [
     5.8575,
@@ -63,6 +63,89 @@
   ],
   "landmarks": [
     {
+      "id": "germany-prehistoric-pile-dwellings-around-the-alps",
+      "name": "Prehistoric pile dwellings around the Alps",
+      "built": -5000,
+      "yearDisplay": "5000–500 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 47.674597,
+      "lng": 9.120992,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Series of stilt houses built near the Alps mountain range",
+      "summary": "Prehistoric pile dwellings around the Alps — UNESCO World Heritage Site · Series of stilt houses built near the Alps mountain range in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps",
+      "notability": 109
+    },
+    {
+      "id": "germany-pergamon-altar",
+      "name": "Pergamon Altar",
+      "built": -150,
+      "yearDisplay": "2nd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 52.521111,
+      "lng": 13.396944,
+      "location": "Germany, Europe",
+      "condition": "Ancient Greek building from Pergamon, today in the Antikensammlung Berlin",
+      "summary": "Pergamon Altar — Ancient Greek building from Pergamon, today in the Antikensammlung Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pergamon_Altar",
+      "notability": 73
+    },
+    {
+      "id": "germany-roman-monuments-cathedral-of-st-peter-and-church-of-our-lady",
+      "name": "Roman Monuments, Cathedral of St Peter and Church of Our Lady in Trier",
+      "built": 50,
+      "yearDisplay": "1st–4th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 49.75,
+      "lng": 6.63306,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Example of a large Roman capital after the division of the empire",
+      "summary": "Roman Monuments, Cathedral of St Peter and Church of Our Lady in Trier — UNESCO World Heritage Site · Example of a large Roman capital after the division of the empire in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Monuments,_Cathedral_of_St_Peter_and_Church_of_Our_Lady_in_Trier",
+      "notability": 73
+    },
+    {
+      "id": "germany-upper-germanic-rhaetian-limes",
+      "name": "Upper Germanic-Rhaetian Limes",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 49.796389,
+      "lng": 9.1575,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Portion of the Roman limes in Germany",
+      "summary": "Upper Germanic-Rhaetian Limes — UNESCO World Heritage Site · Portion of the Roman limes in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Upper_Germanic-Rhaetian_Limes",
+      "notability": 75
+    },
+    {
       "id": "germany-porta-nigra",
       "name": "Porta Nigra",
       "built": 180,
@@ -84,6 +167,27 @@
       "notability": 90
     },
     {
+      "id": "germany-aula-palatina",
+      "name": "Aula Palatina",
+      "built": 310,
+      "yearDisplay": "310",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 49.753333,
+      "lng": 6.643333,
+      "location": "Germany, Europe",
+      "condition": "Ecclesiastical building in Trier, Germany",
+      "summary": "Aula Palatina — Ecclesiastical building in Trier, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aula_Palatina",
+      "notability": 77
+    },
+    {
       "id": "germany-danevirke",
       "name": "Danevirke",
       "built": 600,
@@ -103,6 +207,48 @@
       "summary": "Danevirke — UNESCO World Heritage Site · System of Danish fortifications in Schleswig-Holstein, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Danevirke",
       "notability": 96
+    },
+    {
+      "id": "germany-reichenau-island",
+      "name": "Reichenau Island",
+      "built": 724,
+      "yearDisplay": "724",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 47.693056,
+      "lng": 9.063056,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Island in Germany",
+      "summary": "Reichenau Island — UNESCO World Heritage Site · Island in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reichenau_Island",
+      "notability": 106
+    },
+    {
+      "id": "germany-hedeby",
+      "name": "Hedeby",
+      "built": 750,
+      "yearDisplay": "8th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.491111,
+      "lng": 9.565278,
+      "location": "Germany, Europe",
+      "condition": "Historic fortified Viking town south of present-day Schleswig town in North Germany",
+      "summary": "Hedeby — Historic fortified Viking town south of present-day Schleswig town in North Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hedeby",
+      "notability": 86
     },
     {
       "id": "germany-lorsch-abbey",
@@ -210,6 +356,27 @@
       "notability": 71
     },
     {
+      "id": "germany-nuremberg-castle",
+      "name": "Nuremberg Castle",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.4579,
+      "lng": 11.0759,
+      "location": "Germany, Europe",
+      "condition": "Fortification",
+      "summary": "Nuremberg Castle — Fortification in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuremberg_Castle",
+      "notability": 71
+    },
+    {
       "id": "germany-wartburg",
       "name": "Wartburg",
       "built": 1067,
@@ -273,6 +440,27 @@
       "notability": 97
     },
     {
+      "id": "germany-eltz-castle",
+      "name": "Eltz Castle",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 50.205,
+      "lng": 7.336667,
+      "location": "Germany, Europe",
+      "condition": "Castle in Germany",
+      "summary": "Eltz Castle — Castle in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eltz_Castle",
+      "notability": 83
+    },
+    {
       "id": "germany-marienplatz",
       "name": "Marienplatz",
       "built": 1158,
@@ -292,6 +480,69 @@
       "summary": "Marienplatz — Square in Munich, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marienplatz",
       "notability": 75
+    },
+    {
+      "id": "germany-heidelberg-castle",
+      "name": "Heidelberg Castle",
+      "built": 1214,
+      "yearDisplay": "1214",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 49.410556,
+      "lng": 8.715833,
+      "location": "Germany, Europe",
+      "condition": "Castle in Germany",
+      "summary": "Heidelberg Castle — Castle in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heidelberg_Castle",
+      "notability": 85
+    },
+    {
+      "id": "germany-cologne-cathedral",
+      "name": "Cologne Cathedral",
+      "built": 1248,
+      "yearDisplay": "1248",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 50.941389,
+      "lng": 6.958333,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Roman-Catholic cathedral in Cologne, Germany",
+      "summary": "Cologne Cathedral — UNESCO World Heritage Site · Roman-Catholic cathedral in Cologne, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cologne_Cathedral",
+      "notability": 158
+    },
+    {
+      "id": "germany-alexanderplatz",
+      "name": "Alexanderplatz",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.521667,
+      "lng": 13.413611,
+      "location": "Germany, Europe",
+      "condition": "Square in Berlin, Germany",
+      "summary": "Alexanderplatz — Square in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexanderplatz",
+      "notability": 85
     },
     {
       "id": "germany-cathedral-of-trier",
@@ -314,27 +565,6 @@
       "summary": "Cathedral of Trier — Roman-Catholic cathedral in Trier, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trier_Cathedral",
       "notability": 79
-    },
-    {
-      "id": "germany-cologne-cathedral",
-      "name": "Cologne Cathedral",
-      "built": 1248,
-      "yearDisplay": "1248",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 50.941389,
-      "lng": 6.958333,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Roman-Catholic cathedral in Cologne, Germany",
-      "summary": "Cologne Cathedral — UNESCO World Heritage Site · Roman-Catholic cathedral in Cologne, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cologne_Cathedral",
-      "notability": 158
     },
     {
       "id": "germany-naumburg-cathedral",
@@ -509,6 +739,27 @@
       "notability": 74
     },
     {
+      "id": "germany-unter-den-linden",
+      "name": "Unter den Linden",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.51658,
+      "lng": 13.381,
+      "location": "Germany, Europe",
+      "condition": "Street in Berlin, Germany",
+      "summary": "Unter den Linden — Street in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unter_den_Linden",
+      "notability": 85
+    },
+    {
       "id": "germany-nymphenburg-palace",
       "name": "Nymphenburg Palace",
       "built": 1675,
@@ -528,6 +779,70 @@
       "summary": "Nymphenburg Palace — Baroque palace in Munich, Bavaria, southern Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nymphenburg_Palace",
       "notability": 94
+    },
+    {
+      "id": "germany-gendarmenmarkt",
+      "name": "Gendarmenmarkt",
+      "built": 1688,
+      "yearDisplay": "1688",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.513611,
+      "lng": 13.392778,
+      "location": "Germany, Europe",
+      "condition": "Square in Berlin, Germany",
+      "summary": "Gendarmenmarkt — Square in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gendarmenmarkt",
+      "notability": 71
+    },
+    {
+      "id": "germany-bergpark-wilhelmsh-he",
+      "name": "Bergpark Wilhelmshöhe",
+      "built": 1696,
+      "yearDisplay": "1696",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.3167,
+      "lng": 9.4,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Landscape park with castle in Kassel, Germany",
+      "summary": "Bergpark Wilhelmshöhe — UNESCO World Heritage Site · Landscape park with castle in Kassel, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bergpark_Wilhelmshöhe",
+      "notability": 92
+    },
+    {
+      "id": "germany-charlottenburg-palace",
+      "name": "Charlottenburg Palace",
+      "aliases": "Schloss Charlottenburg",
+      "built": 1713,
+      "yearDisplay": "1695–1713",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.521111,
+      "lng": 13.295833,
+      "location": "Germany, Europe",
+      "condition": "Baroque palace in Berlin, Germany",
+      "summary": "Charlottenburg Palace — Baroque palace in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schloss_Charlottenburg",
+      "notability": 87
     },
     {
       "id": "germany-zwinger",
@@ -551,25 +866,46 @@
       "notability": 81
     },
     {
-      "id": "germany-w-rzburg-residence",
-      "name": "Würzburg Residence",
-      "built": 1744,
-      "yearDisplay": "1744",
+      "id": "germany-palaces-and-parks-of-potsdam-and-berlin",
+      "name": "Palaces and Parks of Potsdam and Berlin",
+      "built": 1730,
+      "yearDisplay": "1730–1916",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "ancient",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "renaissance",
-      "lat": 49.792798,
-      "lng": 9.938889,
+      "lat": 52.4,
+      "lng": 13.033333,
       "location": "Germany, Europe",
-      "condition": "Cultural heritage monument D-6-63-000-454 (0) in Würzburg, Bavaria",
-      "summary": "Würzburg Residence — Cultural heritage monument D-6-63-000-454 (0) in Würzburg, Bavaria, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Würzburg_Residence",
-      "notability": 84
+      "condition": "World Heritage site in Germany",
+      "summary": "Palaces and Parks of Potsdam and Berlin — World Heritage site in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palaces_and_Parks_of_Potsdam_and_Berlin",
+      "notability": 87
+    },
+    {
+      "id": "germany-berlin-state-opera",
+      "name": "Berlin State Opera",
+      "built": 1742,
+      "yearDisplay": "1742",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.516667,
+      "lng": 13.394722,
+      "location": "Germany, Europe",
+      "condition": "German opera house in Berlin",
+      "summary": "Berlin State Opera — German opera house in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_State_Opera",
+      "notability": 72
     },
     {
       "id": "germany-church-of-our-lady",
@@ -594,25 +930,25 @@
       "notability": 88
     },
     {
-      "id": "germany-margravial-opera-house",
-      "name": "Margravial Opera House",
-      "built": 1748,
-      "yearDisplay": "1744–1748",
+      "id": "germany-w-rzburg-residence",
+      "name": "Würzburg Residence",
+      "built": 1744,
+      "yearDisplay": "1744",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "renaissance",
-      "lat": 49.944345,
-      "lng": 11.578664,
+      "lat": 49.792798,
+      "lng": 9.938889,
       "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Cultural heritage monument D-4-62-000-278 (0) in Bayreuth, Bavaria",
-      "summary": "Margravial Opera House — UNESCO World Heritage Site · Cultural heritage monument D-4-62-000-278 (0) in Bayreuth, Bavaria, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Margravial_Opera_House",
-      "notability": 87
+      "condition": "Cultural heritage monument D-6-63-000-454 (0) in Würzburg, Bavaria",
+      "summary": "Würzburg Residence — Cultural heritage monument D-6-63-000-454 (0) in Würzburg, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Würzburg_Residence",
+      "notability": 84
     },
     {
       "id": "germany-sanssouci",
@@ -657,6 +993,27 @@
       "notability": 71
     },
     {
+      "id": "germany-margravial-opera-house",
+      "name": "Margravial Opera House",
+      "built": 1748,
+      "yearDisplay": "1744–1748",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 49.944345,
+      "lng": 11.578664,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Cultural heritage monument D-4-62-000-278 (0) in Bayreuth, Bavaria",
+      "summary": "Margravial Opera House — UNESCO World Heritage Site · Cultural heritage monument D-4-62-000-278 (0) in Bayreuth, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Margravial_Opera_House",
+      "notability": 87
+    },
+    {
       "id": "germany-glienicke-palace",
       "name": "Glienicke Palace",
       "built": 1750,
@@ -676,6 +1033,28 @@
       "summary": "Glienicke Palace — UNESCO World Heritage Site · Palace in Berlin, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Glienicke_Palace",
       "notability": 70
+    },
+    {
+      "id": "germany-augustusburg-and-falkenlust-palaces",
+      "name": "Augustusburg and Falkenlust Palaces",
+      "aliases": "Augustusburg and Falkenlust Palaces, Brühl",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 50.8275,
+      "lng": 6.908056,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Palaces in Brühl, North Rhine-Westphalia, Germany",
+      "summary": "Augustusburg and Falkenlust Palaces — UNESCO World Heritage Site · Palaces in Brühl, North Rhine-Westphalia, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Augustusburg_and_Falkenlust_Palaces,_Brühl",
+      "notability": 100
     },
     {
       "id": "germany-wieskirche",
@@ -784,28 +1163,6 @@
       "notability": 134
     },
     {
-      "id": "germany-charlottenburg-palace",
-      "name": "Charlottenburg Palace",
-      "aliases": "Schloss Charlottenburg",
-      "built": 1713,
-      "yearDisplay": "1695–1713",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.521111,
-      "lng": 13.295833,
-      "location": "Germany, Europe",
-      "condition": "Baroque palace in Berlin, Germany",
-      "summary": "Charlottenburg Palace — Baroque palace in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schloss_Charlottenburg",
-      "notability": 87
-    },
-    {
       "id": "germany-dresden-cathedral",
       "name": "Dresden Cathedral",
       "built": 1800,
@@ -911,25 +1268,25 @@
       "notability": 76
     },
     {
-      "id": "germany-babelsberg-palace",
-      "name": "Babelsberg Palace",
-      "built": 1849,
-      "yearDisplay": "1849",
+      "id": "germany-potsdamer-platz",
+      "name": "Potsdamer Platz",
+      "built": 1831,
+      "yearDisplay": "1831",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 52.4076,
-      "lng": 13.0933,
+      "lat": 52.508944,
+      "lng": 13.376333,
       "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Palace in Potsdam, Germany",
-      "summary": "Babelsberg Palace — UNESCO World Heritage Site · Palace in Potsdam, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Babelsberg_Palace",
-      "notability": 71
+      "condition": "Square in Berlin, Germany",
+      "summary": "Potsdamer Platz — Square in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Potsdamer_Platz",
+      "notability": 86
     },
     {
       "id": "germany-alte-pinakothek",
@@ -971,6 +1328,27 @@
       "summary": "Walhalla memorial — Memorial in Donaustauf, Bavaria, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Walhalla_(memorial)",
       "notability": 77
+    },
+    {
+      "id": "germany-lichtenstein-castle",
+      "name": "Lichtenstein Castle",
+      "built": 1842,
+      "yearDisplay": "1842",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.406639,
+      "lng": 9.25825,
+      "location": "Germany, Europe",
+      "condition": "Romantic castle on the edge of a cliff in Württemberg",
+      "summary": "Lichtenstein Castle — Romantic castle on the edge of a cliff in Württemberg, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lichtenstein_Castle_(Württemberg)",
+      "notability": 70
     },
     {
       "id": "germany-berlin-zoological-garden",
@@ -1015,193 +1393,25 @@
       "notability": 92
     },
     {
-      "id": "germany-alexanderplatz",
-      "name": "Alexanderplatz",
-      "built": 1250,
-      "yearDisplay": "13th century",
+      "id": "germany-babelsberg-palace",
+      "name": "Babelsberg Palace",
+      "built": 1849,
+      "yearDisplay": "1849",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 52.521667,
-      "lng": 13.413611,
-      "location": "Germany, Europe",
-      "condition": "Square in Berlin, Germany",
-      "summary": "Alexanderplatz — Square in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexanderplatz",
-      "notability": 85
-    },
-    {
-      "id": "germany-allianz-arena",
-      "name": "Allianz Arena",
-      "built": 2005,
-      "yearDisplay": "2005",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.218775,
-      "lng": 11.624753,
-      "location": "Germany, Europe",
-      "condition": "Stadium in Munich, Germany",
-      "summary": "Allianz Arena — Stadium in Munich, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Allianz_Arena",
-      "notability": 125
-    },
-    {
-      "id": "germany-augustusburg-and-falkenlust-palaces",
-      "name": "Augustusburg and Falkenlust Palaces",
-      "aliases": "Augustusburg and Falkenlust Palaces, Brühl",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 50.8275,
-      "lng": 6.908056,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Palaces in Brühl, North Rhine-Westphalia, Germany",
-      "summary": "Augustusburg and Falkenlust Palaces — UNESCO World Heritage Site · Palaces in Brühl, North Rhine-Westphalia, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Augustusburg_and_Falkenlust_Palaces,_Brühl",
-      "notability": 100
-    },
-    {
-      "id": "germany-aula-palatina",
-      "name": "Aula Palatina",
-      "built": 310,
-      "yearDisplay": "310",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 49.753333,
-      "lng": 6.643333,
-      "location": "Germany, Europe",
-      "condition": "Ecclesiastical building in Trier, Germany",
-      "summary": "Aula Palatina — Ecclesiastical building in Trier, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aula_Palatina",
-      "notability": 77
-    },
-    {
-      "id": "germany-bayreuth-festival-theatre",
-      "name": "Bayreuth Festival Theatre",
-      "aliases": "Bayreuth Festspielhaus",
-      "built": 1876,
-      "yearDisplay": "1876",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
+      "category": "ancient",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 49.96,
-      "lng": 11.579722,
+      "lat": 52.4076,
+      "lng": 13.0933,
       "location": "Germany, Europe",
-      "condition": "Opera house and cultural heritage monument in Bayreuth, Bavaria",
-      "summary": "Bayreuth Festival Theatre — Opera house and cultural heritage monument in Bayreuth, Bavaria, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayreuth_Festspielhaus",
-      "notability": 73
-    },
-    {
-      "id": "germany-bergen-belsen-concentration-camp",
-      "name": "Bergen-Belsen concentration camp",
-      "built": 1943,
-      "yearDisplay": "1943",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 52.758899,
-      "lng": 9.907099,
-      "location": "Germany, Europe",
-      "condition": "Nazi concentration camp",
-      "summary": "Bergen-Belsen concentration camp — Nazi concentration camp in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bergen-Belsen_concentration_camp",
-      "notability": 94
-    },
-    {
-      "id": "germany-bergpark-wilhelmsh-he",
-      "name": "Bergpark Wilhelmshöhe",
-      "built": 1696,
-      "yearDisplay": "1696",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.3167,
-      "lng": 9.4,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Landscape park with castle in Kassel, Germany",
-      "summary": "Bergpark Wilhelmshöhe — UNESCO World Heritage Site · Landscape park with castle in Kassel, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bergpark_Wilhelmshöhe",
-      "notability": 92
-    },
-    {
-      "id": "germany-berlin-modernism-housing-estates",
-      "name": "Berlin Modernism Housing Estates",
-      "built": 1934,
-      "yearDisplay": "1913–1934",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.448333,
-      "lng": 13.45,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Six housing estates in Berlin, Germany",
-      "summary": "Berlin Modernism Housing Estates — UNESCO World Heritage Site · Six housing estates in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_Modernism_Housing_Estates",
-      "notability": 90
-    },
-    {
-      "id": "germany-berlin-state-opera",
-      "name": "Berlin State Opera",
-      "built": 1742,
-      "yearDisplay": "1742",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.516667,
-      "lng": 13.394722,
-      "location": "Germany, Europe",
-      "condition": "German opera house in Berlin",
-      "summary": "Berlin State Opera — German opera house in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_State_Opera",
-      "notability": 72
+      "condition": "UNESCO World Heritage Site · Palace in Potsdam, Germany",
+      "summary": "Babelsberg Palace — UNESCO World Heritage Site · Palace in Potsdam, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Babelsberg_Palace",
+      "notability": 71
     },
     {
       "id": "germany-caves-and-ice-age-art-in-the-swabian-jura",
@@ -1246,131 +1456,6 @@
       "notability": 81
     },
     {
-      "id": "germany-eltz-castle",
-      "name": "Eltz Castle",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 50.205,
-      "lng": 7.336667,
-      "location": "Germany, Europe",
-      "condition": "Castle in Germany",
-      "summary": "Eltz Castle — Castle in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eltz_Castle",
-      "notability": 83
-    },
-    {
-      "id": "germany-gendarmenmarkt",
-      "name": "Gendarmenmarkt",
-      "built": 1688,
-      "yearDisplay": "1688",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.513611,
-      "lng": 13.392778,
-      "location": "Germany, Europe",
-      "condition": "Square in Berlin, Germany",
-      "summary": "Gendarmenmarkt — Square in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gendarmenmarkt",
-      "notability": 71
-    },
-    {
-      "id": "germany-hedeby",
-      "name": "Hedeby",
-      "built": 750,
-      "yearDisplay": "8th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 54.491111,
-      "lng": 9.565278,
-      "location": "Germany, Europe",
-      "condition": "Historic fortified Viking town south of present-day Schleswig town in North Germany",
-      "summary": "Hedeby — Historic fortified Viking town south of present-day Schleswig town in North Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hedeby",
-      "notability": 86
-    },
-    {
-      "id": "germany-heidelberg-castle",
-      "name": "Heidelberg Castle",
-      "built": 1214,
-      "yearDisplay": "1214",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 49.410556,
-      "lng": 8.715833,
-      "location": "Germany, Europe",
-      "condition": "Castle in Germany",
-      "summary": "Heidelberg Castle — Castle in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heidelberg_Castle",
-      "notability": 85
-    },
-    {
-      "id": "germany-hohenzollern-castle",
-      "name": "Hohenzollern Castle",
-      "built": 1867,
-      "yearDisplay": "1846–1867",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 48.323561,
-      "lng": 8.9674,
-      "location": "Germany, Europe",
-      "condition": "Ancestral seat of the imperial House of Hohenzollern in the Swabian Alps of central Baden-Württemberg, Germany",
-      "summary": "Hohenzollern Castle — Ancestral seat of the imperial House of Hohenzollern in the Swabian Alps of central Baden-Württemberg, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hohenzollern_Castle",
-      "notability": 96
-    },
-    {
-      "id": "germany-kiel-canal",
-      "name": "Kiel Canal",
-      "built": 1895,
-      "yearDisplay": "1895",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 53.883333,
-      "lng": 9.133333,
-      "location": "Germany, Europe",
-      "condition": "Canal in the German state of Schleswig-Holstein",
-      "summary": "Kiel Canal — Canal in the German state of Schleswig-Holstein in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kiel_Canal",
-      "notability": 105
-    },
-    {
       "id": "germany-lion-man-of-the-hohlenstein-stadel",
       "name": "Lion man of the Hohlenstein Stadel",
       "aliases": "Lion-man of Hohlenstein-Stadel",
@@ -1412,194 +1497,6 @@
       "notability": 73
     },
     {
-      "id": "germany-messel-pit",
-      "name": "Messel Pit",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 49.9175,
-      "lng": 8.756667,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Disused quarry near the village of Messel, paleontological site",
-      "summary": "Messel Pit — UNESCO World Heritage Site · Disused quarry near the village of Messel, paleontological site in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Messel_Pit",
-      "notability": 92
-    },
-    {
-      "id": "germany-munich-olympic-stadium",
-      "name": "Munich Olympic Stadium",
-      "aliases": "Olympiastadion (Munich)",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.173056,
-      "lng": 11.546667,
-      "location": "Germany, Europe",
-      "condition": "Stadium located in Munich, Germany",
-      "summary": "Munich Olympic Stadium — Stadium located in Munich, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympiastadion_(Munich)",
-      "notability": 97
-    },
-    {
-      "id": "germany-museum-island",
-      "name": "Museum Island",
-      "built": 1930,
-      "yearDisplay": "1830–1930",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.521389,
-      "lng": 13.395556,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin",
-      "summary": "Museum Island — UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_Island",
-      "notability": 118
-    },
-    {
-      "id": "germany-nuremberg-castle",
-      "name": "Nuremberg Castle",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 49.4579,
-      "lng": 11.0759,
-      "location": "Germany, Europe",
-      "condition": "Fortification",
-      "summary": "Nuremberg Castle — Fortification in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nuremberg_Castle",
-      "notability": 71
-    },
-    {
-      "id": "germany-palaces-and-parks-of-potsdam-and-berlin",
-      "name": "Palaces and Parks of Potsdam and Berlin",
-      "built": 1730,
-      "yearDisplay": "1730–1916",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.4,
-      "lng": 13.033333,
-      "location": "Germany, Europe",
-      "condition": "World Heritage site in Germany",
-      "summary": "Palaces and Parks of Potsdam and Berlin — World Heritage site in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palaces_and_Parks_of_Potsdam_and_Berlin",
-      "notability": 87
-    },
-    {
-      "id": "germany-potsdamer-platz",
-      "name": "Potsdamer Platz",
-      "built": 1831,
-      "yearDisplay": "1831",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.508944,
-      "lng": 13.376333,
-      "location": "Germany, Europe",
-      "condition": "Square in Berlin, Germany",
-      "summary": "Potsdamer Platz — Square in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Potsdamer_Platz",
-      "notability": 86
-    },
-    {
-      "id": "germany-prora",
-      "name": "Prora",
-      "built": 1939,
-      "yearDisplay": "1936–1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 54.4396,
-      "lng": 13.5667,
-      "location": "Germany, Europe",
-      "condition": "Human settlement",
-      "summary": "Prora — Human settlement in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prora",
-      "notability": 74
-    },
-    {
-      "id": "germany-red-bull-arena",
-      "name": "Red Bull Arena",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.345833,
-      "lng": 12.348056,
-      "location": "Germany, Europe",
-      "condition": "Association football stadium in Leipzig, Germany",
-      "summary": "Red Bull Arena — Association football stadium in Leipzig, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)",
-      "notability": 86
-    },
-    {
-      "id": "germany-reichenau-island",
-      "name": "Reichenau Island",
-      "built": 724,
-      "yearDisplay": "724",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 47.693056,
-      "lng": 9.063056,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Island in Germany",
-      "summary": "Reichenau Island — UNESCO World Heritage Site · Island in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Reichenau_Island",
-      "notability": 106
-    },
-    {
       "id": "germany-rhine-gorge",
       "name": "Rhine Gorge",
       "built": 1850,
@@ -1619,211 +1516,6 @@
       "summary": "Rhine Gorge — Cultural landscape in the Middle Rhine, part of the World Heritage of UNESCO in Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhine_Gorge",
       "notability": 89
-    },
-    {
-      "id": "germany-rhine-main-danube-canal",
-      "name": "Rhine-Main-Danube Canal",
-      "built": 1992,
-      "yearDisplay": "1992",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 49.191667,
-      "lng": 11.250833,
-      "location": "Germany, Europe",
-      "condition": "Canal in Bavaria, Germany which connects the Main and the Danube rivers across the European Watershed",
-      "summary": "Rhine-Main-Danube Canal — Canal in Bavaria, Germany which connects the Main and the Danube rivers across the European Watershed.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhine–Main–Danube_Canal",
-      "notability": 85
-    },
-    {
-      "id": "germany-roman-monuments-cathedral-of-st-peter-and-church-of-our-lady",
-      "name": "Roman Monuments, Cathedral of St Peter and Church of Our Lady in Trier",
-      "built": 50,
-      "yearDisplay": "1st–4th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 49.75,
-      "lng": 6.63306,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Example of a large Roman capital after the division of the empire",
-      "summary": "Roman Monuments, Cathedral of St Peter and Church of Our Lady in Trier — UNESCO World Heritage Site · Example of a large Roman capital after the division of the empire in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Monuments,_Cathedral_of_St_Peter_and_Church_of_Our_Lady_in_Trier",
-      "notability": 73
-    },
-    {
-      "id": "germany-sachsenhausen-concentration-camp",
-      "name": "Sachsenhausen concentration camp",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 52.7662,
-      "lng": 13.2624,
-      "location": "Germany, Europe",
-      "condition": "Nazi concentration camp in Oranienburg, Germany (1936-1945)",
-      "summary": "Sachsenhausen concentration camp — Nazi concentration camp in Oranienburg, Germany (1936-1945).",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sachsenhausen_concentration_camp",
-      "notability": 90
-    },
-    {
-      "id": "germany-schwerin-castle",
-      "name": "Schwerin Castle",
-      "built": 1857,
-      "yearDisplay": "1845–1857",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.624167,
-      "lng": 11.418889,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Castle in Germany",
-      "summary": "Schwerin Castle — UNESCO World Heritage Site · Castle in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schwerin_Castle",
-      "notability": 102
-    },
-    {
-      "id": "germany-semperoper",
-      "name": "Semperoper",
-      "built": 1878,
-      "yearDisplay": "1878",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.054444,
-      "lng": 13.735278,
-      "location": "Germany, Europe",
-      "condition": "Opera house in Dresden",
-      "summary": "Semperoper — Opera house in Dresden, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Semperoper",
-      "notability": 80
-    },
-    {
-      "id": "germany-unter-den-linden",
-      "name": "Unter den Linden",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.51658,
-      "lng": 13.381,
-      "location": "Germany, Europe",
-      "condition": "Street in Berlin, Germany",
-      "summary": "Unter den Linden — Street in Berlin, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unter_den_Linden",
-      "notability": 85
-    },
-    {
-      "id": "germany-upper-germanic-rhaetian-limes",
-      "name": "Upper Germanic-Rhaetian Limes",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 49.796389,
-      "lng": 9.1575,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Portion of the Roman limes in Germany",
-      "summary": "Upper Germanic-Rhaetian Limes — UNESCO World Heritage Site · Portion of the Roman limes in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Upper_Germanic-Rhaetian_Limes",
-      "notability": 75
-    },
-    {
-      "id": "germany-volksparkstadion",
-      "name": "Volksparkstadion",
-      "built": 1953,
-      "yearDisplay": "1953",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.586944,
-      "lng": 9.898611,
-      "location": "Germany, Europe",
-      "condition": "Football stadium in Hamburg, Germany",
-      "summary": "Volksparkstadion — Football stadium in Hamburg, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volksparkstadion",
-      "notability": 90
-    },
-    {
-      "id": "germany-v-lklingen-ironworks",
-      "name": "Völklingen Ironworks",
-      "built": 1873,
-      "yearDisplay": "1873",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 49.248872,
-      "lng": 6.8438,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Former ironworks in Völklingen, Saarland, Germany",
-      "summary": "Völklingen Ironworks — UNESCO World Heritage Site · Former ironworks in Völklingen, Saarland, Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Völklingen_Ironworks",
-      "notability": 84
-    },
-    {
-      "id": "germany-prehistoric-pile-dwellings-around-the-alps",
-      "name": "Prehistoric pile dwellings around the Alps",
-      "built": -5000,
-      "yearDisplay": "5000–500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 47.674597,
-      "lng": 9.120992,
-      "location": "Germany, Europe",
-      "condition": "UNESCO World Heritage Site · Series of stilt houses built near the Alps mountain range",
-      "summary": "Prehistoric pile dwellings around the Alps — UNESCO World Heritage Site · Series of stilt houses built near the Alps mountain range in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps",
-      "notability": 109
     },
     {
       "id": "germany-neue-pinakothek",
@@ -1868,6 +1560,48 @@
       "notability": 85
     },
     {
+      "id": "germany-schwerin-castle",
+      "name": "Schwerin Castle",
+      "built": 1857,
+      "yearDisplay": "1845–1857",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.624167,
+      "lng": 11.418889,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Castle in Germany",
+      "summary": "Schwerin Castle — UNESCO World Heritage Site · Castle in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Schwerin_Castle",
+      "notability": 102
+    },
+    {
+      "id": "germany-hohenzollern-castle",
+      "name": "Hohenzollern Castle",
+      "built": 1867,
+      "yearDisplay": "1846–1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.323561,
+      "lng": 8.9674,
+      "location": "Germany, Europe",
+      "condition": "Ancestral seat of the imperial House of Hohenzollern in the Swabian Alps of central Baden-Württemberg, Germany",
+      "summary": "Hohenzollern Castle — Ancestral seat of the imperial House of Hohenzollern in the Swabian Alps of central Baden-Württemberg, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hohenzollern_Castle",
+      "notability": 96
+    },
+    {
       "id": "germany-rotes-rathaus",
       "name": "Rotes Rathaus",
       "aliases": "Red Town Hall",
@@ -1888,27 +1622,6 @@
       "summary": "Rotes Rathaus — City hall of Berlin, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Town_Hall",
       "notability": 73
-    },
-    {
-      "id": "germany-neuschwanstein-castle",
-      "name": "Neuschwanstein Castle",
-      "built": 1886,
-      "yearDisplay": "1886",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 47.557489,
-      "lng": 10.749442,
-      "location": "Germany, Europe",
-      "condition": "Castle in Bavaria, Germany, Europe",
-      "summary": "Neuschwanstein Castle — Castle in Bavaria, Germany, Europe.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
-      "notability": 144
     },
     {
       "id": "germany-linderhof-palace",
@@ -1953,6 +1666,27 @@
       "notability": 77
     },
     {
+      "id": "germany-v-lklingen-ironworks",
+      "name": "Völklingen Ironworks",
+      "built": 1873,
+      "yearDisplay": "1873",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.248872,
+      "lng": 6.8438,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Former ironworks in Völklingen, Saarland, Germany",
+      "summary": "Völklingen Ironworks — UNESCO World Heritage Site · Former ironworks in Völklingen, Saarland, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Völklingen_Ironworks",
+      "notability": 84
+    },
+    {
       "id": "germany-siegess-ule",
       "name": "Berlin Victory Column",
       "aliases": "Siegessäule",
@@ -1973,6 +1707,28 @@
       "summary": "Berlin Victory Column — Classical triumphal column in Berlin, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_Victory_Column",
       "notability": 85
+    },
+    {
+      "id": "germany-bayreuth-festival-theatre",
+      "name": "Bayreuth Festival Theatre",
+      "aliases": "Bayreuth Festspielhaus",
+      "built": 1876,
+      "yearDisplay": "1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 49.96,
+      "lng": 11.579722,
+      "location": "Germany, Europe",
+      "condition": "Opera house and cultural heritage monument in Bayreuth, Bavaria",
+      "summary": "Bayreuth Festival Theatre — Opera house and cultural heritage monument in Bayreuth, Bavaria, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayreuth_Festspielhaus",
+      "notability": 73
     },
     {
       "id": "germany-alte-nationalgalerie",
@@ -1996,6 +1752,27 @@
       "notability": 74
     },
     {
+      "id": "germany-semperoper",
+      "name": "Semperoper",
+      "built": 1878,
+      "yearDisplay": "1878",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.054444,
+      "lng": 13.735278,
+      "location": "Germany, Europe",
+      "condition": "Opera house in Dresden",
+      "summary": "Semperoper — Opera house in Dresden, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Semperoper",
+      "notability": 80
+    },
+    {
       "id": "germany-herrenchiemsee",
       "name": "Herrenchiemsee",
       "built": 1878,
@@ -2015,6 +1792,27 @@
       "summary": "Herrenchiemsee — UNESCO World Heritage Site · Complex of royal buildings on Herreninsel, an island in the Chiemsee, Bavaria's largest lake, 60 km south east of Munich in Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Herrenchiemsee",
       "notability": 96
+    },
+    {
+      "id": "germany-neuschwanstein-castle",
+      "name": "Neuschwanstein Castle",
+      "built": 1886,
+      "yearDisplay": "1886",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.557489,
+      "lng": 10.749442,
+      "location": "Germany, Europe",
+      "condition": "Castle in Bavaria, Germany, Europe",
+      "summary": "Neuschwanstein Castle — Castle in Bavaria, Germany, Europe.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+      "notability": 144
     },
     {
       "id": "germany-kaiser-wilhelm-ged-chtniskirche",
@@ -2080,6 +1878,26 @@
       "summary": "Reichstag — Seat of the German Bundestag and, before 1945, the eponymous parliament of the Weimar Republic in Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Reichstag_building",
       "notability": 122
+    },
+    {
+      "id": "germany-kiel-canal",
+      "name": "Kiel Canal",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 53.883333,
+      "lng": 9.133333,
+      "location": "Germany, Europe",
+      "condition": "Canal in the German state of Schleswig-Holstein",
+      "summary": "Kiel Canal — Canal in the German state of Schleswig-Holstein in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kiel_Canal",
+      "notability": 105
     },
     {
       "id": "germany-deutsches-museum",
@@ -2308,6 +2126,27 @@
       "notability": 80
     },
     {
+      "id": "germany-museum-island",
+      "name": "Museum Island",
+      "built": 1930,
+      "yearDisplay": "1830–1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.521389,
+      "lng": 13.395556,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin",
+      "summary": "Museum Island — UNESCO World Heritage Site · Northern part of Spree Island in the Spree river in central Berlin in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_Island",
+      "notability": 118
+    },
+    {
       "id": "germany-hockenheimring",
       "name": "Hockenheimring",
       "built": 1932,
@@ -2365,6 +2204,47 @@
       "condition": "Football stadium in Stuttgart, Germany",
       "summary": "MHPArena — Football stadium in Stuttgart, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/MHPArena",
+      "notability": 90
+    },
+    {
+      "id": "germany-berlin-modernism-housing-estates",
+      "name": "Berlin Modernism Housing Estates",
+      "built": 1934,
+      "yearDisplay": "1913–1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.448333,
+      "lng": 13.45,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Six housing estates in Berlin, Germany",
+      "summary": "Berlin Modernism Housing Estates — UNESCO World Heritage Site · Six housing estates in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berlin_Modernism_Housing_Estates",
+      "notability": 90
+    },
+    {
+      "id": "germany-sachsenhausen-concentration-camp",
+      "name": "Sachsenhausen concentration camp",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 52.7662,
+      "lng": 13.2624,
+      "location": "Germany, Europe",
+      "condition": "Nazi concentration camp in Oranienburg, Germany (1936-1945)",
+      "summary": "Sachsenhausen concentration camp — Nazi concentration camp in Oranienburg, Germany (1936-1945).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sachsenhausen_concentration_camp",
       "notability": 90
     },
     {
@@ -2449,6 +2329,66 @@
       "notability": 91
     },
     {
+      "id": "germany-prora",
+      "name": "Prora",
+      "built": 1939,
+      "yearDisplay": "1936–1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 54.4396,
+      "lng": 13.5667,
+      "location": "Germany, Europe",
+      "condition": "Human settlement",
+      "summary": "Prora — Human settlement in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prora",
+      "notability": 74
+    },
+    {
+      "id": "germany-bergen-belsen-concentration-camp",
+      "name": "Bergen-Belsen concentration camp",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 52.758899,
+      "lng": 9.907099,
+      "location": "Germany, Europe",
+      "condition": "Nazi concentration camp",
+      "summary": "Bergen-Belsen concentration camp — Nazi concentration camp in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bergen-Belsen_concentration_camp",
+      "notability": 94
+    },
+    {
+      "id": "germany-f-hrerbunker",
+      "name": "Führerbunker",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": 1947,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 52.5125,
+      "lng": 13.3815,
+      "location": "Germany, Europe",
+      "condition": "Underground bunker of Adolf Hitler in Berlin",
+      "summary": "Führerbunker — Underground bunker of Adolf Hitler in Berlin, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Führerbunker",
+      "notability": 79
+    },
+    {
       "id": "germany-weserstadion",
       "name": "Weserstadion",
       "built": 1947,
@@ -2487,6 +2427,27 @@
       "summary": "Soviet War Memorial — War memorial and military cemetery in Berlin's Treptower Park, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Soviet_War_Memorial_(Treptower_Park)",
       "notability": 71
+    },
+    {
+      "id": "germany-messel-pit",
+      "name": "Messel Pit",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 49.9175,
+      "lng": 8.756667,
+      "location": "Germany, Europe",
+      "condition": "UNESCO World Heritage Site · Disused quarry near the village of Messel, paleontological site",
+      "summary": "Messel Pit — UNESCO World Heritage Site · Disused quarry near the village of Messel, paleontological site in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Messel_Pit",
+      "notability": 92
     },
     {
       "id": "germany-ammersee",
@@ -2710,6 +2671,26 @@
       "notability": 81
     },
     {
+      "id": "germany-volksparkstadion",
+      "name": "Volksparkstadion",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.586944,
+      "lng": 9.898611,
+      "location": "Germany, Europe",
+      "condition": "Football stadium in Hamburg, Germany",
+      "summary": "Volksparkstadion — Football stadium in Hamburg, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volksparkstadion",
+      "notability": 90
+    },
+    {
       "id": "germany-niedersachsenstadion",
       "name": "Niedersachsenstadion",
       "built": 1954,
@@ -2771,26 +2752,6 @@
       "notability": 192
     },
     {
-      "id": "germany-elbphilharmonie",
-      "name": "Elbphilharmonie",
-      "built": 2017,
-      "yearDisplay": "1963–2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.541417,
-      "lng": 9.984194,
-      "location": "Germany, Europe",
-      "condition": "Concert hall",
-      "summary": "Elbphilharmonie — Concert hall in Germany.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elbphilharmonie",
-      "notability": 78
-    },
-    {
       "id": "germany-fernsehturm-berlin",
       "name": "Fernsehturm Berlin",
       "built": 1968,
@@ -2810,6 +2771,28 @@
       "summary": "Fernsehturm Berlin — Television tower in Berlin, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fernsehturm_Berlin",
       "notability": 100
+    },
+    {
+      "id": "germany-munich-olympic-stadium",
+      "name": "Munich Olympic Stadium",
+      "aliases": "Olympiastadion (Munich)",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.173056,
+      "lng": 11.546667,
+      "location": "Germany, Europe",
+      "condition": "Stadium located in Munich, Germany",
+      "summary": "Munich Olympic Stadium — Stadium located in Munich, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympiastadion_(Munich)",
+      "notability": 97
     },
     {
       "id": "germany-westfalenstadion",
@@ -2870,6 +2853,24 @@
       "summary": "Messeturm — Skyscraper in Frankfurt, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Messeturm",
       "notability": 73
+    },
+    {
+      "id": "germany-rhine-main-danube-canal",
+      "name": "Rhine-Main-Danube Canal",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 49.191667,
+      "lng": 11.250833,
+      "location": "Germany, Europe",
+      "condition": "Canal in Bavaria, Germany which connects the Main and the Danube rivers across the European Watershed",
+      "summary": "Rhine-Main-Danube Canal — Canal in Bavaria, Germany which connects the Main and the Danube rivers across the European Watershed.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhine–Main–Danube_Canal",
+      "notability": 85
     },
     {
       "id": "germany-commerzbank-tower",
@@ -2993,6 +2994,46 @@
       "aliases": "ista-Borussia-Park"
     },
     {
+      "id": "germany-allianz-arena",
+      "name": "Allianz Arena",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.218775,
+      "lng": 11.624753,
+      "location": "Germany, Europe",
+      "condition": "Stadium in Munich, Germany",
+      "summary": "Allianz Arena — Stadium in Munich, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Allianz_Arena",
+      "notability": 125
+    },
+    {
+      "id": "germany-red-bull-arena",
+      "name": "Red Bull Arena",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.345833,
+      "lng": 12.348056,
+      "location": "Germany, Europe",
+      "condition": "Association football stadium in Leipzig, Germany",
+      "summary": "Red Bull Arena — Association football stadium in Leipzig, Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Bull_Arena_(Leipzig)",
+      "notability": 86
+    },
+    {
       "id": "germany-wikipedia-monument",
       "name": "Wikipedia Monument",
       "built": 2014,
@@ -3011,6 +3052,26 @@
       "summary": "Wikipedia Monument — Sculpture in Poland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wikipedia_Monument",
       "notability": 87
+    },
+    {
+      "id": "germany-elbphilharmonie",
+      "name": "Elbphilharmonie",
+      "built": 2017,
+      "yearDisplay": "1963–2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.541417,
+      "lng": 9.984194,
+      "location": "Germany, Europe",
+      "condition": "Concert hall",
+      "summary": "Elbphilharmonie — Concert hall in Germany.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+      "notability": 78
     }
   ]
 }

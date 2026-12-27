@@ -2,7 +2,7 @@
   "slug": "united-states-of-america",
   "name": "United States of America",
   "nation": "North America",
-  "tagline": "North America · 303 Notable Landmarks",
+  "tagline": "North America · 309 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in United States of America (North America) in 3D.",
   "bbox": [
     -178.1945,
@@ -484,6 +484,26 @@
       "summary": "Union Square — Neighborhood and square in Manhattan, New York City, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Union_Square,_Manhattan",
       "notability": 73
+    },
+    {
+      "id": "united-states-of-america-centralia",
+      "name": "Centralia",
+      "built": 1841,
+      "yearDisplay": "1841",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.803333,
+      "lng": -76.341667,
+      "location": "United States of America, North America",
+      "condition": "Near-ghost town above a coal fire that has burned since 1962",
+      "summary": "Centralia — Near-ghost town above a coal fire that has burned since 1962 in the United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania",
+      "notability": 78
     },
     {
       "id": "united-states-of-america-trinity-church",
@@ -4006,6 +4026,48 @@
       "notability": 72
     },
     {
+      "id": "united-states-of-america-monument-valley",
+      "name": "Monument Valley",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 36.983333,
+      "lng": -110.1,
+      "location": "United States of America, North America",
+      "condition": "Sandstone towers in the desert of Arizona and Utah",
+      "summary": "Monument Valley — Sandstone towers in the desert of Arizona and Utah in the United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_Valley",
+      "notability": 91
+    },
+    {
+      "id": "united-states-of-america-antelope-canyon",
+      "name": "Antelope Canyon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 36.857778,
+      "lng": -111.372222,
+      "location": "United States of America, North America",
+      "condition": "Slot canyon with waves of red sandstone in Arizona",
+      "summary": "Antelope Canyon — Slot canyon with waves of red sandstone in Arizona, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antelope_Canyon",
+      "notability": 70
+    },
+    {
       "id": "united-states-of-america-headquarters-of-the-united-nations",
       "name": "Headquarters of the United Nations",
       "built": 1952,
@@ -4292,6 +4354,26 @@
       "summary": "Petrified Forest National Park — National park of the United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Petrified_Forest_National_Park",
       "notability": 90
+    },
+    {
+      "id": "united-states-of-america-kennedy-space-center",
+      "name": "Kennedy Space Center",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.524722,
+      "lng": -80.648611,
+      "location": "United States of America, North America",
+      "condition": "US space launch site in Florida",
+      "summary": "Kennedy Space Center — US space launch site in Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kennedy_Space_Center",
+      "notability": 113
     },
     {
       "id": "united-states-of-america-lake-powell",
@@ -4756,6 +4838,26 @@
       "summary": "Aon Center — Skyscraper in the Chicago Loop, Chicago, Illinois, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aon_Center_(Chicago)",
       "notability": 78
+    },
+    {
+      "id": "united-states-of-america-world-trade-center-2",
+      "name": "World Trade Center",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": 2001,
+      "status": "gone",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 40.711389,
+      "lng": -74.0125,
+      "location": "United States of America, North America",
+      "condition": "Twin skyscrapers in New York, destroyed in the attacks of 11 September 2001",
+      "summary": "World Trade Center — Twin skyscrapers in New York, destroyed in the attacks of 11 September 2001 in the United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_Trade_Center_(1973–2001)",
+      "notability": 156
     },
     {
       "id": "united-states-of-america-j-paul-getty-museum",
@@ -5960,6 +6062,24 @@
       "summary": "Trump International Hotel and Tower — Skyscraper condo-hotel in downtown Chicago, Illinois in the United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trump_International_Hotel_and_Tower_(Chicago)",
       "notability": 80
+    },
+    {
+      "id": "united-states-of-america-at-t-stadium",
+      "name": "AT&T Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.74769,
+      "lng": -97.09288,
+      "location": "United States of America, North America",
+      "condition": "Stadium in Arlington, Texas, U.S.",
+      "summary": "AT&T Stadium — Stadium in Arlington, Texas, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/AT&T_Stadium",
+      "notability": 79
     },
     {
       "id": "united-states-of-america-metlife-stadium",

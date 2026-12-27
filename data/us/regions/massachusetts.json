@@ -2,7 +2,7 @@
   "slug": "massachusetts",
   "name": "Massachusetts",
   "nation": "Northeast",
-  "tagline": "Northeast · 50 Notable Landmarks",
+  "tagline": "Northeast · 52 Notable Landmarks",
   "description": "Explore 28 landmarks across Massachusetts, United States, in 3D.",
   "bbox": [
     -73.5081,
@@ -124,6 +124,27 @@
       "notability": 48
     },
     {
+      "id": "massachusetts-harvard-yard",
+      "name": "Harvard Yard",
+      "built": 1673,
+      "yearDisplay": "1673",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "colonial",
+      "lat": 42.37445,
+      "lng": -71.11724,
+      "location": "Massachusetts, Northeast",
+      "condition": "Tree-filled historic center of Harvard University in Cambridge, MA adjacent to Harvard Square",
+      "summary": "Harvard Yard — Tree-filled historic center of Harvard University in Cambridge, MA adjacent to Harvard Square in Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harvard_Yard",
+      "notability": 50
+    },
+    {
       "id": "massachusetts-paul-revere-house",
       "name": "Paul Revere House",
       "built": 1680,
@@ -143,6 +164,26 @@
       "summary": "Paul Revere House — Historic house in Massachusetts, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Revere_House",
       "notability": 48
+    },
+    {
+      "id": "massachusetts-john-adams-birthplace",
+      "name": "John Adams Birthplace",
+      "built": 1681,
+      "yearDisplay": "1681",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "colonial",
+      "lat": 42.239343,
+      "lng": -71.003455,
+      "location": "Massachusetts, Northeast",
+      "condition": "Quincy, Massachusetts, listed on the NRHP in Massachusetts",
+      "summary": "John Adams Birthplace — Quincy, Massachusetts, listed on the NRHP in Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Adams_Birthplace",
+      "notability": 46
     },
     {
       "id": "massachusetts-old-state-house",
@@ -246,6 +287,27 @@
       "notability": 52
     },
     {
+      "id": "massachusetts-uss-constitution",
+      "name": "USS Constitution",
+      "built": 1797,
+      "yearDisplay": "1797",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "colonial",
+      "lat": 42.3721,
+      "lng": -71.0556,
+      "location": "Massachusetts, Northeast",
+      "condition": "1797 heavy frigate of the United States Navy, oldest commissioned naval vessel afloat",
+      "summary": "USS Constitution — 1797 heavy frigate of the United States Navy, oldest commissioned naval vessel afloat.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Constitution",
+      "notability": 90
+    },
+    {
       "id": "massachusetts-massachusetts-state-house",
       "name": "Massachusetts State House",
       "built": 1798,
@@ -285,27 +347,6 @@
       "summary": "Boston Navy Yard — Shipbuilding facility in the United States Navy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Boston_Navy_Yard",
       "notability": 52
-    },
-    {
-      "id": "massachusetts-boston-athen-um",
-      "name": "Boston Athenæum",
-      "built": 1849,
-      "yearDisplay": "1807–1849",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 42.357909,
-      "lng": -71.062041,
-      "location": "Massachusetts, Northeast",
-      "condition": "Library in Boston, Massachusetts, United States",
-      "summary": "Boston Athenæum — Library in Boston, Massachusetts, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boston_Athenæum",
-      "notability": 49
     },
     {
       "id": "massachusetts-united-first-parish-church",
@@ -348,6 +389,27 @@
       "notability": 51
     },
     {
+      "id": "massachusetts-boston-public-garden",
+      "name": "Boston Public Garden",
+      "built": 1837,
+      "yearDisplay": "1837",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 42.3541,
+      "lng": -71.0699,
+      "location": "Massachusetts, Northeast",
+      "condition": "Botanical garden in Boston, MA",
+      "summary": "Boston Public Garden — Botanical garden in Boston, MA, Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boston_Public_Garden",
+      "notability": 53
+    },
+    {
       "id": "massachusetts-harvard-college-observatory",
       "name": "Harvard College Observatory",
       "built": 1839,
@@ -388,10 +450,10 @@
       "notability": 60
     },
     {
-      "id": "massachusetts-boston-public-garden",
-      "name": "Boston Public Garden",
-      "built": 1837,
-      "yearDisplay": "1837",
+      "id": "massachusetts-boston-athen-um",
+      "name": "Boston Athenæum",
+      "built": 1849,
+      "yearDisplay": "1807–1849",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -400,31 +462,13 @@
         "attraction"
       ],
       "era": "frontier",
-      "lat": 42.3541,
-      "lng": -71.0699,
+      "lat": 42.357909,
+      "lng": -71.062041,
       "location": "Massachusetts, Northeast",
-      "condition": "Botanical garden in Boston, MA",
-      "summary": "Boston Public Garden — Botanical garden in Boston, MA, Massachusetts.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boston_Public_Garden",
-      "notability": 53
-    },
-    {
-      "id": "massachusetts-cape-cod-canal",
-      "name": "Cape Cod Canal",
-      "built": 1914,
-      "yearDisplay": "1914",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 41.764654,
-      "lng": -70.569992,
-      "location": "Massachusetts, Northeast",
-      "condition": "Artificial waterway in Massachusetts, USA, connecting Cape Cod Bay to Buzzards Bay",
-      "summary": "Cape Cod Canal — Artificial waterway in Massachusetts, USA, connecting Cape Cod Bay to Buzzards Bay.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Cod_Canal",
-      "notability": 55
+      "condition": "Library in Boston, Massachusetts, United States",
+      "summary": "Boston Athenæum — Library in Boston, Massachusetts, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boston_Athenæum",
+      "notability": 49
     },
     {
       "id": "massachusetts-dighton-rock",
@@ -447,26 +491,6 @@
       "notability": 48
     },
     {
-      "id": "massachusetts-fenway-park",
-      "name": "Fenway Park",
-      "built": 1912,
-      "yearDisplay": "1912",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 42.346389,
-      "lng": -71.0975,
-      "location": "Massachusetts, Northeast",
-      "condition": "Ballpark in Boston, Massachusetts; home of the Boston Red Sox",
-      "summary": "Fenway Park — Ballpark in Boston, Massachusetts; home of the Boston Red Sox.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fenway_Park",
-      "notability": 77
-    },
-    {
       "id": "massachusetts-harvard-square",
       "name": "Harvard Square",
       "built": 1850,
@@ -486,186 +510,6 @@
       "summary": "Harvard Square — Square near the center of Cambridge, Massachusetts, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harvard_Square",
       "notability": 46
-    },
-    {
-      "id": "massachusetts-harvard-yard",
-      "name": "Harvard Yard",
-      "built": 1673,
-      "yearDisplay": "1673",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "colonial",
-      "lat": 42.37445,
-      "lng": -71.11724,
-      "location": "Massachusetts, Northeast",
-      "condition": "Tree-filled historic center of Harvard University in Cambridge, MA adjacent to Harvard Square",
-      "summary": "Harvard Yard — Tree-filled historic center of Harvard University in Cambridge, MA adjacent to Harvard Square in Massachusetts.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Harvard_Yard",
-      "notability": 50
-    },
-    {
-      "id": "massachusetts-hoosac-tunnel",
-      "name": "Hoosac Tunnel",
-      "built": 1875,
-      "yearDisplay": "1875",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 42.675,
-      "lng": -73.045278,
-      "location": "Massachusetts, Northeast",
-      "condition": "Railway tunnel in western Massachusetts, U.S.",
-      "summary": "Hoosac Tunnel — Railway tunnel in western Massachusetts, U.S.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoosac_Tunnel",
-      "notability": 50
-    },
-    {
-      "id": "massachusetts-intracoastal-waterway",
-      "name": "Intracoastal Waterway",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 42.655556,
-      "lng": -70.686111,
-      "location": "Massachusetts, Northeast",
-      "condition": "Inland waterway along the Atlantic and Gulf of Mexico coasts of the United States",
-      "summary": "Intracoastal Waterway — Inland waterway along the Atlantic and Gulf of Mexico coasts of the United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Intracoastal_Waterway",
-      "notability": 60
-    },
-    {
-      "id": "massachusetts-john-adams-birthplace",
-      "name": "John Adams Birthplace",
-      "built": 1681,
-      "yearDisplay": "1681",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "colonial",
-      "lat": 42.239343,
-      "lng": -71.003455,
-      "location": "Massachusetts, Northeast",
-      "condition": "Quincy, Massachusetts, listed on the NRHP in Massachusetts",
-      "summary": "John Adams Birthplace — Quincy, Massachusetts, listed on the NRHP in Massachusetts.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Adams_Birthplace",
-      "notability": 46
-    },
-    {
-      "id": "massachusetts-john-fitzgerald-kennedy-national-historic-site",
-      "name": "John Fitzgerald Kennedy National Historic Site",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 42.3458,
-      "lng": -71.1244,
-      "location": "Massachusetts, Northeast",
-      "condition": "Birthplace and childhood home of John F. Kennedy",
-      "summary": "John Fitzgerald Kennedy National Historic Site — Birthplace and childhood home of John F. Kennedy in Massachusetts.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Fitzgerald_Kennedy_National_Historic_Site",
-      "notability": 49
-    },
-    {
-      "id": "massachusetts-kennedy-compound",
-      "name": "Kennedy Compound",
-      "built": 1904,
-      "yearDisplay": "1904",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 41.62998,
-      "lng": -70.30236,
-      "location": "Massachusetts, Northeast",
-      "condition": "Historical landmark in Barnstable, Massachusetts",
-      "summary": "Kennedy Compound — Historical landmark in Barnstable, Massachusetts.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kennedy_Compound",
-      "notability": 60
-    },
-    {
-      "id": "massachusetts-massachusetts",
-      "name": "Massachusetts",
-      "aliases": "USS Massachusetts (BB-59)",
-      "built": 1942,
-      "yearDisplay": "1942",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.706194,
-      "lng": -71.163333,
-      "location": "Massachusetts, Northeast",
-      "condition": "1941 South Dakota-class battleship",
-      "summary": "Massachusetts — 1941 South Dakota-class battleship in Massachusetts.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Massachusetts_(BB-59)",
-      "notability": 68
-    },
-    {
-      "id": "massachusetts-mayflower-ii",
-      "name": "Mayflower II",
-      "built": 1956,
-      "yearDisplay": "1955–1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.959791,
-      "lng": -70.661928,
-      "location": "Massachusetts, Northeast",
-      "condition": "Replica of the 17th-century ship Mayflower",
-      "summary": "Mayflower II — Replica of the 17th-century ship Mayflower in Massachusetts.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayflower_II",
-      "notability": 48
-    },
-    {
-      "id": "massachusetts-uss-constitution",
-      "name": "USS Constitution",
-      "built": 1797,
-      "yearDisplay": "1797",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "colonial",
-      "lat": 42.3721,
-      "lng": -71.0556,
-      "location": "Massachusetts, Northeast",
-      "condition": "1797 heavy frigate of the United States Navy, oldest commissioned naval vessel afloat",
-      "summary": "USS Constitution — 1797 heavy frigate of the United States Navy, oldest commissioned naval vessel afloat.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Constitution",
-      "notability": 90
     },
     {
       "id": "massachusetts-museum-of-fine-arts-boston",
@@ -709,6 +553,26 @@
       "notability": 52
     },
     {
+      "id": "massachusetts-hoosac-tunnel",
+      "name": "Hoosac Tunnel",
+      "built": 1875,
+      "yearDisplay": "1875",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 42.675,
+      "lng": -73.045278,
+      "location": "Massachusetts, Northeast",
+      "condition": "Railway tunnel in western Massachusetts, U.S.",
+      "summary": "Hoosac Tunnel — Railway tunnel in western Massachusetts, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoosac_Tunnel",
+      "notability": 50
+    },
+    {
       "id": "massachusetts-national-monument-to-the-forefathers",
       "name": "National Monument to the Forefathers",
       "built": 1889,
@@ -748,6 +612,27 @@
       "summary": "Harvard Art Museums — Art museums at Harvard University, Massachusetts.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harvard_Art_Museums",
       "notability": 47
+    },
+    {
+      "id": "massachusetts-boston-public-library",
+      "name": "Boston Public Library",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 42.360082,
+      "lng": -71.05888,
+      "location": "Massachusetts, Northeast",
+      "condition": "Library on Copley Square in Boston",
+      "summary": "Boston Public Library — Library on Copley Square in Boston, Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boston_Public_Library",
+      "notability": 50
     },
     {
       "id": "massachusetts-symphony-hall",
@@ -813,6 +698,80 @@
       "notability": 74
     },
     {
+      "id": "massachusetts-kennedy-compound",
+      "name": "Kennedy Compound",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 41.62998,
+      "lng": -70.30236,
+      "location": "Massachusetts, Northeast",
+      "condition": "Historical landmark in Barnstable, Massachusetts",
+      "summary": "Kennedy Compound — Historical landmark in Barnstable, Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kennedy_Compound",
+      "notability": 60
+    },
+    {
+      "id": "massachusetts-fenway-park",
+      "name": "Fenway Park",
+      "built": 1912,
+      "yearDisplay": "1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.346389,
+      "lng": -71.0975,
+      "location": "Massachusetts, Northeast",
+      "condition": "Ballpark in Boston, Massachusetts; home of the Boston Red Sox",
+      "summary": "Fenway Park — Ballpark in Boston, Massachusetts; home of the Boston Red Sox.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fenway_Park",
+      "notability": 77
+    },
+    {
+      "id": "massachusetts-cape-cod-canal",
+      "name": "Cape Cod Canal",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 41.764654,
+      "lng": -70.569992,
+      "location": "Massachusetts, Northeast",
+      "condition": "Artificial waterway in Massachusetts, USA, connecting Cape Cod Bay to Buzzards Bay",
+      "summary": "Cape Cod Canal — Artificial waterway in Massachusetts, USA, connecting Cape Cod Bay to Buzzards Bay.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Cod_Canal",
+      "notability": 55
+    },
+    {
+      "id": "massachusetts-intracoastal-waterway",
+      "name": "Intracoastal Waterway",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 42.655556,
+      "lng": -70.686111,
+      "location": "Massachusetts, Northeast",
+      "condition": "Inland waterway along the Atlantic and Gulf of Mexico coasts of the United States",
+      "summary": "Intracoastal Waterway — Inland waterway along the Atlantic and Gulf of Mexico coasts of the United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Intracoastal_Waterway",
+      "notability": 60
+    },
+    {
       "id": "massachusetts-tanglewood",
       "name": "Tanglewood",
       "built": 1938,
@@ -831,6 +790,28 @@
       "summary": "Tanglewood — Music venue in Massachusetts.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanglewood",
       "notability": 50
+    },
+    {
+      "id": "massachusetts-massachusetts",
+      "name": "Massachusetts",
+      "aliases": "USS Massachusetts (BB-59)",
+      "built": 1942,
+      "yearDisplay": "1942",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.706194,
+      "lng": -71.163333,
+      "location": "Massachusetts, Northeast",
+      "condition": "1941 South Dakota-class battleship",
+      "summary": "Massachusetts — 1941 South Dakota-class battleship in Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Massachusetts_(BB-59)",
+      "notability": 68
     },
     {
       "id": "massachusetts-cape-ann",
@@ -933,6 +914,46 @@
       "notability": 47
     },
     {
+      "id": "massachusetts-mayflower-ii",
+      "name": "Mayflower II",
+      "built": 1956,
+      "yearDisplay": "1955–1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.959791,
+      "lng": -70.661928,
+      "location": "Massachusetts, Northeast",
+      "condition": "Replica of the 17th-century ship Mayflower",
+      "summary": "Mayflower II — Replica of the 17th-century ship Mayflower in Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayflower_II",
+      "notability": 48
+    },
+    {
+      "id": "massachusetts-naismith-basketball-hall-of-fame",
+      "name": "Naismith Basketball Hall of Fame",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.09375,
+      "lng": -72.584722,
+      "location": "Massachusetts, Northeast",
+      "condition": "Basketball museum in Springfield, Massachusetts",
+      "summary": "Naismith Basketball Hall of Fame — Basketball museum in Springfield, Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naismith_Basketball_Hall_of_Fame",
+      "notability": 65
+    },
+    {
       "id": "massachusetts-prudential-tower",
       "name": "Prudential Tower",
       "built": 1964,
@@ -949,6 +970,26 @@
       "summary": "Prudential Tower — Skyscraper in Boston, Massachusetts, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prudential_Tower",
       "notability": 52
+    },
+    {
+      "id": "massachusetts-john-fitzgerald-kennedy-national-historic-site",
+      "name": "John Fitzgerald Kennedy National Historic Site",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 42.3458,
+      "lng": -71.1244,
+      "location": "Massachusetts, Northeast",
+      "condition": "Birthplace and childhood home of John F. Kennedy",
+      "summary": "John Fitzgerald Kennedy National Historic Site — Birthplace and childhood home of John F. Kennedy in Massachusetts.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Fitzgerald_Kennedy_National_Historic_Site",
+      "notability": 49
     },
     {
       "id": "massachusetts-norman-rockwell-museum",

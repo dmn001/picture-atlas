@@ -2,7 +2,7 @@
   "slug": "greece",
   "name": "Greece",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Greece (Europe) in 3D.",
   "bbox": [
     19.6465,
@@ -84,6 +84,27 @@
       "notability": 75
     },
     {
+      "id": "greece-delos",
+      "name": "Delos",
+      "built": -2500,
+      "yearDisplay": "3rd millennium BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.391111,
+      "lng": 25.271111,
+      "location": "Greece, Europe",
+      "condition": "UNESCO World Heritage Site · Island in Greece with famous Apollo sanctuary",
+      "summary": "Delos — UNESCO World Heritage Site · Island in Greece with famous Apollo sanctuary.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delos",
+      "notability": 144
+    },
+    {
       "id": "greece-sicyon",
       "name": "Sicyon",
       "built": -2000,
@@ -125,6 +146,90 @@
       "notability": 67
     },
     {
+      "id": "greece-akrotiri",
+      "name": "Akrotiri",
+      "built": -1550,
+      "yearDisplay": "16th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 36.35136,
+      "lng": 25.40356,
+      "location": "Greece, Europe",
+      "condition": "Bronze Age settlement on the volcanic Greek island of Santorini (Thera)",
+      "summary": "Akrotiri — Bronze Age settlement on the volcanic Greek island of Santorini (Thera) in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)",
+      "notability": 73
+    },
+    {
+      "id": "greece-dodona",
+      "name": "Dodona",
+      "built": -1500,
+      "yearDisplay": "2nd millennium BC",
+      "ruinedYear": 391,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.546389,
+      "lng": 20.787778,
+      "location": "Greece, Europe",
+      "condition": "Ancient Greek sanctuary and oracle",
+      "summary": "Dodona — Ancient Greek sanctuary and oracle in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dodona",
+      "notability": 75
+    },
+    {
+      "id": "greece-tiryns",
+      "name": "Tiryns",
+      "built": -1400,
+      "yearDisplay": "1400–1200 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.599444,
+      "lng": 22.799722,
+      "location": "Greece, Europe",
+      "condition": "Ancient city and archaeological site in Argolis, Greece",
+      "summary": "Tiryns — Ancient city and archaeological site in Argolis, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiryns",
+      "notability": 94
+    },
+    {
+      "id": "greece-mycenae",
+      "name": "Mycenae",
+      "built": -1350,
+      "yearDisplay": "c. 1350 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.730833,
+      "lng": 22.756111,
+      "location": "Greece, Europe",
+      "condition": "Ancient city, now an archaeological site in Argolis, Greece",
+      "summary": "Mycenae — Ancient city, now an archaeological site in Argolis, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mycenae",
+      "notability": 139
+    },
+    {
       "id": "greece-elis",
       "name": "Elis",
       "built": -1100,
@@ -143,6 +248,28 @@
       "summary": "Elis — Ancient city-state, capital city of the district of Elis in Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elis_(city)",
       "notability": 68
+    },
+    {
+      "id": "greece-olympia",
+      "name": "Olympia",
+      "aliases": "Olympia, Greece",
+      "built": -950,
+      "yearDisplay": "10th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.638333,
+      "lng": 21.63,
+      "location": "Greece, Europe",
+      "condition": "UNESCO World Heritage Site · Town on the Peloponnese peninsula in Greece, site of the ancient Olympic Games",
+      "summary": "Olympia — UNESCO World Heritage Site · Town on the Peloponnese peninsula in Greece, site of the ancient Olympic Games.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympia,_Greece",
+      "notability": 154
     },
     {
       "id": "greece-sparta",
@@ -186,6 +313,68 @@
       "summary": "Aigai — UNESCO World Heritage Site · Ancient Macedonian capital in Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aegae_(Macedonia)",
       "notability": 71
+    },
+    {
+      "id": "greece-heraion-of-samos",
+      "name": "Heraion of Samos",
+      "built": -750,
+      "yearDisplay": "8th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.671944,
+      "lng": 26.885556,
+      "location": "Greece, Europe",
+      "condition": "Ancient sanctuary of Hera on Samos",
+      "summary": "Heraion of Samos — Ancient sanctuary of Hera on Samos, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraion_of_Samos",
+      "notability": 71
+    },
+    {
+      "id": "greece-thespiae",
+      "name": "Thespiae",
+      "built": -750,
+      "yearDisplay": "c. 750 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 38.303559,
+      "lng": 23.158322,
+      "location": "Greece, Europe",
+      "condition": "Ancient city-state of Boeotia",
+      "summary": "Thespiae — Ancient city-state of Boeotia in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thespiae",
+      "notability": 64
+    },
+    {
+      "id": "greece-delphi",
+      "name": "Delphi",
+      "built": -750,
+      "yearDisplay": "8th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 38.483333,
+      "lng": 22.5,
+      "location": "Greece, Europe",
+      "condition": "Sanctuary of Apollo and home of the oracle of ancient Greece",
+      "summary": "Delphi — Sanctuary of Apollo and home of the oracle of ancient Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delphi",
+      "notability": 135
     },
     {
       "id": "greece-acrocorinth",
@@ -273,6 +462,68 @@
       "notability": 74
     },
     {
+      "id": "greece-ancient-agora-of-athens",
+      "name": "Ancient Agora of Athens",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.975,
+      "lng": 23.7225,
+      "location": "Greece, Europe",
+      "condition": "Major archaeological site of Athens",
+      "summary": "Ancient Agora of Athens — Major archaeological site of Athens in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Agora_of_Athens",
+      "notability": 76
+    },
+    {
+      "id": "greece-tunnel-of-eupalinos",
+      "name": "Tunnel of Eupalinos",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 37.694535,
+      "lng": 26.930548,
+      "location": "Greece, Europe",
+      "condition": "Ancient tunnel in the isle of Samos",
+      "summary": "Tunnel of Eupalinos — Ancient tunnel in the isle of Samos in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tunnel_of_Eupalinos",
+      "notability": 62
+    },
+    {
+      "id": "greece-pnyx",
+      "name": "Pnyx",
+      "built": -507,
+      "yearDisplay": "507 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 37.971667,
+      "lng": 23.719444,
+      "location": "Greece, Europe",
+      "condition": "Hill and archaeological site in Athens",
+      "summary": "Pnyx — Hill and archaeological site in Athens, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pnyx",
+      "notability": 66
+    },
+    {
       "id": "greece-acropolis-of-athens",
       "name": "Acropolis of Athens",
       "built": -500,
@@ -355,6 +606,27 @@
       "summary": "Temple of Hephaestus — Ancient Greek temple in Athens, Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Hephaestus",
       "notability": 78
+    },
+    {
+      "id": "greece-theatre-of-dionysus",
+      "name": "Theatre of Dionysus",
+      "built": -450,
+      "yearDisplay": "5th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.970404,
+      "lng": 23.727777,
+      "location": "Greece, Europe",
+      "condition": "Ancient theater in the Acropolis of Athens",
+      "summary": "Theatre of Dionysus — Ancient theater in the Acropolis of Athens, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatre_of_Dionysus",
+      "notability": 73
     },
     {
       "id": "greece-athena-parthenos",
@@ -463,6 +735,130 @@
       "notability": 111
     },
     {
+      "id": "greece-philippi",
+      "name": "Philippi",
+      "built": -356,
+      "yearDisplay": "356 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 41.012072,
+      "lng": 24.284576,
+      "location": "Greece, Europe",
+      "condition": "UNESCO World Heritage Site · Ancient city in eastern Macedonia, in the Edonis region",
+      "summary": "Philippi — UNESCO World Heritage Site · Ancient city in eastern Macedonia, in the Edonis region in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Philippi",
+      "notability": 114
+    },
+    {
+      "id": "greece-ancient-theatre-of-epidaurus",
+      "name": "Ancient Theatre of Epidaurus",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 37.596111,
+      "lng": 23.079167,
+      "location": "Greece, Europe",
+      "condition": "Ancient Greek theatre",
+      "summary": "Ancient Theatre of Epidaurus — Ancient Greek theatre in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Theatre_of_Epidaurus",
+      "notability": 69
+    },
+    {
+      "id": "greece-epidaurus",
+      "name": "Epidaurus",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.597778,
+      "lng": 23.074444,
+      "location": "Greece, Europe",
+      "condition": "Ancient city in Argolis, Greece",
+      "summary": "Epidaurus — Ancient city in Argolis, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Epidaurus",
+      "notability": 95
+    },
+    {
+      "id": "greece-pella",
+      "name": "Pella",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 40.76,
+      "lng": 22.519167,
+      "location": "Greece, Europe",
+      "condition": "Capital of the ancient kingdom of Macedon",
+      "summary": "Pella — Capital of the ancient kingdom of Macedon in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pella",
+      "notability": 97
+    },
+    {
+      "id": "greece-sanctuary-of-asclepius-epidaurus",
+      "name": "Sanctuary of Asclepius, Epidaurus",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 37.5986,
+      "lng": 23.0744,
+      "location": "Greece, Europe",
+      "condition": "UNESCO World Heritage Site · Healing shrine on the territory of ancient Epidauros, Argolid, Greece",
+      "summary": "Sanctuary of Asclepius, Epidaurus — UNESCO World Heritage Site · Healing shrine on the territory of ancient Epidauros, Argolid, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Asclepius,_Epidaurus",
+      "notability": 70
+    },
+    {
+      "id": "greece-temple-of-apollo-in-delphi",
+      "name": "Temple of Apollo in Delphi",
+      "aliases": "Temple of Apollo (Delphi)",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 38.482269,
+      "lng": 22.501279,
+      "location": "Greece, Europe",
+      "condition": "Ancient Greek temple at Delphi, Greece",
+      "summary": "Temple of Apollo in Delphi — Ancient Greek temple at Delphi, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Delphi)",
+      "notability": 68
+    },
+    {
       "id": "greece-lyceum",
       "name": "Lyceum",
       "built": -335,
@@ -526,6 +922,27 @@
       "notability": 140
     },
     {
+      "id": "greece-tower-of-the-winds",
+      "name": "Tower of the Winds",
+      "built": -50,
+      "yearDisplay": "50 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.974178,
+      "lng": 23.727003,
+      "location": "Greece, Europe",
+      "condition": "A Roman tower in Athens that once housed an early weather vane, large clepsydra, and multiple sundials to function as an early clocktower",
+      "summary": "Tower of the Winds — A Roman tower in Athens that once housed an early weather vane, large clepsydra, and multiple sundials to function as an early clocktower in Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_of_the_Winds",
+      "notability": 74
+    },
+    {
       "id": "greece-nicopolis",
       "name": "Nicopolis",
       "built": -29,
@@ -547,6 +964,48 @@
       "notability": 72
     },
     {
+      "id": "greece-temple-of-olympian-zeus",
+      "name": "Temple of Olympian Zeus",
+      "aliases": "Temple of Olympian Zeus, Athens",
+      "built": 131,
+      "yearDisplay": "131",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.969372,
+      "lng": 23.733078,
+      "location": "Greece, Europe",
+      "condition": "Ancient Greek temple in Athens",
+      "summary": "Temple of Olympian Zeus — Ancient Greek temple in Athens, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
+      "notability": 78
+    },
+    {
+      "id": "greece-hadrian-s-library",
+      "name": "Hadrian's Library",
+      "built": 132,
+      "yearDisplay": "132",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 37.975556,
+      "lng": 23.726111,
+      "location": "Greece, Europe",
+      "condition": "Roman library in Athens",
+      "summary": "Hadrian's Library — Roman library in Athens, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hadrian's_Library",
+      "notability": 63
+    },
+    {
       "id": "greece-odeon-of-herodes-atticus",
       "name": "Odeon of Herodes Atticus",
       "built": 161,
@@ -566,6 +1025,26 @@
       "summary": "Odeon of Herodes Atticus — Ancient theater in Athens Acropolis, Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Odeon_of_Herodes_Atticus",
       "notability": 73
+    },
+    {
+      "id": "greece-arch-of-galerius-and-rotunda",
+      "name": "Arch of Galerius and Rotunda",
+      "built": 303,
+      "yearDisplay": "303",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 40.63224,
+      "lng": 22.951737,
+      "location": "Greece, Europe",
+      "condition": "Monument in Thessaloniki, Greece",
+      "summary": "Arch of Galerius and Rotunda — Monument in Thessaloniki, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Galerius_and_Rotunda",
+      "notability": 65
     },
     {
       "id": "greece-basilica-of-agios-dimitrios-thessaloniki",
@@ -755,6 +1234,26 @@
       "notability": 67
     },
     {
+      "id": "greece-medieval-city-of-rhodes",
+      "name": "Medieval City of Rhodes",
+      "built": 1309,
+      "yearDisplay": "1309–1523",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 36.443058,
+      "lng": 28.226937,
+      "location": "Greece, Europe",
+      "condition": "UNESCO World Heritage Site · Part of the modern city on Rhodes island, Greece",
+      "summary": "Medieval City of Rhodes — UNESCO World Heritage Site · Part of the modern city on Rhodes island, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medieval_City_of_Rhodes",
+      "notability": 67
+    },
+    {
       "id": "greece-white-tower-of-thessaloniki",
       "name": "White Tower of Thessaloniki",
       "built": 1500,
@@ -839,86 +1338,25 @@
       "notability": 68
     },
     {
-      "id": "greece-akrotiri",
-      "name": "Akrotiri",
-      "built": -1550,
-      "yearDisplay": "16th century BC",
+      "id": "greece-syntagma-square",
+      "name": "Syntagma Square",
+      "built": 1843,
+      "yearDisplay": "1843",
       "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
+      "status": "standing",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "ancient",
-      "lat": 36.35136,
-      "lng": 25.40356,
+      "era": "industrial",
+      "lat": 37.975556,
+      "lng": 23.734722,
       "location": "Greece, Europe",
-      "condition": "Bronze Age settlement on the volcanic Greek island of Santorini (Thera)",
-      "summary": "Akrotiri — Bronze Age settlement on the volcanic Greek island of Santorini (Thera) in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)",
-      "notability": 73
-    },
-    {
-      "id": "greece-ancient-agora-of-athens",
-      "name": "Ancient Agora of Athens",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.975,
-      "lng": 23.7225,
-      "location": "Greece, Europe",
-      "condition": "Major archaeological site of Athens",
-      "summary": "Ancient Agora of Athens — Major archaeological site of Athens in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Agora_of_Athens",
-      "notability": 76
-    },
-    {
-      "id": "greece-ancient-theatre-of-epidaurus",
-      "name": "Ancient Theatre of Epidaurus",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 37.596111,
-      "lng": 23.079167,
-      "location": "Greece, Europe",
-      "condition": "Ancient Greek theatre",
-      "summary": "Ancient Theatre of Epidaurus — Ancient Greek theatre in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ancient_Theatre_of_Epidaurus",
-      "notability": 69
-    },
-    {
-      "id": "greece-arch-of-galerius-and-rotunda",
-      "name": "Arch of Galerius and Rotunda",
-      "built": 303,
-      "yearDisplay": "303",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 40.63224,
-      "lng": 22.951737,
-      "location": "Greece, Europe",
-      "condition": "Monument in Thessaloniki, Greece",
-      "summary": "Arch of Galerius and Rotunda — Monument in Thessaloniki, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Galerius_and_Rotunda",
-      "notability": 65
+      "condition": "Square in Athens, Greece",
+      "summary": "Syntagma Square — Square in Athens, Greece.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Syntagma_Square",
+      "notability": 66
     },
     {
       "id": "greece-calydon",
@@ -941,89 +1379,6 @@
       "notability": 63
     },
     {
-      "id": "greece-delos",
-      "name": "Delos",
-      "built": -2500,
-      "yearDisplay": "3rd millennium BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.391111,
-      "lng": 25.271111,
-      "location": "Greece, Europe",
-      "condition": "UNESCO World Heritage Site · Island in Greece with famous Apollo sanctuary",
-      "summary": "Delos — UNESCO World Heritage Site · Island in Greece with famous Apollo sanctuary.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Delos",
-      "notability": 144
-    },
-    {
-      "id": "greece-dodona",
-      "name": "Dodona",
-      "built": -1500,
-      "yearDisplay": "2nd millennium BC",
-      "ruinedYear": 391,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 39.546389,
-      "lng": 20.787778,
-      "location": "Greece, Europe",
-      "condition": "Ancient Greek sanctuary and oracle",
-      "summary": "Dodona — Ancient Greek sanctuary and oracle in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dodona",
-      "notability": 75
-    },
-    {
-      "id": "greece-epidaurus",
-      "name": "Epidaurus",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.597778,
-      "lng": 23.074444,
-      "location": "Greece, Europe",
-      "condition": "Ancient city in Argolis, Greece",
-      "summary": "Epidaurus — Ancient city in Argolis, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Epidaurus",
-      "notability": 95
-    },
-    {
-      "id": "greece-hadrian-s-library",
-      "name": "Hadrian's Library",
-      "built": 132,
-      "yearDisplay": "132",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 37.975556,
-      "lng": 23.726111,
-      "location": "Greece, Europe",
-      "condition": "Roman library in Athens",
-      "summary": "Hadrian's Library — Roman library in Athens, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hadrian's_Library",
-      "notability": 63
-    },
-    {
       "id": "greece-helike",
       "name": "Helike",
       "built": 1850,
@@ -1042,27 +1397,6 @@
       "summary": "Helike — Ancient city of Achaia, identified with an archaeological site in Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Helike",
       "notability": 63
-    },
-    {
-      "id": "greece-heraion-of-samos",
-      "name": "Heraion of Samos",
-      "built": -750,
-      "yearDisplay": "8th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.671944,
-      "lng": 26.885556,
-      "location": "Greece, Europe",
-      "condition": "Ancient sanctuary of Hera on Samos",
-      "summary": "Heraion of Samos — Ancient sanctuary of Hera on Samos, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraion_of_Samos",
-      "notability": 71
     },
     {
       "id": "greece-keros",
@@ -1127,47 +1461,6 @@
       "notability": 64
     },
     {
-      "id": "greece-medieval-city-of-rhodes",
-      "name": "Medieval City of Rhodes",
-      "built": 1309,
-      "yearDisplay": "1309–1523",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 36.443058,
-      "lng": 28.226937,
-      "location": "Greece, Europe",
-      "condition": "UNESCO World Heritage Site · Part of the modern city on Rhodes island, Greece",
-      "summary": "Medieval City of Rhodes — UNESCO World Heritage Site · Part of the modern city on Rhodes island, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medieval_City_of_Rhodes",
-      "notability": 67
-    },
-    {
-      "id": "greece-mycenae",
-      "name": "Mycenae",
-      "built": -1350,
-      "yearDisplay": "c. 1350 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.730833,
-      "lng": 22.756111,
-      "location": "Greece, Europe",
-      "condition": "Ancient city, now an archaeological site in Argolis, Greece",
-      "summary": "Mycenae — Ancient city, now an archaeological site in Argolis, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mycenae",
-      "notability": 139
-    },
-    {
       "id": "greece-mystras",
       "name": "Mystras",
       "built": 1850,
@@ -1209,28 +1502,6 @@
       "notability": 68
     },
     {
-      "id": "greece-olympia",
-      "name": "Olympia",
-      "aliases": "Olympia, Greece",
-      "built": -950,
-      "yearDisplay": "10th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.638333,
-      "lng": 21.63,
-      "location": "Greece, Europe",
-      "condition": "UNESCO World Heritage Site · Town on the Peloponnese peninsula in Greece, site of the ancient Olympic Games",
-      "summary": "Olympia — UNESCO World Heritage Site · Town on the Peloponnese peninsula in Greece, site of the ancient Olympic Games.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympia,_Greece",
-      "notability": 154
-    },
-    {
       "id": "greece-paleochristian-and-byzantine-monuments-of-thessaloniki",
       "name": "Paleochristian and Byzantine monuments of Thessaloniki",
       "built": 1850,
@@ -1250,89 +1521,6 @@
       "summary": "Paleochristian and Byzantine monuments of Thessaloniki — UNESCO World Heritage Site in Macedonia, Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paleochristian_and_Byzantine_monuments_of_Thessaloniki",
       "notability": 82
-    },
-    {
-      "id": "greece-pella",
-      "name": "Pella",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 40.76,
-      "lng": 22.519167,
-      "location": "Greece, Europe",
-      "condition": "Capital of the ancient kingdom of Macedon",
-      "summary": "Pella — Capital of the ancient kingdom of Macedon in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pella",
-      "notability": 97
-    },
-    {
-      "id": "greece-philippi",
-      "name": "Philippi",
-      "built": -356,
-      "yearDisplay": "356 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 41.012072,
-      "lng": 24.284576,
-      "location": "Greece, Europe",
-      "condition": "UNESCO World Heritage Site · Ancient city in eastern Macedonia, in the Edonis region",
-      "summary": "Philippi — UNESCO World Heritage Site · Ancient city in eastern Macedonia, in the Edonis region in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Philippi",
-      "notability": 114
-    },
-    {
-      "id": "greece-pnyx",
-      "name": "Pnyx",
-      "built": -507,
-      "yearDisplay": "507 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 37.971667,
-      "lng": 23.719444,
-      "location": "Greece, Europe",
-      "condition": "Hill and archaeological site in Athens",
-      "summary": "Pnyx — Hill and archaeological site in Athens, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pnyx",
-      "notability": 66
-    },
-    {
-      "id": "greece-sanctuary-of-asclepius-epidaurus",
-      "name": "Sanctuary of Asclepius, Epidaurus",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 37.5986,
-      "lng": 23.0744,
-      "location": "Greece, Europe",
-      "condition": "UNESCO World Heritage Site · Healing shrine on the territory of ancient Epidauros, Argolid, Greece",
-      "summary": "Sanctuary of Asclepius, Epidaurus — UNESCO World Heritage Site · Healing shrine on the territory of ancient Epidauros, Argolid, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Asclepius,_Epidaurus",
-      "notability": 70
     },
     {
       "id": "greece-sounion",
@@ -1356,91 +1544,6 @@
       "notability": 68
     },
     {
-      "id": "greece-syntagma-square",
-      "name": "Syntagma Square",
-      "built": 1843,
-      "yearDisplay": "1843",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 37.975556,
-      "lng": 23.734722,
-      "location": "Greece, Europe",
-      "condition": "Square in Athens, Greece",
-      "summary": "Syntagma Square — Square in Athens, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Syntagma_Square",
-      "notability": 66
-    },
-    {
-      "id": "greece-temple-of-apollo-in-delphi",
-      "name": "Temple of Apollo in Delphi",
-      "aliases": "Temple of Apollo (Delphi)",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 38.482269,
-      "lng": 22.501279,
-      "location": "Greece, Europe",
-      "condition": "Ancient Greek temple at Delphi, Greece",
-      "summary": "Temple of Apollo in Delphi — Ancient Greek temple at Delphi, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Apollo_(Delphi)",
-      "notability": 68
-    },
-    {
-      "id": "greece-temple-of-olympian-zeus",
-      "name": "Temple of Olympian Zeus",
-      "aliases": "Temple of Olympian Zeus, Athens",
-      "built": 131,
-      "yearDisplay": "131",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.969372,
-      "lng": 23.733078,
-      "location": "Greece, Europe",
-      "condition": "Ancient Greek temple in Athens",
-      "summary": "Temple of Olympian Zeus — Ancient Greek temple in Athens, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
-      "notability": 78
-    },
-    {
-      "id": "greece-theatre-of-dionysus",
-      "name": "Theatre of Dionysus",
-      "built": -450,
-      "yearDisplay": "5th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.970404,
-      "lng": 23.727777,
-      "location": "Greece, Europe",
-      "condition": "Ancient theater in the Acropolis of Athens",
-      "summary": "Theatre of Dionysus — Ancient theater in the Acropolis of Athens, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatre_of_Dionysus",
-      "notability": 73
-    },
-    {
       "id": "greece-thermopylae",
       "name": "Thermopylae",
       "built": 1850,
@@ -1460,68 +1563,6 @@
       "summary": "Thermopylae — Ancient fortified passage in central Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thermopylae",
       "notability": 101
-    },
-    {
-      "id": "greece-thespiae",
-      "name": "Thespiae",
-      "built": -750,
-      "yearDisplay": "c. 750 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 38.303559,
-      "lng": 23.158322,
-      "location": "Greece, Europe",
-      "condition": "Ancient city-state of Boeotia",
-      "summary": "Thespiae — Ancient city-state of Boeotia in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thespiae",
-      "notability": 64
-    },
-    {
-      "id": "greece-tiryns",
-      "name": "Tiryns",
-      "built": -1400,
-      "yearDisplay": "1400–1200 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.599444,
-      "lng": 22.799722,
-      "location": "Greece, Europe",
-      "condition": "Ancient city and archaeological site in Argolis, Greece",
-      "summary": "Tiryns — Ancient city and archaeological site in Argolis, Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiryns",
-      "notability": 94
-    },
-    {
-      "id": "greece-tower-of-the-winds",
-      "name": "Tower of the Winds",
-      "built": -50,
-      "yearDisplay": "50 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.974178,
-      "lng": 23.727003,
-      "location": "Greece, Europe",
-      "condition": "A Roman tower in Athens that once housed an early weather vane, large clepsydra, and multiple sundials to function as an early clocktower",
-      "summary": "Tower of the Winds — A Roman tower in Athens that once housed an early weather vane, large clepsydra, and multiple sundials to function as an early clocktower in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_of_the_Winds",
-      "notability": 74
     },
     {
       "id": "greece-zagori",
@@ -1563,26 +1604,6 @@
       "summary": "Zakros — Minoan archaeological site in Eastern Crete, Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zakros",
       "notability": 63
-    },
-    {
-      "id": "greece-tunnel-of-eupalinos",
-      "name": "Tunnel of Eupalinos",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 37.694535,
-      "lng": 26.930548,
-      "location": "Greece, Europe",
-      "condition": "Ancient tunnel in the isle of Samos",
-      "summary": "Tunnel of Eupalinos — Ancient tunnel in the isle of Samos in Greece.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tunnel_of_Eupalinos",
-      "notability": 62
     },
     {
       "id": "greece-nimos",

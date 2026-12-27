@@ -2,7 +2,7 @@
   "slug": "hong-kong",
   "name": "Hong Kong",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 101 Notable Landmarks",
   "description": "Explore 4 iconic landmarks in Hong Kong (Asia) in 3D.",
   "bbox": [
     113.8389,
@@ -322,6 +322,26 @@
       "summary": "Kowloon Mosque and Islamic Centre — Mosque and Islamic center in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kowloon_Masjid_and_Islamic_Centre",
       "notability": 48
+    },
+    {
+      "id": "hong-kong-kowloon-walled-city",
+      "name": "Kowloon Walled City",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": 1994,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 22.332281,
+      "lng": 114.190278,
+      "location": "Hong Kong, Asia",
+      "condition": "Former enclave in Hong Kong, once the most crowded place on Earth",
+      "summary": "Kowloon Walled City — Former enclave in Hong Kong, once the most crowded place on Earth.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kowloon_Walled_City",
+      "notability": 71
     },
     {
       "id": "hong-kong-ohel-leah-synagogue",

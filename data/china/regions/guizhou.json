@@ -2,7 +2,7 @@
   "slug": "guizhou",
   "name": "Guizhou",
   "nation": "Southwest China",
-  "tagline": "Southwest China · 17 Notable Landmarks",
+  "tagline": "Southwest China · 18 Notable Landmarks",
   "bbox": [
     103.5963,
     24.6314,
@@ -215,6 +215,26 @@
       "themes": [],
       "location": "Guizhou, Southwest China",
       "summary": "Baling River Bridge — Suspension bridge in Guizhou, China."
+    },
+    {
+      "id": "guizhou-five-hundred-meter-aperture-spherical-telescope",
+      "name": "Five-hundred-meter Aperture Spherical Telescope",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.653056,
+      "lng": 106.856667,
+      "location": "Guizhou, Southwest China",
+      "condition": "Largest single-dish radio telescope in the world",
+      "summary": "Five-hundred-meter Aperture Spherical Telescope — Largest single-dish radio telescope in the world in Guizhou.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Five-hundred-meter_Aperture_Spherical_Telescope",
+      "notability": 63
     },
     {
       "id": "guizhou-pingtang-bridge",

@@ -2,7 +2,7 @@
   "slug": "northumberland",
   "name": "Northumberland",
   "nation": "England",
-  "tagline": "England · 60 Notable Landmarks",
+  "tagline": "England · 61 Notable Landmarks",
   "description": "Explore 60 historic and modern landmarks across Northumberland, England, in 3D terrain.",
   "bbox": [
     -2.68979,
@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "northumberland-duddo-five-stones",
+      "name": "Duddo Five Stones",
+      "built": -2000,
+      "yearDisplay": "c. 2000 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 55.6868,
+      "lng": -2.11198,
+      "location": "Northumberland, England",
+      "condition": "Stone circle in Duddo, Northumberland, England, UK",
+      "summary": "Duddo Five Stones — Stone circle in Duddo, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Duddo_Five_Stones",
+      "notability": 38
+    },
+    {
       "id": "northumberland-vindolanda",
       "name": "Vindolanda",
       "built": 85,
@@ -104,6 +124,88 @@
       "notability": 154
     },
     {
+      "id": "northumberland-whitley-castle",
+      "name": "Whitley Castle",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 54.8322,
+      "lng": -2.47669,
+      "location": "Northumberland, England",
+      "condition": "Roman castle in Knaresdale with Kirkhaugh, Northumberland, England, UK",
+      "summary": "Whitley Castle — Roman castle in Knaresdale with Kirkhaugh, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Whitley_Castle",
+      "notability": 37
+    },
+    {
+      "id": "northumberland-lindisfarne",
+      "name": "Lindisfarne",
+      "built": 635,
+      "yearDisplay": "635",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 55.68,
+      "lng": -1.8025,
+      "location": "Northumberland, England",
+      "condition": "Tidal island with a castle and the ruins of a priory",
+      "summary": "Lindisfarne — Tidal island with a castle and the ruins of a priory in Northumberland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lindisfarne",
+      "notability": 83
+    },
+    {
+      "id": "northumberland-bamburgh-castle",
+      "name": "Bamburgh Castle",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 55.609361,
+      "lng": -1.711003,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed historic house museum in Bamburgh, United Kingdom",
+      "summary": "Bamburgh Castle — Grade I listed historic house museum in Bamburgh, Northumberland, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bamburgh_Castle",
+      "notability": 82
+    },
+    {
+      "id": "northumberland-mitford-castle",
+      "name": "Mitford Castle",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 55.1633,
+      "lng": -1.73463,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed castle in Mitford, Northumberland, England, UK",
+      "summary": "Mitford Castle — Grade I listed castle in Mitford, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitford_Castle",
+      "notability": 44
+    },
+    {
       "id": "northumberland-alnwick-castle",
       "name": "Alnwick Castle",
       "built": 1096,
@@ -123,6 +225,26 @@
       "summary": "Alnwick Castle — Castle and stately home in Alnwick, Northumberland, England, UK; seat of the Duke of Northumberland, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alnwick_Castle",
       "notability": 77
+    },
+    {
+      "id": "northumberland-berwick-castle",
+      "name": "Berwick Castle",
+      "built": 1120,
+      "yearDisplay": "1120s",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 55.774167,
+      "lng": -2.011944,
+      "location": "Northumberland, England",
+      "condition": "Castle, now ruinous, in Berwick-upon-Tweed, Northumberland, England, UK",
+      "summary": "Berwick Castle — Castle, now ruinous, in Berwick-upon-Tweed, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berwick_Castle",
+      "notability": 51
     },
     {
       "id": "northumberland-norham-castle",
@@ -165,6 +287,27 @@
       "notability": 36
     },
     {
+      "id": "northumberland-warkworth-castle",
+      "name": "Warkworth Castle",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 55.3452,
+      "lng": -1.61178,
+      "location": "Northumberland, England",
+      "condition": "Medieval castle in Warkworth, Northumberland, England, UK",
+      "summary": "Warkworth Castle — Medieval castle in Warkworth, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Warkworth_Castle",
+      "notability": 62
+    },
+    {
       "id": "northumberland-harbottle-castle",
       "name": "Harbottle Castle",
       "built": 1200,
@@ -183,6 +326,26 @@
       "summary": "Harbottle Castle — Grade I listed archaeological site in Harbottle, Northumberland, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harbottle_Castle",
       "notability": 43
+    },
+    {
+      "id": "northumberland-haughton-castle",
+      "name": "Haughton Castle",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 55.0505,
+      "lng": -2.12988,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed castle in Humshaugh, Northumberland, England, UK",
+      "summary": "Haughton Castle — Grade I listed castle in Humshaugh, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haughton_Castle",
+      "notability": 40
     },
     {
       "id": "northumberland-aydon-castle",
@@ -226,6 +389,26 @@
       "notability": 65
     },
     {
+      "id": "northumberland-hexham-old-gaol",
+      "name": "Hexham Old Gaol",
+      "built": 1332,
+      "yearDisplay": "1332",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 54.9713,
+      "lng": -2.09998,
+      "location": "Northumberland, England",
+      "condition": "Former prison in Hexham, Northumberland, England, UK",
+      "summary": "Hexham Old Gaol — Former prison in Hexham, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hexham_Old_Gaol",
+      "notability": 36
+    },
+    {
       "id": "northumberland-ford-castle",
       "name": "Ford Castle",
       "built": 1338,
@@ -244,6 +427,26 @@
       "summary": "Ford Castle — Grade I listed mansion in Northumberland, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ford_Castle",
       "notability": 47
+    },
+    {
+      "id": "northumberland-etal-castle",
+      "name": "Etal Castle",
+      "built": 1341,
+      "yearDisplay": "1341",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 55.6473,
+      "lng": -2.1205,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed castle in Ford, Northumberland, England, UK",
+      "summary": "Etal Castle — Grade I listed castle in Ford, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etal_Castle",
+      "notability": 43
     },
     {
       "id": "northumberland-chillingham-castle",
@@ -265,6 +468,26 @@
       "summary": "Chillingham Castle — Grade I listed historic house museum in Northumberland, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chillingham_Castle",
       "notability": 60
+    },
+    {
+      "id": "northumberland-bywell-castle",
+      "name": "Bywell Castle",
+      "built": 1430,
+      "yearDisplay": "1430",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 54.951,
+      "lng": -1.925,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed castle in Bywell, Northumberland, England, UK",
+      "summary": "Bywell Castle — Grade I listed castle in Bywell, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bywell_Castle",
+      "notability": 36
     },
     {
       "id": "northumberland-belsay-castle",
@@ -308,6 +531,87 @@
       "notability": 60
     },
     {
+      "id": "northumberland-berwick-bridge",
+      "name": "Berwick Bridge",
+      "built": 1624,
+      "yearDisplay": "1624",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 55.7678,
+      "lng": -2.00814,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed bridge in Berwick-upon-Tweed, Northumberland, England",
+      "summary": "Berwick Bridge — Grade I listed bridge in Berwick-upon-Tweed, Northumberland, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berwick_Bridge",
+      "notability": 36
+    },
+    {
+      "id": "northumberland-capheaton-hall",
+      "name": "Capheaton Hall",
+      "built": 1668,
+      "yearDisplay": "1667–1668",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 55.119,
+      "lng": -1.941,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed house in Capheaton, Northumberland, England, UK",
+      "summary": "Capheaton Hall — Grade I listed house in Capheaton, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capheaton_Hall",
+      "notability": 35
+    },
+    {
+      "id": "northumberland-wallington-hall",
+      "name": "Wallington Hall",
+      "built": 1688,
+      "yearDisplay": "1688",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 55.152,
+      "lng": -1.957,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed historic house museum in Northumberland, England, UK",
+      "summary": "Wallington Hall — Grade I listed historic house museum in Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wallington_Hall",
+      "notability": 42
+    },
+    {
+      "id": "northumberland-hesleyside-hall",
+      "name": "Hesleyside Hall",
+      "built": 1719,
+      "yearDisplay": "1719",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 55.1476,
+      "lng": -2.28979,
+      "location": "Northumberland, England",
+      "condition": "Building in Northumberland, England, UK",
+      "summary": "Hesleyside Hall — Building in Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hesleyside_Hall",
+      "notability": 35
+    },
+    {
       "id": "northumberland-the-alnwick-garden",
       "name": "The Alnwick Garden",
       "built": 1750,
@@ -327,6 +631,27 @@
       "summary": "The Alnwick Garden — Complex of formal gardens near Alnwick Castle, Northumberland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alnwick_Garden",
       "notability": 44
+    },
+    {
+      "id": "northumberland-belsay-hall",
+      "name": "Belsay Hall",
+      "built": 1817,
+      "yearDisplay": "1810–1817",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 55.0997,
+      "lng": -1.8645,
+      "location": "Northumberland, England",
+      "condition": "Grade I listed historic house museum in Belsay, Northumberland, England, UK",
+      "summary": "Belsay Hall — Grade I listed historic house museum in Belsay, Northumberland, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belsay_Hall",
+      "notability": 38
     },
     {
       "id": "northumberland-union-chain-bridge",
@@ -409,27 +734,6 @@
       "notability": 36
     },
     {
-      "id": "northumberland-bamburgh-castle",
-      "name": "Bamburgh Castle",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 55.609361,
-      "lng": -1.711003,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed historic house museum in Bamburgh, United Kingdom",
-      "summary": "Bamburgh Castle — Grade I listed historic house museum in Bamburgh, Northumberland, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bamburgh_Castle",
-      "notability": 82
-    },
-    {
       "id": "northumberland-beaufront-castle",
       "name": "Beaufront Castle",
       "built": 1850,
@@ -468,67 +772,6 @@
       "summary": "Bellister Castle — Castellated 19th-century mansion house in Featherstone, Northumberland, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bellister_Castle",
       "notability": 39
-    },
-    {
-      "id": "northumberland-belsay-hall",
-      "name": "Belsay Hall",
-      "built": 1817,
-      "yearDisplay": "1810–1817",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 55.0997,
-      "lng": -1.8645,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed historic house museum in Belsay, Northumberland, England, UK",
-      "summary": "Belsay Hall — Grade I listed historic house museum in Belsay, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belsay_Hall",
-      "notability": 38
-    },
-    {
-      "id": "northumberland-berwick-bridge",
-      "name": "Berwick Bridge",
-      "built": 1624,
-      "yearDisplay": "1624",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 55.7678,
-      "lng": -2.00814,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed bridge in Berwick-upon-Tweed, Northumberland, England",
-      "summary": "Berwick Bridge — Grade I listed bridge in Berwick-upon-Tweed, Northumberland, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berwick_Bridge",
-      "notability": 36
-    },
-    {
-      "id": "northumberland-berwick-castle",
-      "name": "Berwick Castle",
-      "built": 1120,
-      "yearDisplay": "1120s",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 55.774167,
-      "lng": -2.011944,
-      "location": "Northumberland, England",
-      "condition": "Castle, now ruinous, in Berwick-upon-Tweed, Northumberland, England, UK",
-      "summary": "Berwick Castle — Castle, now ruinous, in Berwick-upon-Tweed, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berwick_Castle",
-      "notability": 51
     },
     {
       "id": "northumberland-blagdon-hall",
@@ -611,26 +854,6 @@
       "notability": 39
     },
     {
-      "id": "northumberland-bywell-castle",
-      "name": "Bywell Castle",
-      "built": 1430,
-      "yearDisplay": "1430",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 54.951,
-      "lng": -1.925,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed castle in Bywell, Northumberland, England, UK",
-      "summary": "Bywell Castle — Grade I listed castle in Bywell, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bywell_Castle",
-      "notability": 36
-    },
-    {
       "id": "northumberland-callaly-castle",
       "name": "Callaly Castle",
       "built": 1850,
@@ -649,26 +872,6 @@
       "summary": "Callaly Castle — Grade I listed country house in Northumberland, England, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Callaly_Castle",
       "notability": 38
-    },
-    {
-      "id": "northumberland-capheaton-hall",
-      "name": "Capheaton Hall",
-      "built": 1668,
-      "yearDisplay": "1667–1668",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 55.119,
-      "lng": -1.941,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed house in Capheaton, Northumberland, England, UK",
-      "summary": "Capheaton Hall — Grade I listed house in Capheaton, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Capheaton_Hall",
-      "notability": 35
     },
     {
       "id": "northumberland-carrawburgh",
@@ -814,26 +1017,6 @@
       "notability": 57
     },
     {
-      "id": "northumberland-duddo-five-stones",
-      "name": "Duddo Five Stones",
-      "built": -2000,
-      "yearDisplay": "c. 2000 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 55.6868,
-      "lng": -2.11198,
-      "location": "Northumberland, England",
-      "condition": "Stone circle in Duddo, Northumberland, England, UK",
-      "summary": "Duddo Five Stones — Stone circle in Duddo, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Duddo_Five_Stones",
-      "notability": 38
-    },
-    {
       "id": "northumberland-edlingham-castle",
       "name": "Edlingham Castle",
       "built": 1850,
@@ -874,26 +1057,6 @@
       "notability": 36
     },
     {
-      "id": "northumberland-etal-castle",
-      "name": "Etal Castle",
-      "built": 1341,
-      "yearDisplay": "1341",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 55.6473,
-      "lng": -2.1205,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed castle in Ford, Northumberland, England, UK",
-      "summary": "Etal Castle — Grade I listed castle in Ford, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etal_Castle",
-      "notability": 43
-    },
-    {
       "id": "northumberland-featherstone-castle",
       "name": "Featherstone Castle",
       "built": 1850,
@@ -912,66 +1075,6 @@
       "summary": "Featherstone Castle — Large Gothic style country mansion situated on the bank of the River South Tyne in Northumberland, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Featherstone_Castle",
       "notability": 47
-    },
-    {
-      "id": "northumberland-haughton-castle",
-      "name": "Haughton Castle",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 55.0505,
-      "lng": -2.12988,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed castle in Humshaugh, Northumberland, England, UK",
-      "summary": "Haughton Castle — Grade I listed castle in Humshaugh, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haughton_Castle",
-      "notability": 40
-    },
-    {
-      "id": "northumberland-hesleyside-hall",
-      "name": "Hesleyside Hall",
-      "built": 1719,
-      "yearDisplay": "1719",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 55.1476,
-      "lng": -2.28979,
-      "location": "Northumberland, England",
-      "condition": "Building in Northumberland, England, UK",
-      "summary": "Hesleyside Hall — Building in Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hesleyside_Hall",
-      "notability": 35
-    },
-    {
-      "id": "northumberland-hexham-old-gaol",
-      "name": "Hexham Old Gaol",
-      "built": 1332,
-      "yearDisplay": "1332",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 54.9713,
-      "lng": -2.09998,
-      "location": "Northumberland, England",
-      "condition": "Former prison in Hexham, Northumberland, England, UK",
-      "summary": "Hexham Old Gaol — Former prison in Hexham, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hexham_Old_Gaol",
-      "notability": 36
     },
     {
       "id": "northumberland-housesteads-roman-fort",
@@ -1011,26 +1114,6 @@
       "condition": "Grade I listed castle in Langley, Northumberland, England, UK",
       "summary": "Langley Castle — Grade I listed castle in Langley, Northumberland, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Langley_Castle",
-      "notability": 44
-    },
-    {
-      "id": "northumberland-mitford-castle",
-      "name": "Mitford Castle",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 55.1633,
-      "lng": -1.73463,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed castle in Mitford, Northumberland, England, UK",
-      "summary": "Mitford Castle — Grade I listed castle in Mitford, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitford_Castle",
       "notability": 44
     },
     {
@@ -1151,68 +1234,6 @@
       "condition": "Castle in Duddo, Northumberland, England, UK",
       "summary": "Twizell Castle — Castle in Duddo, Northumberland, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Twizell_Castle",
-      "notability": 37
-    },
-    {
-      "id": "northumberland-wallington-hall",
-      "name": "Wallington Hall",
-      "built": 1688,
-      "yearDisplay": "1688",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 55.152,
-      "lng": -1.957,
-      "location": "Northumberland, England",
-      "condition": "Grade I listed historic house museum in Northumberland, England, UK",
-      "summary": "Wallington Hall — Grade I listed historic house museum in Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wallington_Hall",
-      "notability": 42
-    },
-    {
-      "id": "northumberland-warkworth-castle",
-      "name": "Warkworth Castle",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 55.3452,
-      "lng": -1.61178,
-      "location": "Northumberland, England",
-      "condition": "Medieval castle in Warkworth, Northumberland, England, UK",
-      "summary": "Warkworth Castle — Medieval castle in Warkworth, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Warkworth_Castle",
-      "notability": 62
-    },
-    {
-      "id": "northumberland-whitley-castle",
-      "name": "Whitley Castle",
-      "built": 150,
-      "yearDisplay": "2nd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 54.8322,
-      "lng": -2.47669,
-      "location": "Northumberland, England",
-      "condition": "Roman castle in Knaresdale with Kirkhaugh, Northumberland, England, UK",
-      "summary": "Whitley Castle — Roman castle in Knaresdale with Kirkhaugh, Northumberland, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Whitley_Castle",
       "notability": 37
     },
     {

@@ -2,7 +2,7 @@
   "slug": "arizona",
   "name": "Arizona",
   "nation": "West",
-  "tagline": "West · 50 Notable Landmarks",
+  "tagline": "West · 54 Notable Landmarks",
   "description": "Explore 28 landmarks across Arizona, United States, in 3D.",
   "bbox": [
     -114.8152,
@@ -63,26 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "arizona-all-american-canal",
-      "name": "All-American Canal",
-      "built": 1942,
-      "yearDisplay": "1942",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 32.875878,
-      "lng": -114.472447,
-      "location": "Arizona, West",
-      "condition": "Canal in California, United States of America",
-      "summary": "All-American Canal — Canal in California, Arizona, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/All-American_Canal",
-      "notability": 42
-    },
-    {
       "id": "arizona-awatovi-ruins",
       "name": "Awatovi Ruins",
       "built": 1200,
@@ -101,46 +81,6 @@
       "summary": "Awatovi Ruins — National Historic Landmark in Navajo County, Arizona, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Awatovi_Ruins",
       "notability": 44
-    },
-    {
-      "id": "arizona-bartlett-dam",
-      "name": "Bartlett Dam",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 33.8181,
-      "lng": -111.632,
-      "location": "Arizona, West",
-      "condition": "Concrete multiple-arch buttress dam on the Verde River",
-      "summary": "Bartlett Dam — Concrete multiple-arch buttress dam on the Verde River, Arizona.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bartlett_Dam",
-      "notability": 42
-    },
-    {
-      "id": "arizona-chase-field",
-      "name": "Chase Field",
-      "built": 1998,
-      "yearDisplay": "1998",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.445278,
-      "lng": -112.066944,
-      "location": "Arizona, West",
-      "condition": "Baseball park in Phoenix, Arizona, USA",
-      "summary": "Chase Field — Baseball park in Phoenix, Arizona, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chase_Field",
-      "notability": 59
     },
     {
       "id": "arizona-chevelon-creek-bridge",
@@ -163,84 +103,6 @@
       "notability": 55
     },
     {
-      "id": "arizona-desert-diamond-arena",
-      "name": "Desert Diamond Arena",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.531944,
-      "lng": -112.261111,
-      "location": "Arizona, West",
-      "condition": "Indoor multi-purpose entertainment arena located in Glendale, Arizona, USA",
-      "summary": "Desert Diamond Arena — Indoor multi-purpose entertainment arena located in Glendale, Arizona, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Desert_Diamond_Arena",
-      "notability": 62
-    },
-    {
-      "id": "arizona-grand-canyon-skywalk",
-      "name": "Grand Canyon Skywalk",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 36.0122,
-      "lng": -113.811,
-      "location": "Arizona, West",
-      "condition": "Footbridge",
-      "summary": "Grand Canyon Skywalk — Footbridge in Arizona.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canyon_Skywalk",
-      "notability": 49
-    },
-    {
-      "id": "arizona-mortgage-matchup-center",
-      "name": "Mortgage Matchup Center",
-      "built": 1992,
-      "yearDisplay": "1992",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.445833,
-      "lng": -112.071389,
-      "location": "Arizona, West",
-      "condition": "Arena in Phoenix, Arizona, United States",
-      "summary": "Mortgage Matchup Center — Arena in Phoenix, Arizona, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center",
-      "notability": 67
-    },
-    {
-      "id": "arizona-phoenix-raceway",
-      "name": "Phoenix Raceway",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.3747,
-      "lng": -112.311,
-      "location": "Arizona, West",
-      "condition": "Motorsport track in the United States",
-      "summary": "Phoenix Raceway — Motorsport track in Arizona, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenix_Raceway",
-      "notability": 45
-    },
-    {
       "id": "arizona-phoenix-street-circuit",
       "name": "Phoenix street circuit",
       "built": 1850,
@@ -259,46 +121,6 @@
       "summary": "Phoenix street circuit — Motorsport track in Arizona, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenix_Street_Circuit",
       "notability": 58
-    },
-    {
-      "id": "arizona-state-farm-stadium",
-      "name": "State Farm Stadium",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.5275,
-      "lng": -112.2625,
-      "location": "Arizona, West",
-      "condition": "Stadium in Glendale, Arizona, USA",
-      "summary": "State Farm Stadium — Stadium in Glendale, Arizona, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/State_Farm_Stadium",
-      "notability": 73
-    },
-    {
-      "id": "arizona-theodore-roosevelt-dam",
-      "name": "Theodore Roosevelt Dam",
-      "built": 1911,
-      "yearDisplay": "1911",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 33.6715,
-      "lng": -111.1615,
-      "location": "Arizona, West",
-      "condition": "Dam on the Salt River located northeast of Phoenix, Arizona",
-      "summary": "Theodore Roosevelt Dam — Dam on the Salt River located northeast of Phoenix, Arizona.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_Dam",
-      "notability": 51
     },
     {
       "id": "arizona-casa-grande-ruins-national-monument",
@@ -423,6 +245,26 @@
       "summary": "Navajo National Monument — National monument in northern Arizona, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Navajo_National_Monument",
       "notability": 48
+    },
+    {
+      "id": "arizona-theodore-roosevelt-dam",
+      "name": "Theodore Roosevelt Dam",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.6715,
+      "lng": -111.1615,
+      "location": "Arizona, West",
+      "condition": "Dam on the Salt River located northeast of Phoenix, Arizona",
+      "summary": "Theodore Roosevelt Dam — Dam on the Salt River located northeast of Phoenix, Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Theodore_Roosevelt_Dam",
+      "notability": 51
     },
     {
       "id": "arizona-walnut-canyon-national-monument",
@@ -568,24 +410,6 @@
       "notability": 65
     },
     {
-      "id": "arizona-parker-dam",
-      "name": "Parker Dam",
-      "built": 1938,
-      "yearDisplay": "1938",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 34.296389,
-      "lng": -114.139722,
-      "location": "Arizona, West",
-      "condition": "Dam on the Colorado River between California and Arizona",
-      "summary": "Parker Dam — Dam on the Colorado River between California and Arizona.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parker_Dam",
-      "notability": 43
-    },
-    {
       "id": "arizona-navajo-nation-council-chamber",
       "name": "Navajo Nation Council Chamber",
       "built": 1935,
@@ -644,6 +468,64 @@
       "summary": "Painted Desert Inn — Lodge complex in Petrified Forest National Park, in Navajo County, Arizona.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Painted_Desert_Inn",
       "notability": 43
+    },
+    {
+      "id": "arizona-parker-dam",
+      "name": "Parker Dam",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 34.296389,
+      "lng": -114.139722,
+      "location": "Arizona, West",
+      "condition": "Dam on the Colorado River between California and Arizona",
+      "summary": "Parker Dam — Dam on the Colorado River between California and Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parker_Dam",
+      "notability": 43
+    },
+    {
+      "id": "arizona-bartlett-dam",
+      "name": "Bartlett Dam",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.8181,
+      "lng": -111.632,
+      "location": "Arizona, West",
+      "condition": "Concrete multiple-arch buttress dam on the Verde River",
+      "summary": "Bartlett Dam — Concrete multiple-arch buttress dam on the Verde River, Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bartlett_Dam",
+      "notability": 42
+    },
+    {
+      "id": "arizona-all-american-canal",
+      "name": "All-American Canal",
+      "built": 1942,
+      "yearDisplay": "1942",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 32.875878,
+      "lng": -114.472447,
+      "location": "Arizona, West",
+      "condition": "Canal in California, United States of America",
+      "summary": "All-American Canal — Canal in California, Arizona, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/All-American_Canal",
+      "notability": 42
     },
     {
       "id": "arizona-agathla-peak",
@@ -866,22 +748,46 @@
       "notability": 51
     },
     {
-      "id": "arizona-glen-canyon-dam",
-      "name": "Glen Canyon Dam",
-      "built": 1966,
-      "yearDisplay": "1966",
+      "id": "arizona-monument-valley",
+      "name": "Monument Valley",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 36.9375,
-      "lng": -111.484444,
+      "category": "natural",
+      "themes": [
+        "nature",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.983333,
+      "lng": -110.1,
       "location": "Arizona, West",
-      "condition": "Dam on the Colorado River in Coconino County, Arizona, United States",
-      "summary": "Glen Canyon Dam — Dam on the Colorado River in Coconino County, Arizona, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
-      "notability": 61
+      "condition": "Sandstone towers in the desert of Arizona and Utah",
+      "summary": "Monument Valley — Sandstone towers in the desert of Arizona and Utah.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_Valley",
+      "notability": 91
+    },
+    {
+      "id": "arizona-antelope-canyon",
+      "name": "Antelope Canyon",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.857778,
+      "lng": -111.372222,
+      "location": "Arizona, West",
+      "condition": "Slot canyon with waves of red sandstone in Arizona",
+      "summary": "Antelope Canyon — Slot canyon with waves of red sandstone in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antelope_Canyon",
+      "notability": 70
     },
     {
       "id": "arizona-kitt-peak-national-observatory",
@@ -982,6 +888,44 @@
       "notability": 74
     },
     {
+      "id": "arizona-phoenix-raceway",
+      "name": "Phoenix Raceway",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.3747,
+      "lng": -112.311,
+      "location": "Arizona, West",
+      "condition": "Motorsport track in the United States",
+      "summary": "Phoenix Raceway — Motorsport track in Arizona, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenix_Raceway",
+      "notability": 45
+    },
+    {
+      "id": "arizona-glen-canyon-dam",
+      "name": "Glen Canyon Dam",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 36.9375,
+      "lng": -111.484444,
+      "location": "Arizona, West",
+      "condition": "Dam on the Colorado River in Coconino County, Arizona, United States",
+      "summary": "Glen Canyon Dam — Dam on the Colorado River in Coconino County, Arizona, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
+      "notability": 61
+    },
+    {
       "id": "arizona-fred-lawrence-whipple-observatory",
       "name": "Fred Lawrence Whipple Observatory",
       "built": 1966,
@@ -1020,6 +964,46 @@
       "notability": 44
     },
     {
+      "id": "arizona-biosphere-2",
+      "name": "Biosphere 2",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.578778,
+      "lng": -110.850594,
+      "location": "Arizona, West",
+      "condition": "Glass buildings in Arizona where people lived in a closed ecosystem",
+      "summary": "Biosphere 2 — Glass buildings in Arizona where people lived in a closed ecosystem.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Biosphere_2",
+      "notability": 56
+    },
+    {
+      "id": "arizona-mortgage-matchup-center",
+      "name": "Mortgage Matchup Center",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.445833,
+      "lng": -112.071389,
+      "location": "Arizona, West",
+      "condition": "Arena in Phoenix, Arizona, United States",
+      "summary": "Mortgage Matchup Center — Arena in Phoenix, Arizona, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mortgage_Matchup_Center",
+      "notability": 67
+    },
+    {
       "id": "arizona-saguaro-national-park",
       "name": "Saguaro National Park",
       "built": 1994,
@@ -1038,6 +1022,102 @@
       "summary": "Saguaro National Park — United States National Park, in the state of Arizona.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saguaro_National_Park",
       "notability": 72
+    },
+    {
+      "id": "arizona-chase-field",
+      "name": "Chase Field",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.445278,
+      "lng": -112.066944,
+      "location": "Arizona, West",
+      "condition": "Baseball park in Phoenix, Arizona, USA",
+      "summary": "Chase Field — Baseball park in Phoenix, Arizona, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chase_Field",
+      "notability": 59
+    },
+    {
+      "id": "arizona-desert-diamond-arena",
+      "name": "Desert Diamond Arena",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.531944,
+      "lng": -112.261111,
+      "location": "Arizona, West",
+      "condition": "Indoor multi-purpose entertainment arena located in Glendale, Arizona, USA",
+      "summary": "Desert Diamond Arena — Indoor multi-purpose entertainment arena located in Glendale, Arizona, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Desert_Diamond_Arena",
+      "notability": 62
+    },
+    {
+      "id": "arizona-large-binocular-telescope",
+      "name": "Large Binocular Telescope",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.701308,
+      "lng": -109.889064,
+      "location": "Arizona, West",
+      "condition": "Telescope for optical astronomy on Mount Graham, Arizona, USA",
+      "summary": "Large Binocular Telescope — Telescope for optical astronomy on Mount Graham, Arizona, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Large_Binocular_Telescope",
+      "notability": 51
+    },
+    {
+      "id": "arizona-state-farm-stadium",
+      "name": "State Farm Stadium",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.5275,
+      "lng": -112.2625,
+      "location": "Arizona, West",
+      "condition": "Stadium in Glendale, Arizona, USA",
+      "summary": "State Farm Stadium — Stadium in Glendale, Arizona, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/State_Farm_Stadium",
+      "notability": 73
+    },
+    {
+      "id": "arizona-grand-canyon-skywalk",
+      "name": "Grand Canyon Skywalk",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 36.0122,
+      "lng": -113.811,
+      "location": "Arizona, West",
+      "condition": "Footbridge",
+      "summary": "Grand Canyon Skywalk — Footbridge in Arizona.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canyon_Skywalk",
+      "notability": 49
     },
     {
       "id": "arizona-mullett-arena",

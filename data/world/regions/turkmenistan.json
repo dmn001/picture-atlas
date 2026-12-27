@@ -2,7 +2,7 @@
   "slug": "turkmenistan",
   "name": "Turkmenistan",
   "nation": "Asia",
-  "tagline": "Asia · 95 Notable Landmarks",
+  "tagline": "Asia · 96 Notable Landmarks",
   "description": "Explore 4 iconic landmarks in Turkmenistan (Asia) in 3D.",
   "bbox": [
     52.4938,
@@ -63,6 +63,92 @@
   ],
   "landmarks": [
     {
+      "id": "turkmenistan-altyndepe",
+      "name": "Altyndepe",
+      "built": -3200,
+      "yearDisplay": "c. 3200 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 36.857917,
+      "lng": 60.432375,
+      "location": "Turkmenistan, Asia",
+      "condition": "Archaeological site in Turkmenistan",
+      "summary": "Altyndepe — Archaeological site in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Altyndepe",
+      "notability": 42
+    },
+    {
+      "id": "turkmenistan-merv",
+      "name": "Merv",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.662778,
+      "lng": 62.1925,
+      "location": "Turkmenistan, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site in Turkmenistan",
+      "summary": "Merv — UNESCO World Heritage Site · Archaeological site in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Merv",
+      "notability": 138
+    },
+    {
+      "id": "turkmenistan-k-ne-rgen",
+      "name": "Köneürgenç",
+      "aliases": "Konye-Urgench",
+      "built": -450,
+      "yearDisplay": "5th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 42.326134,
+      "lng": 59.153071,
+      "location": "Turkmenistan, Asia",
+      "condition": "UNESCO World Heritage Site · City in Daşoguz Province, Turkménistan",
+      "summary": "Köneürgenç — UNESCO World Heritage Site · City in Daşoguz Province, Turkménistan, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Konye-Urgench",
+      "notability": 122
+    },
+    {
+      "id": "turkmenistan-nisa",
+      "name": "Nisa",
+      "aliases": "Nisa, Turkmenistan",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.951147,
+      "lng": 58.212408,
+      "location": "Turkmenistan, Asia",
+      "condition": "UNESCO World Heritage Site · Capital of Parthian Empire",
+      "summary": "Nisa — UNESCO World Heritage Site · Capital of Parthian Empire in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nisa,_Turkmenistan",
+      "notability": 108
+    },
+    {
       "id": "turkmenistan-dayahatyn",
       "name": "Dayahatyn",
       "built": 11,
@@ -103,24 +189,6 @@
       "notability": 37
     },
     {
-      "id": "turkmenistan-alem-cultural-and-entertainment-center",
-      "name": "Alem Cultural and Entertainment Center",
-      "built": 2012,
-      "yearDisplay": "2012",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.898611,
-      "lng": 58.299167,
-      "location": "Turkmenistan, Asia",
-      "condition": "Cultural center in Turkmenistan",
-      "summary": "Alem Cultural and Entertainment Center — Cultural center in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alem_Cultural_and_Entertainment_Center",
-      "notability": 32
-    },
-    {
       "id": "turkmenistan-altyn-asyr-bazaar",
       "name": "Altyn Asyr Bazaar",
       "built": 1850,
@@ -139,104 +207,6 @@
       "summary": "Altyn Asyr Bazaar — Largest market in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Altyn_Asyr_Bazaar",
       "notability": 28
-    },
-    {
-      "id": "turkmenistan-altyndepe",
-      "name": "Altyndepe",
-      "built": -3200,
-      "yearDisplay": "c. 3200 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 36.857917,
-      "lng": 60.432375,
-      "location": "Turkmenistan, Asia",
-      "condition": "Archaeological site in Turkmenistan",
-      "summary": "Altyndepe — Archaeological site in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Altyndepe",
-      "notability": 42
-    },
-    {
-      "id": "turkmenistan-amu-daria-river-bridge",
-      "name": "Amu Daria River Bridge",
-      "aliases": "Amu Darya Pipeline Bridge",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 41.063056,
-      "lng": 61.898472,
-      "location": "Turkmenistan, Asia",
-      "condition": "Bridge in Uzbekistan and Lebap Region, Turkmenistan",
-      "summary": "Amu Daria River Bridge — Bridge in Uzbekistan and Lebap Region, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amu_Darya_Pipeline_Bridge",
-      "notability": 20
-    },
-    {
-      "id": "turkmenistan-ashgabat-memorial-complex",
-      "name": "Ashgabat Memorial Complex",
-      "aliases": "Halk Hakydasy Memorial Complex",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.9357,
-      "lng": 58.3167,
-      "location": "Turkmenistan, Asia",
-      "condition": "Memorial complex in Turkmenistan",
-      "summary": "Ashgabat Memorial Complex — Memorial complex in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halk_Hakydasy_Memorial_Complex",
-      "notability": 31
-    },
-    {
-      "id": "turkmenistan-ashgabat-zoo",
-      "name": "Ashgabat Zoo",
-      "built": 1932,
-      "yearDisplay": "1932",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 38.038611,
-      "lng": 58.048889,
-      "location": "Turkmenistan, Asia",
-      "condition": "Zoo in Ahal Region, Turkmenistan",
-      "summary": "Ashgabat Zoo — Zoo in Ahal Region, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashgabat_Zoo",
-      "notability": 21
-    },
-    {
-      "id": "turkmenistan-atamurat-kerkichi-bridge",
-      "name": "Atamurat-Kerkichi Bridge",
-      "aliases": "Kerki-Kerkichi Bridge",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.841667,
-      "lng": 65.22875,
-      "location": "Turkmenistan, Asia",
-      "condition": "Bridge in Turkmenistan",
-      "summary": "Atamurat-Kerkichi Bridge — Bridge in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kerki-Kerkichi_Bridge",
-      "notability": 18
     },
     {
       "id": "turkmenistan-atat-rk-square",
@@ -258,26 +228,6 @@
       "summary": "Atatürk Square — Square in Ashgabat, Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Atatürk_Square,_Ashgabat",
       "notability": 15
-    },
-    {
-      "id": "turkmenistan-berkarar-mall",
-      "name": "Berkarar Mall",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.893961,
-      "lng": 58.369761,
-      "location": "Turkmenistan, Asia",
-      "condition": "Shopping mall in Ashgabat, Turkmenistan",
-      "summary": "Berkarar Mall — Shopping mall in Ashgabat, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berkarar",
-      "notability": 23
     },
     {
       "id": "turkmenistan-bitarap-turkmenistan-avenue",
@@ -317,24 +267,6 @@
       "summary": "Cave of Dzhebel — Cave and archaeological site in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Dzhebel",
       "notability": 23
-    },
-    {
-      "id": "turkmenistan-da-oguz-mosque",
-      "name": "Daşoguz Mosque",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 41.840278,
-      "lng": 59.910833,
-      "location": "Turkmenistan, Asia",
-      "condition": "Mosque in Turkmenistan",
-      "summary": "Daşoguz Mosque — Mosque in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daşoguz_Mosque",
-      "notability": 20
     },
     {
       "id": "turkmenistan-da-oguz-stadium",
@@ -377,24 +309,6 @@
       "summary": "Dev-Kesken — Archaeological site in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Devkesen",
       "notability": 21
-    },
-    {
-      "id": "turkmenistan-exhibition-hall-of-the-ministry-of-culture",
-      "name": "Exhibition Hall of the Ministry of Culture",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.928889,
-      "lng": 58.378889,
-      "location": "Turkmenistan, Asia",
-      "condition": "Government exhibition venue in Ashgabat, Turkmenistan",
-      "summary": "Exhibition Hall of the Ministry of Culture — Government exhibition venue in Ashgabat, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Exhibition_Hall_of_the_Ministry_of_Culture",
-      "notability": 18
     },
     {
       "id": "turkmenistan-gonur-depe",
@@ -457,47 +371,6 @@
       "notability": 17
     },
     {
-      "id": "turkmenistan-independence-monument-ashgabat",
-      "name": "Independence Monument, Ashgabat",
-      "aliases": "Independence Monument (Turkmenistan)",
-      "built": 2001,
-      "yearDisplay": "2001",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.881185,
-      "lng": 58.382362,
-      "location": "Turkmenistan, Asia",
-      "condition": "Monument in Ashgabat, Turkmenistan",
-      "summary": "Independence Monument, Ashgabat — Monument in Ashgabat, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Monument_(Turkmenistan)",
-      "notability": 44
-    },
-    {
-      "id": "turkmenistan-international-equestrian-sports-complex",
-      "name": "International Equestrian Sports Complex",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 38.0453,
-      "lng": 58.0429,
-      "location": "Turkmenistan, Asia",
-      "condition": "Largest horse racing hippodrome in Turkmenistan",
-      "summary": "International Equestrian Sports Complex — Largest horse racing hippodrome in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Equestrian_Sports_Complex",
-      "notability": 28
-    },
-    {
       "id": "turkmenistan-jeitun",
       "name": "Jeitun",
       "built": 1850,
@@ -518,46 +391,6 @@
       "notability": 37
     },
     {
-      "id": "turkmenistan-karakum-canal",
-      "name": "Karakum Canal",
-      "built": 1988,
-      "yearDisplay": "1954–1988",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 38.254444,
-      "lng": 57.819167,
-      "location": "Turkmenistan, Asia",
-      "condition": "Largest irrigation and water supply canals in the world",
-      "summary": "Karakum Canal — Largest irrigation and water supply canals in the world in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karakum_Canal",
-      "notability": 71
-    },
-    {
-      "id": "turkmenistan-k-ne-rgen",
-      "name": "Köneürgenç",
-      "aliases": "Konye-Urgench",
-      "built": -450,
-      "yearDisplay": "5th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 42.326134,
-      "lng": 59.153071,
-      "location": "Turkmenistan, Asia",
-      "condition": "UNESCO World Heritage Site · City in Daşoguz Province, Turkménistan",
-      "summary": "Köneürgenç — UNESCO World Heritage Site · City in Daşoguz Province, Turkménistan, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Konye-Urgench",
-      "notability": 122
-    },
-    {
       "id": "turkmenistan-mele-hairam",
       "name": "Mele Hairam",
       "built": 1850,
@@ -576,49 +409,6 @@
       "summary": "Mele Hairam — Archaeological site in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mele_Hairam",
       "notability": 22
-    },
-    {
-      "id": "turkmenistan-merv",
-      "name": "Merv",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.662778,
-      "lng": 62.1925,
-      "location": "Turkmenistan, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site in Turkmenistan",
-      "summary": "Merv — UNESCO World Heritage Site · Archaeological site in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Merv",
-      "notability": 138
-    },
-    {
-      "id": "turkmenistan-nisa",
-      "name": "Nisa",
-      "aliases": "Nisa, Turkmenistan",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.951147,
-      "lng": 58.212408,
-      "location": "Turkmenistan, Asia",
-      "condition": "UNESCO World Heritage Site · Capital of Parthian Empire",
-      "summary": "Nisa — UNESCO World Heritage Site · Capital of Parthian Empire in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nisa,_Turkmenistan",
-      "notability": 108
     },
     {
       "id": "turkmenistan-nisa-andybil-stadium",
@@ -642,43 +432,6 @@
       "notability": 27
     },
     {
-      "id": "turkmenistan-pokrovskaya-church",
-      "name": "Pokrovskaya Church",
-      "aliases": "Church of the Intercession (Mary)",
-      "built": 1900,
-      "yearDisplay": "1900",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 37.597319,
-      "lng": 61.854381,
-      "location": "Turkmenistan, Asia",
-      "condition": "Church in Mary, Turkmenistan",
-      "summary": "Pokrovskaya Church — Church in Mary, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Intercession_(Mary)",
-      "notability": 21
-    },
-    {
-      "id": "turkmenistan-st-alexander-nevsky-church-ashgabat",
-      "name": "St. Alexander Nevsky Church, Ashgabat",
-      "built": 1900,
-      "yearDisplay": "1900",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 37.959701,
-      "lng": 58.344036,
-      "location": "Turkmenistan, Asia",
-      "condition": "Church in Ashgabat, Turkmenistan",
-      "summary": "St. Alexander Nevsky Church, Ashgabat — Church in Ashgabat, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Alexander_Nevsky_Church,_Ashgabat",
-      "notability": 25
-    },
-    {
       "id": "turkmenistan-togolok",
       "name": "Togolok",
       "built": 1850,
@@ -697,26 +450,6 @@
       "summary": "Togolok — Bronze age site in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Togolok",
       "notability": 25
-    },
-    {
-      "id": "turkmenistan-world-of-turkmenbashi-tales",
-      "name": "World of Turkmenbashi Tales",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.922242,
-      "lng": 58.372075,
-      "location": "Turkmenistan, Asia",
-      "condition": "Theme Park in Ashgabat, Turkmenistan",
-      "summary": "World of Turkmenbashi Tales — Theme Park in Ashgabat, Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_of_Turkmenbashi_Tales",
-      "notability": 26
     },
     {
       "id": "turkmenistan-agadam-stadium",
@@ -779,6 +512,43 @@
       "summary": "National Library of Turkmenistan — National library in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/State_Library_of_Turkmenistan",
       "notability": 31
+    },
+    {
+      "id": "turkmenistan-pokrovskaya-church",
+      "name": "Pokrovskaya Church",
+      "aliases": "Church of the Intercession (Mary)",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 37.597319,
+      "lng": 61.854381,
+      "location": "Turkmenistan, Asia",
+      "condition": "Church in Mary, Turkmenistan",
+      "summary": "Pokrovskaya Church — Church in Mary, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Intercession_(Mary)",
+      "notability": 21
+    },
+    {
+      "id": "turkmenistan-st-alexander-nevsky-church-ashgabat",
+      "name": "St. Alexander Nevsky Church, Ashgabat",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 37.959701,
+      "lng": 58.344036,
+      "location": "Turkmenistan, Asia",
+      "condition": "Church in Ashgabat, Turkmenistan",
+      "summary": "St. Alexander Nevsky Church, Ashgabat — Church in Ashgabat, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Alexander_Nevsky_Church,_Ashgabat",
+      "notability": 25
     },
     {
       "id": "turkmenistan-ashgabat-russian-drama-theatre-named-after-pushkin",
@@ -881,6 +651,26 @@
       "summary": "Mollanepes Theatre — Student theatre in Ashgabat, formerly seat of the Makhtumkuli drama theatre in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mollanepes_Student_Theater",
       "notability": 19
+    },
+    {
+      "id": "turkmenistan-ashgabat-zoo",
+      "name": "Ashgabat Zoo",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 38.038611,
+      "lng": 58.048889,
+      "location": "Turkmenistan, Asia",
+      "condition": "Zoo in Ahal Region, Turkmenistan",
+      "summary": "Ashgabat Zoo — Zoo in Ahal Region, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashgabat_Zoo",
+      "notability": 21
     },
     {
       "id": "turkmenistan-hazar-state-nature-reserve",
@@ -1083,6 +873,46 @@
       "notability": 21
     },
     {
+      "id": "turkmenistan-darvaza-gas-crater",
+      "name": "Darvaza gas crater",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.25263,
+      "lng": 58.43939,
+      "location": "Turkmenistan, Asia",
+      "condition": "Burning gas crater in the desert of Turkmenistan",
+      "summary": "Darvaza gas crater — Burning gas crater in the desert of Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darvaza_gas_crater",
+      "notability": 85
+    },
+    {
+      "id": "turkmenistan-amu-daria-river-bridge",
+      "name": "Amu Daria River Bridge",
+      "aliases": "Amu Darya Pipeline Bridge",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 41.063056,
+      "lng": 61.898472,
+      "location": "Turkmenistan, Asia",
+      "condition": "Bridge in Uzbekistan and Lebap Region, Turkmenistan",
+      "summary": "Amu Daria River Bridge — Bridge in Uzbekistan and Lebap Region, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amu_Darya_Pipeline_Bridge",
+      "notability": 20
+    },
+    {
       "id": "turkmenistan-independence-square-ashgabat",
       "name": "Independence Square, Ashgabat",
       "built": 1974,
@@ -1243,6 +1073,24 @@
       "notability": 27
     },
     {
+      "id": "turkmenistan-karakum-canal",
+      "name": "Karakum Canal",
+      "built": 1988,
+      "yearDisplay": "1954–1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 38.254444,
+      "lng": 57.819167,
+      "location": "Turkmenistan, Asia",
+      "condition": "Largest irrigation and water supply canals in the world",
+      "summary": "Karakum Canal — Largest irrigation and water supply canals in the world in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karakum_Canal",
+      "notability": 71
+    },
+    {
       "id": "turkmenistan-saparmurat-hajji-mosque",
       "name": "Saparmurat Hajji Mosque",
       "aliases": "Saparmyrat Hajji Mosque",
@@ -1356,6 +1204,45 @@
       "summary": "The State Museum of the State Cultural Center of Turkmenistan — Museum in Ashgabat, Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_State_Museum_of_the_State_Cultural_Center_of_Turkmenistan",
       "notability": 28
+    },
+    {
+      "id": "turkmenistan-ruhy-et-palace",
+      "name": "Ruhyýet Palace",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.9325,
+      "lng": 58.3778,
+      "location": "Turkmenistan, Asia",
+      "condition": "Palace in the capital city of Ashgabat in Turkmenistan",
+      "summary": "Ruhyýet Palace — Palace in the capital city of Ashgabat in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruhyýet_Palace",
+      "notability": 34
+    },
+    {
+      "id": "turkmenistan-independence-monument-ashgabat",
+      "name": "Independence Monument, Ashgabat",
+      "aliases": "Independence Monument (Turkmenistan)",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.881185,
+      "lng": 58.382362,
+      "location": "Turkmenistan, Asia",
+      "condition": "Monument in Ashgabat, Turkmenistan",
+      "summary": "Independence Monument, Ashgabat — Monument in Ashgabat, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Monument_(Turkmenistan)",
+      "notability": 44
     },
     {
       "id": "turkmenistan-owadan-depe-prison",
@@ -1496,6 +1383,26 @@
       "notability": 19
     },
     {
+      "id": "turkmenistan-world-of-turkmenbashi-tales",
+      "name": "World of Turkmenbashi Tales",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.922242,
+      "lng": 58.372075,
+      "location": "Turkmenistan, Asia",
+      "condition": "Theme Park in Ashgabat, Turkmenistan",
+      "summary": "World of Turkmenbashi Tales — Theme Park in Ashgabat, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_of_Turkmenbashi_Tales",
+      "notability": 26
+    },
+    {
       "id": "turkmenistan-ashgabat-watersports-complex",
       "name": "Ashgabat Watersports Complex",
       "built": 2006,
@@ -1557,6 +1464,24 @@
       "notability": 19
     },
     {
+      "id": "turkmenistan-exhibition-hall-of-the-ministry-of-culture",
+      "name": "Exhibition Hall of the Ministry of Culture",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.928889,
+      "lng": 58.378889,
+      "location": "Turkmenistan, Asia",
+      "condition": "Government exhibition venue in Ashgabat, Turkmenistan",
+      "summary": "Exhibition Hall of the Ministry of Culture — Government exhibition venue in Ashgabat, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Exhibition_Hall_of_the_Ministry_of_Culture",
+      "notability": 18
+    },
+    {
       "id": "turkmenistan-ashgabat-cinema",
       "name": "Ashgabat Cinema",
       "built": 2008,
@@ -1594,6 +1519,25 @@
       "summary": "Fountain — Fountain complex in Ashgabat, Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashgabat_Fountain",
       "notability": 24
+    },
+    {
+      "id": "turkmenistan-atamurat-kerkichi-bridge",
+      "name": "Atamurat-Kerkichi Bridge",
+      "aliases": "Kerki-Kerkichi Bridge",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.841667,
+      "lng": 65.22875,
+      "location": "Turkmenistan, Asia",
+      "condition": "Bridge in Turkmenistan",
+      "summary": "Atamurat-Kerkichi Bridge — Bridge in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kerki-Kerkichi_Bridge",
+      "notability": 18
     },
     {
       "id": "turkmenistan-ahal-stadium",
@@ -1738,6 +1682,26 @@
       "notability": 22
     },
     {
+      "id": "turkmenistan-international-equestrian-sports-complex",
+      "name": "International Equestrian Sports Complex",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 38.0453,
+      "lng": 58.0429,
+      "location": "Turkmenistan, Asia",
+      "condition": "Largest horse racing hippodrome in Turkmenistan",
+      "summary": "International Equestrian Sports Complex — Largest horse racing hippodrome in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Equestrian_Sports_Complex",
+      "notability": 28
+    },
+    {
       "id": "turkmenistan-ashgabat-stadium",
       "name": "Ashgabat Stadium",
       "built": 2011,
@@ -1833,22 +1797,22 @@
       "notability": 22
     },
     {
-      "id": "turkmenistan-ruhy-et-palace",
-      "name": "Ruhyýet Palace",
-      "built": 2000,
-      "yearDisplay": "2000",
+      "id": "turkmenistan-alem-cultural-and-entertainment-center",
+      "name": "Alem Cultural and Entertainment Center",
+      "built": 2012,
+      "yearDisplay": "2012",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [],
       "era": "modern",
-      "lat": 37.9325,
-      "lng": 58.3778,
+      "lat": 37.898611,
+      "lng": 58.299167,
       "location": "Turkmenistan, Asia",
-      "condition": "Palace in the capital city of Ashgabat in Turkmenistan",
-      "summary": "Ruhyýet Palace — Palace in the capital city of Ashgabat in Turkmenistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruhyýet_Palace",
-      "notability": 34
+      "condition": "Cultural center in Turkmenistan",
+      "summary": "Alem Cultural and Entertainment Center — Cultural center in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alem_Cultural_and_Entertainment_Center",
+      "notability": 32
     },
     {
       "id": "turkmenistan-bereketli-garagum-nature-reserve",
@@ -1887,6 +1851,63 @@
       "summary": "Yyldyz Hotel — Five stars hotel at Ashgabat, Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yyldyz_Hotel",
       "notability": 39
+    },
+    {
+      "id": "turkmenistan-ashgabat-memorial-complex",
+      "name": "Ashgabat Memorial Complex",
+      "aliases": "Halk Hakydasy Memorial Complex",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.9357,
+      "lng": 58.3167,
+      "location": "Turkmenistan, Asia",
+      "condition": "Memorial complex in Turkmenistan",
+      "summary": "Ashgabat Memorial Complex — Memorial complex in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Halk_Hakydasy_Memorial_Complex",
+      "notability": 31
+    },
+    {
+      "id": "turkmenistan-berkarar-mall",
+      "name": "Berkarar Mall",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.893961,
+      "lng": 58.369761,
+      "location": "Turkmenistan, Asia",
+      "condition": "Shopping mall in Ashgabat, Turkmenistan",
+      "summary": "Berkarar Mall — Shopping mall in Ashgabat, Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Berkarar",
+      "notability": 23
+    },
+    {
+      "id": "turkmenistan-da-oguz-mosque",
+      "name": "Daşoguz Mosque",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 41.840278,
+      "lng": 59.910833,
+      "location": "Turkmenistan, Asia",
+      "condition": "Mosque in Turkmenistan",
+      "summary": "Daşoguz Mosque — Mosque in Turkmenistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daşoguz_Mosque",
+      "notability": 20
     },
     {
       "id": "turkmenistan-awaza-convention-center",

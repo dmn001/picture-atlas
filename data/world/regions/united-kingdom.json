@@ -2,7 +2,7 @@
   "slug": "united-kingdom",
   "name": "United Kingdom",
   "nation": "Europe",
-  "tagline": "Europe · 253 Notable Landmarks",
+  "tagline": "Europe · 259 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in United Kingdom (Europe) in 3D.",
   "bbox": [
     -8.1448,
@@ -105,6 +105,48 @@
       "notability": 211
     },
     {
+      "id": "united-kingdom-avebury",
+      "name": "Avebury",
+      "built": -2500,
+      "yearDisplay": "3rd millennium BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 51.428611,
+      "lng": -1.854167,
+      "location": "United Kingdom, Europe",
+      "condition": "Neolithic henge monument in Wiltshire, England, UK",
+      "summary": "Avebury — Neolithic henge monument in Wiltshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avebury",
+      "notability": 91
+    },
+    {
+      "id": "united-kingdom-ring-of-brodgar",
+      "name": "Ring of Brodgar",
+      "built": -2250,
+      "yearDisplay": "c. 2250 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 59.001482,
+      "lng": -3.229723,
+      "location": "United Kingdom, Europe",
+      "condition": "Neolithic henge and stone circle on Mainland, Orkney, Scotland",
+      "summary": "Ring of Brodgar — Neolithic henge and stone circle on Mainland, Orkney, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ring_of_Brodgar",
+      "notability": 72
+    },
+    {
       "id": "united-kingdom-uffington-white-horse",
       "name": "Uffington White Horse",
       "built": -1000,
@@ -188,6 +230,48 @@
       "summary": "Antonine Wall — UNESCO World Heritage Site · Defensive fortification in Roman Britain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonine_Wall",
       "notability": 117
+    },
+    {
+      "id": "united-kingdom-borders-of-the-roman-empire",
+      "name": "Borders of the Roman Empire",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 54.992611,
+      "lng": -2.601,
+      "location": "United Kingdom, Europe",
+      "condition": "World heritage site (limes in Germany and UK)",
+      "summary": "Borders of the Roman Empire — World heritage site (limes in Germany and UK).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Borders_of_the_Roman_Empire",
+      "notability": 71
+    },
+    {
+      "id": "united-kingdom-london-wall",
+      "name": "London Wall",
+      "built": 200,
+      "yearDisplay": "c. 200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 51.5175,
+      "lng": -0.096944,
+      "location": "United Kingdom, Europe",
+      "condition": "Ancient defensive wall built by the Romans around Londinium",
+      "summary": "London Wall — Ancient defensive wall built by the Romans around Londinium in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/London_Wall",
+      "notability": 72
     },
     {
       "id": "united-kingdom-canterbury-cathedral",
@@ -274,6 +358,27 @@
       "notability": 70
     },
     {
+      "id": "united-kingdom-lindisfarne",
+      "name": "Lindisfarne",
+      "built": 635,
+      "yearDisplay": "635",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 55.68,
+      "lng": -1.8025,
+      "location": "United Kingdom, Europe",
+      "condition": "Tidal island with a castle and the ruins of a priory",
+      "summary": "Lindisfarne — Tidal island with a castle and the ruins of a priory in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lindisfarne",
+      "notability": 83
+    },
+    {
       "id": "united-kingdom-rochester-cathedral",
       "name": "Rochester Cathedral",
       "built": 650,
@@ -293,6 +398,27 @@
       "summary": "Rochester Cathedral — Norman church in Rochester, Medway, Kent, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rochester_Cathedral",
       "notability": 71
+    },
+    {
+      "id": "united-kingdom-sutton-hoo",
+      "name": "Sutton Hoo",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.089722,
+      "lng": 1.338889,
+      "location": "United Kingdom, Europe",
+      "condition": "Archaeological site near Woodbridge, Suffolk, England, UK",
+      "summary": "Sutton Hoo — Archaeological site near Woodbridge, Suffolk, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sutton_Hoo",
+      "notability": 90
     },
     {
       "id": "united-kingdom-westminster-abbey",
@@ -337,31 +463,10 @@
       "notability": 95
     },
     {
-      "id": "united-kingdom-st-margaret-s-church-westminster",
-      "name": "St Margaret's Church, Westminster",
-      "aliases": "St Margaret's, Westminster",
-      "built": 1523,
-      "yearDisplay": "1523",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 51.499882,
-      "lng": -0.126735,
-      "location": "United Kingdom, Europe",
-      "condition": "Church in Westminster, London, United Kingdom",
-      "summary": "St Margaret's Church, Westminster — Church in Westminster, London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Margaret's,_Westminster",
-      "notability": 84
-    },
-    {
-      "id": "united-kingdom-ludlow-castle",
-      "name": "Ludlow Castle",
-      "built": 1085,
-      "yearDisplay": "1066–1085",
+      "id": "united-kingdom-bamburgh-castle",
+      "name": "Bamburgh Castle",
+      "built": 1050,
+      "yearDisplay": "11th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -370,13 +475,13 @@
         "attraction"
       ],
       "era": "medieval",
-      "lat": 52.3672,
-      "lng": -2.72301,
+      "lat": 55.609361,
+      "lng": -1.711003,
       "location": "United Kingdom, Europe",
-      "condition": "Medieval fortification in Shropshire, England, UK",
-      "summary": "Ludlow Castle — Medieval fortification in Shropshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludlow_Castle",
-      "notability": 73
+      "condition": "Grade I listed historic house museum in Bamburgh, United Kingdom",
+      "summary": "Bamburgh Castle — Grade I listed historic house museum in Bamburgh, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bamburgh_Castle",
+      "notability": 82
     },
     {
       "id": "united-kingdom-tower-of-london",
@@ -547,6 +652,27 @@
       "notability": 87
     },
     {
+      "id": "united-kingdom-ludlow-castle",
+      "name": "Ludlow Castle",
+      "built": 1085,
+      "yearDisplay": "1066–1085",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 52.3672,
+      "lng": -2.72301,
+      "location": "United Kingdom, Europe",
+      "condition": "Medieval fortification in Shropshire, England, UK",
+      "summary": "Ludlow Castle — Medieval fortification in Shropshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ludlow_Castle",
+      "notability": 73
+    },
+    {
       "id": "united-kingdom-rochester-castle",
       "name": "Rochester Castle",
       "built": 1087,
@@ -652,27 +778,6 @@
       "notability": 71
     },
     {
-      "id": "united-kingdom-fountains-abbey",
-      "name": "Fountains Abbey",
-      "built": 1132,
-      "yearDisplay": "1101–1132",
-      "ruinedYear": 1539,
-      "status": "ruined",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 54.1097,
-      "lng": -1.58139,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Ruined Cistercian abbey in Yorkshire, England, UK",
-      "summary": "Fountains Abbey — UNESCO World Heritage Site · Ruined Cistercian abbey in Yorkshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fountains_Abbey",
-      "notability": 92
-    },
-    {
       "id": "united-kingdom-leeds-castle",
       "name": "Leeds Castle",
       "built": 1119,
@@ -694,6 +799,27 @@
       "notability": 79
     },
     {
+      "id": "united-kingdom-fountains-abbey",
+      "name": "Fountains Abbey",
+      "built": 1132,
+      "yearDisplay": "1101–1132",
+      "ruinedYear": 1539,
+      "status": "ruined",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.1097,
+      "lng": -1.58139,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Ruined Cistercian abbey in Yorkshire, England, UK",
+      "summary": "Fountains Abbey — UNESCO World Heritage Site · Ruined Cistercian abbey in Yorkshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fountains_Abbey",
+      "notability": 92
+    },
+    {
       "id": "united-kingdom-southwark-cathedral",
       "name": "Southwark Cathedral",
       "built": 1150,
@@ -713,6 +839,27 @@
       "summary": "Southwark Cathedral — Mother church of the Anglican Diocese of Southwark in the United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Southwark_Cathedral",
       "notability": 75
+    },
+    {
+      "id": "united-kingdom-stirling-castle",
+      "name": "Stirling Castle",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 56.123889,
+      "lng": -3.947778,
+      "location": "United Kingdom, Europe",
+      "condition": "Castle in Stirling, Scotland, UK",
+      "summary": "Stirling Castle — Castle in Stirling, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stirling_Castle",
+      "notability": 90
     },
     {
       "id": "united-kingdom-dover-castle",
@@ -799,27 +946,6 @@
       "notability": 100
     },
     {
-      "id": "united-kingdom-salisbury-cathedral",
-      "name": "Salisbury Cathedral",
-      "built": 1258,
-      "yearDisplay": "1220–1258",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 51.064722,
-      "lng": -1.7975,
-      "location": "United Kingdom, Europe",
-      "condition": "Church of England cathedral in Salisbury, England, UK",
-      "summary": "Salisbury Cathedral — Church of England cathedral in Salisbury, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salisbury_Cathedral",
-      "notability": 100
-    },
-    {
       "id": "united-kingdom-york-minster",
       "name": "York Minster",
       "built": 1220,
@@ -839,6 +965,48 @@
       "summary": "York Minster — Cathedral of York, North Yorkshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/York_Minster",
       "notability": 92
+    },
+    {
+      "id": "united-kingdom-urquhart-castle",
+      "name": "Urquhart Castle",
+      "built": 1250,
+      "yearDisplay": "13th–16th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 57.324,
+      "lng": -4.442,
+      "location": "United Kingdom, Europe",
+      "condition": "Castle that sits beside Loch Ness",
+      "summary": "Urquhart Castle — Castle that sits beside Loch Ness in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Urquhart_Castle",
+      "notability": 70
+    },
+    {
+      "id": "united-kingdom-salisbury-cathedral",
+      "name": "Salisbury Cathedral",
+      "built": 1258,
+      "yearDisplay": "1220–1258",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 51.064722,
+      "lng": -1.7975,
+      "location": "United Kingdom, Europe",
+      "condition": "Church of England cathedral in Salisbury, England, UK",
+      "summary": "Salisbury Cathedral — Church of England cathedral in Salisbury, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salisbury_Cathedral",
+      "notability": 100
     },
     {
       "id": "united-kingdom-caerphilly-castle",
@@ -946,27 +1114,6 @@
       "notability": 86
     },
     {
-      "id": "united-kingdom-conwy-castle",
-      "name": "Conwy Castle",
-      "built": 1289,
-      "yearDisplay": "1283–1289",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 53.280149,
-      "lng": -3.825629,
-      "location": "United Kingdom, Europe",
-      "condition": "Castle in Conwy, North Wales",
-      "summary": "Conwy Castle — Castle in Conwy, North Wales.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conwy_Castle",
-      "notability": 86
-    },
-    {
       "id": "united-kingdom-harlech-castle",
       "name": "Harlech Castle",
       "built": 1283,
@@ -988,10 +1135,10 @@
       "notability": 75
     },
     {
-      "id": "united-kingdom-beaumaris-castle",
-      "name": "Beaumaris Castle",
-      "built": 1330,
-      "yearDisplay": "1295–1330",
+      "id": "united-kingdom-conwy-castle",
+      "name": "Conwy Castle",
+      "built": 1289,
+      "yearDisplay": "1283–1289",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -1000,13 +1147,13 @@
         "attraction"
       ],
       "era": "medieval",
-      "lat": 53.264908,
-      "lng": -4.08957,
+      "lat": 53.280149,
+      "lng": -3.825629,
       "location": "United Kingdom, Europe",
-      "condition": "Castle in Beaumaris, Anglesey, Wales",
-      "summary": "Beaumaris Castle — Castle in Beaumaris, Anglesey, Wales.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaumaris_Castle",
-      "notability": 81
+      "condition": "Castle in Conwy, North Wales",
+      "summary": "Conwy Castle — Castle in Conwy, North Wales.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Conwy_Castle",
+      "notability": 86
     },
     {
       "id": "united-kingdom-oriel-college",
@@ -1031,6 +1178,27 @@
       "notability": 74
     },
     {
+      "id": "united-kingdom-beaumaris-castle",
+      "name": "Beaumaris Castle",
+      "built": 1330,
+      "yearDisplay": "1295–1330",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 53.264908,
+      "lng": -4.08957,
+      "location": "United Kingdom, Europe",
+      "condition": "Castle in Beaumaris, Anglesey, Wales",
+      "summary": "Beaumaris Castle — Castle in Beaumaris, Anglesey, Wales.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaumaris_Castle",
+      "notability": 81
+    },
+    {
       "id": "united-kingdom-bodiam-castle",
       "name": "Bodiam Castle",
       "built": 1385,
@@ -1050,27 +1218,6 @@
       "summary": "Bodiam Castle — 14th-century moated castle near Robertsbridge in East Sussex, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodiam_Castle",
       "notability": 88
-    },
-    {
-      "id": "united-kingdom-balmoral-castle",
-      "name": "Balmoral Castle",
-      "built": 1856,
-      "yearDisplay": "1856",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 57.0407,
-      "lng": -3.23016,
-      "location": "United Kingdom, Europe",
-      "condition": "Estate house in Royal Deeside, Aberdeenshire, Scotland, UK",
-      "summary": "Balmoral Castle — Estate house in Royal Deeside, Aberdeenshire, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balmoral_Castle",
-      "notability": 110
     },
     {
       "id": "united-kingdom-dunnottar-castle",
@@ -1157,6 +1304,27 @@
       "notability": 71
     },
     {
+      "id": "united-kingdom-mary-rose",
+      "name": "Mary Rose",
+      "built": 1512,
+      "yearDisplay": "1512",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 50.799722,
+      "lng": -1.106667,
+      "location": "United Kingdom, Europe",
+      "condition": "1511 carrack warship",
+      "summary": "Mary Rose — 1511 carrack warship in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_Rose",
+      "notability": 79
+    },
+    {
       "id": "united-kingdom-hampton-court-palace",
       "name": "Hampton Court Palace",
       "built": 1515,
@@ -1176,6 +1344,27 @@
       "summary": "Hampton Court Palace — Historic royal palace in Richmond, Greater London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hampton_Court_Palace",
       "notability": 105
+    },
+    {
+      "id": "united-kingdom-st-margaret-s-church-westminster",
+      "name": "St Margaret's Church, Westminster",
+      "aliases": "St Margaret's, Westminster",
+      "built": 1523,
+      "yearDisplay": "1523",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 51.499882,
+      "lng": -0.126735,
+      "location": "United Kingdom, Europe",
+      "condition": "Church in Westminster, London, United Kingdom",
+      "summary": "St Margaret's Church, Westminster — Church in Westminster, London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Margaret's,_Westminster",
+      "notability": 84
     },
     {
       "id": "united-kingdom-st-james-s-palace",
@@ -1199,6 +1388,48 @@
       "notability": 103
     },
     {
+      "id": "united-kingdom-chequers",
+      "name": "Chequers",
+      "built": 1556,
+      "yearDisplay": "c. 1556",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.7434,
+      "lng": -0.781966,
+      "location": "United Kingdom, Europe",
+      "condition": "Country house in Buckinghamshire, England, UK",
+      "summary": "Chequers — Country house in Buckinghamshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chequers",
+      "notability": 72
+    },
+    {
+      "id": "united-kingdom-burghley-house",
+      "name": "Burghley House",
+      "built": 1587,
+      "yearDisplay": "1555–1587",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.6425,
+      "lng": -0.453056,
+      "location": "United Kingdom, Europe",
+      "condition": "Grand sixteenth-century country house near Stamford, Lincolnshire, England, UK",
+      "summary": "Burghley House — Grand sixteenth-century country house near Stamford, Lincolnshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burghley_House",
+      "notability": 70
+    },
+    {
       "id": "united-kingdom-globe-theatre",
       "name": "Globe Theatre",
       "built": 1599,
@@ -1218,6 +1449,27 @@
       "summary": "Globe Theatre — Former theatre in London, England, associated with William Shakespeare.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Globe_Theatre",
       "notability": 96
+    },
+    {
+      "id": "united-kingdom-bodleian-library",
+      "name": "Bodleian Library",
+      "built": 1602,
+      "yearDisplay": "1602",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.753972,
+      "lng": -1.255139,
+      "location": "United Kingdom, Europe",
+      "condition": "Main research library of the University of Oxford",
+      "summary": "Bodleian Library — Main research library of the University of Oxford in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodleian_Library",
+      "notability": 90
     },
     {
       "id": "united-kingdom-st-james-s-park",
@@ -1283,27 +1535,6 @@
       "notability": 76
     },
     {
-      "id": "united-kingdom-queen-s-house",
-      "name": "Queen's House",
-      "built": 1635,
-      "yearDisplay": "1635",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.4812,
-      "lng": -0.003783,
-      "location": "United Kingdom, Europe",
-      "condition": "Historic house museum in London, UK",
-      "summary": "Queen's House — Historic house museum in London, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen's_House",
-      "notability": 77
-    },
-    {
       "id": "united-kingdom-banqueting-house",
       "name": "Banqueting House",
       "built": 1622,
@@ -1344,6 +1575,49 @@
       "summary": "Richmond Park — Royal Park in London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Richmond_Park",
       "notability": 73
+    },
+    {
+      "id": "united-kingdom-queen-s-house",
+      "name": "Queen's House",
+      "built": 1635,
+      "yearDisplay": "1635",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.4812,
+      "lng": -0.003783,
+      "location": "United Kingdom, Europe",
+      "condition": "Historic house museum in London, UK",
+      "summary": "Queen's House — Historic house museum in London, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen's_House",
+      "notability": 77
+    },
+    {
+      "id": "united-kingdom-hyde-park",
+      "name": "Hyde Park",
+      "aliases": "Hyde Park, London",
+      "built": 1637,
+      "yearDisplay": "1637",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.508611,
+      "lng": -0.163611,
+      "location": "United Kingdom, Europe",
+      "condition": "Royal Park in London, England, UK",
+      "summary": "Hyde Park — Royal Park in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
+      "notability": 107
     },
     {
       "id": "united-kingdom-the-theatre-royal",
@@ -1411,10 +1685,10 @@
       "notability": 107
     },
     {
-      "id": "united-kingdom-st-paul-s-cathedral",
-      "name": "St Paul's Cathedral",
-      "built": 1710,
-      "yearDisplay": "1675–1710",
+      "id": "united-kingdom-holyrood-palace",
+      "name": "Holyrood Palace",
+      "built": 1678,
+      "yearDisplay": "1671–1678",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1423,13 +1697,13 @@
         "attraction"
       ],
       "era": "renaissance",
-      "lat": 51.513778,
-      "lng": -0.098306,
+      "lat": 55.9527,
+      "lng": -3.17229,
       "location": "United Kingdom, Europe",
-      "condition": "Cathedral in the City of London, England, UK",
-      "summary": "St Paul's Cathedral — Cathedral in the City of London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
-      "notability": 129
+      "condition": "Official residence of the British monarch in Scotland",
+      "summary": "Holyrood Palace — Official residence of the British monarch in Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holyrood_Palace",
+      "notability": 87
     },
     {
       "id": "united-kingdom-downing-street",
@@ -1472,6 +1746,27 @@
       "summary": "Ashmolean Museum — Museum in Oxford, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashmolean_Museum",
       "notability": 92
+    },
+    {
+      "id": "united-kingdom-cerne-abbas-giant",
+      "name": "Cerne Abbas Giant",
+      "built": 1694,
+      "yearDisplay": "1694",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 50.8137,
+      "lng": -2.47474,
+      "location": "United Kingdom, Europe",
+      "condition": "Hill figure near the village of Cerne Abbas in Dorset, England, UK",
+      "summary": "Cerne Abbas Giant — Hill figure near the village of Cerne Abbas in Dorset, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerne_Abbas_Giant",
+      "notability": 71
     },
     {
       "id": "united-kingdom-castle-howard",
@@ -1537,6 +1832,48 @@
       "notability": 124
     },
     {
+      "id": "united-kingdom-chatsworth-house",
+      "name": "Chatsworth House",
+      "built": 1708,
+      "yearDisplay": "1687–1708",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 53.227778,
+      "lng": -1.61,
+      "location": "United Kingdom, Europe",
+      "condition": "Country house in Derbyshire, England",
+      "summary": "Chatsworth House — Country house in Derbyshire, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chatsworth_House",
+      "notability": 84
+    },
+    {
+      "id": "united-kingdom-st-paul-s-cathedral",
+      "name": "St Paul's Cathedral",
+      "built": 1710,
+      "yearDisplay": "1675–1710",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.513778,
+      "lng": -0.098306,
+      "location": "United Kingdom, Europe",
+      "condition": "Cathedral in the City of London, England, UK",
+      "summary": "St Paul's Cathedral — Cathedral in the City of London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
+      "notability": 129
+    },
+    {
       "id": "united-kingdom-marlborough-house",
       "name": "Marlborough House",
       "built": 1711,
@@ -1600,6 +1937,48 @@
       "notability": 103
     },
     {
+      "id": "united-kingdom-baker-street",
+      "name": "Baker Street",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.52,
+      "lng": -0.1566,
+      "location": "United Kingdom, Europe",
+      "condition": "Street in the Marylebone district of the City of Westminster in London",
+      "summary": "Baker Street — Street in the Marylebone district of the City of Westminster in London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baker_Street",
+      "notability": 73
+    },
+    {
+      "id": "united-kingdom-westminster-bridge",
+      "name": "Westminster Bridge",
+      "built": 1750,
+      "yearDisplay": "1750",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.500833,
+      "lng": -0.121944,
+      "location": "United Kingdom, Europe",
+      "condition": "Bridge over the River Thames in London",
+      "summary": "Westminster Bridge — Bridge over the River Thames in London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+      "notability": 88
+    },
+    {
       "id": "united-kingdom-british-museum",
       "name": "British Museum",
       "built": 1753,
@@ -1619,6 +1998,69 @@
       "summary": "British Museum — National museum in London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/British_Museum",
       "notability": 163
+    },
+    {
+      "id": "united-kingdom-kew-gardens",
+      "name": "Kew Gardens",
+      "built": 1759,
+      "yearDisplay": "1759",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.478889,
+      "lng": -0.293611,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames",
+      "summary": "Kew Gardens — UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kew_Gardens",
+      "notability": 116
+    },
+    {
+      "id": "united-kingdom-royal-botanic-gardens-kew",
+      "name": "Royal Botanic Gardens, Kew",
+      "built": 1759,
+      "yearDisplay": "1759",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.478694,
+      "lng": -0.295611,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Government botanical research institute in the UK",
+      "summary": "Royal Botanic Gardens, Kew — UNESCO World Heritage Site · Government botanical research institute in the UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew",
+      "notability": 90
+    },
+    {
+      "id": "united-kingdom-hms-victory",
+      "name": "HMS Victory",
+      "built": 1765,
+      "yearDisplay": "1765",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 50.801756,
+      "lng": -1.1096,
+      "location": "United Kingdom, Europe",
+      "condition": "1765 first-rate ship of the line",
+      "summary": "HMS Victory — 1765 first-rate ship of the line in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/HMS_Victory",
+      "notability": 88
     },
     {
       "id": "united-kingdom-royal-academy-of-arts",
@@ -1642,25 +2084,46 @@
       "notability": 82
     },
     {
-      "id": "united-kingdom-the-iron-bridge",
-      "name": "The Iron Bridge",
-      "built": 1781,
-      "yearDisplay": "1781",
+      "id": "united-kingdom-derwent-valley-mills",
+      "name": "Derwent Valley Mills",
+      "built": 1771,
+      "yearDisplay": "1771",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "ancient",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "renaissance",
-      "lat": 52.627361,
-      "lng": -2.485444,
+      "lat": 53.108,
+      "lng": -1.556,
       "location": "United Kingdom, Europe",
-      "condition": "Bridge that crosses the River Severn in Shropshire, England",
-      "summary": "The Iron Bridge — Bridge that crosses the River Severn in Shropshire, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Iron_Bridge",
-      "notability": 79
+      "condition": "World Heritage Site, where water-powered cotton-spinning mills were first built in the UK",
+      "summary": "Derwent Valley Mills — World Heritage Site, where water-powered cotton-spinning mills were first built in the UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derwent_Valley_Mills",
+      "notability": 86
+    },
+    {
+      "id": "united-kingdom-apsley-house",
+      "name": "Apsley House",
+      "built": 1778,
+      "yearDisplay": "1771–1778",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.503472,
+      "lng": -0.151667,
+      "location": "United Kingdom, Europe",
+      "condition": "London townhouse of the Dukes of Wellington",
+      "summary": "Apsley House — London townhouse of the Dukes of Wellington in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apsley_House",
+      "notability": 71
     },
     {
       "id": "united-kingdom-craven-cottage",
@@ -1684,25 +2147,109 @@
       "notability": 84
     },
     {
-      "id": "united-kingdom-royal-pavilion",
-      "name": "Royal Pavilion",
-      "built": 1823,
-      "yearDisplay": "1787–1823",
+      "id": "united-kingdom-the-iron-bridge",
+      "name": "The Iron Bridge",
+      "built": 1781,
+      "yearDisplay": "1781",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 52.627361,
+      "lng": -2.485444,
+      "location": "United Kingdom, Europe",
+      "condition": "Bridge that crosses the River Severn in Shropshire, England",
+      "summary": "The Iron Bridge — Bridge that crosses the River Severn in Shropshire, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Iron_Bridge",
+      "notability": 79
+    },
+    {
+      "id": "united-kingdom-new-lanark",
+      "name": "New Lanark",
+      "built": 1786,
+      "yearDisplay": "1786",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 55.663611,
+      "lng": -3.781389,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Village in South Lanarkshire, Scotland, UK",
+      "summary": "New Lanark — UNESCO World Heritage Site · Village in South Lanarkshire, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Lanark",
+      "notability": 100
+    },
+    {
+      "id": "united-kingdom-somerset-house",
+      "name": "Somerset House",
+      "built": 1796,
+      "yearDisplay": "1776–1796",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 51.511111,
+      "lng": -0.117778,
+      "location": "United Kingdom, Europe",
+      "condition": "Building on the Strand, London",
+      "summary": "Somerset House — Building on the Strand, London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Somerset_House",
+      "notability": 83
+    },
+    {
+      "id": "united-kingdom-pontcysyllte-aqueduct",
+      "name": "Pontcysyllte Aqueduct",
+      "built": 1805,
+      "yearDisplay": "1805",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 50.822364,
-      "lng": -0.137717,
+      "lat": 52.9702,
+      "lng": -3.08782,
       "location": "United Kingdom, Europe",
-      "condition": "Former royal residence located in Brighton, England, United Kingdom",
-      "summary": "Royal Pavilion — Former royal residence located in Brighton, England, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Pavilion",
-      "notability": 85
+      "condition": "UNESCO World Heritage Site · Navigable aqueduct in Wales",
+      "summary": "Pontcysyllte Aqueduct — UNESCO World Heritage Site · Navigable aqueduct in Wales.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pontcysyllte_Aqueduct",
+      "notability": 104
+    },
+    {
+      "id": "united-kingdom-waterloo-bridge",
+      "name": "Waterloo Bridge",
+      "built": 1817,
+      "yearDisplay": "1817",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.508611,
+      "lng": -0.116944,
+      "location": "United Kingdom, Europe",
+      "condition": "Bridge in London, England, UK",
+      "summary": "Waterloo Bridge — Bridge in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
+      "notability": 81
     },
     {
       "id": "united-kingdom-the-old-vic",
@@ -1724,6 +2271,47 @@
       "summary": "The Old Vic — Theatre in London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Old_Vic",
       "notability": 74
+    },
+    {
+      "id": "united-kingdom-caledonian-canal",
+      "name": "Caledonian Canal",
+      "built": 1822,
+      "yearDisplay": "1822",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 57.112478,
+      "lng": -4.738541,
+      "location": "United Kingdom, Europe",
+      "condition": "Canal in Scotland, UK",
+      "summary": "Caledonian Canal — Canal in Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caledonian_Canal",
+      "notability": 75
+    },
+    {
+      "id": "united-kingdom-royal-pavilion",
+      "name": "Royal Pavilion",
+      "built": 1823,
+      "yearDisplay": "1787–1823",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.822364,
+      "lng": -0.137717,
+      "location": "United Kingdom, Europe",
+      "condition": "Former royal residence located in Brighton, England, United Kingdom",
+      "summary": "Royal Pavilion — Former royal residence located in Brighton, England, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Pavilion",
+      "notability": 85
     },
     {
       "id": "united-kingdom-national-gallery",
@@ -1766,6 +2354,27 @@
       "summary": "Regent Street — Major street in London, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Regent_Street",
       "notability": 70
+    },
+    {
+      "id": "united-kingdom-menai-suspension-bridge",
+      "name": "Menai Suspension Bridge",
+      "built": 1826,
+      "yearDisplay": "1826",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.220139,
+      "lng": -4.163125,
+      "location": "United Kingdom, Europe",
+      "condition": "Bridge between Anglesey and mainland Wales",
+      "summary": "Menai Suspension Bridge — Bridge between Anglesey and mainland Wales.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menai_Suspension_Bridge",
+      "notability": 82
     },
     {
       "id": "united-kingdom-clarence-house",
@@ -1852,6 +2461,27 @@
       "notability": 95
     },
     {
+      "id": "united-kingdom-regent-s-park",
+      "name": "Regent's Park",
+      "built": 1835,
+      "yearDisplay": "1835",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.532222,
+      "lng": -0.156667,
+      "location": "United Kingdom, Europe",
+      "condition": "Royal Park of London, England, UK",
+      "summary": "Regent's Park — Royal Park of London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Regent's_Park",
+      "notability": 83
+    },
+    {
       "id": "united-kingdom-highgate-cemetery",
       "name": "Highgate Cemetery",
       "built": 1839,
@@ -1914,31 +2544,10 @@
       "notability": 119
     },
     {
-      "id": "united-kingdom-big-ben",
-      "name": "Big Ben",
-      "built": 1859,
-      "yearDisplay": "1859",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.50067,
-      "lng": -0.12457,
-      "location": "United Kingdom, Europe",
-      "condition": "Tower of the Palace of Westminster, London containing the bell Big Ben",
-      "summary": "Big Ben — Tower of the Palace of Westminster, London containing the bell Big Ben in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Ben",
-      "notability": 135
-    },
-    {
-      "id": "united-kingdom-osborne-house",
-      "name": "Osborne House",
-      "built": 1851,
-      "yearDisplay": "1851",
+      "id": "united-kingdom-highclere-castle",
+      "name": "Highclere Castle",
+      "built": 1842,
+      "yearDisplay": "1842",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1947,178 +2556,34 @@
         "attraction"
       ],
       "era": "industrial",
-      "lat": 50.75053,
-      "lng": -1.27005,
+      "lat": 51.3267,
+      "lng": -1.36139,
       "location": "United Kingdom, Europe",
-      "condition": "Former royal residence in East Cowes, Isle of Wight, England, UK",
-      "summary": "Osborne House — Former royal residence in East Cowes, Isle of Wight, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osborne_House",
-      "notability": 86
-    },
-    {
-      "id": "united-kingdom-apsley-house",
-      "name": "Apsley House",
-      "built": 1778,
-      "yearDisplay": "1771–1778",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.503472,
-      "lng": -0.151667,
-      "location": "United Kingdom, Europe",
-      "condition": "London townhouse of the Dukes of Wellington",
-      "summary": "Apsley House — London townhouse of the Dukes of Wellington in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apsley_House",
-      "notability": 71
-    },
-    {
-      "id": "united-kingdom-avebury",
-      "name": "Avebury",
-      "built": -2500,
-      "yearDisplay": "3rd millennium BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 51.428611,
-      "lng": -1.854167,
-      "location": "United Kingdom, Europe",
-      "condition": "Neolithic henge monument in Wiltshire, England, UK",
-      "summary": "Avebury — Neolithic henge monument in Wiltshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avebury",
-      "notability": 91
-    },
-    {
-      "id": "united-kingdom-baker-street",
-      "name": "Baker Street",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.52,
-      "lng": -0.1566,
-      "location": "United Kingdom, Europe",
-      "condition": "Street in the Marylebone district of the City of Westminster in London",
-      "summary": "Baker Street — Street in the Marylebone district of the City of Westminster in London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baker_Street",
-      "notability": 73
-    },
-    {
-      "id": "united-kingdom-bamburgh-castle",
-      "name": "Bamburgh Castle",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 55.609361,
-      "lng": -1.711003,
-      "location": "United Kingdom, Europe",
-      "condition": "Grade I listed historic house museum in Bamburgh, United Kingdom",
-      "summary": "Bamburgh Castle — Grade I listed historic house museum in Bamburgh, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bamburgh_Castle",
-      "notability": 82
-    },
-    {
-      "id": "united-kingdom-brands-hatch",
-      "name": "Brands Hatch",
-      "built": 1950,
-      "yearDisplay": "1950",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.356667,
-      "lng": 0.2625,
-      "location": "United Kingdom, Europe",
-      "condition": "Motor racing circuit in Kent, England",
-      "summary": "Brands Hatch — Motor racing circuit in Kent, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brands_Hatch",
-      "notability": 73
-    },
-    {
-      "id": "united-kingdom-burghley-house",
-      "name": "Burghley House",
-      "built": 1587,
-      "yearDisplay": "1555–1587",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 52.6425,
-      "lng": -0.453056,
-      "location": "United Kingdom, Europe",
-      "condition": "Grand sixteenth-century country house near Stamford, Lincolnshire, England, UK",
-      "summary": "Burghley House — Grand sixteenth-century country house near Stamford, Lincolnshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Burghley_House",
-      "notability": 70
-    },
-    {
-      "id": "united-kingdom-caledonian-canal",
-      "name": "Caledonian Canal",
-      "built": 1822,
-      "yearDisplay": "1822",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 57.112478,
-      "lng": -4.738541,
-      "location": "United Kingdom, Europe",
-      "condition": "Canal in Scotland, UK",
-      "summary": "Caledonian Canal — Canal in Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Caledonian_Canal",
+      "condition": "Country house in Hampshire, England, UK",
+      "summary": "Highclere Castle — Country house in Hampshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Highclere_Castle",
       "notability": 75
     },
     {
-      "id": "united-kingdom-cerne-abbas-giant",
-      "name": "Cerne Abbas Giant",
-      "built": 1694,
-      "yearDisplay": "1694",
+      "id": "united-kingdom-royal-exchange",
+      "name": "Royal Exchange",
+      "aliases": "Royal Exchange, London",
+      "built": 1844,
+      "yearDisplay": "1844",
       "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
+      "status": "standing",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
-      "lat": 50.8137,
-      "lng": -2.47474,
+      "era": "industrial",
+      "lat": 51.513611,
+      "lng": -0.087222,
       "location": "United Kingdom, Europe",
-      "condition": "Hill figure near the village of Cerne Abbas in Dorset, England, UK",
-      "summary": "Cerne Abbas Giant — Hill figure near the village of Cerne Abbas in Dorset, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerne_Abbas_Giant",
+      "condition": "Commercial building in London (built 1571, rebuilt 1844)",
+      "summary": "Royal Exchange — Commercial building in London (built 1571, rebuilt 1844) in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
       "notability": 71
     },
     {
@@ -2142,69 +2607,6 @@
       "notability": 85
     },
     {
-      "id": "united-kingdom-chatsworth-house",
-      "name": "Chatsworth House",
-      "built": 1708,
-      "yearDisplay": "1687–1708",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 53.227778,
-      "lng": -1.61,
-      "location": "United Kingdom, Europe",
-      "condition": "Country house in Derbyshire, England",
-      "summary": "Chatsworth House — Country house in Derbyshire, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chatsworth_House",
-      "notability": 84
-    },
-    {
-      "id": "united-kingdom-chequers",
-      "name": "Chequers",
-      "built": 1556,
-      "yearDisplay": "c. 1556",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.7434,
-      "lng": -0.781966,
-      "location": "United Kingdom, Europe",
-      "condition": "Country house in Buckinghamshire, England, UK",
-      "summary": "Chequers — Country house in Buckinghamshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chequers",
-      "notability": 72
-    },
-    {
-      "id": "united-kingdom-city-ground",
-      "name": "City Ground",
-      "built": 1898,
-      "yearDisplay": "1898",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.94,
-      "lng": -1.132778,
-      "location": "United Kingdom, Europe",
-      "condition": "Association football stadium in West Bridgford, England",
-      "summary": "City Ground — Association football stadium in West Bridgford, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/City_Ground",
-      "notability": 81
-    },
-    {
       "id": "united-kingdom-cornwall-and-west-devon-mining-landscape",
       "name": "Cornwall and West Devon Mining Landscape",
       "built": 1850,
@@ -2224,68 +2626,6 @@
       "summary": "Cornwall and West Devon Mining Landscape — UNESCO World Heritage Site · Mining landscape in Cornwall and Devon, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cornwall_and_West_Devon_Mining_Landscape",
       "notability": 83
-    },
-    {
-      "id": "united-kingdom-cutty-sark",
-      "name": "Cutty Sark",
-      "built": 1869,
-      "yearDisplay": "1869",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.482778,
-      "lng": -0.009722,
-      "location": "United Kingdom, Europe",
-      "condition": "British clipper ship",
-      "summary": "Cutty Sark — British clipper ship in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cutty_Sark",
-      "notability": 95
-    },
-    {
-      "id": "united-kingdom-derwent-valley-mills",
-      "name": "Derwent Valley Mills",
-      "built": 1771,
-      "yearDisplay": "1771",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 53.108,
-      "lng": -1.556,
-      "location": "United Kingdom, Europe",
-      "condition": "World Heritage Site, where water-powered cotton-spinning mills were first built in the UK",
-      "summary": "Derwent Valley Mills — World Heritage Site, where water-powered cotton-spinning mills were first built in the UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derwent_Valley_Mills",
-      "notability": 86
-    },
-    {
-      "id": "united-kingdom-donington-park",
-      "name": "Donington Park",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.829167,
-      "lng": -1.375,
-      "location": "United Kingdom, Europe",
-      "condition": "Motorsport circuit in England",
-      "summary": "Donington Park — Motorsport circuit in England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Donington_Park",
-      "notability": 72
     },
     {
       "id": "united-kingdom-fleet-street",
@@ -2308,48 +2648,6 @@
       "notability": 76
     },
     {
-      "id": "united-kingdom-giant-s-causeway",
-      "name": "Giant's Causeway",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 55.240833,
-      "lng": -6.511667,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Rock formation on the Antrim coast of Northern Ireland",
-      "summary": "Giant's Causeway — UNESCO World Heritage Site · Rock formation on the Antrim coast of Northern Ireland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giant's_Causeway",
-      "notability": 144
-    },
-    {
-      "id": "united-kingdom-goodison-park",
-      "name": "Goodison Park",
-      "built": 1892,
-      "yearDisplay": "1892",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.438889,
-      "lng": -2.966389,
-      "location": "United Kingdom, Europe",
-      "condition": "Football stadium in Walton, Liverpool, England",
-      "summary": "Goodison Park — Football stadium in Walton, Liverpool, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goodison_Park",
-      "notability": 104
-    },
-    {
       "id": "united-kingdom-green-park",
       "name": "Green Park",
       "built": 1850,
@@ -2369,68 +2667,6 @@
       "summary": "Green Park — One of the Royal Parks of London in the United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Park",
       "notability": 74
-    },
-    {
-      "id": "united-kingdom-hms-belfast",
-      "name": "HMS Belfast",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.506667,
-      "lng": -0.081389,
-      "location": "United Kingdom, Europe",
-      "condition": "1938 Edinburgh-class light cruiser",
-      "summary": "HMS Belfast — 1938 Edinburgh-class light cruiser in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/HMS_Belfast",
-      "notability": 76
-    },
-    {
-      "id": "united-kingdom-hms-victory",
-      "name": "HMS Victory",
-      "built": 1765,
-      "yearDisplay": "1765",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 50.801756,
-      "lng": -1.1096,
-      "location": "United Kingdom, Europe",
-      "condition": "1765 first-rate ship of the line",
-      "summary": "HMS Victory — 1765 first-rate ship of the line in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/HMS_Victory",
-      "notability": 88
-    },
-    {
-      "id": "united-kingdom-hampden-park",
-      "name": "Hampden Park",
-      "built": 1903,
-      "yearDisplay": "1903",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 55.825864,
-      "lng": -4.252003,
-      "location": "United Kingdom, Europe",
-      "condition": "Association football stadium in Glasgow, Scotland, UK",
-      "summary": "Hampden Park — Association football stadium in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hampden_Park",
-      "notability": 98
     },
     {
       "id": "united-kingdom-hampstead-heath",
@@ -2475,111 +2711,6 @@
       "notability": 89
     },
     {
-      "id": "united-kingdom-highclere-castle",
-      "name": "Highclere Castle",
-      "built": 1842,
-      "yearDisplay": "1842",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.3267,
-      "lng": -1.36139,
-      "location": "United Kingdom, Europe",
-      "condition": "Country house in Hampshire, England, UK",
-      "summary": "Highclere Castle — Country house in Hampshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Highclere_Castle",
-      "notability": 75
-    },
-    {
-      "id": "united-kingdom-holyrood-palace",
-      "name": "Holyrood Palace",
-      "built": 1678,
-      "yearDisplay": "1671–1678",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 55.9527,
-      "lng": -3.17229,
-      "location": "United Kingdom, Europe",
-      "condition": "Official residence of the British monarch in Scotland",
-      "summary": "Holyrood Palace — Official residence of the British monarch in Scotland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holyrood_Palace",
-      "notability": 87
-    },
-    {
-      "id": "united-kingdom-hyde-park",
-      "name": "Hyde Park",
-      "aliases": "Hyde Park, London",
-      "built": 1637,
-      "yearDisplay": "1637",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.508611,
-      "lng": -0.163611,
-      "location": "United Kingdom, Europe",
-      "condition": "Royal Park in London, England, UK",
-      "summary": "Hyde Park — Royal Park in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
-      "notability": 107
-    },
-    {
-      "id": "united-kingdom-jodrell-bank-observatory",
-      "name": "Jodrell Bank Observatory",
-      "built": 1945,
-      "yearDisplay": "1945",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.23625,
-      "lng": -2.307139,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Astronomical observatory in Cheshire, England, UK",
-      "summary": "Jodrell Bank Observatory — UNESCO World Heritage Site · Astronomical observatory in Cheshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jodrell_Bank_Observatory",
-      "notability": 98
-    },
-    {
-      "id": "united-kingdom-jurassic-coast",
-      "name": "Jurassic Coast",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 50.705556,
-      "lng": -2.989889,
-      "location": "United Kingdom, Europe",
-      "condition": "World Heritage Site in England",
-      "summary": "Jurassic Coast — World Heritage Site in England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jurassic_Coast",
-      "notability": 106
-    },
-    {
       "id": "united-kingdom-kensington-gardens",
       "name": "Kensington Gardens",
       "built": 1850,
@@ -2599,27 +2730,6 @@
       "summary": "Kensington Gardens — Park in London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kensington_Gardens",
       "notability": 74
-    },
-    {
-      "id": "united-kingdom-kew-gardens",
-      "name": "Kew Gardens",
-      "built": 1759,
-      "yearDisplay": "1759",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.478889,
-      "lng": -0.293611,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames",
-      "summary": "Kew Gardens — UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kew_Gardens",
-      "notability": 116
     },
     {
       "id": "united-kingdom-liverpool-maritime-mercantile-city",
@@ -2643,130 +2753,6 @@
       "notability": 75
     },
     {
-      "id": "united-kingdom-london-wall",
-      "name": "London Wall",
-      "built": 200,
-      "yearDisplay": "c. 200",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 51.5175,
-      "lng": -0.096944,
-      "location": "United Kingdom, Europe",
-      "condition": "Ancient defensive wall built by the Romans around Londinium",
-      "summary": "London Wall — Ancient defensive wall built by the Romans around Londinium in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/London_Wall",
-      "notability": 72
-    },
-    {
-      "id": "united-kingdom-manchester-arena",
-      "name": "Manchester Arena",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.488056,
-      "lng": -2.243889,
-      "location": "United Kingdom, Europe",
-      "condition": "Event arena in Manchester, England",
-      "summary": "Manchester Arena — Event arena in Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manchester_Arena",
-      "notability": 78
-    },
-    {
-      "id": "united-kingdom-mary-rose",
-      "name": "Mary Rose",
-      "built": 1512,
-      "yearDisplay": "1512",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 50.799722,
-      "lng": -1.106667,
-      "location": "United Kingdom, Europe",
-      "condition": "1511 carrack warship",
-      "summary": "Mary Rose — 1511 carrack warship in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_Rose",
-      "notability": 79
-    },
-    {
-      "id": "united-kingdom-menai-suspension-bridge",
-      "name": "Menai Suspension Bridge",
-      "built": 1826,
-      "yearDisplay": "1826",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.220139,
-      "lng": -4.163125,
-      "location": "United Kingdom, Europe",
-      "condition": "Bridge between Anglesey and mainland Wales",
-      "summary": "Menai Suspension Bridge — Bridge between Anglesey and mainland Wales.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menai_Suspension_Bridge",
-      "notability": 82
-    },
-    {
-      "id": "united-kingdom-new-lanark",
-      "name": "New Lanark",
-      "built": 1786,
-      "yearDisplay": "1786",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 55.663611,
-      "lng": -3.781389,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Village in South Lanarkshire, Scotland, UK",
-      "summary": "New Lanark — UNESCO World Heritage Site · Village in South Lanarkshire, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Lanark",
-      "notability": 100
-    },
-    {
-      "id": "united-kingdom-old-trafford",
-      "name": "Old Trafford",
-      "built": 1910,
-      "yearDisplay": "1910",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.463056,
-      "lng": -2.291389,
-      "location": "United Kingdom, Europe",
-      "condition": "Football stadium in Manchester, England",
-      "summary": "Old Trafford — Football stadium in Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Trafford",
-      "notability": 129
-    },
-    {
       "id": "united-kingdom-oxford-street",
       "name": "Oxford Street",
       "built": 1850,
@@ -2785,238 +2771,6 @@
       "summary": "Oxford Street — Major road in the City of Westminster in London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Street",
       "notability": 84
-    },
-    {
-      "id": "united-kingdom-palace-of-westminster",
-      "name": "Palace of Westminster",
-      "built": 1876,
-      "yearDisplay": "1840–1876",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.499444,
-      "lng": -0.124167,
-      "location": "United Kingdom, Europe",
-      "condition": "Meeting place of the Parliament of the United Kingdom, located in London, England, UK",
-      "summary": "Palace of Westminster — Meeting place of the Parliament of the United Kingdom, located in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
-      "notability": 141
-    },
-    {
-      "id": "united-kingdom-pontcysyllte-aqueduct",
-      "name": "Pontcysyllte Aqueduct",
-      "built": 1805,
-      "yearDisplay": "1805",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 52.9702,
-      "lng": -3.08782,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Navigable aqueduct in Wales",
-      "summary": "Pontcysyllte Aqueduct — UNESCO World Heritage Site · Navigable aqueduct in Wales.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pontcysyllte_Aqueduct",
-      "notability": 104
-    },
-    {
-      "id": "united-kingdom-regent-s-park",
-      "name": "Regent's Park",
-      "built": 1835,
-      "yearDisplay": "1835",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.532222,
-      "lng": -0.156667,
-      "location": "United Kingdom, Europe",
-      "condition": "Royal Park of London, England, UK",
-      "summary": "Regent's Park — Royal Park of London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Regent's_Park",
-      "notability": 83
-    },
-    {
-      "id": "united-kingdom-ring-of-brodgar",
-      "name": "Ring of Brodgar",
-      "built": -2250,
-      "yearDisplay": "c. 2250 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 59.001482,
-      "lng": -3.229723,
-      "location": "United Kingdom, Europe",
-      "condition": "Neolithic henge and stone circle on Mainland, Orkney, Scotland",
-      "summary": "Ring of Brodgar — Neolithic henge and stone circle on Mainland, Orkney, Scotland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ring_of_Brodgar",
-      "notability": 72
-    },
-    {
-      "id": "united-kingdom-royal-botanic-gardens-kew",
-      "name": "Royal Botanic Gardens, Kew",
-      "built": 1759,
-      "yearDisplay": "1759",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.478694,
-      "lng": -0.295611,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Government botanical research institute in the UK",
-      "summary": "Royal Botanic Gardens, Kew — UNESCO World Heritage Site · Government botanical research institute in the UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew",
-      "notability": 90
-    },
-    {
-      "id": "united-kingdom-royal-exchange",
-      "name": "Royal Exchange",
-      "aliases": "Royal Exchange, London",
-      "built": 1844,
-      "yearDisplay": "1844",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.513611,
-      "lng": -0.087222,
-      "location": "United Kingdom, Europe",
-      "condition": "Commercial building in London (built 1571, rebuilt 1844)",
-      "summary": "Royal Exchange — Commercial building in London (built 1571, rebuilt 1844) in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
-      "notability": 71
-    },
-    {
-      "id": "united-kingdom-saltaire",
-      "name": "Saltaire",
-      "built": 1851,
-      "yearDisplay": "1851",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 53.83717,
-      "lng": -1.79026,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Victorian model village located in Shipley, City of Bradford Metropolitan District, West Yorkshire, England, UK",
-      "summary": "Saltaire — UNESCO World Heritage Site · Victorian model village located in Shipley, City of Bradford Metropolitan District, West Yorkshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saltaire",
-      "notability": 98
-    },
-    {
-      "id": "united-kingdom-somerset-house",
-      "name": "Somerset House",
-      "built": 1796,
-      "yearDisplay": "1776–1796",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.511111,
-      "lng": -0.117778,
-      "location": "United Kingdom, Europe",
-      "condition": "Building on the Strand, London",
-      "summary": "Somerset House — Building on the Strand, London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Somerset_House",
-      "notability": 83
-    },
-    {
-      "id": "united-kingdom-st-kilda",
-      "name": "St Kilda",
-      "aliases": "St Kilda, Scotland",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 57.815,
-      "lng": -8.5875,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Archipelago in Outer Hebrides, Scotland, United Kingdom",
-      "summary": "St Kilda — UNESCO World Heritage Site · Archipelago in Outer Hebrides, Scotland, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Kilda,_Scotland",
-      "notability": 119
-    },
-    {
-      "id": "united-kingdom-stadium-of-light",
-      "name": "Stadium of Light",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 54.914429,
-      "lng": -1.388173,
-      "location": "United Kingdom, Europe",
-      "condition": "Football stadium in Sunderland, England",
-      "summary": "Stadium of Light — Football stadium in Sunderland, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadium_of_Light",
-      "notability": 91
-    },
-    {
-      "id": "united-kingdom-stirling-castle",
-      "name": "Stirling Castle",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 56.123889,
-      "lng": -3.947778,
-      "location": "United Kingdom, Europe",
-      "condition": "Castle in Stirling, Scotland, UK",
-      "summary": "Stirling Castle — Castle in Stirling, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stirling_Castle",
-      "notability": 90
     },
     {
       "id": "united-kingdom-stonehenge-avebury-and-associated-sites",
@@ -3061,151 +2815,6 @@
       "notability": 73
     },
     {
-      "id": "united-kingdom-sutton-hoo",
-      "name": "Sutton Hoo",
-      "built": 650,
-      "yearDisplay": "7th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 52.089722,
-      "lng": 1.338889,
-      "location": "United Kingdom, Europe",
-      "condition": "Archaeological site near Woodbridge, Suffolk, England, UK",
-      "summary": "Sutton Hoo — Archaeological site near Woodbridge, Suffolk, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sutton_Hoo",
-      "notability": 90
-    },
-    {
-      "id": "united-kingdom-the-shard",
-      "name": "The Shard",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.504444,
-      "lng": -0.086667,
-      "location": "United Kingdom, Europe",
-      "condition": "Skyscraper in London, England",
-      "summary": "The Shard — Skyscraper in London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Shard",
-      "notability": 105
-    },
-    {
-      "id": "united-kingdom-tottenham-hotspur-stadium",
-      "name": "Tottenham Hotspur Stadium",
-      "built": 2019,
-      "yearDisplay": "2019",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.604444,
-      "lng": -0.066389,
-      "location": "United Kingdom, Europe",
-      "condition": "Stadium in London, England",
-      "summary": "Tottenham Hotspur Stadium — Stadium in London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
-      "notability": 90
-    },
-    {
-      "id": "united-kingdom-urquhart-castle",
-      "name": "Urquhart Castle",
-      "built": 1250,
-      "yearDisplay": "13th–16th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 57.324,
-      "lng": -4.442,
-      "location": "United Kingdom, Europe",
-      "condition": "Castle that sits beside Loch Ness",
-      "summary": "Urquhart Castle — Castle that sits beside Loch Ness in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Urquhart_Castle",
-      "notability": 70
-    },
-    {
-      "id": "united-kingdom-waterloo-bridge",
-      "name": "Waterloo Bridge",
-      "built": 1817,
-      "yearDisplay": "1817",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.508611,
-      "lng": -0.116944,
-      "location": "United Kingdom, Europe",
-      "condition": "Bridge in London, England, UK",
-      "summary": "Waterloo Bridge — Bridge in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
-      "notability": 81
-    },
-    {
-      "id": "united-kingdom-wembley-arena",
-      "name": "Wembley Arena",
-      "built": 1934,
-      "yearDisplay": "1934",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.558081,
-      "lng": -0.282773,
-      "location": "United Kingdom, Europe",
-      "condition": "Indoor arena adjacent to Wembley Stadium in Wembley, London",
-      "summary": "Wembley Arena — Indoor arena adjacent to Wembley Stadium in Wembley, London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Arena",
-      "notability": 76
-    },
-    {
-      "id": "united-kingdom-westminster-bridge",
-      "name": "Westminster Bridge",
-      "built": 1750,
-      "yearDisplay": "1750",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.500833,
-      "lng": -0.121944,
-      "location": "United Kingdom, Europe",
-      "condition": "Bridge over the River Thames in London",
-      "summary": "Westminster Bridge — Bridge over the River Thames in London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westminster_Bridge",
-      "notability": 88
-    },
-    {
       "id": "united-kingdom-whitehall",
       "name": "Whitehall",
       "built": 1850,
@@ -3226,25 +2835,66 @@
       "notability": 86
     },
     {
-      "id": "united-kingdom-borders-of-the-roman-empire",
-      "name": "Borders of the Roman Empire",
-      "built": 150,
-      "yearDisplay": "2nd century",
+      "id": "united-kingdom-osborne-house",
+      "name": "Osborne House",
+      "built": 1851,
+      "yearDisplay": "1851",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "ancient",
-      "lat": 54.992611,
-      "lng": -2.601,
+      "era": "industrial",
+      "lat": 50.75053,
+      "lng": -1.27005,
       "location": "United Kingdom, Europe",
-      "condition": "World heritage site (limes in Germany and UK)",
-      "summary": "Borders of the Roman Empire — World heritage site (limes in Germany and UK).",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Borders_of_the_Roman_Empire",
-      "notability": 71
+      "condition": "Former royal residence in East Cowes, Isle of Wight, England, UK",
+      "summary": "Osborne House — Former royal residence in East Cowes, Isle of Wight, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osborne_House",
+      "notability": 86
+    },
+    {
+      "id": "united-kingdom-saltaire",
+      "name": "Saltaire",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.83717,
+      "lng": -1.79026,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Victorian model village located in Shipley, City of Bradford Metropolitan District, West Yorkshire, England, UK",
+      "summary": "Saltaire — UNESCO World Heritage Site · Victorian model village located in Shipley, City of Bradford Metropolitan District, West Yorkshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saltaire",
+      "notability": 98
+    },
+    {
+      "id": "united-kingdom-the-crystal-palace",
+      "name": "The Crystal Palace",
+      "built": 1851,
+      "yearDisplay": "1851",
+      "ruinedYear": 1936,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 51.422294,
+      "lng": -0.075789,
+      "location": "United Kingdom, Europe",
+      "condition": "Glass and iron hall of the Great Exhibition in London, burnt down in 1936",
+      "summary": "The Crystal Palace — Glass and iron hall of the Great Exhibition in London, burnt down in 1936 in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Crystal_Palace",
+      "notability": 84
     },
     {
       "id": "united-kingdom-victoria-and-albert-museum",
@@ -3289,6 +2939,27 @@
       "notability": 77
     },
     {
+      "id": "united-kingdom-balmoral-castle",
+      "name": "Balmoral Castle",
+      "built": 1856,
+      "yearDisplay": "1856",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 57.0407,
+      "lng": -3.23016,
+      "location": "United Kingdom, Europe",
+      "condition": "Estate house in Royal Deeside, Aberdeenshire, Scotland, UK",
+      "summary": "Balmoral Castle — Estate house in Royal Deeside, Aberdeenshire, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Balmoral_Castle",
+      "notability": 110
+    },
+    {
       "id": "united-kingdom-national-portrait-gallery",
       "name": "National Portrait Gallery",
       "aliases": "National Portrait Gallery, London",
@@ -3309,6 +2980,27 @@
       "summary": "National Portrait Gallery — Art museum in London, England, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Portrait_Gallery,_London",
       "notability": 94
+    },
+    {
+      "id": "united-kingdom-big-ben",
+      "name": "Big Ben",
+      "built": 1859,
+      "yearDisplay": "1859",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.50067,
+      "lng": -0.12457,
+      "location": "United Kingdom, Europe",
+      "condition": "Tower of the Palace of Westminster, London containing the bell Big Ben",
+      "summary": "Big Ben — Tower of the Palace of Westminster, London containing the bell Big Ben in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Ben",
+      "notability": 135
     },
     {
       "id": "united-kingdom-scottish-national-gallery",
@@ -3374,6 +3066,27 @@
       "notability": 87
     },
     {
+      "id": "united-kingdom-cutty-sark",
+      "name": "Cutty Sark",
+      "built": 1869,
+      "yearDisplay": "1869",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.482778,
+      "lng": -0.009722,
+      "location": "United Kingdom, Europe",
+      "condition": "British clipper ship",
+      "summary": "Cutty Sark — British clipper ship in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cutty_Sark",
+      "notability": 95
+    },
+    {
       "id": "united-kingdom-royal-albert-hall",
       "name": "Royal Albert Hall",
       "built": 1871,
@@ -3435,6 +3148,27 @@
       "summary": "Alexandra Palace — Entertainment venue in Alexandra Park, London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexandra_Palace",
       "notability": 75
+    },
+    {
+      "id": "united-kingdom-palace-of-westminster",
+      "name": "Palace of Westminster",
+      "built": 1876,
+      "yearDisplay": "1840–1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.499444,
+      "lng": -0.124167,
+      "location": "United Kingdom, Europe",
+      "condition": "Meeting place of the Parliament of the United Kingdom, located in London, England, UK",
+      "summary": "Palace of Westminster — Meeting place of the Parliament of the United Kingdom, located in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+      "notability": 141
     },
     {
       "id": "united-kingdom-bletchley-park",
@@ -3606,27 +3340,6 @@
       "notability": 76
     },
     {
-      "id": "united-kingdom-tower-bridge",
-      "name": "Tower Bridge",
-      "built": 1894,
-      "yearDisplay": "1894",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 51.505556,
-      "lng": -0.075278,
-      "location": "United Kingdom, Europe",
-      "condition": "Bascule and suspension bridge in London",
-      "summary": "Tower Bridge — Bascule and suspension bridge in London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_Bridge",
-      "notability": 139
-    },
-    {
       "id": "united-kingdom-molineux-stadium",
       "name": "Molineux Stadium",
       "built": 1889,
@@ -3690,6 +3403,27 @@
       "notability": 120
     },
     {
+      "id": "united-kingdom-goodison-park",
+      "name": "Goodison Park",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.438889,
+      "lng": -2.966389,
+      "location": "United Kingdom, Europe",
+      "condition": "Football stadium in Walton, Liverpool, England",
+      "summary": "Goodison Park — Football stadium in Walton, Liverpool, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Goodison_Park",
+      "notability": 104
+    },
+    {
       "id": "united-kingdom-celtic-park",
       "name": "Celtic Park",
       "built": 1892,
@@ -3730,6 +3464,27 @@
       "summary": "St James’ Park — Football stadium in Newcastle upon Tyne, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_James'_Park",
       "notability": 100
+    },
+    {
+      "id": "united-kingdom-tower-bridge",
+      "name": "Tower Bridge",
+      "built": 1894,
+      "yearDisplay": "1894",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.505556,
+      "lng": -0.075278,
+      "location": "United Kingdom, Europe",
+      "condition": "Bascule and suspension bridge in London",
+      "summary": "Tower Bridge — Bascule and suspension bridge in London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_Bridge",
+      "notability": 139
     },
     {
       "id": "united-kingdom-blackpool-tower",
@@ -3837,6 +3592,27 @@
       "notability": 79
     },
     {
+      "id": "united-kingdom-city-ground",
+      "name": "City Ground",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.94,
+      "lng": -1.132778,
+      "location": "United Kingdom, Europe",
+      "condition": "Association football stadium in West Bridgford, England",
+      "summary": "City Ground — Association football stadium in West Bridgford, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/City_Ground",
+      "notability": 81
+    },
+    {
       "id": "united-kingdom-hillsborough-stadium",
       "name": "Hillsborough Stadium",
       "built": 1899,
@@ -3941,6 +3717,26 @@
       "notability": 71
     },
     {
+      "id": "united-kingdom-hampden-park",
+      "name": "Hampden Park",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 55.825864,
+      "lng": -4.252003,
+      "location": "United Kingdom, Europe",
+      "condition": "Association football stadium in Glasgow, Scotland, UK",
+      "summary": "Hampden Park — Association football stadium in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hampden_Park",
+      "notability": 98
+    },
+    {
       "id": "united-kingdom-windsor-park",
       "name": "Windsor Park",
       "built": 1903,
@@ -4003,6 +3799,26 @@
       "notability": 75
     },
     {
+      "id": "united-kingdom-grytviken",
+      "name": "Grytviken",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -54.281472,
+      "lng": -36.508028,
+      "location": "United Kingdom, Europe",
+      "condition": "Abandoned whaling station where Ernest Shackleton is buried",
+      "summary": "Grytviken — Abandoned whaling station where Ernest Shackleton is buried in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grytviken",
+      "notability": 90
+    },
+    {
       "id": "united-kingdom-st-andrew-s",
       "name": "St Andrew's",
       "built": 1906,
@@ -4062,6 +3878,26 @@
       "summary": "Science Museum — Science museum in London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Science_Museum,_London",
       "notability": 82
+    },
+    {
+      "id": "united-kingdom-old-trafford",
+      "name": "Old Trafford",
+      "built": 1910,
+      "yearDisplay": "1910",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.463056,
+      "lng": -2.291389,
+      "location": "United Kingdom, Europe",
+      "condition": "Football stadium in Manchester, England",
+      "summary": "Old Trafford — Football stadium in Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Trafford",
+      "notability": 129
     },
     {
       "id": "united-kingdom-dean-court",
@@ -4146,6 +3982,26 @@
       "notability": 74
     },
     {
+      "id": "united-kingdom-old-wembley-stadium",
+      "name": "Old Wembley Stadium",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": 2003,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 51.555556,
+      "lng": -0.279722,
+      "location": "United Kingdom, Europe",
+      "condition": "Former stadium in London",
+      "summary": "Old Wembley Stadium — Former stadium in London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)",
+      "notability": 76
+    },
+    {
       "id": "united-kingdom-murrayfield-stadium",
       "name": "Murrayfield Stadium",
       "built": 1924,
@@ -4186,6 +4042,47 @@
       "notability": 95
     },
     {
+      "id": "united-kingdom-donington-park",
+      "name": "Donington Park",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 52.829167,
+      "lng": -1.375,
+      "location": "United Kingdom, Europe",
+      "condition": "Motorsport circuit in England",
+      "summary": "Donington Park — Motorsport circuit in England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Donington_Park",
+      "notability": 72
+    },
+    {
+      "id": "united-kingdom-wembley-arena",
+      "name": "Wembley Arena",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.558081,
+      "lng": -0.282773,
+      "location": "United Kingdom, Europe",
+      "condition": "Indoor arena adjacent to Wembley Stadium in Wembley, London",
+      "summary": "Wembley Arena — Indoor arena adjacent to Wembley Stadium in Wembley, London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Arena",
+      "notability": 76
+    },
+    {
       "id": "united-kingdom-carrow-road",
       "name": "Carrow Road",
       "built": 1935,
@@ -4206,6 +4103,47 @@
       "notability": 76
     },
     {
+      "id": "united-kingdom-hms-belfast",
+      "name": "HMS Belfast",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 51.506667,
+      "lng": -0.081389,
+      "location": "United Kingdom, Europe",
+      "condition": "1938 Edinburgh-class light cruiser",
+      "summary": "HMS Belfast — 1938 Edinburgh-class light cruiser in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/HMS_Belfast",
+      "notability": 76
+    },
+    {
+      "id": "united-kingdom-jodrell-bank-observatory",
+      "name": "Jodrell Bank Observatory",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 53.23625,
+      "lng": -2.307139,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Astronomical observatory in Cheshire, England, UK",
+      "summary": "Jodrell Bank Observatory — UNESCO World Heritage Site · Astronomical observatory in Cheshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jodrell_Bank_Observatory",
+      "notability": 98
+    },
+    {
       "id": "united-kingdom-silverstone-circuit",
       "name": "Silverstone Circuit",
       "built": 1947,
@@ -4224,6 +4162,90 @@
       "summary": "Silverstone Circuit — Motor racing circuit on the Buckinghamshire and Northamptonshire border, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Silverstone_Circuit",
       "notability": 88
+    },
+    {
+      "id": "united-kingdom-brands-hatch",
+      "name": "Brands Hatch",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.356667,
+      "lng": 0.2625,
+      "location": "United Kingdom, Europe",
+      "condition": "Motor racing circuit in Kent, England",
+      "summary": "Brands Hatch — Motor racing circuit in Kent, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brands_Hatch",
+      "notability": 73
+    },
+    {
+      "id": "united-kingdom-giant-s-causeway",
+      "name": "Giant's Causeway",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 55.240833,
+      "lng": -6.511667,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Rock formation on the Antrim coast of Northern Ireland",
+      "summary": "Giant's Causeway — UNESCO World Heritage Site · Rock formation on the Antrim coast of Northern Ireland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giant's_Causeway",
+      "notability": 144
+    },
+    {
+      "id": "united-kingdom-jurassic-coast",
+      "name": "Jurassic Coast",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 50.705556,
+      "lng": -2.989889,
+      "location": "United Kingdom, Europe",
+      "condition": "World Heritage Site in England",
+      "summary": "Jurassic Coast — World Heritage Site in England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jurassic_Coast",
+      "notability": 106
+    },
+    {
+      "id": "united-kingdom-st-kilda",
+      "name": "St Kilda",
+      "aliases": "St Kilda, Scotland",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 57.815,
+      "lng": -8.5875,
+      "location": "United Kingdom, Europe",
+      "condition": "UNESCO World Heritage Site · Archipelago in Outer Hebrides, Scotland, United Kingdom",
+      "summary": "St Kilda — UNESCO World Heritage Site · Archipelago in Outer Hebrides, Scotland, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Kilda,_Scotland",
+      "notability": 119
     },
     {
       "id": "united-kingdom-arthur-s-seat",
@@ -4587,27 +4609,6 @@
       "notability": 129
     },
     {
-      "id": "united-kingdom-liverpool-metropolitan-cathedral",
-      "name": "Liverpool Metropolitan Cathedral",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 53.404722,
-      "lng": -2.968889,
-      "location": "United Kingdom, Europe",
-      "condition": "Catholic cathedral. seat of the Archbishop of Liverpool in England",
-      "summary": "Liverpool Metropolitan Cathedral — Catholic cathedral. seat of the Archbishop of Liverpool in England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liverpool_Metropolitan_Cathedral",
-      "notability": 72
-    },
-    {
       "id": "united-kingdom-royal-national-theatre",
       "name": "Royal National Theatre",
       "built": 1963,
@@ -4667,6 +4668,27 @@
       "summary": "Severn Bridge — Suspension bridge in Gloucestershire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Severn_Bridge",
       "notability": 75
+    },
+    {
+      "id": "united-kingdom-liverpool-metropolitan-cathedral",
+      "name": "Liverpool Metropolitan Cathedral",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.404722,
+      "lng": -2.968889,
+      "location": "United Kingdom, Europe",
+      "condition": "Catholic cathedral. seat of the Archbishop of Liverpool in England",
+      "summary": "Liverpool Metropolitan Cathedral — Catholic cathedral. seat of the Archbishop of Liverpool in England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liverpool_Metropolitan_Cathedral",
+      "notability": 72
     },
     {
       "id": "united-kingdom-british-library",
@@ -4773,6 +4795,26 @@
       "notability": 72
     },
     {
+      "id": "united-kingdom-canary-wharf",
+      "name": "Canary Wharf",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.505,
+      "lng": -0.019444,
+      "location": "United Kingdom, Europe",
+      "condition": "Business district with skyscrapers in London",
+      "summary": "Canary Wharf — Business district with skyscrapers in London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Canary_Wharf",
+      "notability": 78
+    },
+    {
       "id": "united-kingdom-channel-tunnel",
       "name": "Channel Tunnel",
       "built": 1993,
@@ -4791,10 +4833,10 @@
       "notability": 135
     },
     {
-      "id": "united-kingdom-angel-of-the-north",
-      "name": "Angel of the North",
-      "built": 1998,
-      "yearDisplay": "1998",
+      "id": "united-kingdom-manchester-arena",
+      "name": "Manchester Arena",
+      "built": 1995,
+      "yearDisplay": "1995",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -4802,13 +4844,13 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 54.914111,
-      "lng": -1.589417,
+      "lat": 53.488056,
+      "lng": -2.243889,
       "location": "United Kingdom, Europe",
-      "condition": "Sculpture by Antony Gormley",
-      "summary": "Angel of the North — Sculpture by Antony Gormley in the United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angel_of_the_North",
-      "notability": 71
+      "condition": "Event arena in Manchester, England",
+      "summary": "Manchester Arena — Event arena in Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Manchester_Arena",
+      "notability": 78
     },
     {
       "id": "united-kingdom-riverside-stadium",
@@ -4851,6 +4893,26 @@
       "notability": 75
     },
     {
+      "id": "united-kingdom-stadium-of-light",
+      "name": "Stadium of Light",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 54.914429,
+      "lng": -1.388173,
+      "location": "United Kingdom, Europe",
+      "condition": "Football stadium in Sunderland, England",
+      "summary": "Stadium of Light — Football stadium in Sunderland, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadium_of_Light",
+      "notability": 91
+    },
+    {
       "id": "united-kingdom-britannia-stadium",
       "name": "Britannia Stadium",
       "aliases": "Bet365 Stadium",
@@ -4872,26 +4934,6 @@
       "notability": 82
     },
     {
-      "id": "united-kingdom-millennium-stadium",
-      "name": "Millennium Stadium",
-      "built": 1999,
-      "yearDisplay": "1997–1999",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.478056,
-      "lng": -3.1825,
-      "location": "United Kingdom, Europe",
-      "condition": "National stadium of Wales",
-      "summary": "Millennium Stadium — National stadium of Wales.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Millennium_Stadium",
-      "notability": 94
-    },
-    {
       "id": "united-kingdom-pride-park-stadium",
       "name": "Pride Park Stadium",
       "built": 1997,
@@ -4909,6 +4951,26 @@
       "condition": "Football stadium",
       "summary": "Pride Park Stadium — Football stadium in the United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pride_Park_Stadium",
+      "notability": 71
+    },
+    {
+      "id": "united-kingdom-angel-of-the-north",
+      "name": "Angel of the North",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 54.914111,
+      "lng": -1.589417,
+      "location": "United Kingdom, Europe",
+      "condition": "Sculpture by Antony Gormley",
+      "summary": "Angel of the North — Sculpture by Antony Gormley in the United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angel_of_the_North",
       "notability": 71
     },
     {
@@ -4932,10 +4994,10 @@
       "notability": 120
     },
     {
-      "id": "united-kingdom-etihad-stadium",
-      "name": "Etihad Stadium",
-      "built": 2002,
-      "yearDisplay": "2002",
+      "id": "united-kingdom-millennium-stadium",
+      "name": "Millennium Stadium",
+      "built": 1999,
+      "yearDisplay": "1997–1999",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -4943,13 +5005,13 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 53.483056,
-      "lng": -2.200278,
+      "lat": 51.478056,
+      "lng": -3.1825,
       "location": "United Kingdom, Europe",
-      "condition": "Stadium in Manchester, England",
-      "summary": "Etihad Stadium — Stadium in Manchester, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etihad_Stadium",
-      "notability": 108
+      "condition": "National stadium of Wales",
+      "summary": "Millennium Stadium — National stadium of Wales.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Millennium_Stadium",
+      "notability": 94
     },
     {
       "id": "united-kingdom-eden-project",
@@ -5034,6 +5096,26 @@
       "notability": 85
     },
     {
+      "id": "united-kingdom-etihad-stadium",
+      "name": "Etihad Stadium",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 53.483056,
+      "lng": -2.200278,
+      "location": "United Kingdom, Europe",
+      "condition": "Stadium in Manchester, England",
+      "summary": "Etihad Stadium — Stadium in Manchester, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Etihad_Stadium",
+      "notability": 108
+    },
+    {
       "id": "united-kingdom-mkm-stadium",
       "name": "MKM Stadium",
       "built": 2002,
@@ -5052,47 +5134,6 @@
       "summary": "MKM Stadium — Association football and rugby league stadium in Kingston upon Hull, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/MKM_Stadium",
       "notability": 77
-    },
-    {
-      "id": "united-kingdom-wembley-stadium",
-      "name": "Wembley Stadium",
-      "built": 2007,
-      "yearDisplay": "2003–2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.555556,
-      "lng": -0.279444,
-      "location": "United Kingdom, Europe",
-      "condition": "Stadium in London, England",
-      "summary": "Wembley Stadium — Stadium in London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Stadium",
-      "notability": 125
-    },
-    {
-      "id": "united-kingdom-liberty-stadium",
-      "name": "Liberty Stadium",
-      "aliases": "Swansea.com Stadium",
-      "built": 2005,
-      "yearDisplay": "2005",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.6422,
-      "lng": -3.9351,
-      "location": "United Kingdom, Europe",
-      "condition": "Stadium in Wales",
-      "summary": "Liberty Stadium — Stadium in Wales.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Swansea.com_Stadium",
-      "notability": 78
     },
     {
       "id": "united-kingdom-30-st-mary-axe",
@@ -5114,6 +5155,27 @@
       "summary": "The Gherkin — Skyscraper in London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Gherkin",
       "notability": 91
+    },
+    {
+      "id": "united-kingdom-liberty-stadium",
+      "name": "Liberty Stadium",
+      "aliases": "Swansea.com Stadium",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.6422,
+      "lng": -3.9351,
+      "location": "United Kingdom, Europe",
+      "condition": "Stadium in Wales",
+      "summary": "Liberty Stadium — Stadium in Wales.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Swansea.com_Stadium",
+      "notability": 78
     },
     {
       "id": "united-kingdom-coventry-building-society-arena",
@@ -5176,10 +5238,10 @@
       "notability": 119
     },
     {
-      "id": "united-kingdom-cardiff-city-stadium",
-      "name": "Cardiff City Stadium",
-      "built": 2009,
-      "yearDisplay": "2007–2009",
+      "id": "united-kingdom-wembley-stadium",
+      "name": "Wembley Stadium",
+      "built": 2007,
+      "yearDisplay": "2003–2007",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -5187,13 +5249,13 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 51.472778,
-      "lng": -3.203056,
+      "lat": 51.555556,
+      "lng": -0.279444,
       "location": "United Kingdom, Europe",
-      "condition": "Stadium in Wales",
-      "summary": "Cardiff City Stadium — Stadium in Wales.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cardiff_City_Stadium",
-      "notability": 83
+      "condition": "Stadium in London, England",
+      "summary": "Wembley Stadium — Stadium in London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Stadium",
+      "notability": 125
     },
     {
       "id": "united-kingdom-the-o2-arena",
@@ -5214,6 +5276,26 @@
       "summary": "The O2 Arena — Indoor arena in the O2, London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_O2_Arena",
       "notability": 81
+    },
+    {
+      "id": "united-kingdom-cardiff-city-stadium",
+      "name": "Cardiff City Stadium",
+      "built": 2009,
+      "yearDisplay": "2007–2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.472778,
+      "lng": -3.203056,
+      "location": "United Kingdom, Europe",
+      "condition": "Stadium in Wales",
+      "summary": "Cardiff City Stadium — Stadium in Wales.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cardiff_City_Stadium",
+      "notability": 83
     },
     {
       "id": "united-kingdom-brighton-community-stadium",
@@ -5275,6 +5357,46 @@
       "summary": "Queen Elizabeth Olympic Park — Sporting complex in Greater London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Olympic_Park",
       "notability": 72
+    },
+    {
+      "id": "united-kingdom-the-shard",
+      "name": "The Shard",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.504444,
+      "lng": -0.086667,
+      "location": "United Kingdom, Europe",
+      "condition": "Skyscraper in London, England",
+      "summary": "The Shard — Skyscraper in London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Shard",
+      "notability": 105
+    },
+    {
+      "id": "united-kingdom-tottenham-hotspur-stadium",
+      "name": "Tottenham Hotspur Stadium",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.604444,
+      "lng": -0.066389,
+      "location": "United Kingdom, Europe",
+      "condition": "Stadium in London, England",
+      "summary": "Tottenham Hotspur Stadium — Stadium in London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
+      "notability": 90
     },
     {
       "id": "united-kingdom-brentford-community-stadium",

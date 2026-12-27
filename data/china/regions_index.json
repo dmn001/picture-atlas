@@ -12,8 +12,8 @@
       "slug": "beijing",
       "name": "Beijing",
       "nation": "North China",
-      "tagline": "North China · 50 Notable Landmarks",
-      "count": 50,
+      "tagline": "North China · 51 Notable Landmarks",
+      "count": 51,
       "area": 16200
     },
     {
@@ -36,8 +36,8 @@
       "slug": "gansu",
       "name": "Gansu",
       "nation": "Northwest China",
-      "tagline": "Northwest China · 23 Notable Landmarks",
-      "count": 23,
+      "tagline": "Northwest China · 24 Notable Landmarks",
+      "count": 24,
       "area": 405000
     },
     {
@@ -60,8 +60,8 @@
       "slug": "guizhou",
       "name": "Guizhou",
       "nation": "Southwest China",
-      "tagline": "Southwest China · 17 Notable Landmarks",
-      "count": 17,
+      "tagline": "Southwest China · 18 Notable Landmarks",
+      "count": 18,
       "area": 175000
     },
     {
@@ -220,8 +220,8 @@
       "slug": "tibet",
       "name": "Tibet",
       "nation": "Southwest China",
-      "tagline": "Southwest China · 50 Notable Landmarks",
-      "count": 50,
+      "tagline": "Southwest China · 51 Notable Landmarks",
+      "count": 51,
       "area": 1130000
     },
     {

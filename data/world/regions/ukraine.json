@@ -2,7 +2,7 @@
   "slug": "ukraine",
   "name": "Ukraine",
   "nation": "Europe",
-  "tagline": "Europe · 106 Notable Landmarks",
+  "tagline": "Europe · 108 Notable Landmarks",
   "description": "Explore 21 iconic landmarks in Ukraine (Europe) in 3D.",
   "bbox": [
     22.1318,
@@ -375,6 +375,47 @@
       "notability": 64
     },
     {
+      "id": "ukraine-kamianets-podilskyi-castle",
+      "name": "Kamianets-Podilskyi Castle",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 48.673333,
+      "lng": 26.5625,
+      "location": "Ukraine, Europe",
+      "condition": "Castle and fortress in Kamianets-Podilskyi, Ukraine",
+      "summary": "Kamianets-Podilskyi Castle — Castle and fortress in Kamianets-Podilskyi, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamianets-Podilskyi_Castle",
+      "notability": 73
+    },
+    {
+      "id": "ukraine-palanok-castle",
+      "name": "Palanok Castle",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 48.431506,
+      "lng": 22.687797,
+      "location": "Ukraine, Europe",
+      "condition": "Historic castle in the city of Mukacheve, Ukraine",
+      "summary": "Palanok Castle — Historic castle in the city of Mukacheve, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palanok_Castle",
+      "notability": 57
+    },
+    {
       "id": "ukraine-archcathedral-basilica-of-the-assumption-of-the-blessed-virg",
       "name": "Archcathedral Basilica of the Assumption of the Blessed Virgin Mary in Lwów",
       "aliases": "Cathedral Basilica of the Assumption, Lviv",
@@ -414,6 +455,26 @@
       "summary": "Sviatohirsk Lavra — Eastern Orthodox monastery in eastern Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sviatohirsk_Lavra",
       "notability": 64
+    },
+    {
+      "id": "ukraine-olesko-castle",
+      "name": "Olesko Castle",
+      "built": 1450,
+      "yearDisplay": "15th–17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 49.968336,
+      "lng": 24.900556,
+      "location": "Ukraine, Europe",
+      "condition": "15th to 17th century castle in Lviv Oblast, Ukraine",
+      "summary": "Olesko Castle — 15th to 17th century castle in Lviv Oblast, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olesko_Castle",
+      "notability": 57
     },
     {
       "aliases": "Khan's Palace",
@@ -584,6 +645,27 @@
       "notability": 89
     },
     {
+      "id": "ukraine-saint-elisabeth-fortress",
+      "name": "Saint Elisabeth Fortress",
+      "aliases": "Fortress of St. Elizabeth",
+      "built": 1754,
+      "yearDisplay": "1754",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 48.498,
+      "lng": 32.254,
+      "location": "Ukraine, Europe",
+      "condition": "Fortress in Kropyvnytskyi",
+      "summary": "Saint Elisabeth Fortress — Fortress in Kropyvnytskyi, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortress_of_St._Elizabeth",
+      "notability": 59
+    },
+    {
       "id": "ukraine-saint-george-s-cathedral",
       "name": "Saint George's Cathedral",
       "aliases": "St. George's Cathedral, Lviv",
@@ -646,25 +728,25 @@
       "notability": 49
     },
     {
-      "id": "ukraine-transfiguration-cathedral",
-      "name": "Transfiguration Cathedral",
-      "aliases": "Transfiguration Cathedral, Dnipro",
-      "built": 1835,
-      "yearDisplay": "1787–1835",
+      "id": "ukraine-historic-centre-of-odesa",
+      "name": "Historic Centre of Odesa",
+      "built": 1794,
+      "yearDisplay": "1794",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "ancient",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
-      "era": "industrial",
-      "lat": 48.458253,
-      "lng": 35.066636,
+      "era": "renaissance",
+      "lat": 46.485,
+      "lng": 30.741,
       "location": "Ukraine, Europe",
-      "condition": "Main Orthodox building located in Dnipro, Ukraine",
-      "summary": "Transfiguration Cathedral — Main Orthodox building located in Dnipro, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Dnipro",
-      "notability": 44
+      "condition": "World Heritage site in Ukraine",
+      "summary": "Historic Centre of Odesa — World Heritage site in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Odesa",
+      "notability": 84
     },
     {
       "id": "ukraine-sofiyivsky-park",
@@ -689,6 +771,48 @@
       "notability": 67
     },
     {
+      "id": "ukraine-transfiguration-cathedral",
+      "name": "Transfiguration Cathedral",
+      "aliases": "Transfiguration Cathedral, Dnipro",
+      "built": 1835,
+      "yearDisplay": "1787–1835",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.458253,
+      "lng": 35.066636,
+      "location": "Ukraine, Europe",
+      "condition": "Main Orthodox building located in Dnipro, Ukraine",
+      "summary": "Transfiguration Cathedral — Main Orthodox building located in Dnipro, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Dnipro",
+      "notability": 44
+    },
+    {
+      "id": "ukraine-maidan-nezalezhnosti",
+      "name": "Maidan Nezalezhnosti",
+      "built": 1840,
+      "yearDisplay": "1840s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 50.45025,
+      "lng": 30.523889,
+      "location": "Ukraine, Europe",
+      "condition": "Main square of Kyiv",
+      "summary": "Maidan Nezalezhnosti — Main square of Kyiv in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maidan_Nezalezhnosti",
+      "notability": 81
+    },
+    {
       "id": "ukraine-red-university-building",
       "name": "Red University Building",
       "built": 1843,
@@ -709,126 +833,6 @@
       "notability": 48
     },
     {
-      "id": "ukraine-arch-of-freedom-of-the-ukrainian-people",
-      "name": "Arch of Freedom of the Ukrainian People",
-      "built": 1982,
-      "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 50.454444,
-      "lng": 30.53,
-      "location": "Ukraine, Europe",
-      "condition": "Monument in Kyiv, Ukraine",
-      "summary": "Arch of Freedom of the Ukrainian People — Monument in Kyiv, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Freedom_of_the_Ukrainian_People",
-      "notability": 46
-    },
-    {
-      "id": "ukraine-arena-lviv",
-      "name": "Arena Lviv",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 49.775278,
-      "lng": 24.027778,
-      "location": "Ukraine, Europe",
-      "condition": "Stadium in Lviv, Ukraine",
-      "summary": "Arena Lviv — Stadium in Lviv, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Lviv",
-      "notability": 80
-    },
-    {
-      "id": "ukraine-avanhard-stadium",
-      "name": "Avanhard Stadium",
-      "built": 1986,
-      "yearDisplay": "1986",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.410583,
-      "lng": 30.054389,
-      "location": "Ukraine, Europe",
-      "condition": "Abandoned football stadium in Pripyat, Ukraine",
-      "summary": "Avanhard Stadium — Abandoned football stadium in Pripyat, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avanhard_Stadium_(Pripyat)",
-      "notability": 44
-    },
-    {
-      "id": "ukraine-chernobyl-new-safe-confinement",
-      "name": "Chernobyl New Safe Confinement",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 51.389,
-      "lng": 30.099,
-      "location": "Ukraine, Europe",
-      "condition": "Containment structure for the nuclear reactor at Chernobyl, Ukraine",
-      "summary": "Chernobyl New Safe Confinement — Containment structure for the nuclear reactor at Chernobyl, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chernobyl_New_Safe_Confinement",
-      "notability": 59
-    },
-    {
-      "id": "ukraine-donbass-arena",
-      "name": "Donbass Arena",
-      "aliases": "Donbas Arena",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.020833,
-      "lng": 37.809722,
-      "location": "Ukraine, Europe",
-      "condition": "Football stadium in Donetsk, Ukraine",
-      "summary": "Donbass Arena — Football stadium in Donetsk, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Donbas_Arena",
-      "notability": 83
-    },
-    {
-      "id": "ukraine-historic-centre-of-odesa",
-      "name": "Historic Centre of Odesa",
-      "built": 1794,
-      "yearDisplay": "1794",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 46.485,
-      "lng": 30.741,
-      "location": "Ukraine, Europe",
-      "condition": "World Heritage site in Ukraine",
-      "summary": "Historic Centre of Odesa — World Heritage site in Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Odesa",
-      "notability": 84
-    },
-    {
       "id": "ukraine-independence-monument",
       "name": "Independence Monument",
       "built": 1850,
@@ -847,47 +851,6 @@
       "summary": "Independence Monument — Victory column in Kyiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Monument_(Ukraine)",
       "notability": 52
-    },
-    {
-      "id": "ukraine-janowska-concentration-camp",
-      "name": "Janowska concentration camp",
-      "built": 1941,
-      "yearDisplay": "1941",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 49.854167,
-      "lng": 23.99,
-      "location": "Ukraine, Europe",
-      "condition": "Nazi Germany labor and transit camp in Lviv in occupied Poland (1941-1944)",
-      "summary": "Janowska concentration camp — Nazi Germany labor and transit camp in Lviv in occupied Poland (1941-1944) in Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Janowska_concentration_camp",
-      "notability": 52
-    },
-    {
-      "id": "ukraine-kamianets-podilskyi-castle",
-      "name": "Kamianets-Podilskyi Castle",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 48.673333,
-      "lng": 26.5625,
-      "location": "Ukraine, Europe",
-      "condition": "Castle and fortress in Kamianets-Podilskyi, Ukraine",
-      "summary": "Kamianets-Podilskyi Castle — Castle and fortress in Kamianets-Podilskyi, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamianets-Podilskyi_Castle",
-      "notability": 73
     },
     {
       "id": "ukraine-kamyana-mohyla",
@@ -950,27 +913,6 @@
       "notability": 45
     },
     {
-      "id": "ukraine-metalist-stadium",
-      "name": "Metalist Stadium",
-      "aliases": "Metalist Sports Complex",
-      "built": 1926,
-      "yearDisplay": "1926",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 49.980858,
-      "lng": 36.261703,
-      "location": "Ukraine, Europe",
-      "condition": "Multi-use stadium in Kharkiv, Ukraine",
-      "summary": "Metalist Stadium — Multi-use stadium in Kharkiv, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metalist_Sports_Complex",
-      "notability": 69
-    },
-    {
       "id": "ukraine-mezhyhirya",
       "name": "Mezhyhirya",
       "aliases": "Mezhyhirya Residence",
@@ -990,46 +932,6 @@
       "summary": "Mezhyhirya — Museum in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mezhyhirya_Residence",
       "notability": 47
-    },
-    {
-      "id": "ukraine-mother-ukraine",
-      "name": "Mother Ukraine",
-      "built": 1981,
-      "yearDisplay": "1981",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 50.4265,
-      "lng": 30.563111,
-      "location": "Ukraine, Europe",
-      "condition": "Monument in Ukraine",
-      "summary": "Mother Ukraine — Monument in Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mother_Ukraine",
-      "notability": 74
-    },
-    {
-      "id": "ukraine-olesko-castle",
-      "name": "Olesko Castle",
-      "built": 1450,
-      "yearDisplay": "15th–17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 49.968336,
-      "lng": 24.900556,
-      "location": "Ukraine, Europe",
-      "condition": "15th to 17th century castle in Lviv Oblast, Ukraine",
-      "summary": "Olesko Castle — 15th to 17th century castle in Lviv Oblast, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olesko_Castle",
-      "notability": 57
     },
     {
       "id": "ukraine-ostroh-castle",
@@ -1052,26 +954,6 @@
       "notability": 50
     },
     {
-      "id": "ukraine-palanok-castle",
-      "name": "Palanok Castle",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 48.431506,
-      "lng": 22.687797,
-      "location": "Ukraine, Europe",
-      "condition": "Historic castle in the city of Mukacheve, Ukraine",
-      "summary": "Palanok Castle — Historic castle in the city of Mukacheve, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palanok_Castle",
-      "notability": 57
-    },
-    {
       "id": "ukraine-pochayiv-lavra",
       "name": "Pochayiv Lavra",
       "aliases": "Pochaiv Lavra",
@@ -1091,47 +973,6 @@
       "summary": "Pochayiv Lavra — Monastery in Pochaiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pochaiv_Lavra",
       "notability": 54
-    },
-    {
-      "id": "ukraine-saint-elisabeth-fortress",
-      "name": "Saint Elisabeth Fortress",
-      "aliases": "Fortress of St. Elizabeth",
-      "built": 1754,
-      "yearDisplay": "1754",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 48.498,
-      "lng": 32.254,
-      "location": "Ukraine, Europe",
-      "condition": "Fortress in Kropyvnytskyi",
-      "summary": "Saint Elisabeth Fortress — Fortress in Kropyvnytskyi, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortress_of_St._Elizabeth",
-      "notability": 59
-    },
-    {
-      "id": "ukraine-shakhtar-stadium",
-      "name": "Shakhtar Stadium",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 47.994494,
-      "lng": 37.785747,
-      "location": "Ukraine, Europe",
-      "condition": "Football stadium in Donetsk",
-      "summary": "Shakhtar Stadium — Football stadium in Donetsk, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shakhtar_Stadium_(Donetsk)",
-      "notability": 44
     },
     {
       "id": "ukraine-uzhhorod-castle",
@@ -1194,27 +1035,6 @@
       "notability": 66
     },
     {
-      "id": "ukraine-residence-of-bukovinian-and-dalmatian-metropolitans",
-      "name": "Residence of Bukovinian and Dalmatian Metropolitans",
-      "built": 1882,
-      "yearDisplay": "1864–1882",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 48.296642,
-      "lng": 25.924906,
-      "location": "Ukraine, Europe",
-      "condition": "UNESCO World Heritage Site · Architectural ensemble in Chernivtsi, Ukraine",
-      "summary": "Residence of Bukovinian and Dalmatian Metropolitans — UNESCO World Heritage Site · Architectural ensemble in Chernivtsi, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Residence_of_Bukovinian_and_Dalmatian_Metropolitans",
-      "notability": 93
-    },
-    {
       "id": "ukraine-donetsk-academic-regional-drama-theatre",
       "name": "Donetsk Academic Regional Drama Theatre",
       "aliases": "Mariupol theatre",
@@ -1258,6 +1078,27 @@
       "notability": 44
     },
     {
+      "id": "ukraine-residence-of-bukovinian-and-dalmatian-metropolitans",
+      "name": "Residence of Bukovinian and Dalmatian Metropolitans",
+      "built": 1882,
+      "yearDisplay": "1864–1882",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 48.296642,
+      "lng": 25.924906,
+      "location": "Ukraine, Europe",
+      "condition": "UNESCO World Heritage Site · Architectural ensemble in Chernivtsi, Ukraine",
+      "summary": "Residence of Bukovinian and Dalmatian Metropolitans — UNESCO World Heritage Site · Architectural ensemble in Chernivtsi, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Residence_of_Bukovinian_and_Dalmatian_Metropolitans",
+      "notability": 93
+    },
+    {
       "id": "ukraine-annunciation-cathedral",
       "name": "Annunciation Cathedral",
       "aliases": "Annunciation Cathedral, Kharkiv",
@@ -1277,27 +1118,6 @@
       "summary": "Annunciation Cathedral — Orthodox church in Kharkiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Annunciation_Cathedral,_Kharkiv",
       "notability": 48
-    },
-    {
-      "id": "ukraine-lviv-theatre-of-opera-and-ballet",
-      "name": "Lviv Theatre of Opera and Ballet",
-      "built": 1900,
-      "yearDisplay": "1900",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 49.843989,
-      "lng": 24.026178,
-      "location": "Ukraine, Europe",
-      "condition": "Opera theater in Lviv, Ukraine",
-      "summary": "Lviv Theatre of Opera and Ballet — Opera theater in Lviv, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lviv_Theatre_of_Opera_and_Ballet",
-      "notability": 57
     },
     {
       "id": "ukraine-national-art-museum-of-ukraine",
@@ -1385,25 +1205,25 @@
       "notability": 45
     },
     {
-      "id": "ukraine-st-nicholas-roman-catholic-church",
-      "name": "St. Nicholas Roman Catholic Church",
-      "aliases": "St. Nicholas Roman Catholic Church, Kyiv",
-      "built": 1909,
-      "yearDisplay": "1909",
+      "id": "ukraine-lviv-theatre-of-opera-and-ballet",
+      "name": "Lviv Theatre of Opera and Ballet",
+      "built": 1900,
+      "yearDisplay": "1900",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
       "era": "industrial",
-      "lat": 50.4269,
-      "lng": 30.5176,
+      "lat": 49.843989,
+      "lng": 24.026178,
       "location": "Ukraine, Europe",
-      "condition": "Catholic church in Kyiv, Ukraine",
-      "summary": "St. Nicholas Roman Catholic Church — Catholic church in Kyiv, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Roman_Catholic_Church,_Kyiv",
-      "notability": 55
+      "condition": "Opera theater in Lviv, Ukraine",
+      "summary": "Lviv Theatre of Opera and Ballet — Opera theater in Lviv, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lviv_Theatre_of_Opera_and_Ballet",
+      "notability": 57
     },
     {
       "id": "ukraine-house-with-chimaeras",
@@ -1425,6 +1245,27 @@
       "summary": "House with Chimaeras — House in Kyiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/House_with_Chimaeras",
       "notability": 79
+    },
+    {
+      "id": "ukraine-st-nicholas-roman-catholic-church",
+      "name": "St. Nicholas Roman Catholic Church",
+      "aliases": "St. Nicholas Roman Catholic Church, Kyiv",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 50.4269,
+      "lng": 30.5176,
+      "location": "Ukraine, Europe",
+      "condition": "Catholic church in Kyiv, Ukraine",
+      "summary": "St. Nicholas Roman Catholic Church — Catholic church in Kyiv, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Roman_Catholic_Church,_Kyiv",
+      "notability": 55
     },
     {
       "id": "ukraine-kyiv-zoo",
@@ -1549,24 +1390,25 @@
       "notability": 86
     },
     {
-      "id": "ukraine-derzhprom",
-      "name": "Derzhprom",
-      "built": 1928,
-      "yearDisplay": "1928",
+      "id": "ukraine-metalist-stadium",
+      "name": "Metalist Stadium",
+      "aliases": "Metalist Sports Complex",
+      "built": 1926,
+      "yearDisplay": "1926",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic"
+        "attraction"
       ],
       "era": "industrial",
-      "lat": 50.006667,
-      "lng": 36.227083,
+      "lat": 49.980858,
+      "lng": 36.261703,
       "location": "Ukraine, Europe",
-      "condition": "Set of buildings located in Freedom Square, Kharkiv, Ukraine",
-      "summary": "Derzhprom — Set of buildings located in Freedom Square, Kharkiv, Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derzhprom",
-      "notability": 54
+      "condition": "Multi-use stadium in Kharkiv, Ukraine",
+      "summary": "Metalist Stadium — Multi-use stadium in Kharkiv, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metalist_Sports_Complex",
+      "notability": 69
     },
     {
       "id": "ukraine-freedom-square",
@@ -1587,6 +1429,26 @@
       "summary": "Freedom Square — Square in Kharkiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Freedom_Square_(Kharkiv)",
       "notability": 55
+    },
+    {
+      "id": "ukraine-derzhprom",
+      "name": "Derzhprom",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 50.006667,
+      "lng": 36.227083,
+      "location": "Ukraine, Europe",
+      "condition": "Set of buildings located in Freedom Square, Kharkiv, Ukraine",
+      "summary": "Derzhprom — Set of buildings located in Freedom Square, Kharkiv, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Derzhprom",
+      "notability": 54
     },
     {
       "id": "ukraine-valeriy-lobanovskyi-dynamo-stadium",
@@ -1610,6 +1472,26 @@
       "notability": 59
     },
     {
+      "id": "ukraine-shakhtar-stadium",
+      "name": "Shakhtar Stadium",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.994494,
+      "lng": 37.785747,
+      "location": "Ukraine, Europe",
+      "condition": "Football stadium in Donetsk",
+      "summary": "Shakhtar Stadium — Football stadium in Donetsk, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shakhtar_Stadium_(Donetsk)",
+      "notability": 44
+    },
+    {
       "id": "ukraine-ukiranian-government-building",
       "name": "Ukiranian Government Building",
       "aliases": "Government Building, Kyiv",
@@ -1629,6 +1511,26 @@
       "summary": "Ukiranian Government Building — Administrative building for the Ukrainian government in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Government_Building,_Kyiv",
       "notability": 46
+    },
+    {
+      "id": "ukraine-janowska-concentration-camp",
+      "name": "Janowska concentration camp",
+      "built": 1941,
+      "yearDisplay": "1941",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 49.854167,
+      "lng": 23.99,
+      "location": "Ukraine, Europe",
+      "condition": "Nazi Germany labor and transit camp in Lviv in occupied Poland (1941-1944)",
+      "summary": "Janowska concentration camp — Nazi Germany labor and transit camp in Lviv in occupied Poland (1941-1944) in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Janowska_concentration_camp",
+      "notability": 52
     },
     {
       "id": "ukraine-werwolf",
@@ -1891,6 +1793,26 @@
       "notability": 44
     },
     {
+      "id": "ukraine-kremenchuk-reservoir",
+      "name": "Kremenchuk Reservoir",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 49.266667,
+      "lng": 32.633333,
+      "location": "Ukraine, Europe",
+      "condition": "Reservoir in Ukraine",
+      "summary": "Kremenchuk Reservoir — Reservoir in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kremenchuk_Reservoir",
+      "notability": 54
+    },
+    {
       "id": "ukraine-palace-of-sports",
       "name": "Palace of Sports",
       "aliases": "Palace of Sports, Kyiv",
@@ -1910,26 +1832,6 @@
       "summary": "Palace of Sports — Sport-concert complex situated in the center of Kyiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Sports,_Kyiv",
       "notability": 52
-    },
-    {
-      "id": "ukraine-kremenchuk-reservoir",
-      "name": "Kremenchuk Reservoir",
-      "built": 1959,
-      "yearDisplay": "1959",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 49.266667,
-      "lng": 32.633333,
-      "location": "Ukraine, Europe",
-      "condition": "Reservoir in Ukraine",
-      "summary": "Kremenchuk Reservoir — Reservoir in Ukraine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kremenchuk_Reservoir",
-      "notability": 54
     },
     {
       "id": "ukraine-hotel-ukraine",
@@ -1988,6 +1890,26 @@
       "summary": "Carpathian Biosphere Reserve — Biosphere reserve in Zakarpattia Oblast, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carpathian_Biosphere_Reserve",
       "notability": 57
+    },
+    {
+      "id": "ukraine-pripyat",
+      "name": "Pripyat",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 51.40611,
+      "lng": 30.05722,
+      "location": "Ukraine, Europe",
+      "condition": "Ghost town left after the disaster of Chernobyl",
+      "summary": "Pripyat — Ghost town left after the disaster of Chernobyl in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pripyat",
+      "notability": 113
     },
     {
       "id": "ukraine-kyiv-tv-tower",
@@ -2073,6 +1995,46 @@
       "notability": 51
     },
     {
+      "id": "ukraine-mother-ukraine",
+      "name": "Mother Ukraine",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 50.4265,
+      "lng": 30.563111,
+      "location": "Ukraine, Europe",
+      "condition": "Monument in Ukraine",
+      "summary": "Mother Ukraine — Monument in Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mother_Ukraine",
+      "notability": 74
+    },
+    {
+      "id": "ukraine-arch-of-freedom-of-the-ukrainian-people",
+      "name": "Arch of Freedom of the Ukrainian People",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 50.454444,
+      "lng": 30.53,
+      "location": "Ukraine, Europe",
+      "condition": "Monument in Kyiv, Ukraine",
+      "summary": "Arch of Freedom of the Ukrainian People — Monument in Kyiv, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Freedom_of_the_Ukrainian_People",
+      "notability": 46
+    },
+    {
       "id": "ukraine-monument-to-the-founders-of-kyiv",
       "name": "Monument to the Founders of Kyiv",
       "built": 1982,
@@ -2109,6 +2071,26 @@
       "summary": "Antonivka Road Bridge — Bridge in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antonivka_Road_Bridge",
       "notability": 50
+    },
+    {
+      "id": "ukraine-avanhard-stadium",
+      "name": "Avanhard Stadium",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.410583,
+      "lng": 30.054389,
+      "location": "Ukraine, Europe",
+      "condition": "Abandoned football stadium in Pripyat, Ukraine",
+      "summary": "Avanhard Stadium — Abandoned football stadium in Pripyat, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Avanhard_Stadium_(Pripyat)",
+      "notability": 44
     },
     {
       "id": "ukraine-pripyat-amusement-park",
@@ -2208,6 +2190,47 @@
       "notability": 51
     },
     {
+      "id": "ukraine-donbass-arena",
+      "name": "Donbass Arena",
+      "aliases": "Donbas Arena",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.020833,
+      "lng": 37.809722,
+      "location": "Ukraine, Europe",
+      "condition": "Football stadium in Donetsk, Ukraine",
+      "summary": "Donbass Arena — Football stadium in Donetsk, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Donbas_Arena",
+      "notability": 83
+    },
+    {
+      "id": "ukraine-arena-lviv",
+      "name": "Arena Lviv",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 49.775278,
+      "lng": 24.027778,
+      "location": "Ukraine, Europe",
+      "condition": "Stadium in Lviv, Ukraine",
+      "summary": "Arena Lviv — Stadium in Lviv, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Lviv",
+      "notability": 80
+    },
+    {
       "id": "ukraine-chornomorets-stadium",
       "name": "Chornomorets Stadium",
       "built": 2011,
@@ -2226,6 +2249,24 @@
       "summary": "Chornomorets Stadium — Football stadium in Odesa (Ukraine).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chornomorets_Stadium",
       "notability": 46
+    },
+    {
+      "id": "ukraine-chernobyl-new-safe-confinement",
+      "name": "Chernobyl New Safe Confinement",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 51.389,
+      "lng": 30.099,
+      "location": "Ukraine, Europe",
+      "condition": "Containment structure for the nuclear reactor at Chernobyl, Ukraine",
+      "summary": "Chernobyl New Safe Confinement — Containment structure for the nuclear reactor at Chernobyl, Ukraine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chernobyl_New_Safe_Confinement",
+      "notability": 59
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "california",
   "name": "California",
   "nation": "West",
-  "tagline": "West · 170 Notable Landmarks",
+  "tagline": "West · 172 Notable Landmarks",
   "description": "Explore 28 landmarks across California, United States, in 3D.",
   "bbox": [
     -124.4108,
@@ -442,6 +442,27 @@
       "summary": "Mission Inn — Hotel in Riverside, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Mission_Inn_Hotel_&_Spa",
       "notability": 52
+    },
+    {
+      "id": "california-bodie",
+      "name": "Bodie",
+      "built": 1876,
+      "yearDisplay": "1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 38.212222,
+      "lng": -119.012222,
+      "location": "California, West",
+      "condition": "Ghost town of the gold rush in California",
+      "summary": "Bodie — Ghost town of the gold rush in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodie,_California",
+      "notability": 55
     },
     {
       "id": "california-bohemian-grove",
@@ -1308,6 +1329,27 @@
       "summary": "Coit Tower — Observation tower in California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Coit_Tower",
       "notability": 63
+    },
+    {
+      "id": "california-alcatraz",
+      "name": "Alcatraz",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.8269,
+      "lng": -122.423,
+      "location": "California, West",
+      "condition": "Former prison on Alcatraz Island in San Francisco Bay",
+      "summary": "Alcatraz — Former prison on Alcatraz Island in San Francisco Bay, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcatraz_Federal_Penitentiary",
+      "notability": 55
     },
     {
       "id": "california-griffith-observatory",

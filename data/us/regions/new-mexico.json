@@ -2,7 +2,7 @@
   "slug": "new-mexico",
   "name": "New Mexico",
   "nation": "West",
-  "tagline": "West · 50 Notable Landmarks",
+  "tagline": "West · 51 Notable Landmarks",
   "description": "Explore 28 landmarks across New Mexico, United States, in 3D.",
   "bbox": [
     -109.048,
@@ -63,6 +63,46 @@
   ],
   "landmarks": [
     {
+      "id": "new-mexico-puye-cliff-dwellings",
+      "name": "Puye Cliff Dwellings",
+      "built": 1250,
+      "yearDisplay": "1250",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.9756,
+      "lng": -106.228,
+      "location": "New Mexico, West",
+      "condition": "Ruins of an abandoned pueblo",
+      "summary": "Puye Cliff Dwellings — Ruins of an abandoned pueblo in New Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puye_Cliff_Dwellings",
+      "notability": 39
+    },
+    {
+      "id": "new-mexico-palace-of-the-governors",
+      "name": "Palace of the Governors",
+      "built": 1610,
+      "yearDisplay": "1610",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "colonial",
+      "lat": 35.687847,
+      "lng": -105.938204,
+      "location": "New Mexico, West",
+      "condition": "Historic house in New Mexico, United States",
+      "summary": "Palace of the Governors — Historic house in New Mexico, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Governors",
+      "notability": 52
+    },
+    {
       "id": "new-mexico-san-francisco-de-asis-mission-church",
       "name": "San Francisco de Asis Mission Church",
       "built": 1772,
@@ -103,6 +143,26 @@
       "notability": 40
     },
     {
+      "id": "new-mexico-el-santuario-de-chimayo",
+      "name": "El Santuario de Chimayo",
+      "built": 1816,
+      "yearDisplay": "1816",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 35.989167,
+      "lng": -105.931667,
+      "location": "New Mexico, West",
+      "condition": "Church building in New Mexico, United States of America",
+      "summary": "El Santuario de Chimayo — Church building in New Mexico, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Santuario_de_Chimayo",
+      "notability": 47
+    },
+    {
       "id": "new-mexico-acomita-lake",
       "name": "Acomita Lake",
       "aliases": "Acomita Lake, New Mexico",
@@ -124,125 +184,6 @@
       "notability": 40
     },
     {
-      "id": "new-mexico-apache-point-observatory",
-      "name": "Apache Point Observatory",
-      "built": 1985,
-      "yearDisplay": "1985",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.780278,
-      "lng": -105.820278,
-      "location": "New Mexico, West",
-      "condition": "Astronomical observatory in Sunspot, New Mexico, United States",
-      "summary": "Apache Point Observatory — Astronomical observatory in Sunspot, New Mexico, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apache_Point_Observatory",
-      "notability": 43
-    },
-    {
-      "id": "new-mexico-el-santuario-de-chimayo",
-      "name": "El Santuario de Chimayo",
-      "built": 1816,
-      "yearDisplay": "1816",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 35.989167,
-      "lng": -105.931667,
-      "location": "New Mexico, West",
-      "condition": "Church building in New Mexico, United States of America",
-      "summary": "El Santuario de Chimayo — Church building in New Mexico, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Santuario_de_Chimayo",
-      "notability": 47
-    },
-    {
-      "id": "new-mexico-elephant-butte-dam",
-      "name": "Elephant Butte Dam",
-      "built": 1916,
-      "yearDisplay": "1916",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 33.153969,
-      "lng": -107.192113,
-      "location": "New Mexico, West",
-      "condition": "New Mexico Place listed on National Register of Historic Places",
-      "summary": "Elephant Butte Dam — New Mexico Place listed on National Register of Historic Places.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elephant_Butte_Dam",
-      "notability": 38
-    },
-    {
-      "id": "new-mexico-fort-bayard",
-      "name": "Fort Bayard",
-      "aliases": "Fort Bayard Historic District",
-      "built": 1866,
-      "yearDisplay": "1866",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 32.796389,
-      "lng": -108.148889,
-      "location": "New Mexico, West",
-      "condition": "Historic fort near Santa Clara, New Mexico, USA",
-      "summary": "Fort Bayard — Historic fort near Santa Clara, New Mexico, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Bayard_Historic_District",
-      "notability": 36
-    },
-    {
-      "id": "new-mexico-fort-stanton",
-      "name": "Fort Stanton",
-      "built": 1855,
-      "yearDisplay": "1855",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 33.496083,
-      "lng": -105.5239,
-      "location": "New Mexico, West",
-      "condition": "Historic fort in Lincoln County, New Mexico, USA",
-      "summary": "Fort Stanton — Historic fort in Lincoln County, New Mexico, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Stanton_(New_Mexico)",
-      "notability": 40
-    },
-    {
-      "id": "new-mexico-fort-sumner",
-      "name": "Fort Sumner",
-      "built": 1862,
-      "yearDisplay": "1862",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 34.401944,
-      "lng": -104.194722,
-      "location": "New Mexico, West",
-      "condition": "Historic fort in New Mexico, USA",
-      "summary": "Fort Sumner — Historic fort in New Mexico, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Sumner",
-      "notability": 48
-    },
-    {
       "id": "new-mexico-hawikuh-ruins",
       "name": "Hawikuh Ruins",
       "built": 1850,
@@ -261,44 +202,6 @@
       "summary": "Hawikuh Ruins — Archaeological site in New Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hawikuh_Ruins",
       "notability": 43
-    },
-    {
-      "id": "new-mexico-loretto-chapel",
-      "name": "Loretto Chapel",
-      "built": 1878,
-      "yearDisplay": "1878",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 35.6856,
-      "lng": -105.938,
-      "location": "New Mexico, West",
-      "condition": "Chapel in Santa Fe, New Mexico",
-      "summary": "Loretto Chapel — Chapel in Santa Fe, New Mexico.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loretto_Chapel",
-      "notability": 51
-    },
-    {
-      "id": "new-mexico-new-mexico-state-capitol",
-      "name": "New Mexico State Capitol",
-      "built": 1966,
-      "yearDisplay": "1966",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 35.6823,
-      "lng": -105.94,
-      "location": "New Mexico, West",
-      "condition": "State capitol building of the U.S. state of New Mexico",
-      "summary": "New Mexico State Capitol — State capitol building of the U.S. state of New Mexico.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Mexico_State_Capitol",
-      "notability": 44
     },
     {
       "id": "new-mexico-north-acomita-village",
@@ -322,26 +225,6 @@
       "notability": 42
     },
     {
-      "id": "new-mexico-palace-of-the-governors",
-      "name": "Palace of the Governors",
-      "built": 1610,
-      "yearDisplay": "1610",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "colonial",
-      "lat": 35.687847,
-      "lng": -105.938204,
-      "location": "New Mexico, West",
-      "condition": "Historic house in New Mexico, United States",
-      "summary": "Palace of the Governors — Historic house in New Mexico, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Governors",
-      "notability": 52
-    },
-    {
       "id": "new-mexico-pueblo-bonito",
       "name": "Pueblo Bonito",
       "built": 1850,
@@ -359,44 +242,6 @@
       "condition": "Ancient Puebloan ruin in New Mexico",
       "summary": "Pueblo Bonito — Ancient Puebloan ruin in New Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pueblo_Bonito",
-      "notability": 46
-    },
-    {
-      "id": "new-mexico-puye-cliff-dwellings",
-      "name": "Puye Cliff Dwellings",
-      "built": 1250,
-      "yearDisplay": "1250",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 35.9756,
-      "lng": -106.228,
-      "location": "New Mexico, West",
-      "condition": "Ruins of an abandoned pueblo",
-      "summary": "Puye Cliff Dwellings — Ruins of an abandoned pueblo in New Mexico.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puye_Cliff_Dwellings",
-      "notability": 39
-    },
-    {
-      "id": "new-mexico-rio-grande-gorge-bridge",
-      "name": "Rio Grande Gorge Bridge",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 36.476239,
-      "lng": -105.732261,
-      "location": "New Mexico, West",
-      "condition": "Steel deck arch bridge near Taos, New Mexico, U.S",
-      "summary": "Rio Grande Gorge Bridge — Steel deck arch bridge near Taos, New Mexico, U.S.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rio_Grande_Gorge_Bridge",
       "notability": 46
     },
     {
@@ -442,26 +287,6 @@
       "notability": 40
     },
     {
-      "id": "new-mexico-sun-bowl-stadium",
-      "name": "Sun Bowl Stadium",
-      "built": 1963,
-      "yearDisplay": "1963",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.773,
-      "lng": -106.508,
-      "location": "New Mexico, West",
-      "condition": "Stadium at the University of Texas at El Paso",
-      "summary": "Sun Bowl Stadium — Stadium at the University of Texas at El Paso, New Mexico.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sun_Bowl_(stadium)",
-      "notability": 41
-    },
-    {
       "id": "new-mexico-taos-pueblo",
       "name": "Taos Pueblo",
       "built": 1850,
@@ -483,44 +308,44 @@
       "notability": 107
     },
     {
-      "id": "new-mexico-the-pit",
-      "name": "The Pit",
-      "built": 1966,
-      "yearDisplay": "1966",
+      "id": "new-mexico-fort-stanton",
+      "name": "Fort Stanton",
+      "built": 1855,
+      "yearDisplay": "1855",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "castle",
       "themes": [
-        "attraction"
+        "historic"
       ],
-      "era": "modern",
-      "lat": 35.066944,
-      "lng": -106.632222,
+      "era": "frontier",
+      "lat": 33.496083,
+      "lng": -105.5239,
       "location": "New Mexico, West",
-      "condition": "Basketball arena in Albuquerque, New Mexico",
-      "summary": "The Pit — Basketball arena in Albuquerque, New Mexico.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Pit_(arena)",
-      "notability": 37
+      "condition": "Historic fort in Lincoln County, New Mexico, USA",
+      "summary": "Fort Stanton — Historic fort in Lincoln County, New Mexico, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Stanton_(New_Mexico)",
+      "notability": 40
     },
     {
-      "id": "new-mexico-university-stadium",
-      "name": "University Stadium",
-      "built": 1960,
-      "yearDisplay": "1960",
+      "id": "new-mexico-fort-sumner",
+      "name": "Fort Sumner",
+      "built": 1862,
+      "yearDisplay": "1862",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "castle",
       "themes": [
-        "attraction"
+        "historic"
       ],
-      "era": "modern",
-      "lat": 35.066944,
-      "lng": -106.628333,
+      "era": "frontier",
+      "lat": 34.401944,
+      "lng": -104.194722,
       "location": "New Mexico, West",
-      "condition": "Sports venue in Albuquerque, New Mexico",
-      "summary": "University Stadium — Sports venue in Albuquerque, New Mexico.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/University_Stadium_(Albuquerque)",
-      "notability": 41
+      "condition": "Historic fort in New Mexico, USA",
+      "summary": "Fort Sumner — Historic fort in New Mexico, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Sumner",
+      "notability": 48
     },
     {
       "id": "new-mexico-fort-wingate",
@@ -543,6 +368,27 @@
       "notability": 47
     },
     {
+      "id": "new-mexico-fort-bayard",
+      "name": "Fort Bayard",
+      "aliases": "Fort Bayard Historic District",
+      "built": 1866,
+      "yearDisplay": "1866",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 32.796389,
+      "lng": -108.148889,
+      "location": "New Mexico, West",
+      "condition": "Historic fort near Santa Clara, New Mexico, USA",
+      "summary": "Fort Bayard — Historic fort near Santa Clara, New Mexico, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Bayard_Historic_District",
+      "notability": 36
+    },
+    {
       "id": "new-mexico-cathedral-basilica-of-saint-francis-of-assisi",
       "name": "Cathedral Basilica of Saint Francis of Assisi",
       "aliases": "Cathedral Basilica of St. Francis of Assisi",
@@ -562,6 +408,26 @@
       "summary": "Cathedral Basilica of Saint Francis of Assisi — Cathedral in Santa Fe, New Mexico, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_St._Francis_of_Assisi",
       "notability": 37
+    },
+    {
+      "id": "new-mexico-loretto-chapel",
+      "name": "Loretto Chapel",
+      "built": 1878,
+      "yearDisplay": "1878",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 35.6856,
+      "lng": -105.938,
+      "location": "New Mexico, West",
+      "condition": "Chapel in Santa Fe, New Mexico",
+      "summary": "Loretto Chapel — Chapel in Santa Fe, New Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loretto_Chapel",
+      "notability": 51
     },
     {
       "id": "new-mexico-penitentiary-of-new-mexico",
@@ -664,6 +530,26 @@
       "summary": "Salinas Pueblo Missions National Monument — National Monument of the United States in New Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Salinas_Pueblo_Missions_National_Monument",
       "notability": 41
+    },
+    {
+      "id": "new-mexico-elephant-butte-dam",
+      "name": "Elephant Butte Dam",
+      "built": 1916,
+      "yearDisplay": "1916",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.153969,
+      "lng": -107.192113,
+      "location": "New Mexico, West",
+      "condition": "New Mexico Place listed on National Register of Historic Places",
+      "summary": "Elephant Butte Dam — New Mexico Place listed on National Register of Historic Places.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elephant_Butte_Dam",
+      "notability": 38
     },
     {
       "id": "new-mexico-bandelier-national-monument",
@@ -970,6 +856,102 @@
       "notability": 40
     },
     {
+      "id": "new-mexico-university-stadium",
+      "name": "University Stadium",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.066944,
+      "lng": -106.628333,
+      "location": "New Mexico, West",
+      "condition": "Sports venue in Albuquerque, New Mexico",
+      "summary": "University Stadium — Sports venue in Albuquerque, New Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/University_Stadium_(Albuquerque)",
+      "notability": 41
+    },
+    {
+      "id": "new-mexico-sun-bowl-stadium",
+      "name": "Sun Bowl Stadium",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.773,
+      "lng": -106.508,
+      "location": "New Mexico, West",
+      "condition": "Stadium at the University of Texas at El Paso",
+      "summary": "Sun Bowl Stadium — Stadium at the University of Texas at El Paso, New Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sun_Bowl_(stadium)",
+      "notability": 41
+    },
+    {
+      "id": "new-mexico-rio-grande-gorge-bridge",
+      "name": "Rio Grande Gorge Bridge",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 36.476239,
+      "lng": -105.732261,
+      "location": "New Mexico, West",
+      "condition": "Steel deck arch bridge near Taos, New Mexico, U.S",
+      "summary": "Rio Grande Gorge Bridge — Steel deck arch bridge near Taos, New Mexico, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rio_Grande_Gorge_Bridge",
+      "notability": 46
+    },
+    {
+      "id": "new-mexico-new-mexico-state-capitol",
+      "name": "New Mexico State Capitol",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.6823,
+      "lng": -105.94,
+      "location": "New Mexico, West",
+      "condition": "State capitol building of the U.S. state of New Mexico",
+      "summary": "New Mexico State Capitol — State capitol building of the U.S. state of New Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Mexico_State_Capitol",
+      "notability": 44
+    },
+    {
+      "id": "new-mexico-the-pit",
+      "name": "The Pit",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.066944,
+      "lng": -106.632222,
+      "location": "New Mexico, West",
+      "condition": "Basketball arena in Albuquerque, New Mexico",
+      "summary": "The Pit — Basketball arena in Albuquerque, New Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Pit_(arena)",
+      "notability": 37
+    },
+    {
       "id": "new-mexico-chaco-culture-national-historical-park",
       "name": "Chaco Culture National Historical Park",
       "built": 1980,
@@ -988,6 +970,44 @@
       "summary": "Chaco Culture National Historical Park — National Historical Park in New Mexico, U.S.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chaco_Culture_National_Historical_Park",
       "notability": 93
+    },
+    {
+      "id": "new-mexico-very-large-array",
+      "name": "Very Large Array",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.078749,
+      "lng": -107.617728,
+      "location": "New Mexico, West",
+      "condition": "Radio observatory with 27 large dishes in New Mexico",
+      "summary": "Very Large Array — Radio observatory with 27 large dishes in New Mexico.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Very_Large_Array",
+      "notability": 57
+    },
+    {
+      "id": "new-mexico-apache-point-observatory",
+      "name": "Apache Point Observatory",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.780278,
+      "lng": -105.820278,
+      "location": "New Mexico, West",
+      "condition": "Astronomical observatory in Sunspot, New Mexico, United States",
+      "summary": "Apache Point Observatory — Astronomical observatory in Sunspot, New Mexico, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apache_Point_Observatory",
+      "notability": 43
     },
     {
       "id": "new-mexico-el-malpais-national-monument",

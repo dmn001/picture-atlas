@@ -2,7 +2,7 @@
   "slug": "veneto",
   "name": "Veneto",
   "nation": "Northeast Italy",
-  "tagline": "Northeast Italy · 50 Notable Landmarks",
+  "tagline": "Northeast Italy · 51 Notable Landmarks",
   "bbox": [
     10.6405,
     44.7935,
@@ -228,6 +228,48 @@
       "summary": "Santi Giovanni e Paolo — Church in Venice, Veneto, Italy."
     },
     {
+      "id": "veneto-palazzo-della-ragione",
+      "name": "Palazzo della Ragione",
+      "built": 1219,
+      "yearDisplay": "1219",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.407222,
+      "lng": 11.875278,
+      "condition": "Medieval market hall, town hall and palace of justice building in Padua, in the Veneto region of Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_della_Ragione,_Padua",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Palazzo della Ragione, Padua",
+      "location": "Veneto, Northeast Italy",
+      "summary": "Palazzo della Ragione — Medieval market hall, town hall and palace of justice building in Padua, in the Veneto region of Italy."
+    },
+    {
+      "id": "veneto-scrovegni-chapel",
+      "name": "Scrovegni Chapel",
+      "built": 1305,
+      "yearDisplay": "1305",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 45.411818,
+      "lng": 11.879536,
+      "location": "Veneto, Northeast Italy",
+      "condition": "Chapel in Padua, Veneto, Italy",
+      "summary": "Scrovegni Chapel — Chapel in Padua, Veneto, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scrovegni_Chapel",
+      "notability": 83
+    },
+    {
       "id": "veneto-basilica-of-saint-anthony-of-padua",
       "name": "Basilica of Saint Anthony of Padua",
       "built": 1310,
@@ -267,27 +309,6 @@
       ],
       "location": "Veneto, Northeast Italy",
       "summary": "Santa Maria Gloriosa dei Frari — Church in Venice, Veneto, Italy."
-    },
-    {
-      "id": "veneto-scrovegni-chapel",
-      "name": "Scrovegni Chapel",
-      "built": 1305,
-      "yearDisplay": "1305",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 45.411818,
-      "lng": 11.879536,
-      "location": "Veneto, Northeast Italy",
-      "condition": "Chapel in Padua, Veneto, Italy",
-      "summary": "Scrovegni Chapel — Chapel in Padua, Veneto, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scrovegni_Chapel",
-      "notability": 83
     },
     {
       "id": "veneto-doge-s-palace",
@@ -353,6 +374,47 @@
       "summary": "Ca' d'Oro — Palace and art gallery in Venice, Veneto, Italy."
     },
     {
+      "id": "veneto-ca-foscari",
+      "name": "Ca' Foscari",
+      "built": 1453,
+      "yearDisplay": "1453",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 45.434464,
+      "lng": 12.3266,
+      "condition": "Palace in Venice, Veneto, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ca'_Foscari",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veneto, Northeast Italy",
+      "summary": "Ca' Foscari — Palace in Venice, Veneto, Italy."
+    },
+    {
+      "id": "veneto-biblioteca-marciana",
+      "name": "Biblioteca Marciana",
+      "built": 1468,
+      "yearDisplay": "1468",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 45.433333,
+      "lng": 12.339167,
+      "location": "Veneto, Northeast Italy",
+      "condition": "Library in Venice, Italy",
+      "summary": "Biblioteca Marciana — Library in Venice, Veneto, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Biblioteca_Marciana",
+      "notability": 70
+    },
+    {
       "id": "veneto-santa-maria-dei-miracoli-venice",
       "name": "Santa Maria dei Miracoli, Venice",
       "built": 1489,
@@ -371,6 +433,27 @@
       ],
       "location": "Veneto, Northeast Italy",
       "summary": "Santa Maria dei Miracoli, Venice — Church in Cannaregio, Venice, Veneto, Italy."
+    },
+    {
+      "id": "veneto-st-mark-s-clocktower",
+      "name": "St Mark's Clocktower",
+      "built": 1497,
+      "yearDisplay": "1497",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "medieval",
+      "lat": 45.434722,
+      "lng": 12.338889,
+      "condition": "Clock tower on piazza San Marco, Venice, Veneto, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mark's_Clocktower",
+      "notability": 60,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Veneto, Northeast Italy",
+      "summary": "St Mark's Clocktower — Clock tower on piazza San Marco, Venice, Veneto, Italy."
     },
     {
       "id": "veneto-orto-botanico-di-padova",
@@ -414,25 +497,47 @@
       "summary": "Basilica Palladiana — Public building in Vicenza, Italy, whose Renaissance loggias were designed by Andrea Palladio."
     },
     {
-      "id": "veneto-church-of-san-giorgio-maggiore",
-      "name": "Church of San Giorgio Maggiore",
-      "built": 1610,
-      "yearDisplay": "1566–1610",
+      "id": "veneto-city-of-vicenza-and-the-palladian-villas-of-the-veneto",
+      "name": "City of Vicenza and the Palladian Villas of the Veneto",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "era": "renaissance",
-      "lat": 45.4293,
-      "lng": 12.3433,
-      "condition": "Basilica on the Island of San Giorgio Maggiore in Venice, Veneto, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore_(church),_Venice",
-      "notability": 67,
+      "category": "ancient",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
-      "aliases": "San Giorgio Maggiore (church), Venice",
+      "era": "renaissance",
+      "lat": 45.55,
+      "lng": 11.55,
       "location": "Veneto, Northeast Italy",
-      "summary": "Church of San Giorgio Maggiore — Basilica on the Island of San Giorgio Maggiore in Venice, Veneto, Italy."
+      "condition": "UNESCO world heritage site in Veneto, Italy",
+      "summary": "City of Vicenza and the Palladian Villas of the Veneto — UNESCO world heritage site in Veneto, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/City_of_Vicenza_and_the_Palladian_Villas_of_the_Veneto",
+      "notability": 75
+    },
+    {
+      "id": "veneto-olympic-theatre",
+      "name": "Olympic Theatre",
+      "built": 1585,
+      "yearDisplay": "1580–1585",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 45.55,
+      "lng": 11.549167,
+      "condition": "Theatre in Vicenza, Italy, designed by Andrea Palladio",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Olimpico",
+      "notability": 66,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "aliases": "Teatro Olimpico",
+      "location": "Veneto, Northeast Italy",
+      "summary": "Olympic Theatre — Theatre in Vicenza, Italy, designed by Andrea Palladio."
     },
     {
       "id": "veneto-rialto-bridge",
@@ -497,25 +602,25 @@
       "notability": 88
     },
     {
-      "id": "veneto-santa-maria-della-salute",
-      "name": "Santa Maria della Salute",
-      "built": 1681,
-      "yearDisplay": "1631–1681",
+      "id": "veneto-church-of-san-giorgio-maggiore",
+      "name": "Church of San Giorgio Maggiore",
+      "built": 1610,
+      "yearDisplay": "1566–1610",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
       "era": "renaissance",
-      "lat": 45.43057,
-      "lng": 12.33473,
+      "lat": 45.4293,
+      "lng": 12.3433,
+      "condition": "Basilica on the Island of San Giorgio Maggiore in Venice, Veneto, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore_(church),_Venice",
+      "notability": 67,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "San Giorgio Maggiore (church), Venice",
       "location": "Veneto, Northeast Italy",
-      "condition": "Church in Venice, Veneto, Italy",
-      "summary": "Santa Maria della Salute — Church in Venice, Veneto, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
-      "notability": 85
+      "summary": "Church of San Giorgio Maggiore — Basilica on the Island of San Giorgio Maggiore in Venice, Veneto, Italy."
     },
     {
       "id": "veneto-ca-rezzonico",
@@ -537,6 +642,27 @@
       ],
       "location": "Veneto, Northeast Italy",
       "summary": "Ca' Rezzonico — Palazzo and art museum in Venice, Veneto, Italy."
+    },
+    {
+      "id": "veneto-santa-maria-della-salute",
+      "name": "Santa Maria della Salute",
+      "built": 1681,
+      "yearDisplay": "1631–1681",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 45.43057,
+      "lng": 12.33473,
+      "location": "Veneto, Northeast Italy",
+      "condition": "Church in Venice, Veneto, Italy",
+      "summary": "Santa Maria della Salute — Church in Venice, Veneto, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+      "notability": 85
     },
     {
       "id": "veneto-ca-pesaro",
@@ -644,6 +770,84 @@
       "summary": "Museo Correr — Art museum in Veneto, Italy."
     },
     {
+      "id": "veneto-grand-canal",
+      "name": "Grand Canal",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 45.442222,
+      "lng": 12.326389,
+      "location": "Veneto, Northeast Italy",
+      "condition": "Canal and major water-traffic corridor in Venice, Veneto, Italy",
+      "summary": "Grand Canal — Canal and major water-traffic corridor in Venice, Veneto, Italy.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canal_(Venice)",
+      "notability": 90
+    },
+    {
+      "id": "veneto-ospedale-della-piet",
+      "name": "Ospedale della Pietà",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 45.434111,
+      "lng": 12.344611,
+      "condition": "Convent, orphanage, and music school in Venice, Veneto, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ospedale_della_Pietà",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veneto, Northeast Italy",
+      "summary": "Ospedale della Pietà — Convent, orphanage, and music school in Venice, Veneto, Italy."
+    },
+    {
+      "id": "veneto-ponte-dell-accademia",
+      "name": "Ponte dell'Accademia",
+      "built": 1854,
+      "yearDisplay": "1854",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 45.43166,
+      "lng": 12.32899,
+      "condition": "Bridge in Venice, Veneto, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_dell'Accademia",
+      "notability": 55,
+      "themes": [
+        "historic"
+      ],
+      "location": "Veneto, Northeast Italy",
+      "summary": "Ponte dell'Accademia — Bridge in Venice, Veneto, Italy."
+    },
+    {
+      "id": "veneto-stadio-pierluigi-penzo",
+      "name": "Stadio Pierluigi Penzo",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 45.427761,
+      "lng": 12.363731,
+      "condition": "Multi-use stadium in Veneto, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo",
+      "notability": 56,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Veneto, Northeast Italy",
+      "summary": "Stadio Pierluigi Penzo — Multi-use stadium in Veneto, Italy."
+    },
+    {
       "id": "veneto-ponte-della-libert",
       "name": "Ponte della Libertà",
       "built": 1933,
@@ -681,207 +885,6 @@
       ],
       "location": "Veneto, Northeast Italy",
       "summary": "Asiago Astrophysical Observatory — Italian astronomical observatory in Veneto, Italy."
-    },
-    {
-      "id": "veneto-ca-foscari",
-      "name": "Ca' Foscari",
-      "built": 1453,
-      "yearDisplay": "1453",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 45.434464,
-      "lng": 12.3266,
-      "condition": "Palace in Venice, Veneto, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ca'_Foscari",
-      "notability": 55,
-      "themes": [
-        "historic"
-      ],
-      "location": "Veneto, Northeast Italy",
-      "summary": "Ca' Foscari — Palace in Venice, Veneto, Italy."
-    },
-    {
-      "id": "veneto-city-of-vicenza-and-the-palladian-villas-of-the-veneto",
-      "name": "City of Vicenza and the Palladian Villas of the Veneto",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 45.55,
-      "lng": 11.55,
-      "location": "Veneto, Northeast Italy",
-      "condition": "UNESCO world heritage site in Veneto, Italy",
-      "summary": "City of Vicenza and the Palladian Villas of the Veneto — UNESCO world heritage site in Veneto, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/City_of_Vicenza_and_the_Palladian_Villas_of_the_Veneto",
-      "notability": 75
-    },
-    {
-      "id": "veneto-grand-canal",
-      "name": "Grand Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 45.442222,
-      "lng": 12.326389,
-      "location": "Veneto, Northeast Italy",
-      "condition": "Canal and major water-traffic corridor in Venice, Veneto, Italy",
-      "summary": "Grand Canal — Canal and major water-traffic corridor in Venice, Veneto, Italy.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Canal_(Venice)",
-      "notability": 90
-    },
-    {
-      "id": "veneto-olympic-theatre",
-      "name": "Olympic Theatre",
-      "built": 1585,
-      "yearDisplay": "1580–1585",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "renaissance",
-      "lat": 45.55,
-      "lng": 11.549167,
-      "condition": "Theatre in Vicenza, Italy, designed by Andrea Palladio",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Olimpico",
-      "notability": 66,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "aliases": "Teatro Olimpico",
-      "location": "Veneto, Northeast Italy",
-      "summary": "Olympic Theatre — Theatre in Vicenza, Italy, designed by Andrea Palladio."
-    },
-    {
-      "id": "veneto-ospedale-della-piet",
-      "name": "Ospedale della Pietà",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 45.434111,
-      "lng": 12.344611,
-      "condition": "Convent, orphanage, and music school in Venice, Veneto, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ospedale_della_Pietà",
-      "notability": 52,
-      "themes": [
-        "historic"
-      ],
-      "location": "Veneto, Northeast Italy",
-      "summary": "Ospedale della Pietà — Convent, orphanage, and music school in Venice, Veneto, Italy."
-    },
-    {
-      "id": "veneto-palazzo-della-ragione",
-      "name": "Palazzo della Ragione",
-      "built": 1219,
-      "yearDisplay": "1219",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 45.407222,
-      "lng": 11.875278,
-      "condition": "Medieval market hall, town hall and palace of justice building in Padua, in the Veneto region of Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_della_Ragione,_Padua",
-      "notability": 53,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Palazzo della Ragione, Padua",
-      "location": "Veneto, Northeast Italy",
-      "summary": "Palazzo della Ragione — Medieval market hall, town hall and palace of justice building in Padua, in the Veneto region of Italy."
-    },
-    {
-      "id": "veneto-ponte-dell-accademia",
-      "name": "Ponte dell'Accademia",
-      "built": 1854,
-      "yearDisplay": "1854",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
-      "lat": 45.43166,
-      "lng": 12.32899,
-      "condition": "Bridge in Venice, Veneto, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_dell'Accademia",
-      "notability": 55,
-      "themes": [
-        "historic"
-      ],
-      "location": "Veneto, Northeast Italy",
-      "summary": "Ponte dell'Accademia — Bridge in Venice, Veneto, Italy."
-    },
-    {
-      "id": "veneto-st-mark-s-clocktower",
-      "name": "St Mark's Clocktower",
-      "built": 1497,
-      "yearDisplay": "1497",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "medieval",
-      "lat": 45.434722,
-      "lng": 12.338889,
-      "condition": "Clock tower on piazza San Marco, Venice, Veneto, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mark's_Clocktower",
-      "notability": 60,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Veneto, Northeast Italy",
-      "summary": "St Mark's Clocktower — Clock tower on piazza San Marco, Venice, Veneto, Italy."
-    },
-    {
-      "id": "veneto-vajont-dam",
-      "name": "Vajont Dam",
-      "built": 1960,
-      "yearDisplay": "1957–1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 46.267222,
-      "lng": 12.329167,
-      "condition": "Disused dam in Veneto, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vajont_Dam",
-      "notability": 62,
-      "themes": [],
-      "location": "Veneto, Northeast Italy",
-      "summary": "Vajont Dam — Disused dam in Veneto, Italy."
-    },
-    {
-      "id": "veneto-stadio-pierluigi-penzo",
-      "name": "Stadio Pierluigi Penzo",
-      "built": 1913,
-      "yearDisplay": "1913",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 45.427761,
-      "lng": 12.363731,
-      "condition": "Multi-use stadium in Veneto, Italy",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Pier_Luigi_Penzo",
-      "notability": 56,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Veneto, Northeast Italy",
-      "summary": "Stadio Pierluigi Penzo — Multi-use stadium in Veneto, Italy."
     },
     {
       "id": "veneto-dolomites",
@@ -963,6 +966,24 @@
       "aliases": "Monte Grappa",
       "location": "Veneto, Northeast Italy",
       "summary": "Mount Grappa — Mountain of the Venetian Prealps in Veneto, Italy."
+    },
+    {
+      "id": "veneto-vajont-dam",
+      "name": "Vajont Dam",
+      "built": 1960,
+      "yearDisplay": "1957–1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 46.267222,
+      "lng": 12.329167,
+      "condition": "Disused dam in Veneto, Italy",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vajont_Dam",
+      "notability": 62,
+      "themes": [],
+      "location": "Veneto, Northeast Italy",
+      "summary": "Vajont Dam — Disused dam in Veneto, Italy."
     },
     {
       "id": "veneto-stadio-marcantonio-bentegodi",

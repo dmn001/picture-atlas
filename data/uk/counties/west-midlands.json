@@ -2,7 +2,7 @@
   "slug": "west-midlands",
   "name": "West Midlands",
   "nation": "England",
-  "tagline": "England · 60 Notable Landmarks",
+  "tagline": "England · 61 Notable Landmarks",
   "description": "Explore 20 historic and modern landmarks across West Midlands, England, in 3D terrain.",
   "bbox": [
     -2.20688,
@@ -247,6 +247,26 @@
       "notability": 39
     },
     {
+      "id": "west-midlands-holbeche-house",
+      "name": "Holbeche House",
+      "built": 1600,
+      "yearDisplay": "1600",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 52.5122,
+      "lng": -2.17132,
+      "location": "West Midlands, England",
+      "condition": "House in Kingswinford, West Midlands, United Kingdom",
+      "summary": "Holbeche House — House in Kingswinford, West Midlands, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holbeche_House",
+      "notability": 50
+    },
+    {
       "id": "west-midlands-aston-hall",
       "name": "Aston Hall",
       "built": 1635,
@@ -287,6 +307,47 @@
       "summary": "St Philip's Cathedral — Cathedral in Birmingham, West Midlands, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Philip's_Cathedral,_Birmingham",
       "notability": 59
+    },
+    {
+      "id": "west-midlands-great-barr-hall",
+      "name": "Great Barr Hall",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.556283,
+      "lng": -1.920961,
+      "location": "West Midlands, England",
+      "condition": "At-risk 18th-century mansion near Walsall, England",
+      "summary": "Great Barr Hall — At-risk 18th-century mansion near Walsall, West Midlands, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Barr_Hall",
+      "notability": 34
+    },
+    {
+      "id": "west-midlands-sarehole-mill",
+      "name": "Sarehole Mill",
+      "built": 1771,
+      "yearDisplay": "1771",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 52.4341,
+      "lng": -1.85581,
+      "location": "West Midlands, England",
+      "condition": "Water mill on the River Cole in Hall Green, Birmingham, West Midlands, England, UK",
+      "summary": "Sarehole Mill — Water mill on the River Cole in Hall Green, Birmingham, West Midlands, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarehole_Mill",
+      "notability": 37
     },
     {
       "id": "west-midlands-st-paul-s-church",
@@ -350,48 +411,6 @@
       "notability": 34
     },
     {
-      "id": "west-midlands-st-chad-s-cathedral",
-      "name": "St Chad's Cathedral",
-      "aliases": "St Chad's Cathedral, Birmingham",
-      "built": 1841,
-      "yearDisplay": "1841",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 52.4855,
-      "lng": -1.8986,
-      "location": "West Midlands, England",
-      "condition": "Catholic cathedral in Birmingham, West Midlands, England, UK",
-      "summary": "St Chad's Cathedral — Catholic cathedral in Birmingham, West Midlands, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Chad's_Cathedral,_Birmingham",
-      "notability": 45
-    },
-    {
-      "id": "west-midlands-belgrade-theatre-coventry",
-      "name": "Belgrade Theatre, Coventry",
-      "built": 1958,
-      "yearDisplay": "1958",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 52.409809,
-      "lng": -1.514287,
-      "location": "West Midlands, England",
-      "condition": "Theatre in Coventry, England",
-      "summary": "Belgrade Theatre, Coventry — Theatre in Coventry, West Midlands, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belgrade_Theatre",
-      "notability": 41
-    },
-    {
       "id": "west-midlands-birmingham-back-to-backs",
       "name": "Birmingham Back to Backs",
       "built": 1840,
@@ -413,22 +432,25 @@
       "notability": 35
     },
     {
-      "id": "west-midlands-birmingham-central-mosque",
-      "name": "Birmingham Central Mosque",
-      "built": 1975,
-      "yearDisplay": "1975",
+      "id": "west-midlands-st-chad-s-cathedral",
+      "name": "St Chad's Cathedral",
+      "aliases": "St Chad's Cathedral, Birmingham",
+      "built": 1841,
+      "yearDisplay": "1841",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 52.464778,
-      "lng": -1.890611,
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 52.4855,
+      "lng": -1.8986,
       "location": "West Midlands, England",
-      "condition": "Mosque in Birmingham, England, United Kingdom",
-      "summary": "Birmingham Central Mosque — Mosque in Birmingham, West Midlands, England, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Birmingham_Central_Mosque",
-      "notability": 47
+      "condition": "Catholic cathedral in Birmingham, West Midlands, England, UK",
+      "summary": "St Chad's Cathedral — Catholic cathedral in Birmingham, West Midlands, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Chad's_Cathedral,_Birmingham",
+      "notability": 45
     },
     {
       "id": "west-midlands-caludon-castle",
@@ -511,64 +533,6 @@
       "notability": 32
     },
     {
-      "id": "west-midlands-great-barr-hall",
-      "name": "Great Barr Hall",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.556283,
-      "lng": -1.920961,
-      "location": "West Midlands, England",
-      "condition": "At-risk 18th-century mansion near Walsall, England",
-      "summary": "Great Barr Hall — At-risk 18th-century mansion near Walsall, West Midlands, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Barr_Hall",
-      "notability": 34
-    },
-    {
-      "id": "west-midlands-hall-of-memory-birmingham",
-      "name": "Hall of Memory, Birmingham",
-      "built": 1925,
-      "yearDisplay": "1925",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 52.47945,
-      "lng": -1.907031,
-      "location": "West Midlands, England",
-      "condition": "War memorial building",
-      "summary": "Hall of Memory, Birmingham — War memorial building in the West Midlands.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hall_of_Memory,_Birmingham",
-      "notability": 38
-    },
-    {
-      "id": "west-midlands-holbeche-house",
-      "name": "Holbeche House",
-      "built": 1600,
-      "yearDisplay": "1600",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 52.5122,
-      "lng": -2.17132,
-      "location": "West Midlands, England",
-      "condition": "House in Kingswinford, West Midlands, United Kingdom",
-      "summary": "Holbeche House — House in Kingswinford, West Midlands, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holbeche_House",
-      "notability": 50
-    },
-    {
       "id": "west-midlands-metchley-fort",
       "name": "Metchley Fort",
       "built": 1850,
@@ -589,44 +553,6 @@
       "notability": 34
     },
     {
-      "id": "west-midlands-mothers",
-      "name": "Mothers",
-      "built": 1968,
-      "yearDisplay": "1968",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 52.5238,
-      "lng": -1.83772,
-      "location": "West Midlands, England",
-      "condition": "UK club in the Erdington district of Birmingham, West Midlands, during the late 1960s and early 1970s",
-      "summary": "Mothers — UK club in the Erdington district of Birmingham, West Midlands, during the late 1960s and early 1970s.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mothers_(music_venue)",
-      "notability": 32
-    },
-    {
-      "id": "west-midlands-national-exhibition-centre",
-      "name": "National Exhibition Centre",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 52.453333,
-      "lng": -1.719444,
-      "location": "West Midlands, England",
-      "condition": "Exhibition and conference centre in Solihull near Birmingham, England",
-      "summary": "National Exhibition Centre — Exhibition and conference centre in Solihull near Birmingham, West Midlands, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Exhibition_Centre",
-      "notability": 44
-    },
-    {
       "id": "west-midlands-new-hall-manor",
       "name": "New Hall Manor",
       "built": 1850,
@@ -645,27 +571,6 @@
       "summary": "New Hall Manor — Grade I listed hotel in Sutton Coldfield, West Midlands, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Hall_Manor",
       "notability": 34
-    },
-    {
-      "id": "west-midlands-sarehole-mill",
-      "name": "Sarehole Mill",
-      "built": 1771,
-      "yearDisplay": "1771",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 52.4341,
-      "lng": -1.85581,
-      "location": "West Midlands, England",
-      "condition": "Water mill on the River Cole in Hall Green, Birmingham, West Midlands, England, UK",
-      "summary": "Sarehole Mill — Water mill on the River Cole in Hall Green, Birmingham, West Midlands, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarehole_Mill",
-      "notability": 37
     },
     {
       "id": "west-midlands-st-mary-s-church",
@@ -996,6 +901,24 @@
       "notability": 45
     },
     {
+      "id": "west-midlands-hall-of-memory-birmingham",
+      "name": "Hall of Memory, Birmingham",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 52.47945,
+      "lng": -1.907031,
+      "location": "West Midlands, England",
+      "condition": "War memorial building",
+      "summary": "Hall of Memory, Birmingham — War memorial building in the West Midlands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hall_of_Memory,_Birmingham",
+      "notability": 38
+    },
+    {
       "id": "west-midlands-barber-institute-of-fine-arts",
       "name": "Barber Institute of Fine Arts",
       "built": 1932,
@@ -1037,6 +960,48 @@
       "notability": 36
     },
     {
+      "id": "west-midlands-belgrade-theatre-coventry",
+      "name": "Belgrade Theatre, Coventry",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 52.409809,
+      "lng": -1.514287,
+      "location": "West Midlands, England",
+      "condition": "Theatre in Coventry, England",
+      "summary": "Belgrade Theatre, Coventry — Theatre in Coventry, West Midlands, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Belgrade_Theatre",
+      "notability": 41
+    },
+    {
+      "id": "west-midlands-coventry-cathedral",
+      "name": "Coventry Cathedral",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 52.408333,
+      "lng": -1.507222,
+      "location": "West Midlands, England",
+      "condition": "Cathedral in Coventry, England, UK",
+      "summary": "Coventry Cathedral — Cathedral in Coventry, West Midlands, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coventry_Cathedral",
+      "notability": 52
+    },
+    {
       "id": "west-midlands-o2-academy-birmingham",
       "name": "O2 Academy Birmingham",
       "built": 1964,
@@ -1055,6 +1020,62 @@
       "summary": "O2 Academy Birmingham — Music venue located in Birmingham, West Midlands, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/O2_Academy_Birmingham",
       "notability": 33
+    },
+    {
+      "id": "west-midlands-mothers",
+      "name": "Mothers",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 52.5238,
+      "lng": -1.83772,
+      "location": "West Midlands, England",
+      "condition": "UK club in the Erdington district of Birmingham, West Midlands, during the late 1960s and early 1970s",
+      "summary": "Mothers — UK club in the Erdington district of Birmingham, West Midlands, during the late 1960s and early 1970s.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mothers_(music_venue)",
+      "notability": 32
+    },
+    {
+      "id": "west-midlands-birmingham-central-mosque",
+      "name": "Birmingham Central Mosque",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 52.464778,
+      "lng": -1.890611,
+      "location": "West Midlands, England",
+      "condition": "Mosque in Birmingham, England, United Kingdom",
+      "summary": "Birmingham Central Mosque — Mosque in Birmingham, West Midlands, England, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Birmingham_Central_Mosque",
+      "notability": 47
+    },
+    {
+      "id": "west-midlands-national-exhibition-centre",
+      "name": "National Exhibition Centre",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 52.453333,
+      "lng": -1.719444,
+      "location": "West Midlands, England",
+      "condition": "Exhibition and conference centre in Solihull near Birmingham, England",
+      "summary": "National Exhibition Centre — Exhibition and conference centre in Solihull near Birmingham, West Midlands, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Exhibition_Centre",
+      "notability": 44
     },
     {
       "id": "west-midlands-alexander-stadium",
