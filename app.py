@@ -5,7 +5,9 @@ import re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote
-from flask import Flask, jsonify, render_template, send_file
+from flask import Flask, Response, jsonify, render_template, send_file
+
+from pipeline.place_pages import place_pages
 
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
@@ -299,6 +301,24 @@ def load_vegas_region():
 @app.route("/")
 def index():
     return render_template("index.html")
+
+
+@app.route("/place/<slug>")
+def place_page(slug):
+    """The page of one landmark, for shared links. The hosted version has them ready-made: scripts/build_place_pages.py"""
+    page = place_pages().render(slug)
+    return Response(page, mimetype="text/html") if page else ("There is no page for this place", 404)
+
+
+@app.route("/place-pages.json")
+def place_page_list():
+    return jsonify(place_pages().short_list())
+
+
+@app.route("/<any('place.css', 'icon-64.png', 'icon-180.png', 'preview.jpg'):name>")
+def static_at_the_top(name):
+    """The hosted version has the static files there, and the pages of landmarks ask for them so"""
+    return app.send_static_file(name)
 
 
 @app.route("/api/atlas/search-index")

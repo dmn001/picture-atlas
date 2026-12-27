@@ -102,5 +102,18 @@
     return view;
   }
 
-  globalThis.AtlasLinks = { build, parse };
+  /* Some 12,000 places have a page of their own, /place/<slug>: see pipeline/place_pages.py. A link to it shows the photo and
+     name of the place where it is shared. What is on the map comes after map=, the last part, and the page goes on to it */
+
+  // Letters that are one of their own, and not a letter with a mark. Keep in sync with slugify in pipeline/place_pages.py
+  const LETTERS = { ß: "ss", æ: "ae", Æ: "ae", œ: "oe", Œ: "oe", ø: "o", Ø: "o", đ: "d", Đ: "d", ð: "d", Ð: "d", þ: "th", Þ: "th", ł: "l", Ł: "l", ı: "i", ə: "e", Ə: "e", ħ: "h", Ħ: "h", ŋ: "n" };
+
+  function pageSlug(title) {
+    const plain = title.replace(/[^\x00-\x7f]/g, (letter) => LETTERS[letter] ?? letter).normalize("NFKD").replace(/[^\x00-\x7f]/g, "");
+    return plain.toLowerCase().replaceAll("'", "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  }
+
+  const pageLink = (slug, link) => `/place/${slug}?map=${link.replace(/^#/, "")}`;
+
+  globalThis.AtlasLinks = { build, parse, pageSlug, pageLink };
 })();

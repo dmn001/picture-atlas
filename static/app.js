@@ -444,10 +444,31 @@
     renderAll();
   }
 
+  // Which places have a page of their own, so that a shared link shows their photo. Most follow from a rule, the file has the others
+  let placePages = null;
+  let placePagesFile = null;
+
+  function loadPlacePages() {
+    placePagesFile ??= fetchJson("/place-pages.json?v=1")
+      .then(({ also, without, other }) => (placePages = { also: new Set(also), without: new Set(without), other }))
+      .catch((e) => {
+        placePagesFile = null; // links lead straight to the map until then
+        console.warn("List of pages not loaded:", e);
+      });
+  }
+
+  function pageOf(item) {
+    if (!placePages || !item || state.atlas === "vegas" || !(item.wikipediaUrl || "").includes("/wiki/")) return null;
+    const title = articleOf(item);
+    const slug = placePages.other[title] ?? AtlasLinks.pageSlug(title);
+    return placePages.also.has(slug) || (item.notability >= 50 && !placePages.without.has(slug)) ? slug : null;
+  }
+
   const copyLinkBtn = document.getElementById("copyLinkBtn");
   copyLinkBtn.addEventListener("click", async () => {
     if (!mlMap || !state.region) return;
-    const url = new URL(currentLink(), location.href).href;
+    const slug = !historyRun && !quizRunning() && state.selectedId ? pageOf(findPlace(state.selectedId)) : null;
+    const url = new URL(slug ? AtlasLinks.pageLink(slug, currentLink()) : currentLink(), location.href).href;
     try {
       await navigator.clipboard.writeText(url);
     } catch (_) {
@@ -4193,6 +4214,7 @@
   }
 
   function renderDetailCard() {
+    if (state.selectedId) loadPlacePages(); // for "Copy link"
     const visible = getFilteredLandmarks();
     const item = visible.find((x) => x.id === state.selectedId) || findPlace(state.selectedId);
     updatePickRing(item);

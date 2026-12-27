@@ -19,6 +19,7 @@ from pipeline.curate import (
     is_intact_building,
 )
 from pipeline.export_atlas import article_of, era_for_atlas, export_atlas, point_in_geom
+from pipeline.place_pages import place_pages, slugify
 from pipeline.fill_coordinates import fill_coordinates, parse_coordinates
 from pipeline.ingest_wikidata import ingest_dump, init_db, set_ingest_status
 from pipeline.naming import other_names, place_name, place_text, summary, tidy_condition
@@ -457,6 +458,33 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertNotIn("future", {theme for row in uk["places"] for theme in dict(zip(uk["fields"], row))["themes"]})
         for missing in ("vegas", "mars"):
             self.assertEqual(client.get(f"/api/atlas/{missing}/future").status_code, 404)
+
+    def test_pages_of_landmarks(self) -> None:
+        # The same as pageSlug in static/links.js: test/links.test.ts has the same list
+        for title, slug in (
+            ("Jeddah Tower", "jeddah-tower"), ("Musée d'Orsay", "musee-dorsay"), ("Øresund Bridge", "oresund-bridge"),
+            ("Þingvellir", "thingvellir"), ("Wrocław Town Hall", "wroclaw-town-hall"), ("St. Peter's Basilica", "st-peters-basilica"),
+            ("Nissan Stadium (2027)", "nissan-stadium-2027"), ("Hạ Long Bay", "ha-long-bay"),
+        ):
+            self.assertEqual(slugify(title), slug)
+        pages = place_pages()
+        self.assertGreater(len(pages.pages), 11_000)
+        self.assertEqual(len(pages.by_slug), len(pages.pages))  # no address twice
+        self.assertLess(len(pages.pages), 16_000)  # the free plan of the host takes 20,000 files
+        client = app.test_client()
+        page = client.get("/place/eiffel-tower").get_data(as_text=True)
+        for part in ("<h1>Eiffel Tower</h1>", 'property="og:image" content="https://', "CC BY-SA 4.0", "Photo: <a", "/#world/france?at=", "km away"):
+            self.assertIn(part, page)
+        self.assertNotIn("{{", page)
+        self.assertEqual(client.get("/place/atlantis").status_code, 404)
+        for title, stored in list(pages.pages.items())[::40]:
+            page = pages.render(stored["slug"])
+            self.assertNotIn("{{", page, title)
+            if "<figure>" in page:
+                self.assertTrue(stored["license"], title)
+        listed = client.get("/place-pages.json").get_json()
+        self.assertEqual(set(listed), {"also", "without", "other"})
+        self.assertFalse(set(listed["also"]) & set(listed["without"]))
 
     def test_new_places_opened_this_year_or_last_year(self) -> None:
         client = app.test_client()
