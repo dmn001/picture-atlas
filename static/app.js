@@ -806,7 +806,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=25`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=26`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -878,7 +878,7 @@
     const { atlas, meta } = state;
     if (!meta || meta.atlas !== atlas) return Promise.resolve([]);
     if (!futureExtras.has(atlas)) {
-      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/future?v=1`)
+      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/future?v=2`)
         .then((file) => readExtras(file, atlas, meta))
         .catch((e) => {
           futureExtras.delete(atlas); // try again on the next move
@@ -3879,7 +3879,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=11`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=12`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -5818,15 +5818,41 @@
     }
   }
 
-  function historyPlaces() {
-    return (state.region?.landmarks || [])
-      .concat(datedExtras.get(`${state.atlas}/${state.region?.slug}`) || [])
-      .filter((item) => item.category !== "natural" && !FUTURE_STATUS[item.status] && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE))
-      .map((item) => ({ item, pos: yearToPos(item.built) }))
-      .sort((a, b) => a.pos - b.pos);
+  /* Where something is being built, the last part of the timeline is the future: up to the year when the last of it should
+     be ready. The past then has the same timeline as always, only that much shorter */
+  const HISTORY_TODAY = 875; // of 1000. With 48 steps that leaves 6 whole ones
+  const HISTORY_AHEAD = 4; // years at least, so that a single place of next year does not take all of that part
+  let historyToday = 1000; // where today is in this show
+  let historyEnd = 0; // its last year
+
+  const isToCome = (item) => item.status === "building" && /\d/.test(item.yearDisplay);
+  const thisYear = () => posToYear(1000);
+
+  function historyPos(item) {
+    if (!isToCome(item)) return Math.min((yearToPos(item.built) / 1000) * historyToday, historyToday < 1000 ? historyToday - 0.1 : 1000); // before today
+    const ahead = (item.built - thisYear()) / (historyEnd - thisYear());
+    return historyToday + Math.min(1, ahead) * (1000 - historyToday);
+  }
+
+  function historyYearAt(pos) {
+    if (pos <= historyToday) return posToYear((pos / historyToday) * 1000);
+    return Math.floor(thisYear() + ((pos - historyToday) / (1000 - historyToday)) * (historyEnd - thisYear()));
+  }
+
+  function historyPlaces(future) {
+    const { region } = state;
+    const isHere = (item) => (region.isOverview ? !region.groupFilter || item.groupName === region.groupFilter : item.regionSlug === region.slug);
+    const items = (region?.landmarks || [])
+      .concat(datedExtras.get(`${state.atlas}/${region?.slug}`) || [], future.filter(isHere))
+      .filter((item) => item.category !== "natural" && (!FUTURE_STATUS[item.status] || isToCome(item)) && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE));
+    const years = items.filter(isToCome).map((item) => item.built);
+    historyToday = years.length ? HISTORY_TODAY : 1000;
+    historyEnd = Math.max(thisYear() + HISTORY_AHEAD, ...years);
+    return items.map((item) => ({ item, pos: historyPos(item) })).sort((a, b) => a.pos - b.pos);
   }
 
   const historyStep = (pos) => Math.min(HISTORY_STEPS - 1, Math.floor((pos / 1000) * HISTORY_STEPS));
+  const isAhead = (step) => historyToday < 1000 && step >= historyStep(historyToday);
 
   // How many places come from each stretch of the timeline. It is the timeline of the slider, where recent
   // centuries get more room than ancient ones
@@ -5837,7 +5863,7 @@
     const bars = counts
       .map((count, i) => {
         const height = count && Math.max(3, (count / most) * 100); // even one place can be seen
-        return `<rect x="${i + 0.1}" y="${100 - height}" width="0.8" height="${height}" />`;
+        return `<rect ${isAhead(i) ? 'class="ahead" ' : ""}x="${i + 0.1}" y="${100 - height}" width="0.8" height="${height}" />`;
       })
       .join("");
     for (const id of ["historyChart", "historyBar"]) {
@@ -5845,8 +5871,10 @@
       svg.setAttribute("viewBox", `0 0 ${HISTORY_STEPS} 100`);
       svg.innerHTML = bars;
     }
-    document.getElementById("historyScale").innerHTML = [0, 250, 500, 750, 1000]
-      .map((pos) => `<span style="left:${pos / 10}%">${escapeHtml(formatYear(posToYear(pos)))}</span>`)
+    const marks = [0, 250, 500, 750, 1000].map((pos) => (pos / 1000) * historyToday);
+    if (historyToday < 1000) marks.push(1000);
+    document.getElementById("historyScale").innerHTML = marks
+      .map((pos) => `<span ${pos > historyToday ? 'class="ahead" ' : ""}style="left:${pos / 10}%">${escapeHtml(formatYear(historyYearAt(pos)))}</span>`)
       .join("");
   }
 
@@ -5998,7 +6026,7 @@
       // Not a place that is itself under the photos or the panel
       if (x < area.x1 + width + 10 || x > area.x2 - width - 10 || y < area.y1 + height + 10 || y > area.y2 - height - 10) return;
       if (boxesOverlap({ x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }, panel)) return;
-      const list = item.isExtra ? lesser : stretches[Math.min(most - 1, Math.floor((pos / 1000) * most))];
+      const list = item.isExtra && !isToCome(item) ? lesser : stretches[Math.min(most - 1, Math.floor((pos / 1000) * most))];
       list.push({ id: item.id, item, pos, at });
     });
     [...stretches, lesser].forEach((list) => list.sort((a, b) => b.item.notability - a.item.notability));
@@ -6028,10 +6056,10 @@
     const { item } = place;
     const el = document.createElement("button");
     el.type = "button";
-    el.className = "history-photo";
+    el.className = `history-photo ${isToCome(item) ? "ahead" : ""}`;
     el.title = `${item.name} (${item.yearDisplay})`;
     Object.assign(el.style, { left: `${box.x1}px`, top: `${box.y1}px`, width: `${box.x2 - box.x1}px`, height: `${box.y2 - box.y1}px` });
-    el.innerHTML = `<div class="frame-photo-card"><img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" draggable="false" /><i>${escapeHtml(item.yearDisplay)}</i><span><b>${escapeHtml(item.name)}</b></span></div>`;
+    el.innerHTML = `<div class="frame-photo-card"><img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" draggable="false" /><i>${escapeHtml(item.yearDisplay.replace(/^Expected /, ""))}</i><span><b>${escapeHtml(item.name)}</b></span></div>`;
     const group = document.createElementNS(SVG, "g");
     group.style.setProperty("--pin-color", markerColor(item));
     group.innerHTML = '<line class="edge" /><line /><g><circle r="6" /></g>';
@@ -6118,15 +6146,17 @@
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
     ["historyYear", "historyEra", "historyCount"].forEach((id) => (document.getElementById(id).textContent = "\u00a0")); // until the places are there
+    historyToday = 1000;
     drawHistoryChart([]);
     const whole = state.region.slug === "all-world";
     document.getElementById("historyWhere").textContent = whole ? "The whole world" : state.region.name;
     document.getElementById("historyWorldBtn").classList.toggle("hidden", whole);
     pauseHistory(show.paused);
     mlMap.resize();
-    await Promise.all([loadDatedExtras(), state.styleReady || new Promise((done) => mlMap.once("style.load", done))]); // Antarctica has a map of its own
+    const soon = state.atlas === "vegas" ? [] : Promise.race([loadFutureExtras(), new Promise((done) => setTimeout(done, DATED_WAIT_MS, []))]);
+    const [future] = await Promise.all([soon, loadDatedExtras(), state.styleReady || new Promise((done) => mlMap.once("style.load", done))]); // Antarctica has a map of its own
     if (historyRun !== show) return;
-    const places = historyPlaces();
+    const places = historyPlaces(future);
     const opened = replay?.place && places.find(({ item }) => item.id === replay.place); // its card was open
     show.places = places;
     show.from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
@@ -6157,7 +6187,7 @@
         features: places.map(({ item, pos }) => ({
           type: "Feature",
           geometry: { type: "Point", coordinates: onMap(item) },
-          properties: { step: historyStep(pos), color: markerColor(item) },
+          properties: { step: historyStep(pos), color: isToCome(item) ? "#ffffff" : markerColor(item) },
         })),
       },
     });
@@ -6175,6 +6205,8 @@
           "circle-radius-transition": { duration: 1100 },
           "circle-blur": 0.9,
           "circle-blur-transition": { duration: 1100 },
+          // What is to come is a ring, as on the map
+          ...(isAhead(i) && { "circle-stroke-color": COLORS.future, "circle-stroke-width": 2, "circle-stroke-opacity": 0, "circle-stroke-opacity-transition": { duration: 600 } }),
         },
       });
     }
@@ -6242,10 +6274,12 @@
   function drawHistory(at, jump = false) {
     const show = historyRun;
     const pos = at * 1000;
-    const year = posToYear(pos);
+    const year = historyYearAt(pos);
+    const ahead = pos > historyToday;
+    historyShow.classList.toggle("ahead", ahead);
     document.getElementById("historyYear").textContent = formatYear(year);
     const era = state.eras.find((e) => year >= e.start && year <= e.end) || state.eras.at(-1);
-    document.getElementById("historyEra").textContent = era?.name || "";
+    document.getElementById("historyEra").textContent = ahead ? "What is being built now" : era?.name || "";
     document.getElementById("historyBar").style.clipPath = `inset(0 ${100 - at * 100}% 0 0)`;
     document.getElementById("historyHead").style.left = `${at * 100}%`;
     historyTrack.setAttribute("aria-valuenow", Math.round(at * 100));
@@ -6257,12 +6291,14 @@
       show.lit += 1;
       const id = historyLayer(show.lit);
       mlMap.setPaintProperty(id, "circle-opacity", 0.95);
+      if (isAhead(show.lit)) mlMap.setPaintProperty(id, "circle-stroke-opacity", 1);
       mlMap.setPaintProperty(id, "circle-radius", show.radius);
       mlMap.setPaintProperty(id, "circle-blur", 0);
     }
     while (show.lit > step) { // dragged back in time
       const id = historyLayer(show.lit);
       mlMap.setPaintProperty(id, "circle-opacity", 0);
+      if (isAhead(show.lit)) mlMap.setPaintProperty(id, "circle-stroke-opacity", 0);
       mlMap.setPaintProperty(id, "circle-radius", 11);
       mlMap.setPaintProperty(id, "circle-blur", 0.9);
       show.lit -= 1;

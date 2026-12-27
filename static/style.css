@@ -886,6 +886,13 @@ html, body {
 .history-head { position: absolute; top: -4px; bottom: -4px; left: 0; width: 2px; margin-left: -1px; border-radius: 1px; background: var(--text-main); pointer-events: none; }
 .history-chart svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: rgba(var(--accent-rgb), 0.26); }
 .history-chart #historyBar { fill: var(--accent); clip-path: inset(0 100% 0 0); }
+/* The part of the timeline that is still to come */
+.history-chart svg .ahead { fill: rgba(251, 122, 30, 0.4); }
+.history-chart #historyBar .ahead { fill: #fb7a1e; }
+.history-scale .ahead, .history-show.ahead .history-year { color: #fb8b3c; }
+.history-photo.ahead i { background: #c2410c; }
+@media (max-width: 600px) { .history-scale:has(.ahead) span:is(:nth-child(2), :nth-child(5)) { display: none; } } /* too close to the ones beside them */
+:root[data-theme="light"] :is(.history-scale .ahead, .history-show.ahead .history-year) { color: #9a3412; }
 .history-scale { position: relative; width: 100%; height: 1.3em; margin: 4px 0 8px; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--text-muted); }
 .history-count { font-size: 0.82rem; font-variant-numeric: tabular-nums; color: var(--text-muted); }
 .history-foot { z-index: 3; }
