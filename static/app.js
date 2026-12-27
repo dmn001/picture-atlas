@@ -3494,6 +3494,7 @@
     if (onlySwitch && atEdge === photosAtEdge) return null;
     photoZoom = mlMap.getZoom();
     photosAtEdge = atEdge;
+    appShell.classList.toggle("photo-border", atEdge && inBorder());
     if (photosAtEdge) {
       const framed = framePhotos(places, mapRect, controls);
       nextPhotos = [];
@@ -3524,6 +3525,39 @@
     return wanted >= 8 && fitting / wanted < (photosAtEdge ? MAP_FROM : FRAME_BELOW);
   }
 
+  /* The card of a place in a collection opens inside the border of photos, on the side of its photo, as in Play history: no
+     photo has to make way for it, also when it opens by pointing at one */
+  const CARD_WIDTH = 350; // as in style.css
+  let cardFitsLeft = true;
+  let borderSide = 0; // from the side of the map to the card
+
+  function measureBorder(area, { width, height }, panel) {
+    const tile = PhotoLayout.tileFor(area.x2 - area.x1);
+    const top = area.y1 + tile.height + 10;
+    const bottom = height - area.y2 + tile.height + 10;
+    const leftTop = panel ? Math.max(top, panel.y2 + 10) : top; // below the small panel in the corner
+    cardFitsLeft = height - leftTop - bottom >= 340 && width >= 1000;
+    borderSide = area.x1 + tile.width + 10;
+    const sizes = { "--border-top": top, "--border-left-top": leftTop, "--border-bottom": bottom, "--border-side": borderSide };
+    Object.entries(sizes).forEach(([name, value]) => appShell.style.setProperty(name, `${Math.round(value)}px`));
+  }
+
+  function placeCardInBorder(item) {
+    if (historyRun) return; // that has a rule of its own
+    const pin = photoPins.get(item?.id);
+    if (!pin?.box) {
+      detailCard.classList.remove("on-left");
+      return;
+    }
+    // On the other side if it would lie over the place itself
+    const width = mlMap.getContainer().clientWidth;
+    const { x } = mlMap.project(pin.at);
+    const [near, far] = [borderSide - 14, borderSide + CARD_WIDTH + 14];
+    const [overLeft, overRight] = [x > near && x < far, x > width - far && x < width - near];
+    const left = pin.box.x2 <= width / 2 ? !overLeft || overRight : overRight && !overLeft;
+    detailCard.classList.toggle("on-left", left && cardFitsLeft);
+  }
+
   function framePhotos(places, mapRect, controls) {
     const boxOf = (sel) => {
       const rect = document.querySelector(sel)?.getBoundingClientRect();
@@ -3539,20 +3573,20 @@
     };
     const taken = [...controls, boxOf(".map-trail"), credits].filter(Boolean);
     const collection = inBorder() ? activeCollection() : null;
+    if (collection) measureBorder(area, mapRect, boxOf(".compact-panel .sidebar"));
     if (collection?.ordered) {
-      // The spots do not cover the dots of the places. No photo moves when a card opens: those on its side make way until it closes
+      // The spots do not cover the dots of the places. The card of a place opens inside the border: see placeCardInBorder
       const inOrder = places.slice().sort((a, b) => spotIn(a.item)[0] - spotIn(b.item)[0]).slice(0, BORDER_PHOTOS);
       const dots = inOrder.map(({ x, y }) => ({ x1: x - 10, x2: x + 10, y1: y - 10, y2: y + 10 }));
       const spots = PhotoLayout.clock({ area, taken: [...taken, ...dots], max: inOrder.length });
-      const card = boxOf(".detail-card")?.x1 ?? Infinity;
-      return new Map(inOrder.slice(0, spots.length).map(({ id }, i) => [id, spots[i]]).filter(([, box]) => box.x2 < card));
+      return new Map(inOrder.slice(0, spots.length).map(({ id }, i) => [id, spots[i]]));
     }
     return PhotoLayout.frame(
       places.map(({ id, x, y }) => ({ id, x, y, before: photoPins.get(id)?.box })),
       {
         area,
         taken,
-        card: boxOf(".detail-card")?.x1, // its height differs from place to place, so the photos leave all of that side free
+        card: collection ? undefined : boxOf(".detail-card")?.x1, // its height differs from place to place, so the photos leave all of that side free
         max: collection ? BORDER_PHOTOS : Math.min(MAX_FRAME_PHOTOS, mostPhotos(mapRect)),
       }
     );
@@ -3809,6 +3843,7 @@
     const run = ++photoRun;
     if (!state.showPhotos || quizRunning()) {
       photosComing = [];
+      appShell.classList.remove("photo-border");
       [...photoPins.keys()].forEach(removePhotoPin);
       hidePinsUnderPhotos();
       return;
@@ -4351,6 +4386,7 @@
     }
     delete detailContent.dataset.country;
     syncAnthem();
+    placeCardInBorder(item);
 
     const era = state.eras.find((e) => e.id === item.era);
     const tag = tagInfo(item);
@@ -5128,9 +5164,8 @@
   async function chooseCollection(slug) {
     closeCollections();
     if (state.selectedId) closeDetailBtn.click();
-    if (state.atlas !== "world" || state.region?.slug !== "all-world") {
-      if (!(await goToPlace("world", "all-world", {}))) return;
-    }
+    const elsewhere = state.atlas !== "world" || state.region?.slug !== "all-world";
+    if (slug && elsewhere && !(await goToPlace("world", "all-world", {}))) return;
     [...photoPins.keys()].forEach(removePhotoPin); // they are made again with, or without, a number
     Object.assign(state, { placeGroup: slug ? `c-${slug}` : "all", filter: "all", eraFilter: "all", sortMode: slug ? "rank" : state.sortMode, listLimit: 120 });
     renderFilterPills();
@@ -5139,6 +5174,7 @@
     renderAll();
     refreshExtras();
     landmarkListEl.scrollTop = 0;
+    if (slug && !elsewhere) fitBtn.click(); // zoomed in there may be none of its places
   }
 
   collectionsBtn.addEventListener("click", () => (collectionsOpen() ? closeCollections() : openCollections()));
@@ -5405,6 +5441,7 @@
       });
       return;
     }
+    if (inBorder() && photoPins.get(id)?.box) return; // other photos would come and go
     const map = mlMap.getContainer().getBoundingClientRect();
     const card = detailCard.getBoundingClientRect();
     const right = card.width ? card.left - map.left : map.width;

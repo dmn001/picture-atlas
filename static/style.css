@@ -1257,6 +1257,12 @@ html, body {
   .app-shell.history-on:has(.history-photo) .detail-card.on-left { right: auto; left: var(--ring-w); }
 }
 
+/* The same in a collection with its photos around the map. The panel in the corner stays free */
+@media (min-width: 901px) and (min-height: 501px) {
+  .app-shell.photo-border:not(.history-on, .quiz-on) .detail-card { top: var(--border-top); right: var(--border-side); max-height: calc(100% - var(--border-top) - var(--border-bottom)); }
+  .app-shell.photo-border:not(.history-on, .quiz-on) .detail-card.on-left { top: var(--border-left-top); right: auto; left: var(--border-side); max-height: calc(100% - var(--border-left-top) - var(--border-bottom)); }
+}
+
 .detail-photo-wrap {
   position: relative;
   width: calc(100% + 36px);
