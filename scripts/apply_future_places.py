@@ -8,7 +8,8 @@ Each entry has the title of the Wikipedia article and what is known about it:
     text      what the atlas shows for the year, if not "Expected 2031": "Expected 2036-2039"
     name, at, description, category, notability   for a place that is not in the atlas yet
 
-A place that the atlas has keeps its name, location and description; with "renamed" it gets the name given here, where the atlas
+With "moved", which scripts/build_routes.py adds, the pin goes to "at" also for a place that the atlas has. Else a place
+that the atlas has keeps its name, location and description; with "renamed" it gets the name given here, where the atlas
 had that of an earlier plan. New ones go to the region that they are in: the best known
 to its main places, the others to the lesser ones. Railways and roads have one pin, at a station or on the route.
 
@@ -76,6 +77,8 @@ class UkAtlas(Atlas):
 def updated(place: dict, entry: dict, atlas: str, region: str) -> dict:
     new = {**place, **future_fields(entry, place.get("themes") or [])}
     new["era"] = era_for_atlas(atlas, new["built"])
+    if entry.get("moved"):
+        new["lat"], new["lng"] = entry["at"]
     if entry.get("renamed") and place["name"] != entry["name"]:
         new["name"] = entry["name"]
         if "summary" in place:

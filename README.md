@@ -15,7 +15,7 @@ Explore 53,000 landmarks in 236 countries and territories, on a map full of phot
 
 - **Photos on the map.** The best-known places in view show their photo, on the map or around its edge, with a line to the exact spot. More places appear as you zoom in.
 - **Play history.** Watch the landmarks of the world, a country or a region appear in the order in which they were built, from 3500 BC to today, and on to what is being built now.
-- **Future.** About 400 places that are being built now, such as Jeddah Tower and High Speed 2, and when each should be ready.
+- **Future.** About 400 places that are being built now, such as Jeddah Tower and High Speed 2, and when each should be ready. Railways and tunnels show their whole route.
 - **Country cards.** Flag, facts and best-known landmarks of each country, and the national anthem of most.
 - **Quiz.** Find countries, capitals, regions or landmarks on the map, and score by how close you were.
 - **Regions.** The USA, the UK and 15 other countries, such as Japan and Italy, by state, county or province.
@@ -47,6 +47,7 @@ The map itself is `static/app.js`, with [MapLibre GL JS](https://maplibre.org/).
 - **Landmarks:** [Wikidata](https://www.wikidata.org/) (CC0) and [Wikipedia](https://www.wikipedia.org/) (CC BY-SA 4.0)
 - **Photos, flags and anthems:** [Wikimedia Commons](https://commons.wikimedia.org/) and Wikipedia. The cards name the author and license of photos and recordings
 - **Map:** [OpenFreeMap](https://openfreemap.org/), [OpenMapTiles](https://www.openmaptiles.org/) and [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. Terrain from AWS Terrain Tiles, satellite images from Esri
+- **Routes of future railways, roads and tunnels:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors. `static/routes.json` is under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/)
 - **Borders:** [Natural Earth](https://www.naturalearthdata.com/) (public domain), [Global LSIB Polygons](https://data.humdata.org/dataset/global-lsib-polygons-detailed) of the US Department of State for 40 small countries and territories (public domain), and [geoBoundaries](https://www.geoboundaries.org/) for Gibraltar (CC BY 4.0, simplified)
 - **UK counties:** `evansd/uk-ceremonial-counties` and `martinjc/UK-GeoJSON`, under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). *Contains OS data © Crown copyright and database right.*
 - **Population:** [World Bank](https://data.worldbank.org/indicator/SP.POP.TOTL) (CC BY 4.0)

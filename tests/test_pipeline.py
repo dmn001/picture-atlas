@@ -458,6 +458,20 @@ class ServedExtrasTest(unittest.TestCase):
         for missing in ("vegas", "mars"):
             self.assertEqual(client.get(f"/api/atlas/{missing}/future").status_code, 404)
 
+    def test_routes_belong_to_future_places_and_go_through_their_pins(self) -> None:
+        future = json.loads(Path("data/future-places.json").read_text(encoding="utf-8"))
+        file = json.loads(Path("static/routes.json").read_text(encoding="utf-8"))
+        self.assertIn("OpenStreetMap", file["note"])
+        self.assertGreater(len(file["routes"]), 50)
+        for title, kinds in file["routes"].items():
+            self.assertIn(future[title]["status"], ("building", "planned"), title)
+            self.assertTrue(kinds["built"] and set(kinds) <= {"built", "planned"}, title)
+            lat, lng = future[title]["at"]
+            points = [point for line in kinds["built"] for point in line]
+            west, east = min(x for x, _ in points), max(x for x, _ in points)
+            south, north = min(y for _, y in points), max(y for _, y in points)
+            self.assertTrue(west - 0.01 <= lng <= east + 0.01 and south - 0.01 <= lat <= north + 0.01, title)
+
     def test_added_years_are_in_the_atlas(self) -> None:
         fixes = json.loads(Path("data/year-fixes.json").read_text(encoding="utf-8"))
         self.assertTrue(all(any(c.isdigit() for c in fix["text"]) and fix["year"] <= 2025 for fix in fixes.values()))

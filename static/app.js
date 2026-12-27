@@ -7,6 +7,7 @@
   const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=4", document.currentScript.src);
+  const ROUTES_URL = new URL("routes.json?v=1", document.currentScript.src);
   const PNG_PHOTOS_URL = new URL("png-photos.json?v=1", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   const TOUCH_QUERY = window.matchMedia("(hover: none) and (pointer: coarse)"); // not by the name of the browser: an iPad says it is a Mac
@@ -806,7 +807,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=26`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=27`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -878,7 +879,7 @@
     const { atlas, meta } = state;
     if (!meta || meta.atlas !== atlas) return Promise.resolve([]);
     if (!futureExtras.has(atlas)) {
-      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/future?v=2`)
+      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/future?v=3`)
         .then((file) => readExtras(file, atlas, meta))
         .catch((e) => {
           futureExtras.delete(atlas); // try again on the next move
@@ -929,7 +930,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=25`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=26`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -1946,6 +1947,7 @@
     syncFavoriteHearts();
     if (historyRun) hideLayersForHistory();
     showDisputedAreas();
+    showRoutes();
   }
 
   /* ---------------- MAP INIT & 3D/2D CONTROLS ---------------- */
@@ -2194,6 +2196,12 @@
         }
       }
       if (roundMap) return; // one region, and its sea is no way out
+      const lines = ROUTE_LAYERS.filter((id) => mlMap.getLayer(id) && mlMap.getLayoutProperty(id, "visibility") !== "none");
+      if (lines.length && !hitName.length) {
+        const [route] = await featuresAt([[e.point.x - 6, e.point.y - 6], [e.point.x + 6, e.point.y + 6]], lines);
+        const place = route && allPlaces().find((item) => mayHaveRoute(item) && articleOf(item) === route.properties.title);
+        if (place) return pickOnMap(place.id);
+      }
       if (state.atlas !== "vegas" && mlMap.getLayer("atlas-borders-fill")) {
         // The second half of a double-click must not go a level further
         const sinceLast = Date.now() - lastRegionClick;
@@ -2226,6 +2234,10 @@
 
     mlMap.on("mouseenter", "atlas-favorites", () => (mlMap.getCanvas().style.cursor = "pointer"));
     mlMap.on("mouseleave", "atlas-favorites", () => (mlMap.getCanvas().style.cursor = ""));
+    ["route-built", "route-planned"].forEach((id) => {
+      mlMap.on("mouseenter", id, () => (mlMap.getCanvas().style.cursor = "pointer"));
+      mlMap.on("mouseleave", id, () => (mlMap.getCanvas().style.cursor = ""));
+    });
     mlMap.on("mouseenter", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = "pointer"));
     mlMap.on("mouseleave", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = ""));
 
@@ -2538,7 +2550,95 @@
   // Close enough to see where a place is, with its surroundings. "Zoom to site" goes all the way in.
   const FOCUS_ZOOM = { uk: 11.5, vegas: 15.6 }; // 11 elsewhere
 
-  function flyToLandmark(item, allTheWay = true) {
+  /* ---------------- ROUTES ---------------- */
+
+  // The lines of railways, roads and tunnels that are being built, from OpenStreetMap: see scripts/build_routes.py.
+  // The one of the selected place, and with the Future button all of them. What is only planned is dashed
+  let routes = null; // title of the article -> { box, lines }
+  let routesFile = null;
+  const ROUTE_LAYERS = ["route-casing", "route-built", "route-planned"];
+  const articleOf = (item) => decodeURIComponent((item.wikipediaUrl || "").split("/wiki/")[1] || "").replaceAll("_", " ");
+  const mayHaveRoute = (item) => Boolean(item && FUTURE_STATUS[item.status]) && state.atlas !== "vegas" && !roundMap;
+  const routeOf = (item) => (mayHaveRoute(item) && routes?.get(articleOf(item))) || null;
+
+  function loadRoutes() {
+    routesFile ??= fetchJson(ROUTES_URL)
+      .then((file) => {
+        routes = new Map(
+          Object.entries(file.routes).map(([title, kinds]) => {
+            const points = Object.values(kinds).flat(2);
+            const range = (axis) => points.reduce(([low, high], at) => [Math.min(low, at[axis]), Math.max(high, at[axis])], [Infinity, -Infinity]);
+            const [x, y] = [range(0), range(1)];
+            return [title, { box: [[x[0], y[0]], [x[1], y[1]]], kinds }];
+          })
+        );
+      })
+      .catch((e) => {
+        routesFile = null; // try again with the next place
+        console.warn("Routes not loaded:", e);
+      });
+    return routesFile;
+  }
+
+  function showRoutes() {
+    if (!mlMap || !state.styleReady) return;
+    const item = state.selectedId ? findPlace(state.selectedId) : null;
+    const all = wantsFuture() && !historyRun && !quizRunning();
+    const one = mayHaveRoute(item) && !quizRunning();
+    if ((all || one) && !routes) {
+      loadRoutes().then(() => routes && showRoutes());
+      return;
+    }
+    if (!routes || !(all || one || mlMap.getSource("routes"))) return;
+    if (!mlMap.getSource("routes")) {
+      const features = [...routes].flatMap(([title, { kinds }]) =>
+        Object.entries(kinds).map(([kind, coordinates]) => ({ type: "Feature", properties: { title, kind }, geometry: { type: "MultiLineString", coordinates } }))
+      );
+      mlMap.addSource("routes", { type: "geojson", data: { type: "FeatureCollection", features } });
+      const below = mlMap.getLayer("atlas-gpu-points") ? "atlas-gpu-points" : undefined;
+      const layout = { "line-cap": "round", "line-join": "round" };
+      mlMap.addLayer({ id: "route-casing", type: "line", source: "routes", layout, paint: { "line-color": isLightBasemap() ? "#ffffff" : "#060b10", "line-width": 9, "line-opacity": 0.75 } }, below);
+      mlMap.addLayer({ id: "route-built", type: "line", source: "routes", layout, paint: { "line-color": COLORS.future } }, below);
+      mlMap.addLayer({ id: "route-planned", type: "line", source: "routes", layout: { ...layout, "line-cap": "butt" }, paint: { "line-color": COLORS.future, "line-dasharray": [1.6, 1.4] } }, below);
+    }
+    const title = one ? articleOf(item) : "";
+    const chosen = ["==", ["get", "title"], title];
+    mlMap.setFilter("route-casing", chosen);
+    ["built", "planned"].forEach((kind) => {
+      const id = `route-${kind}`;
+      mlMap.setFilter(id, ["all", ["==", ["get", "kind"], kind], all ? true : chosen]);
+      mlMap.setPaintProperty(id, "line-width", ["case", chosen, 4.5, 2]);
+      mlMap.setPaintProperty(id, "line-opacity", ["case", chosen, 1, 0.75]);
+    });
+    ROUTE_LAYERS.forEach((id) => mlMap.setLayoutProperty(id, "visibility", all || one ? "visible" : "none"));
+  }
+
+  // The part of the map that is free: beside the card, above the photos or the timeline
+  function routeCamera({ box }) {
+    const map = mlMap.getContainer().getBoundingClientRect();
+    const card = detailCard.getBoundingClientRect();
+    const beside = card.width && card.left - map.left > map.width / 2;
+    const dock = bottomDockEl.getBoundingClientRect();
+    const bottom = dock.height && dock.width > map.width * 0.6 ? Math.max(0, map.bottom - dock.top) : 0;
+    const around = Math.min(70, map.width * 0.08);
+    const padding = { top: around + 40, bottom: around + bottom, left: around, right: around + (beside ? map.right - card.left : 0) };
+    const camera = mlMap.cameraForBounds(box, { padding, pitch: 0, bearing: 0, maxZoom: 13 });
+    return camera && { center: camera.center, zoom: camera.zoom, pitch: 0, bearing: 0 };
+  }
+
+  function routeInView({ box: [[west, south], [east, north]] }) {
+    const { width, height } = mlMap.getContainer().getBoundingClientRect();
+    return [[west, south], [west, north], [east, south], [east, north]].every((corner) => {
+      const { x, y } = mlMap.project(nearestCopy(corner, mlMap.getCenter().lng));
+      return x > 0 && y > 0 && x < width && y < height;
+    });
+  }
+
+  function flyToLandmark(item, allTheWay = true, routeKnown = false) {
+    if (!allTheWay && !routeKnown && mayHaveRoute(item)) {
+      loadRoutes().then(() => state.selectedId === item.id && flyToLandmark(item, false, true));
+      return;
+    }
     pauseTour();
     if (state.orbiting) setOrbiting(false);
     if (!mlMap) return;
@@ -2548,6 +2648,12 @@
       mlMap.jumpTo({ center: onMap(item), zoom: 10, pitch: state.is3D ? 50 : 0, bearing: 0 });
       updateTrail();
       renderAll();
+    }
+    const route = allTheWay ? null : routeOf(item);
+    const whole = route && routeCamera(route);
+    if (whole) {
+      flyKeepingView(item, { ...whole, duration: 1400 });
+      return;
     }
     const siteZoom = roundMap ? ROUND_ZOOM.site : state.atlas === "vegas" ? 16.2 : Math.max(mlMap.getZoom(), 12.8);
     const focusZoom = roundMap ? ROUND_ZOOM.place : FOCUS_ZOOM[state.atlas] ?? 11;
@@ -2989,6 +3095,7 @@
 
   function renderMapMarkers(visible) {
     if (!mlMap) return;
+    showRoutes();
     if (quizRunning()) visible = [];
     const useGpu = visible.length > 60;
     state.usingGpuPoints = useGpu;
@@ -5031,6 +5138,7 @@
   }
 
   function updateSelectionVisualsOnly() {
+    showRoutes();
     photoPins.forEach((pin, id) => [pin.el, pin.group].forEach((el) => el?.classList.toggle("selected", id === state.selectedId)));
     landmarkListEl.querySelectorAll(".landmark-item").forEach((el) => {
       el.classList.toggle("selected", el.dataset.id === state.selectedId);
@@ -5070,6 +5178,14 @@
     selectLandmark(id);
     const item = findPlace(id);
     if (!item || !mlMap || roundMap || MOBILE_QUERY.matches || state.orbiting || mlMap.isMoving()) return;
+    if (mayHaveRoute(item)) {
+      // Zooms out where the line is longer than the map shows, and never in
+      loadRoutes().then(() => {
+        const route = state.selectedId === id && !historyRun && routeOf(item);
+        if (route && !routeInView(route)) flyToLandmark(item, false, true);
+      });
+      return;
+    }
     const map = mlMap.getContainer().getBoundingClientRect();
     const card = detailCard.getBoundingClientRect();
     const right = card.width ? card.left - map.left : map.width;
@@ -5139,7 +5255,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=25`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=26`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -5627,7 +5743,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=24")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=25")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
