@@ -1046,15 +1046,15 @@
       "id": "vermont-the-wilson-house",
       "name": "The Wilson House",
       "aliases": "Bill Wilson House",
-      "built": 1987,
-      "yearDisplay": "1987",
+      "built": 1852,
+      "yearDisplay": "1852",
       "ruinedYear": null,
       "status": "ruined",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "modern",
+      "era": "frontier",
       "lat": 43.239444,
       "lng": -73.009167,
       "location": "Vermont, Northeast",

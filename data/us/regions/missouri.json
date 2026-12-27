@@ -904,8 +904,8 @@
     {
       "id": "missouri-national-churchill-museum",
       "name": "National Churchill Museum",
-      "built": 1969,
-      "yearDisplay": "1969",
+      "built": 1677,
+      "yearDisplay": "1677",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -913,7 +913,7 @@
         "historic",
         "attraction"
       ],
-      "era": "modern",
+      "era": "colonial",
       "lat": 38.85,
       "lng": -91.9545,
       "location": "Missouri, Midwest",

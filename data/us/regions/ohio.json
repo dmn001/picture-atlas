@@ -858,15 +858,15 @@
     {
       "id": "ohio-james-a-garfield-national-historic-site",
       "name": "James A. Garfield National Historic Site",
-      "built": 1980,
-      "yearDisplay": "1980",
+      "built": 1876,
+      "yearDisplay": "1876",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "modern",
+      "era": "frontier",
       "lat": 41.662222,
       "lng": -81.347222,
       "location": "Ohio, Midwest",

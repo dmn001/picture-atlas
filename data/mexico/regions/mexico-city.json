@@ -445,8 +445,8 @@
     {
       "id": "mexico-city-chapultepec-castle",
       "name": "Chapultepec Castle",
-      "built": 1944,
-      "yearDisplay": "1944",
+      "built": 1864,
+      "yearDisplay": "1785–1864",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -963,8 +963,8 @@
     {
       "id": "mexico-city-world-trade-center-mexico-city",
       "name": "World Trade Center Mexico City",
-      "built": 1994,
-      "yearDisplay": "1994",
+      "built": 1972,
+      "yearDisplay": "1972",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

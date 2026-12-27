@@ -1632,15 +1632,15 @@
     {
       "id": "hungary-hungarian-parliament-building",
       "name": "Hungarian Parliament Building",
-      "built": 2000,
-      "yearDisplay": "2000",
+      "built": 1904,
+      "yearDisplay": "1904",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "attraction"
       ],
-      "era": "modern",
+      "era": "industrial",
       "lat": 47.506944,
       "lng": 19.045556,
       "location": "Hungary, Europe",

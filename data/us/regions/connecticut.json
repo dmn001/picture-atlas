@@ -733,8 +733,8 @@
     {
       "id": "connecticut-florence-griswold-museum",
       "name": "Florence Griswold Museum",
-      "built": 1936,
-      "yearDisplay": "1936",
+      "built": 1817,
+      "yearDisplay": "1817",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -742,7 +742,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "frontier",
       "lat": 41.325556,
       "lng": -72.3275,
       "location": "Connecticut, Northeast",
@@ -775,8 +775,8 @@
     {
       "id": "connecticut-gillette-castle-state-park",
       "name": "Gillette Castle State Park",
-      "built": 1943,
-      "yearDisplay": "1943",
+      "built": 1914,
+      "yearDisplay": "1914",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

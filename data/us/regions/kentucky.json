@@ -523,8 +523,8 @@
     {
       "id": "kentucky-taft-museum-of-art",
       "name": "Taft Museum of Art",
-      "built": 1927,
-      "yearDisplay": "1927",
+      "built": 1820,
+      "yearDisplay": "1820",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -532,7 +532,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "frontier",
       "lat": 39.1025,
       "lng": -84.503333,
       "location": "Kentucky, South",

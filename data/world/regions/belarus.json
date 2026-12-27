@@ -1180,15 +1180,15 @@
       "id": "belarus-mosque-in-navahrudak",
       "name": "Mosque in Navahrudak",
       "aliases": "Navahrudak Mosque",
-      "built": 1855,
-      "yearDisplay": "1855",
+      "built": 1796,
+      "yearDisplay": "1796",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 53.593823,
       "lng": 25.826109,
       "location": "Belarus, Europe",

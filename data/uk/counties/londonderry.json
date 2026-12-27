@@ -125,8 +125,8 @@
     {
       "id": "londonderry-mussenden-temple",
       "name": "Mussenden Temple",
-      "built": 1799,
-      "yearDisplay": "1799",
+      "built": 1785,
+      "yearDisplay": "1785",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -597,8 +597,8 @@
     {
       "id": "londonderry-craigavon-bridge",
       "name": "Craigavon Bridge",
-      "built": 1939,
-      "yearDisplay": "1939",
+      "built": 1933,
+      "yearDisplay": "1933",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

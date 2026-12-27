@@ -1255,15 +1255,15 @@
     {
       "id": "gwynedd-beaumaris-gaol",
       "name": "Beaumaris Gaol",
-      "built": 1974,
-      "yearDisplay": "1974",
+      "built": 1829,
+      "yearDisplay": "1829",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "modern",
+      "era": "georgian",
       "lat": 53.2633,
       "lng": -4.09509,
       "location": "Gwynedd, Wales",

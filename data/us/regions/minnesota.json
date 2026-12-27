@@ -571,8 +571,8 @@
     {
       "id": "minnesota-aerial-lift-bridge",
       "name": "Aerial Lift Bridge",
-      "built": 1929,
-      "yearDisplay": "1929",
+      "built": 1905,
+      "yearDisplay": "1905",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -591,8 +591,8 @@
     {
       "id": "minnesota-american-swedish-institute",
       "name": "American Swedish Institute",
-      "built": 1929,
-      "yearDisplay": "1929",
+      "built": 1910,
+      "yearDisplay": "1910",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1048,8 +1048,8 @@
     {
       "id": "minnesota-mill-city-museum",
       "name": "Mill City Museum",
-      "built": 2003,
-      "yearDisplay": "2003",
+      "built": 1879,
+      "yearDisplay": "1879",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -1057,7 +1057,7 @@
         "historic",
         "attraction"
       ],
-      "era": "modern",
+      "era": "frontier",
       "lat": 44.9794,
       "lng": -93.2571,
       "location": "Minnesota, Midwest",

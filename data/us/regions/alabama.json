@@ -967,8 +967,8 @@
     {
       "id": "alabama-sloss-furnaces",
       "name": "Sloss Furnaces",
-      "built": 1983,
-      "yearDisplay": "1983",
+      "built": 1882,
+      "yearDisplay": "1882",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -976,7 +976,7 @@
         "historic",
         "attraction"
       ],
-      "era": "modern",
+      "era": "frontier",
       "lat": 33.520656,
       "lng": -86.791306,
       "location": "Alabama, South",

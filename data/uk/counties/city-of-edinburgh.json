@@ -792,15 +792,15 @@
       "id": "city-of-edinburgh-st-mary-s-cathedral",
       "name": "St Mary's Cathedral",
       "aliases": "St Mary's Cathedral, Edinburgh (Catholic)",
-      "built": 1886,
-      "yearDisplay": "1886",
+      "built": 1814,
+      "yearDisplay": "1814",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.9562,
       "lng": -3.18786,
       "location": "City of Edinburgh, Scotland",
@@ -1223,15 +1223,15 @@
     {
       "id": "city-of-edinburgh-national-museum-of-scotland",
       "name": "National Museum of Scotland",
-      "built": 1998,
-      "yearDisplay": "1998",
+      "built": 1866,
+      "yearDisplay": "1866",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "modern",
+      "era": "victorian",
       "lat": 55.946944,
       "lng": -3.19,
       "location": "City of Edinburgh, Scotland",

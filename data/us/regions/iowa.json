@@ -837,15 +837,15 @@
     {
       "id": "iowa-st-ambrose-cathedral",
       "name": "St. Ambrose Cathedral",
-      "built": 1940,
-      "yearDisplay": "1940",
+      "built": 1891,
+      "yearDisplay": "1891",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "frontier",
       "lat": 41.588611,
       "lng": -93.625556,
       "location": "Iowa, Midwest",

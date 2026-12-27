@@ -7,7 +7,7 @@ hand and are in the article. The rest have one clear source: a category, the inf
 built in 1719". It is the year a place opened or was finished, where that is known.
 For a range, "year" is the last one, but the first if it took more than 100 years: a cathedral was in use long before.
 
-An entry with "was" corrects a year that Wikidata does have, but which is the start of building, as 1887 for the
+An entry with "was" corrects a year that Wikidata does have, but which is wrong or the start of building, as 1887 for the
 Eiffel Tower. It only applies while the atlas has that year.
 "text" is what the atlas shows, which can be a range or a century, and "year" is where that is on the timeline.
 pipeline/export_atlas.py uses the same file, so an export from Wikidata has them right from the start.

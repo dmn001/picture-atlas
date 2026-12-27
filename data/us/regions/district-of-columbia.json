@@ -335,15 +335,15 @@
     {
       "id": "district-of-columbia-willard-intercontinental-washington",
       "name": "Willard InterContinental Washington",
-      "built": 1847,
-      "yearDisplay": "1847",
+      "built": 1901,
+      "yearDisplay": "1901",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 38.896667,
       "lng": -77.032222,
       "location": "District of Columbia, South",
@@ -895,15 +895,15 @@
     {
       "id": "district-of-columbia-national-museum-of-women-in-the-arts",
       "name": "National Museum of Women in the Arts",
-      "built": 1981,
-      "yearDisplay": "1981",
+      "built": 1903,
+      "yearDisplay": "1903",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "modern",
+      "era": "industrial",
       "lat": 38.900051,
       "lng": -77.029315,
       "location": "District of Columbia, South",

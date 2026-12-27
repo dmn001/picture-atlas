@@ -970,8 +970,8 @@
     {
       "id": "rhode-island-slater-mill-historic-site",
       "name": "Slater Mill Historic Site",
-      "built": 1955,
-      "yearDisplay": "1955",
+      "built": 1793,
+      "yearDisplay": "1793",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -979,7 +979,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "colonial",
       "lat": 41.8775,
       "lng": -71.3825,
       "location": "Rhode Island, Northeast",

@@ -510,8 +510,8 @@
     {
       "id": "mississippi-beauvoir",
       "name": "Beauvoir",
-      "built": 1854,
-      "yearDisplay": "1854",
+      "built": 1848,
+      "yearDisplay": "1848",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -970,8 +970,8 @@
     {
       "id": "mississippi-delta-blues-museum",
       "name": "Delta Blues Museum",
-      "built": 1979,
-      "yearDisplay": "1979",
+      "built": 1926,
+      "yearDisplay": "1926",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -979,7 +979,7 @@
         "historic",
         "attraction"
       ],
-      "era": "modern",
+      "era": "industrial",
       "lat": 34.200108,
       "lng": -90.573581,
       "location": "Mississippi, South",

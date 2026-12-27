@@ -688,8 +688,8 @@
     {
       "id": "west-virginia-oglebay-park",
       "name": "Oglebay Park",
-      "built": 1928,
-      "yearDisplay": "1928",
+      "built": 1846,
+      "yearDisplay": "1846",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -697,7 +697,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "frontier",
       "lat": 40.1019,
       "lng": -80.6689,
       "location": "West Virginia, South",

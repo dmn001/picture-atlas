@@ -1242,15 +1242,15 @@
     {
       "id": "oxfordshire-oxford-oratory",
       "name": "Oxford Oratory",
-      "built": 1993,
-      "yearDisplay": "1993",
+      "built": 1875,
+      "yearDisplay": "1875",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "modern",
+      "era": "victorian",
       "lat": 51.7593,
       "lng": -1.26176,
       "location": "Oxfordshire, England",

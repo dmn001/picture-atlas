@@ -1851,8 +1851,8 @@
     {
       "id": "new-york-the-morgan-library-museum",
       "name": "The Morgan Library & Museum",
-      "built": 1924,
-      "yearDisplay": "1924",
+      "built": 1906,
+      "yearDisplay": "1906",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -2543,8 +2543,8 @@
     {
       "id": "new-york-george-washington-bridge",
       "name": "George Washington Bridge",
-      "built": 1962,
-      "yearDisplay": "1962",
+      "built": 1931,
+      "yearDisplay": "1931",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -2552,7 +2552,7 @@
         "historic",
         "attraction"
       ],
-      "era": "modern",
+      "era": "industrial",
       "lat": 40.851667,
       "lng": -73.9525,
       "location": "New York, Northeast",
