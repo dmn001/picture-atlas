@@ -424,7 +424,7 @@
     },
     {
       "id": "france-pont-saint-b-n-zet",
-      "name": "pont Saint-Bénézet",
+      "name": "Pont Saint-Bénézet",
       "built": 1185,
       "yearDisplay": "1177–1185",
       "ruinedYear": null,
@@ -439,7 +439,7 @@
       "lng": 4.805,
       "location": "France, Europe",
       "condition": "Bridge in Avignon, France",
-      "summary": "pont Saint-Bénézet — Bridge in Avignon, France.",
+      "summary": "Pont Saint-Bénézet — Bridge in Avignon, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_Saint-Bénézet",
       "notability": 78
     },
@@ -761,7 +761,7 @@
     },
     {
       "id": "france-place-des-vosges",
-      "name": "place des Vosges",
+      "name": "Place des Vosges",
       "built": 1605,
       "yearDisplay": "1605",
       "ruinedYear": null,
@@ -776,7 +776,7 @@
       "lng": 2.365556,
       "location": "France, Europe",
       "condition": "Square in Paris, France",
-      "summary": "place des Vosges — Square in Paris, France.",
+      "summary": "Place des Vosges — Square in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Place_des_Vosges",
       "notability": 82
     },
@@ -993,7 +993,7 @@
     },
     {
       "id": "france-avenue-des-champs-lys-es",
-      "name": "avenue des Champs-Élysées",
+      "name": "Avenue des Champs-Élysées",
       "built": 1670,
       "yearDisplay": "1670",
       "ruinedYear": null,
@@ -1008,13 +1008,13 @@
       "lng": 2.30786,
       "location": "France, Europe",
       "condition": "Avenue in Paris, France",
-      "summary": "avenue des Champs-Élysées — Avenue in Paris, France.",
+      "summary": "Avenue des Champs-Élysées — Avenue in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Champs-Élysées",
       "notability": 137
     },
     {
       "id": "france-place-charles-de-gaulle",
-      "name": "place Charles-de-Gaulle",
+      "name": "Place Charles-de-Gaulle",
       "built": 1670,
       "yearDisplay": "1670",
       "ruinedYear": null,
@@ -1029,7 +1029,7 @@
       "lng": 2.294722,
       "location": "France, Europe",
       "condition": "Square in Paris, France",
-      "summary": "place Charles-de-Gaulle — Square in Paris, France.",
+      "summary": "Place Charles-de-Gaulle — Square in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Place_Charles_de_Gaulle",
       "notability": 76
     },
@@ -1203,7 +1203,7 @@
     },
     {
       "id": "france-place-de-la-concorde",
-      "name": "place de la Concorde",
+      "name": "Place de la Concorde",
       "built": 1772,
       "yearDisplay": "1772",
       "ruinedYear": null,
@@ -1218,7 +1218,7 @@
       "lng": 2.321236,
       "location": "France, Europe",
       "condition": "Square in the 8th arrondissement of Paris, France",
-      "summary": "place de la Concorde — Square in the 8th arrondissement of Paris, France.",
+      "summary": "Place de la Concorde — Square in the 8th arrondissement of Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Place_de_la_Concorde",
       "notability": 110
     },
@@ -1371,7 +1371,7 @@
     },
     {
       "id": "france-arc-de-triomphe-du-carrousel",
-      "name": "arc de triomphe du Carrousel",
+      "name": "Arc de triomphe du Carrousel",
       "built": 1808,
       "yearDisplay": "1808",
       "ruinedYear": null,
@@ -1386,7 +1386,7 @@
       "lng": 2.332778,
       "location": "France, Europe",
       "condition": "Triumphal arch in Paris",
-      "summary": "arc de triomphe du Carrousel — Triumphal arch in Paris, France.",
+      "summary": "Arc de triomphe du Carrousel — Triumphal arch in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arc_de_Triomphe_du_Carrousel",
       "notability": 74
     },
@@ -2061,7 +2061,7 @@
     },
     {
       "id": "france-parc-monceau",
-      "name": "parc Monceau",
+      "name": "Parc Monceau",
       "built": 1852,
       "yearDisplay": "1852",
       "ruinedYear": null,
@@ -2076,7 +2076,7 @@
       "lng": 2.30923,
       "location": "France, Europe",
       "condition": "Urban park in Paris, France",
-      "summary": "parc Monceau — Urban park in Paris, France.",
+      "summary": "Parc Monceau — Urban park in Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parc_Monceau",
       "notability": 76
     },
@@ -2103,7 +2103,7 @@
     },
     {
       "id": "france-bois-de-boulogne",
-      "name": "bois de Boulogne",
+      "name": "Bois de Boulogne",
       "built": 1853,
       "yearDisplay": "1853",
       "ruinedYear": null,
@@ -2118,7 +2118,7 @@
       "lng": 2.250833,
       "location": "France, Europe",
       "condition": "Large public park the western edge of Paris, France",
-      "summary": "bois de Boulogne — Large public park the western edge of Paris, France.",
+      "summary": "Bois de Boulogne — Large public park the western edge of Paris, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bois_de_Boulogne",
       "notability": 85
     },

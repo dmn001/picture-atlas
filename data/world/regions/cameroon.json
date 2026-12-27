@@ -1402,8 +1402,8 @@
     },
     {
       "id": "cameroon-royal-museum-of-baham",
-      "name": "royal museum of baham",
-      "aliases": "Baham Royal Museum",
+      "name": "Baham Royal Museum",
+      "aliases": "royal museum of baham",
       "built": 2003,
       "yearDisplay": "2003",
       "ruinedYear": null,
@@ -1417,7 +1417,7 @@
       "lng": 10.386812,
       "location": "Cameroon, Africa",
       "condition": "Museum in the West region of Cameroon",
-      "summary": "royal museum of baham — Museum in the West region of Cameroon.",
+      "summary": "Baham Royal Museum — Museum in the West region of Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baham_Royal_Museum",
       "notability": 14
     },

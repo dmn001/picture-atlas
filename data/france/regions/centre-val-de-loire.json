@@ -225,7 +225,7 @@
     },
     {
       "id": "centre-val-de-loire-castle-of-meung-sur-loire",
-      "name": "castle of Meung-sur-Loire",
+      "name": "Château de Meung-sur-Loire",
       "built": 1200,
       "yearDisplay": "1200",
       "ruinedYear": null,
@@ -241,9 +241,9 @@
         "historic",
         "attraction"
       ],
-      "aliases": "Château de Meung-sur-Loire",
+      "aliases": "castle of Meung-sur-Loire",
       "location": "Centre-Val de Loire, Western France",
-      "summary": "castle of Meung-sur-Loire — Historic castle and visitor park in Meung-sur-Loire, Loiret, Loire Valley, Centre-Val de Loire, France."
+      "summary": "Château de Meung-sur-Loire — Historic castle and visitor park in Meung-sur-Loire, Loiret, Loire Valley, Centre-Val de Loire, France."
     },
     {
       "id": "centre-val-de-loire-ch-teau-de-mehun-sur-y-vre",
@@ -897,7 +897,7 @@
     },
     {
       "id": "centre-val-de-loire-ch-teau-de-tours",
-      "name": "château de Tours",
+      "name": "Château de Tours",
       "built": 1050,
       "yearDisplay": "11th century",
       "ruinedYear": null,
@@ -914,7 +914,7 @@
         "attraction"
       ],
       "location": "Centre-Val de Loire, Western France",
-      "summary": "château de Tours — Castle in Tours, Centre-Val de Loire, France."
+      "summary": "Château de Tours — Castle in Tours, Centre-Val de Loire, France."
     },
     {
       "id": "centre-val-de-loire-basilica-of-our-lady-of-the-children",
@@ -939,7 +939,7 @@
     },
     {
       "id": "centre-val-de-loire-maison-picassiette",
-      "name": "maison Picassiette",
+      "name": "Maison Picassiette",
       "built": 1930,
       "yearDisplay": "1930",
       "ruinedYear": null,
@@ -955,7 +955,7 @@
         "historic"
       ],
       "location": "Centre-Val de Loire, Western France",
-      "summary": "maison Picassiette — Museum in Chartres, in Centre-Val de Loire, France."
+      "summary": "Maison Picassiette — Museum in Chartres, in Centre-Val de Loire, France."
     },
     {
       "id": "centre-val-de-loire-for-t-d-orl-ans",

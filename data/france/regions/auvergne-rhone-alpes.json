@@ -21,7 +21,7 @@
   "landmarks": [
     {
       "id": "auvergne-rhone-alpes-ancient-theatre-of-lyon",
-      "name": "ancient theatre of Lyon",
+      "name": "Ancient theatre of Lyon",
       "built": -15,
       "yearDisplay": "15 BC",
       "ruinedYear": null,
@@ -39,11 +39,11 @@
       ],
       "aliases": "Ancient Theatre of Fourvière",
       "location": "Auvergne-Rhône-Alpes, Eastern France",
-      "summary": "ancient theatre of Lyon — Ancient Roman structure in Lyon, Auvergne-Rhône-Alpes, France."
+      "summary": "Ancient theatre of Lyon — Ancient Roman structure in Lyon, Auvergne-Rhône-Alpes, France."
     },
     {
       "id": "auvergne-rhone-alpes-amphitheater-of-lyon",
-      "name": "amphitheater of Lyon",
+      "name": "Amphitheater of Lyon",
       "built": 19,
       "yearDisplay": "19",
       "ruinedYear": null,
@@ -60,7 +60,7 @@
       ],
       "aliases": "Amphitheatre of the Three Gauls",
       "location": "Auvergne-Rhône-Alpes, Eastern France",
-      "summary": "amphitheater of Lyon — Roman amphitheatre in Auvergne-Rhône-Alpes, France."
+      "summary": "Amphitheater of Lyon — Roman amphitheatre in Auvergne-Rhône-Alpes, France."
     },
     {
       "id": "auvergne-rhone-alpes-temple-of-augustus-and-livia",
@@ -431,7 +431,7 @@
     },
     {
       "id": "auvergne-rhone-alpes-parc-de-la-t-te-d-or",
-      "name": "parc de la Tête d'Or",
+      "name": "Parc de la Tête d'Or",
       "built": 1857,
       "yearDisplay": "1857",
       "ruinedYear": null,
@@ -448,7 +448,7 @@
         "attraction"
       ],
       "location": "Auvergne-Rhône-Alpes, Eastern France",
-      "summary": "parc de la Tête d'Or — Urban park in Lyon, Auvergne-Rhône-Alpes, France."
+      "summary": "Parc de la Tête d'Or — Urban park in Lyon, Auvergne-Rhône-Alpes, France."
     },
     {
       "id": "auvergne-rhone-alpes-fr-jus-rail-tunnel",

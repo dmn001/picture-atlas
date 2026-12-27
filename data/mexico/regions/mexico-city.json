@@ -322,7 +322,7 @@
     },
     {
       "id": "mexico-city-plaza-garibaldi",
-      "name": "plaza Garibaldi",
+      "name": "Plaza Garibaldi",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -338,7 +338,7 @@
         "attraction"
       ],
       "location": "Mexico City, Central Mexico",
-      "summary": "plaza Garibaldi — Square in Mexico City, Mexico."
+      "summary": "Plaza Garibaldi — Square in Mexico City, Mexico."
     },
     {
       "id": "mexico-city-national-library-of-mexico",

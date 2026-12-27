@@ -802,8 +802,8 @@
     },
     {
       "id": "uruguay-harwood-6417",
-      "name": "harwood 6417",
-      "aliases": "Jardines del Hipódromo María Mincheff de Lazaroff Stadium",
+      "name": "Jardines del Hipódromo Stadium",
+      "aliases": "harwood 6417; Jardines del Hipódromo María Mincheff de Lazaroff Stadium",
       "built": 1957,
       "yearDisplay": "1957",
       "ruinedYear": null,
@@ -817,7 +817,7 @@
       "lng": -56.132281,
       "location": "Uruguay, South America",
       "condition": "Stadium in Uruguay",
-      "summary": "harwood 6417 — Stadium in Uruguay.",
+      "summary": "Jardines del Hipódromo Stadium — Stadium in Uruguay.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jardines_del_Hipódromo_María_Mincheff_de_Lazaroff_Stadium",
       "notability": 39
     },

@@ -387,7 +387,7 @@
     },
     {
       "id": "kansas-geographic-center-of-the-contiguous-united-states",
-      "name": "geographic center of the contiguous United States",
+      "name": "Geographic center of the contiguous United States",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -401,7 +401,7 @@
       "lng": -98.5795,
       "location": "Kansas, Midwest",
       "condition": "Point considered to be the center of the 48 contiguous American states",
-      "summary": "geographic center of the contiguous United States — Point considered to be the center of the 48 contiguous American states in Kansas.",
+      "summary": "Geographic center of the contiguous United States — Point considered to be the center of the 48 contiguous American states in Kansas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Geographic_center_of_the_contiguous_United_States",
       "notability": 34
     },

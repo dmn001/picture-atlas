@@ -523,7 +523,7 @@
     },
     {
       "id": "egypt-al-azhar-mosque",
-      "name": "al-Azhar Mosque",
+      "name": "Al-Azhar Mosque",
       "built": 971,
       "yearDisplay": "971",
       "ruinedYear": null,
@@ -538,7 +538,7 @@
       "lng": 31.262696,
       "location": "Egypt, Africa",
       "condition": "Mosque in Islamic Cairo, Egypt",
-      "summary": "al-Azhar Mosque — Mosque in Islamic Cairo, Egypt.",
+      "summary": "Al-Azhar Mosque — Mosque in Islamic Cairo, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
       "notability": 79
     },
@@ -1827,7 +1827,7 @@
     },
     {
       "id": "egypt-tomb-of-tutankhamun",
-      "name": "tomb of Tutankhamun",
+      "name": "Tomb of Tutankhamun",
       "built": -1323,
       "yearDisplay": "c. 1323 BC",
       "ruinedYear": null,
@@ -1842,7 +1842,7 @@
       "lng": 32.601444,
       "location": "Egypt, Africa",
       "condition": "Tomb of Tutankhamun",
-      "summary": "tomb of Tutankhamun — Tomb of Tutankhamun in Egypt.",
+      "summary": "Tomb of Tutankhamun — Tomb of Tutankhamun in Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun",
       "notability": 87
     },

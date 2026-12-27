@@ -3,10 +3,11 @@
   const HOVER_DELAY_MS = 400;
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
+  const SMALL_AT_START = MOBILE_QUERY.matches;
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
   const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
-  const DAYS_URL = new URL("days.json?v=4", document.currentScript.src);
+  const DAYS_URL = new URL("days.json?v=5", document.currentScript.src);
   const ROUTES_URL = new URL("routes.json?v=1", document.currentScript.src);
   const PNG_PHOTOS_URL = new URL("png-photos.json?v=1", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
@@ -115,7 +116,9 @@
     placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature", "new", "future"].includes(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
-    dockShown: saved.dockShown === true, // hidden until asked for: the photos are on the map
+    // Hidden until asked for: the photos are on the map. A phone has no room for that: there they are in the strip, unless
+    // asked for on the map. Kept apart, so that each screen remembers its own
+    dockShown: MOBILE_QUERY.matches ? saved.phoneStrip !== false || saved.timeMachine === true : saved.dockShown === true,
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "auto",
     sortMode: saved.sortMode === "chrono" ? "chrono" : "rank",
@@ -134,8 +137,9 @@
     is3D: saved.is3D !== undefined ? Boolean(saved.is3D) : link?.camera?.pitch > 15, // 2D until asked for, or sent a link to a tilted view
     terrainOn: saved.terrainOn !== undefined ? Boolean(saved.terrainOn) : true,
     showLabels: saved.showLabels !== undefined ? Boolean(saved.showLabels) : true,
-    showPhotos: saved.showPhotos !== false,
+    showPhotos: MOBILE_QUERY.matches ? saved.phonePhotos === true : saved.showPhotos !== false,
     hintSeen: Boolean(saved.hintSeen),
+    phoneNoteSeen: Boolean(saved.phoneNoteSeen),
     photoSpots: ["map", "edge"].includes(saved.photoSpots) ? saved.photoSpots : "auto", // where photos go
     todaySeen: saved.todaySeen || null, // the last day on which today's landmark was visited or closed
     hoverCards: Boolean(saved.hoverCards), // else a place opens on a click only
@@ -260,8 +264,9 @@
         is3D: quizRunning() ? quiz.was3D : state.is3D,
         terrainOn: state.terrainOn,
         showLabels: state.showLabels,
-        showPhotos: state.showPhotos,
+        ...(SMALL_AT_START ? { showPhotos: ownPrefs.showPhotos, phonePhotos: state.showPhotos } : { showPhotos: state.showPhotos, phonePhotos: ownPrefs.phonePhotos }),
         hintSeen: state.hintSeen,
+        phoneNoteSeen: state.phoneNoteSeen,
         hoverCards: state.hoverCards,
         countryCards: state.countryCards,
         countryFlags: state.countryFlags,
@@ -281,7 +286,7 @@
         textSize: state.textSize,
         tourStay: state.tourStay,
         dockTab: state.dockTab,
-        dockShown: state.dockShown,
+        ...(SMALL_AT_START ? { dockShown: ownPrefs.dockShown, phoneStrip: state.dockShown } : { dockShown: state.dockShown, phoneStrip: ownPrefs.phoneStrip }),
         thumbHeight: state.thumbHeight,
         timeMachine: state.timeMachine,
         sliderPos: state.sliderPos,
@@ -828,7 +833,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=28`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=29`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -904,7 +909,7 @@
     if (!meta || meta.atlas !== atlas) return Promise.resolve([]);
     const key = `${atlas}/${kind}`;
     if (!shortLists.has(key)) {
-      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/${kind}?v=4`)
+      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/${kind}?v=5`)
         .then((file) => readExtras(file, atlas, meta))
         .catch((e) => {
           shortLists.delete(key); // try again on the next move
@@ -938,7 +943,7 @@
     if (old.length === extras.length && extras.every((item, i) => item === old[i])) return;
     state.extras = extras;
     if (short) return renderAll(); // the list has them too
-    if (state.viewOnly) scheduleViewRefresh();
+    if (state.viewOnly || stripFollowsMap()) scheduleViewRefresh();
     if (!mapDrawsWholeRegion()) return; // ranked maps only change with the list
     const onMap = getMapLandmarks();
     prunePhotoPins(onMap);
@@ -955,7 +960,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=27`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=28`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -1018,7 +1023,30 @@
     return ids;
   }
 
+  /* On a phone the photos are in the strip, and those are of the best places on the screen. It stays as it is when the map
+     moved because of a tap on one of them, so that the next one can be tapped as well */
+  const stripFollowsMap = () => MOBILE_QUERY.matches && !state.viewOnly && Boolean(mlMap && state.region);
+  let stripHeld = false;
+  let stripTimer = null;
+  let stripIds = "";
+
+  function placesForStrip(visible) {
+    if (!stripFollowsMap() || mlMap.isMoving()) return visible;
+    const ids = findIdsInView();
+    return getMapLandmarks().filter((item) => ids.has(item.id)).sort((a, b) => a._viewRank - b._viewRank);
+  }
+
+  function refreshStrip() {
+    if (!stripFollowsMap() || stripHeld || !state.dockShown || mlMap.isMoving()) return;
+    const ids = placesForStrip([]).slice(0, 100).map((item) => item.id).join();
+    if (ids === stripIds) return;
+    renderThumbStrip([]);
+    thumbStripEl.scrollLeft = 0;
+  }
+
   function scheduleViewRefresh() {
+    clearTimeout(stripTimer);
+    if (stripFollowsMap()) stripTimer = setTimeout(refreshStrip, 180);
     if (!state.viewOnly || viewHeld || state.orbiting) return; // the list would jump about during an orbit
     clearTimeout(viewTimer);
     viewTimer = setTimeout(refreshView, 180);
@@ -2176,6 +2204,9 @@
       updateNorthCompass(mlMap.getBearing());
       scheduleLabelLayout();
     });
+    mlMap.on("movestart", (e) => {
+      if (e.originalEvent) stripHeld = false; // moved by hand
+    });
     mlMap.on("zoomstart", () => {
       switchCheckedZoom = mlMap.getZoom();
       switchCheckedAt = 0;
@@ -3216,13 +3247,14 @@
   // photo-layout.js decides where each photo goes
   const MAX_PHOTOS = 20;
   const PIXELS_PER_PHOTO = 60000; // of the map: more photos on a larger screen, but not more crowded
-  const mostPhotos = ({ width, height }) => Math.round(Math.min(40, Math.max(20, (width * height) / PIXELS_PER_PHOTO)));
+  const PIXELS_PER_SMALL_PHOTO = 21000; // on a phone
+  const mostPhotos = ({ width, height }) => MOBILE_QUERY.matches ? Math.round(Math.min(16, Math.max(6, (width * height) / PIXELS_PER_SMALL_PHOTO))) : Math.round(Math.min(40, Math.max(20, (width * height) / PIXELS_PER_PHOTO)));
   const SPREAD_ZOOM = 8; // from here on photos may stand beside their places, with a line
   const PHOTO_CANDIDATES = 120; // the best places in view that are considered
   let photoZoom = null; // the zoom that the photos on the map were laid out for
 
   // Also with only a few places on the map, such as the top 20 of a country
-  const photosSpread = () => mlMap.getZoom() >= SPREAD_ZOOM || !state.usingGpuPoints;
+  const photosSpread = () => MOBILE_QUERY.matches || mlMap.getZoom() >= SPREAD_ZOOM || !state.usingGpuPoints;
 
   const PIN_BOX = { x1: -9, x2: 9, y1: -9, y2: 9 }; // room that a normal pin takes around its place
 
@@ -3363,7 +3395,7 @@
   // With onlySwitch it returns nothing, and changes nothing, unless the photos have to go to the edge or come back from it.
   function choosePhotoPins(onlySwitch = false) {
     const mapRect = mlMap.getContainer().getBoundingClientRect();
-    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar", ".system-corner"]
+    const taken = [".map-style-switcher", ".sidebar-toggle", ".map-actions", ".map-options-btn", ".camera-hud", ".maplibregl-ctrl-top-left", ".mouse-hint", ".tour-bar", ".dock-show", ".timeline-dock", ".today-card", ".country-mini", ".compact-panel .atlas-switcher", ".compact-panel .sidebar", ".system-corner", ...(MOBILE_QUERY.matches ? [".map-trail", ".quiz-btn", ".favorites-btn", ".surprise-btn", ".today-btn", ".detail-card", ".phone-note"] : [])]
       .map((sel) => document.querySelector(sel)?.getBoundingClientRect())
       .filter((r) => r && r.width)
       .map((r) => ({ x1: r.left - mapRect.left, x2: r.right - mapRect.left, y1: r.top - mapRect.top, y2: r.bottom - mapRect.top }));
@@ -3415,6 +3447,7 @@
       spread,
       settle: photoZoom === null || Math.abs(mlMap.getZoom() - photoZoom) > 0.01,
       max,
+      small: MOBILE_QUERY.matches,
     });
     const atEdge = wantsPhotosAtEdge(placed.size, Math.min(max, places.length), mapRect);
     if (onlySwitch && atEdge === photosAtEdge) return null;
@@ -3694,7 +3727,7 @@
   let switchCheckedZoom = 0;
 
   function switchPhotosWhileZooming() {
-    if (!photoPins.size || !state.showPhotos || !state.styleReady || tourActive || MOBILE_QUERY.matches || quizRunning()) return;
+    if (!photoPins.size || !state.showPhotos || !state.styleReady || tourActive || quizRunning()) return;
     if (performance.now() - switchCheckedAt < SWITCH_CHECK_MS || mlMap.getZoom() === switchCheckedZoom) return;
     const zoomedIn = mlMap.getZoom() > switchCheckedZoom;
     switchCheckedZoom = mlMap.getZoom();
@@ -3714,7 +3747,7 @@
   async function updatePhotoPins() {
     clearTimeout(photoTimer);
     const run = ++photoRun;
-    if (!state.showPhotos || MOBILE_QUERY.matches || quizRunning()) {
+    if (!state.showPhotos || quizRunning()) {
       photosComing = [];
       [...photoPins.keys()].forEach(removePhotoPin);
       hidePinsUnderPhotos();
@@ -4013,7 +4046,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=13`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=14`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -5013,7 +5046,7 @@
   }
 
   function showToday() {
-    const shown = state.todaySeen !== today.date;
+    const shown = state.todaySeen !== today.date && !MOBILE_QUERY.matches; // a phone has no room for it: there the button opens it
     todayBtn.classList.remove("hidden");
     todayBtn.querySelector(".today-tile").innerHTML = today.tile;
     todayBtn.title = `Today's landmark, ${today.dateText}: ${today.name}. Shortcut: T`;
@@ -5283,7 +5316,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=27`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=28`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -5771,7 +5804,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=26")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=27")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -5954,7 +5987,7 @@
     const key = `${atlas}/${region.slug}`;
     if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
     try {
-      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=6`;
+      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=7`;
       const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
       datedExtras.set(key, readExtras(file, atlas, meta));
     } catch (e) {
@@ -7373,16 +7406,20 @@
 
   function renderThumbStrip(visible) {
     if (!thumbStripEl) return;
+    const follows = stripFollowsMap();
+    if (follows) visible = placesForStrip(visible);
     const slice = visible.slice(0, 100);
+    stripIds = slice.map((item) => item.id).join();
     if (thumbCountLabel) {
-      thumbCountLabel.textContent =
-        visible.length > slice.length
+      thumbCountLabel.textContent = follows
+        ? `${visible.length.toLocaleString()} in view`
+        : visible.length > slice.length
           ? `${slice.length} of ${visible.length.toLocaleString()}`
           : `${visible.length.toLocaleString()} site${visible.length === 1 ? "" : "s"}`;
     }
 
     if (!slice.length) {
-      thumbStripEl.innerHTML = `<div class="empty-state" style="padding:18px 8px;">No landmarks match the current filter${state.viewOnly ? " in this view" : ""}.</div>`;
+      thumbStripEl.innerHTML = `<div class="empty-state" style="padding:18px 8px;">No landmarks match the current filter${state.viewOnly || follows ? " in this view" : ""}.</div>`;
       return;
     }
 
@@ -7395,7 +7432,7 @@
             : item.yearDisplay;
         return `
           <button type="button" class="thumb-card ${selectedCls}" data-id="${item.id}" role="listitem" title="${escapeHtml(item.name)}">
-            ${thumbImageHtml(item, state.sortMode === "rank" ? item._displayRank : null)}
+            ${thumbImageHtml(item, state.sortMode === "rank" && !follows ? item._displayRank : null)}
             <div class="thumb-body">
               <span class="thumb-title">${escapeHtml(item.name)}</span>
               <span class="thumb-meta">${escapeHtml(sub)}</span>
@@ -7409,7 +7446,10 @@
     thumbStripEl.querySelectorAll(".thumb-card").forEach((card) => {
       card.addEventListener("mouseenter", () => previewLandmark(card.dataset.id));
       card.addEventListener("mouseleave", cancelHoverPreview);
-      card.addEventListener("click", () => selectLandmark(card.dataset.id, true));
+      card.addEventListener("click", () => {
+        stripHeld = true;
+        selectLandmark(card.dataset.id, true);
+      });
     });
   }
 
@@ -7702,6 +7742,13 @@
 
   setupKeyboard();
   mouseHintEl.classList.toggle("hidden", state.hintSeen);
+  const phoneNoteEl = document.getElementById("phoneNote"); // style.css shows it on phones only
+  phoneNoteEl.classList.toggle("hidden", state.phoneNoteSeen);
+  phoneNoteEl.querySelector("button").addEventListener("click", () => {
+    state.phoneNoteSeen = true;
+    phoneNoteEl.classList.add("hidden");
+    savePrefs();
+  });
   applyTheme(state.theme);
   applySidebar();
   applyThumbSize(state.thumbHeight);

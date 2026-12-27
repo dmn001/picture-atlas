@@ -1548,7 +1548,7 @@
     },
     {
       "id": "ecuador-volcano-atacazo",
-      "name": "volcano Atacazo",
+      "name": "Atacazo",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -1562,9 +1562,10 @@
       "lng": -78.619167,
       "location": "Ecuador, South America",
       "condition": "Volcano in Ecuador",
-      "summary": "volcano Atacazo — Volcano in Ecuador.",
+      "summary": "Atacazo — Volcano in Ecuador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Atacazo",
-      "notability": 39
+      "notability": 39,
+      "aliases": "volcano Atacazo"
     },
     {
       "id": "ecuador-estadio-ol-mpico-atahualpa",

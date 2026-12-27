@@ -62,7 +62,7 @@
     },
     {
       "id": "sardinia-basilica-di-saccargia",
-      "name": "basilica di Saccargia",
+      "name": "Basilica di Saccargia",
       "built": 1101,
       "yearDisplay": "1101",
       "ruinedYear": null,
@@ -78,7 +78,7 @@
         "historic"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "basilica di Saccargia — Church building in Codrongianos, Sardinia, Italy."
+      "summary": "Basilica di Saccargia — Church building in Codrongianos, Sardinia, Italy."
     },
     {
       "id": "sardinia-torre-di-san-pancrazio",
@@ -102,7 +102,7 @@
     },
     {
       "id": "sardinia-torre-dell-elefante",
-      "name": "torre dell'Elefante",
+      "name": "Torre dell'Elefante",
       "built": 1307,
       "yearDisplay": "1307",
       "ruinedYear": null,
@@ -118,7 +118,7 @@
         "historic"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "torre dell'Elefante — Tower in Cagliari, Sardinia, Italy."
+      "summary": "Torre dell'Elefante — Tower in Cagliari, Sardinia, Italy."
     },
     {
       "id": "sardinia-shrine-of-our-lady-of-bonaria",
@@ -676,7 +676,7 @@
     },
     {
       "id": "sardinia-domus-de-janas",
-      "name": "domus de janas",
+      "name": "Domus de janas",
       "built": -3400,
       "yearDisplay": "3400–2700 BC",
       "ruinedYear": null,
@@ -691,13 +691,13 @@
       "lng": 8.951,
       "location": "Sardinia, Italian Islands",
       "condition": "UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy",
-      "summary": "domus de janas — UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy.",
+      "summary": "Domus de janas — UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Domus_de_Janas",
       "notability": 81
     },
     {
       "id": "sardinia-necropolis-of-sant-andrea-priu",
-      "name": "necropolis of Sant'Andrea Priu",
+      "name": "Necropolis of Sant'Andrea Priu",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -714,11 +714,11 @@
         "attraction"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "necropolis of Sant'Andrea Priu — Archaeological site in Bonorva, Sardinia, Italy."
+      "summary": "Necropolis of Sant'Andrea Priu — Archaeological site in Bonorva, Sardinia, Italy."
     },
     {
       "id": "sardinia-nuraghe-arrubiu",
-      "name": "nuraghe Arrubiu",
+      "name": "Nuraghe Arrubiu",
       "built": -1450,
       "yearDisplay": "c. 1450 BC",
       "ruinedYear": null,
@@ -735,11 +735,11 @@
         "attraction"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "nuraghe Arrubiu — Nuraghe in Orroli, Sardinia, Italy."
+      "summary": "Nuraghe Arrubiu — Nuraghe in Orroli, Sardinia, Italy."
     },
     {
       "id": "sardinia-nuraghe-genna-maria",
-      "name": "nuraghe Genna Maria",
+      "name": "Nuraghe Genna Maria",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -755,11 +755,11 @@
         "historic"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "nuraghe Genna Maria — Nuraghe in Villanovaforru, Sardinia, Italy."
+      "summary": "Nuraghe Genna Maria — Nuraghe in Villanovaforru, Sardinia, Italy."
     },
     {
       "id": "sardinia-nuraghe-palmavera",
-      "name": "nuraghe Palmavera",
+      "name": "Nuraghe Palmavera",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -776,7 +776,7 @@
         "attraction"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "nuraghe Palmavera — Archaeological site in Alghero, Sardinia, Italy."
+      "summary": "Nuraghe Palmavera — Archaeological site in Alghero, Sardinia, Italy."
     },
     {
       "id": "sardinia-cagliari-cathedral",
@@ -918,7 +918,7 @@
     },
     {
       "id": "sardinia-cala-goloritz",
-      "name": "cala Goloritzé",
+      "name": "Cala Goloritzé",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -934,7 +934,7 @@
         "attraction"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "cala Goloritzé — Beach in Sardinia, Italy."
+      "summary": "Cala Goloritzé — Beach in Sardinia, Italy."
     },
     {
       "id": "sardinia-garibaldi-museum-in-caprera",

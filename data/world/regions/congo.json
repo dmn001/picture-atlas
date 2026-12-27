@@ -540,8 +540,8 @@
     },
     {
       "id": "congo-basilique-sainte-anne-du-congo-de-brazzaville",
-      "name": "basilique Sainte-Anne-du-Congo de Brazzaville",
-      "aliases": "Basilica of Sainte-Anne-du-Congo in Brazzaville",
+      "name": "Basilica of Sainte-Anne-du-Congo",
+      "aliases": "basilique Sainte-Anne-du-Congo de Brazzaville; Basilica of Sainte-Anne-du-Congo in Brazzaville",
       "built": 1943,
       "yearDisplay": "1943",
       "ruinedYear": null,
@@ -553,7 +553,7 @@
       "lng": 15.284511,
       "location": "Congo, Africa",
       "condition": "Monumental Catholic church in Brazzaville, Republic of the Congo",
-      "summary": "basilique Sainte-Anne-du-Congo de Brazzaville — Monumental Catholic church in Brazzaville, Republic of the Congo.",
+      "summary": "Basilica of Sainte-Anne-du-Congo — Monumental Catholic church in Brazzaville, Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Sainte-Anne-du-Congo_in_Brazzaville",
       "notability": 27
     },

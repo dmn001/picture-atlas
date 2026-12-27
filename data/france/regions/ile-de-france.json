@@ -315,7 +315,7 @@
     },
     {
       "id": "ile-de-france-avenue-des-champs-lys-es",
-      "name": "avenue des Champs-Élysées",
+      "name": "Avenue des Champs-Élysées",
       "built": 1670,
       "yearDisplay": "1670",
       "ruinedYear": null,
@@ -330,7 +330,7 @@
       "lng": 2.30786,
       "location": "Île-de-France, Northern France",
       "condition": "Avenue in Paris, Île-de-France, France",
-      "summary": "avenue des Champs-Élysées — Avenue in Paris, Île-de-France, France.",
+      "summary": "Avenue des Champs-Élysées — Avenue in Paris, Île-de-France, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Champs-Élysées",
       "notability": 137
     },
@@ -399,7 +399,7 @@
     },
     {
       "id": "ile-de-france-place-de-la-concorde",
-      "name": "place de la Concorde",
+      "name": "Place de la Concorde",
       "built": 1772,
       "yearDisplay": "1772",
       "ruinedYear": null,
@@ -414,7 +414,7 @@
       "lng": 2.321236,
       "location": "Île-de-France, Northern France",
       "condition": "Square in the 8th arrondissement of Paris, Île-de-France, France",
-      "summary": "place de la Concorde — Square in the 8th arrondissement of Paris, Île-de-France, France.",
+      "summary": "Place de la Concorde — Square in the 8th arrondissement of Paris, Île-de-France, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Place_de_la_Concorde",
       "notability": 110
     },
@@ -648,7 +648,7 @@
     },
     {
       "id": "ile-de-france-bois-de-boulogne",
-      "name": "bois de Boulogne",
+      "name": "Bois de Boulogne",
       "built": 1853,
       "yearDisplay": "1853",
       "ruinedYear": null,
@@ -663,7 +663,7 @@
       "lng": 2.250833,
       "location": "Île-de-France, Northern France",
       "condition": "Large public park the western edge of Paris, Île-de-France, France",
-      "summary": "bois de Boulogne — Large public park the western edge of Paris, Île-de-France, France.",
+      "summary": "Bois de Boulogne — Large public park the western edge of Paris, Île-de-France, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bois_de_Boulogne",
       "notability": 85
     },

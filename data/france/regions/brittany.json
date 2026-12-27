@@ -21,7 +21,7 @@
   "landmarks": [
     {
       "id": "brittany-menhir-d-er-grah",
-      "name": "menhir d'Er Grah",
+      "name": "Menhir d'Er Grah",
       "built": -5000,
       "yearDisplay": "5000 BC",
       "ruinedYear": null,
@@ -38,7 +38,7 @@
       ],
       "aliases": "Locmariaquer megaliths",
       "location": "Brittany, Western France",
-      "summary": "menhir d'Er Grah — Large broken menhir in Locmariaquer, Brittany, France."
+      "summary": "Menhir d'Er Grah — Large broken menhir in Locmariaquer, Brittany, France."
     },
     {
       "id": "brittany-barnenez",

@@ -861,6 +861,10 @@ class NamingTest(unittest.TestCase):
         wiki = "https://en.wikipedia.org/wiki/"
         self.assertEqual(place_name("Harmandir Sahib", wiki + "Golden_Temple"), "Golden Temple")
         self.assertEqual(other_names("Golden Temple", wiki + "Golden_Temple"), "Harmandir Sahib")
+        # A capital first letter, but not for names that are written without one
+        self.assertEqual(place_name("place des Vosges", wiki + "Place_des_Vosges"), "Place des Vosges")
+        self.assertEqual(place_name("iSimangaliso Wetland Park", wiki + "ISimangaliso_Wetland_Park"), "iSimangaliso Wetland Park")
+        self.assertEqual(place_name("ista-Borussia-Park", wiki + "Borussia-Park"), "Borussia-Park")
         self.assertEqual(place_name("Temple of Kukulcan", wiki + "El_Castillo,_Chichen_Itza"), "Temple of Kukulcan")
         self.assertEqual(other_names("Temple of Kukulcan", wiki + "El_Castillo,_Chichen_Itza"), "El Castillo, Chichen Itza")
         self.assertEqual(other_names("Mosque of Omar", wiki + "Mosque_of_Omar_(Jerusalem)"), "")

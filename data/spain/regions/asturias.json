@@ -183,7 +183,7 @@
     },
     {
       "id": "asturias-church-of-santa-mar-a-de-bendones",
-      "name": "church of Santa María de Bendones",
+      "name": "Church of Santa María de Bendones",
       "built": 801,
       "yearDisplay": "801",
       "ruinedYear": null,
@@ -199,7 +199,7 @@
         "historic"
       ],
       "location": "Asturias, Northern Spain",
-      "summary": "church of Santa María de Bendones — Church, Cultural Interest Asset in Asturias, Spain."
+      "summary": "Church of Santa María de Bendones — Church, Cultural Interest Asset in Asturias, Spain."
     },
     {
       "id": "asturias-santa-mar-a-del-naranjo",
@@ -444,7 +444,7 @@
     },
     {
       "id": "asturias-church-of-santa-eulalia-abamia",
-      "name": "church of Santa Eulalia (Abamia)",
+      "name": "Church of Santa Eulalia (Abamia)",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -461,11 +461,11 @@
       ],
       "aliases": "Iglesia de Santa Eulalia (Abamia)",
       "location": "Asturias, Northern Spain",
-      "summary": "church of Santa Eulalia (Abamia) — Church in Asturias, Spain, in the vicinity of Covadonga."
+      "summary": "Church of Santa Eulalia (Abamia) — Church in Asturias, Spain, in the vicinity of Covadonga."
     },
     {
       "id": "asturias-plaza-de-toros-de-el-bibio",
-      "name": "plaza de toros de El Bibio",
+      "name": "Plaza de toros de El Bibio",
       "built": 1888,
       "yearDisplay": "1888",
       "ruinedYear": null,
@@ -481,7 +481,7 @@
         "historic"
       ],
       "location": "Asturias, Northern Spain",
-      "summary": "plaza de toros de El Bibio — Bullring located in Gijón, Asturias, Spain."
+      "summary": "Plaza de toros de El Bibio — Bullring located in Gijón, Asturias, Spain."
     },
     {
       "id": "asturias-basilica-of-our-lady-of-covadonga",

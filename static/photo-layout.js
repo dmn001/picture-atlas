@@ -90,10 +90,10 @@
      before is the result of the last time. Those photos stay on their side of the dot as long as they fit, so that nothing
      jumps about. With settle (after a zoom) they may also slide along their line, closer to the dot, and grow.
      Returns a Map of id -> { x, top, size, end, boxes }, relative to the dot. */
-  function arrange(places, { width, height, taken = [], spread = false, settle = false, max = 20 }) {
+  function arrange(places, { width, height, taken = [], spread = false, settle = false, max = 20, small = false }) {
     const allLarge = !spread || places.length <= FEW_PLACES;
     const reach = places.length <= max ? Infinity : USUAL_REACH;
-    const isLarge = (i) => allLarge || i < LARGE_PLACES;
+    const isLarge = (i) => !small && (allLarge || i < LARGE_PLACES); // small: for a phone
     const without = new Set(); // places without a photo keep their pin, which then needs room too
     const own = (place) => around(place.x, place.y, DOT);
     let placed;
@@ -163,7 +163,7 @@
       };
       const add = (place, i) => {
         if (placed.size >= max || placed.has(place.id) || without.has(place.id)) return;
-        if (!spread) put(place, [[ABOVE, "large"]]);
+        if (!spread) put(place, [[ABOVE, small ? "small" : "large"]]);
         else put(place, [...(isLarge(i) ? SPOTS.filter((spot) => spot.distance < 80).map((spot) => [spot, "large"]) : []), ...SPOTS.filter((spot) => spot.distance <= reach).map((spot) => [spot, "small"])]);
       };
 

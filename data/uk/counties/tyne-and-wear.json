@@ -1164,8 +1164,8 @@
     },
     {
       "id": "tyne-and-wear-intu-eldon-square",
-      "name": "intu Eldon Square",
-      "aliases": "Eldon Square Shopping Centre",
+      "name": "Eldon Square",
+      "aliases": "intu Eldon Square; Eldon Square Shopping Centre",
       "built": 1977,
       "yearDisplay": "1977",
       "ruinedYear": null,
@@ -1179,7 +1179,7 @@
       "lng": -1.615,
       "location": "Tyne and Wear, England",
       "condition": "Shopping mall in Newcastle upon Tyne, England",
-      "summary": "intu Eldon Square — Shopping mall in Newcastle upon Tyne, Tyne and Wear, England.",
+      "summary": "Eldon Square — Shopping mall in Newcastle upon Tyne, Tyne and Wear, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eldon_Square_Shopping_Centre",
       "notability": 31
     },

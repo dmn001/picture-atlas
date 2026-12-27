@@ -1,4 +1,5 @@
 """Put the corrections in data/place-fixes.json into every atlas: descriptions, types and what became of a place.
+Names too: those in pipeline/naming.py, and a capital first letter. A place keeps its id, so that links to it still work.
 
 Each entry has the title of the article and what to change:
 
@@ -26,13 +27,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from pipeline.config import PLACE_FIXES
 from pipeline.export_atlas import NATURE_YEAR, NATURE_YEAR_TEXT, article_of, era_for_atlas
-from pipeline.naming import place_text, summary, tidy_condition
+from pipeline.naming import other_names, place_name, place_text, summary, tidy_condition
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
 def fixed(place: dict, atlas: str, region: str) -> dict:
     """The place with its corrections. region is the name of its country, state or province"""
+    name = place_name(place["name"], place.get("wikipediaUrl") or "")
+    if name != place["name"]:
+        old, aliases = place["name"], other_names(name, place.get("wikipediaUrl") or "")
+        place = {**place, "name": name}
+        if "summary" in place:
+            place["summary"] = name + place["summary"].removeprefix(old)
+        if aliases and name.lower() != old.lower():
+            place["aliases"] = aliases
     fix = PLACE_FIXES.get(article_of(place.get("wikipediaUrl")))
     if not fix:
         return place

@@ -972,6 +972,7 @@ html, body {
 .today-text { min-width: 0; align-self: center; font-size: 0.79rem; line-height: 1.4; color: var(--text-body); }
 .today-text small { display: block; padding-right: 24px; color: var(--accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
 .today-text strong { display: block; margin: 2px 0 3px; padding-right: 36px; /* room for the close button */ font-family: "Playfair Display", Georgia, serif; font-size: 1.08rem; line-height: 1.25; color: var(--text-main); }
+.phone-note { display: none; }
 .favorites-panel {
   position: absolute;
   top: calc(52px + var(--system-top, 0px));
@@ -2246,7 +2247,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .style-btn { min-height: 32px; }
   .map-style-switcher { padding: 3px; gap: 2px; flex-wrap: nowrap; }
   .sidebar-toggle { flex: 0 1 auto; }
-  #photosBtn, .photo-spots, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
+  .photo-spots, .app-shell.sidebar-collapsed:not(.quiz-on) .view-only-btn, .mouse-hint, .maplibregl-ctrl-top-left { display: none; }
   .camera-hud { top: calc(58px + var(--system-top, 0px)); left: calc(8px + env(safe-area-inset-left)); }
   .camera-hud > :not(.north-btn) { display: none; }
   .map-trail { top: calc(58px + var(--system-top, 0px)); left: calc(58px + env(safe-area-inset-left)); max-width: calc(100% - 126px); }
@@ -2337,6 +2338,24 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .close-btn { width: 40px; height: 40px; top: 8px; right: 8px; }
   .detail-title { margin-right: 44px; }
   .county-jump-btn { min-height: 36px; }
+}
+
+/* Phone: photos on the map take the room of the atlas tabs, which appear above the open list, and the trail is one row */
+@media (max-width: 599px) and (min-height: 501px) {
+  .app-shell .atlas-switcher, .app-shell.sidebar-collapsed .atlas-switcher { position: fixed; inset: 0 0 auto 0; z-index: 1001; visibility: hidden; }
+  .app-shell.sheet-open .atlas-switcher { visibility: visible; }
+  .map-trail { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; white-space: nowrap; }
+}
+@media (max-width: 900px), (max-height: 500px) {
+  .photo-pin.narrow .photo-pin-name, .photo-pin-name.narrow { max-width: 98px; font-size: 0.68rem; line-height: 14px; }
+}
+
+@media (max-width: 599px), (max-height: 500px) {
+  .phone-note { display: block; position: absolute; left: calc(8px + env(safe-area-inset-left)); right: calc(8px + env(safe-area-inset-right)); bottom: calc(var(--dock-h) + 8px); z-index: 549; max-width: 420px; padding: 12px 56px 12px 14px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg-card); box-shadow: var(--shadow); }
+  .phone-note p { margin: 0; color: var(--text-body); font-size: 0.82rem; line-height: 1.4; }
+  .phone-note b { display: block; margin-bottom: 2px; color: var(--text-main); font-size: 0.92rem; }
+  .app-shell.dock-hidden .phone-note { bottom: 48px; }
+  .phone-note.hidden, .app-shell:is(.quiz-on, .history-on) .phone-note, .map-stage:has(.detail-card:not(.hidden), .favorites-panel:not(.hidden), .country-mini:not(.hidden)) .phone-note { display: none; }
 }
 
 /* Phone on its side: card goes to the right so the map keeps its height */

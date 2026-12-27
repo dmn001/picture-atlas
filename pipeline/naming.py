@@ -66,6 +66,46 @@ RENAMES: dict[str, tuple[str, str]] = {
     "Monreale Cathedral": ("Cattedrale di Monreale", "Monreale Cathedral"),
     "Lake Ritsa": ("Ritsa", "Lake Ritsa"),
     "Granada Cathedral": ("S.A.I. Catedral Metropolitana de la Encarnación", "Granada Cathedral"),
+    "Estadio Bautista Gargantini": ("autista Tragantini Stadium", "Estadio Bautista Gargantini"),
+    "Canal Grande (Trieste)": ("canale ponterosso trieste", "Canal Grande"),
+    "Château de Tournon": ("castel of Tournon", "Château de Tournon"),
+    "Hoheneck Fortress": ("castle Hoheneck", "Hoheneck Fortress"),
+    "Gaasbeek Castle": ("castle of Gaasbeek", "Gaasbeek Castle"),
+    "Château de la Bastie d'Urfé": ("castle of La Bastie d'Urfé", "Château de la Bastie d'Urfé"),
+    "Château de Meung-sur-Loire": ("castle of Meung-sur-Loire", "Château de Meung-sur-Loire"),
+    "Château de Montal": ("castle of Montal", "Château de Montal"),
+    "Ancona Cathedral": ("cathedral Basilica of St. Cyriacus", "Ancona Cathedral"),
+    "Ivrea Cathedral": ("cathedral of Ivrea", "Ivrea Cathedral"),
+    "Pinerolo Cathedral": ("cathedral of St. Donatus", "Pinerolo Cathedral"),
+    "Getafe Cathedral": ("cathedral of the Magdalene", "Getafe Cathedral"),
+    "Saint-Paul-Saint-Louis": ("church Saint-Paul-Saint-Louis of Paris", "Saint-Paul-Saint-Louis"),
+    "Estadio Huachipato-CAP Acero": ("club real pollin estadio", "Estadio Huachipato"),
+    "Akon Arena": ("flyeralarm Arena", "Akon Arena"),
+    "Poznań Town Hall": ("former Poznań Town Hall", "Poznań Town Hall"),
+    "Collegiate Church of Saint-Vulfran": ("former collegiate church Saint-Vulfran", "Collegiate Church of Saint-Vulfran"),
+    "Fort du mont Alban": ("fort of Mont Alban", "Fort du Mont Alban"),
+    "Jardines del Hipódromo María Mincheff de Lazaroff Stadium": ("harwood 6417", "Jardines del Hipódromo Stadium"),
+    "Eldon Square Shopping Centre": ("intu Eldon Square", "Eldon Square"),
+    "Borussia-Park": ("ista-Borussia-Park", "Borussia-Park"),
+    "Walls of Seville": ("murallas de Sevilla illojuan", "Walls of Seville"),
+    "Pompejanum": ("museum Pompejanum", "Pompejanum"),
+    "Gatteville Lighthouse": ("new Gatteville Lighthouse", "Gatteville Lighthouse"),
+    "Songjiang Square Pagoda": ("pagoda at Xingshengjiao Temple", "Songjiang Square Pagoda"),
+    "Basilica of Sainte-Anne-du-Congo in Brazzaville": ("basilique Sainte-Anne-du-Congo de Brazzaville", "Basilica of Sainte-Anne-du-Congo"),
+    "Bioparco di Roma": ("bioparco", "Bioparco di Roma"),
+    "Baham Royal Museum": ("royal museum of baham", "Baham Royal Museum"),
+    "Grand Ring": ("the Grand Ring", "Grand Ring"),
+    "Atacazo": ("volcano Atacazo", "Atacazo"),
+    "Gasthof Sternen": ('zum "Sternen" Inn', "Gasthof Sternen"),
+    "Banksy statue": ("untitled", "Banksy statue"),
+    "Promenade du Peyrou": ("promenade of Peyrou", "Promenade du Peyrou"),
+    "Martyrs Stadium": ("martyrs' stadium", "Martyrs' Stadium"),
+}
+
+# These are written with a small first letter. Any other name gets a capital, also if Wikidata has none ("place des Vosges")
+SMALL_FIRST_LETTER = {
+    "accesso ShoWare Center", "apm", "deSingel", "i-City", "iSimangaliso Wetland Park", "kybunpark", "santralistanbul",
+    "stal̕əw̓asəm Bridge", "teamLab Planets TOKYO DMM.com", "ticketLINK Live Arena", "uShaka Marine World",
 }
 
 # Region names that are shortened on the map, as written in a sentence
@@ -194,7 +234,9 @@ def wikipedia_title(url: str) -> str:
 
 def place_name(label: str, url: str) -> str:
     old, new = RENAMES.get(wikipedia_title(url), ("", ""))
-    return new if label == old else label
+    if label == old:
+        return new
+    return label if label in SMALL_FIRST_LETTER else label[:1].upper() + label[1:]
 
 
 def other_names(name: str, url: str) -> str:

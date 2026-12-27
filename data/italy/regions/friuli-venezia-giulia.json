@@ -265,7 +265,7 @@
     },
     {
       "id": "friuli-venezia-giulia-canale-ponterosso-trieste",
-      "name": "canale ponterosso trieste",
+      "name": "Canal Grande",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -278,13 +278,13 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_Grande_(Trieste)",
       "notability": 31,
       "themes": [],
-      "aliases": "Canal Grande (Trieste)",
+      "aliases": "canale ponterosso trieste; Canal Grande (Trieste)",
       "location": "Friuli-Venezia Giulia, Northeast Italy",
-      "summary": "canale ponterosso trieste — Canal in Friuli-Venezia-Giulia, Friuli-Venezia Giulia, Italy."
+      "summary": "Canal Grande — Canal in Friuli-Venezia-Giulia, Friuli-Venezia Giulia, Italy."
     },
     {
       "id": "friuli-venezia-giulia-piazza-unit-d-italia",
-      "name": "piazza Unità d'Italia",
+      "name": "Piazza Unità d'Italia",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -300,7 +300,7 @@
         "attraction"
       ],
       "location": "Friuli-Venezia Giulia, Northeast Italy",
-      "summary": "piazza Unità d'Italia — Square in Trieste, Friuli-Venezia Giulia, Italy."
+      "summary": "Piazza Unità d'Italia — Square in Trieste, Friuli-Venezia Giulia, Italy."
     },
     {
       "id": "friuli-venezia-giulia-miramare-castle",
@@ -624,7 +624,7 @@
     },
     {
       "id": "friuli-venezia-giulia-temple-of-monte-grisa",
-      "name": "temple of Monte Grisa",
+      "name": "Temple of Monte Grisa",
       "built": 1963,
       "yearDisplay": "1963",
       "ruinedYear": null,
@@ -640,7 +640,7 @@
         "historic"
       ],
       "location": "Friuli-Venezia Giulia, Northeast Italy",
-      "summary": "temple of Monte Grisa — National shrine in Contovello, Trieste, Friuli-Venezia Giulia, Italy."
+      "summary": "Temple of Monte Grisa — National shrine in Contovello, Trieste, Friuli-Venezia Giulia, Italy."
     },
     {
       "id": "friuli-venezia-giulia-stadio-friuli",

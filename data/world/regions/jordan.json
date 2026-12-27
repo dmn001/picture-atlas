@@ -616,7 +616,7 @@
     },
     {
       "id": "jordan-church-of-petra",
-      "name": "church of Petra",
+      "name": "Church of Petra",
       "aliases": "Byzantine Church (Petra)",
       "built": 450,
       "yearDisplay": "5th century",
@@ -631,7 +631,7 @@
       "lng": 35.444367,
       "location": "Jordan, Asia",
       "condition": "Church building in Petra, Jordan",
-      "summary": "church of Petra — Church building in Petra, Jordan.",
+      "summary": "Church of Petra — Church building in Petra, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Byzantine_Church_(Petra)",
       "notability": 32
     },

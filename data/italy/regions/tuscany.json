@@ -792,7 +792,7 @@
     },
     {
       "id": "tuscany-piazza-del-campo",
-      "name": "piazza del Campo",
+      "name": "Piazza del Campo",
       "built": 1150,
       "yearDisplay": "12th century",
       "ruinedYear": null,
@@ -809,11 +809,11 @@
         "attraction"
       ],
       "location": "Tuscany, Central Italy",
-      "summary": "piazza del Campo — Square in Siena, Tuscany, Italy."
+      "summary": "Piazza del Campo — Square in Siena, Tuscany, Italy."
     },
     {
       "id": "tuscany-piazza-della-signoria",
-      "name": "piazza della Signoria",
+      "name": "Piazza della Signoria",
       "built": 1330,
       "yearDisplay": "1330",
       "ruinedYear": null,
@@ -828,7 +828,7 @@
       "lng": 11.255556,
       "location": "Tuscany, Central Italy",
       "condition": "Square in Florence, Tuscany, Italy",
-      "summary": "piazza della Signoria — Square in Florence, Tuscany, Italy.",
+      "summary": "Piazza della Signoria — Square in Florence, Tuscany, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Piazza_della_Signoria",
       "notability": 71
     },

@@ -1369,7 +1369,7 @@
     },
     {
       "id": "spain-historic-centre-of-c-rdoba",
-      "name": "historic centre of Córdoba",
+      "name": "Historic centre of Córdoba",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1384,7 +1384,7 @@
       "lng": -4.779722,
       "location": "Spain, Europe",
       "condition": "World Heritage Site in Córdoba, Spain",
-      "summary": "historic centre of Córdoba — World Heritage Site in Córdoba, Spain.",
+      "summary": "Historic centre of Córdoba — World Heritage Site in Córdoba, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_centre_of_Córdoba",
       "notability": 79
     },

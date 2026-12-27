@@ -57,7 +57,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=73" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=74" />
 </head>
 <body>
   <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
@@ -317,6 +317,12 @@
       <!-- Today's landmark, until it has been visited or closed. After that it is still in the bar -->
       <section id="todayCard" class="today-card hidden" aria-label="Today's landmark"></section>
 
+      <!-- On a phone, until it is closed -->
+      <section id="phoneNote" class="phone-note hidden" aria-label="About the phone version">
+        <p><b>Best on a big screen</b>Picture Atlas works on your phone, but on a computer or tablet the map is full of photos.</p>
+        <button class="close-btn" type="button" aria-label="Close">✕</button>
+      </section>
+
       <!-- Selected Landmark Detail Card -->
       <section id="detailCard" class="detail-card hidden" aria-live="polite">
         <button id="closeDetailBtn" class="close-btn" aria-label="Close details">×</button>
@@ -394,8 +400,8 @@
   <script src="{{ url_for('static', filename='links.js') }}?v=6"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=11"></script>
+  <script src="{{ url_for('static', filename='photo-layout.js') }}?v=12"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=105"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=106"></script>
 </body>
 </html>

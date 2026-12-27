@@ -1806,7 +1806,7 @@
     },
     {
       "id": "germany-prehistoric-pile-dwellings-around-the-alps",
-      "name": "prehistoric pile dwellings around the Alps",
+      "name": "Prehistoric pile dwellings around the Alps",
       "built": -5000,
       "yearDisplay": "5000–500 BC",
       "ruinedYear": null,
@@ -1821,7 +1821,7 @@
       "lng": 9.120992,
       "location": "Germany, Europe",
       "condition": "UNESCO World Heritage Site · Series of stilt houses built near the Alps mountain range",
-      "summary": "prehistoric pile dwellings around the Alps — UNESCO World Heritage Site · Series of stilt houses built near the Alps mountain range in Germany.",
+      "summary": "Prehistoric pile dwellings around the Alps — UNESCO World Heritage Site · Series of stilt houses built near the Alps mountain range in Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prehistoric_pile_dwellings_around_the_Alps",
       "notability": 109
     },
@@ -2973,7 +2973,7 @@
     },
     {
       "id": "germany-ista-borussia-park",
-      "name": "ista-Borussia-Park",
+      "name": "Borussia-Park",
       "built": 2004,
       "yearDisplay": "2004",
       "ruinedYear": null,
@@ -2987,9 +2987,10 @@
       "lng": 6.385464,
       "location": "Germany, Europe",
       "condition": "Football stadium in Mönchengladbach, Germany",
-      "summary": "ista-Borussia-Park — Football stadium in Mönchengladbach, Germany.",
+      "summary": "Borussia-Park — Football stadium in Mönchengladbach, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Borussia-Park",
-      "notability": 71
+      "notability": 71,
+      "aliases": "ista-Borussia-Park"
     },
     {
       "id": "germany-wikipedia-monument",

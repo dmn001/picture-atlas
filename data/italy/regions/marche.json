@@ -61,7 +61,7 @@
     },
     {
       "id": "marche-cathedral-basilica-of-st-cyriacus",
-      "name": "cathedral Basilica of St. Cyriacus",
+      "name": "Ancona Cathedral",
       "built": 1017,
       "yearDisplay": "1017",
       "ruinedYear": null,
@@ -76,9 +76,9 @@
       "themes": [
         "historic"
       ],
-      "aliases": "Ancona Cathedral",
+      "aliases": "cathedral Basilica of St. Cyriacus",
       "location": "Marche, Central Italy",
-      "summary": "cathedral Basilica of St. Cyriacus — Church building in Ancona, Marche, Italy."
+      "summary": "Ancona Cathedral — Church building in Ancona, Marche, Italy."
     },
     {
       "id": "marche-gradara-castle",

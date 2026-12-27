@@ -1600,7 +1600,7 @@
     },
     {
       "id": "lebanon-law-school-of-berytus",
-      "name": "law school of Berytus",
+      "name": "Law school of Berytus",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": 551,
@@ -1614,13 +1614,13 @@
       "lng": 35.504511,
       "location": "Lebanon, Asia",
       "condition": "Ancient school of Roman law, to 551 AD",
-      "summary": "law school of Berytus — Ancient school of Roman law, to 551 AD in Lebanon.",
+      "summary": "Law school of Berytus — Ancient school of Roman law, to 551 AD in Lebanon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Law_school_of_Berytus",
       "notability": 38
     },
     {
       "id": "lebanon-stelae-of-nahr-el-kalb",
-      "name": "stelae of Nahr el-Kalb",
+      "name": "Stelae of Nahr el-Kalb",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
@@ -1634,7 +1634,7 @@
       "lng": 35.59534,
       "location": "Lebanon, Asia",
       "condition": "Archaeological site in Lebanon",
-      "summary": "stelae of Nahr el-Kalb — Archaeological site in Lebanon.",
+      "summary": "Stelae of Nahr el-Kalb — Archaeological site in Lebanon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stelae_of_Nahr_el-Kalb",
       "notability": 37
     },

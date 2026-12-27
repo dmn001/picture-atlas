@@ -480,7 +480,7 @@
     },
     {
       "id": "vatican-circus-of-nero",
-      "name": "circus of Nero",
+      "name": "Circus of Nero",
       "built": 50,
       "yearDisplay": "1st century",
       "ruinedYear": null,
@@ -496,7 +496,7 @@
         "historic"
       ],
       "location": "Vatican, Europe",
-      "summary": "circus of Nero — Ancient Roman circus on the site of today's Vatican City."
+      "summary": "Circus of Nero — Ancient Roman circus on the site of today's Vatican City."
     },
     {
       "id": "vatican-fountains-of-st-peter-s-square",

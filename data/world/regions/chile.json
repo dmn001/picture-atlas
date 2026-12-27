@@ -84,7 +84,7 @@
     },
     {
       "id": "chile-moai",
-      "name": "moai",
+      "name": "Moai",
       "built": 1250,
       "yearDisplay": "1250",
       "ruinedYear": null,
@@ -99,7 +99,7 @@
       "lng": -109.363994,
       "location": "Chile, South America",
       "condition": "Monolithic humanoid figures",
-      "summary": "moai — Monolithic humanoid figures in Chile.",
+      "summary": "Moai — Monolithic humanoid figures in Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moai",
       "notability": 126
     },

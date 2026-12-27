@@ -978,7 +978,7 @@
     },
     {
       "id": "north-rhine-westphalia-ista-borussia-park",
-      "name": "ista-Borussia-Park",
+      "name": "Borussia-Park",
       "built": 2004,
       "yearDisplay": "2004",
       "ruinedYear": null,
@@ -992,9 +992,10 @@
       "lng": 6.385464,
       "location": "North Rhine-Westphalia, Western Germany",
       "condition": "Football stadium in Mönchengladbach, North Rhine-Westphalia, Germany",
-      "summary": "ista-Borussia-Park — Football stadium in Mönchengladbach, North Rhine-Westphalia, Germany.",
+      "summary": "Borussia-Park — Football stadium in Mönchengladbach, North Rhine-Westphalia, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Borussia-Park",
-      "notability": 71
+      "notability": 71,
+      "aliases": "ista-Borussia-Park"
     },
     {
       "id": "north-rhine-westphalia-home-deluxe-arena",

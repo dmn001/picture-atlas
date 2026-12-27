@@ -2433,7 +2433,7 @@
     },
     {
       "id": "italy-piazza-del-popolo",
-      "name": "piazza del Popolo",
+      "name": "Piazza del Popolo",
       "built": 1818,
       "yearDisplay": "1818",
       "ruinedYear": null,
@@ -2448,7 +2448,7 @@
       "lng": 12.476317,
       "location": "Italy, Europe",
       "condition": "Square in Rome, Italy",
-      "summary": "piazza del Popolo — Square in Rome, Italy.",
+      "summary": "Piazza del Popolo — Square in Rome, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Piazza_del_Popolo",
       "notability": 74
     },
@@ -3502,7 +3502,7 @@
     },
     {
       "id": "italy-domus-de-janas",
-      "name": "domus de janas",
+      "name": "Domus de janas",
       "built": -3400,
       "yearDisplay": "3400–2700 BC",
       "ruinedYear": null,
@@ -3517,13 +3517,13 @@
       "lng": 8.951,
       "location": "Italy, Europe",
       "condition": "UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy",
-      "summary": "domus de janas — UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy.",
+      "summary": "Domus de janas — UNESCO World Heritage Site · Type of chamber tomb found in Sardinia, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Domus_de_Janas",
       "notability": 81
     },
     {
       "id": "italy-piazza-della-signoria",
-      "name": "piazza della Signoria",
+      "name": "Piazza della Signoria",
       "built": 1330,
       "yearDisplay": "1330",
       "ruinedYear": null,
@@ -3538,13 +3538,13 @@
       "lng": 11.255556,
       "location": "Italy, Europe",
       "condition": "Square in Florence, Italy",
-      "summary": "piazza della Signoria — Square in Florence, Italy.",
+      "summary": "Piazza della Signoria — Square in Florence, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Piazza_della_Signoria",
       "notability": 71
     },
     {
       "id": "italy-porticoes-of-bologna",
-      "name": "porticoes of Bologna",
+      "name": "Porticoes of Bologna",
       "built": 1288,
       "yearDisplay": "1288",
       "ruinedYear": null,
@@ -3559,7 +3559,7 @@
       "lng": 11.332778,
       "location": "Italy, Europe",
       "condition": "UNESCO World Heritage Site · Architectural heritage site in Bologna, Italy",
-      "summary": "porticoes of Bologna — UNESCO World Heritage Site · Architectural heritage site in Bologna, Italy.",
+      "summary": "Porticoes of Bologna — UNESCO World Heritage Site · Architectural heritage site in Bologna, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Porticoes_of_Bologna",
       "notability": 79
     },
@@ -3649,7 +3649,7 @@
     },
     {
       "id": "italy-piazza-venezia",
-      "name": "piazza Venezia",
+      "name": "Piazza Venezia",
       "built": 1885,
       "yearDisplay": "1885",
       "ruinedYear": null,
@@ -3664,7 +3664,7 @@
       "lng": 12.4825,
       "location": "Italy, Europe",
       "condition": "Square in Rome, Italy",
-      "summary": "piazza Venezia — Square in Rome, Italy.",
+      "summary": "Piazza Venezia — Square in Rome, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Piazza_Venezia",
       "notability": 71
     },
@@ -4297,7 +4297,7 @@
     },
     {
       "id": "italy-lake-bolsena",
-      "name": "lake Bolsena",
+      "name": "Lake Bolsena",
       "built": 1950,
       "yearDisplay": "Natural Icon",
       "ruinedYear": null,
@@ -4311,7 +4311,7 @@
       "lng": 11.933333,
       "location": "Italy, Europe",
       "condition": "Crater lake in Italy",
-      "summary": "lake Bolsena — Crater lake in Italy.",
+      "summary": "Lake Bolsena — Crater lake in Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Bolsena",
       "notability": 79
     },
