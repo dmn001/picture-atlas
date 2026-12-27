@@ -5,7 +5,7 @@ import re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import unquote
-from flask import Flask, Response, jsonify, render_template, send_file
+from flask import Flask, Response, jsonify, redirect, render_template, request, send_file
 
 from pipeline.facts import shards as facts_shards
 from pipeline.place_pages import place_pages
@@ -307,7 +307,10 @@ def index():
 @app.route("/place/<slug>")
 def place_page(slug):
     """The page of one landmark, for shared links. The hosted version has them ready-made: scripts/build_place_pages.py"""
-    page = place_pages().render(slug)
+    pages = place_pages()
+    if slug in pages.moved:
+        return redirect(f"/place/{pages.moved[slug]}" + (f"?{request.query_string.decode()}" if request.query_string else ""), 301)
+    page = pages.render(slug)
     return Response(page, mimetype="text/html") if page else ("There is no page for this place", 404)
 
 

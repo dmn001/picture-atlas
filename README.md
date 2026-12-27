@@ -23,7 +23,7 @@ Explore 54,000 landmarks in 236 countries and territories, on a map full of phot
 - **Regions.** The USA, the UK and 15 other countries, such as Japan and Italy, by state, county or province.
 - **Las Vegas Strip.** Its hotels and sights from 1941 to 2028, building by building.
 - **Today's landmark.** A different one for each day of the year, with what happened there on that date.
-- **Ways to wander.** A guided tour of the top 10, and a button that flies to a surprise.
+- **Ways to wander.** A guided tour of the top 10, or of a whole collection, and a button that flies to a surprise.
 - **2D, 3D and a globe,** with dark, light, topographic and satellite maps.
 - **Yours to keep and share.** Save favorites in your browser and export them, or copy a link to exactly what you see. For the 12,000 best-known places it shows their photo and name where you share it.
 

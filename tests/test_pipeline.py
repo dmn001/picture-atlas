@@ -960,7 +960,7 @@ class TestFactsAndCollections(unittest.TestCase):
 
     def test_every_collection_has_its_places(self):
         import app as web
-        from pipeline.place_pages import COLLECTIONS_FILE, PlacePages
+        from pipeline.place_pages import COLLECTIONS_FILE, PlacePages, photo_url
 
         pages = PlacePages()
         made = json.loads(COLLECTIONS_FILE.read_text(encoding="utf-8"))
@@ -973,11 +973,18 @@ class TestFactsAndCollections(unittest.TestCase):
             self.assertEqual(len(set(ids)), len(ids), one["slug"])
             self.assertFalse(set(ids) - main - extras, one["slug"])  # the map can show all of them
             self.assertGreaterEqual(len(ids), 10, one["slug"])
+            self.assertFalse([id_ for id_ in ids if pages.by_id[id_] not in pages.pages], one["slug"])  # else its card there is empty: collect_place_pages.py
             page = client.get(f"/collection/{one['slug']}")
+            shown = sum(photo_url(pages.pages[pages.by_id[id_]], 330) is not None for id_ in ids)
+            self.assertGreaterEqual(shown, 0.8 * len(ids), one["slug"])
+            self.assertEqual(page.get_data(as_text=True).count("<img"), shown + 1)  # and the logo
             self.assertEqual(page.status_code, 200)
             self.assertNotIn("{{", page.get_data(as_text=True))
         self.assertEqual(client.get("/collections").status_code, 200)
         self.assertEqual(client.get("/collection/nope").status_code, 404)
+        for old, kept in {"giza-necropolis": "giza-pyramid-complex", "royal-botanic-gardens-kew": "kew-gardens"}.items():
+            answer = client.get(f"/place/{old}?map=world/egypt")
+            self.assertEqual((answer.status_code, answer.headers["Location"]), (301, f"/place/{kept}?map=world/egypt"))
         self.assertEqual(client.get("/facts/64.json").status_code, 404)
         tallest = next(one for one in made if one["slug"] == "tallest-skyscrapers")
         self.assertEqual(pages.by_id[tallest["places"][0][0]], "Burj Khalifa")

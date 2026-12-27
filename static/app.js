@@ -7,7 +7,7 @@
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
   const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
-  const COLLECTIONS_URL = new URL("collections.json?v=1", document.currentScript.src);
+  const COLLECTIONS_URL = new URL("collections.json?v=2", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=5", document.currentScript.src);
   const ROUTES_URL = new URL("routes.json?v=1", document.currentScript.src);
   const PNG_PHOTOS_URL = new URL("png-photos.json?v=1", document.currentScript.src);
@@ -126,7 +126,7 @@
     regionsBySize: Boolean(saved.regionsBySize), // the list of countries, from the smallest
     viewOnly: Boolean(saved.viewOnly),
     textSize: saved.textSize >= 80 && saved.textSize <= 160 ? saved.textSize : 100, // percent
-    tourStay: [3, 6, 10, 20].includes(saved.tourStay) ? saved.tourStay : 6, // seconds at each tour stop
+    tourStay: [3, 5, 10, 20].includes(saved.tourStay) ? saved.tourStay : 5, // seconds at each tour stop
     extras: [], // lesser places loaded for the area on screen
     viewIds: null, // ids on screen while viewOnly is on; null means no restriction
     search: link?.search || "",
@@ -455,7 +455,7 @@
   let placePagesFile = null;
 
   function loadPlacePages() {
-    placePagesFile ??= fetchJson("/place-pages.json?v=2")
+    placePagesFile ??= fetchJson("/place-pages.json?v=3")
       .then(({ also, without, other }) => (placePages = { also: new Set(also), without: new Set(without), other }))
       .catch((e) => {
         placePagesFile = null; // links lead straight to the map until then
@@ -836,7 +836,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=30`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=31`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -940,7 +940,7 @@
     if (!meta || meta.atlas !== atlas) return Promise.resolve([]);
     const key = `${atlas}/${kind}`;
     if (!shortLists.has(key)) {
-      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/${kind}?v=6`)
+      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/${kind}?v=7`)
         .then((file) => readExtras(file, atlas, meta))
         .catch((e) => {
           shortLists.delete(key); // try again on the next move
@@ -992,7 +992,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=29`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=30`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -2521,6 +2521,12 @@
         if (!e.repeat) stepTour(e.key === "ArrowLeft" ? -1 : 1);
         return;
       }
+      // With a card open in a collection the arrows go to the next one, and not across the map
+      if (activeCollection() && state.selectedId && !historyRun && !quizRunning() && !roundMap && !MOBILE_QUERY.matches && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+        e.preventDefault();
+        if (!e.repeat) startTour(e.key === "ArrowLeft" ? -1 : 1);
+        return;
+      }
       if (tourActive && e.key === " " && !e.target.closest?.("button, summary, a")) {
         e.preventDefault();
         if (!e.repeat) toggleTourPause();
@@ -3426,10 +3432,10 @@
   function orderForPhotos() {
     const visible = getMapLandmarks();
     const isSelected = (item) => item.id === state.selectedId;
-    const items = tourActive ? visible.filter(isSelected) : [...visible];
+    const items = tourMoves() ? visible.filter(isSelected) : [...visible];
     const place = (item) => (activeCollection()?.ranked ? spotIn(item)?.[0] : null) ?? item._viewRank; // the tallest first
     items.sort((a, b) => isSelected(b) - isSelected(a) || place(a) - place(b));
-    return { selected: state.selectedId, tour: tourActive, items, coords: computeDisplayCoords(visible) };
+    return { selected: state.selectedId, tour: tourMoves(), items, coords: computeDisplayCoords(visible) };
   }
 
   // The selected place, then the most notable, skipping any that find no room. A tour shows only its current stop, so that nothing covers the country around it.
@@ -3443,7 +3449,7 @@
     const controls = [...taken];
     const bounds = mlMap.getBounds();
     const centerLng = mlMap.getCenter().lng;
-    if (!photoOrder || photoOrder.selected !== state.selectedId || photoOrder.tour !== tourActive) photoOrder = orderForPhotos();
+    if (!photoOrder || photoOrder.selected !== state.selectedId || photoOrder.tour !== tourMoves()) photoOrder = orderForPhotos();
     const { coords } = photoOrder;
     const places = [];
     const spread = photosSpread();
@@ -3519,7 +3525,7 @@
   const inBorder = () => Boolean(activeCollection()) && !MOBILE_QUERY.matches;
 
   function wantsPhotosAtEdge(fitting, wanted, { width, height }) {
-    if (state.photoSpots === "map" || tourActive || !wanted || width < 700 || height < 480) return false;
+    if (state.photoSpots === "map" || tourMoves() || !wanted || width < 700 || height < 480) return false;
     if (state.photoSpots === "edge") return true;
     if (inBorder()) return wanted >= (photosAtEdge ? BORDER_UNTIL : BORDER_FROM) || fitting < wanted;
     return wanted >= 8 && fitting / wanted < (photosAtEdge ? MAP_FROM : FRAME_BELOW);
@@ -3821,7 +3827,7 @@
   let switchCheckedZoom = 0;
 
   function switchPhotosWhileZooming() {
-    if (!photoPins.size || !state.showPhotos || !state.styleReady || tourActive || quizRunning()) return;
+    if (!photoPins.size || !state.showPhotos || !state.styleReady || tourMoves() || quizRunning()) return;
     if (performance.now() - switchCheckedAt < SWITCH_CHECK_MS || mlMap.getZoom() === switchCheckedZoom) return;
     const zoomedIn = mlMap.getZoom() > switchCheckedZoom;
     switchCheckedZoom = mlMap.getZoom();
@@ -4138,7 +4144,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=16`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=17`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -4356,7 +4362,7 @@
     const file = factFiles.get(number);
     if (file && !(file instanceof Promise)) return (file[title] || []).join(" · ");
     if (!file)
-      factFiles.set(number, fetchJson(`/facts/${number}.json?v=1`)
+      factFiles.set(number, fetchJson(`/facts/${number}.json?v=2`)
         .then((facts) => {
           factFiles.set(number, facts);
           const [line, now] = [document.getElementById("detailFacts"), findPlace(state.selectedId)];
@@ -5123,6 +5129,7 @@
   const collectionsBtn = document.getElementById("collectionsBtn");
   const collectionsPanel = document.getElementById("collectionsPanel");
   const collectionChip = document.getElementById("collectionChip");
+  const collectionPlayBtn = document.getElementById("collectionPlayBtn");
   const collectionsOpen = () => !collectionsPanel.classList.contains("hidden");
 
   // Which one is on, above the map
@@ -5163,6 +5170,7 @@
 
   async function chooseCollection(slug) {
     closeCollections();
+    stopTour();
     if (state.selectedId) closeDetailBtn.click();
     const elsewhere = state.atlas !== "world" || state.region?.slug !== "all-world";
     if (slug && elsewhere && !(await goToPlace("world", "all-world", {}))) return;
@@ -5184,7 +5192,7 @@
     if (card) chooseCollection(card.dataset.slug);
     else if (e.target.closest("[data-close]")) closeCollections();
   });
-  collectionChip.querySelector("button").addEventListener("click", () => chooseCollection(null));
+  document.getElementById("collectionCloseBtn").addEventListener("click", () => chooseCollection(null));
   document.addEventListener("click", (e) => {
     if (collectionsOpen() && !e.target.closest("#collectionsPanel, #collectionsBtn")) closeCollections();
   });
@@ -5412,7 +5420,11 @@
   }
 
   function selectLandmark(id, shouldFly = false, fromTour = false) {
-    if (!fromTour) pauseTour();
+    if (!fromTour) {
+      const stop = tourStill ? tourStops.findIndex((item) => item.id === id) : -1;
+      if (stop >= 0) tourIdx = stop; // it goes on from here
+      pauseTour(true);
+    }
     cancelHoverPreview();
     hovered = null;
     state.selectedId = id;
@@ -5512,7 +5524,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=29`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=30`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -5576,7 +5588,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=23`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=24`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -5976,6 +5988,9 @@
   let globalSearchIndex = null;
   let globalSearchPromise = null;
   let tourActive = false;
+  // In a collection the map stays still, with all photos around it, and the tour goes from one to the next
+  let tourStill = false;
+  const tourMoves = () => tourActive && !tourStill;
   let tourTimer = null;
   let tourStops = [];
   let tourIdx = 0;
@@ -6000,7 +6015,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=28")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=29")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -6183,7 +6198,7 @@
     const key = `${atlas}/${region.slug}`;
     if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
     try {
-      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=8`;
+      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=9`;
       const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
       datedExtras.set(key, readExtras(file, atlas, meta));
     } catch (e) {
@@ -6841,6 +6856,8 @@
 
   function renderTourBar() {
     tourBar.classList.toggle("hidden", !tourActive);
+    tourBar.classList.toggle("in-border", tourStill);
+    collectionPlayBtn.textContent = tourActive && !tourPaused ? "⏸" : "▶";
     tourBtn.classList.toggle("is-active", tourActive);
     tourBtn.textContent = tourActive ? "■ Stop Tour" : "▶ Tour";
     if (!tourActive) return;
@@ -6861,6 +6878,7 @@
     if (!tourActive) return;
     cancelTourStep();
     tourActive = false;
+    tourStill = false;
     tourPaused = false;
     renderTourBar();
     schedulePhotoPins(); // the other photos come back
@@ -6868,8 +6886,8 @@
     if (state.is3D && mlMap.getPitch() <= 15 && !spinsGlobe()) mlMap.easeTo({ pitch: 50, duration: 600 });
   }
 
-  function pauseTour() {
-    if (!tourActive || tourPaused) return;
+  function pauseTour(another = false) {
+    if (!tourActive || (tourPaused && another !== true)) return;
     cancelTourStep();
     tourPaused = true;
     renderTourBar();
@@ -6970,6 +6988,12 @@
     tourPaused = false;
     renderTourBar();
     selectLandmark(item.id, false, true);
+    if (tourStill) {
+      const { clientWidth, clientHeight } = mlMap.getContainer();
+      const { x, y } = mlMap.project(nearestCopy(onMap(item), mlMap.getCenter().lng));
+      if (x < 0 || y < 0 || x > clientWidth || y > clientHeight) mlMap.easeTo({ center: nearestCopy(onMap(item), mlMap.getCenter().lng), duration: 700 });
+      return stayOnTour(current);
+    }
 
     const base = roundMap ? ROUND_ZOOM.tour : TOUR_ZOOM[state.atlas] ?? 10;
     const overview = await overviewCamera(item).catch(() => null);
@@ -6992,7 +7016,11 @@
       duration: TOUR_IN_MS,
       curve: 1.2,
     });
-    if (!current()) return;
+    if (current()) await stayOnTour(current);
+  }
+
+  // Rests at a stop, and then goes to the next one
+  async function stayOnTour(current) {
     const stay = state.tourStay * 1000;
     tourProgress = document.getElementById("tourProgress").animate(
       [{ transform: "scaleX(0)" }, { transform: "scaleX(1)" }],
@@ -7010,8 +7038,10 @@
 
   function stepTour(delta) {
     if (!tourActive) return;
+    const waits = tourStill && tourPaused;
     tourIdx = (tourIdx + delta + tourStops.length) % tourStops.length;
     showTourStop();
+    if (waits) pauseTour(); // at your own pace
   }
 
   function toggleTourPause() {
@@ -7022,21 +7052,47 @@
     }
   }
 
-  function startTour() {
+  // The places of a collection: by their order, or else clockwise around the map as the photos are, from the middle of the top
+  function collectionStops(visible) {
+    if (activeCollection().ordered) return visible;
+    const { clientWidth, clientHeight } = mlMap.getContainer();
+    const turnOf = ({ id }) => {
+      const box = photoPins.get(id)?.box;
+      if (!box) return 10; // no photo at the edge: at the end
+      const angle = Math.atan2((box.x1 + box.x2) / 2 / clientWidth - 0.5, 0.5 - (box.y1 + box.y2) / 2 / clientHeight);
+      return angle < 0 ? angle + 2 * Math.PI : angle;
+    };
+    return visible.map((item) => ({ item, turn: turnOf(item) })).sort((a, b) => a.turn - b.turn).map(({ item }) => item);
+  }
+
+  // With step the tour of a collection waits at the place after the open one, or before it: for the arrow keys
+  function startTour(step = 0) {
     const visible = getFilteredLandmarks();
     if (!visible.length || !mlMap) return;
+    if (activeCollection() && !MOBILE_QUERY.matches && !roundMap) {
+      if (state.orbiting) setOrbiting(false);
+      setOptionsOpen(false);
+      const open = state.selectedId;
+      tourStops = collectionStops(visible);
+      const at = tourStops.findIndex((item) => item.id === open);
+      tourIdx = at < 0 ? (step < 0 ? tourStops.length - 1 : 0) : (at + step + tourStops.length) % tourStops.length;
+      tourActive = tourStill = true;
+      showTourStop();
+      if (step) pauseTour();
+      return;
+    }
     if (state.orbiting) setOrbiting(false);
     if (hasRoundMap() && !roundMap) showRoundMap();
     setOptionsOpen(false);
-    tourStops = [...visible]
-      .sort((a, b) => (b.notability || 0) - (a.notability || 0))
-      .slice(0, 10);
+    // A phone has no border of photos, so there it flies from one place of a collection to the next
+    tourStops = activeCollection() ? visible : [...visible].sort((a, b) => (b.notability || 0) - (a.notability || 0)).slice(0, 10);
     tourIdx = 0;
     tourActive = true;
     showTourStop();
   }
 
   tourBtn.addEventListener("click", () => (tourActive ? stopTour() : startTour()));
+  collectionPlayBtn.addEventListener("click", () => (tourActive ? toggleTourPause() : startTour()));
   document.getElementById("tourPrevBtn").addEventListener("click", () => stepTour(-1));
   document.getElementById("tourNextBtn").addEventListener("click", () => stepTour(1));
   document.getElementById("tourStopBtn").addEventListener("click", stopTour);

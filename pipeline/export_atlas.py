@@ -17,7 +17,7 @@ from dataclasses import replace
 from pathlib import Path
 from urllib.parse import unquote
 
-from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS, FUTURE_PLACES, PLACE_FIXES, YEAR_FIXES
+from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS, FUTURE_PLACES, PLACE_FIXES, SAME_PLACES, YEAR_FIXES
 from .curate import CuratedLandmark, curate_from_db, find_excluded_settlements
 from .naming import other_names, place_name, place_text, summary, tidy_condition
 
@@ -324,7 +324,7 @@ def export_atlas(
     extra_candidates: dict[str, list[CuratedLandmark]] = {}
     if extras_min_score is not None:
         near = curate_from_db(dedup_meters=min(dedup_meters, EXTRAS_DEDUP_METERS), **curate_options)
-        near_items = [it for items in near.values() for it in items if it.score >= extras_min_score]
+        near_items = [it for items in near.values() for it in items if it.score >= extras_min_score and article_of(it.wikipedia_url) not in SAME_PLACES]
         extra_candidates = bucket_by_region(near_items, atlas, spatial, set(docs))
 
     after_total = 0
@@ -335,7 +335,8 @@ def export_atlas(
     extras: list[dict] = []
 
     for slug, doc in docs.items():
-        items = sorted(bucketed.get(slug, []), key=lambda x: (-x.score, -x.sitelinks, x.name))
+        items = [it for it in bucketed.get(slug, []) if article_of(it.wikipedia_url) not in SAME_PLACES]
+        items.sort(key=lambda x: (-x.score, -x.sitelinks, x.name))
         if top_n_per_region > 0:
             items = [
                 it

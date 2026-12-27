@@ -126,6 +126,112 @@
       "notability": 164
     },
     {
+      "id": "russia-derbent-wall",
+      "name": "Derbent Wall",
+      "aliases": "Fortifications of Derbent",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.044013,
+      "lng": 48.258756,
+      "location": "Russia, Europe",
+      "condition": "UNESCO World Heritage Site · Old structure in Derbent, Russia",
+      "summary": "Derbent Wall — UNESCO World Heritage Site · Old structure in Derbent, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Derbent",
+      "notability": 72
+    },
+    {
+      "id": "russia-bolghar-gord",
+      "name": "Bolghar Gord",
+      "built": 950,
+      "yearDisplay": "10th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.977391,
+      "lng": 49.054257,
+      "location": "Russia, Europe",
+      "condition": "Gord of Volga Bulgaria",
+      "summary": "Bolghar Gord — Gord of Volga Bulgaria in Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolghar",
+      "notability": 80
+    },
+    {
+      "id": "russia-kazan-kremlin",
+      "name": "Kazan Kremlin",
+      "built": 950,
+      "yearDisplay": "10th–16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 55.797442,
+      "lng": 49.10724,
+      "location": "Russia, Europe",
+      "condition": "UNESCO World Heritage Site · Historic citadel in Tatarstan",
+      "summary": "Kazan Kremlin — UNESCO World Heritage Site · Historic citadel in Tatarstan, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazan_Kremlin",
+      "notability": 106
+    },
+    {
+      "id": "russia-historic-monuments-of-novgorod-and-surroundings",
+      "name": "Historic Monuments of Novgorod and Surroundings",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 58.518333,
+      "lng": 31.285556,
+      "location": "Russia, Europe",
+      "condition": "World Heritage site in Russia",
+      "summary": "Historic Monuments of Novgorod and Surroundings — World Heritage site in Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Novgorod_and_Surroundings",
+      "notability": 72
+    },
+    {
+      "id": "russia-white-monuments-of-vladimir-and-suzdal",
+      "name": "White Monuments of Vladimir and Suzdal",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 56.15,
+      "lng": 40.4167,
+      "location": "Russia, Europe",
+      "condition": "UNESCO World Heritage Site · Group of buildings in Russia",
+      "summary": "White Monuments of Vladimir and Suzdal — UNESCO World Heritage Site · Group of buildings in Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Monuments_of_Vladimir_and_Suzdal",
+      "notability": 86
+    },
+    {
       "id": "russia-k-nigsberg",
       "name": "Königsberg",
       "built": 1255,
@@ -147,25 +253,25 @@
       "notability": 101
     },
     {
-      "id": "russia-k-nigsberg-cathedral",
-      "name": "Königsberg Cathedral",
-      "built": 1380,
-      "yearDisplay": "1333–1380",
+      "id": "russia-hermann-castle",
+      "name": "Hermann Castle",
+      "built": 1256,
+      "yearDisplay": "1256",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "castle",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "medieval",
-      "lat": 54.706389,
-      "lng": 20.511667,
+      "lat": 59.375833,
+      "lng": 28.201389,
       "location": "Russia, Europe",
-      "condition": "Cathedral in Kaliningrad, Russia",
-      "summary": "Königsberg Cathedral — Cathedral in Kaliningrad, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Königsberg_Cathedral",
-      "notability": 71
+      "condition": "Castle in Narva, Estonia",
+      "summary": "Hermann Castle — Castle in Narva, Estonia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermann_Castle",
+      "notability": 75
     },
     {
       "id": "russia-trinity-lavra-of-st-sergius",
@@ -187,6 +293,27 @@
       "summary": "Trinity Lavra of St. Sergius — UNESCO World Heritage Site · Russian monastery and the spiritual centre of the Russian Orthodox Church in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_Lavra_of_St._Sergius",
       "notability": 107
+    },
+    {
+      "id": "russia-k-nigsberg-cathedral",
+      "name": "Königsberg Cathedral",
+      "built": 1380,
+      "yearDisplay": "1333–1380",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.706389,
+      "lng": 20.511667,
+      "location": "Russia, Europe",
+      "condition": "Cathedral in Kaliningrad, Russia",
+      "summary": "Königsberg Cathedral — Cathedral in Kaliningrad, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Königsberg_Cathedral",
+      "notability": 71
     },
     {
       "id": "russia-ferapontov-monastery",
@@ -250,6 +377,27 @@
       "summary": "Kremlin — Fortified complex in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kremlin",
       "notability": 147
+    },
+    {
+      "id": "russia-solovetsky-islands",
+      "name": "Solovetsky Islands",
+      "built": 1436,
+      "yearDisplay": "1436",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 65.024444,
+      "lng": 35.710556,
+      "location": "Russia, Europe",
+      "condition": "UNESCO World Heritage Site · Archipelago in White Sea, Russia",
+      "summary": "Solovetsky Islands — UNESCO World Heritage Site · Archipelago in White Sea, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solovetsky_Islands",
+      "notability": 117
     },
     {
       "id": "russia-dormition-cathedral",
@@ -421,30 +569,9 @@
       "notability": 84
     },
     {
-      "id": "russia-peter-and-paul-fortress",
-      "name": "Peter and Paul Fortress",
-      "built": 1740,
-      "yearDisplay": "1703–1740",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 59.95,
-      "lng": 30.316667,
-      "location": "Russia, Europe",
-      "condition": "Original citadel of St. Petersburg, Russia",
-      "summary": "Peter and Paul Fortress — Original citadel of St. Petersburg, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter_and_Paul_Fortress",
-      "notability": 93
-    },
-    {
       "id": "russia-peterhof-palaces-and-complex",
       "name": "Peterhof Palace",
-      "aliases": "Peterhof Palaces and complex",
+      "aliases": "Peterhof Palaces and complex; Peterhof Grand Palace",
       "built": 1711,
       "yearDisplay": "1711",
       "ruinedYear": null,
@@ -463,28 +590,6 @@
       "summary": "Peterhof Palace — Peterhof Palace & Park ensemble in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peterhof_Palace",
       "notability": 91
-    },
-    {
-      "id": "russia-peter-and-paul-cathedral",
-      "name": "Peter and Paul Cathedral",
-      "aliases": "Saints Peter and Paul Cathedral, Saint Petersburg",
-      "built": 1733,
-      "yearDisplay": "1733",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 59.950278,
-      "lng": 30.316667,
-      "location": "Russia, Europe",
-      "condition": "Russian Orthodox cathedral located inside the Peter and Paul Fortress in St. Petersburg, Russia",
-      "summary": "Peter and Paul Cathedral — Russian Orthodox cathedral located inside the Peter and Paul Fortress in St. Petersburg, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saints_Peter_and_Paul_Cathedral,_Saint_Petersburg",
-      "notability": 86
     },
     {
       "id": "russia-kizhi-pogost",
@@ -529,6 +634,28 @@
       "notability": 98
     },
     {
+      "id": "russia-peter-and-paul-cathedral",
+      "name": "Peter and Paul Cathedral",
+      "aliases": "Saints Peter and Paul Cathedral, Saint Petersburg",
+      "built": 1733,
+      "yearDisplay": "1733",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 59.950278,
+      "lng": 30.316667,
+      "location": "Russia, Europe",
+      "condition": "Russian Orthodox cathedral located inside the Peter and Paul Fortress in St. Petersburg, Russia",
+      "summary": "Peter and Paul Cathedral — Russian Orthodox cathedral located inside the Peter and Paul Fortress in St. Petersburg, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saints_Peter_and_Paul_Cathedral,_Saint_Petersburg",
+      "notability": 86
+    },
+    {
       "id": "russia-tsar-bell",
       "name": "Tsar Bell",
       "built": 1735,
@@ -548,6 +675,48 @@
       "summary": "Tsar Bell — Bell on display in Moscow Kremlin, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsar_Bell",
       "notability": 82
+    },
+    {
+      "id": "russia-peter-and-paul-fortress",
+      "name": "Peter and Paul Fortress",
+      "built": 1740,
+      "yearDisplay": "1703–1740",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 59.95,
+      "lng": 30.316667,
+      "location": "Russia, Europe",
+      "condition": "Original citadel of St. Petersburg, Russia",
+      "summary": "Peter and Paul Fortress — Original citadel of St. Petersburg, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter_and_Paul_Fortress",
+      "notability": 93
+    },
+    {
+      "id": "russia-tsarskoye-selo",
+      "name": "Tsarskoye Selo",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 59.723333,
+      "lng": 30.415833,
+      "location": "Russia, Europe",
+      "condition": "Palace and World Heritage Site in Pushkin, Russia",
+      "summary": "Tsarskoye Selo — Palace and World Heritage Site in Pushkin, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsarskoye_Selo",
+      "notability": 71
     },
     {
       "id": "russia-winter-palace",
@@ -613,48 +782,6 @@
       "notability": 131
     },
     {
-      "id": "russia-bolshoi-theatre",
-      "name": "Bolshoi Theatre",
-      "built": 1825,
-      "yearDisplay": "1776–1825",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 55.760278,
-      "lng": 37.618611,
-      "location": "Russia, Europe",
-      "condition": "Historic theatre in Moscow, Russia",
-      "summary": "Bolshoi Theatre — Historic theatre in Moscow, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshoi_Theatre",
-      "notability": 114
-    },
-    {
-      "id": "russia-mariinsky-theatre",
-      "name": "Mariinsky Theatre",
-      "built": 1860,
-      "yearDisplay": "1860",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 59.925556,
-      "lng": 30.296111,
-      "location": "Russia, Europe",
-      "condition": "Opera company in Saint Petersburg, Russia",
-      "summary": "Mariinsky Theatre — Opera company in Saint Petersburg, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariinsky_Theatre",
-      "notability": 86
-    },
-    {
       "id": "russia-national-library-of-russia",
       "name": "National Library of Russia",
       "built": 1795,
@@ -698,46 +825,25 @@
       "notability": 82
     },
     {
-      "id": "russia-saint-isaac-s-cathedral",
-      "name": "Saint Isaac's Cathedral",
-      "built": 1858,
-      "yearDisplay": "1818–1858",
+      "id": "russia-bolshoi-theatre",
+      "name": "Bolshoi Theatre",
+      "built": 1825,
+      "yearDisplay": "1776–1825",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 59.934047,
-      "lng": 30.30595,
+      "lat": 55.760278,
+      "lng": 37.618611,
       "location": "Russia, Europe",
-      "condition": "Russian Orthodox cathedral in St. Petersburg, Russia",
-      "summary": "Saint Isaac's Cathedral — Russian Orthodox cathedral in St. Petersburg, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Isaac's_Cathedral",
-      "notability": 97
-    },
-    {
-      "id": "russia-grand-kremlin-palace",
-      "name": "Grand Kremlin Palace",
-      "built": 1849,
-      "yearDisplay": "1849",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 55.75,
-      "lng": 37.615833,
-      "location": "Russia, Europe",
-      "condition": "Palace in Moscow, Russia",
-      "summary": "Grand Kremlin Palace — Palace in Moscow, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Kremlin_Palace",
-      "notability": 75
+      "condition": "Historic theatre in Moscow, Russia",
+      "summary": "Bolshoi Theatre — Historic theatre in Moscow, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolshoi_Theatre",
+      "notability": 114
     },
     {
       "id": "russia-pulkovo-observatory",
@@ -761,47 +867,25 @@
       "notability": 70
     },
     {
-      "id": "russia-aurora",
-      "name": "Aurora",
-      "aliases": "Russian cruiser Aurora",
-      "built": 1903,
-      "yearDisplay": "1903",
+      "id": "russia-grand-kremlin-palace",
+      "name": "Grand Kremlin Palace",
+      "built": 1849,
+      "yearDisplay": "1849",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 59.95566,
-      "lng": 30.33746,
+      "lat": 55.75,
+      "lng": 37.615833,
       "location": "Russia, Europe",
-      "condition": "1900 Pallada-class cruiser",
-      "summary": "Aurora — 1900 Pallada-class cruiser in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_cruiser_Aurora",
-      "notability": 99
-    },
-    {
-      "id": "russia-bolghar-gord",
-      "name": "Bolghar Gord",
-      "built": 950,
-      "yearDisplay": "10th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 54.977391,
-      "lng": 49.054257,
-      "location": "Russia, Europe",
-      "condition": "Gord of Volga Bulgaria",
-      "summary": "Bolghar Gord — Gord of Volga Bulgaria in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolghar",
-      "notability": 80
+      "condition": "Palace in Moscow, Russia",
+      "summary": "Grand Kremlin Palace — Palace in Moscow, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Kremlin_Palace",
+      "notability": 75
     },
     {
       "id": "russia-denisova-cave",
@@ -826,49 +910,6 @@
       "notability": 72
     },
     {
-      "id": "russia-derbent-wall",
-      "name": "Derbent Wall",
-      "aliases": "Fortifications of Derbent",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 42.044013,
-      "lng": 48.258756,
-      "location": "Russia, Europe",
-      "condition": "UNESCO World Heritage Site · Old structure in Derbent, Russia",
-      "summary": "Derbent Wall — UNESCO World Heritage Site · Old structure in Derbent, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Derbent",
-      "notability": 72
-    },
-    {
-      "id": "russia-hermann-castle",
-      "name": "Hermann Castle",
-      "built": 1256,
-      "yearDisplay": "1256",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 59.375833,
-      "lng": 28.201389,
-      "location": "Russia, Europe",
-      "condition": "Castle in Narva, Estonia",
-      "summary": "Hermann Castle — Castle in Narva, Estonia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermann_Castle",
-      "notability": 75
-    },
-    {
       "id": "russia-historic-centre-of-saint-petersburg-and-related-groups-of-mo",
       "name": "Historic Centre of Saint Petersburg and Related Groups of Monuments",
       "built": 1850,
@@ -888,88 +929,6 @@
       "summary": "Historic Centre of Saint Petersburg and Related Groups of Monuments — World Heritage site in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Centre_of_Saint_Petersburg_and_Related_Groups_of_Monuments",
       "notability": 84
-    },
-    {
-      "id": "russia-historic-monuments-of-novgorod-and-surroundings",
-      "name": "Historic Monuments of Novgorod and Surroundings",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 58.518333,
-      "lng": 31.285556,
-      "location": "Russia, Europe",
-      "condition": "World Heritage site in Russia",
-      "summary": "Historic Monuments of Novgorod and Surroundings — World Heritage site in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Novgorod_and_Surroundings",
-      "notability": 72
-    },
-    {
-      "id": "russia-kazan-kremlin",
-      "name": "Kazan Kremlin",
-      "built": 950,
-      "yearDisplay": "10th–16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 55.797442,
-      "lng": 49.10724,
-      "location": "Russia, Europe",
-      "condition": "UNESCO World Heritage Site · Historic citadel in Tatarstan",
-      "summary": "Kazan Kremlin — UNESCO World Heritage Site · Historic citadel in Tatarstan, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazan_Kremlin",
-      "notability": 106
-    },
-    {
-      "id": "russia-lubyanka-building",
-      "name": "Lubyanka Building",
-      "built": 1898,
-      "yearDisplay": "1898",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 55.760216,
-      "lng": 37.628595,
-      "location": "Russia, Europe",
-      "condition": "Popular name for the headquarters of the KGB and affiliated prison on Lubyanka Square in Moscow, Russia",
-      "summary": "Lubyanka Building — Popular name for the headquarters of the KGB and affiliated prison on Lubyanka Square in Moscow, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lubyanka_Building",
-      "notability": 84
-    },
-    {
-      "id": "russia-mordovia-arena",
-      "name": "Mordovia Arena",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 54.1828,
-      "lng": 45.2014,
-      "location": "Russia, Europe",
-      "condition": "Russian stadium",
-      "summary": "Mordovia Arena — Russian stadium in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mordovia_Arena",
-      "notability": 82
     },
     {
       "id": "russia-moscow-international-business-center",
@@ -992,170 +951,6 @@
       "notability": 98
     },
     {
-      "id": "russia-nizhny-novgorod-stadium",
-      "name": "Nizhny Novgorod Stadium",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 56.3375,
-      "lng": 43.963333,
-      "location": "Russia, Europe",
-      "condition": "Association football stadium in Nizhny Novgorod, Russia",
-      "summary": "Nizhny Novgorod Stadium — Association football stadium in Nizhny Novgorod, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Stadium",
-      "notability": 78
-    },
-    {
-      "id": "russia-rostec-arena",
-      "name": "Rostec Arena",
-      "aliases": "Kaliningrad Stadium",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 54.698056,
-      "lng": 20.533889,
-      "location": "Russia, Europe",
-      "condition": "Football stadium in Kaliningrad, Russia",
-      "summary": "Rostec Arena — Football stadium in Kaliningrad, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Stadium",
-      "notability": 85
-    },
-    {
-      "id": "russia-rostov-arena",
-      "name": "Rostov Arena",
-      "built": 2018,
-      "yearDisplay": "2014–2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 47.2094,
-      "lng": 39.7378,
-      "location": "Russia, Europe",
-      "condition": "Association football stadium in Rostov-on-Don, Russia",
-      "summary": "Rostov Arena — Association football stadium in Rostov-on-Don, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Arena",
-      "notability": 86
-    },
-    {
-      "id": "russia-solovetsky-islands",
-      "name": "Solovetsky Islands",
-      "built": 1436,
-      "yearDisplay": "1436",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 65.024444,
-      "lng": 35.710556,
-      "location": "Russia, Europe",
-      "condition": "UNESCO World Heritage Site · Archipelago in White Sea, Russia",
-      "summary": "Solovetsky Islands — UNESCO World Heritage Site · Archipelago in White Sea, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solovetsky_Islands",
-      "notability": 117
-    },
-    {
-      "id": "russia-tsarskoye-selo",
-      "name": "Tsarskoye Selo",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 59.723333,
-      "lng": 30.415833,
-      "location": "Russia, Europe",
-      "condition": "Palace and World Heritage Site in Pushkin, Russia",
-      "summary": "Tsarskoye Selo — Palace and World Heritage Site in Pushkin, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsarskoye_Selo",
-      "notability": 71
-    },
-    {
-      "id": "russia-volga-don-canal",
-      "name": "Volga–Don Canal",
-      "built": 1952,
-      "yearDisplay": "1952",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 48.6665,
-      "lng": 43.7876,
-      "location": "Russia, Europe",
-      "condition": "Canal in Volgograd and Rostov Oblasts, Russia",
-      "summary": "Volga–Don Canal — Canal in Volgograd and Rostov Oblasts, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volga–Don_Canal",
-      "notability": 87
-    },
-    {
-      "id": "russia-volgograd-arena",
-      "name": "Volgograd Arena",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 48.7346,
-      "lng": 44.5481,
-      "location": "Russia, Europe",
-      "condition": "Stadium in Volgograd, Russia",
-      "summary": "Volgograd Arena — Stadium in Volgograd, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volgograd_Arena",
-      "notability": 82
-    },
-    {
-      "id": "russia-white-monuments-of-vladimir-and-suzdal",
-      "name": "White Monuments of Vladimir and Suzdal",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 56.15,
-      "lng": 40.4167,
-      "location": "Russia, Europe",
-      "condition": "UNESCO World Heritage Site · Group of buildings in Russia",
-      "summary": "White Monuments of Vladimir and Suzdal — UNESCO World Heritage Site · Group of buildings in Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Monuments_of_Vladimir_and_Suzdal",
-      "notability": 86
-    },
-    {
       "id": "russia-tretyakov-gallery",
       "name": "Tretyakov Gallery",
       "built": 1856,
@@ -1175,6 +970,48 @@
       "summary": "Tretyakov Gallery — Art museum in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tretyakov_Gallery",
       "notability": 99
+    },
+    {
+      "id": "russia-saint-isaac-s-cathedral",
+      "name": "Saint Isaac's Cathedral",
+      "built": 1858,
+      "yearDisplay": "1818–1858",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 59.934047,
+      "lng": 30.30595,
+      "location": "Russia, Europe",
+      "condition": "Russian Orthodox cathedral in St. Petersburg, Russia",
+      "summary": "Saint Isaac's Cathedral — Russian Orthodox cathedral in St. Petersburg, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Isaac's_Cathedral",
+      "notability": 97
+    },
+    {
+      "id": "russia-mariinsky-theatre",
+      "name": "Mariinsky Theatre",
+      "built": 1860,
+      "yearDisplay": "1860",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 59.925556,
+      "lng": 30.296111,
+      "location": "Russia, Europe",
+      "condition": "Opera company in Saint Petersburg, Russia",
+      "summary": "Mariinsky Theatre — Opera company in Saint Petersburg, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariinsky_Theatre",
+      "notability": 86
     },
     {
       "id": "russia-russian-state-library",
@@ -1280,6 +1117,48 @@
       "summary": "Russian Museum — Art museum in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Museum",
       "notability": 85
+    },
+    {
+      "id": "russia-lubyanka-building",
+      "name": "Lubyanka Building",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 55.760216,
+      "lng": 37.628595,
+      "location": "Russia, Europe",
+      "condition": "Popular name for the headquarters of the KGB and affiliated prison on Lubyanka Square in Moscow, Russia",
+      "summary": "Lubyanka Building — Popular name for the headquarters of the KGB and affiliated prison on Lubyanka Square in Moscow, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lubyanka_Building",
+      "notability": 84
+    },
+    {
+      "id": "russia-aurora",
+      "name": "Aurora",
+      "aliases": "Russian cruiser Aurora",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 59.95566,
+      "lng": 30.33746,
+      "location": "Russia, Europe",
+      "condition": "1900 Pallada-class cruiser",
+      "summary": "Aurora — 1900 Pallada-class cruiser in Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_cruiser_Aurora",
+      "notability": 99
     },
     {
       "id": "russia-church-of-the-savior-on-blood",
@@ -1973,6 +1852,26 @@
       "notability": 82
     },
     {
+      "id": "russia-volga-don-canal",
+      "name": "Volga–Don Canal",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 48.6665,
+      "lng": 43.7876,
+      "location": "Russia, Europe",
+      "condition": "Canal in Volgograd and Rostov Oblasts, Russia",
+      "summary": "Volga–Don Canal — Canal in Volgograd and Rostov Oblasts, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volga–Don_Canal",
+      "notability": 87
+    },
+    {
       "id": "russia-luzhniki-stadium",
       "name": "Luzhniki Stadium",
       "built": 1956,
@@ -2036,27 +1935,6 @@
       "notability": 101
     },
     {
-      "id": "russia-ostankino-tower",
-      "name": "Ostankino Tower",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 55.819722,
-      "lng": 37.611667,
-      "location": "Russia, Europe",
-      "condition": "Television and radio tower in Moscow, Russia",
-      "summary": "Ostankino Tower — Television and radio tower in Moscow, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ostankino_Tower",
-      "notability": 105
-    },
-    {
       "id": "russia-shulgan-tash-cave",
       "name": "Shulgan-Tash Cave",
       "built": 1965,
@@ -2077,6 +1955,27 @@
       "summary": "Shulgan-Tash Cave — UNESCO World Heritage Site · Cave in Bashkortostan, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shulgan-Tash_Cave",
       "notability": 90
+    },
+    {
+      "id": "russia-ostankino-tower",
+      "name": "Ostankino Tower",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 55.819722,
+      "lng": 37.611667,
+      "location": "Russia, Europe",
+      "condition": "Television and radio tower in Moscow, Russia",
+      "summary": "Ostankino Tower — Television and radio tower in Moscow, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ostankino_Tower",
+      "notability": 105
     },
     {
       "id": "russia-mamayev-kurgan",
@@ -2263,26 +2162,6 @@
       "notability": 93
     },
     {
-      "id": "russia-fisht-olympic-stadium",
-      "name": "Fisht Olympic Stadium",
-      "built": 2013,
-      "yearDisplay": "2011–2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 43.401769,
-      "lng": 39.955858,
-      "location": "Russia, Europe",
-      "condition": "Football stadium in Sochi, Russia",
-      "summary": "Fisht Olympic Stadium — Football stadium in Sochi, Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fisht_Olympic_Stadium",
-      "notability": 92
-    },
-    {
       "id": "russia-russky-bridge",
       "name": "Russky Bridge",
       "built": 2012,
@@ -2301,6 +2180,26 @@
       "summary": "Russky Bridge — Cable-stayed bridge, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Russky_Bridge",
       "notability": 72
+    },
+    {
+      "id": "russia-fisht-olympic-stadium",
+      "name": "Fisht Olympic Stadium",
+      "built": 2013,
+      "yearDisplay": "2011–2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 43.401769,
+      "lng": 39.955858,
+      "location": "Russia, Europe",
+      "condition": "Football stadium in Sochi, Russia",
+      "summary": "Fisht Olympic Stadium — Football stadium in Sochi, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fisht_Olympic_Stadium",
+      "notability": 92
     },
     {
       "id": "russia-ak-bars-arena",
@@ -2363,26 +2262,6 @@
       "notability": 72
     },
     {
-      "id": "russia-crimean-bridge",
-      "name": "Crimean Bridge",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 45.3086,
-      "lng": 36.5061,
-      "location": "Russia, Europe",
-      "condition": "Bridge connecting Russia's Krasnodar Krai with Crimea",
-      "summary": "Crimean Bridge — Bridge connecting Russia's Krasnodar Krai with Crimea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crimean_Bridge",
-      "notability": 121
-    },
-    {
       "id": "russia-federation-tower",
       "name": "Federation Tower",
       "built": 2017,
@@ -2422,6 +2301,107 @@
       "summary": "Gazprom Arena — Association football stadium in Saint Petersburg, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Krestovsky_Stadium",
       "notability": 97
+    },
+    {
+      "id": "russia-mordovia-arena",
+      "name": "Mordovia Arena",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 54.1828,
+      "lng": 45.2014,
+      "location": "Russia, Europe",
+      "condition": "Russian stadium",
+      "summary": "Mordovia Arena — Russian stadium in Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mordovia_Arena",
+      "notability": 82
+    },
+    {
+      "id": "russia-nizhny-novgorod-stadium",
+      "name": "Nizhny Novgorod Stadium",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 56.3375,
+      "lng": 43.963333,
+      "location": "Russia, Europe",
+      "condition": "Association football stadium in Nizhny Novgorod, Russia",
+      "summary": "Nizhny Novgorod Stadium — Association football stadium in Nizhny Novgorod, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Stadium",
+      "notability": 78
+    },
+    {
+      "id": "russia-rostec-arena",
+      "name": "Rostec Arena",
+      "aliases": "Kaliningrad Stadium",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 54.698056,
+      "lng": 20.533889,
+      "location": "Russia, Europe",
+      "condition": "Football stadium in Kaliningrad, Russia",
+      "summary": "Rostec Arena — Football stadium in Kaliningrad, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaliningrad_Stadium",
+      "notability": 85
+    },
+    {
+      "id": "russia-rostov-arena",
+      "name": "Rostov Arena",
+      "built": 2018,
+      "yearDisplay": "2014–2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 47.2094,
+      "lng": 39.7378,
+      "location": "Russia, Europe",
+      "condition": "Association football stadium in Rostov-on-Don, Russia",
+      "summary": "Rostov Arena — Association football stadium in Rostov-on-Don, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Arena",
+      "notability": 86
+    },
+    {
+      "id": "russia-volgograd-arena",
+      "name": "Volgograd Arena",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 48.7346,
+      "lng": 44.5481,
+      "location": "Russia, Europe",
+      "condition": "Stadium in Volgograd, Russia",
+      "summary": "Volgograd Arena — Stadium in Volgograd, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volgograd_Arena",
+      "notability": 82
     },
     {
       "id": "russia-lakhta-centre",
@@ -2464,6 +2444,26 @@
       "summary": "Samara Arena — Stadium in Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Solidarnost_Samara_Arena",
       "notability": 82
+    },
+    {
+      "id": "russia-crimean-bridge",
+      "name": "Crimean Bridge",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 45.3086,
+      "lng": 36.5061,
+      "location": "Russia, Europe",
+      "condition": "Bridge connecting Russia's Krasnodar Krai with Crimea",
+      "summary": "Crimean Bridge — Bridge connecting Russia's Krasnodar Krai with Crimea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crimean_Bridge",
+      "notability": 121
     }
   ]
 }

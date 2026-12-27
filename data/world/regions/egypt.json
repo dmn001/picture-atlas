@@ -2,7 +2,7 @@
   "slug": "egypt",
   "name": "Egypt",
   "nation": "Africa",
-  "tagline": "Africa · 102 Notable Landmarks",
+  "tagline": "Africa · 101 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in Egypt (Africa) in 3D.",
   "bbox": [
     24.7032,
@@ -403,27 +403,6 @@
       "notability": 83
     },
     {
-      "id": "egypt-giza-necropolis",
-      "name": "Giza Necropolis",
-      "built": -2500,
-      "yearDisplay": "c. 2600–2500 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 29.983333,
-      "lng": 31.133333,
-      "location": "Egypt, Africa",
-      "condition": "Part of the archaeological site on the Giza plateau, near Cairo, Egypt",
-      "summary": "Giza Necropolis — Part of the archaeological site on the Giza plateau, near Cairo, Egypt.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_Necropolis",
-      "notability": 117
-    },
-    {
       "id": "egypt-giza-pyramid-complex",
       "name": "Giza pyramid complex",
       "built": -2500,
@@ -442,7 +421,8 @@
       "condition": "Archaeological site on the Giza Plateau, Egypt",
       "summary": "Giza pyramid complex — Archaeological site on the Giza Plateau, Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
-      "notability": 139
+      "notability": 139,
+      "aliases": "Giza Necropolis"
     },
     {
       "id": "egypt-khufu-ship",

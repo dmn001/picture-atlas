@@ -57,7 +57,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=77" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=78" />
 </head>
 <body>
   <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
@@ -310,7 +310,7 @@
         <span id="tourLabel" class="tour-label" aria-live="polite"></span>
         <select id="tourStay" title="Time at each place" aria-label="Time at each place">
           <option value="3">3 s</option>
-          <option value="6">6 s</option>
+          <option value="5">5 s</option>
           <option value="10">10 s</option>
           <option value="20">20 s</option>
         </select>
@@ -320,7 +320,7 @@
 
       <!-- Lists of places by theme, and the one that is on -->
       <section id="collectionsPanel" class="favorites-panel collections-panel hidden" aria-label="Collections"></section>
-      <div id="collectionChip" class="collection-chip hidden"><b></b><button type="button" title="Show all places again" aria-label="Close this collection">×</button></div>
+      <div id="collectionChip" class="collection-chip hidden"><b></b><button id="collectionPlayBtn" type="button" title="Play: go around all photos, one after the other. Or use the arrow keys" aria-label="Play this collection">▶</button><button id="collectionCloseBtn" type="button" title="Show all places again" aria-label="Close this collection">×</button></div>
 
       <!-- Today's landmark, until it has been visited or closed. After that it is still in the bar -->
       <section id="todayCard" class="today-card hidden" aria-label="Today's landmark"></section>
@@ -410,6 +410,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=12"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=110"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=111"></script>
 </body>
 </html>

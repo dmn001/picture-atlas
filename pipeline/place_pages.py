@@ -18,6 +18,7 @@ from functools import lru_cache
 from pathlib import Path
 
 from .export_atlas import FUTURE_TEXTS
+from .config import SAME_PLACES
 from .facts import lines as fact_lines, load_facts
 from .naming import _TAKES_THE, FULL_REGION_NAMES
 
@@ -81,10 +82,16 @@ def in_country(country: str) -> str:
     return f"the {country}" if _TAKES_THE.match(country) else country
 
 
+def photo_project(short: str) -> str:
+    """Where the file is: "commons", or "en" for one that only the English Wikipedia has. Many modern buildings and statues are there"""
+    return "en" if short.startswith("en/") or re.match(r"https://(?:upload|thumb)\.wikimedia\.org/wikipedia/en/", short) else "commons"
+
+
 def photo_file(short: str) -> str | None:
-    """The file name on Wikimedia Commons, or None for a picture that is not there"""
+    """The file name on Wikimedia Commons or in the English Wikipedia, or None for a picture that is elsewhere"""
+    short = short.removeprefix("en/")
     if short.startswith("https://"):
-        found = re.match(r"https://(?:upload|thumb)\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/?#]+)", short)
+        found = re.match(r"https://(?:upload|thumb)\.wikimedia\.org/wikipedia/(?:commons|en)/(?:thumb/)?[0-9a-f]/[0-9a-f]{2}/([^/?#]+)", short)
         return urllib.parse.unquote(found[1]).replace("_", " ") if found else None
     if short.count("/") != 1:
         return None
@@ -96,19 +103,20 @@ def photo_url(page: dict, width: int) -> str | None:
     stored = page.get("photo") or ""
     if not photo_file(stored) or not page.get("license"):
         return None
+    project = photo_project(stored)
     if stored.startswith("https://"):
         small = stored.split("?")[0]  # some have a name of their own, such as those of very long file names
-        short = re.search(r"/commons/(?:thumb/)?[0-9a-f]/([0-9a-f]{2}/[^/]+)", small)[1]
+        short = re.search(rf"/{project}/(?:thumb/)?[0-9a-f]/([0-9a-f]{{2}}/[^/]+)", small)[1]
     else:
-        short = stored
-        folder, name = stored.split("/")
-        small = f"https://thumb.wikimedia.org/wikipedia/commons/thumb/{folder[0]}/{folder}/{name}/330px-{name}{'.png' if name.lower().endswith('.svg') else ''}"
+        short = stored.removeprefix("en/")
+        folder, name = short.split("/")
+        small = f"https://thumb.wikimedia.org/wikipedia/{project}/thumb/{folder[0]}/{folder}/{name}/330px-{name}{'.png' if name.lower().endswith('.svg') else ''}"
     if "/thumb/" not in small or width <= 330 < page.get("width", 0):
         return small
     if page.get("width", 0) > width or short.lower().endswith(".svg"):
         return re.sub(r"/((?:lossy-|lossless-)?(?:page1-)?)\d+px-(?=[^/]*$)", rf"/\g<1>{width}px-", small)
     if short.lower().endswith((".jpg", ".jpeg", ".png", ".gif", ".webp")):
-        return f"https://upload.wikimedia.org/wikipedia/commons/{short[0]}/{short}"  # it is not larger than this
+        return f"https://upload.wikimedia.org/wikipedia/{project}/{short[0]}/{short}"  # it is not larger than this
     return small
 
 
@@ -143,6 +151,8 @@ class PlacePages:
         stored = json.loads(PAGES_FILE.read_text(encoding="utf-8")) if PAGES_FILE.exists() else {}
         self.pages = {title: page for title, page in stored.items() if title in self.places}
         self.by_slug = {page["slug"]: title for title, page in self.pages.items()}
+        # Pages of places that were in the atlas twice send people on to the other one
+        self.moved = {slugify(old): self.pages[kept]["slug"] for old, kept in SAME_PLACES.items() if old not in self.pages and kept in self.pages}
         self.template = TEMPLATE.read_text(encoding="utf-8")
         self.facts = load_facts()
         self.collections = json.loads(COLLECTIONS_FILE.read_text(encoding="utf-8")) if COLLECTIONS_FILE.exists() else []
@@ -319,7 +329,8 @@ class PlacePages:
         e = html.escape
         credit = ""
         if large:
-            where = f"https://commons.wikimedia.org/wiki/File:{urllib.parse.quote(file.replace(' ', '_'))}"
+            site = "en.wikipedia.org" if photo_project(page["photo"]) == "en" else "commons.wikimedia.org"
+            where = f"https://{site}/wiki/File:{urllib.parse.quote(file.replace(' ', '_'))}"
             terms = f'<a href="{e(page["licenseUrl"])}" rel="license noopener">{e(page["license"])}</a>' if page.get("licenseUrl", "").startswith("http") else e(page["license"])
             credit = f'Photo: <a href="{e(where)}" rel="noopener">{e(re.sub(r"(?<=[(]) | (?=[),;])", "", page.get("author") or "Wikimedia Commons"))}</a>, {terms}'
         near = self.near(title)

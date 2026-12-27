@@ -1196,6 +1196,8 @@ html, body {
   box-shadow: var(--shadow);
 }
 .tour-bar.hidden { display: none; }
+.tour-bar.in-border { top: calc(var(--border-top, 60px) + 4px); bottom: auto; } /* inside the photos, that are at the bottom too */
+.collection-chip #collectionPlayBtn { color: var(--accent); font-size: 0.85rem; }
 .mouse-hint:has(+ .tour-bar:not(.hidden)) { display: none; }
 .tour-bar button, .tour-bar select {
   flex-shrink: 0;
@@ -2291,6 +2293,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-top-bar .collections-btn { position: absolute; top: 234px; right: 0; min-width: 40px; }
   .map-top-bar .fullscreen-btn { position: absolute; top: 280px; right: 0; min-width: 40px; }
   .collection-chip { top: calc(106px + var(--system-top, 0px)); }
+  .map-stage:has(.tour-bar:not(.hidden)) .collection-chip { display: none; }
   .today-card {
     top: auto;
     left: calc(8px + env(safe-area-inset-left));

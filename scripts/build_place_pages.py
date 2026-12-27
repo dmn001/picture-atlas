@@ -30,6 +30,8 @@ def main() -> None:
         (out / "collection" / f"{one['slug']}.html").write_text(pages.render_collection(one["slug"]), encoding="utf-8", newline="\n")
     (out / "collections.html").write_text(pages.render_collections(), encoding="utf-8", newline="\n")
     (out / "countries.html").write_text(pages.render_countries(), encoding="utf-8", newline="\n")
+    # Read by the host: what was at the first address is at the second
+    (out / "_redirects").write_text("".join(f"/place/{old} /place/{new} 301\n" for old, new in sorted(pages.moved.items())), encoding="utf-8", newline="\n")
     (out / "sitemap.xml").write_text(pages.sitemap(), encoding="utf-8", newline="\n")
     (out / "facts").mkdir(exist_ok=True)
     for number, facts in enumerate(shards()):

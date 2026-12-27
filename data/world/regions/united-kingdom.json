@@ -2,7 +2,7 @@
   "slug": "united-kingdom",
   "name": "United Kingdom",
   "nation": "Europe",
-  "tagline": "Europe · 259 Notable Landmarks",
+  "tagline": "Europe · 258 Notable Landmarks",
   "description": "Explore 22 iconic landmarks in United Kingdom (Europe) in 3D.",
   "bbox": [
     -8.1448,
@@ -2018,28 +2018,8 @@
       "condition": "UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames",
       "summary": "Kew Gardens — UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kew_Gardens",
-      "notability": 116
-    },
-    {
-      "id": "united-kingdom-royal-botanic-gardens-kew",
-      "name": "Royal Botanic Gardens, Kew",
-      "built": 1759,
-      "yearDisplay": "1759",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 51.478694,
-      "lng": -0.295611,
-      "location": "United Kingdom, Europe",
-      "condition": "UNESCO World Heritage Site · Government botanical research institute in the UK",
-      "summary": "Royal Botanic Gardens, Kew — UNESCO World Heritage Site · Government botanical research institute in the UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew",
-      "notability": 90
+      "notability": 116,
+      "aliases": "Royal Botanic Gardens, Kew"
     },
     {
       "id": "united-kingdom-hms-victory",

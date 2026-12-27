@@ -1,6 +1,6 @@
 """Choose the places that get a page of their own, and collect what the page needs, into data/place-pages.json.
 
-A place gets a page from notability 50 on, or if it is among the best 20 of its country. It keeps it from then on, and its
+A place gets a page from notability 50 on, if it is among the best 20 of its country, or if it is in a collection. It keeps it from then on, and its
 address never changes: shared links have to go on working, also when Wikipedia renames the article.
 
     python scripts/collect_place_pages.py                what is missing (stop and start again at any time)
@@ -33,7 +33,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from pipeline.place_pages import PAGES_FILE, load_places, load_photos, photo_file, slugify  # noqa: E402
+from pipeline.place_pages import COLLECTIONS_FILE, PAGES_FILE, load_places, load_photos, photo_file, photo_project, slugify  # noqa: E402
 
 NOTABLE, BEST_OF_COUNTRY = 50, 20
 WIKIPEDIA = "https://en.wikipedia.org/w/api.php"
@@ -48,6 +48,9 @@ def choose(places: dict[str, dict]) -> list[str]:
     chosen = {title for title, place in places.items() if place["notability"] >= NOTABLE}
     for ranked in by_country.values():
         chosen |= {title for _, title in sorted(ranked, reverse=True)[:BEST_OF_COUNTRY]}
+    if COLLECTIONS_FILE.exists():
+        by_id = {place["id"]: title for title, place in places.items()}
+        chosen |= {by_id[spot[0]] for one in json.loads(COLLECTIONS_FILE.read_text(encoding="utf-8")) for spot in one["places"] if spot[0] in by_id}
     return sorted((title for title in chosen if places[title]["status"] != "never-built"), key=lambda title: (-places[title]["notability"], title))
 
 
@@ -86,6 +89,14 @@ def shorten(text: str) -> str:
         return text
     ends = [match.end() for match in re.finditer(r"(?<![A-Z])(?<!\b(?:St|Mt|Dr|No|ca))[.!?](?=\s+[A-Z0-9\"“])", text) if match.end() <= TEXT_LENGTH]
     return text[: ends[-1]] if ends else text[: text.rfind(" ", 0, TEXT_LENGTH)] + "…"
+
+
+def free_license(meta: dict[str, str]) -> str:
+    """The license, as Commons writes it. Nothing for a picture that Wikipedia shows as fair use: the pages leave it out"""
+    name = meta.get("LicenseShortName", "")
+    if meta.get("NonFree") or re.search(r"fair use|non-free|copyrighted", name, re.I):
+        return ""
+    return "Public domain" if name.startswith("PD") else re.sub(r"^CC[- ]BY((?:-SA)?)-(\d\.\d)", lambda found: f"CC BY{found[1].upper()} {found[2]}", name, flags=re.I)
 
 
 class Asker:
@@ -154,19 +165,20 @@ def main() -> None:
     print(f"{len(pages):,} pages, {len(new):,} of them new. No longer in the atlas: {gone or 'none'}")
 
     texts = [title for title, page in pages.items() if options.refresh or "text" not in page]
-    credits = [title for title, page in pages.items() if page.get("photo") != photos.get(title, "")]
+    credits = [title for title, page in pages.items() if page.get("photo") != photos.get(title, "") or ("license" not in page and photo_project(photos.get(title, "")) == "en")]
     print(f"{len(texts):,} texts and {len(credits):,} photos to ask for", flush=True)
     if options.dry_run:
         return
     save(pages)
     ask = Asker(options.per_minute, options.user_agent)
 
-    for at in range(0, len(credits), 50):
-        batch = credits[at : at + 50]
+    batches = [mine[at : at + 50] for project in ("commons", "en") if (mine := [title for title in credits if photo_project(photos.get(title, "")) == project]) for at in range(0, len(mine), 50)]
+    for number, batch in enumerate(batches, 1):
+        api = WIKIPEDIA if photo_project(photos.get(batch[0], "")) == "en" else COMMONS
         files = {title: photo_file(photos.get(title, "")) for title in batch}
         wanted = sorted({f"File:{name}" for name in files.values() if name})
-        found = by_title(wanted, ask(COMMONS, {
-            "prop": "imageinfo", "iiprop": "extmetadata|size", "iiextmetadatafilter": "Artist|LicenseShortName|LicenseUrl", "titles": "|".join(wanted),
+        found = by_title(wanted, ask(api, {
+            "prop": "imageinfo", "iiprop": "extmetadata|size", "iiextmetadatafilter": "Artist|LicenseShortName|LicenseUrl|NonFree", "titles": "|".join(wanted),
         })) if wanted else {}
         for title, name in files.items():
             info = (found.get(f"File:{name}", {}).get("imageinfo") or [None])[0] if name else None
@@ -177,10 +189,10 @@ def main() -> None:
                 meta = {key: clean(value.get("value")) if key != "LicenseUrl" else value.get("value") for key, value in (info.get("extmetadata") or {}).items()}
                 author = re.sub(r"^(?:Author|Photographer)\s*:\s*", "", meta.get("Artist", ""), flags=re.I)
                 author = re.sub(r"^(.+?) \1$", r"\1", author)  # "Unknown author Unknown author": one of them is hidden there
-                pages[title] |= {"width": info.get("width", 0), "author": author[:120], "license": meta.get("LicenseShortName", ""), "licenseUrl": meta.get("LicenseUrl") or ""}
-        if at // 50 % 20 == 19:
+                pages[title] |= {"width": info.get("width", 0), "author": author[:120], "license": free_license(meta), "licenseUrl": meta.get("LicenseUrl") or ""}
+        if number % 20 == 0:
             save(pages)
-            print(f"photos {at + 50:,} of {len(credits):,}", flush=True)
+            print(f"photos {number * 50:,} of {len(credits):,}", flush=True)
     save(pages)
 
     for at in range(0, len(texts), 20):

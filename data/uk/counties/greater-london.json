@@ -2,7 +2,7 @@
   "slug": "greater-london",
   "name": "Greater London",
   "nation": "England",
-  "tagline": "England · 227 Notable Landmarks",
+  "tagline": "England · 226 Notable Landmarks",
   "description": "Explore 60 historic and modern landmarks across Greater London, England, in 3D terrain.",
   "bbox": [
     -0.5097,
@@ -1168,28 +1168,8 @@
       "condition": "UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames",
       "summary": "Kew Gardens — UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kew_Gardens",
-      "notability": 116
-    },
-    {
-      "id": "greater-london-royal-botanic-gardens-kew",
-      "name": "Royal Botanic Gardens, Kew",
-      "built": 1759,
-      "yearDisplay": "1759",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.478694,
-      "lng": -0.295611,
-      "location": "Greater London, England",
-      "condition": "UNESCO World Heritage Site · Government botanical research institute in the UK",
-      "summary": "Royal Botanic Gardens, Kew — UNESCO World Heritage Site · Government botanical research institute in Greater London, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew",
-      "notability": 90
+      "notability": 116,
+      "aliases": "Royal Botanic Gardens, Kew"
     },
     {
       "id": "greater-london-osterley-house",
