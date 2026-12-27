@@ -124,7 +124,7 @@
     timeMachine: Boolean(saved.timeMachine),
     sliderPos: typeof saved.sliderPos === "number" ? saved.sliderPos : 1000,
     year: 2026,
-    selectedId: saved.selectedId || null,
+    selectedId: (!link?.history && saved.selectedId) || null, // Play history opens the card itself
     mapStyle: ["dark", "road", "satellite"].includes(saved.mapStyle) ? saved.mapStyle : "dark",
     is3D: saved.is3D !== undefined ? Boolean(saved.is3D) : link?.camera?.pitch > 15, // 2D until asked for, or sent a link to a tilted view
     terrainOn: saved.terrainOn !== undefined ? Boolean(saved.terrainOn) : true,
@@ -325,7 +325,8 @@
       ...state,
       quizSet: quizRunning() && !PLACE_QUIZZES[quiz.set] ? quiz.set : null, // the others are only here
       regionSlug: atlas === "vegas" || region.slug === meta.allSlug ? null : region.slug,
-      camera: movedCamera(),
+      camera: historyRun ? null : movedCamera(), // the show has a view of its own
+      history: Boolean(historyRun),
       flat: hasRoundMap() && !roundMap,
       selectedId: place ? selectedId : null,
       placeTile: place?.isExtra ? extraTileKey(place.lng, place.lat) : null,
@@ -334,8 +335,8 @@
   }
 
   // Each country, region or place that is opened is a step in the history of the browser, so that Back leads to the one
-  // before. Moving the map only changes the address of the step. A tour, Play history, a quiz, or looking at cards by
-  // resting the mouse on places, is one step however much it shows. Closing a card is a step that Back and Forward pass over
+  // before. Moving the map only changes the address of the step. A tour, a quiz, Play history of one region, or looking
+  // at cards by resting the mouse on places, is one step however much it shows. Closing a card is a step that Back and Forward pass over
   let step = null; // the one on screen: { index, place, brief }
   let arriving = false; // on the way to a place in another region: the region alone is not a step
   let goingBack = 0; // counts the times, as another one can start before the last has arrived
@@ -344,20 +345,29 @@
 
   function stepNow() {
     const brief = Boolean(tourActive || historyRun || quizRunning() || (hovered && hovered === state.selectedId));
-    const region = quizRunning() ? `quiz ${quiz.set}` : `${state.atlas}/${state.region.slug}`;
-    return { region, place: `${region} ${state.selectedId || ""}`, open: Boolean(state.selectedId), brief };
+    const region = quizRunning() ? `quiz ${quiz.set}` : `${state.atlas}/${state.region.slug}${historyRun ? " history" : ""}`;
+    return { region, place: `${region} ${state.selectedId || ""}`, open: Boolean(state.selectedId), brief, history: Boolean(historyRun) };
+  }
+
+  const sameShow = (a, b) => a.brief && b.brief && (a.region === b.region || !(a.history || b.history));
+
+  // Kept with the step and not in the link: after a refresh, or Back, Play history goes on where it was
+  const historyProgress = () => historyRun && { at: historyRun.at, paused: historyRun.at === 1 || (historyRun.paused && !historyRun.resume) };
+
+  function reopenHistory(view, progress) {
+    return startHistory({ ...progress, card: smallCountryCards(), place: view.selectedId, jump: true });
   }
 
   function writeAddress() {
     addressTimer = null;
     if (!mlMap || !state.region || state.meta?.atlas !== state.atlas || backUnderWay || arriving) return;
     const now = stepNow();
-    const isNew = step && now.place !== step.place && !(now.brief && step.brief);
+    const isNew = step && now.place !== step.place && !sameShow(now, step);
     if (step && !isNew && now.brief && !step.brief) return; // a show, with a view of its own, that has not shown a place yet
     const closed = isNew && !now.brief && !now.open && step.open && now.region === step.region;
     const index = step ? step.index + (isNew ? 1 : 0) : history.state?.step ?? history.length;
     try {
-      const entry = { step: index, closed: isNew ? closed : Boolean(history.state?.closed) };
+      const entry = { step: index, closed: isNew ? closed : Boolean(history.state?.closed), show: historyProgress() };
       if (isNew) history.pushState(entry, "", currentLink());
       else history.replaceState(entry, "", currentLink());
       // A show or tour that starts here does not make this step a part of it
@@ -396,6 +406,7 @@
   // Shows what the address says, without loading the page again. The visitor's map style and filters stay
   async function showStep(attempt) {
     const view = AtlasLinks.parse(location.hash);
+    const progress = history.state?.show;
     if (!view || view.quizSet || !VALID_ATLASES.includes(view.atlas)) return location.reload();
     backUnderWay = true;
     cancelHoverPreview();
@@ -408,7 +419,9 @@
     if (state.atlas !== view.atlas || state.region?.slug !== slug) await goTo(view.atlas, slug, { keepFilters: true, keepCamera: Boolean(view.camera) });
     if (view.placeTile && attempt === goingBack) await loadExtraTile(view.placeTile);
     if (attempt !== goingBack) return;
-    if (state.atlas === view.atlas && state.region?.slug === slug) {
+    const arrived = state.atlas === view.atlas && state.region?.slug === slug;
+    if (arrived && view.history) reopenHistory(view, progress);
+    else if (arrived) {
       state.selectedId = findPlace(view.selectedId) ? view.selectedId : null;
       countryCard = !state.selectedId && smallCountryCards() ? chosenCountry() : null;
       const { center, zoom, pitch, bearing } = view.camera || ownCamera;
@@ -6032,8 +6045,10 @@
       renderAll();
     }
     const from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
-    const show = { places, from, card, at: replay?.at || from, ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
+    const opened = replay?.place && places.find(({ item }) => item.id === replay.place); // its card was open
+    const show = { places, from, card, at: replay?.at || (opened ? opened.pos / 1000 : from), ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
     historyRun = show;
+    updateAddress();
     syncAnthem();
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
@@ -6059,7 +6074,7 @@
     show.framed = !show.turns && mlMap.getContainer().clientWidth >= 700 && mlMap.getContainer().clientHeight >= 620;
     const view = show.framed && !roundMap ? { ...historyFrameCamera(places, foot), pitch: 0, bearing: 0 } : { center: show.turns ? historyCenter(show.at) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } };
     // "tour": looking straight down does not switch 3D off
-    if (replay && !show.turns && !roundMap) mlMap.flyTo({ ...view, duration: 900 }, { tour: true });
+    if (replay && !replay.jump && !show.turns && !roundMap) mlMap.flyTo({ ...view, duration: 900 }, { tour: true });
     else mlMap.jumpTo(view, { tour: true });
     show.radius = view.zoom < 3 ? 2.3 : 3.6;
 
@@ -6113,6 +6128,7 @@
     }
     drawHistory(show.at);
     show.frame = requestAnimationFrame(playHistory);
+    if (opened) openHistoryCard(opened.item);
   }
 
   function playHistory(now) {
@@ -6121,8 +6137,11 @@
     const passed = show.last === null ? 0 : Math.min(100, now - show.last); // a hidden tab does not skip ahead
     if (!show.paused || show.at === 1) fadeHistoryLines(passed);
     if (!show.paused && !show.dragged) {
+      const second = Math.floor(show.clock / 1000);
       show.at = Math.min(1, show.at + passed / show.ms);
       drawHistory(show.at);
+      if (second !== show.second) updateAddress(); // Safari only allows so many changes of the address
+      show.second = second;
       if (show.at === 1) pauseHistory(true);
     }
     show.last = now;
@@ -6224,6 +6243,7 @@
     if (!historyRun) return;
     historyRun.paused = on;
     historyPauseBtn.textContent = !on ? "Pause" : historyRun.at === 1 ? "Play again" : "Continue";
+    updateAddress();
   }
 
   function toggleHistory() {
@@ -6277,6 +6297,7 @@
     historyRun.at = Math.max(0, Math.min(1, at));
     drawHistory(historyRun.at, true);
     if (historyRun.paused || historyRun.at === 1) pauseHistory(true); // its button depends on where we are
+    updateAddress();
   }
 
   const seekHistoryTo = (e) => {
@@ -7431,7 +7452,15 @@
   readFavorites();
   showFavorites();
   searchInput.value = state.search;
+  const progressBefore = history.state?.show;
+  backUnderWay = Boolean(link?.history); // the address stays as it is until the show is there
   const firstLoad = switchAtlas(state.atlas, null, true);
+  if (link?.history) {
+    firstLoad.finally(() => {
+      backUnderWay = false;
+      if (state.region && !historyRun) reopenHistory(link, progressBefore);
+    });
+  }
   loadToday();
   if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {
     firstLoad.then(() => state.region && !quiz && startQuiz(link.quizSet));

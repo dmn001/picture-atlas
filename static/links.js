@@ -8,6 +8,7 @@
      at     latitude, longitude, zoom, and if not 0 the tilt and rotation. Left out: the region's own view
      flat   1 on Antarctica's page when it shows the flat map instead of the round one
      place  id of the open place; tile is where to find it if it is one of the lesser places
+     history  1 while Play history is open. How far it is stays out: whoever gets the link sees it from the start
      map    topo or satellite
      kind, type, era, top, sort, view, year, q   the group, category, era, highlight, order, "current view
             only", Time Machine year and search text */
@@ -43,6 +44,7 @@
     if (view.camera && view.flat) add("flat", 1);
     if (view.selectedId) add("place", encode(view.selectedId));
     if (view.selectedId && view.placeTile) add("tile", view.placeTile);
+    if (view.history) add("history", 1);
     if (MAP_NAMES[view.mapStyle]) add("map", MAP_NAMES[view.mapStyle]);
     Object.entries(FILTERS).forEach(([key, [name, normal]]) => {
       if (view[key] && view[key] !== normal) add(name, encode(view[key]));
@@ -84,6 +86,7 @@
       flat: params.get("flat") === "1",
       selectedId: params.get("place") || null,
       placeTile: params.get("tile") || null,
+      history: !quizSet && params.get("history") === "1",
       year,
       timeMachine: year !== null,
       sliderPos: 1000, // set from the year once the atlas is known
