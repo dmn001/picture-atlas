@@ -2,7 +2,7 @@
   "slug": "rwanda",
   "name": "Rwanda",
   "nation": "Africa",
-  "tagline": "Africa · 65 Notable Landmarks",
+  "tagline": "Africa · 67 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Rwanda (Africa) in 3D.",
   "bbox": [
     28.8576,
@@ -63,24 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "rwanda-cathedral-basilica-of-our-lady",
-      "name": "Cathedral Basilica of Our Lady",
-      "built": 1992,
-      "yearDisplay": "1992",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": -2.10064,
-      "lng": 29.751992,
-      "location": "Rwanda, Africa",
-      "condition": "Church in Kabgayi, Rwanda",
-      "summary": "Cathedral Basilica of Our Lady — Church in Kabgayi, Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady",
-      "notability": 23
-    },
-    {
       "id": "rwanda-cyanika-genocide-memorial",
       "name": "Cyanika Genocide Memorial",
       "built": 1850,
@@ -99,24 +81,6 @@
       "summary": "Cyanika Genocide Memorial — Memorial of the 1994 Genocide against the Tutsi in Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyanika_Genocide_Memorial",
       "notability": 17
-    },
-    {
-      "id": "rwanda-gikondo-prison",
-      "name": "Gikondo Prison",
-      "built": 1930,
-      "yearDisplay": "1930s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": -1.94346,
-      "lng": 30.054217,
-      "location": "Rwanda, Africa",
-      "condition": "Prison in Kigali, Rwanda",
-      "summary": "Gikondo Prison — Prison in Kigali, Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gikondo_Prison",
-      "notability": 30
     },
     {
       "id": "rwanda-huye-stadium",
@@ -157,24 +121,6 @@
       "notability": 14
     },
     {
-      "id": "rwanda-kaduha-genocide-memorial",
-      "name": "Kaduha Genocide Memorial",
-      "built": 2001,
-      "yearDisplay": "2001",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": -2.335637,
-      "lng": 29.522778,
-      "location": "Rwanda, Africa",
-      "condition": "Memorial of the 1994 Genocide against the Tutsi in Rwanda",
-      "summary": "Kaduha Genocide Memorial — Memorial of the 1994 Genocide against the Tutsi in Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaduha_Genocide_Memorial",
-      "notability": 17
-    },
-    {
       "id": "rwanda-kamonyi-genocide-memorial",
       "name": "Kamonyi Genocide Memorial",
       "built": 1850,
@@ -211,64 +157,6 @@
       "notability": 14
     },
     {
-      "id": "rwanda-kigali-city-tower",
-      "name": "Kigali City Tower",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": -1.9433,
-      "lng": 30.0596,
-      "location": "Rwanda, Africa",
-      "condition": "Mixed use 20-storey high rise building in Kigali",
-      "summary": "Kigali City Tower — Mixed use 20-storey high rise building in Kigali, Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kigali_City_Tower",
-      "notability": 32
-    },
-    {
-      "id": "rwanda-murambi-genocide-memorial",
-      "name": "Murambi Genocide Memorial",
-      "aliases": "Murambi Genocide Memorial Centre",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": -2.4544,
-      "lng": 29.5684,
-      "location": "Rwanda, Africa",
-      "condition": "Memorial of the 1994 Genocide against the Tutsi in Rwanda",
-      "summary": "Murambi Genocide Memorial — Memorial of the 1994 Genocide against the Tutsi in Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murambi_Genocide_Memorial_Centre",
-      "notability": 50
-    },
-    {
-      "id": "rwanda-nyabarongo-power-station",
-      "name": "Nyabarongo Power Station",
-      "aliases": "Nyabarongo I Hydroelectric Power Station",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -2.26,
-      "lng": 29.6,
-      "location": "Rwanda, Africa",
-      "condition": "Dam in Mushishiro, Muhanga District",
-      "summary": "Nyabarongo Power Station — Dam in Mushishiro, Muhanga District, Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyabarongo_I_Hydroelectric_Power_Station",
-      "notability": 21
-    },
-    {
       "id": "rwanda-nyandungu-urban-wetland-eco-tourism-park",
       "name": "Nyandungu Urban Wetland Eco-Tourism Park",
       "built": 1850,
@@ -287,42 +175,6 @@
       "summary": "Nyandungu Urban Wetland Eco-Tourism Park — Nyandungu Swamp Tourism Park is a 134-hectare Rwandan tourism park located between Gasabo and Kicukiro Districts that enables people to travel to enjoy the natural and wildlife of the Nyandungu Swamp in Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyandungu_Urban_Wetland_Eco-Tourism_Park",
       "notability": 24
-    },
-    {
-      "id": "rwanda-our-lady-of-wisdom-cathedral-butare",
-      "name": "Our Lady of Wisdom Cathedral, Butare",
-      "built": 1930,
-      "yearDisplay": "1930s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": -2.606624,
-      "lng": 29.742924,
-      "location": "Rwanda, Africa",
-      "condition": "Church in Butare, Rwanda",
-      "summary": "Our Lady of Wisdom Cathedral, Butare — Church in Butare, Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Wisdom_Cathedral,_Butare",
-      "notability": 24
-    },
-    {
-      "id": "rwanda-pont-ruzizi-i",
-      "name": "Pont Ruzizi I",
-      "built": 1935,
-      "yearDisplay": "1935",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": -2.491111,
-      "lng": 28.892778,
-      "location": "Rwanda, Africa",
-      "condition": "Bridge in Democratic Republic of Congo",
-      "summary": "Pont Ruzizi I — Bridge in Democratic Republic of Congo.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_Ruzizi_I",
-      "notability": 19
     },
     {
       "id": "rwanda-rubengera-genocide-memorial",
@@ -464,6 +316,42 @@
       "notability": 28
     },
     {
+      "id": "rwanda-gikondo-prison",
+      "name": "Gikondo Prison",
+      "built": 1930,
+      "yearDisplay": "1930s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": -1.94346,
+      "lng": 30.054217,
+      "location": "Rwanda, Africa",
+      "condition": "Prison in Kigali, Rwanda",
+      "summary": "Gikondo Prison — Prison in Kigali, Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gikondo_Prison",
+      "notability": 30
+    },
+    {
+      "id": "rwanda-our-lady-of-wisdom-cathedral-butare",
+      "name": "Our Lady of Wisdom Cathedral, Butare",
+      "built": 1930,
+      "yearDisplay": "1930s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": -2.606624,
+      "lng": 29.742924,
+      "location": "Rwanda, Africa",
+      "condition": "Church in Butare, Rwanda",
+      "summary": "Our Lady of Wisdom Cathedral, Butare — Church in Butare, Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Wisdom_Cathedral,_Butare",
+      "notability": 24
+    },
+    {
       "id": "rwanda-akagera-national-park",
       "name": "Akagera National Park",
       "built": 1934,
@@ -483,6 +371,24 @@
       "summary": "Akagera National Park — A place where they do tourisme in Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Akagera_National_Park",
       "notability": 59
+    },
+    {
+      "id": "rwanda-pont-ruzizi-i",
+      "name": "Pont Ruzizi I",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": -2.491111,
+      "lng": 28.892778,
+      "location": "Rwanda, Africa",
+      "condition": "Bridge in Democratic Republic of Congo",
+      "summary": "Pont Ruzizi I — Bridge in Democratic Republic of Congo.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pont_Ruzizi_I",
+      "notability": 19
     },
     {
       "id": "rwanda-buberuka-highlands",
@@ -1122,6 +1028,24 @@
       "notability": 27
     },
     {
+      "id": "rwanda-cathedral-basilica-of-our-lady",
+      "name": "Cathedral Basilica of Our Lady",
+      "built": 1992,
+      "yearDisplay": "1992",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": -2.10064,
+      "lng": 29.751992,
+      "location": "Rwanda, Africa",
+      "condition": "Church in Kabgayi, Rwanda",
+      "summary": "Cathedral Basilica of Our Lady — Church in Kabgayi, Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady",
+      "notability": 23
+    },
+    {
       "id": "rwanda-bisesero-genocide-memorial",
       "name": "Bisesero Genocide Memorial",
       "aliases": "Bisesero Genocide Memorial Centre",
@@ -1142,6 +1066,27 @@
       "summary": "Bisesero Genocide Memorial — Memorial of the 1994 Genocide against the Tutsi in Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bisesero_Genocide_Memorial_Centre",
       "notability": 40
+    },
+    {
+      "id": "rwanda-murambi-genocide-memorial",
+      "name": "Murambi Genocide Memorial",
+      "aliases": "Murambi Genocide Memorial Centre",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": -2.4544,
+      "lng": 29.5684,
+      "location": "Rwanda, Africa",
+      "condition": "Memorial of the 1994 Genocide against the Tutsi in Rwanda",
+      "summary": "Murambi Genocide Memorial — Memorial of the 1994 Genocide against the Tutsi in Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murambi_Genocide_Memorial_Centre",
+      "notability": 50
     },
     {
       "id": "rwanda-kibeho-genocide-memorial",
@@ -1183,6 +1128,24 @@
       "summary": "Kigali Genocide Memorial — Memorial of the 1994 Genocide against the Tutsi in Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kigali_Genocide_Memorial",
       "notability": 51
+    },
+    {
+      "id": "rwanda-kaduha-genocide-memorial",
+      "name": "Kaduha Genocide Memorial",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -2.335637,
+      "lng": 29.522778,
+      "location": "Rwanda, Africa",
+      "condition": "Memorial of the 1994 Genocide against the Tutsi in Rwanda",
+      "summary": "Kaduha Genocide Memorial — Memorial of the 1994 Genocide against the Tutsi in Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaduha_Genocide_Memorial",
+      "notability": 17
     },
     {
       "id": "rwanda-kandt-house-museum",
@@ -1285,6 +1248,24 @@
       "notability": 26
     },
     {
+      "id": "rwanda-kigali-city-tower",
+      "name": "Kigali City Tower",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -1.9433,
+      "lng": 30.0596,
+      "location": "Rwanda, Africa",
+      "condition": "Mixed use 20-storey high rise building in Kigali",
+      "summary": "Kigali City Tower — Mixed use 20-storey high rise building in Kigali, Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kigali_City_Tower",
+      "notability": 32
+    },
+    {
       "id": "rwanda-kigali-convention-centre",
       "name": "Kigali Convention Centre",
       "built": 2011,
@@ -1301,6 +1282,25 @@
       "summary": "Kigali Convention Centre — Convention centre in Kigali, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kigali_Convention_Centre",
       "notability": 38
+    },
+    {
+      "id": "rwanda-nyabarongo-power-station",
+      "name": "Nyabarongo Power Station",
+      "aliases": "Nyabarongo I Hydroelectric Power Station",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -2.26,
+      "lng": 29.6,
+      "location": "Rwanda, Africa",
+      "condition": "Dam in Mushishiro, Muhanga District",
+      "summary": "Nyabarongo Power Station — Dam in Mushishiro, Muhanga District, Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyabarongo_I_Hydroelectric_Power_Station",
+      "notability": 21
     },
     {
       "id": "rwanda-campaign-against-genocide-museum",
@@ -1342,6 +1342,46 @@
       "summary": "Kigali Arena — Arena in Kigali, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/BK_Arena",
       "notability": 40
+    },
+    {
+      "id": "rwanda-kigali-green-complex",
+      "name": "Kigali Green Complex",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -1.945,
+      "lng": 30.06222,
+      "location": "Rwanda, Africa",
+      "condition": "Skyscraper in Rwanda",
+      "summary": "Kigali Green Complex — Skyscraper in Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kigali_Green_Complex",
+      "notability": 23
+    },
+    {
+      "id": "rwanda-nyabarongo-ii-multipurpose-dam",
+      "name": "Nyabarongo II Multipurpose Dam",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -1.87667,
+      "lng": 29.94028,
+      "location": "Rwanda, Africa",
+      "condition": "Dam in Rwanda",
+      "summary": "Nyabarongo II Multipurpose Dam — Dam in Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyabarongo_II_Multipurpose_Dam",
+      "notability": 23
     }
   ]
 }

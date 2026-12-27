@@ -15,6 +15,7 @@ Explore 53,000 landmarks in 236 countries and territories, on a map full of phot
 
 - **Photos on the map.** The best-known places in view show their photo, on the map or around its edge, with a line to the exact spot. More places appear as you zoom in.
 - **Play history.** Watch the landmarks of the world, a country or a region appear in the order in which they were built, from 3500 BC to today.
+- **Future.** About 400 places that are being built now, such as Jeddah Tower and High Speed 2, and when each should be ready.
 - **Country cards.** Flag, facts and best-known landmarks of each country, and the national anthem of most.
 - **Quiz.** Find countries, capitals, regions or landmarks on the map, and score by how close you were.
 - **Regions.** The USA, the UK and 15 other countries, such as Japan and Italy, by state, county or province.

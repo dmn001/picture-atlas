@@ -2,7 +2,7 @@
   "slug": "qinghai",
   "name": "Qinghai",
   "nation": "Northwest China",
-  "tagline": "Northwest China · 13 Notable Landmarks",
+  "tagline": "Northwest China · 14 Notable Landmarks",
   "bbox": [
     89.4351,
     31.5347,
@@ -61,45 +61,6 @@
       "summary": "Kumbum Monastery — Tibetan monastery in Lusar, Huangzhong County, Xining, Qinghai, China."
     },
     {
-      "id": "qinghai-fenghuoshan-tunnel",
-      "name": "Fenghuoshan Tunnel",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 34.7,
-      "lng": 92.916667,
-      "condition": "Railway tunnel in Qinghai, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fenghuoshan_Tunnel",
-      "notability": 31,
-      "themes": [],
-      "location": "Qinghai, Northwest China",
-      "summary": "Fenghuoshan Tunnel — Railway tunnel in Qinghai, China."
-    },
-    {
-      "id": "qinghai-hoh-xil",
-      "name": "Hoh Xil",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 35.15,
-      "lng": 91.0,
-      "location": "Qinghai, Northwest China",
-      "condition": "UNESCO World Heritage Site · Plateau in Qinghai, China",
-      "summary": "Hoh Xil — UNESCO World Heritage Site · Plateau in Qinghai, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoh_Xil",
-      "notability": 86
-    },
-    {
       "id": "qinghai-lajia-ruins",
       "name": "Lajia Ruins",
       "built": 1850,
@@ -138,6 +99,27 @@
       ],
       "location": "Qinghai, Northwest China",
       "summary": "Ma Bufang Mansion — Mansion in Xining, Qinghai, China."
+    },
+    {
+      "id": "qinghai-hoh-xil",
+      "name": "Hoh Xil",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 35.15,
+      "lng": 91.0,
+      "location": "Qinghai, Northwest China",
+      "condition": "UNESCO World Heritage Site · Plateau in Qinghai, China",
+      "summary": "Hoh Xil — UNESCO World Heritage Site · Plateau in Qinghai, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoh_Xil",
+      "notability": 86
     },
     {
       "id": "qinghai-amne-machin",
@@ -277,6 +259,44 @@
       "themes": [],
       "location": "Qinghai, Northwest China",
       "summary": "Longyangxia Dam — Concrete dam on Yellow River in Qinghai, China."
+    },
+    {
+      "id": "qinghai-fenghuoshan-tunnel",
+      "name": "Fenghuoshan Tunnel",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 34.7,
+      "lng": 92.916667,
+      "condition": "Railway tunnel in Qinghai, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fenghuoshan_Tunnel",
+      "notability": 31,
+      "themes": [],
+      "location": "Qinghai, Northwest China",
+      "summary": "Fenghuoshan Tunnel — Railway tunnel in Qinghai, China."
+    },
+    {
+      "id": "qinghai-hainanzhou-gonghe-airport",
+      "name": "Hainanzhou Gonghe Airport",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 36.3368,
+      "lng": 100.4761,
+      "location": "Qinghai, Northwest China",
+      "condition": "Airport at Gonghe, Qinghai, China",
+      "summary": "Hainanzhou Gonghe Airport — Airport at Gonghe, Qinghai, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hainanzhou_Gonghe_Airport",
+      "notability": 18
     }
   ]
 }

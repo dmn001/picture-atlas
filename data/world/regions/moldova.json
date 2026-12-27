@@ -83,6 +83,46 @@
       "notability": 41
     },
     {
+      "id": "moldova-soroca-fort",
+      "name": "Soroca Fort",
+      "built": 1499,
+      "yearDisplay": "1499",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 48.161217,
+      "lng": 28.305478,
+      "location": "Moldova, Europe",
+      "condition": "Historical and architectural monument of national importance in Moldova",
+      "summary": "Soroca Fort — Historical and architectural monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soroca_Fort",
+      "notability": 51
+    },
+    {
+      "id": "moldova-saint-cajetan-church-ra-cov",
+      "name": "Saint Cajetan Church, Rașcov",
+      "built": 1550,
+      "yearDisplay": "16th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 47.942778,
+      "lng": 28.841389,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument of national importance in Moldova",
+      "summary": "Saint Cajetan Church, Rașcov — Architectural monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Cajetan_Church,_Rașcov",
+      "notability": 26
+    },
+    {
       "id": "moldova-st-dumitru-church",
       "name": "St. Dumitru Church",
       "built": 1637,
@@ -121,6 +161,67 @@
       "summary": "Wooden church of Hirișeni — Wooden church relocated to Chișinău from Hirișeni in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wooden_church_of_Hirișeni",
       "notability": 31
+    },
+    {
+      "id": "moldova-nativity-church",
+      "name": "Nativity Church",
+      "aliases": "Assumption of Our Lady Church, Căușeni",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 46.6398,
+      "lng": 29.4108,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument of national importance in Moldova",
+      "summary": "Nativity Church — Architectural monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Assumption_of_Our_Lady_Church,_Căușeni",
+      "notability": 26
+    },
+    {
+      "id": "moldova-h-ncu-monastery",
+      "name": "Hâncu monastery",
+      "built": 1678,
+      "yearDisplay": "1678",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 47.079095,
+      "lng": 28.321831,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument of national importance in Moldova",
+      "summary": "Hâncu monastery — Architectural monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hâncu_Monastery",
+      "notability": 29
+    },
+    {
+      "id": "moldova-japca-monastery",
+      "name": "Japca Monastery",
+      "built": 1693,
+      "yearDisplay": "1693",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 47.988056,
+      "lng": 28.711667,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument of national importance in Moldova",
+      "summary": "Japca Monastery — Architectural monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japca_Monastery",
+      "notability": 28
     },
     {
       "id": "moldova-h-rbov-monastery",
@@ -183,26 +284,6 @@
       "notability": 28
     },
     {
-      "id": "moldova-rudi-monastery",
-      "name": "Rudi Monastery",
-      "built": 1777,
-      "yearDisplay": "1777",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 48.345556,
-      "lng": 27.890833,
-      "location": "Moldova, Europe",
-      "condition": "Architectural monument of national importance in Moldova",
-      "summary": "Rudi Monastery — Architectural monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudi_Monastery",
-      "notability": 29
-    },
-    {
       "id": "moldova-curchi-monastery",
       "name": "Curchi Monastery",
       "built": 1775,
@@ -243,6 +324,47 @@
       "notability": 34
     },
     {
+      "id": "moldova-rudi-monastery",
+      "name": "Rudi Monastery",
+      "built": 1777,
+      "yearDisplay": "1777",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 48.345556,
+      "lng": 27.890833,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument of national importance in Moldova",
+      "summary": "Rudi Monastery — Architectural monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudi_Monastery",
+      "notability": 29
+    },
+    {
+      "id": "moldova-central-cemetery-of-chi-in-u",
+      "name": "Central cemetery of Chișinău",
+      "aliases": "Chișinău Central Cemetery",
+      "built": 1811,
+      "yearDisplay": "1811",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 47.0112,
+      "lng": 28.829504,
+      "location": "Moldova, Europe",
+      "condition": "Cemetery in Chișinău",
+      "summary": "Central cemetery of Chișinău — Cemetery in Chișinău, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chișinău_Central_Cemetery",
+      "notability": 28
+    },
+    {
       "id": "moldova-chi-in-u-theological-seminary",
       "name": "Chișinău Theological Seminary",
       "built": 1813,
@@ -261,6 +383,26 @@
       "summary": "Chișinău Theological Seminary — Historical and architectural monument of national importance in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chișinău_Theological_Seminary",
       "notability": 20
+    },
+    {
+      "id": "moldova-transfiguration-cathedral-bender",
+      "name": "Transfiguration Cathedral, Bender",
+      "built": 1820,
+      "yearDisplay": "1820",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 46.823906,
+      "lng": 29.482281,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument and of art of national importance in Moldova",
+      "summary": "Transfiguration Cathedral, Bender — Architectural monument and of art of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Bender",
+      "notability": 25
     },
     {
       "id": "moldova-national-library-of-moldova",
@@ -363,27 +505,6 @@
       "notability": 21
     },
     {
-      "id": "moldova-central-cemetery-of-chi-in-u",
-      "name": "Central cemetery of Chișinău",
-      "aliases": "Chișinău Central Cemetery",
-      "built": 1811,
-      "yearDisplay": "1811",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 47.0112,
-      "lng": 28.829504,
-      "location": "Moldova, Europe",
-      "condition": "Cemetery in Chișinău",
-      "summary": "Central cemetery of Chișinău — Cemetery in Chișinău, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chișinău_Central_Cemetery",
-      "notability": 28
-    },
-    {
       "id": "moldova-chi-in-u-botanical-garden",
       "name": "Chișinău Botanical Garden",
       "aliases": "Chișinău Botanical Garden of the Academy of Sciences",
@@ -403,24 +524,6 @@
       "summary": "Chișinău Botanical Garden — Botanical research institution and public garden located in the Botanica sector of Chișinău, Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chișinău_Botanical_Garden_of_the_Academy_of_Sciences",
       "notability": 23
-    },
-    {
-      "id": "moldova-cos-u-i-yampil-bridge",
-      "name": "Cosăuți–Yampil Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 48.12564,
-      "lng": 28.14377,
-      "location": "Moldova, Europe",
-      "condition": "Bridge in Cosăuți. Yampil",
-      "summary": "Cosăuți–Yampil Bridge — Bridge in Cosăuți. Yampil, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cosăuți–Yampil_Bridge",
-      "notability": 21
     },
     {
       "id": "moldova-dinamo-stadium",
@@ -443,87 +546,6 @@
       "notability": 24
     },
     {
-      "id": "moldova-eternity-memorial-complex-chi-in-u",
-      "name": "Eternity Memorial Complex, Chișinău",
-      "built": 1975,
-      "yearDisplay": "1975",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 47.009167,
-      "lng": 28.833056,
-      "location": "Moldova, Europe",
-      "condition": "Historical monument and of art of national importance in Moldova",
-      "summary": "Eternity Memorial Complex, Chișinău — Historical monument and of art of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eternity_Memorial_Complex,_Chișinău",
-      "notability": 33
-    },
-    {
-      "id": "moldova-h-ncu-monastery",
-      "name": "Hâncu monastery",
-      "built": 1678,
-      "yearDisplay": "1678",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 47.079095,
-      "lng": 28.321831,
-      "location": "Moldova, Europe",
-      "condition": "Architectural monument of national importance in Moldova",
-      "summary": "Hâncu monastery — Architectural monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hâncu_Monastery",
-      "notability": 29
-    },
-    {
-      "id": "moldova-japca-monastery",
-      "name": "Japca Monastery",
-      "built": 1693,
-      "yearDisplay": "1693",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 47.988056,
-      "lng": 28.711667,
-      "location": "Moldova, Europe",
-      "condition": "Architectural monument of national importance in Moldova",
-      "summary": "Japca Monastery — Architectural monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Japca_Monastery",
-      "notability": 28
-    },
-    {
-      "id": "moldova-joma-arena",
-      "name": "Joma Arena",
-      "aliases": "ArtSport Arena",
-      "built": 1998,
-      "yearDisplay": "1998",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 47.0476,
-      "lng": 28.7825,
-      "location": "Moldova, Europe",
-      "condition": "Football stadium in Chișinău, Moldova",
-      "summary": "Joma Arena — Football stadium in Chișinău, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/ArtSport_Arena",
-      "notability": 20
-    },
-    {
       "id": "moldova-karavul-castle",
       "name": "Karavul castle",
       "aliases": "Kalaur Castle",
@@ -543,44 +565,6 @@
       "summary": "Karavul castle — Defunct castle in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kalaur_Castle",
       "notability": 22
-    },
-    {
-      "id": "moldova-lipcani-r-d-u-i-prut-bridge",
-      "name": "Lipcani–Rădăuți-Prut Bridge",
-      "built": 1937,
-      "yearDisplay": "1937",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 48.252964,
-      "lng": 26.802824,
-      "location": "Moldova, Europe",
-      "condition": "Bridge in Romania",
-      "summary": "Lipcani–Rădăuți-Prut Bridge — Bridge in Romania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lipcani–Rădăuți-Prut_Bridge",
-      "notability": 18
-    },
-    {
-      "id": "moldova-malaya-sportivnaya-arena",
-      "name": "Malaya Sportivnaya Arena",
-      "built": 2002,
-      "yearDisplay": "2002",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 46.8404,
-      "lng": 29.5579,
-      "location": "Moldova, Europe",
-      "condition": "Sports venue in Tiraspol, Moldova",
-      "summary": "Malaya Sportivnaya Arena — Sports venue in Tiraspol, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malaya_Sportivnaya_Arena",
-      "notability": 25
     },
     {
       "id": "moldova-mansion-of-zamfirache-ralli",
@@ -626,160 +610,6 @@
       "notability": 33
     },
     {
-      "id": "moldova-memorial-of-glory",
-      "name": "Memorial of Glory",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 46.8355,
-      "lng": 29.608,
-      "location": "Moldova, Europe",
-      "condition": "Notable landmark",
-      "summary": "Memorial of Glory — Notable landmark in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_of_Glory_(Tiraspol)",
-      "notability": 24
-    },
-    {
-      "id": "moldova-mimi-winery",
-      "name": "Mimi winery",
-      "aliases": "Mimi Castle",
-      "built": 1901,
-      "yearDisplay": "1901",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 46.891692,
-      "lng": 29.292005,
-      "location": "Moldova, Europe",
-      "condition": "Architectural monument of local importance in Moldova",
-      "summary": "Mimi winery — Architectural monument of local importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mimi_Castle",
-      "notability": 37
-    },
-    {
-      "id": "moldova-monument-to-nizami-ganjavi-in-chi-in-u",
-      "name": "Monument to Nizami Ganjavi in Chișinău",
-      "built": 2005,
-      "yearDisplay": "2005",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 47.0437,
-      "lng": 28.853,
-      "location": "Moldova, Europe",
-      "condition": "Monument in Chișinău Municipality, Moldova",
-      "summary": "Monument to Nizami Ganjavi in Chișinău — Monument in Chișinău Municipality, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_Nizami_Ganjavi_in_Chișinău",
-      "notability": 17
-    },
-    {
-      "id": "moldova-monument-to-simion-murafa-alexei-mateevici-and-andrei-hodoro",
-      "name": "Monument to Simion Murafa, Alexei Mateevici and Andrei Hodorogea",
-      "built": 1933,
-      "yearDisplay": "1933",
-      "ruinedYear": null,
-      "status": "gone",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 47.024722,
-      "lng": 28.8325,
-      "location": "Moldova, Europe",
-      "condition": "Monument in Central Chişinău",
-      "summary": "Monument to Simion Murafa, Alexei Mateevici and Andrei Hodorogea — Monument in Central Chişinău, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_Simion_Murafa,_Alexei_Mateevici_and_Andrei_Hodorogea",
-      "notability": 14
-    },
-    {
-      "id": "moldova-national-hotel-chi-in-u",
-      "name": "National Hotel (Chișinău)",
-      "built": 1978,
-      "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 47.014722,
-      "lng": 28.848889,
-      "location": "Moldova, Europe",
-      "condition": "Abandoned hotel in Chișinău, Moldova",
-      "summary": "National Hotel (Chișinău) — Abandoned hotel in Chișinău, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Hotel_(Chișinău)",
-      "notability": 29
-    },
-    {
-      "id": "moldova-national-theatre-mihai-eminescu",
-      "name": "National Theatre \"Mihai Eminescu\"",
-      "aliases": "Mihai Eminescu National Theatre",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 47.021729,
-      "lng": 28.836193,
-      "location": "Moldova, Europe",
-      "condition": "Historical monument in Moldova",
-      "summary": "National Theatre \"Mihai Eminescu\" — Historical monument in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mihai_Eminescu_National_Theatre",
-      "notability": 28
-    },
-    {
-      "id": "moldova-nativity-church",
-      "name": "Nativity Church",
-      "aliases": "Assumption of Our Lady Church, Căușeni",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 46.6398,
-      "lng": 29.4108,
-      "location": "Moldova, Europe",
-      "condition": "Architectural monument of national importance in Moldova",
-      "summary": "Nativity Church — Architectural monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Assumption_of_Our_Lady_Church,_Căușeni",
-      "notability": 26
-    },
-    {
-      "id": "moldova-nisporeni-stadium",
-      "name": "Nisporeni Stadium",
-      "aliases": "Nisporeni Central Stadium",
-      "built": 2021,
-      "yearDisplay": "2021",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 47.07637,
-      "lng": 28.18005,
-      "location": "Moldova, Europe",
-      "condition": "Football stadium in Nisporeni, Moldova",
-      "summary": "Nisporeni Stadium — Football stadium in Nisporeni, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nisporeni_Central_Stadium",
-      "notability": 27
-    },
-    {
       "id": "moldova-old-orhei",
       "name": "Old Orhei",
       "built": 1850,
@@ -800,27 +630,6 @@
       "notability": 47
     },
     {
-      "id": "moldova-palace-of-the-republic",
-      "name": "Palace of the Republic",
-      "aliases": "Palace of the Republic, Chișinău",
-      "built": 1984,
-      "yearDisplay": "1984",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 47.02423,
-      "lng": 28.82482,
-      "location": "Moldova, Europe",
-      "condition": "Multi-purpose hall in Chișinău, Moldova",
-      "summary": "Palace of the Republic — Multi-purpose hall in Chișinău, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Republic,_Chișinău",
-      "notability": 22
-    },
-    {
       "id": "moldova-rose-valley-chi-in-u",
       "name": "Rose Valley, Chișinău",
       "built": 1850,
@@ -839,66 +648,6 @@
       "summary": "Rose Valley, Chișinău — Urban park in Chișinău, Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rose_Valley,_Chișinău",
       "notability": 23
-    },
-    {
-      "id": "moldova-rudi-geodetic-point",
-      "name": "Rudi Geodetic Point",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 48.318762,
-      "lng": 27.876417,
-      "location": "Moldova, Europe",
-      "condition": "Historical and technological monument of national importance in Moldova",
-      "summary": "Rudi Geodetic Point — Historical and technological monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudi_Geodetic_Point",
-      "notability": 29
-    },
-    {
-      "id": "moldova-saint-cajetan-church-ra-cov",
-      "name": "Saint Cajetan Church, Rașcov",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 47.942778,
-      "lng": 28.841389,
-      "location": "Moldova, Europe",
-      "condition": "Architectural monument of national importance in Moldova",
-      "summary": "Saint Cajetan Church, Rașcov — Architectural monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Cajetan_Church,_Rașcov",
-      "notability": 26
-    },
-    {
-      "id": "moldova-soroca-fort",
-      "name": "Soroca Fort",
-      "built": 1499,
-      "yearDisplay": "1499",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 48.161217,
-      "lng": 28.305478,
-      "location": "Moldova, Europe",
-      "condition": "Historical and architectural monument of national importance in Moldova",
-      "summary": "Soroca Fort — Historical and architectural monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Soroca_Fort",
-      "notability": 51
     },
     {
       "id": "moldova-stadionul-municipal-q7596431",
@@ -922,27 +671,6 @@
       "notability": 14
     },
     {
-      "id": "moldova-stadionul-or-enesc",
-      "name": "Stadionul Orășenesc",
-      "aliases": "Stadionul Municipal (Bălți)",
-      "built": 1955,
-      "yearDisplay": "1955",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 47.766213,
-      "lng": 27.933197,
-      "location": "Moldova, Europe",
-      "condition": "Football stadium in Bălți, Moldavia",
-      "summary": "Stadionul Orășenesc — Football stadium in Bălți, Moldavia, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadionul_Municipal_(Bălți)",
-      "notability": 23
-    },
-    {
       "id": "moldova-stadionul-or-enesc-q3495802",
       "name": "Stadionul Orășenesc",
       "built": 1850,
@@ -961,106 +689,6 @@
       "summary": "Stadionul Orășenesc — Football stadium in Rîbnița, Moldavia, Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadionul_Orășenesc_(Rîbnița)",
       "notability": 18
-    },
-    {
-      "id": "moldova-stadionul-republican",
-      "name": "Stadionul Republican",
-      "aliases": "Republican Stadium (Chișinău)",
-      "built": 1952,
-      "yearDisplay": "1952",
-      "ruinedYear": 2007,
-      "status": "gone",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 47.0125,
-      "lng": 28.83944,
-      "location": "Moldova, Europe",
-      "condition": "Stadium in Moldavia",
-      "summary": "Stadionul Republican — Stadium in Moldavia, Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Republican_Stadium_(Chișinău)",
-      "notability": 36
-    },
-    {
-      "id": "moldova-str-eni-tv-mast",
-      "name": "Strășeni TV Mast",
-      "built": 1985,
-      "yearDisplay": "1984–1985",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 47.121389,
-      "lng": 28.565,
-      "location": "Moldova, Europe",
-      "condition": "Tallest architectural structures in Europe and the tallest in Moldova",
-      "summary": "Strășeni TV Mast — Tallest architectural structures in Europe and the tallest in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Strășeni_TV_Mast",
-      "notability": 23
-    },
-    {
-      "id": "moldova-st-nca-coste-ti-dam",
-      "name": "Stânca–Costești Dam",
-      "built": 1978,
-      "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 47.839837,
-      "lng": 27.227018,
-      "location": "Moldova, Europe",
-      "condition": "Historical monument of national importance in Moldova",
-      "summary": "Stânca–Costești Dam — Historical monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stânca–Costești_Dam",
-      "notability": 26
-    },
-    {
-      "id": "moldova-thanksgiving-candle",
-      "name": "Thanksgiving Candle",
-      "aliases": "Candle of Gratitude",
-      "built": 2004,
-      "yearDisplay": "2004",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 48.136944,
-      "lng": 28.304722,
-      "location": "Moldova, Europe",
-      "condition": "Public forum monument in Moldova, former architectural monument and of art of national importance",
-      "summary": "Thanksgiving Candle — Public forum monument in Moldova, former architectural monument and of art of national importance.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Candle_of_Gratitude",
-      "notability": 26
-    },
-    {
-      "id": "moldova-transfiguration-cathedral-bender",
-      "name": "Transfiguration Cathedral, Bender",
-      "built": 1820,
-      "yearDisplay": "1820",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 46.823906,
-      "lng": 29.482281,
-      "location": "Moldova, Europe",
-      "condition": "Architectural monument and of art of national importance in Moldova",
-      "summary": "Transfiguration Cathedral, Bender — Architectural monument and of art of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Bender",
-      "notability": 25
     },
     {
       "id": "moldova-water-tower-of-chi-in-u",
@@ -1186,6 +814,25 @@
       "notability": 35
     },
     {
+      "id": "moldova-mimi-winery",
+      "name": "Mimi winery",
+      "aliases": "Mimi Castle",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 46.891692,
+      "lng": 29.292005,
+      "location": "Moldova, Europe",
+      "condition": "Architectural monument of local importance in Moldova",
+      "summary": "Mimi winery — Architectural monument of local importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mimi_Castle",
+      "notability": 37
+    },
+    {
       "id": "moldova-chi-in-u-city-hall",
       "name": "Chișinău City Hall",
       "built": 1902,
@@ -1247,6 +894,65 @@
       "notability": 32
     },
     {
+      "id": "moldova-stephen-the-great-monument",
+      "name": "Stephen the Great Monument",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 47.0255,
+      "lng": 28.8303,
+      "location": "Moldova, Europe",
+      "condition": "Historical monument and of art of national importance, public forum monument in Moldova",
+      "summary": "Stephen the Great Monument — Historical monument and of art of national importance, public forum monument in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stephen_the_Great_Monument",
+      "notability": 40
+    },
+    {
+      "id": "moldova-national-theatre-mihai-eminescu",
+      "name": "National Theatre \"Mihai Eminescu\"",
+      "aliases": "Mihai Eminescu National Theatre",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 47.021729,
+      "lng": 28.836193,
+      "location": "Moldova, Europe",
+      "condition": "Historical monument in Moldova",
+      "summary": "National Theatre \"Mihai Eminescu\" — Historical monument in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mihai_Eminescu_National_Theatre",
+      "notability": 28
+    },
+    {
+      "id": "moldova-monument-to-simion-murafa-alexei-mateevici-and-andrei-hodoro",
+      "name": "Monument to Simion Murafa, Alexei Mateevici and Andrei Hodorogea",
+      "built": 1933,
+      "yearDisplay": "1933",
+      "ruinedYear": null,
+      "status": "gone",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 47.024722,
+      "lng": 28.8325,
+      "location": "Moldova, Europe",
+      "condition": "Monument in Central Chişinău",
+      "summary": "Monument to Simion Murafa, Alexei Mateevici and Andrei Hodorogea — Monument in Central Chişinău, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_Simion_Murafa,_Alexei_Mateevici_and_Andrei_Hodorogea",
+      "notability": 14
+    },
+    {
       "id": "moldova-sts-constantine-and-helen-cathedral",
       "name": "Sts. Constantine and Helen Cathedral",
       "aliases": "Sts. Constantine and Helen Cathedral, Bălți",
@@ -1268,24 +974,22 @@
       "notability": 27
     },
     {
-      "id": "moldova-stephen-the-great-monument",
-      "name": "Stephen the Great Monument",
-      "built": 1927,
-      "yearDisplay": "1927",
+      "id": "moldova-lipcani-r-d-u-i-prut-bridge",
+      "name": "Lipcani–Rădăuți-Prut Bridge",
+      "built": 1937,
+      "yearDisplay": "1937",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "category": "engineering",
+      "themes": [],
       "era": "industrial",
-      "lat": 47.0255,
-      "lng": 28.8303,
+      "lat": 48.252964,
+      "lng": 26.802824,
       "location": "Moldova, Europe",
-      "condition": "Historical monument and of art of national importance, public forum monument in Moldova",
-      "summary": "Stephen the Great Monument — Historical monument and of art of national importance, public forum monument in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stephen_the_Great_Monument",
-      "notability": 40
+      "condition": "Bridge in Romania",
+      "summary": "Lipcani–Rădăuți-Prut Bridge — Bridge in Romania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lipcani–Rădăuți-Prut_Bridge",
+      "notability": 18
     },
     {
       "id": "moldova-national-museum-of-fine-arts",
@@ -1329,26 +1033,6 @@
       "notability": 58
     },
     {
-      "id": "moldova-dub-sari-dam",
-      "name": "Dubăsari Dam",
-      "built": 1954,
-      "yearDisplay": "1954",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 47.277778,
-      "lng": 29.123611,
-      "location": "Moldova, Europe",
-      "condition": "Historical monument of national importance in Moldova",
-      "summary": "Dubăsari Dam — Historical monument of national importance in Moldova.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubăsari_Dam",
-      "notability": 29
-    },
-    {
       "id": "moldova-ghidighici-reservoir",
       "name": "Ghidighici Reservoir",
       "built": 1950,
@@ -1388,6 +1072,68 @@
       "summary": "Hligeni — Forest nature reserve of Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hligeni_Nature_Reserve",
       "notability": 12
+    },
+    {
+      "id": "moldova-stadionul-republican",
+      "name": "Stadionul Republican",
+      "aliases": "Republican Stadium (Chișinău)",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": 2007,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 47.0125,
+      "lng": 28.83944,
+      "location": "Moldova, Europe",
+      "condition": "Stadium in Moldavia",
+      "summary": "Stadionul Republican — Stadium in Moldavia, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Republican_Stadium_(Chișinău)",
+      "notability": 36
+    },
+    {
+      "id": "moldova-dub-sari-dam",
+      "name": "Dubăsari Dam",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 47.277778,
+      "lng": 29.123611,
+      "location": "Moldova, Europe",
+      "condition": "Historical monument of national importance in Moldova",
+      "summary": "Dubăsari Dam — Historical monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubăsari_Dam",
+      "notability": 29
+    },
+    {
+      "id": "moldova-stadionul-or-enesc",
+      "name": "Stadionul Orășenesc",
+      "aliases": "Stadionul Municipal (Bălți)",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 47.766213,
+      "lng": 27.933197,
+      "location": "Moldova, Europe",
+      "condition": "Football stadium in Bălți, Moldavia",
+      "summary": "Stadionul Orășenesc — Football stadium in Bălți, Moldavia, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadionul_Municipal_(Bălți)",
+      "notability": 23
     },
     {
       "id": "moldova-national-opera-and-ballet-theatre-of-moldova",
@@ -1473,6 +1219,44 @@
       "notability": 31
     },
     {
+      "id": "moldova-memorial-of-glory",
+      "name": "Memorial of Glory",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 46.8355,
+      "lng": 29.608,
+      "location": "Moldova, Europe",
+      "condition": "Notable landmark",
+      "summary": "Memorial of Glory — Notable landmark in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_of_Glory_(Tiraspol)",
+      "notability": 24
+    },
+    {
+      "id": "moldova-eternity-memorial-complex-chi-in-u",
+      "name": "Eternity Memorial Complex, Chișinău",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 47.009167,
+      "lng": 28.833056,
+      "location": "Moldova, Europe",
+      "condition": "Historical monument and of art of national importance in Moldova",
+      "summary": "Eternity Memorial Complex, Chișinău — Historical monument and of art of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eternity_Memorial_Complex,_Chișinău",
+      "notability": 33
+    },
+    {
       "id": "moldova-stadionul-municipal",
       "name": "Stadionul Municipal",
       "aliases": "Hîncești Municipal Stadium",
@@ -1512,6 +1296,44 @@
       "summary": "Codru — Forests that grow in central Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Codru_(forest)",
       "notability": 35
+    },
+    {
+      "id": "moldova-national-hotel-chi-in-u",
+      "name": "National Hotel (Chișinău)",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 47.014722,
+      "lng": 28.848889,
+      "location": "Moldova, Europe",
+      "condition": "Abandoned hotel in Chișinău, Moldova",
+      "summary": "National Hotel (Chișinău) — Abandoned hotel in Chișinău, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Hotel_(Chișinău)",
+      "notability": 29
+    },
+    {
+      "id": "moldova-st-nca-coste-ti-dam",
+      "name": "Stânca–Costești Dam",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 47.839837,
+      "lng": 27.227018,
+      "location": "Moldova, Europe",
+      "condition": "Historical monument of national importance in Moldova",
+      "summary": "Stânca–Costești Dam — Historical monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stânca–Costești_Dam",
+      "notability": 26
     },
     {
       "id": "moldova-equestrian-statue-of-alexander-suvorov",
@@ -1576,6 +1398,27 @@
       "notability": 33
     },
     {
+      "id": "moldova-palace-of-the-republic",
+      "name": "Palace of the Republic",
+      "aliases": "Palace of the Republic, Chișinău",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 47.02423,
+      "lng": 28.82482,
+      "location": "Moldova, Europe",
+      "condition": "Multi-purpose hall in Chișinău, Moldova",
+      "summary": "Palace of the Republic — Multi-purpose hall in Chișinău, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Republic,_Chișinău",
+      "notability": 22
+    },
+    {
       "id": "moldova-presidential-palace-in-chi-in-u",
       "name": "Presidential Palace in Chișinău",
       "aliases": "Presidential Palace, Chișinău",
@@ -1593,6 +1436,24 @@
       "summary": "Presidential Palace in Chișinău — Residence of the President of Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Chișinău",
       "notability": 37
+    },
+    {
+      "id": "moldova-str-eni-tv-mast",
+      "name": "Strășeni TV Mast",
+      "built": 1985,
+      "yearDisplay": "1984–1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 47.121389,
+      "lng": 28.565,
+      "location": "Moldova, Europe",
+      "condition": "Tallest architectural structures in Europe and the tallest in Moldova",
+      "summary": "Strășeni TV Mast — Tallest architectural structures in Europe and the tallest in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Strășeni_TV_Mast",
+      "notability": 23
     },
     {
       "id": "moldova-cahul-musical-drama-theatre",
@@ -1739,6 +1600,27 @@
       "summary": "Pădurea Domnească — Scientific reserve in Glodeni District, Moldova."
     },
     {
+      "id": "moldova-joma-arena",
+      "name": "Joma Arena",
+      "aliases": "ArtSport Arena",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 47.0476,
+      "lng": 28.7825,
+      "location": "Moldova, Europe",
+      "condition": "Football stadium in Chișinău, Moldova",
+      "summary": "Joma Arena — Football stadium in Chișinău, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ArtSport_Arena",
+      "notability": 20
+    },
+    {
       "id": "moldova-church-of-the-nativity-tiraspol",
       "name": "Church of the Nativity, Tiraspol",
       "built": 1998,
@@ -1755,6 +1637,26 @@
       "summary": "Church of the Nativity, Tiraspol — Also known as the Cathedral of the Birth of Christ in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Nativity,_Tiraspol",
       "notability": 32
+    },
+    {
+      "id": "moldova-malaya-sportivnaya-arena",
+      "name": "Malaya Sportivnaya Arena",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 46.8404,
+      "lng": 29.5579,
+      "location": "Moldova, Europe",
+      "condition": "Sports venue in Tiraspol, Moldova",
+      "summary": "Malaya Sportivnaya Arena — Sports venue in Tiraspol, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Malaya_Sportivnaya_Arena",
+      "notability": 25
     },
     {
       "id": "moldova-sheriff-stadium",
@@ -1796,6 +1698,65 @@
       "summary": "Stadionul CPSM — Technical centre of the Moldovan Football Federation in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadionul_CPSM",
       "notability": 18
+    },
+    {
+      "id": "moldova-thanksgiving-candle",
+      "name": "Thanksgiving Candle",
+      "aliases": "Candle of Gratitude",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 48.136944,
+      "lng": 28.304722,
+      "location": "Moldova, Europe",
+      "condition": "Public forum monument in Moldova, former architectural monument and of art of national importance",
+      "summary": "Thanksgiving Candle — Public forum monument in Moldova, former architectural monument and of art of national importance.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Candle_of_Gratitude",
+      "notability": 26
+    },
+    {
+      "id": "moldova-monument-to-nizami-ganjavi-in-chi-in-u",
+      "name": "Monument to Nizami Ganjavi in Chișinău",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 47.0437,
+      "lng": 28.853,
+      "location": "Moldova, Europe",
+      "condition": "Monument in Chișinău Municipality, Moldova",
+      "summary": "Monument to Nizami Ganjavi in Chișinău — Monument in Chișinău Municipality, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_Nizami_Ganjavi_in_Chișinău",
+      "notability": 17
+    },
+    {
+      "id": "moldova-rudi-geodetic-point",
+      "name": "Rudi Geodetic Point",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 48.318762,
+      "lng": 27.876417,
+      "location": "Moldova, Europe",
+      "condition": "Historical and technological monument of national importance in Moldova",
+      "summary": "Rudi Geodetic Point — Historical and technological monument of national importance in Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudi_Geodetic_Point",
+      "notability": 29
     },
     {
       "id": "moldova-dinamo-stadium-q5277930",
@@ -1952,6 +1913,47 @@
       "summary": "Orhei National Park — National park in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orhei_National_Park",
       "notability": 45
+    },
+    {
+      "id": "moldova-nisporeni-stadium",
+      "name": "Nisporeni Stadium",
+      "aliases": "Nisporeni Central Stadium",
+      "built": 2021,
+      "yearDisplay": "2021",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 47.07637,
+      "lng": 28.18005,
+      "location": "Moldova, Europe",
+      "condition": "Football stadium in Nisporeni, Moldova",
+      "summary": "Nisporeni Stadium — Football stadium in Nisporeni, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nisporeni_Central_Stadium",
+      "notability": 27
+    },
+    {
+      "id": "moldova-cos-u-i-yampil-bridge",
+      "name": "Cosăuți–Yampil Bridge",
+      "built": 2040,
+      "yearDisplay": "On hold",
+      "ruinedYear": null,
+      "status": "paused",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 48.12564,
+      "lng": 28.14377,
+      "location": "Moldova, Europe",
+      "condition": "Bridge in Cosăuți. Yampil",
+      "summary": "Cosăuți–Yampil Bridge — Bridge in Cosăuți. Yampil, Moldova.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cosăuți–Yampil_Bridge",
+      "notability": 21
     }
   ]
 }

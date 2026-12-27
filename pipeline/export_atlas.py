@@ -17,7 +17,7 @@ from dataclasses import replace
 from pathlib import Path
 from urllib.parse import unquote
 
-from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS, PLACE_FIXES, YEAR_FIXES
+from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS, FUTURE_PLACES, PLACE_FIXES, YEAR_FIXES
 from .curate import CuratedLandmark, curate_from_db, find_excluded_settlements
 from .naming import other_names, place_name, place_text, summary, tidy_condition
 
@@ -151,6 +151,21 @@ NO_YEAR, NO_YEAR_TEXT = 1850, "Historic"
 NATURE_YEAR, NATURE_YEAR_TEXT = 1950, "Natural Icon"
 
 
+# Where a future place without a year is on the timeline: after everything that is there, as it is not ready
+FUTURE_YEAR = 2040
+FUTURE_TEXTS = {"building": "Under construction", "planned": "Planned", "paused": "On hold", "never-built": "Never built"}
+
+
+def future_fields(entry: dict, themes: list[str]) -> dict:
+    """What an entry of data/future-places.json changes about a place, which has these themes now"""
+    status, year = entry["status"], entry.get("year")
+    if status == "open":
+        return {"status": "standing", "built": year, "yearDisplay": str(year), "themes": [name for name in themes if name != "future"]}
+    dated = {"building": f"Expected {year}", "planned": f"Planned for {year}"}
+    text = entry.get("text") or (dated[status] if year else FUTURE_TEXTS[status])
+    return {"status": status, "built": year or FUTURE_YEAR, "yearDisplay": text, "themes": [] if status == "never-built" else ["future"]}
+
+
 def article_of(url: str | None) -> str:
     return unquote((url or "").split("/wiki/")[-1]).replace("_", " ")
 
@@ -176,6 +191,8 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
         yr, yr_disp = NATURE_YEAR, NATURE_YEAR_TEXT
     else:
         yr, yr_disp = (fix["year"], fix["text"]) if fix else (NO_YEAR, NO_YEAR_TEXT)
+    future = future_fields(entry, item.themes) if (entry := FUTURE_PLACES.get(article_of(item.wikipedia_url))) else {}
+    yr, yr_disp = future.get("built", yr), future.get("yearDisplay", yr_disp)
     desc = item.description.strip() or ("UNESCO World Heritage Site" if item.is_unesco else "Notable landmark")
     cond = desc[0].upper() + desc[1:]
     if item.is_unesco and "unesco" not in cond.lower() and "world heritage" not in cond.lower():
@@ -189,9 +206,9 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
         "built": yr,
         "yearDisplay": yr_disp,
         "ruinedYear": item.demolished,
-        "status": item.status,
+        "status": future.get("status", item.status),
         "category": item.category,
-        "themes": item.themes,
+        "themes": future.get("themes", item.themes),
         "era": era_for_atlas(atlas, yr),
         "lat": item.lat,
         "lng": item.lng,

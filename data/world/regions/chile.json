@@ -2,7 +2,7 @@
   "slug": "chile",
   "name": "Chile",
   "nation": "South America",
-  "tagline": "South America · 100 Notable Landmarks",
+  "tagline": "South America · 101 Notable Landmarks",
   "description": "Explore 10 iconic landmarks in Chile (South America) in 3D.",
   "bbox": [
     -75.7064,
@@ -102,6 +102,27 @@
       "summary": "moai — Monolithic humanoid figures in Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moai",
       "notability": 126
+    },
+    {
+      "id": "chile-inca-road-system",
+      "name": "Inca road system",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": -18.25,
+      "lng": -69.591667,
+      "location": "Chile, South America",
+      "condition": "UNESCO World Heritage Site · Transportation system of the Inca empire",
+      "summary": "Inca road system — UNESCO World Heritage Site · Transportation system of the Inca empire in Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inca_road_system",
+      "notability": 111
     },
     {
       "id": "chile-santiago-metropolitan-cathedral",
@@ -206,24 +227,6 @@
       "notability": 101
     },
     {
-      "id": "chile-cerro-tololo-inter-american-observatory",
-      "name": "Cerro Tololo Inter-American Observatory",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -30.169661,
-      "lng": -70.806525,
-      "location": "Chile, South America",
-      "condition": "Observatory in Chile",
-      "summary": "Cerro Tololo Inter-American Observatory — Observatory in Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Tololo_Inter-American_Observatory",
-      "notability": 61
-    },
-    {
       "id": "chile-chinchorro-mummies",
       "name": "Chinchorro mummies",
       "built": 1850,
@@ -284,129 +287,6 @@
       "notability": 44
     },
     {
-      "id": "chile-estadio-el-as-figueroa-brander",
-      "name": "Estadio Elías Figueroa Brander",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": -33.022278,
-      "lng": -71.64,
-      "location": "Chile, South America",
-      "condition": "Chilean stadium in Valparaíso",
-      "summary": "Estadio Elías Figueroa Brander — Chilean stadium in Valparaíso, Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Elías_Figueroa_Brander",
-      "notability": 43
-    },
-    {
-      "id": "chile-estadio-ester-roa-rebolledo",
-      "name": "Estadio Ester Roa Rebolledo",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -36.815278,
-      "lng": -73.023333,
-      "location": "Chile, South America",
-      "condition": "Stadium in Concepción, Chile",
-      "summary": "Estadio Ester Roa Rebolledo — Stadium in Concepción, Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Ester_Roa",
-      "notability": 41
-    },
-    {
-      "id": "chile-estadio-la-portada",
-      "name": "Estadio La Portada",
-      "built": 1952,
-      "yearDisplay": "1952",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -29.911111,
-      "lng": -71.251944,
-      "location": "Chile, South America",
-      "condition": "Multi-use stadium in La Serena, Chile",
-      "summary": "Estadio La Portada — Multi-use stadium in La Serena, Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_La_Portada",
-      "notability": 42
-    },
-    {
-      "id": "chile-humberstone-and-santa-laura-saltpeter-works",
-      "name": "Humberstone and Santa Laura Saltpeter Works",
-      "built": 1872,
-      "yearDisplay": "1872",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": -20.208333,
-      "lng": -69.794444,
-      "location": "Chile, South America",
-      "condition": "UNESCO World Heritage Site · Former saltpeter works in northern Chile",
-      "summary": "Humberstone and Santa Laura Saltpeter Works — UNESCO World Heritage Site · Former saltpeter works in northern Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Humberstone_and_Santa_Laura_Saltpeter_Works",
-      "notability": 85
-    },
-    {
-      "id": "chile-hu-scar",
-      "name": "Huáscar",
-      "built": 1865,
-      "yearDisplay": "1865",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": -36.705472,
-      "lng": -73.111417,
-      "location": "Chile, South America",
-      "condition": "Ironclad monitor of Peruvian and Chilean navies",
-      "summary": "Huáscar — Ironclad monitor of Peruvian and Chilean navies in Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huáscar_(ironclad)",
-      "notability": 44
-    },
-    {
-      "id": "chile-inca-road-system",
-      "name": "Inca road system",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": -18.25,
-      "lng": -69.591667,
-      "location": "Chile, South America",
-      "condition": "UNESCO World Heritage Site · Transportation system of the Inca empire",
-      "summary": "Inca road system — UNESCO World Heritage Site · Transportation system of the Inca empire in Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inca_road_system",
-      "notability": 111
-    },
-    {
       "id": "chile-monte-verde",
       "name": "Monte Verde",
       "built": 1850,
@@ -465,26 +345,67 @@
       "notability": 69
     },
     {
-      "id": "chile-pumal-n-park",
-      "name": "Pumalín Park",
-      "aliases": "Pumalín Douglas Tompkins National Park",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
+      "id": "chile-hu-scar",
+      "name": "Huáscar",
+      "built": 1865,
+      "yearDisplay": "1865",
       "ruinedYear": null,
       "status": "standing",
-      "category": "natural",
+      "category": "modern",
       "themes": [
-        "attraction",
-        "nature"
+        "historic",
+        "attraction"
       ],
-      "era": "modern",
-      "lat": -42.58443,
-      "lng": -72.49605,
+      "era": "industrial",
+      "lat": -36.705472,
+      "lng": -73.111417,
+      "location": "Chile, South America",
+      "condition": "Ironclad monitor of Peruvian and Chilean navies",
+      "summary": "Huáscar — Ironclad monitor of Peruvian and Chilean navies in Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Huáscar_(ironclad)",
+      "notability": 44
+    },
+    {
+      "id": "chile-humberstone-and-santa-laura-saltpeter-works",
+      "name": "Humberstone and Santa Laura Saltpeter Works",
+      "built": 1872,
+      "yearDisplay": "1872",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -20.208333,
+      "lng": -69.794444,
+      "location": "Chile, South America",
+      "condition": "UNESCO World Heritage Site · Former saltpeter works in northern Chile",
+      "summary": "Humberstone and Santa Laura Saltpeter Works — UNESCO World Heritage Site · Former saltpeter works in northern Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Humberstone_and_Santa_Laura_Saltpeter_Works",
+      "notability": 85
+    },
+    {
+      "id": "chile-chilean-national-museum-of-fine-arts",
+      "name": "Chilean National Museum of Fine Arts",
+      "built": 1880,
+      "yearDisplay": "1880",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -33.435322,
+      "lng": -70.643569,
       "location": "Chile, South America",
       "condition": "National monument of Chile",
-      "summary": "Pumalín Park — National monument of Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pumalín_Douglas_Tompkins_National_Park",
-      "notability": 41
+      "summary": "Chilean National Museum of Fine Arts — National monument of Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chilean_National_Museum_of_Fine_Arts",
+      "notability": 51
     },
     {
       "id": "chile-san-jos-mine",
@@ -527,47 +448,6 @@
       "summary": "Sewell — UNESCO World Heritage Site · Company town in Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sewell,_Chile",
       "notability": 85
-    },
-    {
-      "id": "chile-vera-c-rubin-observatory",
-      "name": "Vera C. Rubin Observatory",
-      "built": 2025,
-      "yearDisplay": "2025",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -30.244639,
-      "lng": -70.749417,
-      "location": "Chile, South America",
-      "condition": "Astronomical observatory in Chile",
-      "summary": "Vera C. Rubin Observatory — Astronomical observatory in Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory",
-      "notability": 78
-    },
-    {
-      "id": "chile-chilean-national-museum-of-fine-arts",
-      "name": "Chilean National Museum of Fine Arts",
-      "built": 1880,
-      "yearDisplay": "1880",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": -33.435322,
-      "lng": -70.643569,
-      "location": "Chile, South America",
-      "condition": "National monument of Chile",
-      "summary": "Chilean National Museum of Fine Arts — National monument of Chile.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chilean_National_Museum_of_Fine_Arts",
-      "notability": 51
     },
     {
       "id": "chile-chuquicamata",
@@ -645,6 +525,26 @@
       "summary": "Estadio Sausalito — Stadium in Viña del Mar, Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sausalito_Stadium",
       "notability": 47
+    },
+    {
+      "id": "chile-estadio-el-as-figueroa-brander",
+      "name": "Estadio Elías Figueroa Brander",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": -33.022278,
+      "lng": -71.64,
+      "location": "Chile, South America",
+      "condition": "Chilean stadium in Valparaíso",
+      "summary": "Estadio Elías Figueroa Brander — Chilean stadium in Valparaíso, Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Elías_Figueroa_Brander",
+      "notability": 43
     },
     {
       "id": "chile-rapa-nui-national-park",
@@ -747,6 +647,28 @@
       "summary": "Cabo de Hornos National Park — National park in Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cabo_de_Hornos_National_Park",
       "notability": 49
+    },
+    {
+      "id": "chile-pumal-n-park",
+      "name": "Pumalín Park",
+      "aliases": "Pumalín Douglas Tompkins National Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -42.58443,
+      "lng": -72.49605,
+      "location": "Chile, South America",
+      "condition": "National monument of Chile",
+      "summary": "Pumalín Park — National monument of Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pumalín_Douglas_Tompkins_National_Park",
+      "notability": 41
     },
     {
       "id": "chile-acamarachi",
@@ -1736,6 +1658,26 @@
       "notability": 46
     },
     {
+      "id": "chile-estadio-la-portada",
+      "name": "Estadio La Portada",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -29.911111,
+      "lng": -71.251944,
+      "location": "Chile, South America",
+      "condition": "Multi-use stadium in La Serena, Chile",
+      "summary": "Estadio La Portada — Multi-use stadium in La Serena, Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_La_Portada",
+      "notability": 42
+    },
+    {
       "id": "chile-laguna-san-rafael-national-park",
       "name": "Laguna San Rafael National Park",
       "built": 1959,
@@ -1775,6 +1717,44 @@
       "summary": "Torres del Paine National Park — National park in southern Chilean Patagonia in Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Torres_del_Paine_National_Park",
       "notability": 89
+    },
+    {
+      "id": "chile-cerro-tololo-inter-american-observatory",
+      "name": "Cerro Tololo Inter-American Observatory",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -30.169661,
+      "lng": -70.806525,
+      "location": "Chile, South America",
+      "condition": "Observatory in Chile",
+      "summary": "Cerro Tololo Inter-American Observatory — Observatory in Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Tololo_Inter-American_Observatory",
+      "notability": 61
+    },
+    {
+      "id": "chile-estadio-ester-roa-rebolledo",
+      "name": "Estadio Ester Roa Rebolledo",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -36.815278,
+      "lng": -73.023333,
+      "location": "Chile, South America",
+      "condition": "Stadium in Concepción, Chile",
+      "summary": "Estadio Ester Roa Rebolledo — Stadium in Concepción, Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Ester_Roa",
+      "notability": 41
     },
     {
       "id": "chile-la-silla-observatory",
@@ -2069,6 +2049,46 @@
       "summary": "Gran Torre Costanera — Skyscraper in Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gran_Torre_Costanera",
       "notability": 63
+    },
+    {
+      "id": "chile-vera-c-rubin-observatory",
+      "name": "Vera C. Rubin Observatory",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -30.244639,
+      "lng": -70.749417,
+      "location": "Chile, South America",
+      "condition": "Astronomical observatory in Chile",
+      "summary": "Vera C. Rubin Observatory — Astronomical observatory in Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory",
+      "notability": 78
+    },
+    {
+      "id": "chile-extremely-large-telescope",
+      "name": "Extremely Large Telescope",
+      "built": 2029,
+      "yearDisplay": "Expected 2029",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -24.5893,
+      "lng": -70.1916,
+      "location": "Chile, South America",
+      "condition": "Major astronomical facility in Chile",
+      "summary": "Extremely Large Telescope — Major astronomical facility in Chile.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Extremely_Large_Telescope",
+      "notability": 83
     }
   ]
 }

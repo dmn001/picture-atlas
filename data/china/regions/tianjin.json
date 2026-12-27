@@ -20,26 +20,6 @@
   },
   "landmarks": [
     {
-      "id": "tianjin-dule-temple",
-      "name": "Dule Temple",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 40.044167,
-      "lng": 117.396667,
-      "condition": "Buddhist temple in Jizhou, Tianjin, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dule_Temple",
-      "notability": 36,
-      "themes": [
-        "historic"
-      ],
-      "location": "Tianjin, North China",
-      "summary": "Dule Temple — Buddhist temple in Jizhou, Tianjin, China."
-    },
-    {
       "id": "tianjin-taku-forts",
       "name": "Taku Forts",
       "built": 1522,
@@ -58,6 +38,26 @@
       ],
       "location": "Tianjin, North China",
       "summary": "Taku Forts — Fortress in Tianjin, China."
+    },
+    {
+      "id": "tianjin-dule-temple",
+      "name": "Dule Temple",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 40.044167,
+      "lng": 117.396667,
+      "condition": "Buddhist temple in Jizhou, Tianjin, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dule_Temple",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tianjin, North China",
+      "summary": "Dule Temple — Buddhist temple in Jizhou, Tianjin, China."
     },
     {
       "id": "tianjin-temple-of-great-compassion",
@@ -315,20 +315,22 @@
     {
       "id": "tianjin-goldin-finance-117",
       "name": "Goldin Finance 117",
-      "built": 2022,
-      "yearDisplay": "2022",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "building",
       "category": "engineering",
       "era": "modern",
       "lat": 39.08922,
       "lng": 117.08083,
-      "condition": "Planned skyscraper in Tianjin, China",
+      "condition": "Skyscraper in Tianjin, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Goldin_Finance_117",
       "notability": 62,
-      "themes": [],
+      "themes": [
+        "future"
+      ],
       "location": "Tianjin, North China",
-      "summary": "Goldin Finance 117 — Planned skyscraper in Tianjin, China."
+      "summary": "Goldin Finance 117 — Skyscraper in Tianjin, China."
     }
   ]
 }

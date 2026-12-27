@@ -63,121 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "oklahoma-bizzell-memorial-library",
-      "name": "Bizzell Memorial Library",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 35.207778,
-      "lng": -97.445556,
-      "location": "Oklahoma, South",
-      "condition": "Library",
-      "summary": "Bizzell Memorial Library — Library in Oklahoma.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bizzell_Memorial_Library",
-      "notability": 36
-    },
-    {
-      "id": "oklahoma-blue-whale-of-catoosa",
-      "name": "Blue Whale of Catoosa",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "frontier",
-      "lat": 36.1937,
-      "lng": -95.7331,
-      "location": "Oklahoma, South",
-      "condition": "Historic sculpture near Catoosa, Oklahoma, United States",
-      "summary": "Blue Whale of Catoosa — Historic sculpture near Catoosa, Oklahoma, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Whale_of_Catoosa",
-      "notability": 34
-    },
-    {
-      "id": "oklahoma-cain-s-ballroom",
-      "name": "Cain's Ballroom",
-      "built": 1924,
-      "yearDisplay": "1924",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 36.160683,
-      "lng": -95.993142,
-      "location": "Oklahoma, South",
-      "condition": "Music venue in Tulsa, Oklahoma, United States",
-      "summary": "Cain's Ballroom — Music venue in Tulsa, Oklahoma, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cain's_Ballroom",
-      "notability": 38
-    },
-    {
-      "id": "oklahoma-cherokee-national-capitol",
-      "name": "Cherokee National Capitol",
-      "built": 1867,
-      "yearDisplay": "1867",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 35.912422,
-      "lng": -94.970525,
-      "location": "Oklahoma, South",
-      "condition": "Tahlequah, Oklahoma",
-      "summary": "Cherokee National Capitol — Tahlequah, Oklahoma.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cherokee_National_Capitol",
-      "notability": 38
-    },
-    {
-      "id": "oklahoma-federal-transfer-center-oklahoma-city",
-      "name": "Federal Transfer Center, Oklahoma City",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "frontier",
-      "lat": 35.3908,
-      "lng": -97.6164,
-      "location": "Oklahoma, South",
-      "condition": "Federal prison in Oklahoma City, Oklahoma, United States",
-      "summary": "Federal Transfer Center, Oklahoma City — Federal prison in Oklahoma City, Oklahoma, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Federal_Transfer_Center,_Oklahoma_City",
-      "notability": 34
-    },
-    {
-      "id": "oklahoma-first-national-center",
-      "name": "First National Center",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 35.468333,
-      "lng": -97.516111,
-      "location": "Oklahoma, South",
-      "condition": "Skyscraper in Oklahoma City, Oklahoma",
-      "summary": "First National Center — Skyscraper in Oklahoma City, Oklahoma.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/First_National_Center_(Oklahoma_City)",
-      "notability": 36
-    },
-    {
       "id": "oklahoma-fort-gibson",
       "name": "Fort Gibson",
       "built": 1824,
@@ -218,98 +103,40 @@
       "notability": 37
     },
     {
-      "id": "oklahoma-gaylord-family-oklahoma-memorial-stadium",
-      "name": "Gaylord Family Oklahoma Memorial Stadium",
-      "built": 1923,
-      "yearDisplay": "1923",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 35.205833,
-      "lng": -97.4425,
-      "location": "Oklahoma, South",
-      "condition": "Stadium in Oklahoma",
-      "summary": "Gaylord Family Oklahoma Memorial Stadium — Stadium in Oklahoma.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaylord_Family_Oklahoma_Memorial_Stadium",
-      "notability": 44
-    },
-    {
-      "id": "oklahoma-golden-driller",
-      "name": "Golden Driller",
-      "built": 1953,
-      "yearDisplay": "1953",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 36.1336,
-      "lng": -95.9312,
-      "location": "Oklahoma, South",
-      "condition": "Statue in Tulsa, Oklahoma",
-      "summary": "Golden Driller — Statue in Tulsa, Oklahoma.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Driller",
-      "notability": 36
-    },
-    {
-      "id": "oklahoma-holy-family-cathedral",
-      "name": "Holy Family Cathedral",
-      "built": 1927,
-      "yearDisplay": "1912–1927",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 36.147778,
-      "lng": -95.99,
-      "location": "Oklahoma, South",
-      "condition": "Church in Oklahoma, United States",
-      "summary": "Holy Family Cathedral — Church in Oklahoma, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Family_Cathedral_(Tulsa,_Oklahoma)",
-      "notability": 33
-    },
-    {
-      "id": "oklahoma-legends-tower",
-      "name": "Legends Tower",
+      "id": "oklahoma-blue-whale-of-catoosa",
+      "name": "Blue Whale of Catoosa",
       "built": 1850,
       "yearDisplay": "Historic",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "modern",
       "themes": [],
       "era": "frontier",
-      "lat": 35.4629,
-      "lng": -97.51194,
+      "lat": 36.1937,
+      "lng": -95.7331,
       "location": "Oklahoma, South",
-      "condition": "Proposed supertall skyscraper in Oklahoma City, Oklahoma",
-      "summary": "Legends Tower — Proposed supertall skyscraper in Oklahoma City, Oklahoma.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Legends_Tower",
-      "notability": 43
+      "condition": "Historic sculpture near Catoosa, Oklahoma, United States",
+      "summary": "Blue Whale of Catoosa — Historic sculpture near Catoosa, Oklahoma, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Whale_of_Catoosa",
+      "notability": 34
     },
     {
-      "id": "oklahoma-mayo-hotel",
-      "name": "Mayo Hotel",
-      "built": 1925,
-      "yearDisplay": "1925",
+      "id": "oklahoma-federal-transfer-center-oklahoma-city",
+      "name": "Federal Transfer Center, Oklahoma City",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [],
-      "era": "industrial",
-      "lat": 36.150889,
-      "lng": -95.991989,
+      "era": "frontier",
+      "lat": 35.3908,
+      "lng": -97.6164,
       "location": "Oklahoma, South",
-      "condition": "Tulsa, Oklahoma, on the National Register of Historic Places",
-      "summary": "Mayo Hotel — Tulsa, Oklahoma, on the National Register of Historic Places.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayo_Hotel",
-      "notability": 37
+      "condition": "Federal prison in Oklahoma City, Oklahoma, United States",
+      "summary": "Federal Transfer Center, Oklahoma City — Federal prison in Oklahoma City, Oklahoma, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Federal_Transfer_Center,_Oklahoma_City",
+      "notability": 34
     },
     {
       "id": "oklahoma-murrell-home",
@@ -330,26 +157,6 @@
       "summary": "Murrell Home — Historic home near Tahlequah, Oklahoma, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Murrell_Home",
       "notability": 33
-    },
-    {
-      "id": "oklahoma-pensacola-dam",
-      "name": "Pensacola Dam",
-      "built": 1940,
-      "yearDisplay": "1940",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 36.471944,
-      "lng": -95.0325,
-      "location": "Oklahoma, South",
-      "condition": "Dam in Mayes County, Oklahoma, United States of America",
-      "summary": "Pensacola Dam — Dam in Mayes County, Oklahoma, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pensacola_Dam",
-      "notability": 41
     },
     {
       "id": "oklahoma-sequoyah-s-cabin",
@@ -390,6 +197,26 @@
       "summary": "Spiro Mounds — Archaeological site in Oklahoma, United States of America.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spiro_Mounds",
       "notability": 48
+    },
+    {
+      "id": "oklahoma-cherokee-national-capitol",
+      "name": "Cherokee National Capitol",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 35.912422,
+      "lng": -94.970525,
+      "location": "Oklahoma, South",
+      "condition": "Tahlequah, Oklahoma",
+      "summary": "Cherokee National Capitol — Tahlequah, Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cherokee_National_Capitol",
+      "notability": 38
     },
     {
       "id": "oklahoma-fort-supply",
@@ -533,6 +360,65 @@
       "notability": 39
     },
     {
+      "id": "oklahoma-gaylord-family-oklahoma-memorial-stadium",
+      "name": "Gaylord Family Oklahoma Memorial Stadium",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.205833,
+      "lng": -97.4425,
+      "location": "Oklahoma, South",
+      "condition": "Stadium in Oklahoma",
+      "summary": "Gaylord Family Oklahoma Memorial Stadium — Stadium in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaylord_Family_Oklahoma_Memorial_Stadium",
+      "notability": 44
+    },
+    {
+      "id": "oklahoma-cain-s-ballroom",
+      "name": "Cain's Ballroom",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.160683,
+      "lng": -95.993142,
+      "location": "Oklahoma, South",
+      "condition": "Music venue in Tulsa, Oklahoma, United States",
+      "summary": "Cain's Ballroom — Music venue in Tulsa, Oklahoma, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cain's_Ballroom",
+      "notability": 38
+    },
+    {
+      "id": "oklahoma-mayo-hotel",
+      "name": "Mayo Hotel",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 36.150889,
+      "lng": -95.991989,
+      "location": "Oklahoma, South",
+      "condition": "Tulsa, Oklahoma, on the National Register of Historic Places",
+      "summary": "Mayo Hotel — Tulsa, Oklahoma, on the National Register of Historic Places.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayo_Hotel",
+      "notability": 37
+    },
+    {
       "id": "oklahoma-woolaroc",
       "name": "Woolaroc",
       "built": 1925,
@@ -553,6 +439,46 @@
       "notability": 34
     },
     {
+      "id": "oklahoma-holy-family-cathedral",
+      "name": "Holy Family Cathedral",
+      "built": 1927,
+      "yearDisplay": "1912–1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.147778,
+      "lng": -95.99,
+      "location": "Oklahoma, South",
+      "condition": "Church in Oklahoma, United States",
+      "summary": "Holy Family Cathedral — Church in Oklahoma, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Family_Cathedral_(Tulsa,_Oklahoma)",
+      "notability": 33
+    },
+    {
+      "id": "oklahoma-bizzell-memorial-library",
+      "name": "Bizzell Memorial Library",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 35.207778,
+      "lng": -97.445556,
+      "location": "Oklahoma, South",
+      "condition": "Library",
+      "summary": "Bizzell Memorial Library — Library in Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bizzell_Memorial_Library",
+      "notability": 36
+    },
+    {
       "id": "oklahoma-philtower-building",
       "name": "Philtower Building",
       "built": 1928,
@@ -571,6 +497,24 @@
       "summary": "Philtower Building — Historic building located at 427 South Boston Avenue in Tulsa, Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Philtower_Building",
       "notability": 34
+    },
+    {
+      "id": "oklahoma-first-national-center",
+      "name": "First National Center",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 35.468333,
+      "lng": -97.516111,
+      "location": "Oklahoma, South",
+      "condition": "Skyscraper in Oklahoma City, Oklahoma",
+      "summary": "First National Center — Skyscraper in Oklahoma City, Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/First_National_Center_(Oklahoma_City)",
+      "notability": 36
     },
     {
       "id": "oklahoma-civic-center-music-hall",
@@ -613,6 +557,26 @@
       "summary": "Philbrook Museum of Art — Art museum in Tulsa, Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Philbrook_Museum_of_Art",
       "notability": 42
+    },
+    {
+      "id": "oklahoma-pensacola-dam",
+      "name": "Pensacola Dam",
+      "built": 1940,
+      "yearDisplay": "1940",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.471944,
+      "lng": -95.0325,
+      "location": "Oklahoma, South",
+      "condition": "Dam in Mayes County, Oklahoma, United States of America",
+      "summary": "Pensacola Dam — Dam in Mayes County, Oklahoma, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pensacola_Dam",
+      "notability": 41
     },
     {
       "id": "oklahoma-lake-texoma",
@@ -776,6 +740,24 @@
       "notability": 35
     },
     {
+      "id": "oklahoma-golden-driller",
+      "name": "Golden Driller",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 36.1336,
+      "lng": -95.9312,
+      "location": "Oklahoma, South",
+      "condition": "Statue in Tulsa, Oklahoma",
+      "summary": "Golden Driller — Statue in Tulsa, Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Driller",
+      "notability": 36
+    },
+    {
       "id": "oklahoma-griffin-television-tower-oklahoma",
       "name": "Griffin Television Tower Oklahoma",
       "built": 1954,
@@ -911,6 +893,26 @@
       "notability": 41
     },
     {
+      "id": "oklahoma-chickasaw-bricktown-ballpark",
+      "name": "Chickasaw Bricktown Ballpark",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.464961,
+      "lng": -97.50805,
+      "location": "Oklahoma, South",
+      "condition": "Plaza and Stadium in Oklahoma City, Oklahoma",
+      "summary": "Chickasaw Bricktown Ballpark — Plaza and Stadium in Oklahoma City, Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chickasaw_Bricktown_Ballpark",
+      "notability": 32
+    },
+    {
       "id": "oklahoma-oklahoma-city-national-memorial",
       "name": "Oklahoma City National Memorial",
       "built": 2001,
@@ -930,26 +932,6 @@
       "summary": "Oklahoma City National Memorial — Memorial in Oklahoma City, Oklahoma, U.S.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oklahoma_City_National_Memorial",
       "notability": 48
-    },
-    {
-      "id": "oklahoma-chickasaw-bricktown-ballpark",
-      "name": "Chickasaw Bricktown Ballpark",
-      "built": 1998,
-      "yearDisplay": "1998",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.464961,
-      "lng": -97.50805,
-      "location": "Oklahoma, South",
-      "condition": "Plaza and Stadium in Oklahoma City, Oklahoma",
-      "summary": "Chickasaw Bricktown Ballpark — Plaza and Stadium in Oklahoma City, Oklahoma.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chickasaw_Bricktown_Ballpark",
-      "notability": 32
     },
     {
       "id": "oklahoma-paycom-center",
@@ -1048,6 +1030,26 @@
       "summary": "The Outsiders House Museum — Museum that preserves film sets in Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Outsiders_House_Museum",
       "notability": 33
+    },
+    {
+      "id": "oklahoma-legends-tower",
+      "name": "Legends Tower",
+      "built": 2030,
+      "yearDisplay": "Planned for 2030",
+      "ruinedYear": null,
+      "status": "planned",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 35.4629,
+      "lng": -97.51194,
+      "location": "Oklahoma, South",
+      "condition": "Proposed supertall skyscraper in Oklahoma City, Oklahoma",
+      "summary": "Legends Tower — Proposed supertall skyscraper in Oklahoma City, Oklahoma.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Legends_Tower",
+      "notability": 43
     }
   ]
 }

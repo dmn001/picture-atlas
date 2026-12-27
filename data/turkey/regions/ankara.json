@@ -2,7 +2,7 @@
   "slug": "ankara",
   "name": "Ankara",
   "nation": "Central Anatolia",
-  "tagline": "Central Anatolia · 28 Notable Landmarks",
+  "tagline": "Central Anatolia · 29 Notable Landmarks",
   "bbox": [
     30.8636,
     38.6436,
@@ -19,66 +19,6 @@
     "bearing": 0
   },
   "landmarks": [
-    {
-      "id": "ankara-aslanhane-mosque",
-      "name": "Aslanhane Mosque",
-      "built": 1290,
-      "yearDisplay": "1290",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 39.936667,
-      "lng": 32.865278,
-      "condition": "Mosque in Ankara, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aslanhane_Mosque",
-      "notability": 41,
-      "themes": [
-        "historic"
-      ],
-      "location": "Ankara, Central Anatolia",
-      "summary": "Aslanhane Mosque — Mosque in Ankara, Turkey."
-    },
-    {
-      "id": "ankara-ankara-arena",
-      "name": "Ankara Arena",
-      "built": 2010,
-      "yearDisplay": "2010",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 39.937847,
-      "lng": 32.843896,
-      "condition": "Event location in Ankara, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ankara_Arena",
-      "notability": 46,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Ankara, Central Anatolia",
-      "summary": "Ankara Arena — Event location in Ankara, Turkey."
-    },
-    {
-      "id": "ankara-ankara-castle",
-      "name": "Ankara Castle",
-      "built": -750,
-      "yearDisplay": "8th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "ancient",
-      "lat": 39.941667,
-      "lng": 32.865,
-      "condition": "Castle in Ankara, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ankara_Castle",
-      "notability": 51,
-      "themes": [
-        "historic"
-      ],
-      "location": "Ankara, Central Anatolia",
-      "summary": "Ankara Castle — Castle in Ankara, Turkey."
-    },
     {
       "id": "ankara-gordion",
       "name": "Gordion",
@@ -101,42 +41,24 @@
       "notability": 98
     },
     {
-      "id": "ankara-roman-baths-of-ankara",
-      "name": "Roman Baths of Ankara",
-      "built": 250,
-      "yearDisplay": "3rd century",
+      "id": "ankara-ankara-castle",
+      "name": "Ankara Castle",
+      "built": -750,
+      "yearDisplay": "8th century BC",
       "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
+      "status": "standing",
+      "category": "castle",
       "era": "ancient",
-      "lat": 39.9465,
-      "lng": 32.853,
-      "condition": "Roman baths in Ankara, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Baths_of_Ankara",
-      "notability": 41,
+      "lat": 39.941667,
+      "lng": 32.865,
+      "condition": "Castle in Ankara, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ankara_Castle",
+      "notability": 51,
       "themes": [
         "historic"
       ],
       "location": "Ankara, Central Anatolia",
-      "summary": "Roman Baths of Ankara — Roman baths in Ankara, Turkey."
-    },
-    {
-      "id": "ankara-sar-yar-dam",
-      "name": "Sarıyar Dam",
-      "built": 1956,
-      "yearDisplay": "1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 40.04,
-      "lng": 31.4143,
-      "condition": "Gravity dam in Ankara, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarıyar_Dam",
-      "notability": 32,
-      "themes": [],
-      "location": "Ankara, Central Anatolia",
-      "summary": "Sarıyar Dam — Gravity dam in Ankara, Turkey."
+      "summary": "Ankara Castle — Castle in Ankara, Turkey."
     },
     {
       "id": "ankara-temple-of-augustus-in-ankara",
@@ -158,6 +80,46 @@
       "aliases": "Temple of Augustus and Rome",
       "location": "Ankara, Central Anatolia",
       "summary": "Temple of Augustus in Ankara — Historic temple in Ankara, Turkey."
+    },
+    {
+      "id": "ankara-roman-baths-of-ankara",
+      "name": "Roman Baths of Ankara",
+      "built": 250,
+      "yearDisplay": "3rd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 39.9465,
+      "lng": 32.853,
+      "condition": "Roman baths in Ankara, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Baths_of_Ankara",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ankara, Central Anatolia",
+      "summary": "Roman Baths of Ankara — Roman baths in Ankara, Turkey."
+    },
+    {
+      "id": "ankara-aslanhane-mosque",
+      "name": "Aslanhane Mosque",
+      "built": 1290,
+      "yearDisplay": "1290",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 39.936667,
+      "lng": 32.865278,
+      "condition": "Mosque in Ankara, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aslanhane_Mosque",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Ankara, Central Anatolia",
+      "summary": "Aslanhane Mosque — Mosque in Ankara, Turkey."
     },
     {
       "id": "ankara-museum-of-anatolian-civilizations",
@@ -375,6 +337,24 @@
       "notability": 90
     },
     {
+      "id": "ankara-sar-yar-dam",
+      "name": "Sarıyar Dam",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.04,
+      "lng": 31.4143,
+      "condition": "Gravity dam in Ankara, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarıyar_Dam",
+      "notability": 32,
+      "themes": [],
+      "location": "Ankara, Central Anatolia",
+      "summary": "Sarıyar Dam — Gravity dam in Ankara, Turkey."
+    },
+    {
       "id": "ankara-hirfanl-dam",
       "name": "Hirfanlı Dam",
       "built": 1959,
@@ -487,6 +467,26 @@
       "summary": "Atakule — Observation tower and shopping mall in Ankara, Turkey."
     },
     {
+      "id": "ankara-ankara-arena",
+      "name": "Ankara Arena",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.937847,
+      "lng": 32.843896,
+      "condition": "Event location in Ankara, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ankara_Arena",
+      "notability": 46,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Ankara, Central Anatolia",
+      "summary": "Ankara Arena — Event location in Ankara, Turkey."
+    },
+    {
       "id": "ankara-presidential-complex-of-turkey",
       "name": "Presidential Complex of Turkey",
       "built": 2014,
@@ -561,6 +561,26 @@
       "themes": [],
       "location": "Ankara, Central Anatolia",
       "summary": "Nation's Library — Library in Ankara, Turkey."
+    },
+    {
+      "id": "ankara-new-ankara-stadium",
+      "name": "New Ankara Stadium",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 39.94028,
+      "lng": 32.84583,
+      "location": "Ankara, Central Anatolia",
+      "condition": "Football stadium in Ankara, Turkey",
+      "summary": "New Ankara Stadium — Football stadium in Ankara, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Ankara_Stadium",
+      "notability": 38
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "shandong",
   "name": "Shandong",
   "nation": "East China",
-  "tagline": "East China · 34 Notable Landmarks",
+  "tagline": "East China · 37 Notable Landmarks",
   "bbox": [
     114.8342,
     34.3972,
@@ -38,6 +38,26 @@
       ],
       "location": "Shandong, East China",
       "summary": "Yinqueshan Han Slips — Ancient Chinese writings in Shandong, China."
+    },
+    {
+      "id": "shandong-wu-family-shrines",
+      "name": "Wu Family Shrines",
+      "built": 151,
+      "yearDisplay": "151",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 35.283046,
+      "lng": 116.34249,
+      "condition": "Archaeological site in Shandong, People's Republic of China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wu_Family_Shrines",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Wu Family Shrines — Archaeological site in Shandong, People's Republic of China."
     },
     {
       "id": "shandong-lingyan-temple",
@@ -78,6 +98,46 @@
       ],
       "location": "Shandong, East China",
       "summary": "Four Gates Pagoda — Pagoda in Shandong, China."
+    },
+    {
+      "id": "shandong-dai-temple",
+      "name": "Dai Temple",
+      "built": 1008,
+      "yearDisplay": "1008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.195,
+      "lng": 117.125,
+      "condition": "Temple in Tai'an, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dai_Temple",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Dai Temple — Temple in Tai'an, Shandong, China."
+    },
+    {
+      "id": "shandong-jinan-great-southern-mosque",
+      "name": "Jinan Great Southern Mosque",
+      "built": 1295,
+      "yearDisplay": "1295",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 36.658483,
+      "lng": 117.003669,
+      "condition": "Mosque in Jinan, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinan_Great_Southern_Mosque",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Jinan Great Southern Mosque — Mosque in Jinan, Shandong, China."
     },
     {
       "id": "shandong-ancient-linzi",
@@ -161,26 +221,6 @@
       "summary": "Chengziya — Chinese archaeological site in Shandong, China."
     },
     {
-      "id": "shandong-dai-temple",
-      "name": "Dai Temple",
-      "built": 1008,
-      "yearDisplay": "1008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 36.195,
-      "lng": 117.125,
-      "condition": "Temple in Tai'an, Shandong, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dai_Temple",
-      "notability": 32,
-      "themes": [
-        "historic"
-      ],
-      "location": "Shandong, East China",
-      "summary": "Dai Temple — Temple in Tai'an, Shandong, China."
-    },
-    {
       "id": "shandong-daminghu",
       "name": "Daminghu",
       "built": 1850,
@@ -221,45 +261,6 @@
       ],
       "location": "Shandong, East China",
       "summary": "Great Wall of Qi — Oldest existing Great Wall in Shandong, China."
-    },
-    {
-      "id": "shandong-greenland-shandong-international-financial-center",
-      "name": "Greenland Shandong International Financial Center",
-      "built": 2025,
-      "yearDisplay": "2025",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 36.669611,
-      "lng": 117.097861,
-      "condition": "Under-construction skyscraper in Jinan, Shandong, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shandong_IFC",
-      "notability": 33,
-      "themes": [],
-      "aliases": "Shandong IFC",
-      "location": "Shandong, East China",
-      "summary": "Greenland Shandong International Financial Center — Under-construction skyscraper in Jinan, Shandong, China."
-    },
-    {
-      "id": "shandong-jinan-great-southern-mosque",
-      "name": "Jinan Great Southern Mosque",
-      "built": 1295,
-      "yearDisplay": "1295",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 36.658483,
-      "lng": 117.003669,
-      "condition": "Mosque in Jinan, Shandong, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinan_Great_Southern_Mosque",
-      "notability": 40,
-      "themes": [
-        "historic"
-      ],
-      "location": "Shandong, East China",
-      "summary": "Jinan Great Southern Mosque — Mosque in Jinan, Shandong, China."
     },
     {
       "id": "shandong-kong-family-mansion",
@@ -365,26 +366,6 @@
       "summary": "Qingdao International Sailing Centre — Sailing venue in Qingdao, Shandong, China."
     },
     {
-      "id": "shandong-qingdao-youth-football-stadium",
-      "name": "Qingdao Youth Football Stadium",
-      "built": 2023,
-      "yearDisplay": "2023",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 36.281512,
-      "lng": 120.409792,
-      "condition": "Football stadium in Qingdao, Shandong, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qingdao_Youth_Football_Stadium",
-      "notability": 36,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Shandong, East China",
-      "summary": "Qingdao Youth Football Stadium — Football stadium in Qingdao, Shandong, China."
-    },
-    {
       "id": "shandong-temple-and-cemetery-of-confucius-and-the-kong-family-mansion",
       "name": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu",
       "built": 1850,
@@ -465,26 +446,6 @@
       ],
       "location": "Shandong, East China",
       "summary": "Weixian Internment Camp — WW2 Japanese internment camp for enemy civilians in Shandong, China."
-    },
-    {
-      "id": "shandong-wu-family-shrines",
-      "name": "Wu Family Shrines",
-      "built": 151,
-      "yearDisplay": "151",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 35.283046,
-      "lng": 116.34249,
-      "condition": "Archaeological site in Shandong, People's Republic of China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wu_Family_Shrines",
-      "notability": 40,
-      "themes": [
-        "historic"
-      ],
-      "location": "Shandong, East China",
-      "summary": "Wu Family Shrines — Archaeological site in Shandong, People's Republic of China."
     },
     {
       "id": "shandong-sacred-heart-cathedral-q2615258",
@@ -703,6 +664,105 @@
       "themes": [],
       "location": "Shandong, East China",
       "summary": "Greenland Puli Center — Supertall skyscraper in Jinan, Shandong, China."
+    },
+    {
+      "id": "shandong-qingdao-youth-football-stadium",
+      "name": "Qingdao Youth Football Stadium",
+      "built": 2023,
+      "yearDisplay": "2023",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.281512,
+      "lng": 120.409792,
+      "condition": "Football stadium in Qingdao, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qingdao_Youth_Football_Stadium",
+      "notability": 36,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Shandong, East China",
+      "summary": "Qingdao Youth Football Stadium — Football stadium in Qingdao, Shandong, China."
+    },
+    {
+      "id": "shandong-greenland-shandong-international-financial-center",
+      "name": "Greenland Shandong International Financial Center",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 36.669611,
+      "lng": 117.097861,
+      "condition": "Under-construction skyscraper in Jinan, Shandong, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shandong_IFC",
+      "notability": 33,
+      "themes": [],
+      "aliases": "Shandong IFC",
+      "location": "Shandong, East China",
+      "summary": "Greenland Shandong International Financial Center — Under-construction skyscraper in Jinan, Shandong, China."
+    },
+    {
+      "id": "shandong-second-qingdao-jiaozhou-bay-tunnel",
+      "name": "Second Qingdao Jiaozhou Bay Tunnel",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 36.04569,
+      "lng": 120.22831,
+      "location": "Shandong, East China",
+      "condition": "Under construction tunnel in Qingdao, China",
+      "summary": "Second Qingdao Jiaozhou Bay Tunnel — Under construction tunnel in Qingdao, Shandong, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Qingdao_Jiaozhou_Bay_Tunnel",
+      "notability": 15
+    },
+    {
+      "id": "shandong-yellow-river-sports-center",
+      "name": "Yellow River Sports Center",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 36.80831,
+      "lng": 117.09531,
+      "location": "Shandong, East China",
+      "condition": "Sports venue in Jinan, Shandong, China",
+      "summary": "Yellow River Sports Center — Sports venue in Jinan, Shandong, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellow_River_Sports_Center",
+      "notability": 27
+    },
+    {
+      "id": "shandong-zhaoyuan-nuclear-power-plant",
+      "name": "Zhaoyuan Nuclear Power Plant",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 37.4871,
+      "lng": 120.3453,
+      "location": "Shandong, East China",
+      "condition": "Nuclear plant in Shandong, China",
+      "summary": "Zhaoyuan Nuclear Power Plant — Nuclear plant in Shandong, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhaoyuan_Nuclear_Power_Plant",
+      "notability": 25
     }
   ]
 }

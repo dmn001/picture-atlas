@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "niger-gobero",
+      "name": "Gobero",
+      "built": -8000,
+      "yearDisplay": "c. 8000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 16.915017,
+      "lng": 9.496108,
+      "location": "Niger, Africa",
+      "condition": "Archaeological site in Niger",
+      "summary": "Gobero — Archaeological site in Niger.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gobero",
+      "notability": 37
+    },
+    {
       "id": "niger-great-mosque-of-agadez",
       "name": "Great Mosque of Agadez",
       "aliases": "Agadez Mosque",
@@ -162,26 +182,6 @@
       "notability": 39
     },
     {
-      "id": "niger-gobero",
-      "name": "Gobero",
-      "built": -8000,
-      "yearDisplay": "c. 8000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 16.915017,
-      "lng": 9.496108,
-      "location": "Niger, Africa",
-      "condition": "Archaeological site in Niger",
-      "summary": "Gobero — Archaeological site in Niger.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gobero",
-      "notability": 37
-    },
-    {
       "id": "niger-imouraren-uranium-mine",
       "name": "Imouraren uranium mine",
       "aliases": "Imouraren mine",
@@ -199,26 +199,6 @@
       "summary": "Imouraren uranium mine — Uranium mine in Niger.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Imouraren_mine",
       "notability": 22
-    },
-    {
-      "id": "niger-madama",
-      "name": "Madama",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 21.949392,
-      "lng": 13.651518,
-      "location": "Niger, Africa",
-      "condition": "Military outpost in Niger, bordering Libya",
-      "summary": "Madama — Military outpost in Niger, bordering Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Madama",
-      "notability": 35
     },
     {
       "id": "niger-marandet",
@@ -240,25 +220,6 @@
       "summary": "Marandet — Village in Niger.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marendet",
       "notability": 19
-    },
-    {
-      "id": "niger-our-lady-of-lourdes-cathedral",
-      "name": "Our Lady of Lourdes Cathedral",
-      "aliases": "Our Lady of Lourdes Cathedral, Maradi",
-      "built": 1954,
-      "yearDisplay": "1954",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 13.492064,
-      "lng": 7.104496,
-      "location": "Niger, Africa",
-      "condition": "Church in Maradi",
-      "summary": "Our Lady of Lourdes Cathedral — Church in Maradi, Niger.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Cathedral,_Maradi",
-      "notability": 13
     },
     {
       "id": "niger-presidential-palace-of-niger",
@@ -420,6 +381,26 @@
       "summary": "Historic Center of Agadez — World Heritage Site in Agadez, Niger."
     },
     {
+      "id": "niger-madama",
+      "name": "Madama",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 21.949392,
+      "lng": 13.651518,
+      "location": "Niger, Africa",
+      "condition": "Military outpost in Niger, bordering Libya",
+      "summary": "Madama — Military outpost in Niger, bordering Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Madama",
+      "notability": 35
+    },
+    {
       "id": "niger-our-lady-of-perpetual-help-cathedral",
       "name": "Our Lady of Perpetual Help Cathedral",
       "aliases": "Our Lady of Perpetual Help Cathedral, Niamey",
@@ -517,6 +498,25 @@
       "summary": "Tadres Reserve — Landscape in Niger.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tadres_Reserve",
       "notability": 15
+    },
+    {
+      "id": "niger-our-lady-of-lourdes-cathedral",
+      "name": "Our Lady of Lourdes Cathedral",
+      "aliases": "Our Lady of Lourdes Cathedral, Maradi",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 13.492064,
+      "lng": 7.104496,
+      "location": "Niger, Africa",
+      "condition": "Church in Maradi",
+      "summary": "Our Lady of Lourdes Cathedral — Church in Maradi, Niger.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes_Cathedral,_Maradi",
+      "notability": 13
     },
     {
       "id": "niger-w-national-park",
@@ -677,24 +677,6 @@
       "notability": 33
     },
     {
-      "id": "niger-kandadji-dam",
-      "name": "Kandadji Dam",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 14.61281,
-      "lng": 0.98711,
-      "location": "Niger, Africa",
-      "condition": "Dam in Niger",
-      "summary": "Kandadji Dam — Dam in Niger.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandadji_Dam",
-      "notability": 26
-    },
-    {
       "id": "niger-termit-and-tin-toumma-reserve",
       "name": "Termit and Tin-Toumma Reserve",
       "aliases": "Termit Massif Reserve",
@@ -732,6 +714,26 @@
       "summary": "Djibo Bakary Bridge — Road bridge in Niger.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Djibo_Bakary_Bridge",
       "notability": 13
+    },
+    {
+      "id": "niger-kandadji-dam",
+      "name": "Kandadji Dam",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 14.61281,
+      "lng": 0.98711,
+      "location": "Niger, Africa",
+      "condition": "Dam in Niger",
+      "summary": "Kandadji Dam — Dam in Niger.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandadji_Dam",
+      "notability": 26
     }
   ]
 }

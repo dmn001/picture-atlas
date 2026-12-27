@@ -63,25 +63,25 @@
   ],
   "landmarks": [
     {
-      "id": "new-york-trinity-church",
-      "name": "Trinity Church",
-      "built": 1846,
-      "yearDisplay": "1846",
+      "id": "new-york-wall-street",
+      "name": "Wall Street",
+      "built": 1650,
+      "yearDisplay": "17th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "frontier",
-      "lat": 40.70801,
-      "lng": -74.01221,
+      "era": "colonial",
+      "lat": 40.706185,
+      "lng": -74.009107,
       "location": "New York, Northeast",
-      "condition": "Episcopal parish church in Manhattan, New York, United States",
-      "summary": "Trinity Church — Episcopal parish church in Manhattan, New York, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan)",
-      "notability": 81
+      "condition": "Street in Manhattan, New York, USA",
+      "summary": "Wall Street — Street in Manhattan, New York, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wall_Street",
+      "notability": 130
     },
     {
       "id": "new-york-fort-ticonderoga",
@@ -249,6 +249,26 @@
       "notability": 51
     },
     {
+      "id": "new-york-erie-canal",
+      "name": "Erie Canal",
+      "built": 1825,
+      "yearDisplay": "1825",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 43.022273,
+      "lng": -78.880832,
+      "location": "New York, Northeast",
+      "condition": "Canal in New York State",
+      "summary": "Erie Canal — Canal in New York State.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Erie_Canal",
+      "notability": 112
+    },
+    {
       "id": "new-york-washington-square-park",
       "name": "Washington Square Park",
       "built": 1827,
@@ -270,395 +290,6 @@
       "notability": 65
     },
     {
-      "id": "new-york-bryant-park",
-      "name": "Bryant Park",
-      "built": 1842,
-      "yearDisplay": "1842",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 40.753806,
-      "lng": -73.983611,
-      "location": "New York, Northeast",
-      "condition": "Public park in Manhattan, New York City, USA",
-      "summary": "Bryant Park — Public park in Manhattan, New York City, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bryant_Park",
-      "notability": 62
-    },
-    {
-      "id": "new-york-sleepy-hollow-cemetery",
-      "name": "Sleepy Hollow Cemetery",
-      "built": 1849,
-      "yearDisplay": "1849",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 41.096944,
-      "lng": -73.860278,
-      "location": "New York, Northeast",
-      "condition": "Cemetery in Sleepy Hollow, New York",
-      "summary": "Sleepy Hollow Cemetery — Cemetery in Sleepy Hollow, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sleepy_Hollow_Cemetery",
-      "notability": 53
-    },
-    {
-      "id": "new-york-111-west-57th-street",
-      "name": "111 West 57th Street",
-      "built": 2022,
-      "yearDisplay": "2022",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 40.764889,
-      "lng": -73.9775,
-      "location": "New York, Northeast",
-      "condition": "Residential skyscraper in Manhattan, New York",
-      "summary": "111 West 57th Street — Residential skyscraper in Manhattan, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/111_West_57th_Street",
-      "notability": 69
-    },
-    {
-      "id": "new-york-2-world-trade-center",
-      "name": "2 World Trade Center",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.712222,
-      "lng": -74.011111,
-      "location": "New York, Northeast",
-      "condition": "Unfinished office building at the rebuilt World Trade Center in Manhattan, New York City",
-      "summary": "2 World Trade Center — Unfinished office building at the rebuilt World Trade Center in Manhattan, New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/2_World_Trade_Center",
-      "notability": 73
-    },
-    {
-      "id": "new-york-33-thomas-street",
-      "name": "33 Thomas Street",
-      "built": 1974,
-      "yearDisplay": "1974",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 40.71654,
-      "lng": -74.00592,
-      "location": "New York, Northeast",
-      "condition": "Skyscraper in Manhattan, New York, US",
-      "summary": "33 Thomas Street — Skyscraper in Manhattan, New York, US.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/33_Thomas_Street",
-      "notability": 62
-    },
-    {
-      "id": "new-york-andrew-carnegie-mansion",
-      "name": "Andrew Carnegie Mansion",
-      "built": 1902,
-      "yearDisplay": "1899–1902",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 40.784444,
-      "lng": -73.957778,
-      "location": "New York, Northeast",
-      "condition": "Historic house in Manhattan, New York",
-      "summary": "Andrew Carnegie Mansion — Historic house in Manhattan, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Andrew_Carnegie_Mansion",
-      "notability": 52
-    },
-    {
-      "id": "new-york-boldt-castle",
-      "name": "Boldt Castle",
-      "built": 1904,
-      "yearDisplay": "1904",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 44.3445,
-      "lng": -75.9226,
-      "location": "New York, Northeast",
-      "condition": "House",
-      "summary": "Boldt Castle — House in New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boldt_Castle",
-      "notability": 50
-    },
-    {
-      "id": "new-york-brill-building",
-      "name": "Brill Building",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 40.7611,
-      "lng": -73.9845,
-      "location": "New York, Northeast",
-      "condition": "Office building in New York City",
-      "summary": "Brill Building — Office building in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brill_Building",
-      "notability": 58
-    },
-    {
-      "id": "new-york-broadway",
-      "name": "Broadway",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 40.770139,
-      "lng": -73.982069,
-      "location": "New York, Northeast",
-      "condition": "Road in New York City and Westchester County, New York, United States",
-      "summary": "Broadway — Road in New York City and Westchester County, New York, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broadway_(Manhattan)",
-      "notability": 105
-    },
-    {
-      "id": "new-york-brookfield-place",
-      "name": "Brookfield Place",
-      "built": 1988,
-      "yearDisplay": "1983–1988",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 40.712778,
-      "lng": -74.015278,
-      "location": "New York, Northeast",
-      "condition": "Office complex in New York City",
-      "summary": "Brookfield Place — Office complex in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brookfield_Place_(New_York_City)",
-      "notability": 60
-    },
-    {
-      "id": "new-york-brooklyn-bridge",
-      "name": "Brooklyn Bridge",
-      "built": 1883,
-      "yearDisplay": "1883",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 40.705667,
-      "lng": -73.996333,
-      "location": "New York, Northeast",
-      "condition": "Bridge in New York City, crossing the East River",
-      "summary": "Brooklyn Bridge — Bridge in New York City, crossing the East River.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
-      "notability": 140
-    },
-    {
-      "id": "new-york-brooklyn-tower",
-      "name": "Brooklyn Tower",
-      "built": 2022,
-      "yearDisplay": "2022",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 40.690556,
-      "lng": -73.982222,
-      "location": "New York, Northeast",
-      "condition": "Skyscraper in Brooklyn, New York",
-      "summary": "Brooklyn Tower — Skyscraper in Brooklyn, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brooklyn_Tower",
-      "notability": 53
-    },
-    {
-      "id": "new-york-citi-field",
-      "name": "Citi Field",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.756986,
-      "lng": -73.845783,
-      "location": "New York, Northeast",
-      "condition": "Baseball stadium in Queens, New York City, USA",
-      "summary": "Citi Field — Baseball stadium in Queens, New York City, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citi_Field",
-      "notability": 67
-    },
-    {
-      "id": "new-york-daily-news-building",
-      "name": "Daily News Building",
-      "built": 1930,
-      "yearDisplay": "1930",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 40.7495,
-      "lng": -73.9735,
-      "location": "New York, Northeast",
-      "condition": "Office skyscraper in Manhattan, New York",
-      "summary": "Daily News Building — Office skyscraper in Manhattan, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daily_News_Building",
-      "notability": 55
-    },
-    {
-      "id": "new-york-erie-canal",
-      "name": "Erie Canal",
-      "built": 1825,
-      "yearDisplay": "1825",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 43.022273,
-      "lng": -78.880832,
-      "location": "New York, Northeast",
-      "condition": "Canal in New York State",
-      "summary": "Erie Canal — Canal in New York State.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Erie_Canal",
-      "notability": 112
-    },
-    {
-      "id": "new-york-fraunces-tavern-building",
-      "name": "Fraunces Tavern building",
-      "built": 1907,
-      "yearDisplay": "1907",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 40.70339,
-      "lng": -74.01132,
-      "location": "New York, Northeast",
-      "condition": "Historic Manhattan building now housing a bar, restaurant, and museum",
-      "summary": "Fraunces Tavern building — Historic Manhattan building now housing a bar, restaurant, and museum in New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fraunces_Tavern",
-      "notability": 53
-    },
-    {
-      "id": "new-york-hearst-tower",
-      "name": "Hearst Tower",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 40.766556,
-      "lng": -73.983611,
-      "location": "New York, Northeast",
-      "condition": "Office skyscraper in Manhattan, New York City, USA",
-      "summary": "Hearst Tower — Office skyscraper in Manhattan, New York City, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hearst_Tower_(Manhattan)",
-      "notability": 65
-    },
-    {
-      "id": "new-york-hotel-chelsea",
-      "name": "Hotel Chelsea",
-      "built": 1884,
-      "yearDisplay": "1884",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 40.744444,
-      "lng": -73.996944,
-      "location": "New York, Northeast",
-      "condition": "Hotel in Manhattan, New York City",
-      "summary": "Hotel Chelsea — Hotel in Manhattan, New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Chelsea",
-      "notability": 78
-    },
-    {
-      "id": "new-york-kykuit",
-      "name": "Kykuit",
-      "built": 1913,
-      "yearDisplay": "1913",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 41.089722,
-      "lng": -73.844444,
-      "location": "New York, Northeast",
-      "condition": "Historic house in New York, United States",
-      "summary": "Kykuit — Historic house in New York, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kykuit",
-      "notability": 57
-    },
-    {
-      "id": "new-york-lever-house",
-      "name": "Lever House",
-      "built": 1952,
-      "yearDisplay": "1952",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 40.759722,
-      "lng": -73.972778,
-      "location": "New York, Northeast",
-      "condition": "Office building in Manhattan, New York",
-      "summary": "Lever House — Office building in Manhattan, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lever_House",
-      "notability": 57
-    },
-    {
       "id": "new-york-madison-avenue",
       "name": "Madison Avenue",
       "built": 1836,
@@ -678,241 +309,6 @@
       "summary": "Madison Avenue — Avenue in Manhattan, New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Madison_Avenue",
       "notability": 73
-    },
-    {
-      "id": "new-york-madison-square-garden",
-      "name": "Madison Square Garden",
-      "built": 1968,
-      "yearDisplay": "1968",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.750501,
-      "lng": -73.993453,
-      "location": "New York, Northeast",
-      "condition": "Multi-purpose indoor arena in New York City, located in Midtown Manhattan between 7th and 8th Avenues from 31st to 33rd Streets",
-      "summary": "Madison Square Garden — Multi-purpose indoor arena in New York City, located in Midtown Manhattan between 7th and 8th Avenues from 31st to 33rd Streets.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Madison_Square_Garden",
-      "notability": 107
-    },
-    {
-      "id": "new-york-metropolitan-opera-house",
-      "name": "Metropolitan Opera House",
-      "built": 1966,
-      "yearDisplay": "1966",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.7728,
-      "lng": -73.9842,
-      "location": "New York, Northeast",
-      "condition": "Opera house in Manhattan, New York",
-      "summary": "Metropolitan Opera House — Opera house in Manhattan, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metropolitan_Opera_House_(Lincoln_Center)",
-      "notability": 52
-    },
-    {
-      "id": "new-york-one-worldwide-plaza",
-      "name": "One Worldwide Plaza",
-      "built": 1989,
-      "yearDisplay": "1989",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 40.762222,
-      "lng": -73.986944,
-      "location": "New York, Northeast",
-      "condition": "Skyscraper in New York City",
-      "summary": "One Worldwide Plaza — Skyscraper in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Worldwide_Plaza",
-      "notability": 55
-    },
-    {
-      "id": "new-york-park-avenue",
-      "name": "Park Avenue",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "frontier",
-      "lat": 40.7786,
-      "lng": -73.9584,
-      "location": "New York, Northeast",
-      "condition": "North–south avenue in Manhattan and the Bronx, New York",
-      "summary": "Park Avenue — North–south avenue in Manhattan and the Bronx, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Park_Avenue",
-      "notability": 67
-    },
-    {
-      "id": "new-york-puck-building",
-      "name": "Puck Building",
-      "built": 1886,
-      "yearDisplay": "1885–1886",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 40.724722,
-      "lng": -73.995278,
-      "location": "New York, Northeast",
-      "condition": "Building in New York city",
-      "summary": "Puck Building — Building in New York city.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puck_Building",
-      "notability": 51
-    },
-    {
-      "id": "new-york-queensboro-bridge",
-      "name": "Queensboro Bridge",
-      "built": 1909,
-      "yearDisplay": "1909",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.756944,
-      "lng": -73.954722,
-      "location": "New York, Northeast",
-      "condition": "Bridge in New York City",
-      "summary": "Queensboro Bridge — Bridge in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queensboro_Bridge",
-      "notability": 76
-    },
-    {
-      "id": "new-york-ralph-wilson-stadium",
-      "name": "Ralph Wilson Stadium",
-      "built": 1973,
-      "yearDisplay": "1973",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 42.773611,
-      "lng": -78.786944,
-      "location": "New York, Northeast",
-      "condition": "Stadium in Orchard Park, NY",
-      "summary": "Ralph Wilson Stadium — Stadium in Orchard Park, NY, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ralph_Wilson_Stadium",
-      "notability": 67
-    },
-    {
-      "id": "new-york-sixth-avenue",
-      "name": "Sixth Avenue",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "frontier",
-      "lat": 40.742778,
-      "lng": -73.992778,
-      "location": "New York, Northeast",
-      "condition": "Avenue in Manhattan",
-      "summary": "Sixth Avenue — Avenue in Manhattan, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sixth_Avenue",
-      "notability": 60
-    },
-    {
-      "id": "new-york-south-street-seaport",
-      "name": "South Street Seaport",
-      "built": 1983,
-      "yearDisplay": "1983",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.7061,
-      "lng": -74.0033,
-      "location": "New York, Northeast",
-      "condition": "Historic location in Manhattan",
-      "summary": "South Street Seaport — Historic location in Manhattan, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/South_Street_Seaport",
-      "notability": 54
-    },
-    {
-      "id": "new-york-tudor-city",
-      "name": "Tudor City",
-      "built": 1927,
-      "yearDisplay": "1927",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 40.748889,
-      "lng": -73.970833,
-      "location": "New York, Northeast",
-      "condition": "Apartment complex in New York City",
-      "summary": "Tudor City — Apartment complex in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tudor_City",
-      "notability": 52
-    },
-    {
-      "id": "new-york-u-thant-island",
-      "name": "U Thant Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 40.746597,
-      "lng": -73.964386,
-      "location": "New York, Northeast",
-      "condition": "Islet on East River in Manhattan, New York, United States",
-      "summary": "U Thant Island — Islet on East River in Manhattan, New York, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/U_Thant_Island",
-      "notability": 53
-    },
-    {
-      "id": "new-york-uss-the-sullivans",
-      "name": "USS The Sullivans",
-      "built": 1943,
-      "yearDisplay": "1943",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 42.8777,
-      "lng": -78.8806,
-      "location": "New York, Northeast",
-      "condition": "1943 Fletcher-class destroyer",
-      "summary": "USS The Sullivans — 1943 Fletcher-class destroyer in New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_The_Sullivans_(DD-537)",
-      "notability": 55
     },
     {
       "id": "new-york-union-square",
@@ -937,91 +333,10 @@
       "notability": 73
     },
     {
-      "id": "new-york-wall-street",
-      "name": "Wall Street",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "colonial",
-      "lat": 40.706185,
-      "lng": -74.009107,
-      "location": "New York, Northeast",
-      "condition": "Street in Manhattan, New York, USA",
-      "summary": "Wall Street — Street in Manhattan, New York, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wall_Street",
-      "notability": 130
-    },
-    {
-      "id": "new-york-watkins-glen-international",
-      "name": "Watkins Glen International",
-      "built": 1956,
-      "yearDisplay": "1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 42.336944,
-      "lng": -76.927222,
-      "location": "New York, Northeast",
-      "condition": "Motorsport track in the United States",
-      "summary": "Watkins Glen International — Motorsport track in New York, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Watkins_Glen_International",
-      "notability": 63
-    },
-    {
-      "id": "new-york-williamsburg-bridge",
-      "name": "Williamsburg Bridge",
-      "built": 1903,
-      "yearDisplay": "1903",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.713,
-      "lng": -73.97,
-      "location": "New York, Northeast",
-      "condition": "Bridge in New York City",
-      "summary": "Williamsburg Bridge — Bridge in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Williamsburg_Bridge",
-      "notability": 76
-    },
-    {
-      "id": "new-york-yankee-stadium",
-      "name": "Yankee Stadium",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 40.829569,
-      "lng": -73.926392,
-      "location": "New York, Northeast",
-      "condition": "Baseball stadium in the Bronx, New York City, USA",
-      "summary": "Yankee Stadium — Baseball stadium in the Bronx, New York City, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yankee_Stadium",
-      "notability": 80
-    },
-    {
-      "id": "new-york-central-park",
-      "name": "Central Park",
-      "built": 1876,
-      "yearDisplay": "1857–1876",
+      "id": "new-york-bryant-park",
+      "name": "Bryant Park",
+      "built": 1842,
+      "yearDisplay": "1842",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -1030,13 +345,130 @@
         "attraction"
       ],
       "era": "frontier",
-      "lat": 40.7825,
-      "lng": -73.966111,
+      "lat": 40.753806,
+      "lng": -73.983611,
       "location": "New York, Northeast",
-      "condition": "Public park at the center of Manhattan in New York City, New York, United States",
-      "summary": "Central Park — Public park at the center of Manhattan in New York City, New York, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Park",
-      "notability": 144
+      "condition": "Public park in Manhattan, New York City, USA",
+      "summary": "Bryant Park — Public park in Manhattan, New York City, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bryant_Park",
+      "notability": 62
+    },
+    {
+      "id": "new-york-trinity-church",
+      "name": "Trinity Church",
+      "built": 1846,
+      "yearDisplay": "1846",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.70801,
+      "lng": -74.01221,
+      "location": "New York, Northeast",
+      "condition": "Episcopal parish church in Manhattan, New York, United States",
+      "summary": "Trinity Church — Episcopal parish church in Manhattan, New York, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan)",
+      "notability": 81
+    },
+    {
+      "id": "new-york-sleepy-hollow-cemetery",
+      "name": "Sleepy Hollow Cemetery",
+      "built": 1849,
+      "yearDisplay": "1849",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 41.096944,
+      "lng": -73.860278,
+      "location": "New York, Northeast",
+      "condition": "Cemetery in Sleepy Hollow, New York",
+      "summary": "Sleepy Hollow Cemetery — Cemetery in Sleepy Hollow, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sleepy_Hollow_Cemetery",
+      "notability": 53
+    },
+    {
+      "id": "new-york-broadway",
+      "name": "Broadway",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.770139,
+      "lng": -73.982069,
+      "location": "New York, Northeast",
+      "condition": "Road in New York City and Westchester County, New York, United States",
+      "summary": "Broadway — Road in New York City and Westchester County, New York, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Broadway_(Manhattan)",
+      "notability": 105
+    },
+    {
+      "id": "new-york-park-avenue",
+      "name": "Park Avenue",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "frontier",
+      "lat": 40.7786,
+      "lng": -73.9584,
+      "location": "New York, Northeast",
+      "condition": "North–south avenue in Manhattan and the Bronx, New York",
+      "summary": "Park Avenue — North–south avenue in Manhattan and the Bronx, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Park_Avenue",
+      "notability": 67
+    },
+    {
+      "id": "new-york-sixth-avenue",
+      "name": "Sixth Avenue",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "frontier",
+      "lat": 40.742778,
+      "lng": -73.992778,
+      "location": "New York, Northeast",
+      "condition": "Avenue in Manhattan",
+      "summary": "Sixth Avenue — Avenue in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sixth_Avenue",
+      "notability": 60
+    },
+    {
+      "id": "new-york-u-thant-island",
+      "name": "U Thant Island",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.746597,
+      "lng": -73.964386,
+      "location": "New York, Northeast",
+      "condition": "Islet on East River in Manhattan, New York, United States",
+      "summary": "U Thant Island — Islet on East River in Manhattan, New York, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/U_Thant_Island",
+      "notability": 53
     },
     {
       "id": "new-york-st-patrick-s-cathedral",
@@ -1099,27 +531,6 @@
       "summary": "Central Park Zoo — Zoo in New York City, New York, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Park_Zoo",
       "notability": 58
-    },
-    {
-      "id": "new-york-prospect-park",
-      "name": "Prospect Park",
-      "built": 1873,
-      "yearDisplay": "1867–1873",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 40.66143,
-      "lng": -73.97035,
-      "location": "New York, Northeast",
-      "condition": "Public park in Brooklyn, New York City",
-      "summary": "Prospect Park — Public park in Brooklyn, New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prospect_Park_(Brooklyn)",
-      "notability": 73
     },
     {
       "id": "new-york-american-museum-of-natural-history",
@@ -1185,6 +596,27 @@
       "notability": 51
     },
     {
+      "id": "new-york-prospect-park",
+      "name": "Prospect Park",
+      "built": 1873,
+      "yearDisplay": "1867–1873",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.66143,
+      "lng": -73.97035,
+      "location": "New York, Northeast",
+      "condition": "Public park in Brooklyn, New York City",
+      "summary": "Prospect Park — Public park in Brooklyn, New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Prospect_Park_(Brooklyn)",
+      "notability": 73
+    },
+    {
       "id": "new-york-riverside-park",
       "name": "Riverside Park",
       "built": 1874,
@@ -1204,6 +636,89 @@
       "summary": "Riverside Park — Public park on the Upper West Side of the borough of Manhattan in New York City.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Riverside_Park_(Manhattan)",
       "notability": 56
+    },
+    {
+      "id": "new-york-central-park",
+      "name": "Central Park",
+      "built": 1876,
+      "yearDisplay": "1857–1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.7825,
+      "lng": -73.966111,
+      "location": "New York, Northeast",
+      "condition": "Public park at the center of Manhattan in New York City, New York, United States",
+      "summary": "Central Park — Public park at the center of Manhattan in New York City, New York, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Park",
+      "notability": 144
+    },
+    {
+      "id": "new-york-brooklyn-bridge",
+      "name": "Brooklyn Bridge",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.705667,
+      "lng": -73.996333,
+      "location": "New York, Northeast",
+      "condition": "Bridge in New York City, crossing the East River",
+      "summary": "Brooklyn Bridge — Bridge in New York City, crossing the East River.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+      "notability": 140
+    },
+    {
+      "id": "new-york-hotel-chelsea",
+      "name": "Hotel Chelsea",
+      "built": 1884,
+      "yearDisplay": "1884",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 40.744444,
+      "lng": -73.996944,
+      "location": "New York, Northeast",
+      "condition": "Hotel in Manhattan, New York City",
+      "summary": "Hotel Chelsea — Hotel in Manhattan, New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Chelsea",
+      "notability": 78
+    },
+    {
+      "id": "new-york-puck-building",
+      "name": "Puck Building",
+      "built": 1886,
+      "yearDisplay": "1885–1886",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 40.724722,
+      "lng": -73.995278,
+      "location": "New York, Northeast",
+      "condition": "Building in New York city",
+      "summary": "Puck Building — Building in New York city.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puck_Building",
+      "notability": 51
     },
     {
       "id": "new-york-webster-hall",
@@ -1330,28 +845,6 @@
       "notability": 64
     },
     {
-      "id": "new-york-waldorf-astoria-hotel-new-york-n-y",
-      "name": "Waldorf-Astoria Hotel (New York, N.Y.)",
-      "aliases": "Waldorf Astoria New York",
-      "built": 1931,
-      "yearDisplay": "1893–1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.756667,
-      "lng": -73.973889,
-      "location": "New York, Northeast",
-      "condition": "Hotel in New York, United States",
-      "summary": "Waldorf-Astoria Hotel (New York, N.Y.) — Hotel in New York, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waldorf_Astoria_New_York",
-      "notability": 80
-    },
-    {
       "id": "new-york-new-york-public-library",
       "name": "New York Public Library",
       "built": 1895,
@@ -1476,6 +969,26 @@
       "notability": 55
     },
     {
+      "id": "new-york-andrew-carnegie-mansion",
+      "name": "Andrew Carnegie Mansion",
+      "built": 1902,
+      "yearDisplay": "1899–1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.784444,
+      "lng": -73.957778,
+      "location": "New York, Northeast",
+      "condition": "Historic house in Manhattan, New York",
+      "summary": "Andrew Carnegie Mansion — Historic house in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Andrew_Carnegie_Mansion",
+      "notability": 52
+    },
+    {
       "id": "new-york-flatiron-building",
       "name": "Flatiron Building",
       "built": 1902,
@@ -1497,6 +1010,26 @@
       "notability": 109
     },
     {
+      "id": "new-york-williamsburg-bridge",
+      "name": "Williamsburg Bridge",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.713,
+      "lng": -73.97,
+      "location": "New York, Northeast",
+      "condition": "Bridge in New York City",
+      "summary": "Williamsburg Bridge — Bridge in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Williamsburg_Bridge",
+      "notability": 76
+    },
+    {
       "id": "new-york-new-amsterdam-theatre",
       "name": "New Amsterdam Theatre",
       "built": 1903,
@@ -1516,6 +1049,24 @@
       "summary": "New Amsterdam Theatre — Broadway theater in Manhattan, New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Amsterdam_Theatre",
       "notability": 54
+    },
+    {
+      "id": "new-york-boldt-castle",
+      "name": "Boldt Castle",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 44.3445,
+      "lng": -75.9226,
+      "location": "New York, Northeast",
+      "condition": "House",
+      "summary": "Boldt Castle — House in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Boldt_Castle",
+      "notability": 50
     },
     {
       "id": "new-york-hispanic-society-of-america",
@@ -1600,6 +1151,47 @@
       "notability": 118
     },
     {
+      "id": "new-york-the-morgan-library-museum",
+      "name": "The Morgan Library & Museum",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.748803,
+      "lng": -73.981556,
+      "location": "New York, Northeast",
+      "condition": "Library and museum in New York, New York",
+      "summary": "The Morgan Library & Museum — Library and museum in New York, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morgan_Library_&_Museum",
+      "notability": 74
+    },
+    {
+      "id": "new-york-fraunces-tavern-building",
+      "name": "Fraunces Tavern building",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.70339,
+      "lng": -74.01132,
+      "location": "New York, Northeast",
+      "condition": "Historic Manhattan building now housing a bar, restaurant, and museum",
+      "summary": "Fraunces Tavern building — Historic Manhattan building now housing a bar, restaurant, and museum in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fraunces_Tavern",
+      "notability": 53
+    },
+    {
       "id": "new-york-plaza-hotel",
       "name": "Plaza Hotel",
       "built": 1907,
@@ -1619,6 +1211,27 @@
       "summary": "Plaza Hotel — Hotel in Midtown Manhattan, New York City.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_Hotel",
       "notability": 86
+    },
+    {
+      "id": "new-york-queensboro-bridge",
+      "name": "Queensboro Bridge",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.756944,
+      "lng": -73.954722,
+      "location": "New York, Northeast",
+      "condition": "Bridge in New York City",
+      "summary": "Queensboro Bridge — Bridge in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queensboro_Bridge",
+      "notability": 76
     },
     {
       "id": "new-york-metropolitan-life-insurance-company-tower",
@@ -1702,6 +1315,26 @@
       "summary": "Woolworth Building — Skyscraper in Manhattan, New York City, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Woolworth_Building",
       "notability": 97
+    },
+    {
+      "id": "new-york-kykuit",
+      "name": "Kykuit",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 41.089722,
+      "lng": -73.844444,
+      "location": "New York, Northeast",
+      "condition": "Historic house in New York, United States",
+      "summary": "Kykuit — Historic house in New York, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kykuit",
+      "notability": 57
     },
     {
       "id": "new-york-ebbets-field",
@@ -1844,25 +1477,22 @@
       "notability": 55
     },
     {
-      "id": "new-york-the-morgan-library-museum",
-      "name": "The Morgan Library & Museum",
-      "built": 1906,
-      "yearDisplay": "1906",
+      "id": "new-york-tudor-city",
+      "name": "Tudor City",
+      "built": 1927,
+      "yearDisplay": "1927",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
+      "themes": [],
       "era": "industrial",
-      "lat": 40.748803,
-      "lng": -73.981556,
+      "lat": 40.748889,
+      "lng": -73.970833,
       "location": "New York, Northeast",
-      "condition": "Library and museum in New York, New York",
-      "summary": "The Morgan Library & Museum — Library and museum in New York, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Morgan_Library_&_Museum",
-      "notability": 74
+      "condition": "Apartment complex in New York City",
+      "summary": "Tudor City — Apartment complex in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tudor_City",
+      "notability": 52
     },
     {
       "id": "new-york-peace-bridge",
@@ -1885,26 +1515,6 @@
       "notability": 52
     },
     {
-      "id": "new-york-riverside-church",
-      "name": "Riverside Church",
-      "built": 1930,
-      "yearDisplay": "1930",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 40.81178,
-      "lng": -73.96307,
-      "location": "New York, Northeast",
-      "condition": "Church in New York City",
-      "summary": "Riverside Church — Church in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riverside_Church",
-      "notability": 64
-    },
-    {
       "id": "new-york-studio-54",
       "name": "Studio 54",
       "built": 1927,
@@ -1925,25 +1535,22 @@
       "notability": 75
     },
     {
-      "id": "new-york-floyd-bennett-field",
-      "name": "Floyd Bennett Field",
-      "built": 1930,
-      "yearDisplay": "1928–1930",
+      "id": "new-york-hearst-tower",
+      "name": "Hearst Tower",
+      "built": 1928,
+      "yearDisplay": "1928",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
+      "category": "engineering",
+      "themes": [],
       "era": "industrial",
-      "lat": 40.591,
-      "lng": -73.891,
+      "lat": 40.766556,
+      "lng": -73.983611,
       "location": "New York, Northeast",
-      "condition": "Defunct airport in Brooklyn, New York City",
-      "summary": "Floyd Bennett Field — Defunct airport in Brooklyn, New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Floyd_Bennett_Field",
-      "notability": 53
+      "condition": "Office skyscraper in Manhattan, New York City, USA",
+      "summary": "Hearst Tower — Office skyscraper in Manhattan, New York City, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hearst_Tower_(Manhattan)",
+      "notability": 65
     },
     {
       "id": "new-york-new-york-life-building",
@@ -1984,6 +1591,65 @@
       "summary": "Museum of Modern Art — Art museum in Manhattan in New York City, New York, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Modern_Art",
       "notability": 109
+    },
+    {
+      "id": "new-york-daily-news-building",
+      "name": "Daily News Building",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 40.7495,
+      "lng": -73.9735,
+      "location": "New York, Northeast",
+      "condition": "Office skyscraper in Manhattan, New York",
+      "summary": "Daily News Building — Office skyscraper in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daily_News_Building",
+      "notability": 55
+    },
+    {
+      "id": "new-york-riverside-church",
+      "name": "Riverside Church",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.81178,
+      "lng": -73.96307,
+      "location": "New York, Northeast",
+      "condition": "Church in New York City",
+      "summary": "Riverside Church — Church in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riverside_Church",
+      "notability": 64
+    },
+    {
+      "id": "new-york-floyd-bennett-field",
+      "name": "Floyd Bennett Field",
+      "built": 1930,
+      "yearDisplay": "1928–1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.591,
+      "lng": -73.891,
+      "location": "New York, Northeast",
+      "condition": "Defunct airport in Brooklyn, New York City",
+      "summary": "Floyd Bennett Field — Defunct airport in Brooklyn, New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Floyd_Bennett_Field",
+      "notability": 53
     },
     {
       "id": "new-york-40-wall-street",
@@ -2048,6 +1714,48 @@
       "notability": 55
     },
     {
+      "id": "new-york-brill-building",
+      "name": "Brill Building",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.7611,
+      "lng": -73.9845,
+      "location": "New York, Northeast",
+      "condition": "Office building in New York City",
+      "summary": "Brill Building — Office building in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brill_Building",
+      "notability": 58
+    },
+    {
+      "id": "new-york-waldorf-astoria-hotel-new-york-n-y",
+      "name": "Waldorf-Astoria Hotel (New York, N.Y.)",
+      "aliases": "Waldorf Astoria New York",
+      "built": 1931,
+      "yearDisplay": "1893–1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.756667,
+      "lng": -73.973889,
+      "location": "New York, Northeast",
+      "condition": "Hotel in New York, United States",
+      "summary": "Waldorf-Astoria Hotel (New York, N.Y.) — Hotel in New York, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waldorf_Astoria_New_York",
+      "notability": 80
+    },
+    {
       "id": "new-york-330-west-42nd-street",
       "name": "330 West 42nd Street",
       "built": 1931,
@@ -2109,27 +1817,6 @@
       "notability": 184
     },
     {
-      "id": "new-york-rockefeller-center",
-      "name": "Rockefeller Center",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.758611,
-      "lng": -73.979194,
-      "location": "New York, Northeast",
-      "condition": "Mixed-use building complex in New York City, New York, USA",
-      "summary": "Rockefeller Center — Mixed-use building complex in New York City, New York, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rockefeller_Center",
-      "notability": 102
-    },
-    {
       "id": "new-york-whitney-museum-of-american-art",
       "name": "Whitney Museum of American Art",
       "built": 1931,
@@ -2148,6 +1835,27 @@
       "summary": "Whitney Museum of American Art — Art museum in New York City.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Whitney_Museum_of_American_Art",
       "notability": 67
+    },
+    {
+      "id": "new-york-george-washington-bridge",
+      "name": "George Washington Bridge",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.851667,
+      "lng": -73.9525,
+      "location": "New York, Northeast",
+      "condition": "Bridge in New York City",
+      "summary": "George Washington Bridge — Bridge in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Washington_Bridge",
+      "notability": 96
     },
     {
       "id": "new-york-70-pine-street",
@@ -2272,27 +1980,6 @@
       "notability": 58
     },
     {
-      "id": "new-york-solomon-r-guggenheim-museum",
-      "name": "Solomon R. Guggenheim Museum",
-      "built": 1959,
-      "yearDisplay": "1956–1959",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.783056,
-      "lng": -73.958889,
-      "location": "New York, Northeast",
-      "condition": "Art museum in New York, New York",
-      "summary": "Solomon R. Guggenheim Museum — Art museum in New York, New York.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum",
-      "notability": 112
-    },
-    {
       "id": "new-york-the-cloisters",
       "name": "The Cloisters",
       "built": 1938,
@@ -2314,6 +2001,27 @@
       "notability": 67
     },
     {
+      "id": "new-york-rockefeller-center",
+      "name": "Rockefeller Center",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.758611,
+      "lng": -73.979194,
+      "location": "New York, Northeast",
+      "condition": "Mixed-use building complex in New York City, New York, USA",
+      "summary": "Rockefeller Center — Mixed-use building complex in New York City, New York, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rockefeller_Center",
+      "notability": 102
+    },
+    {
       "id": "new-york-flushing-meadows-corona-park",
       "name": "Flushing Meadows–Corona Park",
       "built": 1939,
@@ -2332,6 +2040,27 @@
       "summary": "Flushing Meadows–Corona Park — Large public park in Queens, New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Flushing_Meadows–Corona_Park",
       "notability": 73
+    },
+    {
+      "id": "new-york-uss-the-sullivans",
+      "name": "USS The Sullivans",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.8777,
+      "lng": -78.8806,
+      "location": "New York, Northeast",
+      "condition": "1943 Fletcher-class destroyer",
+      "summary": "USS The Sullivans — 1943 Fletcher-class destroyer in New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_The_Sullivans_(DD-537)",
+      "notability": 55
     },
     {
       "id": "new-york-home-of-franklin-d-roosevelt-national-historic-site",
@@ -2495,6 +2224,26 @@
       "notability": 53
     },
     {
+      "id": "new-york-lever-house",
+      "name": "Lever House",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.759722,
+      "lng": -73.972778,
+      "location": "New York, Northeast",
+      "condition": "Office building in Manhattan, New York",
+      "summary": "Lever House — Office building in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lever_House",
+      "notability": 57
+    },
+    {
       "id": "new-york-headquarters-of-the-united-nations",
       "name": "Headquarters of the United Nations",
       "built": 1952,
@@ -2513,6 +2262,26 @@
       "summary": "Headquarters of the United Nations — Group of buildings in New York City.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations",
       "notability": 91
+    },
+    {
+      "id": "new-york-watkins-glen-international",
+      "name": "Watkins Glen International",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.336944,
+      "lng": -76.927222,
+      "location": "New York, Northeast",
+      "condition": "Motorsport track in the United States",
+      "summary": "Watkins Glen International — Motorsport track in New York, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Watkins_Glen_International",
+      "notability": 63
     },
     {
       "id": "new-york-seagram-building",
@@ -2536,25 +2305,25 @@
       "notability": 78
     },
     {
-      "id": "new-york-george-washington-bridge",
-      "name": "George Washington Bridge",
-      "built": 1931,
-      "yearDisplay": "1931",
+      "id": "new-york-solomon-r-guggenheim-museum",
+      "name": "Solomon R. Guggenheim Museum",
+      "built": 1959,
+      "yearDisplay": "1956–1959",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "industrial",
-      "lat": 40.851667,
-      "lng": -73.9525,
+      "lat": 40.783056,
+      "lng": -73.958889,
       "location": "New York, Northeast",
-      "condition": "Bridge in New York City",
-      "summary": "George Washington Bridge — Bridge in New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Washington_Bridge",
-      "notability": 96
+      "condition": "Art museum in New York, New York",
+      "summary": "Solomon R. Guggenheim Museum — Art museum in New York, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum",
+      "notability": 112
     },
     {
       "id": "new-york-metlife-building",
@@ -2596,6 +2365,46 @@
       "summary": "Unisphere — Steel structure in Queens, New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Unisphere",
       "notability": 70
+    },
+    {
+      "id": "new-york-metropolitan-opera-house",
+      "name": "Metropolitan Opera House",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.7728,
+      "lng": -73.9842,
+      "location": "New York, Northeast",
+      "condition": "Opera house in Manhattan, New York",
+      "summary": "Metropolitan Opera House — Opera house in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metropolitan_Opera_House_(Lincoln_Center)",
+      "notability": 52
+    },
+    {
+      "id": "new-york-madison-square-garden",
+      "name": "Madison Square Garden",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.750501,
+      "lng": -73.993453,
+      "location": "New York, Northeast",
+      "condition": "Multi-purpose indoor arena in New York City, located in Midtown Manhattan between 7th and 8th Avenues from 31st to 33rd Streets",
+      "summary": "Madison Square Garden — Multi-purpose indoor arena in New York City, located in Midtown Manhattan between 7th and 8th Avenues from 31st to 33rd Streets.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+      "notability": 107
     },
     {
       "id": "new-york-general-motors-building",
@@ -2674,6 +2483,44 @@
       "notability": 62
     },
     {
+      "id": "new-york-ralph-wilson-stadium",
+      "name": "Ralph Wilson Stadium",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 42.773611,
+      "lng": -78.786944,
+      "location": "New York, Northeast",
+      "condition": "Stadium in Orchard Park, NY",
+      "summary": "Ralph Wilson Stadium — Stadium in Orchard Park, NY, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ralph_Wilson_Stadium",
+      "notability": 67
+    },
+    {
+      "id": "new-york-33-thomas-street",
+      "name": "33 Thomas Street",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.71654,
+      "lng": -74.00592,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in Manhattan, New York, US",
+      "summary": "33 Thomas Street — Skyscraper in Manhattan, New York, US.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/33_Thomas_Street",
+      "notability": 62
+    },
+    {
       "id": "new-york-citigroup-center",
       "name": "Citigroup Center",
       "built": 1976,
@@ -2714,6 +2561,27 @@
       "notability": 50
     },
     {
+      "id": "new-york-south-street-seaport",
+      "name": "South Street Seaport",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.7061,
+      "lng": -74.0033,
+      "location": "New York, Northeast",
+      "condition": "Historic location in Manhattan",
+      "summary": "South Street Seaport — Historic location in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/South_Street_Seaport",
+      "notability": 54
+    },
+    {
       "id": "new-york-trump-tower",
       "name": "Trump Tower",
       "built": 1983,
@@ -2750,6 +2618,42 @@
       "summary": "Strawberry Fields — Memorial to John Lennon in New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Strawberry_Fields_(memorial)",
       "notability": 52
+    },
+    {
+      "id": "new-york-brookfield-place",
+      "name": "Brookfield Place",
+      "built": 1988,
+      "yearDisplay": "1983–1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.712778,
+      "lng": -74.015278,
+      "location": "New York, Northeast",
+      "condition": "Office complex in New York City",
+      "summary": "Brookfield Place — Office complex in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brookfield_Place_(New_York_City)",
+      "notability": 60
+    },
+    {
+      "id": "new-york-one-worldwide-plaza",
+      "name": "One Worldwide Plaza",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.762222,
+      "lng": -73.986944,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in New York City",
+      "summary": "One Worldwide Plaza — Skyscraper in New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Worldwide_Plaza",
+      "notability": 55
     },
     {
       "id": "new-york-charging-bull",
@@ -2982,22 +2886,44 @@
       "notability": 83
     },
     {
-      "id": "new-york-4-world-trade-center",
-      "name": "4 World Trade Center",
-      "built": 2013,
-      "yearDisplay": "2013",
+      "id": "new-york-citi-field",
+      "name": "Citi Field",
+      "built": 2009,
+      "yearDisplay": "2009",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "themes": [],
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
-      "lat": 40.7104,
-      "lng": -74.0119,
+      "lat": 40.756986,
+      "lng": -73.845783,
       "location": "New York, Northeast",
-      "condition": "Skyscraper in Manhattan, New York City",
-      "summary": "4 World Trade Center — Skyscraper in Manhattan, New York City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/4_World_Trade_Center",
-      "notability": 66
+      "condition": "Baseball stadium in Queens, New York City, USA",
+      "summary": "Citi Field — Baseball stadium in Queens, New York City, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citi_Field",
+      "notability": 67
+    },
+    {
+      "id": "new-york-yankee-stadium",
+      "name": "Yankee Stadium",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 40.829569,
+      "lng": -73.926392,
+      "location": "New York, Northeast",
+      "condition": "Baseball stadium in the Bronx, New York City, USA",
+      "summary": "Yankee Stadium — Baseball stadium in the Bronx, New York City, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yankee_Stadium",
+      "notability": 80
     },
     {
       "id": "new-york-bank-of-america-tower",
@@ -3094,6 +3020,24 @@
       "summary": "Barclays Center — Arena in New York, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barclays_Center",
       "notability": 77
+    },
+    {
+      "id": "new-york-4-world-trade-center",
+      "name": "4 World Trade Center",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.7104,
+      "lng": -74.0119,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in Manhattan, New York City",
+      "summary": "4 World Trade Center — Skyscraper in Manhattan, New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/4_World_Trade_Center",
+      "notability": 66
     },
     {
       "id": "new-york-one-world-trade-center",
@@ -3212,6 +3156,42 @@
       "notability": 58
     },
     {
+      "id": "new-york-111-west-57th-street",
+      "name": "111 West 57th Street",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.764889,
+      "lng": -73.9775,
+      "location": "New York, Northeast",
+      "condition": "Residential skyscraper in Manhattan, New York",
+      "summary": "111 West 57th Street — Residential skyscraper in Manhattan, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/111_West_57th_Street",
+      "notability": 69
+    },
+    {
+      "id": "new-york-brooklyn-tower",
+      "name": "Brooklyn Tower",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.690556,
+      "lng": -73.982222,
+      "location": "New York, Northeast",
+      "condition": "Skyscraper in Brooklyn, New York",
+      "summary": "Brooklyn Tower — Skyscraper in Brooklyn, New York.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brooklyn_Tower",
+      "notability": 53
+    },
+    {
       "id": "new-york-highmark-stadium",
       "name": "Highmark Stadium",
       "built": 2026,
@@ -3230,6 +3210,26 @@
       "summary": "Highmark Stadium — Stadium in Orchard Park, New York.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Highmark_Stadium",
       "notability": 55
+    },
+    {
+      "id": "new-york-2-world-trade-center",
+      "name": "2 World Trade Center",
+      "built": 2031,
+      "yearDisplay": "Expected 2031",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 40.712222,
+      "lng": -74.011111,
+      "location": "New York, Northeast",
+      "condition": "Unfinished office building at the rebuilt World Trade Center in Manhattan, New York City",
+      "summary": "2 World Trade Center — Unfinished office building at the rebuilt World Trade Center in Manhattan, New York City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/2_World_Trade_Center",
+      "notability": 73
     }
   ]
 }

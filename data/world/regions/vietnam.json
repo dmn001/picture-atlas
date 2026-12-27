@@ -2,7 +2,7 @@
   "slug": "vietnam",
   "name": "Vietnam",
   "nation": "Asia",
-  "tagline": "Asia · 100 Notable Landmarks",
+  "tagline": "Asia · 101 Notable Landmarks",
   "description": "Explore 13 iconic landmarks in Vietnam (Asia) in 3D.",
   "bbox": [
     102.1274,
@@ -63,6 +63,108 @@
   ],
   "landmarks": [
     {
+      "id": "vietnam-m-s-n-sanctuary",
+      "name": "Mỹ Sơn Sanctuary",
+      "built": 350,
+      "yearDisplay": "4th–14th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 15.76324,
+      "lng": 108.124446,
+      "location": "Vietnam, Asia",
+      "condition": "UNESCO World Heritage Site · Hindu temple complex in Vietnam",
+      "summary": "Mỹ Sơn Sanctuary — UNESCO World Heritage Site · Hindu temple complex in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mỹ_Sơn_Sanctuary",
+      "notability": 107
+    },
+    {
+      "id": "vietnam-tr-n-qu-c-pagoda",
+      "name": "Trấn Quốc Pagoda",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 21.0479,
+      "lng": 105.837,
+      "location": "Vietnam, Asia",
+      "condition": "Buddhist temple in Hanoi",
+      "summary": "Trấn Quốc Pagoda — Buddhist temple in Hanoi, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trấn_Quốc_Pagoda",
+      "notability": 45
+    },
+    {
+      "id": "vietnam-po-nagar",
+      "name": "Po Nagar",
+      "built": 750,
+      "yearDisplay": "8th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 12.265278,
+      "lng": 109.195556,
+      "location": "Vietnam, Asia",
+      "condition": "8th century Hindu temples complex in Nha Trang, Vietnam",
+      "summary": "Po Nagar — 8th century Hindu temples complex in Nha Trang, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Po_Nagar",
+      "notability": 49
+    },
+    {
+      "id": "vietnam-indrapura",
+      "name": "Indrapura",
+      "built": 875,
+      "yearDisplay": "875",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 15.666944,
+      "lng": 108.383056,
+      "location": "Vietnam, Asia",
+      "condition": "Cham capital",
+      "summary": "Indrapura — Cham capital in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indrapura_(Champa)",
+      "notability": 40
+    },
+    {
+      "id": "vietnam-imperial-citadel-of-th-ng-long",
+      "name": "Imperial Citadel of Thăng Long",
+      "built": 1010,
+      "yearDisplay": "1010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 21.0325,
+      "lng": 105.83972,
+      "location": "Vietnam, Asia",
+      "condition": "UNESCO World Heritage Site · Imperial citadel in Hanoi, Vietnam",
+      "summary": "Imperial Citadel of Thăng Long — UNESCO World Heritage Site · Imperial citadel in Hanoi, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long",
+      "notability": 103
+    },
+    {
       "id": "vietnam-temple-of-literature",
       "name": "Temple of Literature",
       "aliases": "Temple of Literature, Hanoi",
@@ -84,6 +186,26 @@
       "notability": 70
     },
     {
+      "id": "vietnam-po-klong-garai-temple",
+      "name": "Po Klong Garai Temple",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 11.601827,
+      "lng": 108.946528,
+      "location": "Vietnam, Asia",
+      "condition": "A 13th century Cham Hindu temple in southeastern Vietnam",
+      "summary": "Po Klong Garai Temple — A 13th century Cham Hindu temple in southeastern Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Po_Klong_Garai_Temple",
+      "notability": 42
+    },
+    {
       "id": "vietnam-ho-ng-ph-c-pagoda",
       "name": "Hoằng Phúc pagoda",
       "aliases": "Hoằng Phúc Temple",
@@ -103,6 +225,69 @@
       "summary": "Hoằng Phúc pagoda — Building in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoằng_Phúc_Temple",
       "notability": 49
+    },
+    {
+      "id": "vietnam-citadel-of-the-h-dynasty",
+      "name": "Citadel of the Hồ Dynasty",
+      "built": 1397,
+      "yearDisplay": "1397",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "medieval",
+      "lat": 20.078056,
+      "lng": 105.604722,
+      "location": "Vietnam, Asia",
+      "condition": "UNESCO World Heritage Site · Citadel in Thanh Hóa, Vietnam",
+      "summary": "Citadel of the Hồ Dynasty — UNESCO World Heritage Site · Citadel in Thanh Hóa, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_the_Hồ_Dynasty",
+      "notability": 105
+    },
+    {
+      "id": "vietnam-h-i-an",
+      "name": "Hội An",
+      "built": 1450,
+      "yearDisplay": "15th–19th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 15.877669,
+      "lng": 108.33265,
+      "location": "Vietnam, Asia",
+      "condition": "UNESCO World Heritage Site · Provincial city of Vietnam",
+      "summary": "Hội An — UNESCO World Heritage Site · Provincial city of Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hội_An_(city)",
+      "notability": 127
+    },
+    {
+      "id": "vietnam-thi-n-m-temple",
+      "name": "Thiên Mụ Temple",
+      "built": 1601,
+      "yearDisplay": "1601",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 16.453599,
+      "lng": 107.544812,
+      "location": "Vietnam, Asia",
+      "condition": "Historical temple in Vietnam",
+      "summary": "Thiên Mụ Temple — Historical temple in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thiên_Mụ_Temple",
+      "notability": 50
     },
     {
       "id": "vietnam-citadel-of-saigon-1790",
@@ -203,46 +388,6 @@
       "notability": 40
     },
     {
-      "id": "vietnam-chi-hoa-prison",
-      "name": "Chi Hoa Prison",
-      "built": 1953,
-      "yearDisplay": "1953",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 10.77694,
-      "lng": 106.66889,
-      "location": "Vietnam, Asia",
-      "condition": "A prison in Ho Chi Minh City, Vietnam",
-      "summary": "Chi Hoa Prison — A prison in Ho Chi Minh City, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chí_Hòa_Prison",
-      "notability": 37
-    },
-    {
-      "id": "vietnam-citadel-of-the-h-dynasty",
-      "name": "Citadel of the Hồ Dynasty",
-      "built": 1397,
-      "yearDisplay": "1397",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "medieval",
-      "lat": 20.078056,
-      "lng": 105.604722,
-      "location": "Vietnam, Asia",
-      "condition": "UNESCO World Heritage Site · Citadel in Thanh Hóa, Vietnam",
-      "summary": "Citadel of the Hồ Dynasty — UNESCO World Heritage Site · Citadel in Thanh Hóa, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_the_Hồ_Dynasty",
-      "notability": 105
-    },
-    {
       "id": "vietnam-co-loa-citadel",
       "name": "Co Loa Citadel",
       "aliases": "Citadel of Cổ Loa",
@@ -262,102 +407,6 @@
       "summary": "Co Loa Citadel — Archaeological site in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Cổ_Loa",
       "notability": 41
-    },
-    {
-      "id": "vietnam-c-t-b-island",
-      "name": "Cát Bà Island",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 20.8,
-      "lng": 106.999722,
-      "location": "Vietnam, Asia",
-      "condition": "UNESCO World Heritage Site · Island in Haiphong, Vietnam",
-      "summary": "Cát Bà Island — UNESCO World Heritage Site · Island in Haiphong, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cát_Bà_Island",
-      "notability": 89
-    },
-    {
-      "id": "vietnam-dong-xuan-market",
-      "name": "Dong Xuan Market",
-      "built": 1889,
-      "yearDisplay": "1889",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 21.038164,
-      "lng": 105.850031,
-      "location": "Vietnam, Asia",
-      "condition": "Market in Hanoi, Vietnam",
-      "summary": "Dong Xuan Market — Market in Hanoi, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Đồng_Xuân_Market",
-      "notability": 37
-    },
-    {
-      "id": "vietnam-dragon-river-bridge",
-      "name": "Dragon River Bridge",
-      "aliases": "Dragon Bridge (Da Nang)",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 16.061111,
-      "lng": 108.226667,
-      "location": "Vietnam, Asia",
-      "condition": "Bridge in Vietnam",
-      "summary": "Dragon River Bridge — Bridge in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dragon_Bridge_(Da_Nang)",
-      "notability": 51
-    },
-    {
-      "id": "vietnam-golden-bridge",
-      "name": "Golden Bridge",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 15.99486,
-      "lng": 107.99625,
-      "location": "Vietnam, Asia",
-      "condition": "Vietnamese pedestrian bridge",
-      "summary": "Golden Bridge — Vietnamese pedestrian bridge in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Bridge_(Vietnam)",
-      "notability": 63
-    },
-    {
-      "id": "vietnam-han-river-bridge",
-      "name": "Han River Bridge",
-      "built": 2000,
-      "yearDisplay": "2000",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 16.072278,
-      "lng": 108.226722,
-      "location": "Vietnam, Asia",
-      "condition": "Bridge in Vietnam",
-      "summary": "Han River Bridge — Bridge in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hàn_River_Bridge",
-      "notability": 36
     },
     {
       "id": "vietnam-hanoi-street-circuit",
@@ -381,24 +430,6 @@
       "notability": 50
     },
     {
-      "id": "vietnam-hien-luong-bridge",
-      "name": "Hien Luong Bridge",
-      "built": 1952,
-      "yearDisplay": "1952",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 17.00437,
-      "lng": 107.051746,
-      "location": "Vietnam, Asia",
-      "condition": "Bridge in Vietnam",
-      "summary": "Hien Luong Bridge — Bridge in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hiền_Lương_Bridge",
-      "notability": 33
-    },
-    {
       "id": "vietnam-ho-chi-minh-city-museum-of-fine-arts",
       "name": "Ho Chi Minh City Museum of Fine Arts",
       "built": 1850,
@@ -419,26 +450,6 @@
       "notability": 36
     },
     {
-      "id": "vietnam-ho-chi-minh-museum",
-      "name": "Ho Chi Minh Museum",
-      "built": 1990,
-      "yearDisplay": "1990",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 21.035693,
-      "lng": 105.832624,
-      "location": "Vietnam, Asia",
-      "condition": "Museum in Hanoi, Vietnam",
-      "summary": "Ho Chi Minh Museum — Museum in Hanoi, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_Museum",
-      "notability": 42
-    },
-    {
       "id": "vietnam-hoi-an-ancient-town",
       "name": "Hoi An Ancient Town",
       "built": 1850,
@@ -457,107 +468,6 @@
       "summary": "Hoi An Ancient Town — UNESCO World Heritage Site · The World Cultural Heritage in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hội_An_Ancient_Town",
       "notability": 60
-    },
-    {
-      "id": "vietnam-h-long-bay",
-      "name": "Hạ Long Bay",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 20.9,
-      "lng": 107.2,
-      "location": "Vietnam, Asia",
-      "condition": "UNESCO World Heritage Site in Vietnam",
-      "summary": "Hạ Long Bay — UNESCO World Heritage Site in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hạ_Long_Bay",
-      "notability": 153
-    },
-    {
-      "id": "vietnam-h-i-an",
-      "name": "Hội An",
-      "built": 1450,
-      "yearDisplay": "15th–19th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 15.877669,
-      "lng": 108.33265,
-      "location": "Vietnam, Asia",
-      "condition": "UNESCO World Heritage Site · Provincial city of Vietnam",
-      "summary": "Hội An — UNESCO World Heritage Site · Provincial city of Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hội_An_(city)",
-      "notability": 127
-    },
-    {
-      "id": "vietnam-imperial-citadel-of-th-ng-long",
-      "name": "Imperial Citadel of Thăng Long",
-      "built": 1010,
-      "yearDisplay": "1010",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 21.0325,
-      "lng": 105.83972,
-      "location": "Vietnam, Asia",
-      "condition": "UNESCO World Heritage Site · Imperial citadel in Hanoi, Vietnam",
-      "summary": "Imperial Citadel of Thăng Long — UNESCO World Heritage Site · Imperial citadel in Hanoi, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long",
-      "notability": 103
-    },
-    {
-      "id": "vietnam-indrapura",
-      "name": "Indrapura",
-      "built": 875,
-      "yearDisplay": "875",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 15.666944,
-      "lng": 108.383056,
-      "location": "Vietnam, Asia",
-      "condition": "Cham capital",
-      "summary": "Indrapura — Cham capital in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indrapura_(Champa)",
-      "notability": 40
-    },
-    {
-      "id": "vietnam-long-bien-bridge",
-      "name": "Long Bien Bridge",
-      "built": 1902,
-      "yearDisplay": "1902",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 21.043333,
-      "lng": 105.858889,
-      "location": "Vietnam, Asia",
-      "condition": "Bridge in Vietnam",
-      "summary": "Long Bien Bridge — Bridge in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Long_Biên_Bridge",
-      "notability": 46
     },
     {
       "id": "vietnam-mariamman-temple-ho-chi-minh-city",
@@ -600,27 +510,6 @@
       "notability": 37
     },
     {
-      "id": "vietnam-m-s-n-sanctuary",
-      "name": "Mỹ Sơn Sanctuary",
-      "built": 350,
-      "yearDisplay": "4th–14th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 15.76324,
-      "lng": 108.124446,
-      "location": "Vietnam, Asia",
-      "condition": "UNESCO World Heritage Site · Hindu temple complex in Vietnam",
-      "summary": "Mỹ Sơn Sanctuary — UNESCO World Heritage Site · Hindu temple complex in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mỹ_Sơn_Sanctuary",
-      "notability": 107
-    },
-    {
       "id": "vietnam-ng-c-s-n-temple",
       "name": "Ngọc Sơn Temple",
       "built": 1850,
@@ -639,24 +528,6 @@
       "summary": "Ngọc Sơn Temple — Temple in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ngọc_Sơn_Temple",
       "notability": 36
-    },
-    {
-      "id": "vietnam-nh-t-t-n-bridge",
-      "name": "Nhật Tân Bridge",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 21.092811,
-      "lng": 105.820706,
-      "location": "Vietnam, Asia",
-      "condition": "Bridge in Vietnam",
-      "summary": "Nhật Tân Bridge — Bridge in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nhật_Tân_Bridge",
-      "notability": 38
     },
     {
       "id": "vietnam-pham-ngu-lao-street",
@@ -697,65 +568,6 @@
       "notability": 37
     },
     {
-      "id": "vietnam-po-klong-garai-temple",
-      "name": "Po Klong Garai Temple",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 11.601827,
-      "lng": 108.946528,
-      "location": "Vietnam, Asia",
-      "condition": "A 13th century Cham Hindu temple in southeastern Vietnam",
-      "summary": "Po Klong Garai Temple — A 13th century Cham Hindu temple in southeastern Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Po_Klong_Garai_Temple",
-      "notability": 42
-    },
-    {
-      "id": "vietnam-po-nagar",
-      "name": "Po Nagar",
-      "built": 750,
-      "yearDisplay": "8th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 12.265278,
-      "lng": 109.195556,
-      "location": "Vietnam, Asia",
-      "condition": "8th century Hindu temples complex in Nha Trang, Vietnam",
-      "summary": "Po Nagar — 8th century Hindu temples complex in Nha Trang, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Po_Nagar",
-      "notability": 49
-    },
-    {
-      "id": "vietnam-presidential-palace-of-vietnam",
-      "name": "Presidential Palace of Vietnam",
-      "aliases": "Presidential Palace, Hanoi",
-      "built": 1906,
-      "yearDisplay": "1906",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 21.039444,
-      "lng": 105.834444,
-      "location": "Vietnam, Asia",
-      "condition": "Vietnamese palace",
-      "summary": "Presidential Palace of Vietnam — Vietnamese palace in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Hanoi",
-      "notability": 52
-    },
-    {
       "id": "vietnam-quan-khu-7-stadium",
       "name": "Quan khu 7 Stadium",
       "built": 1850,
@@ -776,62 +588,6 @@
       "notability": 37
     },
     {
-      "id": "vietnam-s-n-m-memorial",
-      "name": "Sơn Mỹ Memorial",
-      "built": 1978,
-      "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 15.18,
-      "lng": 108.886389,
-      "location": "Vietnam, Asia",
-      "condition": "Memorial to victims of the My Lai Massacre in Son My, Vietnam",
-      "summary": "Sơn Mỹ Memorial — Memorial to victims of the My Lai Massacre in Son My, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sơn_Mỹ_Memorial",
-      "notability": 38
-    },
-    {
-      "id": "vietnam-tan-dinh-church",
-      "name": "Tan Dinh church",
-      "built": 1876,
-      "yearDisplay": "1876",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 10.788417,
-      "lng": 106.690694,
-      "location": "Vietnam, Asia",
-      "condition": "Church building in Ho Chi Minh City, Vietnam",
-      "summary": "Tan Dinh church — Church building in Ho Chi Minh City, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tân_Định_Church",
-      "notability": 37
-    },
-    {
-      "id": "vietnam-thanh-hoa-bridge",
-      "name": "Thanh Hoa Bridge",
-      "built": 1904,
-      "yearDisplay": "1904",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 19.8381,
-      "lng": 105.794,
-      "location": "Vietnam, Asia",
-      "condition": "Bridge in Thanh Hoa, Vietnam",
-      "summary": "Thanh Hoa Bridge — Bridge in Thanh Hoa, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thanh_Hóa_Bridge",
-      "notability": 43
-    },
-    {
       "id": "vietnam-thien-truong-stadium",
       "name": "Thien Truong Stadium",
       "built": 1850,
@@ -850,86 +606,6 @@
       "summary": "Thien Truong Stadium — Stadium in Ninh Binh, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thiên_Trường_Stadium",
       "notability": 39
-    },
-    {
-      "id": "vietnam-thi-n-m-temple",
-      "name": "Thiên Mụ Temple",
-      "built": 1601,
-      "yearDisplay": "1601",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 16.453599,
-      "lng": 107.544812,
-      "location": "Vietnam, Asia",
-      "condition": "Historical temple in Vietnam",
-      "summary": "Thiên Mụ Temple — Historical temple in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thiên_Mụ_Temple",
-      "notability": 50
-    },
-    {
-      "id": "vietnam-tomb-of-t-c",
-      "name": "Tomb of Tự Đức",
-      "built": 1867,
-      "yearDisplay": "1867",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 16.4325,
-      "lng": 107.566,
-      "location": "Vietnam, Asia",
-      "condition": "Royal tomb of the Nguyễn dynasty in Vietnam",
-      "summary": "Tomb of Tự Đức — Royal tomb of the Nguyễn dynasty in Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Tự_Đức",
-      "notability": 47
-    },
-    {
-      "id": "vietnam-tr-n-qu-c-pagoda",
-      "name": "Trấn Quốc Pagoda",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 21.0479,
-      "lng": 105.837,
-      "location": "Vietnam, Asia",
-      "condition": "Buddhist temple in Hanoi",
-      "summary": "Trấn Quốc Pagoda — Buddhist temple in Hanoi, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trấn_Quốc_Pagoda",
-      "notability": 45
-    },
-    {
-      "id": "vietnam-vietnam-museum-of-ethnology",
-      "name": "Vietnam Museum of Ethnology",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 21.0406,
-      "lng": 105.799,
-      "location": "Vietnam, Asia",
-      "condition": "Museum in Hanoi, Vietnam",
-      "summary": "Vietnam Museum of Ethnology — Museum in Hanoi, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vietnam_Museum_of_Ethnology",
-      "notability": 36
     },
     {
       "id": "vietnam-c-eo",
@@ -973,6 +649,46 @@
       "notability": 39
     },
     {
+      "id": "vietnam-tomb-of-t-c",
+      "name": "Tomb of Tự Đức",
+      "built": 1867,
+      "yearDisplay": "1867",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 16.4325,
+      "lng": 107.566,
+      "location": "Vietnam, Asia",
+      "condition": "Royal tomb of the Nguyễn dynasty in Vietnam",
+      "summary": "Tomb of Tự Đức — Royal tomb of the Nguyễn dynasty in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Tự_Đức",
+      "notability": 47
+    },
+    {
+      "id": "vietnam-tan-dinh-church",
+      "name": "Tan Dinh church",
+      "built": 1876,
+      "yearDisplay": "1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 10.788417,
+      "lng": 106.690694,
+      "location": "Vietnam, Asia",
+      "condition": "Church building in Ho Chi Minh City, Vietnam",
+      "summary": "Tan Dinh church — Church building in Ho Chi Minh City, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tân_Định_Church",
+      "notability": 37
+    },
+    {
       "id": "vietnam-saigon-notre-dame-basilica",
       "name": "Saigon Notre-Dame Basilica",
       "aliases": "Notre-Dame Cathedral Basilica of Saigon",
@@ -1013,6 +729,26 @@
       "summary": "Saint Joseph Cathedral — Church in Hanoi, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Joseph's_Cathedral,_Hanoi",
       "notability": 49
+    },
+    {
+      "id": "vietnam-dong-xuan-market",
+      "name": "Dong Xuan Market",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 21.038164,
+      "lng": 105.850031,
+      "location": "Vietnam, Asia",
+      "condition": "Market in Hanoi, Vietnam",
+      "summary": "Dong Xuan Market — Market in Hanoi, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Đồng_Xuân_Market",
+      "notability": 37
     },
     {
       "id": "vietnam-ph-t-di-m-cathedral",
@@ -1072,6 +808,61 @@
       "summary": "Sofitel Legend Métropole Hanoï Hotel — Hotel in Hanoi, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sofitel_Legend_Metropole_Hanoi",
       "notability": 40
+    },
+    {
+      "id": "vietnam-long-bien-bridge",
+      "name": "Long Bien Bridge",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 21.043333,
+      "lng": 105.858889,
+      "location": "Vietnam, Asia",
+      "condition": "Bridge in Vietnam",
+      "summary": "Long Bien Bridge — Bridge in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Long_Biên_Bridge",
+      "notability": 46
+    },
+    {
+      "id": "vietnam-thanh-hoa-bridge",
+      "name": "Thanh Hoa Bridge",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 19.8381,
+      "lng": 105.794,
+      "location": "Vietnam, Asia",
+      "condition": "Bridge in Thanh Hoa, Vietnam",
+      "summary": "Thanh Hoa Bridge — Bridge in Thanh Hoa, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thanh_Hóa_Bridge",
+      "notability": 43
+    },
+    {
+      "id": "vietnam-presidential-palace-of-vietnam",
+      "name": "Presidential Palace of Vietnam",
+      "aliases": "Presidential Palace, Hanoi",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 21.039444,
+      "lng": 105.834444,
+      "location": "Vietnam, Asia",
+      "condition": "Vietnamese palace",
+      "summary": "Presidential Palace of Vietnam — Vietnamese palace in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Hanoi",
+      "notability": 52
     },
     {
       "id": "vietnam-ho-chi-minh-city-hall",
@@ -1227,6 +1018,48 @@
       "summary": "Hàng Đẫy Stadium — Stadium in Hanoi, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hàng_Đẫy_Stadium",
       "notability": 49
+    },
+    {
+      "id": "vietnam-c-t-b-island",
+      "name": "Cát Bà Island",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 20.8,
+      "lng": 106.999722,
+      "location": "Vietnam, Asia",
+      "condition": "UNESCO World Heritage Site · Island in Haiphong, Vietnam",
+      "summary": "Cát Bà Island — UNESCO World Heritage Site · Island in Haiphong, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cát_Bà_Island",
+      "notability": 89
+    },
+    {
+      "id": "vietnam-h-long-bay",
+      "name": "Hạ Long Bay",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 20.9,
+      "lng": 107.2,
+      "location": "Vietnam, Asia",
+      "condition": "UNESCO World Heritage Site in Vietnam",
+      "summary": "Hạ Long Bay — UNESCO World Heritage Site in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hạ_Long_Bay",
+      "notability": 153
     },
     {
       "id": "vietnam-black-virgin-mountain",
@@ -1512,22 +1345,40 @@
       "notability": 34
     },
     {
-      "id": "vietnam-independence-palace",
-      "name": "Independence Palace",
-      "built": 1966,
-      "yearDisplay": "1966",
+      "id": "vietnam-hien-luong-bridge",
+      "name": "Hien Luong Bridge",
+      "built": 1952,
+      "yearDisplay": "1952",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 10.77705,
-      "lng": 106.69537,
+      "lat": 17.00437,
+      "lng": 107.051746,
       "location": "Vietnam, Asia",
-      "condition": "Presidential Palace of South Vietnam",
-      "summary": "Independence Palace — Presidential Palace of South Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Palace",
-      "notability": 56
+      "condition": "Bridge in Vietnam",
+      "summary": "Hien Luong Bridge — Bridge in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hiền_Lương_Bridge",
+      "notability": 33
+    },
+    {
+      "id": "vietnam-chi-hoa-prison",
+      "name": "Chi Hoa Prison",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 10.77694,
+      "lng": 106.66889,
+      "location": "Vietnam, Asia",
+      "condition": "A prison in Ho Chi Minh City, Vietnam",
+      "summary": "Chi Hoa Prison — A prison in Ho Chi Minh City, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chí_Hòa_Prison",
+      "notability": 37
     },
     {
       "id": "vietnam-vietnam-military-history-museum",
@@ -1587,6 +1438,24 @@
       "summary": "National Museum of Vietnamese History — National museum in Hanoi, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vietnam_National_Museum_of_History",
       "notability": 37
+    },
+    {
+      "id": "vietnam-independence-palace",
+      "name": "Independence Palace",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 10.77705,
+      "lng": 106.69537,
+      "location": "Vietnam, Asia",
+      "condition": "Presidential Palace of South Vietnam",
+      "summary": "Independence Palace — Presidential Palace of South Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Palace",
+      "notability": 56
     },
     {
       "id": "vietnam-vietnam-national-museum-of-fine-arts",
@@ -1667,6 +1536,24 @@
       "notability": 54
     },
     {
+      "id": "vietnam-s-n-m-memorial",
+      "name": "Sơn Mỹ Memorial",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 15.18,
+      "lng": 108.886389,
+      "location": "Vietnam, Asia",
+      "condition": "Memorial to victims of the My Lai Massacre in Son My, Vietnam",
+      "summary": "Sơn Mỹ Memorial — Memorial to victims of the My Lai Massacre in Son My, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sơn_Mỹ_Memorial",
+      "notability": 38
+    },
+    {
       "id": "vietnam-c-t-ti-n-national-park",
       "name": "Cát Tiên National Park",
       "built": 1978,
@@ -1685,24 +1572,6 @@
       "summary": "Cát Tiên National Park — National park in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cát_Tiên_National_Park",
       "notability": 61
-    },
-    {
-      "id": "vietnam-hoa-binh-dam",
-      "name": "Hoa Binh Dam",
-      "built": 1994,
-      "yearDisplay": "1994",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 20.811111,
-      "lng": 105.325,
-      "location": "Vietnam, Asia",
-      "condition": "Largest hydroelectric dam in Vietnam from 1994 to 2012",
-      "summary": "Hoa Binh Dam — Largest hydroelectric dam in Vietnam from 1994 to 2012.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hòa_Bình_Dam",
-      "notability": 35
     },
     {
       "id": "vietnam-bach-ma-national-park",
@@ -1765,6 +1634,26 @@
       "notability": 38
     },
     {
+      "id": "vietnam-ho-chi-minh-museum",
+      "name": "Ho Chi Minh Museum",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 21.035693,
+      "lng": 105.832624,
+      "location": "Vietnam, Asia",
+      "condition": "Museum in Hanoi, Vietnam",
+      "summary": "Ho Chi Minh Museum — Museum in Hanoi, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_Museum",
+      "notability": 42
+    },
+    {
       "id": "vietnam-h-ng-nga-guesthouse",
       "name": "Hằng Nga guesthouse",
       "built": 1990,
@@ -1823,6 +1712,24 @@
       "notability": 51
     },
     {
+      "id": "vietnam-hoa-binh-dam",
+      "name": "Hoa Binh Dam",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 20.811111,
+      "lng": 105.325,
+      "location": "Vietnam, Asia",
+      "condition": "Largest hydroelectric dam in Vietnam from 1994 to 2012",
+      "summary": "Hoa Binh Dam — Largest hydroelectric dam in Vietnam from 1994 to 2012.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hòa_Bình_Dam",
+      "notability": 35
+    },
+    {
       "id": "vietnam-tam-dao-national-park",
       "name": "Tam Dao National Park",
       "built": 1996,
@@ -1843,6 +1750,26 @@
       "notability": 34
     },
     {
+      "id": "vietnam-vietnam-museum-of-ethnology",
+      "name": "Vietnam Museum of Ethnology",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 21.0406,
+      "lng": 105.799,
+      "location": "Vietnam, Asia",
+      "condition": "Museum in Hanoi, Vietnam",
+      "summary": "Vietnam Museum of Ethnology — Museum in Hanoi, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vietnam_Museum_of_Ethnology",
+      "notability": 36
+    },
+    {
       "id": "vietnam-tram-chim-national-park",
       "name": "Tram Chim National Park",
       "built": 1998,
@@ -1861,6 +1788,24 @@
       "summary": "Tram Chim National Park — National park in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tràm_Chim_National_Park",
       "notability": 34
+    },
+    {
+      "id": "vietnam-han-river-bridge",
+      "name": "Han River Bridge",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 16.072278,
+      "lng": 108.226722,
+      "location": "Vietnam, Asia",
+      "condition": "Bridge in Vietnam",
+      "summary": "Han River Bridge — Bridge in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hàn_River_Bridge",
+      "notability": 36
     },
     {
       "id": "vietnam-phong-nha-k-b-ng-national-park",
@@ -1923,24 +1868,6 @@
       "notability": 34
     },
     {
-      "id": "vietnam-s-n-la-dam",
-      "name": "Sơn La Dam",
-      "built": 2012,
-      "yearDisplay": "2012",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 21.499722,
-      "lng": 104.011944,
-      "location": "Vietnam, Asia",
-      "condition": "Dam in Mường La District, Sơn La Province",
-      "summary": "Sơn La Dam — Dam in Mường La District, Sơn La Province, Vietnam.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sơn_La_Dam",
-      "notability": 35
-    },
-    {
       "id": "vietnam-bitexco-financial-tower",
       "name": "Bitexco Financial Tower",
       "built": 2010,
@@ -1996,6 +1923,43 @@
       "notability": 55
     },
     {
+      "id": "vietnam-s-n-la-dam",
+      "name": "Sơn La Dam",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 21.499722,
+      "lng": 104.011944,
+      "location": "Vietnam, Asia",
+      "condition": "Dam in Mường La District, Sơn La Province",
+      "summary": "Sơn La Dam — Dam in Mường La District, Sơn La Province, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sơn_La_Dam",
+      "notability": 35
+    },
+    {
+      "id": "vietnam-dragon-river-bridge",
+      "name": "Dragon River Bridge",
+      "aliases": "Dragon Bridge (Da Nang)",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 16.061111,
+      "lng": 108.226667,
+      "location": "Vietnam, Asia",
+      "condition": "Bridge in Vietnam",
+      "summary": "Dragon River Bridge — Bridge in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dragon_Bridge_(Da_Nang)",
+      "notability": 51
+    },
+    {
       "id": "vietnam-lotte-center-hanoi",
       "name": "Lotte Center Hanoi",
       "built": 2014,
@@ -2012,6 +1976,42 @@
       "summary": "Lotte Center Hanoi — Skyscraper in Hanoi, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lotte_Center_Hanoi",
       "notability": 40
+    },
+    {
+      "id": "vietnam-nh-t-t-n-bridge",
+      "name": "Nhật Tân Bridge",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 21.092811,
+      "lng": 105.820706,
+      "location": "Vietnam, Asia",
+      "condition": "Bridge in Vietnam",
+      "summary": "Nhật Tân Bridge — Bridge in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nhật_Tân_Bridge",
+      "notability": 38
+    },
+    {
+      "id": "vietnam-golden-bridge",
+      "name": "Golden Bridge",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 15.99486,
+      "lng": 107.99625,
+      "location": "Vietnam, Asia",
+      "condition": "Vietnamese pedestrian bridge",
+      "summary": "Golden Bridge — Vietnamese pedestrian bridge in Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Bridge_(Vietnam)",
+      "notability": 63
     },
     {
       "id": "vietnam-landmark-81",
@@ -2032,6 +2032,26 @@
       "summary": "Landmark 81 — Skyscraper, tallest building in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Landmark_81",
       "notability": 82
+    },
+    {
+      "id": "vietnam-long-thanh-international-airport",
+      "name": "Long Thanh International Airport",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 10.78444,
+      "lng": 107.04111,
+      "location": "Vietnam, Asia",
+      "condition": "Airport to serve Ho Chi Minh City, Vietnam",
+      "summary": "Long Thanh International Airport — Airport to serve Ho Chi Minh City, Vietnam.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Long_Thanh_International_Airport",
+      "notability": 109
     }
   ]
 }

@@ -63,6 +63,46 @@
   ],
   "landmarks": [
     {
+      "id": "tennessee-pinson-mounds",
+      "name": "Pinson Mounds",
+      "built": 0,
+      "yearDisplay": "0–499",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 35.497778,
+      "lng": -88.6825,
+      "location": "Tennessee, South",
+      "condition": "Archaeological park",
+      "summary": "Pinson Mounds — Archaeological park in Tennessee.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinson_Mounds",
+      "notability": 42
+    },
+    {
+      "id": "tennessee-fort-loudoun",
+      "name": "Fort Loudoun",
+      "built": 1757,
+      "yearDisplay": "1756–1757",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "colonial",
+      "lat": 35.595833,
+      "lng": -84.203611,
+      "location": "Tennessee, South",
+      "condition": "British colonial-era fort in Monroe County, Tennessee, United States",
+      "summary": "Fort Loudoun — British colonial-era fort in Monroe County, Tennessee, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Loudoun_(Tennessee)",
+      "notability": 41
+    },
+    {
       "id": "tennessee-belle-meade-plantation",
       "name": "Belle Meade Plantation",
       "built": 1807,
@@ -104,46 +144,6 @@
       "notability": 52
     },
     {
-      "id": "tennessee-bluebird-cafe",
-      "name": "Bluebird Cafe",
-      "built": 1982,
-      "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 36.102043,
-      "lng": -86.816746,
-      "location": "Tennessee, South",
-      "condition": "Music club in Nashville, Tennessee, USA",
-      "summary": "Bluebird Cafe — Music club in Nashville, Tennessee, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bluebird_Café",
-      "notability": 41
-    },
-    {
-      "id": "tennessee-bristol-motor-speedway",
-      "name": "Bristol Motor Speedway",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 36.5156,
-      "lng": -82.2569,
-      "location": "Tennessee, South",
-      "condition": "Motorsport track in the United States",
-      "summary": "Bristol Motor Speedway — Motorsport track in Tennessee, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bristol_Motor_Speedway",
-      "notability": 48
-    },
-    {
       "id": "tennessee-chucalissa-indian-village",
       "name": "Chucalissa Indian Village",
       "built": 1850,
@@ -164,64 +164,24 @@
       "notability": 40
     },
     {
-      "id": "tennessee-dollywood",
-      "name": "Dollywood",
-      "built": 1986,
-      "yearDisplay": "1986",
+      "id": "tennessee-tennessee-state-capitol",
+      "name": "Tennessee State Capitol",
+      "built": 1859,
+      "yearDisplay": "1859",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.7951,
-      "lng": -83.5312,
-      "location": "Tennessee, South",
-      "condition": "Theme park in Pigeon Forge, Tennessee, USA",
-      "summary": "Dollywood — Theme park in Pigeon Forge, Tennessee, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dollywood",
-      "notability": 60
-    },
-    {
-      "id": "tennessee-elvis-presley-house",
-      "name": "Elvis Presley House",
-      "built": 1954,
-      "yearDisplay": "c. 1954",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
-      "lat": 35.103344,
-      "lng": -89.919781,
+      "era": "frontier",
+      "lat": 36.1658,
+      "lng": -86.7842,
       "location": "Tennessee, South",
-      "condition": "Historic house in Tennessee, United States",
-      "summary": "Elvis Presley House — Historic house in Tennessee, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elvis_Presley_House",
-      "notability": 39
-    },
-    {
-      "id": "tennessee-fort-loudoun",
-      "name": "Fort Loudoun",
-      "built": 1757,
-      "yearDisplay": "1756–1757",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "colonial",
-      "lat": 35.595833,
-      "lng": -84.203611,
-      "location": "Tennessee, South",
-      "condition": "British colonial-era fort in Monroe County, Tennessee, United States",
-      "summary": "Fort Loudoun — British colonial-era fort in Monroe County, Tennessee, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Loudoun_(Tennessee)",
-      "notability": 41
+      "condition": "State capitol building of the U.S. state of Tennessee",
+      "summary": "Tennessee State Capitol — State capitol building of the U.S. state of Tennessee.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tennessee_State_Capitol",
+      "notability": 58
     },
     {
       "id": "tennessee-fort-negley",
@@ -242,200 +202,6 @@
       "summary": "Fort Negley — Army fort in Nashville, TN, Tennessee.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Negley",
       "notability": 40
-    },
-    {
-      "id": "tennessee-gaylord-opryland-resort-convention-center",
-      "name": "Gaylord Opryland Resort & Convention Center",
-      "built": 1977,
-      "yearDisplay": "1977",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 36.21148,
-      "lng": -86.694306,
-      "location": "Tennessee, South",
-      "condition": "Hotel and convention center in Nashville, Tennessee, United States",
-      "summary": "Gaylord Opryland Resort & Convention Center — Hotel and convention center in Nashville, Tennessee, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaylord_Opryland_Resort_&_Convention_Center",
-      "notability": 38
-    },
-    {
-      "id": "tennessee-john-seigenthaler-pedestrian-bridge",
-      "name": "John Seigenthaler Pedestrian Bridge",
-      "built": 1909,
-      "yearDisplay": "1909",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 36.1619,
-      "lng": -86.7722,
-      "location": "Tennessee, South",
-      "condition": "Pedestrian bridge in Nashville, Tennessee",
-      "summary": "John Seigenthaler Pedestrian Bridge — Pedestrian bridge in Nashville, Tennessee.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Seigenthaler_Pedestrian_Bridge",
-      "notability": 39
-    },
-    {
-      "id": "tennessee-nashville-superspeedway",
-      "name": "Nashville Superspeedway",
-      "built": 2001,
-      "yearDisplay": "2001",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 36.0444,
-      "lng": -86.4126,
-      "location": "Tennessee, South",
-      "condition": "Motorsport track in Tennessee, United States",
-      "summary": "Nashville Superspeedway — Motorsport track in Tennessee, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nashville_Superspeedway",
-      "notability": 42
-    },
-    {
-      "id": "tennessee-nashville-union-station",
-      "name": "Nashville Union Station",
-      "aliases": "Union Station (Nashville)",
-      "built": 1900,
-      "yearDisplay": "1900",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "frontier",
-      "lat": 36.157275,
-      "lng": -86.784688,
-      "location": "Tennessee, South",
-      "condition": "Former railroad station in Nashville, Tennessee, United States",
-      "summary": "Nashville Union Station — Former railroad station in Nashville, Tennessee, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Union_Station_(Nashville)",
-      "notability": 39
-    },
-    {
-      "id": "tennessee-neyland-stadium",
-      "name": "Neyland Stadium",
-      "built": 1921,
-      "yearDisplay": "1921",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 35.955,
-      "lng": -83.925,
-      "location": "Tennessee, South",
-      "condition": "American stadium",
-      "summary": "Neyland Stadium — American stadium in Tennessee.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neyland_Stadium",
-      "notability": 52
-    },
-    {
-      "id": "tennessee-opryland-usa",
-      "name": "Opryland USA",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 36.208333,
-      "lng": -86.695278,
-      "location": "Tennessee, South",
-      "condition": "Former amusement park in Nashville, Tennessee",
-      "summary": "Opryland USA — Former amusement park in Nashville, Tennessee.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Opryland_USA",
-      "notability": 42
-    },
-    {
-      "id": "tennessee-pinson-mounds",
-      "name": "Pinson Mounds",
-      "built": 0,
-      "yearDisplay": "0–499",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 35.497778,
-      "lng": -88.6825,
-      "location": "Tennessee, South",
-      "condition": "Archaeological park",
-      "summary": "Pinson Mounds — Archaeological park in Tennessee.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinson_Mounds",
-      "notability": 42
-    },
-    {
-      "id": "tennessee-simmons-bank-liberty-stadium",
-      "name": "Simmons Bank Liberty Stadium",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 35.121111,
-      "lng": -89.9775,
-      "location": "Tennessee, South",
-      "condition": "Stadium in Memphis, Tennessee, USA",
-      "summary": "Simmons Bank Liberty Stadium — Stadium in Memphis, Tennessee, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Simmons_Bank_Liberty_Stadium",
-      "notability": 41
-    },
-    {
-      "id": "tennessee-woodlawn-memorial-park-cemetery",
-      "name": "Woodlawn Memorial Park Cemetery",
-      "aliases": "Woodlawn Memorial Park (Nashville, Tennessee)",
-      "built": 1930,
-      "yearDisplay": "1930s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 36.1147,
-      "lng": -86.76,
-      "location": "Tennessee, South",
-      "condition": "Cemetery in Nashville, Tennessee",
-      "summary": "Woodlawn Memorial Park Cemetery — Cemetery in Nashville, Tennessee.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Woodlawn_Memorial_Park_(Nashville,_Tennessee)",
-      "notability": 39
-    },
-    {
-      "id": "tennessee-tennessee-state-capitol",
-      "name": "Tennessee State Capitol",
-      "built": 1859,
-      "yearDisplay": "1859",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 36.1658,
-      "lng": -86.7842,
-      "location": "Tennessee, South",
-      "condition": "State capitol building of the U.S. state of Tennessee",
-      "summary": "Tennessee State Capitol — State capitol building of the U.S. state of Tennessee.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tennessee_State_Capitol",
-      "notability": 58
     },
     {
       "id": "tennessee-ryman-auditorium",
@@ -478,6 +244,25 @@
       "summary": "Parthenon — Parthenon in Nashville, Tennessee.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parthenon_(Nashville)",
       "notability": 64
+    },
+    {
+      "id": "tennessee-nashville-union-station",
+      "name": "Nashville Union Station",
+      "aliases": "Union Station (Nashville)",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "frontier",
+      "lat": 36.157275,
+      "lng": -86.784688,
+      "location": "Tennessee, South",
+      "condition": "Former railroad station in Nashville, Tennessee, United States",
+      "summary": "Nashville Union Station — Former railroad station in Nashville, Tennessee, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Union_Station_(Nashville)",
+      "notability": 39
     },
     {
       "id": "tennessee-centennial-park",
@@ -541,6 +326,44 @@
       "notability": 42
     },
     {
+      "id": "tennessee-john-seigenthaler-pedestrian-bridge",
+      "name": "John Seigenthaler Pedestrian Bridge",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 36.1619,
+      "lng": -86.7722,
+      "location": "Tennessee, South",
+      "condition": "Pedestrian bridge in Nashville, Tennessee",
+      "summary": "John Seigenthaler Pedestrian Bridge — Pedestrian bridge in Nashville, Tennessee.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Seigenthaler_Pedestrian_Bridge",
+      "notability": 39
+    },
+    {
+      "id": "tennessee-neyland-stadium",
+      "name": "Neyland Stadium",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.955,
+      "lng": -83.925,
+      "location": "Tennessee, South",
+      "condition": "American stadium",
+      "summary": "Neyland Stadium — American stadium in Tennessee.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Neyland_Stadium",
+      "notability": 52
+    },
+    {
       "id": "tennessee-peabody-hotel",
       "name": "Peabody Hotel",
       "built": 1925,
@@ -581,24 +404,23 @@
       "notability": 39
     },
     {
-      "id": "tennessee-norris-dam",
-      "name": "Norris Dam",
-      "built": 1936,
-      "yearDisplay": "1936",
+      "id": "tennessee-woodlawn-memorial-park-cemetery",
+      "name": "Woodlawn Memorial Park Cemetery",
+      "aliases": "Woodlawn Memorial Park (Nashville, Tennessee)",
+      "built": 1930,
+      "yearDisplay": "1930s",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "category": "modern",
+      "themes": [],
       "era": "industrial",
-      "lat": 36.224167,
-      "lng": -84.091389,
+      "lat": 36.1147,
+      "lng": -86.76,
       "location": "Tennessee, South",
-      "condition": "Dam located on the Clinch River in Anderson County and Campbell County, Tennessee, United States",
-      "summary": "Norris Dam — Dam located on the Clinch River in Anderson County and Campbell County, Tennessee, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norris_Dam",
-      "notability": 44
+      "condition": "Cemetery in Nashville, Tennessee",
+      "summary": "Woodlawn Memorial Park Cemetery — Cemetery in Nashville, Tennessee.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Woodlawn_Memorial_Park_(Nashville,_Tennessee)",
+      "notability": 39
     },
     {
       "id": "tennessee-great-smoky-mountains-national-park",
@@ -619,6 +441,26 @@
       "summary": "Great Smoky Mountains National Park — UNESCO World Heritage Site · U.S. national park in Tennessee and North Carolina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park",
       "notability": 115
+    },
+    {
+      "id": "tennessee-norris-dam",
+      "name": "Norris Dam",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.224167,
+      "lng": -84.091389,
+      "location": "Tennessee, South",
+      "condition": "Dam located on the Clinch River in Anderson County and Campbell County, Tennessee, United States",
+      "summary": "Norris Dam — Dam located on the Clinch River in Anderson County and Campbell County, Tennessee, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Norris_Dam",
+      "notability": 44
     },
     {
       "id": "tennessee-graceland",
@@ -742,6 +584,26 @@
       "notability": 46
     },
     {
+      "id": "tennessee-elvis-presley-house",
+      "name": "Elvis Presley House",
+      "built": 1954,
+      "yearDisplay": "c. 1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 35.103344,
+      "lng": -89.919781,
+      "location": "Tennessee, South",
+      "condition": "Historic house in Tennessee, United States",
+      "summary": "Elvis Presley House — Historic house in Tennessee, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elvis_Presley_House",
+      "notability": 39
+    },
+    {
       "id": "tennessee-cheekwood-botanical-garden-and-museum-of-art",
       "name": "Cheekwood Botanical Garden and Museum of Art",
       "built": 1960,
@@ -761,6 +623,26 @@
       "summary": "Cheekwood Botanical Garden and Museum of Art — American nonprofit organization in Tennessee.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheekwood_Botanical_Garden_and_Museum_of_Art",
       "notability": 39
+    },
+    {
+      "id": "tennessee-bristol-motor-speedway",
+      "name": "Bristol Motor Speedway",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 36.5156,
+      "lng": -82.2569,
+      "location": "Tennessee, South",
+      "condition": "Motorsport track in the United States",
+      "summary": "Bristol Motor Speedway — Motorsport track in Tennessee, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bristol_Motor_Speedway",
+      "notability": 48
     },
     {
       "id": "tennessee-country-music-hall-of-fame-and-museum",
@@ -804,6 +686,26 @@
       "notability": 44
     },
     {
+      "id": "tennessee-simmons-bank-liberty-stadium",
+      "name": "Simmons Bank Liberty Stadium",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.121111,
+      "lng": -89.9775,
+      "location": "Tennessee, South",
+      "condition": "Stadium in Memphis, Tennessee, USA",
+      "summary": "Simmons Bank Liberty Stadium — Stadium in Memphis, Tennessee, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Simmons_Bank_Liberty_Stadium",
+      "notability": 41
+    },
+    {
       "id": "tennessee-100-north-main",
       "name": "100 North Main",
       "built": 1965,
@@ -845,6 +747,26 @@
       "notability": 40
     },
     {
+      "id": "tennessee-opryland-usa",
+      "name": "Opryland USA",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 36.208333,
+      "lng": -86.695278,
+      "location": "Tennessee, South",
+      "condition": "Former amusement park in Nashville, Tennessee",
+      "summary": "Opryland USA — Former amusement park in Nashville, Tennessee.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Opryland_USA",
+      "notability": 42
+    },
+    {
       "id": "tennessee-hernando-de-soto-bridge",
       "name": "Hernando de Soto Bridge",
       "built": 1973,
@@ -861,6 +783,24 @@
       "summary": "Hernando de Soto Bridge — Steel-arch bridge in Tennessee, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hernando_de_Soto_Bridge",
       "notability": 40
+    },
+    {
+      "id": "tennessee-gaylord-opryland-resort-convention-center",
+      "name": "Gaylord Opryland Resort & Convention Center",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 36.21148,
+      "lng": -86.694306,
+      "location": "Tennessee, South",
+      "condition": "Hotel and convention center in Nashville, Tennessee, United States",
+      "summary": "Gaylord Opryland Resort & Convention Center — Hotel and convention center in Nashville, Tennessee, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gaylord_Opryland_Resort_&_Convention_Center",
+      "notability": 38
     },
     {
       "id": "tennessee-blues-hall-of-fame",
@@ -903,6 +843,26 @@
       "notability": 42
     },
     {
+      "id": "tennessee-bluebird-cafe",
+      "name": "Bluebird Cafe",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 36.102043,
+      "lng": -86.816746,
+      "location": "Tennessee, South",
+      "condition": "Music club in Nashville, Tennessee, USA",
+      "summary": "Bluebird Cafe — Music club in Nashville, Tennessee, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bluebird_Café",
+      "notability": 41
+    },
+    {
       "id": "tennessee-sunsphere",
       "name": "Sunsphere",
       "built": 1982,
@@ -921,6 +881,26 @@
       "summary": "Sunsphere — Observation tower in Knoxville, Tennessee, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sunsphere",
       "notability": 40
+    },
+    {
+      "id": "tennessee-dollywood",
+      "name": "Dollywood",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 35.7951,
+      "lng": -83.5312,
+      "location": "Tennessee, South",
+      "condition": "Theme park in Pigeon Forge, Tennessee, USA",
+      "summary": "Dollywood — Theme park in Pigeon Forge, Tennessee, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dollywood",
+      "notability": 60
     },
     {
       "id": "tennessee-pyramid-arena",
@@ -1003,6 +983,26 @@
       "notability": 70
     },
     {
+      "id": "tennessee-nashville-superspeedway",
+      "name": "Nashville Superspeedway",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 36.0444,
+      "lng": -86.4126,
+      "location": "Tennessee, South",
+      "condition": "Motorsport track in Tennessee, United States",
+      "summary": "Nashville Superspeedway — Motorsport track in Tennessee, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nashville_Superspeedway",
+      "notability": 42
+    },
+    {
       "id": "tennessee-fedexforum",
       "name": "FedExForum",
       "built": 2004,
@@ -1046,20 +1046,20 @@
       "id": "tennessee-new-nissan-stadium",
       "name": "New Nissan Stadium",
       "aliases": "Nissan Stadium (2027)",
-      "built": 2026,
-      "yearDisplay": "2026",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "building",
       "category": "modern",
       "themes": [
-        "attraction"
+        "future"
       ],
       "era": "modern",
       "lat": 36.167722,
       "lng": -86.768056,
       "location": "Tennessee, South",
-      "condition": "Future NFL stadium",
-      "summary": "New Nissan Stadium — Future NFL stadium in Tennessee.",
+      "condition": "NFL stadium",
+      "summary": "New Nissan Stadium — NFL stadium in Tennessee.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nissan_Stadium_(2027)",
       "notability": 45
     }

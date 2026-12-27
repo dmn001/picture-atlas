@@ -63,6 +63,27 @@
   ],
   "landmarks": [
     {
+      "id": "lithuania-kernav",
+      "name": "Kernavė",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.883333,
+      "lng": 24.85,
+      "location": "Lithuania, Europe",
+      "condition": "City in Lithuania",
+      "summary": "Kernavė — City in Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kernavė",
+      "notability": 78
+    },
+    {
       "id": "lithuania-klaip-da-castle",
       "name": "Klaipėda Castle",
       "built": 1300,
@@ -166,6 +187,128 @@
       "notability": 40
     },
     {
+      "id": "lithuania-kaunas-castle",
+      "name": "Kaunas Castle",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 54.898889,
+      "lng": 23.885,
+      "location": "Lithuania, Europe",
+      "condition": "Medieval Gothic castle in Kaunas, Lithuania",
+      "summary": "Kaunas Castle — Medieval Gothic castle in Kaunas, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Castle",
+      "notability": 47
+    },
+    {
+      "id": "lithuania-medininkai-castle",
+      "name": "Medininkai Castle",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 54.53942,
+      "lng": 25.64997,
+      "location": "Lithuania, Europe",
+      "condition": "Medieval castle in Vilnius district, Lithuania",
+      "summary": "Medininkai Castle — Medieval castle in Vilnius district, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medininkai_Castle",
+      "notability": 40
+    },
+    {
+      "id": "lithuania-trakai-island-castle",
+      "name": "Trakai Island Castle",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.6525,
+      "lng": 24.933056,
+      "location": "Lithuania, Europe",
+      "condition": "Island castle in Trakai, Lithuania",
+      "summary": "Trakai Island Castle — Island castle in Trakai, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
+      "notability": 71
+    },
+    {
+      "id": "lithuania-verkiai-palace",
+      "name": "Verkiai Palace",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 54.747778,
+      "lng": 25.2925,
+      "location": "Lithuania, Europe",
+      "condition": "18th-century neoclassical mansion in Verkiai, Vilnius, Lithuania",
+      "summary": "Verkiai Palace — 18th-century neoclassical mansion in Verkiai, Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verkiai_Palace",
+      "notability": 31
+    },
+    {
+      "id": "lithuania-vilnius-old-town",
+      "name": "Vilnius Old Town",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 54.683333,
+      "lng": 25.283333,
+      "location": "Lithuania, Europe",
+      "condition": "UNESCO World Heritage Site in Vilnius, Lithuania",
+      "summary": "Vilnius Old Town — UNESCO World Heritage Site in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Old_Town",
+      "notability": 92
+    },
+    {
+      "id": "lithuania-trakai-peninsula-castle",
+      "name": "Trakai Peninsula Castle",
+      "built": 1377,
+      "yearDisplay": "1350–1377",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 54.646,
+      "lng": 24.937,
+      "location": "Lithuania, Europe",
+      "condition": "Castle in Trakai, Lithuania",
+      "summary": "Trakai Peninsula Castle — Castle in Trakai, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Peninsula_Castle",
+      "notability": 36
+    },
+    {
       "id": "lithuania-vilnius-cathedral",
       "name": "Vilnius Cathedral",
       "built": 1387,
@@ -184,27 +327,6 @@
       "summary": "Vilnius Cathedral — Cathedral in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Cathedral",
       "notability": 70
-    },
-    {
-      "id": "lithuania-presidential-palace-of-lithuania",
-      "name": "Presidential Palace of Lithuania",
-      "aliases": "Presidential Palace, Vilnius",
-      "built": 1834,
-      "yearDisplay": "1834",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 54.68316,
-      "lng": 25.285871,
-      "location": "Lithuania, Europe",
-      "condition": "Official Palace of the President of Lithuania",
-      "summary": "Presidential Palace of Lithuania — Official Palace of the President of Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Vilnius",
-      "notability": 53
     },
     {
       "id": "lithuania-church-of-vytautas-the-great-kaunas",
@@ -288,6 +410,67 @@
       "notability": 55
     },
     {
+      "id": "lithuania-gate-of-dawn",
+      "name": "Gate of Dawn",
+      "built": 1514,
+      "yearDisplay": "1503–1514",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 54.674444,
+      "lng": 25.289444,
+      "location": "Lithuania, Europe",
+      "condition": "Historic city gate and Catholic shrine in Vilnius, Lithuania",
+      "summary": "Gate of Dawn — Historic city gate and Catholic shrine in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gate_of_Dawn",
+      "notability": 59
+    },
+    {
+      "id": "lithuania-town-hall",
+      "name": "Town Hall",
+      "aliases": "Town Hall, Kaunas",
+      "built": 1542,
+      "yearDisplay": "1542",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 54.896806,
+      "lng": 23.886194,
+      "location": "Lithuania, Europe",
+      "condition": "Historic structure in Kaunas, Lithuania",
+      "summary": "Town Hall — Historic structure in Kaunas, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Town_Hall,_Kaunas",
+      "notability": 33
+    },
+    {
+      "id": "lithuania-bir-ai-castle",
+      "name": "Biržai Castle",
+      "built": 1589,
+      "yearDisplay": "1575–1589",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 56.2,
+      "lng": 24.75,
+      "location": "Lithuania, Europe",
+      "condition": "Castle in Lithuania",
+      "summary": "Biržai Castle — Castle in Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Biržai_Castle",
+      "notability": 39
+    },
+    {
       "id": "lithuania-orthodox-church-of-the-holy-spirit-vilnius",
       "name": "Orthodox Church of the Holy Spirit, Vilnius",
       "built": 1597,
@@ -306,26 +489,6 @@
       "summary": "Orthodox Church of the Holy Spirit, Vilnius — Church building in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orthodox_Church_of_the_Holy_Spirit,_Vilnius",
       "notability": 34
-    },
-    {
-      "id": "lithuania-church-of-st-casimir-vilnius",
-      "name": "Church of St. Casimir, Vilnius",
-      "built": 1618,
-      "yearDisplay": "1618",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 54.677647,
-      "lng": 25.288542,
-      "location": "Lithuania, Europe",
-      "condition": "Catholic church in Vilnius, Lithuania",
-      "summary": "Church of St. Casimir, Vilnius — Catholic church in Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Casimir,_Vilnius",
-      "notability": 43
     },
     {
       "id": "lithuania-panemun-castle",
@@ -348,10 +511,10 @@
       "notability": 32
     },
     {
-      "id": "lithuania-church-of-all-saints-vilnius",
-      "name": "Church of All Saints, Vilnius",
-      "built": 1631,
-      "yearDisplay": "1631",
+      "id": "lithuania-church-of-st-casimir-vilnius",
+      "name": "Church of St. Casimir, Vilnius",
+      "built": 1618,
+      "yearDisplay": "1618",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -359,13 +522,13 @@
         "historic"
       ],
       "era": "renaissance",
-      "lat": 54.675753,
-      "lng": 25.284133,
+      "lat": 54.677647,
+      "lng": 25.288542,
       "location": "Lithuania, Europe",
-      "condition": "Church building in Vilnius, Lithuania",
-      "summary": "Church of All Saints, Vilnius — Church building in Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_All_Saints,_Vilnius",
-      "notability": 36
+      "condition": "Catholic church in Vilnius, Lithuania",
+      "summary": "Church of St. Casimir, Vilnius — Catholic church in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_St._Casimir,_Vilnius",
+      "notability": 43
     },
     {
       "id": "lithuania-church-of-st-catherine",
@@ -389,10 +552,10 @@
       "notability": 35
     },
     {
-      "id": "lithuania-pa-aislis-monastery",
-      "name": "Pažaislis Monastery",
-      "built": 1755,
-      "yearDisplay": "1667–1755",
+      "id": "lithuania-church-of-all-saints-vilnius",
+      "name": "Church of All Saints, Vilnius",
+      "built": 1631,
+      "yearDisplay": "1631",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -400,13 +563,54 @@
         "historic"
       ],
       "era": "renaissance",
-      "lat": 54.876,
-      "lng": 24.022,
+      "lat": 54.675753,
+      "lng": 25.284133,
       "location": "Lithuania, Europe",
-      "condition": "Monastery complex in Lithuania",
-      "summary": "Pažaislis Monastery — Monastery complex in Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pažaislis_Monastery",
-      "notability": 42
+      "condition": "Church building in Vilnius, Lithuania",
+      "summary": "Church of All Saints, Vilnius — Church building in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_All_Saints,_Vilnius",
+      "notability": 36
+    },
+    {
+      "id": "lithuania-dominican-church-of-the-holy-spirit",
+      "name": "Dominican Church of the Holy Spirit",
+      "built": 1688,
+      "yearDisplay": "1688",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 54.6812,
+      "lng": 25.284578,
+      "location": "Lithuania, Europe",
+      "condition": "Church in Vilnius",
+      "summary": "Dominican Church of the Holy Spirit — Church in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dominican_Church_of_the_Holy_Spirit",
+      "notability": 34
+    },
+    {
+      "id": "lithuania-church-of-st-peter-and-st-paul-vilnius",
+      "name": "Church of St. Peter and St. Paul, Vilnius",
+      "aliases": "Church of Sts. Peter and Paul, Vilnius",
+      "built": 1701,
+      "yearDisplay": "1701",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 54.694167,
+      "lng": 25.306389,
+      "location": "Lithuania, Europe",
+      "condition": "Roman Catholic church in Vilnius, Lithuania",
+      "summary": "Church of St. Peter and St. Paul, Vilnius — Roman Catholic church in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Sts._Peter_and_Paul,_Vilnius",
+      "notability": 40
     },
     {
       "id": "lithuania-church-of-jesus-the-redeemer-vilnius",
@@ -429,11 +633,10 @@
       "notability": 30
     },
     {
-      "id": "lithuania-church-of-st-peter-and-st-paul-vilnius",
-      "name": "Church of St. Peter and St. Paul, Vilnius",
-      "aliases": "Church of Sts. Peter and Paul, Vilnius",
-      "built": 1701,
-      "yearDisplay": "1701",
+      "id": "lithuania-pa-aislis-monastery",
+      "name": "Pažaislis Monastery",
+      "built": 1755,
+      "yearDisplay": "1667–1755",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -441,13 +644,13 @@
         "historic"
       ],
       "era": "renaissance",
-      "lat": 54.694167,
-      "lng": 25.306389,
+      "lat": 54.876,
+      "lng": 24.022,
       "location": "Lithuania, Europe",
-      "condition": "Roman Catholic church in Vilnius, Lithuania",
-      "summary": "Church of St. Peter and St. Paul, Vilnius — Roman Catholic church in Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Sts._Peter_and_Paul,_Vilnius",
-      "notability": 40
+      "condition": "Monastery complex in Lithuania",
+      "summary": "Pažaislis Monastery — Monastery complex in Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pažaislis_Monastery",
+      "notability": 42
     },
     {
       "id": "lithuania-tel-iai-cathedral",
@@ -510,6 +713,68 @@
       "notability": 37
     },
     {
+      "id": "lithuania-hill-of-crosses",
+      "name": "Hill of Crosses",
+      "built": 1831,
+      "yearDisplay": "c. 1831",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 56.015278,
+      "lng": 23.416667,
+      "location": "Lithuania, Europe",
+      "condition": "Pilgrimage site in northern Lithuania",
+      "summary": "Hill of Crosses — Pilgrimage site in northern Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_of_Crosses",
+      "notability": 85
+    },
+    {
+      "id": "lithuania-presidential-palace-of-lithuania",
+      "name": "Presidential Palace of Lithuania",
+      "aliases": "Presidential Palace, Vilnius",
+      "built": 1834,
+      "yearDisplay": "1834",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 54.68316,
+      "lng": 25.285871,
+      "location": "Lithuania, Europe",
+      "condition": "Official Palace of the President of Lithuania",
+      "summary": "Presidential Palace of Lithuania — Official Palace of the President of Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Vilnius",
+      "notability": 53
+    },
+    {
+      "id": "lithuania-taurag-castle",
+      "name": "Tauragė Castle",
+      "built": 1847,
+      "yearDisplay": "1844–1847",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 55.2525,
+      "lng": 22.284167,
+      "location": "Lithuania, Europe",
+      "condition": "Castle in Tauragė, Lithuania",
+      "summary": "Tauragė Castle — Castle in Tauragė, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tauragė_Castle",
+      "notability": 32
+    },
+    {
       "id": "lithuania-apuol",
       "name": "Apuolė",
       "built": 1850,
@@ -527,26 +792,6 @@
       "condition": "Village in Skuodas district municipality, Lithuania",
       "summary": "Apuolė — Village in Skuodas district municipality, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Apuolė",
-      "notability": 39
-    },
-    {
-      "id": "lithuania-bir-ai-castle",
-      "name": "Biržai Castle",
-      "built": 1589,
-      "yearDisplay": "1575–1589",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 56.2,
-      "lng": 24.75,
-      "location": "Lithuania, Europe",
-      "condition": "Castle in Lithuania",
-      "summary": "Biržai Castle — Castle in Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Biržai_Castle",
       "notability": 39
     },
     {
@@ -570,88 +815,6 @@
       "notability": 40
     },
     {
-      "id": "lithuania-curonian-spit",
-      "name": "Curonian Spit",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 55.274444,
-      "lng": 20.970833,
-      "location": "Lithuania, Europe",
-      "condition": "UNESCO World Heritage Site · Dune spit in Lithuania and Russia",
-      "summary": "Curonian Spit — UNESCO World Heritage Site · Dune spit in Lithuania and Russia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Curonian_Spit",
-      "notability": 127
-    },
-    {
-      "id": "lithuania-dominican-church-of-the-holy-spirit",
-      "name": "Dominican Church of the Holy Spirit",
-      "built": 1688,
-      "yearDisplay": "1688",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 54.6812,
-      "lng": 25.284578,
-      "location": "Lithuania, Europe",
-      "condition": "Church in Vilnius",
-      "summary": "Dominican Church of the Holy Spirit — Church in Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dominican_Church_of_the_Holy_Spirit",
-      "notability": 34
-    },
-    {
-      "id": "lithuania-gate-of-dawn",
-      "name": "Gate of Dawn",
-      "built": 1514,
-      "yearDisplay": "1503–1514",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 54.674444,
-      "lng": 25.289444,
-      "location": "Lithuania, Europe",
-      "condition": "Historic city gate and Catholic shrine in Vilnius, Lithuania",
-      "summary": "Gate of Dawn — Historic city gate and Catholic shrine in Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gate_of_Dawn",
-      "notability": 59
-    },
-    {
-      "id": "lithuania-hill-of-crosses",
-      "name": "Hill of Crosses",
-      "built": 1831,
-      "yearDisplay": "c. 1831",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 56.015278,
-      "lng": 23.416667,
-      "location": "Lithuania, Europe",
-      "condition": "Pilgrimage site in northern Lithuania",
-      "summary": "Hill of Crosses — Pilgrimage site in northern Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hill_of_Crosses",
-      "notability": 85
-    },
-    {
       "id": "lithuania-ix-fort",
       "name": "IX Fort",
       "aliases": "Ninth Fort",
@@ -673,65 +836,6 @@
       "notability": 56
     },
     {
-      "id": "lithuania-kaunas-castle",
-      "name": "Kaunas Castle",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 54.898889,
-      "lng": 23.885,
-      "location": "Lithuania, Europe",
-      "condition": "Medieval Gothic castle in Kaunas, Lithuania",
-      "summary": "Kaunas Castle — Medieval Gothic castle in Kaunas, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Castle",
-      "notability": 47
-    },
-    {
-      "id": "lithuania-kaunas-mosque",
-      "name": "Kaunas Mosque",
-      "built": 1930,
-      "yearDisplay": "1930",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 54.894167,
-      "lng": 23.928056,
-      "location": "Lithuania, Europe",
-      "condition": "Sunni mosque in Kaunas, Lithuania",
-      "summary": "Kaunas Mosque — Sunni mosque in Kaunas, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Mosque",
-      "notability": 37
-    },
-    {
-      "id": "lithuania-kernav",
-      "name": "Kernavė",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 54.883333,
-      "lng": 24.85,
-      "location": "Lithuania, Europe",
-      "condition": "City in Lithuania",
-      "summary": "Kernavė — City in Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kernavė",
-      "notability": 78
-    },
-    {
       "id": "lithuania-laisv-s-al-ja",
       "name": "Laisvės alėja",
       "built": 1850,
@@ -748,26 +852,6 @@
       "summary": "Laisvės alėja — Street in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Laisvės_alėja",
       "notability": 32
-    },
-    {
-      "id": "lithuania-lithuania-national-stadium",
-      "name": "Lithuania National Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 54.7083,
-      "lng": 25.2578,
-      "location": "Lithuania, Europe",
-      "condition": "Unfinished stadium in Vilnius, Lithuania",
-      "summary": "Lithuania National Stadium — Unfinished stadium in Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lithuania_National_Stadium",
-      "notability": 35
     },
     {
       "id": "lithuania-luki-k-s-square",
@@ -788,26 +872,6 @@
       "summary": "Lukiškės Square — Square in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lukiškės_Square",
       "notability": 32
-    },
-    {
-      "id": "lithuania-medininkai-castle",
-      "name": "Medininkai Castle",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 54.53942,
-      "lng": 25.64997,
-      "location": "Lithuania, Europe",
-      "condition": "Medieval castle in Vilnius district, Lithuania",
-      "summary": "Medininkai Castle — Medieval castle in Vilnius district, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medininkai_Castle",
-      "notability": 40
     },
     {
       "id": "lithuania-modernist-kaunas-architecture-of-optimism-1919-1939",
@@ -885,149 +949,6 @@
       "summary": "Pilėnai — Fortress in medieval Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pilėnai",
       "notability": 36
-    },
-    {
-      "id": "lithuania-rai-iai-mosque",
-      "name": "Raižiai Mosque",
-      "built": 1889,
-      "yearDisplay": "1889",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 54.47987,
-      "lng": 24.1879,
-      "location": "Lithuania, Europe",
-      "condition": "Mosque in Alytus County, Lithuania",
-      "summary": "Raižiai Mosque — Mosque in Alytus County, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raižiai_Mosque",
-      "notability": 30
-    },
-    {
-      "id": "lithuania-taurag-castle",
-      "name": "Tauragė Castle",
-      "built": 1847,
-      "yearDisplay": "1844–1847",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 55.2525,
-      "lng": 22.284167,
-      "location": "Lithuania, Europe",
-      "condition": "Castle in Tauragė, Lithuania",
-      "summary": "Tauragė Castle — Castle in Tauragė, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tauragė_Castle",
-      "notability": 32
-    },
-    {
-      "id": "lithuania-town-hall",
-      "name": "Town Hall",
-      "aliases": "Town Hall, Kaunas",
-      "built": 1542,
-      "yearDisplay": "1542",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 54.896806,
-      "lng": 23.886194,
-      "location": "Lithuania, Europe",
-      "condition": "Historic structure in Kaunas, Lithuania",
-      "summary": "Town Hall — Historic structure in Kaunas, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Town_Hall,_Kaunas",
-      "notability": 33
-    },
-    {
-      "id": "lithuania-trakai-island-castle",
-      "name": "Trakai Island Castle",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 54.6525,
-      "lng": 24.933056,
-      "location": "Lithuania, Europe",
-      "condition": "Island castle in Trakai, Lithuania",
-      "summary": "Trakai Island Castle — Island castle in Trakai, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Island_Castle",
-      "notability": 71
-    },
-    {
-      "id": "lithuania-trakai-peninsula-castle",
-      "name": "Trakai Peninsula Castle",
-      "built": 1377,
-      "yearDisplay": "1350–1377",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 54.646,
-      "lng": 24.937,
-      "location": "Lithuania, Europe",
-      "condition": "Castle in Trakai, Lithuania",
-      "summary": "Trakai Peninsula Castle — Castle in Trakai, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trakai_Peninsula_Castle",
-      "notability": 36
-    },
-    {
-      "id": "lithuania-verkiai-palace",
-      "name": "Verkiai Palace",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 54.747778,
-      "lng": 25.2925,
-      "location": "Lithuania, Europe",
-      "condition": "18th-century neoclassical mansion in Verkiai, Vilnius, Lithuania",
-      "summary": "Verkiai Palace — 18th-century neoclassical mansion in Verkiai, Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Verkiai_Palace",
-      "notability": 31
-    },
-    {
-      "id": "lithuania-vilnius-old-town",
-      "name": "Vilnius Old Town",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 54.683333,
-      "lng": 25.283333,
-      "location": "Lithuania, Europe",
-      "condition": "UNESCO World Heritage Site in Vilnius, Lithuania",
-      "summary": "Vilnius Old Town — UNESCO World Heritage Site in Vilnius, Lithuania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Old_Town",
-      "notability": 92
     },
     {
       "id": "lithuania-vingis-park",
@@ -1128,6 +1049,26 @@
       "summary": "Kaunas Synagogue — Synagogue in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Synagogue",
       "notability": 34
+    },
+    {
+      "id": "lithuania-rai-iai-mosque",
+      "name": "Raižiai Mosque",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 54.47987,
+      "lng": 24.1879,
+      "location": "Lithuania, Europe",
+      "condition": "Mosque in Alytus County, Lithuania",
+      "summary": "Raižiai Mosque — Mosque in Alytus County, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raižiai_Mosque",
+      "notability": 30
     },
     {
       "id": "lithuania-st-michael-the-archangel-church",
@@ -1246,6 +1187,24 @@
       "notability": 55
     },
     {
+      "id": "lithuania-kaunas-mosque",
+      "name": "Kaunas Mosque",
+      "built": 1930,
+      "yearDisplay": "1930",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 54.894167,
+      "lng": 23.928056,
+      "location": "Lithuania, Europe",
+      "condition": "Sunni mosque in Kaunas, Lithuania",
+      "summary": "Kaunas Mosque — Sunni mosque in Kaunas, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaunas_Mosque",
+      "notability": 37
+    },
+    {
       "id": "lithuania-panev-ys-cathedral",
       "name": "Panevėžys Cathedral",
       "built": 1933,
@@ -1282,6 +1241,27 @@
       "summary": "Lithuanian Zoo — Animal park in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lithuanian_Zoo",
       "notability": 38
+    },
+    {
+      "id": "lithuania-curonian-spit",
+      "name": "Curonian Spit",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 55.274444,
+      "lng": 20.970833,
+      "location": "Lithuania, Europe",
+      "condition": "UNESCO World Heritage Site · Dune spit in Lithuania and Russia",
+      "summary": "Curonian Spit — UNESCO World Heritage Site · Dune spit in Lithuania and Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Curonian_Spit",
+      "notability": 127
     },
     {
       "id": "lithuania-asveja",
@@ -2055,6 +2035,26 @@
       "summary": "Žalgiris Arena — Multi-purpose indoor arena in Kaunas, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Žalgiris_Arena",
       "notability": 61
+    },
+    {
+      "id": "lithuania-lithuania-national-stadium",
+      "name": "Lithuania National Stadium",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 54.7083,
+      "lng": 25.2578,
+      "location": "Lithuania, Europe",
+      "condition": "Unfinished stadium in Vilnius, Lithuania",
+      "summary": "Lithuania National Stadium — Unfinished stadium in Vilnius, Lithuania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lithuania_National_Stadium",
+      "notability": 35
     }
   ]
 }

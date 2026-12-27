@@ -104,44 +104,6 @@
       "notability": 30
     },
     {
-      "id": "arkansas-arkansas-governor-s-mansion",
-      "name": "Arkansas Governor's Mansion",
-      "built": 1950,
-      "yearDisplay": "1950",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 34.731897,
-      "lng": -92.275992,
-      "location": "Arkansas, South",
-      "condition": "United States historic place",
-      "summary": "Arkansas Governor's Mansion — United States historic place.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arkansas_Governor's_Mansion",
-      "notability": 40
-    },
-    {
-      "id": "arkansas-beaver-bridge",
-      "name": "Beaver Bridge",
-      "built": 1949,
-      "yearDisplay": "1949",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 36.470833,
-      "lng": -93.768333,
-      "location": "Arkansas, South",
-      "condition": "Suspension bridge on the National Register of Historic Places in Beaver, Arkansas",
-      "summary": "Beaver Bridge — Suspension bridge on the National Register of Historic Places in Beaver, Arkansas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaver_Bridge_(Arkansas)",
-      "notability": 30
-    },
-    {
       "id": "arkansas-capital-hotel",
       "name": "Capital Hotel",
       "built": 1850,
@@ -160,66 +122,6 @@
       "summary": "Capital Hotel — Historic hotel in Little Rock, Arkansas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Capital_Hotel_(Little_Rock,_Arkansas)",
       "notability": 29
-    },
-    {
-      "id": "arkansas-clinton-house",
-      "name": "Clinton House",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 36.065,
-      "lng": -94.173889,
-      "location": "Arkansas, South",
-      "condition": "Historic house in Arkansas, United States",
-      "summary": "Clinton House — Historic house in Arkansas, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clinton_House_(Fayetteville,_Arkansas)",
-      "notability": 36
-    },
-    {
-      "id": "arkansas-crescent-hotel",
-      "name": "Crescent Hotel",
-      "built": 1886,
-      "yearDisplay": "1886",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 36.4084,
-      "lng": -93.7373,
-      "location": "Arkansas, South",
-      "condition": "Hotel in Eureka Springs, Arkansas",
-      "summary": "Crescent Hotel — Hotel in Eureka Springs, Arkansas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crescent_Hotel_(Eureka_Springs,_Arkansas)",
-      "notability": 43
-    },
-    {
-      "id": "arkansas-dogpatch-usa",
-      "name": "Dogpatch USA",
-      "built": 1968,
-      "yearDisplay": "1968",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 36.1068,
-      "lng": -93.1322,
-      "location": "Arkansas, South",
-      "condition": "Former theme park located in northwest Arkansas, United States",
-      "summary": "Dogpatch USA — Former theme park located in northwest Arkansas, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dogpatch_USA",
-      "notability": 39
     },
     {
       "id": "arkansas-eaker-site",
@@ -322,26 +224,6 @@
       "notability": 29
     },
     {
-      "id": "arkansas-magic-springs-and-crystal-falls",
-      "name": "Magic Springs and Crystal Falls",
-      "built": 1978,
-      "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.5194,
-      "lng": -93.0169,
-      "location": "Arkansas, South",
-      "condition": "Amusement park",
-      "summary": "Magic Springs and Crystal Falls — Amusement park in Arkansas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magic_Springs",
-      "notability": 31
-    },
-    {
       "id": "arkansas-menard-hodges-site",
       "name": "Menard-Hodges Site",
       "built": 1850,
@@ -360,24 +242,6 @@
       "summary": "Menard-Hodges Site — Archaeological site in Arkansas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Menard–Hodges_site",
       "notability": 33
-    },
-    {
-      "id": "arkansas-ozark-medieval-fortress",
-      "name": "Ozark Medieval Fortress",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "frontier",
-      "lat": 36.4349,
-      "lng": -93.0616,
-      "location": "Arkansas, South",
-      "condition": "Unfinished reconstruction of a medieval fortress in Arkansas, United States",
-      "summary": "Ozark Medieval Fortress — Unfinished reconstruction of a medieval fortress in Arkansas, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ozark_Medieval_Fortress",
-      "notability": 31
     },
     {
       "id": "arkansas-parkin-archeological-state-park",
@@ -461,27 +325,6 @@
       "notability": 30
     },
     {
-      "id": "arkansas-uss-razorback",
-      "name": "USS Razorback",
-      "built": 1943,
-      "yearDisplay": "1943",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.753611,
-      "lng": -92.263611,
-      "location": "Arkansas, South",
-      "condition": "1944 Balao-class submarine",
-      "summary": "USS Razorback — 1944 Balao-class submarine in Arkansas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Razorback",
-      "notability": 45
-    },
-    {
       "id": "arkansas-arlington-hotel",
       "name": "Arlington Hotel",
       "built": 1875,
@@ -520,6 +363,26 @@
       "summary": "Cathedral of St. Andrew — Historic church in Arkansas, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_St._Andrew_(Little_Rock,_Arkansas)",
       "notability": 36
+    },
+    {
+      "id": "arkansas-crescent-hotel",
+      "name": "Crescent Hotel",
+      "built": 1886,
+      "yearDisplay": "1886",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 36.4084,
+      "lng": -93.7373,
+      "location": "Arkansas, South",
+      "condition": "Hotel in Eureka Springs, Arkansas",
+      "summary": "Crescent Hotel — Hotel in Eureka Springs, Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crescent_Hotel_(Eureka_Springs,_Arkansas)",
+      "notability": 43
     },
     {
       "id": "arkansas-fort-logan-h-roots",
@@ -580,6 +443,26 @@
       "summary": "Hot Springs National Park — United States National Park in central Arkansas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hot_Springs_National_Park",
       "notability": 68
+    },
+    {
+      "id": "arkansas-clinton-house",
+      "name": "Clinton House",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.065,
+      "lng": -94.173889,
+      "location": "Arkansas, South",
+      "condition": "Historic house in Arkansas, United States",
+      "summary": "Clinton House — Historic house in Arkansas, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clinton_House_(Fayetteville,_Arkansas)",
+      "notability": 36
     },
     {
       "id": "arkansas-devil-s-den-state-park",
@@ -663,6 +546,27 @@
       "notability": 36
     },
     {
+      "id": "arkansas-uss-razorback",
+      "name": "USS Razorback",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.753611,
+      "lng": -92.263611,
+      "location": "Arkansas, South",
+      "condition": "1944 Balao-class submarine",
+      "summary": "USS Razorback — 1944 Balao-class submarine in Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Razorback",
+      "notability": 45
+    },
+    {
       "id": "arkansas-war-memorial-stadium",
       "name": "War Memorial Stadium",
       "built": 1948,
@@ -682,6 +586,44 @@
       "summary": "War Memorial Stadium — Multi-purpose stadium in Little Rock, Arkansas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/War_Memorial_Stadium_(Arkansas)",
       "notability": 42
+    },
+    {
+      "id": "arkansas-beaver-bridge",
+      "name": "Beaver Bridge",
+      "built": 1949,
+      "yearDisplay": "1949",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.470833,
+      "lng": -93.768333,
+      "location": "Arkansas, South",
+      "condition": "Suspension bridge on the National Register of Historic Places in Beaver, Arkansas",
+      "summary": "Beaver Bridge — Suspension bridge on the National Register of Historic Places in Beaver, Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Beaver_Bridge_(Arkansas)",
+      "notability": 30
+    },
+    {
+      "id": "arkansas-arkansas-governor-s-mansion",
+      "name": "Arkansas Governor's Mansion",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 34.731897,
+      "lng": -92.275992,
+      "location": "Arkansas, South",
+      "condition": "United States historic place",
+      "summary": "Arkansas Governor's Mansion — United States historic place.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arkansas_Governor's_Mansion",
+      "notability": 40
     },
     {
       "id": "arkansas-beaver-lake",
@@ -885,6 +827,26 @@
       "notability": 35
     },
     {
+      "id": "arkansas-dogpatch-usa",
+      "name": "Dogpatch USA",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 36.1068,
+      "lng": -93.1322,
+      "location": "Arkansas, South",
+      "condition": "Former theme park located in northwest Arkansas, United States",
+      "summary": "Dogpatch USA — Former theme park located in northwest Arkansas, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dogpatch_USA",
+      "notability": 39
+    },
+    {
       "id": "arkansas-crater-of-diamonds-state-park",
       "name": "Crater of Diamonds State Park",
       "built": 1972,
@@ -923,6 +885,26 @@
       "summary": "Centennial Bank Stadium — Football stadium in Jonesboro, Arkansas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Centennial_Bank_Stadium",
       "notability": 33
+    },
+    {
+      "id": "arkansas-magic-springs-and-crystal-falls",
+      "name": "Magic Springs and Crystal Falls",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.5194,
+      "lng": -93.0169,
+      "location": "Arkansas, South",
+      "condition": "Amusement park",
+      "summary": "Magic Springs and Crystal Falls — Amusement park in Arkansas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magic_Springs",
+      "notability": 31
     },
     {
       "id": "arkansas-thorncrown-chapel",
@@ -1060,6 +1042,24 @@
       "summary": "Crystal Bridges Museum of American Art — Art museum in Bentonville, Arkansas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Crystal_Bridges_Museum_of_American_Art",
       "notability": 49
+    },
+    {
+      "id": "arkansas-ozark-medieval-fortress",
+      "name": "Ozark Medieval Fortress",
+      "built": 2040,
+      "yearDisplay": "Never built",
+      "ruinedYear": null,
+      "status": "never-built",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 36.4349,
+      "lng": -93.0616,
+      "location": "Arkansas, South",
+      "condition": "Unfinished reconstruction of a medieval fortress in Arkansas, United States",
+      "summary": "Ozark Medieval Fortress — Unfinished reconstruction of a medieval fortress in Arkansas, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ozark_Medieval_Fortress",
+      "notability": 31
     }
   ]
 }

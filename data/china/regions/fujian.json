@@ -2,7 +2,7 @@
   "slug": "fujian",
   "name": "Fujian",
   "nation": "East China",
-  "tagline": "East China · 25 Notable Landmarks",
+  "tagline": "East China · 26 Notable Landmarks",
   "bbox": [
     115.8413,
     23.5727,
@@ -19,6 +19,26 @@
     "bearing": 0
   },
   "landmarks": [
+    {
+      "id": "fujian-guanghua-temple-q1552743",
+      "name": "Guanghua Temple",
+      "built": 558,
+      "yearDisplay": "558",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 25.428333,
+      "lng": 118.985,
+      "condition": "Buddhist temple in Putian, Fujian, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guanghua_Temple_(Putian)",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fujian, East China",
+      "summary": "Guanghua Temple — Buddhist temple in Putian, Fujian, China."
+    },
     {
       "id": "fujian-wanfu-temple",
       "name": "Wanfu Temple",
@@ -60,6 +80,26 @@
       "summary": "Qingjing Mosque — Mosque in Fujian, China."
     },
     {
+      "id": "fujian-luoyang-bridge",
+      "name": "Luoyang Bridge",
+      "built": 1058,
+      "yearDisplay": "1058",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 24.953236,
+      "lng": 118.675243,
+      "condition": "Bridge in Fujian, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luoyang_Bridge",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fujian, East China",
+      "summary": "Luoyang Bridge — Bridge in Fujian, China."
+    },
+    {
       "id": "fujian-anping-bridge",
       "name": "Anping Bridge",
       "built": 1151,
@@ -78,6 +118,26 @@
       ],
       "location": "Fujian, East China",
       "summary": "Anping Bridge — Bridge in Quanzhou, Fujian, China."
+    },
+    {
+      "id": "fujian-kaiyuan-temple-quanzhou",
+      "name": "Kaiyuan Temple (Quanzhou)",
+      "built": 1283,
+      "yearDisplay": "1283",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 24.91717,
+      "lng": 118.581,
+      "condition": "Buddhist temple in Quanzhou, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Fujian, East China",
+      "summary": "Kaiyuan Temple (Quanzhou) — Buddhist temple in Quanzhou, Fujian, China."
     },
     {
       "id": "fujian-cao-an",
@@ -161,26 +221,6 @@
       "notability": 101
     },
     {
-      "id": "fujian-guanghua-temple-q1552743",
-      "name": "Guanghua Temple",
-      "built": 558,
-      "yearDisplay": "558",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 25.428333,
-      "lng": 118.985,
-      "condition": "Buddhist temple in Putian, Fujian, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guanghua_Temple_(Putian)",
-      "notability": 36,
-      "themes": [
-        "historic"
-      ],
-      "location": "Fujian, East China",
-      "summary": "Guanghua Temple — Buddhist temple in Putian, Fujian, China."
-    },
-    {
       "id": "fujian-heavenly-empress-palace-meizhou-ancestral-temple",
       "name": "Heavenly Empress Palace-Meizhou Ancestral Temple",
       "built": 1850,
@@ -223,67 +263,6 @@
       "summary": "Jian ware — Type of Chinese pottery in Fujian, China."
     },
     {
-      "id": "fujian-kaiyuan-temple-quanzhou",
-      "name": "Kaiyuan Temple (Quanzhou)",
-      "built": 1283,
-      "yearDisplay": "1283",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 24.91717,
-      "lng": 118.581,
-      "condition": "Buddhist temple in Quanzhou, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
-      "notability": 48,
-      "themes": [
-        "historic"
-      ],
-      "location": "Fujian, East China",
-      "summary": "Kaiyuan Temple (Quanzhou) — Buddhist temple in Quanzhou, Fujian, China."
-    },
-    {
-      "id": "fujian-luoyang-bridge",
-      "name": "Luoyang Bridge",
-      "built": 1058,
-      "yearDisplay": "1058",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 24.953236,
-      "lng": 118.675243,
-      "condition": "Bridge in Fujian, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luoyang_Bridge",
-      "notability": 39,
-      "themes": [
-        "historic"
-      ],
-      "location": "Fujian, East China",
-      "summary": "Luoyang Bridge — Bridge in Fujian, China."
-    },
-    {
-      "id": "fujian-saint-dominic-s-cathedral",
-      "name": "Saint Dominic's Cathedral",
-      "built": 1864,
-      "yearDisplay": "1864",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 26.051111,
-      "lng": 119.32,
-      "condition": "Church building in Cangshan District, Fujian, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Dominic's_Cathedral,_Fuzhou",
-      "notability": 32,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "St. Dominic's Cathedral, Fuzhou",
-      "location": "Fujian, East China",
-      "summary": "Saint Dominic's Cathedral — Church building in Cangshan District, Fujian, China."
-    },
-    {
       "id": "fujian-sanfang-qixiang",
       "name": "Sanfang Qixiang",
       "built": 1850,
@@ -303,24 +282,6 @@
       ],
       "location": "Fujian, East China",
       "summary": "Sanfang Qixiang — Ancient area in Fuzhou, Fujian, China."
-    },
-    {
-      "id": "fujian-shimao-cross-strait-plaza",
-      "name": "Shimao Cross-Strait Plaza",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 24.438333,
-      "lng": 118.083611,
-      "condition": "Skyscraper complex in Xiamen, Fujian, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shimao_Cross-Strait_Plaza",
-      "notability": 31,
-      "themes": [],
-      "location": "Fujian, East China",
-      "summary": "Shimao Cross-Strait Plaza — Skyscraper complex in Xiamen, Fujian, China."
     },
     {
       "id": "fujian-south-putuo-temple",
@@ -363,24 +324,25 @@
       "summary": "Tianluokeng Tulou Cluster — Better known groups of Fujian tulou."
     },
     {
-      "id": "fujian-xiamen-egret-stadium",
-      "name": "Xiamen Egret Stadium",
-      "built": 2023,
-      "yearDisplay": "2023",
+      "id": "fujian-saint-dominic-s-cathedral",
+      "name": "Saint Dominic's Cathedral",
+      "built": 1864,
+      "yearDisplay": "1864",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 26.051111,
+      "lng": 119.32,
+      "condition": "Church building in Cangshan District, Fujian, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Dominic's_Cathedral,_Fuzhou",
+      "notability": 32,
       "themes": [
-        "attraction"
+        "historic"
       ],
-      "era": "modern",
-      "lat": 24.5667,
-      "lng": 118.195,
+      "aliases": "St. Dominic's Cathedral, Fuzhou",
       "location": "Fujian, East China",
-      "condition": "Stadium in Xiamen, Fujian province, China",
-      "summary": "Xiamen Egret Stadium — Stadium in Xiamen, Fujian province, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_Egret_Stadium",
-      "notability": 33
+      "summary": "Saint Dominic's Cathedral — Church building in Cangshan District, Fujian, China."
     },
     {
       "id": "fujian-xichan-temple",
@@ -505,6 +467,24 @@
       "summary": "Yongquan Temple — Buddhist temple in Gushan, Fuzhou, Fujian, China."
     },
     {
+      "id": "fujian-shimao-cross-strait-plaza",
+      "name": "Shimao Cross-Strait Plaza",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 24.438333,
+      "lng": 118.083611,
+      "condition": "Skyscraper complex in Xiamen, Fujian, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shimao_Cross-Strait_Plaza",
+      "notability": 31,
+      "themes": [],
+      "location": "Fujian, East China",
+      "summary": "Shimao Cross-Strait Plaza — Skyscraper complex in Xiamen, Fujian, China."
+    },
+    {
       "id": "fujian-xiamen-international-centre",
       "name": "Xiamen International Centre",
       "built": 2016,
@@ -522,6 +502,46 @@
       "aliases": "Xiamen International Center",
       "location": "Fujian, East China",
       "summary": "Xiamen International Centre — Skyscraper in Xiamen, Fujian, China."
+    },
+    {
+      "id": "fujian-xiamen-egret-stadium",
+      "name": "Xiamen Egret Stadium",
+      "built": 2023,
+      "yearDisplay": "2023",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 24.5667,
+      "lng": 118.195,
+      "location": "Fujian, East China",
+      "condition": "Stadium in Xiamen, Fujian province, China",
+      "summary": "Xiamen Egret Stadium — Stadium in Xiamen, Fujian province, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_Egret_Stadium",
+      "notability": 33
+    },
+    {
+      "id": "fujian-xiamen-xiang-an-international-airport",
+      "name": "Xiamen Xiang'an International Airport",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 24.55361,
+      "lng": 118.35333,
+      "location": "Fujian, East China",
+      "condition": "Airport to serve Xiamen, Fujian, China",
+      "summary": "Xiamen Xiang'an International Airport — Airport to serve Xiamen, Fujian, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_Xiang'an_International_Airport",
+      "notability": 41
     }
   ]
 }

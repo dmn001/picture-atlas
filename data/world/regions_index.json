@@ -292,8 +292,8 @@
       "slug": "cameroon",
       "name": "Cameroon",
       "nation": "Africa",
-      "tagline": "Africa · 88 Notable Landmarks",
-      "count": 88,
+      "tagline": "Africa · 89 Notable Landmarks",
+      "count": 89,
       "area": 466000
     },
     {
@@ -332,8 +332,8 @@
       "slug": "chile",
       "name": "Chile",
       "nation": "South America",
-      "tagline": "South America · 100 Notable Landmarks",
-      "count": 100,
+      "tagline": "South America · 101 Notable Landmarks",
+      "count": 101,
       "area": 736000
     },
     {
@@ -380,8 +380,8 @@
       "slug": "costa-rica",
       "name": "Costa Rica",
       "nation": "North America",
-      "tagline": "North America · 98 Notable Landmarks",
-      "count": 98,
+      "tagline": "North America · 99 Notable Landmarks",
+      "count": 99,
       "area": 51400
     },
     {
@@ -428,8 +428,8 @@
       "slug": "c-te-d-ivoire",
       "name": "Côte d'Ivoire",
       "nation": "Africa",
-      "tagline": "Africa · 44 Notable Landmarks",
-      "count": 44,
+      "tagline": "Africa · 45 Notable Landmarks",
+      "count": 45,
       "area": 322000
     },
     {
@@ -460,8 +460,8 @@
       "slug": "dominica",
       "name": "Dominica",
       "nation": "North America",
-      "tagline": "North America · 16 Notable Landmarks",
-      "count": 16,
+      "tagline": "North America · 17 Notable Landmarks",
+      "count": 17,
       "area": 751
     },
     {
@@ -492,8 +492,8 @@
       "slug": "el-salvador",
       "name": "El Salvador",
       "nation": "North America",
-      "tagline": "North America · 69 Notable Landmarks",
-      "count": 69,
+      "tagline": "North America · 71 Notable Landmarks",
+      "count": 71,
       "area": 20600
     },
     {
@@ -876,8 +876,8 @@
       "slug": "kuwait",
       "name": "Kuwait",
       "nation": "Asia",
-      "tagline": "Asia · 42 Notable Landmarks",
-      "count": 42,
+      "tagline": "Asia · 43 Notable Landmarks",
+      "count": 43,
       "area": 17500
     },
     {
@@ -900,8 +900,8 @@
       "slug": "latvia",
       "name": "Latvia",
       "nation": "Europe",
-      "tagline": "Europe · 100 Notable Landmarks",
-      "count": 100,
+      "tagline": "Europe · 101 Notable Landmarks",
+      "count": 101,
       "area": 64300
     },
     {
@@ -916,8 +916,8 @@
       "slug": "lesotho",
       "name": "Lesotho",
       "nation": "Africa",
-      "tagline": "Africa · 17 Notable Landmarks",
-      "count": 17,
+      "tagline": "Africa · 18 Notable Landmarks",
+      "count": 18,
       "area": 30100
     },
     {
@@ -1140,16 +1140,16 @@
       "slug": "namibia",
       "name": "Namibia",
       "nation": "Africa",
-      "tagline": "Africa · 95 Notable Landmarks",
-      "count": 95,
+      "tagline": "Africa · 96 Notable Landmarks",
+      "count": 96,
       "area": 825000
     },
     {
       "slug": "nauru",
       "name": "Nauru",
       "nation": "Oceania",
-      "tagline": "Oceania · 10 Notable Landmarks",
-      "count": 10,
+      "tagline": "Oceania · 11 Notable Landmarks",
+      "count": 11,
       "area": 21.2
     },
     {
@@ -1180,8 +1180,8 @@
       "slug": "new-zealand",
       "name": "New Zealand",
       "nation": "Oceania",
-      "tagline": "Oceania · 99 Notable Landmarks",
-      "count": 99,
+      "tagline": "Oceania · 100 Notable Landmarks",
+      "count": 100,
       "area": 268000
     },
     {
@@ -1380,8 +1380,8 @@
       "slug": "rwanda",
       "name": "Rwanda",
       "nation": "Africa",
-      "tagline": "Africa · 65 Notable Landmarks",
-      "count": 65,
+      "tagline": "Africa · 67 Notable Landmarks",
+      "count": 67,
       "area": 25400
     },
     {
@@ -1836,8 +1836,8 @@
       "slug": "vietnam",
       "name": "Vietnam",
       "nation": "Asia",
-      "tagline": "Asia · 100 Notable Landmarks",
-      "count": 100,
+      "tagline": "Asia · 101 Notable Landmarks",
+      "count": 101,
       "area": 330000
     },
     {

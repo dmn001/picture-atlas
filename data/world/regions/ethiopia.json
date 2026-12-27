@@ -63,6 +63,27 @@
   ],
   "landmarks": [
     {
+      "id": "ethiopia-axum",
+      "name": "Axum",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 14.116667,
+      "lng": 38.733333,
+      "location": "Ethiopia, Africa",
+      "condition": "UNESCO World Heritage Site · Town in Tigray Region, Ethiopia",
+      "summary": "Axum — UNESCO World Heritage Site · Town in Tigray Region, Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Axum",
+      "notability": 152
+    },
+    {
       "id": "ethiopia-obelisk-of-axum",
       "name": "Obelisk of Axum",
       "built": 300,
@@ -81,6 +102,46 @@
       "summary": "Obelisk of Axum — 4th-century phonolite stele in Axum, Tigray Region, Ethiopia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Obelisk_of_Axum",
       "notability": 62
+    },
+    {
+      "id": "ethiopia-al-nejashi-mosque",
+      "name": "Al Nejashi Mosque",
+      "built": 615,
+      "yearDisplay": "615",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 13.875556,
+      "lng": 39.598694,
+      "location": "Ethiopia, Africa",
+      "condition": "Mosque in Negash, Tigray, Ethiopia",
+      "summary": "Al Nejashi Mosque — Mosque in Negash, Tigray, Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Nejashi_Mosque",
+      "notability": 34
+    },
+    {
+      "id": "ethiopia-dungur",
+      "name": "Dungur",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 14.126667,
+      "lng": 38.706667,
+      "location": "Ethiopia, Africa",
+      "condition": "7th century CE World Heritage Site in Axum, Ethiopia",
+      "summary": "Dungur — 7th century CE World Heritage Site in Axum, Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dungur",
+      "notability": 31
     },
     {
       "id": "ethiopia-biete-medhani-alem",
@@ -167,6 +228,27 @@
       "notability": 96
     },
     {
+      "id": "ethiopia-fasil-ghebbi",
+      "name": "Fasil Ghebbi",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 12.608056,
+      "lng": 37.469722,
+      "location": "Ethiopia, Africa",
+      "condition": "UNESCO World Heritage Site · Fortified royal place of Gondarine period emperors in Ethiopia",
+      "summary": "Fasil Ghebbi — UNESCO World Heritage Site · Fortified royal place of Gondarine period emperors in Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fasil_Ghebbi",
+      "notability": 107
+    },
+    {
       "id": "ethiopia-abuna-yemata-guh",
       "name": "Abuna Yemata Guh",
       "built": 1850,
@@ -207,85 +289,6 @@
       "notability": 38
     },
     {
-      "id": "ethiopia-al-nejashi-mosque",
-      "name": "Al Nejashi Mosque",
-      "built": 615,
-      "yearDisplay": "615",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 13.875556,
-      "lng": 39.598694,
-      "location": "Ethiopia, Africa",
-      "condition": "Mosque in Negash, Tigray, Ethiopia",
-      "summary": "Al Nejashi Mosque — Mosque in Negash, Tigray, Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Nejashi_Mosque",
-      "notability": 34
-    },
-    {
-      "id": "ethiopia-axum",
-      "name": "Axum",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 14.116667,
-      "lng": 38.733333,
-      "location": "Ethiopia, Africa",
-      "condition": "UNESCO World Heritage Site · Town in Tigray Region, Ethiopia",
-      "summary": "Axum — UNESCO World Heritage Site · Town in Tigray Region, Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Axum",
-      "notability": 152
-    },
-    {
-      "id": "ethiopia-bahir-dar-stadium",
-      "name": "Bahir Dar Stadium",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 11.584528,
-      "lng": 37.382944,
-      "location": "Ethiopia, Africa",
-      "condition": "Multi-purpose stadium in Bahir Dar, Ethiopia",
-      "summary": "Bahir Dar Stadium — Multi-purpose stadium in Bahir Dar, Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahir_Dar_Stadium",
-      "notability": 37
-    },
-    {
-      "id": "ethiopia-commercial-bank-of-ethiopia-headquarters",
-      "name": "Commercial Bank of Ethiopia Headquarters",
-      "built": 2022,
-      "yearDisplay": "2022",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 9.016551,
-      "lng": 38.754328,
-      "location": "Ethiopia, Africa",
-      "condition": "Skyscraper in Addis Ababa, Ethiopia",
-      "summary": "Commercial Bank of Ethiopia Headquarters — Skyscraper in Addis Ababa, Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Commercial_Bank_of_Ethiopia_Headquarters",
-      "notability": 36
-    },
-    {
       "id": "ethiopia-dikika",
       "name": "Dikika",
       "built": 1850,
@@ -304,47 +307,6 @@
       "summary": "Dikika — Human settlement in Ethiopia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dikika",
       "notability": 37
-    },
-    {
-      "id": "ethiopia-dungur",
-      "name": "Dungur",
-      "built": 650,
-      "yearDisplay": "7th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 14.126667,
-      "lng": 38.706667,
-      "location": "Ethiopia, Africa",
-      "condition": "7th century CE World Heritage Site in Axum, Ethiopia",
-      "summary": "Dungur — 7th century CE World Heritage Site in Axum, Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dungur",
-      "notability": 31
-    },
-    {
-      "id": "ethiopia-fasil-ghebbi",
-      "name": "Fasil Ghebbi",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 12.608056,
-      "lng": 37.469722,
-      "location": "Ethiopia, Africa",
-      "condition": "UNESCO World Heritage Site · Fortified royal place of Gondarine period emperors in Ethiopia",
-      "summary": "Fasil Ghebbi — UNESCO World Heritage Site · Fortified royal place of Gondarine period emperors in Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fasil_Ghebbi",
-      "notability": 107
     },
     {
       "id": "ethiopia-gona",
@@ -368,24 +330,6 @@
       "notability": 34
     },
     {
-      "id": "ethiopia-grand-anwar-mosque",
-      "name": "Grand Anwar Mosque",
-      "built": 1922,
-      "yearDisplay": "c. 1922",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 9.033269,
-      "lng": 38.741065,
-      "location": "Ethiopia, Africa",
-      "condition": "Largest mosque in Addis Ababa, Ethiopia",
-      "summary": "Grand Anwar Mosque — Largest mosque in Addis Ababa, Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Anwar_Mosque",
-      "notability": 30
-    },
-    {
       "id": "ethiopia-hadar",
       "name": "Hadar",
       "aliases": "Hadar, Ethiopia",
@@ -405,24 +349,6 @@
       "summary": "Hadar — Village in Ethiopia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hadar,_Ethiopia",
       "notability": 49
-    },
-    {
-      "id": "ethiopia-koysha-dam",
-      "name": "Koysha Dam",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 6.574722,
-      "lng": 36.548611,
-      "location": "Ethiopia, Africa",
-      "condition": "Hydroelectric dam and power station",
-      "summary": "Koysha Dam — Hydroelectric dam and power station in Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koysha_Dam",
-      "notability": 34
     },
     {
       "id": "ethiopia-melka-kunture",
@@ -483,45 +409,6 @@
       "summary": "Middle Awash — UNESCO World Heritage Site in Ethiopia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Middle_Awash",
       "notability": 33
-    },
-    {
-      "id": "ethiopia-omo-river",
-      "name": "Omo River",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 8.2563,
-      "lng": 37.4899,
-      "location": "Ethiopia, Africa",
-      "condition": "UNESCO World Heritage Site · River in Ethiopia",
-      "summary": "Omo River — UNESCO World Heritage Site · River in Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omo_River",
-      "notability": 116
-    },
-    {
-      "id": "ethiopia-tekez-dam",
-      "name": "Tekezé Dam",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 13.34672,
-      "lng": 38.74313,
-      "location": "Ethiopia, Africa",
-      "condition": "Double-curvature arch dam located between Amhara and Tigray regions of Ethiopia",
-      "summary": "Tekezé Dam — Double-curvature arch dam located between Amhara and Tigray regions of Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tekezé_Dam",
-      "notability": 37
     },
     {
       "id": "ethiopia-the-gedeo-cultural-landscape",
@@ -624,6 +511,24 @@
       "summary": "St. George's Cathedral — Cathedral in Addis Ababa, Ethiopia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._George's_Cathedral,_Addis_Ababa",
       "notability": 49
+    },
+    {
+      "id": "ethiopia-grand-anwar-mosque",
+      "name": "Grand Anwar Mosque",
+      "built": 1922,
+      "yearDisplay": "c. 1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 9.033269,
+      "lng": 38.741065,
+      "location": "Ethiopia, Africa",
+      "condition": "Largest mosque in Addis Ababa, Ethiopia",
+      "summary": "Grand Anwar Mosque — Largest mosque in Addis Ababa, Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Anwar_Mosque",
+      "notability": 30
     },
     {
       "id": "ethiopia-holy-trinity-cathedral",
@@ -737,6 +642,27 @@
       "summary": "National Museum of Ethiopia — Museum in Addis Ababa, Ethiopia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Ethiopia",
       "notability": 50
+    },
+    {
+      "id": "ethiopia-omo-river",
+      "name": "Omo River",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 8.2563,
+      "lng": 37.4899,
+      "location": "Ethiopia, Africa",
+      "condition": "UNESCO World Heritage Site · River in Ethiopia",
+      "summary": "Omo River — UNESCO World Heritage Site · River in Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omo_River",
+      "notability": 116
     },
     {
       "id": "ethiopia-adwa",
@@ -1963,22 +1889,22 @@
       "notability": 32
     },
     {
-      "id": "ethiopia-gilgel-gibe-iii-dam",
-      "name": "Gilgel Gibe III Dam",
-      "built": 2015,
-      "yearDisplay": "2015",
+      "id": "ethiopia-tekez-dam",
+      "name": "Tekezé Dam",
+      "built": 2009,
+      "yearDisplay": "2009",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 6.848056,
-      "lng": 37.301389,
+      "lat": 13.34672,
+      "lng": 38.74313,
       "location": "Ethiopia, Africa",
-      "condition": "Hydroelectric dam in Ethiopia",
-      "summary": "Gilgel Gibe III Dam — Hydroelectric dam in Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gilgel_Gibe_III_Dam",
-      "notability": 42
+      "condition": "Double-curvature arch dam located between Amhara and Tigray regions of Ethiopia",
+      "summary": "Tekezé Dam — Double-curvature arch dam located between Amhara and Tigray regions of Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tekezé_Dam",
+      "notability": 37
     },
     {
       "id": "ethiopia-red-terror-martyrs-memorial-museum",
@@ -2001,10 +1927,10 @@
       "notability": 33
     },
     {
-      "id": "ethiopia-addis-ababa-national-stadium",
-      "name": "Addis Ababa National Stadium",
-      "built": 2019,
-      "yearDisplay": "2019",
+      "id": "ethiopia-bahir-dar-stadium",
+      "name": "Bahir Dar Stadium",
+      "built": 2015,
+      "yearDisplay": "2015",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -2012,13 +1938,31 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 9.002899,
-      "lng": 38.791134,
+      "lat": 11.584528,
+      "lng": 37.382944,
       "location": "Ethiopia, Africa",
-      "condition": "Stadium in Addis Ababa, Ethiopia",
-      "summary": "Addis Ababa National Stadium — Stadium in Addis Ababa, Ethiopia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Addis_Ababa_National_Stadium",
-      "notability": 38
+      "condition": "Multi-purpose stadium in Bahir Dar, Ethiopia",
+      "summary": "Bahir Dar Stadium — Multi-purpose stadium in Bahir Dar, Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahir_Dar_Stadium",
+      "notability": 37
+    },
+    {
+      "id": "ethiopia-gilgel-gibe-iii-dam",
+      "name": "Gilgel Gibe III Dam",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 6.848056,
+      "lng": 37.301389,
+      "location": "Ethiopia, Africa",
+      "condition": "Hydroelectric dam in Ethiopia",
+      "summary": "Gilgel Gibe III Dam — Hydroelectric dam in Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gilgel_Gibe_III_Dam",
+      "notability": 42
     },
     {
       "id": "ethiopia-lake-nigat",
@@ -2042,6 +1986,24 @@
       "notability": 33
     },
     {
+      "id": "ethiopia-commercial-bank-of-ethiopia-headquarters",
+      "name": "Commercial Bank of Ethiopia Headquarters",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 9.016551,
+      "lng": 38.754328,
+      "location": "Ethiopia, Africa",
+      "condition": "Skyscraper in Addis Ababa, Ethiopia",
+      "summary": "Commercial Bank of Ethiopia Headquarters — Skyscraper in Addis Ababa, Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Commercial_Bank_of_Ethiopia_Headquarters",
+      "notability": 36
+    },
+    {
       "id": "ethiopia-grand-ethiopian-renaissance-dam",
       "name": "Grand Ethiopian Renaissance Dam",
       "built": 2022,
@@ -2058,6 +2020,46 @@
       "summary": "Grand Ethiopian Renaissance Dam — Gravity dam on the Blue Nile River in Ethiopia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Ethiopian_Renaissance_Dam",
       "notability": 83
+    },
+    {
+      "id": "ethiopia-addis-ababa-national-stadium",
+      "name": "Addis Ababa National Stadium",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 9.002899,
+      "lng": 38.791134,
+      "location": "Ethiopia, Africa",
+      "condition": "Stadium in Addis Ababa, Ethiopia",
+      "summary": "Addis Ababa National Stadium — Stadium in Addis Ababa, Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Addis_Ababa_National_Stadium",
+      "notability": 38
+    },
+    {
+      "id": "ethiopia-koysha-dam",
+      "name": "Koysha Dam",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 6.574722,
+      "lng": 36.548611,
+      "location": "Ethiopia, Africa",
+      "condition": "Hydroelectric dam and power station",
+      "summary": "Koysha Dam — Hydroelectric dam and power station in Ethiopia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koysha_Dam",
+      "notability": 34
     }
   ]
 }

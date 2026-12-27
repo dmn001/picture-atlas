@@ -63,42 +63,24 @@
   ],
   "landmarks": [
     {
-      "id": "uganda-aga-khan-mosque",
-      "name": "Aga Khan Mosque",
-      "built": 1978,
-      "yearDisplay": "1978",
+      "id": "uganda-bigo-bya-mugenyi",
+      "name": "Bigo Bya Mugenyi",
+      "built": 1300,
+      "yearDisplay": "1300–1500",
       "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
+      "status": "ruined",
+      "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "modern",
-      "lat": 0.316644,
-      "lng": 32.579406,
+      "era": "medieval",
+      "lat": 0.15,
+      "lng": 31.25,
       "location": "Uganda, Africa",
-      "condition": "A mosque that is located in Old Kampala",
-      "summary": "Aga Khan Mosque — A mosque that is located in Old Kampala, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aga_Khan_Mosque",
-      "notability": 26
-    },
-    {
-      "id": "uganda-all-saints-cathedral-kampala",
-      "name": "All Saints' Cathedral, Kampala",
-      "built": 1920,
-      "yearDisplay": "1920s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 0.313611,
-      "lng": 32.581111,
-      "location": "Uganda, Africa",
-      "condition": "Anglican cathedral in Uganda",
-      "summary": "All Saints' Cathedral, Kampala — Anglican cathedral in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/All_Saints'_Cathedral,_Kampala",
-      "notability": 26
+      "condition": "Archaeological site in Uganda with Earth works, Archaeological Site Cwezi 13th- century to 16th century",
+      "summary": "Bigo Bya Mugenyi — Archaeological site in Uganda with Earth works, Archaeological Site Cwezi 13th- century to 16th century.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bigo_bya_Mugenyi",
+      "notability": 31
     },
     {
       "id": "uganda-barlonyo-memorial-site",
@@ -119,26 +101,6 @@
       "summary": "Barlonyo Memorial Site — Memorial site in Lira district in Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barlonyo_Memorial_Site",
       "notability": 24
-    },
-    {
-      "id": "uganda-bigo-bya-mugenyi",
-      "name": "Bigo Bya Mugenyi",
-      "built": 1300,
-      "yearDisplay": "1300–1500",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 0.15,
-      "lng": 31.25,
-      "location": "Uganda, Africa",
-      "condition": "Archaeological site in Uganda with Earth works, Archaeological Site Cwezi 13th- century to 16th century",
-      "summary": "Bigo Bya Mugenyi — Archaeological site in Uganda with Earth works, Archaeological Site Cwezi 13th- century to 16th century.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bigo_bya_Mugenyi",
-      "notability": 31
     },
     {
       "id": "uganda-busega-martyrs-memorial",
@@ -179,123 +141,6 @@
       "summary": "Butikkiro — Official residence of Katikkiro of Buganda in Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Butikkiro",
       "notability": 23
-    },
-    {
-      "id": "uganda-fort-lugard",
-      "name": "Fort Lugard",
-      "built": 1908,
-      "yearDisplay": "1908",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 0.316337,
-      "lng": 32.567946,
-      "location": "Uganda, Africa",
-      "condition": "Fort and a museum in Kampala",
-      "summary": "Fort Lugard — Fort and a museum in Kampala, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Lugard",
-      "notability": 26
-    },
-    {
-      "id": "uganda-hoima-city-stadium",
-      "name": "Hoima City Stadium",
-      "built": 2025,
-      "yearDisplay": "2025",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 1.416944,
-      "lng": 31.383056,
-      "location": "Uganda, Africa",
-      "condition": "Sports stadium in Uganda",
-      "summary": "Hoima City Stadium — Sports stadium in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoima_City_Stadium",
-      "notability": 42
-    },
-    {
-      "id": "uganda-ivory-tower",
-      "name": "Ivory Tower",
-      "aliases": "Ivory Tower Building",
-      "built": 1941,
-      "yearDisplay": "1941",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 0.333945,
-      "lng": 32.568226,
-      "location": "Uganda, Africa",
-      "condition": "Ivory Tower is a building at Makerere University in Uganda",
-      "summary": "Ivory Tower — Ivory Tower is a building at Makerere University in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ivory_Tower_Building",
-      "notability": 26
-    },
-    {
-      "id": "uganda-kampala-serena-hotel",
-      "name": "Kampala Serena Hotel",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 0.319167,
-      "lng": 32.586667,
-      "location": "Uganda, Africa",
-      "condition": "Hotel in Kampala, Uganda",
-      "summary": "Kampala Serena Hotel — Hotel in Kampala, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kampala_Serena_Hotel",
-      "notability": 24
-    },
-    {
-      "id": "uganda-kasubi-tombs",
-      "name": "Kasubi Tombs",
-      "built": 1882,
-      "yearDisplay": "1882",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 0.329167,
-      "lng": 32.553333,
-      "location": "Uganda, Africa",
-      "condition": "UNESCO World Heritage Site · Grass thatched round house containing the tombs and insignia of Mutesa I, and three northern subsequent rulers of Buganda",
-      "summary": "Kasubi Tombs — UNESCO World Heritage Site · Grass thatched round house containing the tombs and insignia of Mutesa I, and three northern subsequent rulers of Buganda in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasubi_Tombs",
-      "notability": 112
-    },
-    {
-      "id": "uganda-katoosa-martyrs-shrine",
-      "name": "Katoosa martyrs shrine",
-      "built": 1960,
-      "yearDisplay": "1960s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 0.63228,
-      "lng": 30.64764,
-      "location": "Uganda, Africa",
-      "condition": "Ugandan Catholic martyrs shrine in Katoosa, Kyenjonjo District",
-      "summary": "Katoosa martyrs shrine — Ugandan Catholic martyrs shrine in Katoosa, Kyenjonjo District, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katoosa_Martyrs_Shrine",
-      "notability": 22
     },
     {
       "id": "uganda-katosi-water-works",
@@ -353,27 +198,6 @@
       "summary": "Luzira Maximum Security Prison — Prison in Kampala, Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Luzira_Maximum_Security_Prison",
       "notability": 28
-    },
-    {
-      "id": "uganda-mapeera-church",
-      "name": "Mapeera Church",
-      "aliases": "Nabulagala Mapeera church",
-      "built": 1879,
-      "yearDisplay": "1879",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 0.324577,
-      "lng": 32.54604,
-      "location": "Uganda, Africa",
-      "condition": "1st catholic church in Uganda",
-      "summary": "Mapeera Church — 1st catholic church in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nabulagala_Mapeera_church",
-      "notability": 22
     },
     {
       "id": "uganda-masaka-sports-stadium",
@@ -436,48 +260,6 @@
       "notability": 28
     },
     {
-      "id": "uganda-nakivubo-stadium",
-      "name": "Nakivubo Stadium",
-      "aliases": "Hamz Stadium, Nakivubo War Memorial Grounds",
-      "built": 1926,
-      "yearDisplay": "1926",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 0.311629,
-      "lng": 32.573541,
-      "location": "Uganda, Africa",
-      "condition": "Stadium in Uganda",
-      "summary": "Nakivubo Stadium — Stadium in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamz_Stadium,_Nakivubo_War_Memorial_Grounds",
-      "notability": 41
-    },
-    {
-      "id": "uganda-national-botanical-gardens-uganda",
-      "name": "National Botanical Gardens (Uganda)",
-      "built": 1898,
-      "yearDisplay": "1898",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 0.062011,
-      "lng": 32.479274,
-      "location": "Uganda, Africa",
-      "condition": "Botanic gardens and nature park in Entebbe, Uganda",
-      "summary": "National Botanical Gardens (Uganda) — Botanic gardens and nature park in Entebbe, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Botanical_Gardens_(Uganda)",
-      "notability": 30
-    },
-    {
       "id": "uganda-new-karuma-bridge",
       "name": "New Karuma Bridge",
       "built": 1850,
@@ -537,27 +319,6 @@
       "notability": 24
     },
     {
-      "id": "uganda-speke-hotel",
-      "name": "Speke Hotel",
-      "aliases": "Kampala Speke Hotel",
-      "built": 1925,
-      "yearDisplay": "1925",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 0.315278,
-      "lng": 32.583056,
-      "location": "Uganda, Africa",
-      "condition": "Historical oldest hotel in Kampala",
-      "summary": "Speke Hotel — Historical oldest hotel in Kampala, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kampala_Speke_Hotel",
-      "notability": 26
-    },
-    {
       "id": "uganda-wamala-tombs",
       "name": "Wamala Tombs",
       "built": 1850,
@@ -576,24 +337,6 @@
       "summary": "Wamala Tombs — Grass thatched round hut very similar to Kasubi tombs, containing the tombs of Ssuuna II of the Buganda kingdom 1856 in Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wamala_Tombs",
       "notability": 20
-    },
-    {
-      "id": "uganda-watoto-church",
-      "name": "Watoto Church",
-      "built": 1984,
-      "yearDisplay": "1984",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 0.318985,
-      "lng": 32.574953,
-      "location": "Uganda, Africa",
-      "condition": "Church in Kampala, Uganda",
-      "summary": "Watoto Church — Church in Kampala, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Watoto_Church",
-      "notability": 28
     },
     {
       "id": "uganda-baker-s-fort",
@@ -615,6 +358,48 @@
       "summary": "Baker's Fort — Military fort in Patiko, Northern Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Patiko",
       "notability": 21
+    },
+    {
+      "id": "uganda-mapeera-church",
+      "name": "Mapeera Church",
+      "aliases": "Nabulagala Mapeera church",
+      "built": 1879,
+      "yearDisplay": "1879",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 0.324577,
+      "lng": 32.54604,
+      "location": "Uganda, Africa",
+      "condition": "1st catholic church in Uganda",
+      "summary": "Mapeera Church — 1st catholic church in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nabulagala_Mapeera_church",
+      "notability": 22
+    },
+    {
+      "id": "uganda-kasubi-tombs",
+      "name": "Kasubi Tombs",
+      "built": 1882,
+      "yearDisplay": "1882",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 0.329167,
+      "lng": 32.553333,
+      "location": "Uganda, Africa",
+      "condition": "UNESCO World Heritage Site · Grass thatched round house containing the tombs and insignia of Mutesa I, and three northern subsequent rulers of Buganda",
+      "summary": "Kasubi Tombs — UNESCO World Heritage Site · Grass thatched round house containing the tombs and insignia of Mutesa I, and three northern subsequent rulers of Buganda in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kasubi_Tombs",
+      "notability": 112
     },
     {
       "id": "uganda-namirembe-cathedral",
@@ -658,6 +443,48 @@
       "notability": 29
     },
     {
+      "id": "uganda-national-botanical-gardens-uganda",
+      "name": "National Botanical Gardens (Uganda)",
+      "built": 1898,
+      "yearDisplay": "1898",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 0.062011,
+      "lng": 32.479274,
+      "location": "Uganda, Africa",
+      "condition": "Botanic gardens and nature park in Entebbe, Uganda",
+      "summary": "National Botanical Gardens (Uganda) — Botanic gardens and nature park in Entebbe, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Botanical_Gardens_(Uganda)",
+      "notability": 30
+    },
+    {
+      "id": "uganda-fort-lugard",
+      "name": "Fort Lugard",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 0.316337,
+      "lng": 32.567946,
+      "location": "Uganda, Africa",
+      "condition": "Fort and a museum in Kampala",
+      "summary": "Fort Lugard — Fort and a museum in Kampala, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Lugard",
+      "notability": 26
+    },
+    {
       "id": "uganda-uganda-museum",
       "name": "Uganda Museum",
       "built": 1908,
@@ -677,6 +504,65 @@
       "summary": "Uganda Museum — Museum in Kampala, Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uganda_Museum",
       "notability": 39
+    },
+    {
+      "id": "uganda-all-saints-cathedral-kampala",
+      "name": "All Saints' Cathedral, Kampala",
+      "built": 1920,
+      "yearDisplay": "1920s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 0.313611,
+      "lng": 32.581111,
+      "location": "Uganda, Africa",
+      "condition": "Anglican cathedral in Uganda",
+      "summary": "All Saints' Cathedral, Kampala — Anglican cathedral in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/All_Saints'_Cathedral,_Kampala",
+      "notability": 26
+    },
+    {
+      "id": "uganda-twekobe-palace",
+      "name": "Twekobe Palace",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 0.302325,
+      "lng": 32.565942,
+      "location": "Uganda, Africa",
+      "condition": "Official residence of the Kabaka of Buganda within the palace grounds (Lubiri)",
+      "summary": "Twekobe Palace — Official residence of the Kabaka of Buganda within the palace grounds (Lubiri) in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Twekobe",
+      "notability": 27
+    },
+    {
+      "id": "uganda-speke-hotel",
+      "name": "Speke Hotel",
+      "aliases": "Kampala Speke Hotel",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 0.315278,
+      "lng": 32.583056,
+      "location": "Uganda, Africa",
+      "condition": "Historical oldest hotel in Kampala",
+      "summary": "Speke Hotel — Historical oldest hotel in Kampala, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kampala_Speke_Hotel",
+      "notability": 26
     },
     {
       "id": "uganda-rubaga-cathedral",
@@ -700,24 +586,25 @@
       "notability": 36
     },
     {
-      "id": "uganda-twekobe-palace",
-      "name": "Twekobe Palace",
-      "built": 1922,
-      "yearDisplay": "1922",
+      "id": "uganda-nakivubo-stadium",
+      "name": "Nakivubo Stadium",
+      "aliases": "Hamz Stadium, Nakivubo War Memorial Grounds",
+      "built": 1926,
+      "yearDisplay": "1926",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
-        "historic"
+        "attraction"
       ],
       "era": "industrial",
-      "lat": 0.302325,
-      "lng": 32.565942,
+      "lat": 0.311629,
+      "lng": 32.573541,
       "location": "Uganda, Africa",
-      "condition": "Official residence of the Kabaka of Buganda within the palace grounds (Lubiri)",
-      "summary": "Twekobe Palace — Official residence of the Kabaka of Buganda within the palace grounds (Lubiri) in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Twekobe",
-      "notability": 27
+      "condition": "Stadium in Uganda",
+      "summary": "Nakivubo Stadium — Stadium in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamz_Stadium,_Nakivubo_War_Memorial_Grounds",
+      "notability": 41
     },
     {
       "id": "uganda-toro-semliki-wildlife-reserve",
@@ -781,6 +668,25 @@
       "notability": 23
     },
     {
+      "id": "uganda-ivory-tower",
+      "name": "Ivory Tower",
+      "aliases": "Ivory Tower Building",
+      "built": 1941,
+      "yearDisplay": "1941",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 0.333945,
+      "lng": 32.568226,
+      "location": "Uganda, Africa",
+      "condition": "Ivory Tower is a building at Makerere University in Uganda",
+      "summary": "Ivory Tower — Ivory Tower is a building at Makerere University in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ivory_Tower_Building",
+      "notability": 26
+    },
+    {
       "id": "uganda-st-joseph-s-cathedral-gulu",
       "name": "St. Joseph's Cathedral, Gulu",
       "built": 1941,
@@ -797,24 +703,6 @@
       "summary": "St. Joseph's Cathedral, Gulu — Roman Catholic Cathedral in Gulu, Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Joseph's_Cathedral,_Gulu",
       "notability": 20
-    },
-    {
-      "id": "uganda-nalubaale-hydroelectric-power-station",
-      "name": "Nalubaale Hydroelectric Power Station",
-      "built": 1954,
-      "yearDisplay": "1954",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 0.443611,
-      "lng": 33.185,
-      "location": "Uganda, Africa",
-      "condition": "Dam and lake",
-      "summary": "Nalubaale Hydroelectric Power Station — Dam and lake in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nalubaale_Hydroelectric_Power_Station",
-      "notability": 36
     },
     {
       "id": "uganda-aruu-falls",
@@ -1639,6 +1527,24 @@
       "notability": 20
     },
     {
+      "id": "uganda-nalubaale-hydroelectric-power-station",
+      "name": "Nalubaale Hydroelectric Power Station",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 0.443611,
+      "lng": 33.185,
+      "location": "Uganda, Africa",
+      "condition": "Dam and lake",
+      "summary": "Nalubaale Hydroelectric Power Station — Dam and lake in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nalubaale_Hydroelectric_Power_Station",
+      "notability": 36
+    },
+    {
       "id": "uganda-bulange",
       "name": "Bulange",
       "built": 1958,
@@ -1677,6 +1583,24 @@
       "summary": "Pian Upe Wildlife Reserve — Wildlife reserve that is located with in Karamoja sub-region in Uganda managed by Uganda Wildlife Authority under the supervision of Ministry of Tourism, Wildlife and Antiquities. It is the second largest Reserve in Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pian_Upe_Wildlife_Reserve",
       "notability": 29
+    },
+    {
+      "id": "uganda-katoosa-martyrs-shrine",
+      "name": "Katoosa martyrs shrine",
+      "built": 1960,
+      "yearDisplay": "1960s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 0.63228,
+      "lng": 30.64764,
+      "location": "Uganda, Africa",
+      "condition": "Ugandan Catholic martyrs shrine in Katoosa, Kyenjonjo District",
+      "summary": "Katoosa martyrs shrine — Ugandan Catholic martyrs shrine in Katoosa, Kyenjonjo District, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katoosa_Martyrs_Shrine",
+      "notability": 22
     },
     {
       "id": "uganda-basilica-of-the-blessed-virgin-mary-lodonga",
@@ -1794,11 +1718,10 @@
       "notability": 47
     },
     {
-      "id": "uganda-kampala-mosque",
-      "name": "Kampala Mosque",
-      "aliases": "Uganda National Mosque",
-      "built": 2006,
-      "yearDisplay": "1978–2006",
+      "id": "uganda-aga-khan-mosque",
+      "name": "Aga Khan Mosque",
+      "built": 1978,
+      "yearDisplay": "1978",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1806,13 +1729,31 @@
         "historic"
       ],
       "era": "modern",
-      "lat": 0.31554,
-      "lng": 32.56859,
+      "lat": 0.316644,
+      "lng": 32.579406,
       "location": "Uganda, Africa",
-      "condition": "Mosque in Uganda",
-      "summary": "Kampala Mosque — Mosque in Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uganda_National_Mosque",
-      "notability": 51
+      "condition": "A mosque that is located in Old Kampala",
+      "summary": "Aga Khan Mosque — A mosque that is located in Old Kampala, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aga_Khan_Mosque",
+      "notability": 26
+    },
+    {
+      "id": "uganda-watoto-church",
+      "name": "Watoto Church",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 0.318985,
+      "lng": 32.574953,
+      "location": "Uganda, Africa",
+      "condition": "Church in Kampala, Uganda",
+      "summary": "Watoto Church — Church in Kampala, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Watoto_Church",
+      "notability": 28
     },
     {
       "id": "uganda-bwindi-impenetrable-national-park",
@@ -1935,23 +1876,43 @@
       "notability": 28
     },
     {
-      "id": "uganda-karuma-power-station",
-      "name": "Karuma Power Station",
-      "aliases": "Karuma Hydroelectric Power Station",
-      "built": 2024,
-      "yearDisplay": "2024",
+      "id": "uganda-kampala-serena-hotel",
+      "name": "Kampala Serena Hotel",
+      "built": 2006,
+      "yearDisplay": "2006",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "modern",
       "themes": [],
       "era": "modern",
-      "lat": 2.245349,
-      "lng": 32.26677,
+      "lat": 0.319167,
+      "lng": 32.586667,
       "location": "Uganda, Africa",
-      "condition": "Power plant in Karuma Falls, Uganda",
-      "summary": "Karuma Power Station — Power plant in Karuma Falls, Uganda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karuma_Hydroelectric_Power_Station",
-      "notability": 28
+      "condition": "Hotel in Kampala, Uganda",
+      "summary": "Kampala Serena Hotel — Hotel in Kampala, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kampala_Serena_Hotel",
+      "notability": 24
+    },
+    {
+      "id": "uganda-kampala-mosque",
+      "name": "Kampala Mosque",
+      "aliases": "Uganda National Mosque",
+      "built": 2006,
+      "yearDisplay": "1978–2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 0.31554,
+      "lng": 32.56859,
+      "location": "Uganda, Africa",
+      "condition": "Mosque in Uganda",
+      "summary": "Kampala Mosque — Mosque in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uganda_National_Mosque",
+      "notability": 51
     },
     {
       "id": "uganda-munyonyo-martyrs-shrine",
@@ -2031,15 +1992,54 @@
       "notability": 24
     },
     {
-      "id": "uganda-akii-bua-stadium",
-      "name": "Akii Bua Stadium",
+      "id": "uganda-karuma-power-station",
+      "name": "Karuma Power Station",
+      "aliases": "Karuma Hydroelectric Power Station",
       "built": 2024,
       "yearDisplay": "2024",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 2.245349,
+      "lng": 32.26677,
+      "location": "Uganda, Africa",
+      "condition": "Power plant in Karuma Falls, Uganda",
+      "summary": "Karuma Power Station — Power plant in Karuma Falls, Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Karuma_Hydroelectric_Power_Station",
+      "notability": 28
+    },
+    {
+      "id": "uganda-hoima-city-stadium",
+      "name": "Hoima City Stadium",
+      "built": 2025,
+      "yearDisplay": "2025",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
+      ],
+      "era": "modern",
+      "lat": 1.416944,
+      "lng": 31.383056,
+      "location": "Uganda, Africa",
+      "condition": "Sports stadium in Uganda",
+      "summary": "Hoima City Stadium — Sports stadium in Uganda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoima_City_Stadium",
+      "notability": 42
+    },
+    {
+      "id": "uganda-akii-bua-stadium",
+      "name": "Akii Bua Stadium",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
       ],
       "era": "modern",
       "lat": 2.250281,

@@ -2,7 +2,7 @@
   "slug": "dominica",
   "name": "Dominica",
   "nation": "North America",
-  "tagline": "North America · 16 Notable Landmarks",
+  "tagline": "North America · 17 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Dominica (North America) in 3D.",
   "bbox": [
     -61.4581,
@@ -63,26 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "dominica-benjamin-s-park",
-      "name": "Benjamin's Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 15.574722,
-      "lng": -61.454444,
-      "location": "Dominica, North America",
-      "condition": "Stadium in Dominica",
-      "summary": "Benjamin's Park — Stadium in Dominica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benjamin's_Park",
-      "notability": 18
-    },
-    {
       "id": "dominica-fort-shirley",
       "name": "Fort Shirley",
       "built": 1765,
@@ -101,6 +81,26 @@
       "summary": "Fort Shirley — Fort in Dominica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Shirley_(Dominica)",
       "notability": 29
+    },
+    {
+      "id": "dominica-benjamin-s-park",
+      "name": "Benjamin's Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 15.574722,
+      "lng": -61.454444,
+      "location": "Dominica, North America",
+      "condition": "Stadium in Dominica",
+      "summary": "Benjamin's Park — Stadium in Dominica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benjamin's_Park",
+      "notability": 18
     },
     {
       "id": "dominica-stock-farm-prison",
@@ -374,6 +374,26 @@
       "summary": "Al Ansaar Mosque — Mosque in Portsmouth, Saint John, Dominica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Ansaar_Mosque",
       "notability": 17
+    },
+    {
+      "id": "dominica-dominica-international-airport",
+      "name": "Dominica International Airport",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 15.57028,
+      "lng": -61.32,
+      "location": "Dominica, North America",
+      "condition": "Airport in Wesley, Dominica",
+      "summary": "Dominica International Airport — Airport in Wesley, Dominica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dominica_International_Airport",
+      "notability": 29
     }
   ]
 }

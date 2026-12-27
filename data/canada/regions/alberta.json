@@ -20,26 +20,6 @@
   },
   "landmarks": [
     {
-      "id": "alberta-banff-springs-hotel",
-      "name": "Banff Springs Hotel",
-      "built": 1888,
-      "yearDisplay": "1888",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 51.164167,
-      "lng": -115.561667,
-      "condition": "Hotel in Banff, Alberta, Canada",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
-      "notability": 52,
-      "themes": [
-        "historic"
-      ],
-      "location": "Alberta, Western Canada",
-      "summary": "Banff Springs Hotel — Hotel in Banff, Alberta, Canada."
-    },
-    {
       "id": "alberta-canada-olympic-park",
       "name": "Canada Olympic Park",
       "built": 1850,
@@ -81,46 +61,6 @@
       "notability": 98
     },
     {
-      "id": "alberta-mcmahon-stadium",
-      "name": "McMahon Stadium",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.070328,
-      "lng": -114.121389,
-      "location": "Alberta, Western Canada",
-      "condition": "Stadium at Calgary, Alberta Canada",
-      "summary": "McMahon Stadium — Stadium at Calgary, Alberta Canada.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/McMahon_Stadium",
-      "notability": 62
-    },
-    {
-      "id": "alberta-scotiabank-saddledome",
-      "name": "Scotiabank Saddledome",
-      "built": 1983,
-      "yearDisplay": "1983",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.0375,
-      "lng": -114.051944,
-      "location": "Alberta, Western Canada",
-      "condition": "Multi-use indoor arena in Calgary, Alberta, Canada",
-      "summary": "Scotiabank Saddledome — Multi-use indoor arena in Calgary, Alberta, Canada.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome",
-      "notability": 68
-    },
-    {
       "id": "alberta-banff-national-park",
       "name": "Banff National Park",
       "built": 1885,
@@ -139,6 +79,26 @@
       "summary": "Banff National Park — National park in Alberta, Canada.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Banff_National_Park",
       "notability": 114
+    },
+    {
+      "id": "alberta-banff-springs-hotel",
+      "name": "Banff Springs Hotel",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 51.164167,
+      "lng": -115.561667,
+      "condition": "Hotel in Banff, Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel",
+      "notability": 52,
+      "themes": [
+        "historic"
+      ],
+      "location": "Alberta, Western Canada",
+      "summary": "Banff Springs Hotel — Hotel in Banff, Alberta, Canada."
     },
     {
       "id": "alberta-waterton-lakes-national-park",
@@ -862,6 +822,26 @@
       "notability": 71
     },
     {
+      "id": "alberta-mcmahon-stadium",
+      "name": "McMahon Stadium",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.070328,
+      "lng": -114.121389,
+      "location": "Alberta, Western Canada",
+      "condition": "Stadium at Calgary, Alberta Canada",
+      "summary": "McMahon Stadium — Stadium at Calgary, Alberta Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/McMahon_Stadium",
+      "notability": 62
+    },
+    {
       "id": "alberta-calgary-tower",
       "name": "Calgary Tower",
       "built": 1968,
@@ -942,25 +922,24 @@
       "notability": 61
     },
     {
-      "id": "alberta-calgarynext",
-      "name": "CalgaryNEXT",
-      "built": 2012,
-      "yearDisplay": "2012",
+      "id": "alberta-scotiabank-saddledome",
+      "name": "Scotiabank Saddledome",
+      "built": 1983,
+      "yearDisplay": "1983",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "era": "modern",
-      "lat": 51.039722,
-      "lng": -114.052222,
-      "condition": "Planned arena in Alberta, Canada",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotia_Place",
-      "notability": 44,
       "themes": [
         "attraction"
       ],
-      "aliases": "Scotia Place",
+      "era": "modern",
+      "lat": 51.0375,
+      "lng": -114.051944,
       "location": "Alberta, Western Canada",
-      "summary": "CalgaryNEXT — Planned arena in Alberta, Canada."
+      "condition": "Multi-use indoor arena in Calgary, Alberta, Canada",
+      "summary": "Scotiabank Saddledome — Multi-use indoor arena in Calgary, Alberta, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotiabank_Saddledome",
+      "notability": 68
     },
     {
       "id": "alberta-the-bow",
@@ -1019,6 +998,27 @@
       ],
       "location": "Alberta, Western Canada",
       "summary": "ATCO Field — Canadian soccer stadium in Alberta, Canada."
+    },
+    {
+      "id": "alberta-calgarynext",
+      "name": "Scotia Place",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "era": "modern",
+      "lat": 51.039722,
+      "lng": -114.052222,
+      "condition": "Arena in Alberta, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Scotia_Place",
+      "notability": 44,
+      "themes": [
+        "future"
+      ],
+      "aliases": "Scotia Place",
+      "location": "Alberta, Western Canada",
+      "summary": "Scotia Place — Arena in Alberta, Canada."
     }
   ]
 }

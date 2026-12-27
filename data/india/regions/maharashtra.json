@@ -41,6 +41,49 @@
       "notability": 151
     },
     {
+      "id": "maharashtra-ellora-caves",
+      "name": "Ellora Caves",
+      "built": 600,
+      "yearDisplay": "600–1000",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "medieval",
+      "lat": 20.026389,
+      "lng": 75.179167,
+      "location": "Maharashtra, West India",
+      "condition": "UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India",
+      "summary": "Ellora Caves — UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ellora_Caves",
+      "notability": 144
+    },
+    {
+      "id": "maharashtra-mahalakshmi-temple",
+      "name": "Mahalakshmi Temple",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 16.7,
+      "lng": 74.233333,
+      "condition": "Temple of Lakshmi in Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur",
+      "notability": 51,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Mahalakshmi Temple, Kolhapur",
+      "location": "Maharashtra, West India",
+      "summary": "Mahalakshmi Temple — Temple of Lakshmi in Maharashtra, India."
+    },
+    {
       "id": "maharashtra-kailasa-temple-ellora",
       "name": "Kailasa Temple, Ellora",
       "built": 773,
@@ -60,26 +103,6 @@
       "summary": "Kailasa Temple, Ellora — Temple in Ellora, Maharashtra, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora",
       "notability": 81
-    },
-    {
-      "id": "maharashtra-panhala-fort",
-      "name": "Panhala Fort",
-      "built": 1209,
-      "yearDisplay": "1178–1209",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 16.808889,
-      "lng": 74.109167,
-      "condition": "Mediaeval Era Fort in Western Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panhala_Fort",
-      "notability": 48,
-      "themes": [
-        "historic"
-      ],
-      "location": "Maharashtra, West India",
-      "summary": "Panhala Fort — Mediaeval Era Fort in Western Maharashtra, India."
     },
     {
       "id": "maharashtra-fort-vasai",
@@ -102,6 +125,87 @@
       "summary": "Fort Vasai — Fort in Vasai, Maharashtra, India."
     },
     {
+      "id": "maharashtra-daulatabad-fort",
+      "name": "Daulatabad Fort",
+      "built": 1187,
+      "yearDisplay": "1187",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 19.944543,
+      "lng": 75.217187,
+      "condition": "12th-century fortified citadel in Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daulatabad_Fort",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Maharashtra, West India",
+      "summary": "Daulatabad Fort — 12th-century fortified citadel in Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-panhala-fort",
+      "name": "Panhala Fort",
+      "built": 1209,
+      "yearDisplay": "1178–1209",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 16.808889,
+      "lng": 74.109167,
+      "condition": "Mediaeval Era Fort in Western Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Panhala_Fort",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Maharashtra, West India",
+      "summary": "Panhala Fort — Mediaeval Era Fort in Western Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-mumba-devi-temple",
+      "name": "Mumba Devi Temple",
+      "built": 1635,
+      "yearDisplay": "1635",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 18.95,
+      "lng": 72.83,
+      "condition": "Temple in Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mumba_Devi_Temple",
+      "notability": 48,
+      "themes": [
+        "historic"
+      ],
+      "location": "Maharashtra, West India",
+      "summary": "Mumba Devi Temple — Temple in Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-maratha-military-landscapes-of-india",
+      "name": "Maratha Military Landscapes of India",
+      "built": 1650,
+      "yearDisplay": "17th–19th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 20.7225,
+      "lng": 73.9425,
+      "location": "Maharashtra, West India",
+      "condition": "World Heritage Site in Maharashtra, India",
+      "summary": "Maratha Military Landscapes of India — World Heritage Site in Maharashtra, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maratha_Military_Landscapes_of_India",
+      "notability": 76
+    },
+    {
       "id": "maharashtra-pratapgad",
       "name": "Pratapgad",
       "built": 1656,
@@ -120,6 +224,27 @@
       ],
       "location": "Maharashtra, West India",
       "summary": "Pratapgad — Fort in Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-bibi-ka-maqbara",
+      "name": "Bibi Ka Maqbara",
+      "built": 1668,
+      "yearDisplay": "1668",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 19.901389,
+      "lng": 75.320833,
+      "location": "Maharashtra, West India",
+      "condition": "Tomb in Chhatrapati Sambhajinagar, Maharashtra",
+      "summary": "Bibi Ka Maqbara — Tomb in Chhatrapati Sambhajinagar, Maharashtra.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
+      "notability": 72
     },
     {
       "id": "maharashtra-tomb-of-aurangzeb",
@@ -162,6 +287,26 @@
       "summary": "Shaniwar Wada — Royal Palace of Peshwas in Maharashtra, India."
     },
     {
+      "id": "maharashtra-siddhivinayak-temple-mumbai",
+      "name": "Siddhivinayak Temple, Mumbai",
+      "built": 1801,
+      "yearDisplay": "1801",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 19.01692,
+      "lng": 72.830409,
+      "condition": "Hindu temple in Prabhadevi, Mumbai, Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai",
+      "notability": 53,
+      "themes": [
+        "historic"
+      ],
+      "location": "Maharashtra, West India",
+      "summary": "Siddhivinayak Temple, Mumbai — Hindu temple in Prabhadevi, Mumbai, Maharashtra, India."
+    },
+    {
       "id": "maharashtra-bhimashankar-temple",
       "name": "Bhimashankar Temple",
       "built": 1850,
@@ -180,128 +325,6 @@
       ],
       "location": "Maharashtra, West India",
       "summary": "Bhimashankar Temple — Shiva ( Jyotirlinga) temple in Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-bibi-ka-maqbara",
-      "name": "Bibi Ka Maqbara",
-      "built": 1668,
-      "yearDisplay": "1668",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 19.901389,
-      "lng": 75.320833,
-      "location": "Maharashtra, West India",
-      "condition": "Tomb in Chhatrapati Sambhajinagar, Maharashtra",
-      "summary": "Bibi Ka Maqbara — Tomb in Chhatrapati Sambhajinagar, Maharashtra.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara",
-      "notability": 72
-    },
-    {
-      "id": "maharashtra-chhatrapati-shivaji-terminus",
-      "name": "Chhatrapati Shivaji Terminus",
-      "built": 1887,
-      "yearDisplay": "1878–1887",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 18.9398,
-      "lng": 72.8355,
-      "location": "Maharashtra, West India",
-      "condition": "Railway station and UNESCO World Heritage Site in Mumbai, Maharashtra",
-      "summary": "Chhatrapati Shivaji Terminus — Railway station and UNESCO World Heritage Site in Mumbai, Maharashtra.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus",
-      "notability": 122
-    },
-    {
-      "id": "maharashtra-dy-patil-stadium",
-      "name": "DY Patil Stadium",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 19.041944,
-      "lng": 73.026667,
-      "condition": "Cricket and football stadium in Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/DY_Patil_Stadium",
-      "notability": 50,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Maharashtra, West India",
-      "summary": "DY Patil Stadium — Cricket and football stadium in Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-daulatabad-fort",
-      "name": "Daulatabad Fort",
-      "built": 1187,
-      "yearDisplay": "1187",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 19.944543,
-      "lng": 75.217187,
-      "condition": "12th-century fortified citadel in Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Daulatabad_Fort",
-      "notability": 53,
-      "themes": [
-        "historic"
-      ],
-      "location": "Maharashtra, West India",
-      "summary": "Daulatabad Fort — 12th-century fortified citadel in Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-deekshabhoomi",
-      "name": "Deekshabhoomi",
-      "built": 2001,
-      "yearDisplay": "2001",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 21.128056,
-      "lng": 79.066944,
-      "condition": "Buddhist monument at Nagpur, Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deekshabhoomi",
-      "notability": 61,
-      "themes": [],
-      "location": "Maharashtra, West India",
-      "summary": "Deekshabhoomi — Buddhist monument at Nagpur, Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-ellora-caves",
-      "name": "Ellora Caves",
-      "built": 600,
-      "yearDisplay": "600–1000",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "medieval",
-      "lat": 20.026389,
-      "lng": 75.179167,
-      "location": "Maharashtra, West India",
-      "condition": "UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India",
-      "summary": "Ellora Caves — UNESCO World Heritage Site · Ancient cave temples of Hinduism, Buddhism and Jainism in Maharashtra, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ellora_Caves",
-      "notability": 144
     },
     {
       "id": "maharashtra-grishneshwar-temple",
@@ -345,63 +368,6 @@
       "summary": "Harishchandragad — Hill fort in the Ahmednagar district of India."
     },
     {
-      "id": "maharashtra-india-tower",
-      "name": "India Tower",
-      "built": 2010,
-      "yearDisplay": "2010",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 18.950159,
-      "lng": 72.821348,
-      "condition": "Skyscraper in Mumbai, Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/India_Tower",
-      "notability": 51,
-      "themes": [],
-      "location": "Maharashtra, West India",
-      "summary": "India Tower — Skyscraper in Mumbai, Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-kaas-plateau",
-      "name": "Kaas Plateau",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "era": "modern",
-      "lat": 17.720161,
-      "lng": 73.822792,
-      "condition": "UNESCO World Heritage Site · Natural heritage site of Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kas_Plateau_Reserved_Forest",
-      "notability": 63,
-      "themes": [
-        "nature"
-      ],
-      "aliases": "Kas Plateau Reserved Forest",
-      "location": "Maharashtra, West India",
-      "summary": "Kaas Plateau — UNESCO World Heritage Site · Natural heritage site of Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-lodha-world-one",
-      "name": "Lodha World One",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 19.002541,
-      "lng": 72.82653,
-      "condition": "Skyscraper in Mumbai, Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_One",
-      "notability": 57,
-      "themes": [],
-      "location": "Maharashtra, West India",
-      "summary": "Lodha World One — Skyscraper in Mumbai, Maharashtra, India."
-    },
-    {
       "id": "maharashtra-lohagad",
       "name": "Lohagad",
       "built": 1850,
@@ -420,68 +386,6 @@
       ],
       "location": "Maharashtra, West India",
       "summary": "Lohagad — Fort in Pune district, Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-mahalakshmi-temple",
-      "name": "Mahalakshmi Temple",
-      "built": 650,
-      "yearDisplay": "7th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "medieval",
-      "lat": 16.7,
-      "lng": 74.233333,
-      "condition": "Temple of Lakshmi in Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur",
-      "notability": 51,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Mahalakshmi Temple, Kolhapur",
-      "location": "Maharashtra, West India",
-      "summary": "Mahalakshmi Temple — Temple of Lakshmi in Maharashtra, India."
-    },
-    {
-      "id": "maharashtra-maratha-military-landscapes-of-india",
-      "name": "Maratha Military Landscapes of India",
-      "built": 1650,
-      "yearDisplay": "17th–19th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 20.7225,
-      "lng": 73.9425,
-      "location": "Maharashtra, West India",
-      "condition": "World Heritage Site in Maharashtra, India",
-      "summary": "Maratha Military Landscapes of India — World Heritage Site in Maharashtra, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maratha_Military_Landscapes_of_India",
-      "notability": 76
-    },
-    {
-      "id": "maharashtra-mumba-devi-temple",
-      "name": "Mumba Devi Temple",
-      "built": 1635,
-      "yearDisplay": "1635",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "renaissance",
-      "lat": 18.95,
-      "lng": 72.83,
-      "condition": "Temple in Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mumba_Devi_Temple",
-      "notability": 48,
-      "themes": [
-        "historic"
-      ],
-      "location": "Maharashtra, West India",
-      "summary": "Mumba Devi Temple — Temple in Maharashtra, India."
     },
     {
       "id": "maharashtra-raigad-fort",
@@ -564,26 +468,6 @@
       "summary": "Shivneri Fort — Fort in Maharashtra, India."
     },
     {
-      "id": "maharashtra-siddhivinayak-temple-mumbai",
-      "name": "Siddhivinayak Temple, Mumbai",
-      "built": 1801,
-      "yearDisplay": "1801",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 19.01692,
-      "lng": 72.830409,
-      "condition": "Hindu temple in Prabhadevi, Mumbai, Maharashtra, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siddhivinayak_Temple,_Mumbai",
-      "notability": 53,
-      "themes": [
-        "historic"
-      ],
-      "location": "Maharashtra, West India",
-      "summary": "Siddhivinayak Temple, Mumbai — Hindu temple in Prabhadevi, Mumbai, Maharashtra, India."
-    },
-    {
       "id": "maharashtra-sinhagad",
       "name": "Sinhagad",
       "built": 1850,
@@ -625,27 +509,6 @@
       "summary": "Trimbakeshwar Shiva Temple — Shiva ( Jyotirlinga) temple in Maharashtra, India."
     },
     {
-      "id": "maharashtra-victorian-gothic-and-art-deco-ensembles-of-mumbai",
-      "name": "Victorian Gothic and Art Deco Ensembles of Mumbai",
-      "built": 1950,
-      "yearDisplay": "19th–20th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 18.929806,
-      "lng": 72.830083,
-      "location": "Maharashtra, West India",
-      "condition": "UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, Maharashtra, India",
-      "summary": "Victorian Gothic and Art Deco Ensembles of Mumbai — UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, Maharashtra, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victorian_Gothic_and_Art_Deco_Ensembles_of_Mumbai",
-      "notability": 81
-    },
-    {
       "id": "maharashtra-crawford-market",
       "name": "Crawford Market",
       "built": 1869,
@@ -685,6 +548,27 @@
       ],
       "location": "Maharashtra, West India",
       "summary": "Yerawada Central Jail — Jail in Pune, Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-chhatrapati-shivaji-terminus",
+      "name": "Chhatrapati Shivaji Terminus",
+      "built": 1887,
+      "yearDisplay": "1878–1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 18.9398,
+      "lng": 72.8355,
+      "location": "Maharashtra, West India",
+      "condition": "Railway station and UNESCO World Heritage Site in Mumbai, Maharashtra",
+      "summary": "Chhatrapati Shivaji Terminus — Railway station and UNESCO World Heritage Site in Mumbai, Maharashtra.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chhatrapati_Shivaji_Terminus",
+      "notability": 122
     },
     {
       "id": "maharashtra-aga-khan-palace",
@@ -787,6 +671,48 @@
       ],
       "location": "Maharashtra, West India",
       "summary": "Sanjay Gandhi National Park — National park in Mumbai, Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-kaas-plateau",
+      "name": "Kaas Plateau",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "era": "modern",
+      "lat": 17.720161,
+      "lng": 73.822792,
+      "condition": "UNESCO World Heritage Site · Natural heritage site of Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kas_Plateau_Reserved_Forest",
+      "notability": 63,
+      "themes": [
+        "nature"
+      ],
+      "aliases": "Kas Plateau Reserved Forest",
+      "location": "Maharashtra, West India",
+      "summary": "Kaas Plateau — UNESCO World Heritage Site · Natural heritage site of Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-victorian-gothic-and-art-deco-ensembles-of-mumbai",
+      "name": "Victorian Gothic and Art Deco Ensembles of Mumbai",
+      "built": 1950,
+      "yearDisplay": "19th–20th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 18.929806,
+      "lng": 72.830083,
+      "location": "Maharashtra, West India",
+      "condition": "UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, Maharashtra, India",
+      "summary": "Victorian Gothic and Art Deco Ensembles of Mumbai — UNESCO World Heritage Site · Art Deco & Victorian Architecture in Mumbai, Maharashtra, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victorian_Gothic_and_Art_Deco_Ensembles_of_Mumbai",
+      "notability": 81
     },
     {
       "id": "maharashtra-bhaja-caves",
@@ -970,6 +896,62 @@
       "summary": "Tadoba-Andhari Tiger Reserve — Tiger reserve and national park in Maharashtra, India."
     },
     {
+      "id": "maharashtra-deekshabhoomi",
+      "name": "Deekshabhoomi",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 21.128056,
+      "lng": 79.066944,
+      "condition": "Buddhist monument at Nagpur, Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Deekshabhoomi",
+      "notability": 61,
+      "themes": [],
+      "location": "Maharashtra, West India",
+      "summary": "Deekshabhoomi — Buddhist monument at Nagpur, Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-dy-patil-stadium",
+      "name": "DY Patil Stadium",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 19.041944,
+      "lng": 73.026667,
+      "condition": "Cricket and football stadium in Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/DY_Patil_Stadium",
+      "notability": 50,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Maharashtra, West India",
+      "summary": "DY Patil Stadium — Cricket and football stadium in Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-india-tower",
+      "name": "India Tower",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 18.950159,
+      "lng": 72.821348,
+      "condition": "Skyscraper in Mumbai, Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/India_Tower",
+      "notability": 51,
+      "themes": [],
+      "location": "Maharashtra, West India",
+      "summary": "India Tower — Skyscraper in Mumbai, Maharashtra, India."
+    },
+    {
       "id": "maharashtra-antilia",
       "name": "Antilia",
       "built": 2010,
@@ -1008,12 +990,30 @@
       "summary": "Bandra–Worli Sea Link — Bridge connecting Bandra and Worli, Mumbai, Maharashtra, India."
     },
     {
-      "id": "maharashtra-palais-royale",
-      "name": "Palais Royale",
-      "built": 2017,
-      "yearDisplay": "2017",
+      "id": "maharashtra-lodha-world-one",
+      "name": "Lodha World One",
+      "built": 2020,
+      "yearDisplay": "2020",
       "ruinedYear": null,
       "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 19.002541,
+      "lng": 72.82653,
+      "condition": "Skyscraper in Mumbai, Maharashtra, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/World_One",
+      "notability": 57,
+      "themes": [],
+      "location": "Maharashtra, West India",
+      "summary": "Lodha World One — Skyscraper in Mumbai, Maharashtra, India."
+    },
+    {
+      "id": "maharashtra-palais-royale",
+      "name": "Palais Royale",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
       "category": "engineering",
       "era": "modern",
       "lat": 18.999167,
@@ -1021,7 +1021,9 @@
       "condition": "Supertall skyscraper in Mumbai, Maharashtra, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_Royale,_Mumbai",
       "notability": 51,
-      "themes": [],
+      "themes": [
+        "future"
+      ],
       "aliases": "Palais Royale, Mumbai",
       "location": "Maharashtra, West India",
       "summary": "Palais Royale — Supertall skyscraper in Mumbai, Maharashtra, India."

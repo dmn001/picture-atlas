@@ -63,106 +63,25 @@
   ],
   "landmarks": [
     {
-      "id": "south-korea-mireuksa",
-      "name": "Mireuksa",
-      "built": 602,
-      "yearDisplay": "602",
+      "id": "south-korea-gyeongju-historic-areas",
+      "name": "Gyeongju Historic Areas",
+      "built": -57,
+      "yearDisplay": "57 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 36.0119,
-      "lng": 127.031,
-      "location": "South Korea, Asia",
-      "condition": "Buddhist temple",
-      "summary": "Mireuksa — Buddhist temple in South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mireuksa",
-      "notability": 41
-    },
-    {
-      "id": "south-korea-cheomseongdae",
-      "name": "Cheomseongdae",
-      "built": 700,
-      "yearDisplay": "700",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 35.834722,
-      "lng": 129.219,
-      "location": "South Korea, Asia",
-      "condition": "Astronomical observatory in Gyeongju, South Korea",
-      "summary": "Cheomseongdae — Astronomical observatory in Gyeongju, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheomseongdae",
-      "notability": 67
-    },
-    {
-      "id": "south-korea-gyeongbokgung",
-      "name": "Gyeongbokgung",
-      "built": 1395,
-      "yearDisplay": "1395",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
         "historic",
         "attraction"
       ],
-      "era": "medieval",
-      "lat": 37.579884,
-      "lng": 126.9768,
+      "era": "ancient",
+      "lat": 35.788889,
+      "lng": 129.226667,
       "location": "South Korea, Asia",
-      "condition": "Palace in Seoul, South Korea",
-      "summary": "Gyeongbokgung — Palace in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyeongbokgung",
-      "notability": 92
-    },
-    {
-      "id": "south-korea-namdaemun",
-      "name": "Namdaemun",
-      "built": 1398,
-      "yearDisplay": "1398",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 37.559972,
-      "lng": 126.975308,
-      "location": "South Korea, Asia",
-      "condition": "Main gate of Seoul fortress; one of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea",
-      "summary": "Namdaemun — Main gate of Seoul fortress; one of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namdaemun",
-      "notability": 74
-    },
-    {
-      "id": "south-korea-sosu-seowon",
-      "name": "Sosu Seowon",
-      "built": 1543,
-      "yearDisplay": "1543",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 36.925556,
-      "lng": 128.58,
-      "location": "South Korea, Asia",
-      "condition": "UNESCO World Heritage Site · Korean Neo-Confucian private academy",
-      "summary": "Sosu Seowon — UNESCO World Heritage Site · Korean Neo-Confucian private academy in South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sosu_Seowon",
-      "notability": 50
+      "condition": "World heritage site in South Korea",
+      "summary": "Gyeongju Historic Areas — World heritage site in South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyeongju_Historic_Areas",
+      "notability": 78
     },
     {
       "id": "south-korea-baekje-historic-areas",
@@ -186,25 +105,46 @@
       "notability": 75
     },
     {
-      "id": "south-korea-bulguksa",
-      "name": "Bulguksa",
-      "built": 774,
-      "yearDisplay": "774",
+      "id": "south-korea-mireuksa",
+      "name": "Mireuksa",
+      "built": 602,
+      "yearDisplay": "602",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 36.0119,
+      "lng": 127.031,
+      "location": "South Korea, Asia",
+      "condition": "Buddhist temple",
+      "summary": "Mireuksa — Buddhist temple in South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mireuksa",
+      "notability": 41
+    },
+    {
+      "id": "south-korea-sansa-buddhist-mountain-monasteries-in-korea",
+      "name": "Sansa, Buddhist Mountain Monasteries in Korea",
+      "aliases": "Sansa (temple)",
+      "built": 650,
+      "yearDisplay": "7th–9th century",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "modern",
       "themes": [
         "historic",
         "attraction"
       ],
       "era": "medieval",
-      "lat": 35.79,
-      "lng": 129.332222,
+      "lat": 34.996581,
+      "lng": 127.331118,
       "location": "South Korea, Asia",
-      "condition": "Buddhist temple in Gyeongju, South Korea",
-      "summary": "Bulguksa — Buddhist temple in Gyeongju, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bulguksa",
-      "notability": 77
+      "condition": "UNESCO World Heritage Site in South Korea",
+      "summary": "Sansa, Buddhist Mountain Monasteries in Korea — UNESCO World Heritage Site in South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sansa_(temple)",
+      "notability": 76
     },
     {
       "id": "south-korea-buseoksa",
@@ -227,25 +167,171 @@
       "notability": 43
     },
     {
-      "id": "south-korea-coex-mall",
-      "name": "COEX Mall",
-      "aliases": "Starfield COEX Mall",
-      "built": 2000,
-      "yearDisplay": "2000",
+      "id": "south-korea-cheomseongdae",
+      "name": "Cheomseongdae",
+      "built": 700,
+      "yearDisplay": "700",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 35.834722,
+      "lng": 129.219,
+      "location": "South Korea, Asia",
+      "condition": "Astronomical observatory in Gyeongju, South Korea",
+      "summary": "Cheomseongdae — Astronomical observatory in Gyeongju, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheomseongdae",
+      "notability": 67
+    },
+    {
+      "id": "south-korea-bulguksa",
+      "name": "Bulguksa",
+      "built": 774,
+      "yearDisplay": "774",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
         "attraction"
       ],
-      "era": "modern",
-      "lat": 37.511944,
-      "lng": 127.058889,
+      "era": "medieval",
+      "lat": 35.79,
+      "lng": 129.332222,
       "location": "South Korea, Asia",
-      "condition": "Shopping mall in Seoul",
-      "summary": "COEX Mall — Shopping mall in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Starfield_COEX_Mall",
-      "notability": 42
+      "condition": "Buddhist temple in Gyeongju, South Korea",
+      "summary": "Bulguksa — Buddhist temple in Gyeongju, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bulguksa",
+      "notability": 77
+    },
+    {
+      "id": "south-korea-seokguram",
+      "name": "Seokguram",
+      "built": 774,
+      "yearDisplay": "774",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "medieval",
+      "lat": 35.795,
+      "lng": 129.349167,
+      "location": "South Korea, Asia",
+      "condition": "Cave/grotto in South Korea",
+      "summary": "Seokguram — Cave/grotto in South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seokguram",
+      "notability": 77
+    },
+    {
+      "id": "south-korea-jongmyo",
+      "name": "Jongmyo",
+      "built": 1394,
+      "yearDisplay": "1394",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 37.574722,
+      "lng": 126.993611,
+      "location": "South Korea, Asia",
+      "condition": "UNESCO World Heritage Site · Royal Confucian shrine in Seoul, South Korea",
+      "summary": "Jongmyo — UNESCO World Heritage Site · Royal Confucian shrine in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jongmyo",
+      "notability": 100
+    },
+    {
+      "id": "south-korea-gyeongbokgung",
+      "name": "Gyeongbokgung",
+      "built": 1395,
+      "yearDisplay": "1395",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 37.579884,
+      "lng": 126.9768,
+      "location": "South Korea, Asia",
+      "condition": "Palace in Seoul, South Korea",
+      "summary": "Gyeongbokgung — Palace in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyeongbokgung",
+      "notability": 92
+    },
+    {
+      "id": "south-korea-heunginjimun",
+      "name": "Heunginjimun",
+      "aliases": "Dongdaemun",
+      "built": 1396,
+      "yearDisplay": "1396",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 37.571153,
+      "lng": 127.009639,
+      "location": "South Korea, Asia",
+      "condition": "One of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea",
+      "summary": "Heunginjimun — One of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dongdaemun",
+      "notability": 52
+    },
+    {
+      "id": "south-korea-seoul-city-wall",
+      "name": "Seoul City Wall",
+      "built": 1396,
+      "yearDisplay": "1395–1396",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 37.572847,
+      "lng": 127.008503,
+      "location": "South Korea, Asia",
+      "condition": "Invasion barrier wall(s) surrounding downtown area of Seoul, South Korea built 1396-1398",
+      "summary": "Seoul City Wall — Invasion barrier wall(s) surrounding downtown area of Seoul, South Korea built 1396-1398.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seoul_City_Wall",
+      "notability": 52
+    },
+    {
+      "id": "south-korea-namdaemun",
+      "name": "Namdaemun",
+      "built": 1398,
+      "yearDisplay": "1398",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 37.559972,
+      "lng": 126.975308,
+      "location": "South Korea, Asia",
+      "condition": "Main gate of Seoul fortress; one of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea",
+      "summary": "Namdaemun — Main gate of Seoul fortress; one of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namdaemun",
+      "notability": 74
     },
     {
       "id": "south-korea-changdeokgung",
@@ -289,22 +375,24 @@
       "notability": 61
     },
     {
-      "id": "south-korea-chungmuro",
-      "name": "Chungmuro",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "id": "south-korea-sosu-seowon",
+      "name": "Sosu Seowon",
+      "built": 1543,
+      "yearDisplay": "1543",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 37.561253,
-      "lng": 126.993213,
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 36.925556,
+      "lng": 128.58,
       "location": "South Korea, Asia",
-      "condition": "Street in Seoul, South Korea",
-      "summary": "Chungmuro — Street in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chungmu-ro",
-      "notability": 41
+      "condition": "UNESCO World Heritage Site · Korean Neo-Confucian private academy",
+      "summary": "Sosu Seowon — UNESCO World Heritage Site · Korean Neo-Confucian private academy in South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sosu_Seowon",
+      "notability": 50
     },
     {
       "id": "south-korea-deoksugung",
@@ -326,6 +414,66 @@
       "summary": "Deoksugung — Palace in Seoul, South Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Deoksugung",
       "notability": 70
+    },
+    {
+      "id": "south-korea-namhansanseong",
+      "name": "Namhansanseong",
+      "built": 1624,
+      "yearDisplay": "1624",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 37.478028,
+      "lng": 127.184194,
+      "location": "South Korea, Asia",
+      "condition": "UNESCO World Heritage Site · Fortress in Korea",
+      "summary": "Namhansanseong — UNESCO World Heritage Site · Fortress in Korea, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namhansanseong",
+      "notability": 91
+    },
+    {
+      "id": "south-korea-hwaseong-fortress",
+      "name": "Hwaseong Fortress",
+      "built": 1796,
+      "yearDisplay": "1794–1796",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 37.280733,
+      "lng": 127.010203,
+      "location": "South Korea, Asia",
+      "condition": "UNESCO World Heritage Site · Fortress in Suwon, South Korea",
+      "summary": "Hwaseong Fortress — UNESCO World Heritage Site · Fortress in Suwon, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hwaseong_Fortress",
+      "notability": 101
+    },
+    {
+      "id": "south-korea-chungmuro",
+      "name": "Chungmuro",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 37.561253,
+      "lng": 126.993213,
+      "location": "South Korea, Asia",
+      "condition": "Street in Seoul, South Korea",
+      "summary": "Chungmuro — Street in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chungmu-ro",
+      "notability": 41
     },
     {
       "id": "south-korea-gaya-tumuli",
@@ -409,69 +557,6 @@
       "notability": 52
     },
     {
-      "id": "south-korea-gyeongju-historic-areas",
-      "name": "Gyeongju Historic Areas",
-      "built": -57,
-      "yearDisplay": "57 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 35.788889,
-      "lng": 129.226667,
-      "location": "South Korea, Asia",
-      "condition": "World heritage site in South Korea",
-      "summary": "Gyeongju Historic Areas — World heritage site in South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gyeongju_Historic_Areas",
-      "notability": 78
-    },
-    {
-      "id": "south-korea-heunginjimun",
-      "name": "Heunginjimun",
-      "aliases": "Dongdaemun",
-      "built": 1396,
-      "yearDisplay": "1396",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 37.571153,
-      "lng": 127.009639,
-      "location": "South Korea, Asia",
-      "condition": "One of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea",
-      "summary": "Heunginjimun — One of The Four Great Gates (cardinal) as one of The Eight Gates of Seoul as part of the Fortress Wall of Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dongdaemun",
-      "notability": 52
-    },
-    {
-      "id": "south-korea-hwaseong-fortress",
-      "name": "Hwaseong Fortress",
-      "built": 1796,
-      "yearDisplay": "1794–1796",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 37.280733,
-      "lng": 127.010203,
-      "location": "South Korea, Asia",
-      "condition": "UNESCO World Heritage Site · Fortress in Suwon, South Korea",
-      "summary": "Hwaseong Fortress — UNESCO World Heritage Site · Fortress in Suwon, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hwaseong_Fortress",
-      "notability": 101
-    },
-    {
       "id": "south-korea-imjingak",
       "name": "Imjingak",
       "built": 1850,
@@ -513,129 +598,6 @@
       "notability": 53
     },
     {
-      "id": "south-korea-jeju-volcanic-island-and-lava-tubes",
-      "name": "Jeju Volcanic Island and Lava Tubes",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 33.361389,
-      "lng": 126.5325,
-      "location": "South Korea, Asia",
-      "condition": "UNESCO World Heritage Site · World nature heritage site in South Korea",
-      "summary": "Jeju Volcanic Island and Lava Tubes — UNESCO World Heritage Site · World nature heritage site in South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jeju_Volcanic_Island_and_Lava_Tubes",
-      "notability": 83
-    },
-    {
-      "id": "south-korea-jongmyo",
-      "name": "Jongmyo",
-      "built": 1394,
-      "yearDisplay": "1394",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 37.574722,
-      "lng": 126.993611,
-      "location": "South Korea, Asia",
-      "condition": "UNESCO World Heritage Site · Royal Confucian shrine in Seoul, South Korea",
-      "summary": "Jongmyo — UNESCO World Heritage Site · Royal Confucian shrine in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jongmyo",
-      "notability": 100
-    },
-    {
-      "id": "south-korea-korean-international-circuit",
-      "name": "Korean International Circuit",
-      "aliases": "Korea International Circuit",
-      "built": 2010,
-      "yearDisplay": "2010",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.73333,
-      "lng": 126.41667,
-      "location": "South Korea, Asia",
-      "condition": "Motorsport track in South Korea",
-      "summary": "Korean International Circuit — Motorsport track in South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Korea_International_Circuit",
-      "notability": 67
-    },
-    {
-      "id": "south-korea-mapo-bridge",
-      "name": "Mapo Bridge",
-      "built": 1970,
-      "yearDisplay": "1970",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.533611,
-      "lng": 126.936389,
-      "location": "South Korea, Asia",
-      "condition": "Bridge in Seoul",
-      "summary": "Mapo Bridge — Bridge in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mapo_Bridge",
-      "notability": 43
-    },
-    {
-      "id": "south-korea-namhansanseong",
-      "name": "Namhansanseong",
-      "built": 1624,
-      "yearDisplay": "1624",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 37.478028,
-      "lng": 127.184194,
-      "location": "South Korea, Asia",
-      "condition": "UNESCO World Heritage Site · Fortress in Korea",
-      "summary": "Namhansanseong — UNESCO World Heritage Site · Fortress in Korea, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namhansanseong",
-      "notability": 91
-    },
-    {
-      "id": "south-korea-olympic-park",
-      "name": "Olympic Park",
-      "aliases": "Olympic Park, Seoul",
-      "built": 1986,
-      "yearDisplay": "1986",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.520278,
-      "lng": 127.1225,
-      "location": "South Korea, Asia",
-      "condition": "Park in Seoul, South Korea",
-      "summary": "Olympic Park — Park in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympic_Park,_Seoul",
-      "notability": 42
-    },
-    {
       "id": "south-korea-royal-tombs-of-the-joseon-dynasty",
       "name": "Royal Tombs of the Joseon Dynasty",
       "built": 1850,
@@ -656,68 +618,6 @@
       "notability": 97
     },
     {
-      "id": "south-korea-samsung-town",
-      "name": "Samsung Town",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.5039,
-      "lng": 127.027,
-      "location": "South Korea, Asia",
-      "condition": "Office park in Seoul, South Korea",
-      "summary": "Samsung Town — Office park in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samsung_Town",
-      "notability": 50
-    },
-    {
-      "id": "south-korea-sansa-buddhist-mountain-monasteries-in-korea",
-      "name": "Sansa, Buddhist Mountain Monasteries in Korea",
-      "aliases": "Sansa (temple)",
-      "built": 650,
-      "yearDisplay": "7th–9th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.996581,
-      "lng": 127.331118,
-      "location": "South Korea, Asia",
-      "condition": "UNESCO World Heritage Site in South Korea",
-      "summary": "Sansa, Buddhist Mountain Monasteries in Korea — UNESCO World Heritage Site in South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sansa_(temple)",
-      "notability": 76
-    },
-    {
-      "id": "south-korea-seokguram",
-      "name": "Seokguram",
-      "built": 774,
-      "yearDisplay": "774",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "medieval",
-      "lat": 35.795,
-      "lng": 129.349167,
-      "location": "South Korea, Asia",
-      "condition": "Cave/grotto in South Korea",
-      "summary": "Seokguram — Cave/grotto in South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seokguram",
-      "notability": 77
-    },
-    {
       "id": "south-korea-seoul-city-hall",
       "name": "Seoul City Hall",
       "built": 1850,
@@ -736,26 +636,6 @@
       "summary": "Seoul City Hall — Local government building in South Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Seoul_City_Hall",
       "notability": 43
-    },
-    {
-      "id": "south-korea-seoul-city-wall",
-      "name": "Seoul City Wall",
-      "built": 1396,
-      "yearDisplay": "1395–1396",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 37.572847,
-      "lng": 127.008503,
-      "location": "South Korea, Asia",
-      "condition": "Invasion barrier wall(s) surrounding downtown area of Seoul, South Korea built 1396-1398",
-      "summary": "Seoul City Wall — Invasion barrier wall(s) surrounding downtown area of Seoul, South Korea built 1396-1398.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seoul_City_Wall",
-      "notability": 52
     },
     {
       "id": "south-korea-tapgol-park",
@@ -916,6 +796,27 @@
       "summary": "National Museum of Korea — Museum located in Seoul, Republic of Korea, South Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_of_Korea",
       "notability": 74
+    },
+    {
+      "id": "south-korea-jeju-volcanic-island-and-lava-tubes",
+      "name": "Jeju Volcanic Island and Lava Tubes",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 33.361389,
+      "lng": 126.5325,
+      "location": "South Korea, Asia",
+      "condition": "UNESCO World Heritage Site · World nature heritage site in South Korea",
+      "summary": "Jeju Volcanic Island and Lava Tubes — UNESCO World Heritage Site · World nature heritage site in South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jeju_Volcanic_Island_and_Lava_Tubes",
+      "notability": 83
     },
     {
       "id": "south-korea-bukhansan",
@@ -1236,6 +1137,24 @@
       "notability": 46
     },
     {
+      "id": "south-korea-mapo-bridge",
+      "name": "Mapo Bridge",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.533611,
+      "lng": 126.936389,
+      "location": "South Korea, Asia",
+      "condition": "Bridge in Seoul",
+      "summary": "Mapo Bridge — Bridge in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mapo_Bridge",
+      "notability": 43
+    },
+    {
       "id": "south-korea-hallasan-national-park",
       "name": "Hallasan National Park",
       "built": 1970,
@@ -1434,6 +1353,27 @@
       "notability": 52
     },
     {
+      "id": "south-korea-olympic-park",
+      "name": "Olympic Park",
+      "aliases": "Olympic Park, Seoul",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.520278,
+      "lng": 127.1225,
+      "location": "South Korea, Asia",
+      "condition": "Park in Seoul, South Korea",
+      "summary": "Olympic Park — Park in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olympic_Park,_Seoul",
+      "notability": 42
+    },
+    {
       "id": "south-korea-olympic-gymnastics-arena",
       "name": "Olympic Gymnastics Arena",
       "built": 1986,
@@ -1513,6 +1453,27 @@
       "summary": "Blue House — Former official residence of the president of South Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheong_Wa_Dae",
       "notability": 79
+    },
+    {
+      "id": "south-korea-coex-mall",
+      "name": "COEX Mall",
+      "aliases": "Starfield COEX Mall",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.511944,
+      "lng": 127.058889,
+      "location": "South Korea, Asia",
+      "condition": "Shopping mall in Seoul",
+      "summary": "COEX Mall — Shopping mall in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Starfield_COEX_Mall",
+      "notability": 42
     },
     {
       "id": "south-korea-busan-asiad-main-stadium",
@@ -1754,6 +1715,24 @@
       "notability": 52
     },
     {
+      "id": "south-korea-samsung-town",
+      "name": "Samsung Town",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.5039,
+      "lng": 127.027,
+      "location": "South Korea, Asia",
+      "condition": "Office park in Seoul, South Korea",
+      "summary": "Samsung Town — Office park in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samsung_Town",
+      "notability": 50
+    },
+    {
       "id": "south-korea-alpensia-ski-jumping-stadium",
       "name": "Alpensia Ski Jumping Stadium",
       "built": 2008,
@@ -1813,6 +1792,27 @@
       "notability": 49
     },
     {
+      "id": "south-korea-korean-international-circuit",
+      "name": "Korean International Circuit",
+      "aliases": "Korea International Circuit",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.73333,
+      "lng": 126.41667,
+      "location": "South Korea, Asia",
+      "condition": "Motorsport track in South Korea",
+      "summary": "Korean International Circuit — Motorsport track in South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Korea_International_Circuit",
+      "notability": 67
+    },
+    {
       "id": "south-korea-posco-tower-songdo",
       "name": "Posco Tower Songdo",
       "built": 2010,
@@ -1829,24 +1829,6 @@
       "summary": "Posco Tower Songdo — Skyscraper in Incheon, South Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Posco_Tower-Songdo",
       "notability": 47
-    },
-    {
-      "id": "south-korea-dongdaemun-design-plaza-park",
-      "name": "Dongdaemun Design Plaza & Park",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.5669,
-      "lng": 127.0094,
-      "location": "South Korea, Asia",
-      "condition": "Urban development in Seoul, South Korea",
-      "summary": "Dongdaemun Design Plaza & Park — Urban development in Seoul, South Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dongdaemun_Design_Plaza",
-      "notability": 48
     },
     {
       "id": "south-korea-haeundae-doosan-we-ve-the-zenith",
@@ -1941,6 +1923,24 @@
       "summary": "Inje Speedium — Race track in the Inje County, South Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Inje_Speedium",
       "notability": 39
+    },
+    {
+      "id": "south-korea-dongdaemun-design-plaza-park",
+      "name": "Dongdaemun Design Plaza & Park",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.5669,
+      "lng": 127.0094,
+      "location": "South Korea, Asia",
+      "condition": "Urban development in Seoul, South Korea",
+      "summary": "Dongdaemun Design Plaza & Park — Urban development in Seoul, South Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dongdaemun_Design_Plaza",
+      "notability": 48
     },
     {
       "id": "south-korea-incheon-asiad-main-stadium",
@@ -2044,12 +2044,14 @@
       "id": "south-korea-busan-lotte-world-tower",
       "name": "Busan Lotte World Tower",
       "aliases": "Busan Lotte Town Tower",
-      "built": 2023,
-      "yearDisplay": "2023",
+      "built": 2028,
+      "yearDisplay": "Expected 2028",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "building",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "future"
+      ],
       "era": "modern",
       "lat": 35.097457,
       "lng": 129.037213,

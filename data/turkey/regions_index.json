@@ -44,8 +44,8 @@
       "slug": "ankara",
       "name": "Ankara",
       "nation": "Central Anatolia",
-      "tagline": "Central Anatolia · 28 Notable Landmarks",
-      "count": 28,
+      "tagline": "Central Anatolia · 29 Notable Landmarks",
+      "count": 29,
       "area": 25700
     },
     {
@@ -436,8 +436,8 @@
       "slug": "mersin",
       "name": "Mersin",
       "nation": "Mediterranean",
-      "tagline": "Mediterranean · 17 Notable Landmarks",
-      "count": 17,
+      "tagline": "Mediterranean · 18 Notable Landmarks",
+      "count": 18,
       "area": 15300
     },
     {
@@ -644,8 +644,8 @@
       "slug": "sirnak",
       "name": "Şırnak",
       "nation": "Southeastern Anatolia",
-      "tagline": "Southeastern Anatolia · 1 Notable Landmarks",
-      "count": 1,
+      "tagline": "Southeastern Anatolia · 2 Notable Landmarks",
+      "count": 2,
       "area": 6410
     }
   ]

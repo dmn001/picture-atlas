@@ -582,6 +582,10 @@ YEAR_FIXES = json.loads(YEAR_FIXES_FILE.read_text(encoding="utf-8"))
 PLACE_FIXES_FILE = Path(__file__).resolve().parent.parent / "data" / "place-fixes.json"
 PLACE_FIXES = json.loads(PLACE_FIXES_FILE.read_text(encoding="utf-8"))
 
+# What is being built now, or was planned: when it should be ready. See scripts/apply_future_places.py
+FUTURE_PLACES_FILE = Path(__file__).resolve().parent.parent / "data" / "future-places.json"
+FUTURE_PLACES = json.loads(FUTURE_PLACES_FILE.read_text(encoding="utf-8"))
+
 # Default spatial deduplication radius in meters (~150m collapses castle + castle museum).
 DEFAULT_DEDUP_METERS = 150.0
 

@@ -20,65 +20,45 @@
   },
   "landmarks": [
     {
-      "id": "bihar-vikrama-la-university",
-      "name": "Vikramaśīla University",
-      "built": 800,
-      "yearDisplay": "800",
+      "id": "bihar-jal-mandir",
+      "name": "Jal Mandir",
+      "built": -528,
+      "yearDisplay": "c. 528 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 25.091111,
+      "lng": 85.538611,
+      "condition": "Jain temple in Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jal_Mandir",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bihar, East India",
+      "summary": "Jal Mandir — Jain temple in Bihar, India."
+    },
+    {
+      "id": "bihar-vaishali",
+      "name": "Vaishali",
+      "built": -450,
+      "yearDisplay": "5th century BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
-      "era": "medieval",
-      "lat": 25.3244,
-      "lng": 87.2867,
-      "condition": "Buddhist monastic university situated in what is now modern-day Bihar in India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vikramashila",
-      "notability": 68,
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
-      "aliases": "Vikramashila",
+      "era": "ancient",
+      "lat": 25.986594,
+      "lng": 85.125592,
       "location": "Bihar, East India",
-      "summary": "Vikramaśīla University — Buddhist monastic university situated in what is now modern-day Bihar in India."
-    },
-    {
-      "id": "bihar-tomb-of-sher-shah-suri",
-      "name": "Tomb of Sher Shah Suri",
-      "built": 1540,
-      "yearDisplay": "1540",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "renaissance",
-      "lat": 24.948056,
-      "lng": 84.009167,
-      "condition": "Tomb in Sasaram town of Bihar state, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Sher_Shah_Suri",
-      "notability": 47,
-      "themes": [
-        "historic"
-      ],
-      "location": "Bihar, East India",
-      "summary": "Tomb of Sher Shah Suri — Tomb in Sasaram town of Bihar state, India."
-    },
-    {
-      "id": "bihar-golghar",
-      "name": "Golghar",
-      "built": 1786,
-      "yearDisplay": "1786",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "renaissance",
-      "lat": 25.620278,
-      "lng": 85.139167,
-      "condition": "Large granary in Patna, Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golghar",
-      "notability": 44,
-      "themes": [
-        "historic"
-      ],
-      "location": "Bihar, East India",
-      "summary": "Golghar — Large granary in Patna, Bihar, India."
+      "condition": "Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India",
+      "summary": "Vaishali — Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
+      "notability": 78
     },
     {
       "id": "bihar-barabar-caves",
@@ -102,24 +82,187 @@
       "summary": "Barabar Caves — Rock-cut caves in Bihar, India."
     },
     {
-      "id": "bihar-darbhanga-fort",
-      "name": "Darbhanga Fort",
-      "built": 1947,
-      "yearDisplay": "1934–1947",
+      "id": "bihar-mahabodhi-temple",
+      "name": "Mahabodhi Temple",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 24.696004,
+      "lng": 84.991358,
+      "location": "Bihar, East India",
+      "condition": "UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India",
+      "summary": "Mahabodhi Temple — UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
+      "notability": 133
+    },
+    {
+      "id": "bihar-mundeshwari-temple",
+      "name": "Mundeshwari Temple",
+      "built": 108,
+      "yearDisplay": "108",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 24.983396,
+      "lng": 83.564694,
+      "condition": "Temple in Bihar in India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mundeshwari_Temple",
+      "notability": 54,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bihar, East India",
+      "summary": "Mundeshwari Temple — Temple in Bihar in India."
+    },
+    {
+      "id": "bihar-nalanda-mahavihara",
+      "name": "Nalanda mahavihara",
+      "built": 427,
+      "yearDisplay": "427",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 25.136797,
+      "lng": 85.443828,
+      "location": "Bihar, East India",
+      "condition": "UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India",
+      "summary": "Nalanda mahavihara — UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
+      "notability": 139
+    },
+    {
+      "id": "bihar-vikrama-la-university",
+      "name": "Vikramaśīla University",
+      "built": 800,
+      "yearDisplay": "800",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 25.3244,
+      "lng": 87.2867,
+      "condition": "Buddhist monastic university situated in what is now modern-day Bihar in India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vikramashila",
+      "notability": 68,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Vikramashila",
+      "location": "Bihar, East India",
+      "summary": "Vikramaśīla University — Buddhist monastic university situated in what is now modern-day Bihar in India."
+    },
+    {
+      "id": "bihar-munger-fort",
+      "name": "Munger Fort",
+      "built": 950,
+      "yearDisplay": "10th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
-      "era": "modern",
-      "lat": 26.1607,
-      "lng": 85.8941,
-      "condition": "Historic fortress in Darbhanga, Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darbhanga_Fort",
+      "era": "medieval",
+      "lat": 25.3803,
+      "lng": 86.4658,
+      "condition": "Fort in Munger, Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Munger_Fort",
+      "notability": 36,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bihar, East India",
+      "summary": "Munger Fort — Fort in Munger, Bihar, India."
+    },
+    {
+      "id": "bihar-tomb-of-sher-shah-suri",
+      "name": "Tomb of Sher Shah Suri",
+      "built": 1540,
+      "yearDisplay": "1540",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 24.948056,
+      "lng": 84.009167,
+      "condition": "Tomb in Sasaram town of Bihar state, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Sher_Shah_Suri",
+      "notability": 47,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bihar, East India",
+      "summary": "Tomb of Sher Shah Suri — Tomb in Sasaram town of Bihar state, India."
+    },
+    {
+      "id": "bihar-shergarh-fort",
+      "name": "Shergarh Fort",
+      "built": 1545,
+      "yearDisplay": "1540–1545",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "renaissance",
+      "lat": 24.827778,
+      "lng": 83.728056,
+      "condition": "Fort near Sasaram in Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shergarh_Fort",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bihar, East India",
+      "summary": "Shergarh Fort — Fort near Sasaram in Bihar, India."
+    },
+    {
+      "id": "bihar-sita-kund",
+      "name": "Sita Kund",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 26.58648,
+      "lng": 85.466754,
+      "condition": "Pilgrimage site with temple and thermal springs in Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Bihar, East India",
-      "summary": "Darbhanga Fort — Historic fortress in Darbhanga, Bihar, India."
+      "summary": "Sita Kund — Pilgrimage site with temple and thermal springs in Bihar, India."
+    },
+    {
+      "id": "bihar-golghar",
+      "name": "Golghar",
+      "built": 1786,
+      "yearDisplay": "1786",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": 25.620278,
+      "lng": 85.139167,
+      "condition": "Large granary in Patna, Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golghar",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bihar, East India",
+      "summary": "Golghar — Large granary in Patna, Bihar, India."
     },
     {
       "id": "bihar-deo-surya-mandir",
@@ -178,63 +321,6 @@
       ],
       "location": "Bihar, East India",
       "summary": "Gandhi Maidan — Historic place in Bihar, India."
-    },
-    {
-      "id": "bihar-indrapuri-barrage",
-      "name": "Indrapuri Barrage",
-      "built": 1968,
-      "yearDisplay": "1968",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 24.8369,
-      "lng": 84.1344,
-      "condition": "Dam in Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indrapuri_Barrage",
-      "notability": 31,
-      "themes": [],
-      "location": "Bihar, East India",
-      "summary": "Indrapuri Barrage — Dam in Bihar, India."
-    },
-    {
-      "id": "bihar-jal-mandir",
-      "name": "Jal Mandir",
-      "built": -528,
-      "yearDisplay": "c. 528 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 25.091111,
-      "lng": 85.538611,
-      "condition": "Jain temple in Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jal_Mandir",
-      "notability": 31,
-      "themes": [
-        "historic"
-      ],
-      "location": "Bihar, East India",
-      "summary": "Jal Mandir — Jain temple in Bihar, India."
-    },
-    {
-      "id": "bihar-kacchi-dargah-bidupur-bridge",
-      "name": "Kacchi Dargah-Bidupur Bridge",
-      "built": 2025,
-      "yearDisplay": "2025",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 25.604,
-      "lng": 85.2637,
-      "condition": "Bridge in Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nitish_Setu",
-      "notability": 39,
-      "themes": [],
-      "aliases": "Nitish Setu",
-      "location": "Bihar, East India",
-      "summary": "Kacchi Dargah-Bidupur Bridge — Bridge in Bihar, India."
     },
     {
       "id": "bihar-kesaria-stupa",
@@ -317,27 +403,6 @@
       "summary": "Maa Tara Chandi Temple — The Maa Tara Chandi Temple is a Hindu temple dedicated to Tara located in Sasaram, Bihar, India."
     },
     {
-      "id": "bihar-mahabodhi-temple",
-      "name": "Mahabodhi Temple",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 24.696004,
-      "lng": 84.991358,
-      "location": "Bihar, East India",
-      "condition": "UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India",
-      "summary": "Mahabodhi Temple — UNESCO World Heritage Site · Buddhist temple in Bodh Gaya, Bihar, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahabodhi_Temple",
-      "notability": 133
-    },
-    {
       "id": "bihar-mahavir-mandir",
       "name": "Mahavir Mandir",
       "built": 1850,
@@ -376,67 +441,6 @@
       ],
       "location": "Bihar, East India",
       "summary": "Mangla Gauri Temple — Maa Mangla Temple in Gaya District of Bihar, India."
-    },
-    {
-      "id": "bihar-mundeshwari-temple",
-      "name": "Mundeshwari Temple",
-      "built": 108,
-      "yearDisplay": "108",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "ancient",
-      "lat": 24.983396,
-      "lng": 83.564694,
-      "condition": "Temple in Bihar in India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mundeshwari_Temple",
-      "notability": 54,
-      "themes": [
-        "historic"
-      ],
-      "location": "Bihar, East India",
-      "summary": "Mundeshwari Temple — Temple in Bihar in India."
-    },
-    {
-      "id": "bihar-munger-fort",
-      "name": "Munger Fort",
-      "built": 950,
-      "yearDisplay": "10th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 25.3803,
-      "lng": 86.4658,
-      "condition": "Fort in Munger, Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Munger_Fort",
-      "notability": 36,
-      "themes": [
-        "historic"
-      ],
-      "location": "Bihar, East India",
-      "summary": "Munger Fort — Fort in Munger, Bihar, India."
-    },
-    {
-      "id": "bihar-nalanda-mahavihara",
-      "name": "Nalanda mahavihara",
-      "built": 427,
-      "yearDisplay": "427",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.136797,
-      "lng": 85.443828,
-      "location": "Bihar, East India",
-      "condition": "UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India",
-      "summary": "Nalanda mahavihara — UNESCO World Heritage Site · Ancient Hindu-Buddhist monastery in present-day Bihar, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nalanda_mahavihara",
-      "notability": 139
     },
     {
       "id": "bihar-odantapuri",
@@ -500,46 +504,6 @@
       "summary": "Rohtasgarh Fort — Fort in Bihar, India."
     },
     {
-      "id": "bihar-shergarh-fort",
-      "name": "Shergarh Fort",
-      "built": 1545,
-      "yearDisplay": "1540–1545",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "renaissance",
-      "lat": 24.827778,
-      "lng": 83.728056,
-      "condition": "Fort near Sasaram in Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shergarh_Fort",
-      "notability": 32,
-      "themes": [
-        "historic"
-      ],
-      "location": "Bihar, East India",
-      "summary": "Shergarh Fort — Fort near Sasaram in Bihar, India."
-    },
-    {
-      "id": "bihar-sita-kund",
-      "name": "Sita Kund",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "renaissance",
-      "lat": 26.58648,
-      "lng": 85.466754,
-      "condition": "Pilgrimage site with temple and thermal springs in Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sita_Kund",
-      "notability": 31,
-      "themes": [
-        "historic"
-      ],
-      "location": "Bihar, East India",
-      "summary": "Sita Kund — Pilgrimage site with temple and thermal springs in Bihar, India."
-    },
-    {
       "id": "bihar-sujata-garh",
       "name": "Sujata Garh",
       "built": 1850,
@@ -559,48 +523,6 @@
       "aliases": "Sujata Stupa",
       "location": "Bihar, East India",
       "summary": "Sujata Garh — Sujata stupa in Bihar, India."
-    },
-    {
-      "id": "bihar-vaishali",
-      "name": "Vaishali",
-      "built": -450,
-      "yearDisplay": "5th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 25.986594,
-      "lng": 85.125592,
-      "location": "Bihar, East India",
-      "condition": "Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India",
-      "summary": "Vaishali — Ancient Buddhist pilgrimage and archaeological site (Ashoka pillar, Stupa and Swastika Monastery) associated with significant events in Lord Buddha's life; in Bihar in India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaishali_(ancient_city)",
-      "notability": 78
-    },
-    {
-      "id": "bihar-virat-angkor-wat-ram-mandir",
-      "name": "Virat Angkor Wat Ram Mandir",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 26.365,
-      "lng": 84.873,
-      "condition": "Hindu temple complex in Bihar, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Viraat_Ramayan_Mandir",
-      "notability": 37,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Viraat Ramayan Mandir",
-      "location": "Bihar, East India",
-      "summary": "Virat Angkor Wat Ram Mandir — Hindu temple complex in Bihar, India."
     },
     {
       "id": "bihar-vishnupad-temple-gaya",
@@ -641,6 +563,26 @@
       ],
       "location": "Bihar, East India",
       "summary": "Patna Museum — Museum in Bihar, India."
+    },
+    {
+      "id": "bihar-darbhanga-fort",
+      "name": "Darbhanga Fort",
+      "built": 1947,
+      "yearDisplay": "1934–1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "modern",
+      "lat": 26.1607,
+      "lng": 85.8941,
+      "condition": "Historic fortress in Darbhanga, Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darbhanga_Fort",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "location": "Bihar, East India",
+      "summary": "Darbhanga Fort — Historic fortress in Darbhanga, Bihar, India."
     },
     {
       "id": "bihar-ghora-katora",
@@ -825,6 +767,24 @@
       "summary": "Vulture Peak — Mountain top in Bihar, India."
     },
     {
+      "id": "bihar-indrapuri-barrage",
+      "name": "Indrapuri Barrage",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 24.8369,
+      "lng": 84.1344,
+      "condition": "Dam in Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indrapuri_Barrage",
+      "notability": 31,
+      "themes": [],
+      "location": "Bihar, East India",
+      "summary": "Indrapuri Barrage — Dam in Bihar, India."
+    },
+    {
       "id": "bihar-sanjay-gandhi-biological-park",
       "name": "Sanjay Gandhi Biological Park",
       "built": 1973,
@@ -958,6 +918,46 @@
       "aliases": "Statue of Mahatma Gandhi, Gandhi Maidan",
       "location": "Bihar, East India",
       "summary": "Statue of Mahatma Gandhi — Statue in Gandhi Maidan, Patna, Bihar, India."
+    },
+    {
+      "id": "bihar-kacchi-dargah-bidupur-bridge",
+      "name": "Kacchi Dargah-Bidupur Bridge",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 25.604,
+      "lng": 85.2637,
+      "condition": "Bridge in Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nitish_Setu",
+      "notability": 39,
+      "themes": [],
+      "aliases": "Nitish Setu",
+      "location": "Bihar, East India",
+      "summary": "Kacchi Dargah-Bidupur Bridge — Bridge in Bihar, India."
+    },
+    {
+      "id": "bihar-virat-angkor-wat-ram-mandir",
+      "name": "Viraat Ramayan Mandir",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "estate",
+      "era": "modern",
+      "lat": 26.365,
+      "lng": 84.873,
+      "condition": "Hindu temple complex in Bihar, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Viraat_Ramayan_Mandir",
+      "notability": 37,
+      "themes": [
+        "future"
+      ],
+      "aliases": "Viraat Ramayan Mandir",
+      "location": "Bihar, East India",
+      "summary": "Viraat Ramayan Mandir — Hindu temple complex in Bihar, India."
     }
   ]
 }

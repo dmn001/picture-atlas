@@ -2,7 +2,7 @@
   "slug": "east-kalimantan",
   "name": "East Kalimantan",
   "nation": "Kalimantan",
-  "tagline": "Kalimantan · 8 Notable Landmarks",
+  "tagline": "Kalimantan · 9 Notable Landmarks",
   "bbox": [
     113.7764,
     -2.363,
@@ -19,24 +19,6 @@
     "bearing": 0
   },
   "landmarks": [
-    {
-      "id": "east-kalimantan-kutai-kartanegara-bridge",
-      "name": "Kutai Kartanegara Bridge",
-      "built": 2002,
-      "yearDisplay": "2002",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": -0.444433,
-      "lng": 117.00288,
-      "condition": "Bridge in East Kalimantan, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kutai_Kartanegara_Bridge",
-      "notability": 32,
-      "themes": [],
-      "location": "East Kalimantan, Kalimantan",
-      "summary": "Kutai Kartanegara Bridge — Bridge in East Kalimantan, Indonesia."
-    },
     {
       "id": "east-kalimantan-lubang-jeriji-sal-h",
       "name": "Lubang Jeriji Saléh",
@@ -56,26 +38,6 @@
       ],
       "location": "East Kalimantan, Kalimantan",
       "summary": "Lubang Jeriji Saléh — Limestone cave in East Kalimantan, Borneo, Indonesia."
-    },
-    {
-      "id": "east-kalimantan-palaran-stadium",
-      "name": "Palaran Stadium",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": -0.5864,
-      "lng": 117.13142,
-      "condition": "Stadium in East Kalimantan, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palaran_Stadium",
-      "notability": 31,
-      "themes": [
-        "attraction"
-      ],
-      "location": "East Kalimantan, Kalimantan",
-      "summary": "Palaran Stadium — Stadium in East Kalimantan, Indonesia."
     },
     {
       "id": "east-kalimantan-segiri-stadium",
@@ -138,6 +100,44 @@
       "summary": "Kayan Mentarang National Park — National park in Kalimantan (Borneo), East Kalimantan, Indonesia."
     },
     {
+      "id": "east-kalimantan-kutai-kartanegara-bridge",
+      "name": "Kutai Kartanegara Bridge",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -0.444433,
+      "lng": 117.00288,
+      "condition": "Bridge in East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kutai_Kartanegara_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Kutai Kartanegara Bridge — Bridge in East Kalimantan, Indonesia."
+    },
+    {
+      "id": "east-kalimantan-palaran-stadium",
+      "name": "Palaran Stadium",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -0.5864,
+      "lng": 117.13142,
+      "condition": "Stadium in East Kalimantan, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palaran_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "location": "East Kalimantan, Kalimantan",
+      "summary": "Palaran Stadium — Stadium in East Kalimantan, Indonesia."
+    },
+    {
       "id": "east-kalimantan-batakan-stadium",
       "name": "Batakan Stadium",
       "built": 2017,
@@ -174,6 +174,26 @@
       "themes": [],
       "location": "East Kalimantan, Kalimantan",
       "summary": "Garuda Palace — Official residence and office of the President of Indonesia."
+    },
+    {
+      "id": "east-kalimantan-mentarang-induk-hydroelectric-power-plant",
+      "name": "Mentarang Induk Hydroelectric Power Plant",
+      "built": 2029,
+      "yearDisplay": "Expected 2029",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 3.6,
+      "lng": 116.2,
+      "location": "East Kalimantan, Kalimantan",
+      "condition": "Hydroelectric power plant in Malinau, North Kalimantan, Indonesia",
+      "summary": "Mentarang Induk Hydroelectric Power Plant — Hydroelectric power plant in Malinau, North Kalimantan, East Kalimantan, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mentarang_Induk_Hydroelectric_Power_Plant",
+      "notability": 18
     }
   ]
 }

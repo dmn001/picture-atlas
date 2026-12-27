@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "afghanistan-shortugai",
+      "name": "Shortugai",
+      "built": -2000,
+      "yearDisplay": "2000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 37.325,
+      "lng": 69.525,
+      "location": "Afghanistan, Asia",
+      "condition": "Archaeological site in Takhar, Afghanistan",
+      "summary": "Shortugai — Archaeological site in Takhar, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shortugai",
+      "notability": 44
+    },
+    {
       "id": "afghanistan-kabul-hoard",
       "name": "Kabul hoard",
       "built": -350,
@@ -81,6 +101,108 @@
       "summary": "Kabul hoard — A coin hoard discovered in the vicinity of Kabul, Afghanistan in 1933 that contained numerous Achaemenid coins as well as many Greek coins from the 5th and 4th centuries BCE.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_hoard",
       "notability": 32
+    },
+    {
+      "id": "afghanistan-herat-citadel",
+      "name": "Herat Citadel",
+      "built": -330,
+      "yearDisplay": "330 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 34.345833,
+      "lng": 62.188611,
+      "location": "Afghanistan, Asia",
+      "condition": "Historic citadel in Herat, Afghanistan",
+      "summary": "Herat Citadel — Historic citadel in Herat, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herat_Citadel",
+      "notability": 46
+    },
+    {
+      "id": "afghanistan-ai-khanoum",
+      "name": "Ai-Khanoum",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 37.166389,
+      "lng": 69.410833,
+      "location": "Afghanistan, Asia",
+      "condition": "Ruined Hellenistic city in Afghanistan",
+      "summary": "Ai-Khanoum — Ruined Hellenistic city in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ai-Khanoum",
+      "notability": 74
+    },
+    {
+      "id": "afghanistan-tapa-shotor",
+      "name": "Tapa Shotor",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 34.366041,
+      "lng": 70.468981,
+      "location": "Afghanistan, Asia",
+      "condition": "Buddhist monastery located in near Hadda, Afghanistan",
+      "summary": "Tapa Shotor — Buddhist monastery located in near Hadda, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tapa_Shotor",
+      "notability": 38
+    },
+    {
+      "id": "afghanistan-takht-e-rostam",
+      "name": "Takht-e Rostam",
+      "built": 450,
+      "yearDisplay": "5th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 36.25,
+      "lng": 68.033333,
+      "location": "Afghanistan, Asia",
+      "condition": "Archaeological site in Afghanistan",
+      "summary": "Takht-e Rostam — Archaeological site in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht-e_Rostam",
+      "notability": 30
+    },
+    {
+      "id": "afghanistan-buddhas-of-bamiyan",
+      "name": "Buddhas of Bamiyan",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 34.832042,
+      "lng": 67.826803,
+      "location": "Afghanistan, Asia",
+      "condition": "Sculptures in Afghanistan before 2001",
+      "summary": "Buddhas of Bamiyan — Sculptures in Afghanistan before 2001.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan",
+      "notability": 135
     },
     {
       "id": "afghanistan-haji-piyada-mosque",
@@ -226,6 +348,26 @@
       "notability": 34
     },
     {
+      "id": "afghanistan-citadel-of-ghazni",
+      "name": "Citadel of Ghazni",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 33.549167,
+      "lng": 68.423333,
+      "location": "Afghanistan, Asia",
+      "condition": "13th century citadel",
+      "summary": "Citadel of Ghazni — 13th century citadel in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Ghazni",
+      "notability": 39
+    },
+    {
       "id": "afghanistan-yu-aw-synagogue",
       "name": "Yu Aw Synagogue",
       "built": 1393,
@@ -309,6 +451,26 @@
       "notability": 39
     },
     {
+      "id": "afghanistan-gawhar-shad-mausoleum",
+      "name": "Gawhar Shad Mausoleum",
+      "built": 1438,
+      "yearDisplay": "1438",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.357444,
+      "lng": 62.18525,
+      "location": "Afghanistan, Asia",
+      "condition": "Mausoleum in Herat, Afghanistan",
+      "summary": "Gawhar Shad Mausoleum — Mausoleum in Herat, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gawhar_Shad_Mausoleum",
+      "notability": 34
+    },
+    {
       "id": "afghanistan-blue-mosque",
       "name": "Blue Mosque",
       "aliases": "Mausoleum of Imam Ali",
@@ -352,6 +514,67 @@
       "notability": 72
     },
     {
+      "id": "afghanistan-sakhi-shrine",
+      "name": "Sakhi Shrine",
+      "aliases": "Blue Mosque, Kabul",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 34.52,
+      "lng": 69.146667,
+      "location": "Afghanistan, Asia",
+      "condition": "Shrine and mosque in Kabul, Afghqnistan",
+      "summary": "Sakhi Shrine — Shrine and mosque in Kabul, Afghqnistan, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Mosque,_Kabul",
+      "notability": 36
+    },
+    {
+      "id": "afghanistan-pul-e-khishti-mosque",
+      "name": "Pul-e Khishti Mosque",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 34.515556,
+      "lng": 69.180278,
+      "location": "Afghanistan, Asia",
+      "condition": "Mosque in Afghanistan",
+      "summary": "Pul-e Khishti Mosque — Mosque in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pul-e_Khishti_Mosque",
+      "notability": 43
+    },
+    {
+      "id": "afghanistan-chihil-sutun",
+      "name": "Chihil Sutun",
+      "built": 1796,
+      "yearDisplay": "1796",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 34.468333,
+      "lng": 69.151944,
+      "location": "Afghanistan, Asia",
+      "condition": "Palace in Kabul, Afghanistan",
+      "summary": "Chihil Sutun — Palace in Kabul, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chihil_Sutun",
+      "notability": 32
+    },
+    {
       "id": "afghanistan-tomb-of-timur-shah-durrani",
       "name": "Tomb of Timur Shah Durrani",
       "aliases": "Mausoleum of Timur Shah Durrani",
@@ -371,27 +594,6 @@
       "summary": "Tomb of Timur Shah Durrani — Monument in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Timur_Shah_Durrani",
       "notability": 25
-    },
-    {
-      "id": "afghanistan-ai-khanoum",
-      "name": "Ai-Khanoum",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 37.166389,
-      "lng": 69.410833,
-      "location": "Afghanistan, Asia",
-      "condition": "Ruined Hellenistic city in Afghanistan",
-      "summary": "Ai-Khanoum — Ruined Hellenistic city in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ai-Khanoum",
-      "notability": 74
     },
     {
       "id": "afghanistan-ak-astana-baba",
@@ -433,27 +635,6 @@
       "summary": "Alexandria on the Caucasus — Colony of Alexander the Great on the Hindu-Kush mountains in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexandria_in_the_Caucasus",
       "notability": 47
-    },
-    {
-      "id": "afghanistan-arg",
-      "name": "Arg",
-      "aliases": "Arg, Kabul",
-      "built": 1880,
-      "yearDisplay": "1880",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 34.5236,
-      "lng": 69.1789,
-      "location": "Afghanistan, Asia",
-      "condition": "Presidential palace in Kabul, Afghanistan",
-      "summary": "Arg — Presidential palace in Kabul, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arg,_Kabul",
-      "notability": 59
     },
     {
       "id": "afghanistan-bagram-hoard",
@@ -498,66 +679,6 @@
       "notability": 54
     },
     {
-      "id": "afghanistan-band-e-qarghah",
-      "name": "Band-e Qarghah",
-      "aliases": "Qargha Dam",
-      "built": 1930,
-      "yearDisplay": "1930s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 34.55294,
-      "lng": 69.03442,
-      "location": "Afghanistan, Asia",
-      "condition": "Dam in Afghanistan",
-      "summary": "Band-e Qarghah — Dam in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qargha_Dam",
-      "notability": 26
-    },
-    {
-      "id": "afghanistan-buddhas-of-bamiyan",
-      "name": "Buddhas of Bamiyan",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 34.832042,
-      "lng": 67.826803,
-      "location": "Afghanistan, Asia",
-      "condition": "Sculptures in Afghanistan before 2001",
-      "summary": "Buddhas of Bamiyan — Sculptures in Afghanistan before 2001.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan",
-      "notability": 135
-    },
-    {
-      "id": "afghanistan-chihil-sutun",
-      "name": "Chihil Sutun",
-      "built": 1796,
-      "yearDisplay": "1796",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 34.468333,
-      "lng": 69.151944,
-      "location": "Afghanistan, Asia",
-      "condition": "Palace in Kabul, Afghanistan",
-      "summary": "Chihil Sutun — Palace in Kabul, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chihil_Sutun",
-      "notability": 32
-    },
-    {
       "id": "afghanistan-chil-zena",
       "name": "Chil Zena",
       "built": 1850,
@@ -576,26 +697,6 @@
       "summary": "Chil Zena — Mountainous outcrop at the western limit of the city of Kandahar in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chil_Zena",
       "notability": 28
-    },
-    {
-      "id": "afghanistan-citadel-of-ghazni",
-      "name": "Citadel of Ghazni",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 33.549167,
-      "lng": 68.423333,
-      "location": "Afghanistan, Asia",
-      "condition": "13th century citadel",
-      "summary": "Citadel of Ghazni — 13th century citadel in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Ghazni",
-      "notability": 39
     },
     {
       "id": "afghanistan-cyropolis",
@@ -618,24 +719,6 @@
       "notability": 39
     },
     {
-      "id": "afghanistan-dahla-dam",
-      "name": "Dahla Dam",
-      "built": 1952,
-      "yearDisplay": "1952",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 31.85554,
-      "lng": 65.89241,
-      "location": "Afghanistan, Asia",
-      "condition": "Dam in Afghanistan",
-      "summary": "Dahla Dam — Dam in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dahla_Dam",
-      "notability": 31
-    },
-    {
       "id": "afghanistan-darra-e-kur",
       "name": "Darra-e Kur",
       "built": 1850,
@@ -655,24 +738,6 @@
       "summary": "Darra-e Kur — Cave and archaeological site in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Darra-e_Kur",
       "notability": 30
-    },
-    {
-      "id": "afghanistan-darunta-dam",
-      "name": "Darunta Dam",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.484722,
-      "lng": 70.363333,
-      "location": "Afghanistan, Asia",
-      "condition": "Dam in Afghanistan",
-      "summary": "Darunta Dam — Dam in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darunta_Dam",
-      "notability": 34
     },
     {
       "id": "afghanistan-emchi-tepe",
@@ -737,26 +802,6 @@
       "notability": 31
     },
     {
-      "id": "afghanistan-gawhar-shad-mausoleum",
-      "name": "Gawhar Shad Mausoleum",
-      "built": 1438,
-      "yearDisplay": "1438",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.357444,
-      "lng": 62.18525,
-      "location": "Afghanistan, Asia",
-      "condition": "Mausoleum in Herat, Afghanistan",
-      "summary": "Gawhar Shad Mausoleum — Mausoleum in Herat, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gawhar_Shad_Mausoleum",
-      "notability": 34
-    },
-    {
       "id": "afghanistan-ghazi-amanullah-khan-international-cricket-stadium",
       "name": "Ghazi Amanullah Khan International Cricket Stadium",
       "aliases": "Ghazi Amanullah International Cricket Stadium",
@@ -796,102 +841,6 @@
       "summary": "Guldara stupa — Place in Kabul Province, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guldara_stupa",
       "notability": 25
-    },
-    {
-      "id": "afghanistan-herat-citadel",
-      "name": "Herat Citadel",
-      "built": -330,
-      "yearDisplay": "330 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 34.345833,
-      "lng": 62.188611,
-      "location": "Afghanistan, Asia",
-      "condition": "Historic citadel in Herat, Afghanistan",
-      "summary": "Herat Citadel — Historic citadel in Herat, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Herat_Citadel",
-      "notability": 46
-    },
-    {
-      "id": "afghanistan-id-gah-mosque",
-      "name": "Id Gah Mosque",
-      "aliases": "Eidgah Mosque",
-      "built": 1950,
-      "yearDisplay": "20th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.5178,
-      "lng": 69.19,
-      "location": "Afghanistan, Asia",
-      "condition": "Mosque in Afghanistan",
-      "summary": "Id Gah Mosque — Mosque in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eidgah_Mosque",
-      "notability": 39
-    },
-    {
-      "id": "afghanistan-kabul-national-cricket-stadium",
-      "name": "Kabul National Cricket Stadium",
-      "aliases": "Kabul International Cricket Stadium",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.515,
-      "lng": 69.198333,
-      "location": "Afghanistan, Asia",
-      "condition": "Cricket ground",
-      "summary": "Kabul National Cricket Stadium — Cricket ground in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_International_Cricket_Stadium",
-      "notability": 33
-    },
-    {
-      "id": "afghanistan-kabul-synagogue",
-      "name": "Kabul synagogue",
-      "built": 1966,
-      "yearDisplay": "1966",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.5315,
-      "lng": 69.1729,
-      "location": "Afghanistan, Asia",
-      "condition": "Abandoned synagogue in Afghanistan",
-      "summary": "Kabul synagogue — Abandoned synagogue in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_synagogue",
-      "notability": 38
-    },
-    {
-      "id": "afghanistan-kamal-khan-dam",
-      "name": "Kamal Khan Dam",
-      "built": 2021,
-      "yearDisplay": "2021",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 30.35,
-      "lng": 61.916667,
-      "location": "Afghanistan, Asia",
-      "condition": "Dam in Chahar Burjak District, Nimruz Province",
-      "summary": "Kamal Khan Dam — Dam in Chahar Burjak District, Nimruz Province, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamal_Khan_Dam",
-      "notability": 26
     },
     {
       "id": "afghanistan-kandahar-international-cricket-stadium",
@@ -1014,62 +963,6 @@
       "notability": 46
     },
     {
-      "id": "afghanistan-our-lady-of-divine-providence-chapel-kabul",
-      "name": "Our Lady of Divine Providence Chapel, Kabul",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.530239,
-      "lng": 69.177686,
-      "location": "Afghanistan, Asia",
-      "condition": "Church in Kabul, Afghanistan",
-      "summary": "Our Lady of Divine Providence Chapel, Kabul — Church in Kabul, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Divine_Providence_Chapel,_Kabul",
-      "notability": 31
-    },
-    {
-      "id": "afghanistan-paghman-hill-castle",
-      "name": "Paghman Hill Castle",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.583717,
-      "lng": 68.971633,
-      "location": "Afghanistan, Asia",
-      "condition": "Palace in Afghanistan",
-      "summary": "Paghman Hill Castle — Palace in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paghman_Hill_Castle",
-      "notability": 26
-    },
-    {
-      "id": "afghanistan-pul-e-khishti-mosque",
-      "name": "Pul-e Khishti Mosque",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 34.515556,
-      "lng": 69.180278,
-      "location": "Afghanistan, Asia",
-      "condition": "Mosque in Afghanistan",
-      "summary": "Pul-e Khishti Mosque — Mosque in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pul-e_Khishti_Mosque",
-      "notability": 43
-    },
-    {
       "id": "afghanistan-qala-e-bost",
       "name": "Qala-e-Bost",
       "aliases": "Fort of Bost",
@@ -1091,83 +984,6 @@
       "notability": 33
     },
     {
-      "id": "afghanistan-qala-i-jangi",
-      "name": "Qala-i-Jangi",
-      "built": 1889,
-      "yearDisplay": "1889",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 36.666667,
-      "lng": 66.983333,
-      "location": "Afghanistan, Asia",
-      "condition": "Fortress in Afghanistan",
-      "summary": "Qala-i-Jangi — Fortress in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qala-i-Jangi",
-      "notability": 44
-    },
-    {
-      "id": "afghanistan-qosh-tepa-canal",
-      "name": "Qosh Tepa Canal",
-      "built": 2022,
-      "yearDisplay": "2022",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.084797,
-      "lng": 67.773767,
-      "location": "Afghanistan, Asia",
-      "condition": "Canal being dug in Afghanistan",
-      "summary": "Qosh Tepa Canal — Canal being dug in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qosh_Tepa_Canal",
-      "notability": 46
-    },
-    {
-      "id": "afghanistan-sakhi-shrine",
-      "name": "Sakhi Shrine",
-      "aliases": "Blue Mosque, Kabul",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 34.52,
-      "lng": 69.146667,
-      "location": "Afghanistan, Asia",
-      "condition": "Shrine and mosque in Kabul, Afghqnistan",
-      "summary": "Sakhi Shrine — Shrine and mosque in Kabul, Afghqnistan, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Mosque,_Kabul",
-      "notability": 36
-    },
-    {
-      "id": "afghanistan-salma-dam",
-      "name": "Salma Dam",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 34.330833,
-      "lng": 63.825278,
-      "location": "Afghanistan, Asia",
-      "condition": "Hydroelectric and irrigation dam project in Afganistan",
-      "summary": "Salma Dam — Hydroelectric and irrigation dam project in Afganistan, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salma_Dam",
-      "notability": 35
-    },
-    {
       "id": "afghanistan-sarposa-prison",
       "name": "Sarposa prison",
       "aliases": "Kandahar Central Jail",
@@ -1185,24 +1001,6 @@
       "summary": "Sarposa prison — Prison in Kandahar, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandahar_Central_Jail",
       "notability": 25
-    },
-    {
-      "id": "afghanistan-shah-do-shamshira-mosque",
-      "name": "Shah-Do Shamshira Mosque",
-      "built": 1920,
-      "yearDisplay": "c. 1920s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 34.515667,
-      "lng": 69.171444,
-      "location": "Afghanistan, Asia",
-      "condition": "Mosque in Afghanistan",
-      "summary": "Shah-Do Shamshira Mosque — Mosque in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shah-Do_Shamshira_Mosque",
-      "notability": 46
     },
     {
       "id": "afghanistan-shahr-e-gholghola",
@@ -1264,26 +1062,6 @@
       "notability": 26
     },
     {
-      "id": "afghanistan-shortugai",
-      "name": "Shortugai",
-      "built": -2000,
-      "yearDisplay": "2000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 37.325,
-      "lng": 69.525,
-      "location": "Afghanistan, Asia",
-      "condition": "Archaeological site in Takhar, Afghanistan",
-      "summary": "Shortugai — Archaeological site in Takhar, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shortugai",
-      "notability": 44
-    },
-    {
       "id": "afghanistan-shrine-of-the-cloak",
       "name": "Shrine of the Cloak",
       "aliases": "Cloak of Muhammad",
@@ -1323,64 +1101,6 @@
       "summary": "Surkh Kotal — Archaeological site in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Surkh_Kotal",
       "notability": 40
-    },
-    {
-      "id": "afghanistan-takht-e-rostam",
-      "name": "Takht-e Rostam",
-      "built": 450,
-      "yearDisplay": "5th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 36.25,
-      "lng": 68.033333,
-      "location": "Afghanistan, Asia",
-      "condition": "Archaeological site in Afghanistan",
-      "summary": "Takht-e Rostam — Archaeological site in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht-e_Rostam",
-      "notability": 30
-    },
-    {
-      "id": "afghanistan-tapa-shotor",
-      "name": "Tapa Shotor",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 34.366041,
-      "lng": 70.468981,
-      "location": "Afghanistan, Asia",
-      "condition": "Buddhist monastery located in near Hadda, Afghanistan",
-      "summary": "Tapa Shotor — Buddhist monastery located in near Hadda, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tapa_Shotor",
-      "notability": 38
-    },
-    {
-      "id": "afghanistan-taq-e-zafar",
-      "name": "Taq-e Zafar",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 34.590011,
-      "lng": 68.958481,
-      "location": "Afghanistan, Asia",
-      "condition": "Triumphal arch in Paghman, Afghanistan",
-      "summary": "Taq-e Zafar — Triumphal arch in Paghman, Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taq-e_Zafar",
-      "notability": 29
     },
     {
       "id": "afghanistan-tillya-tepe",
@@ -1423,6 +1143,47 @@
       "notability": 30
     },
     {
+      "id": "afghanistan-arg",
+      "name": "Arg",
+      "aliases": "Arg, Kabul",
+      "built": 1880,
+      "yearDisplay": "1880",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.5236,
+      "lng": 69.1789,
+      "location": "Afghanistan, Asia",
+      "condition": "Presidential palace in Kabul, Afghanistan",
+      "summary": "Arg — Presidential palace in Kabul, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arg,_Kabul",
+      "notability": 59
+    },
+    {
+      "id": "afghanistan-qala-i-jangi",
+      "name": "Qala-i-Jangi",
+      "built": 1889,
+      "yearDisplay": "1889",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.666667,
+      "lng": 66.983333,
+      "location": "Afghanistan, Asia",
+      "condition": "Fortress in Afghanistan",
+      "summary": "Qala-i-Jangi — Fortress in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qala-i-Jangi",
+      "notability": 44
+    },
+    {
       "id": "afghanistan-bagh-e-bala-palace",
       "name": "Bagh-e Bala Palace",
       "built": 1893,
@@ -1441,6 +1202,24 @@
       "summary": "Bagh-e Bala Palace — Palace in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bagh-e_Bala_Palace",
       "notability": 33
+    },
+    {
+      "id": "afghanistan-shah-do-shamshira-mosque",
+      "name": "Shah-Do Shamshira Mosque",
+      "built": 1920,
+      "yearDisplay": "c. 1920s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 34.515667,
+      "lng": 69.171444,
+      "location": "Afghanistan, Asia",
+      "condition": "Mosque in Afghanistan",
+      "summary": "Shah-Do Shamshira Mosque — Mosque in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shah-Do_Shamshira_Mosque",
+      "notability": 46
     },
     {
       "id": "afghanistan-tajbeg-palace",
@@ -1519,6 +1298,43 @@
       "notability": 62
     },
     {
+      "id": "afghanistan-taq-e-zafar",
+      "name": "Taq-e Zafar",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 34.590011,
+      "lng": 68.958481,
+      "location": "Afghanistan, Asia",
+      "condition": "Triumphal arch in Paghman, Afghanistan",
+      "summary": "Taq-e Zafar — Triumphal arch in Paghman, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taq-e_Zafar",
+      "notability": 29
+    },
+    {
+      "id": "afghanistan-band-e-qarghah",
+      "name": "Band-e Qarghah",
+      "aliases": "Qargha Dam",
+      "built": 1930,
+      "yearDisplay": "1930s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 34.55294,
+      "lng": 69.03442,
+      "location": "Afghanistan, Asia",
+      "condition": "Dam in Afghanistan",
+      "summary": "Band-e Qarghah — Dam in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qargha_Dam",
+      "notability": 26
+    },
+    {
       "id": "afghanistan-kabul-serena-hotel",
       "name": "Kabul Serena Hotel",
       "aliases": "Kabul Grand Hotel",
@@ -1536,6 +1352,25 @@
       "summary": "Kabul Serena Hotel — Luxury hotel in Kabul, Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_Grand_Hotel",
       "notability": 35
+    },
+    {
+      "id": "afghanistan-id-gah-mosque",
+      "name": "Id Gah Mosque",
+      "aliases": "Eidgah Mosque",
+      "built": 1950,
+      "yearDisplay": "20th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.5178,
+      "lng": 69.19,
+      "location": "Afghanistan, Asia",
+      "condition": "Mosque in Afghanistan",
+      "summary": "Id Gah Mosque — Mosque in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eidgah_Mosque",
+      "notability": 39
     },
     {
       "id": "afghanistan-ab-i-istada",
@@ -1820,6 +1655,24 @@
       "notability": 34
     },
     {
+      "id": "afghanistan-dahla-dam",
+      "name": "Dahla Dam",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 31.85554,
+      "lng": 65.89241,
+      "location": "Afghanistan, Asia",
+      "condition": "Dam in Afghanistan",
+      "summary": "Dahla Dam — Dam in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dahla_Dam",
+      "notability": 31
+    },
+    {
       "id": "afghanistan-kajaki-dam",
       "name": "Kajaki Dam",
       "built": 1953,
@@ -1838,22 +1691,58 @@
       "notability": 43
     },
     {
-      "id": "afghanistan-naghlu-dam",
-      "name": "Naghlu Dam",
-      "built": 1968,
-      "yearDisplay": "1968",
+      "id": "afghanistan-our-lady-of-divine-providence-chapel-kabul",
+      "name": "Our Lady of Divine Providence Chapel, Kabul",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.530239,
+      "lng": 69.177686,
+      "location": "Afghanistan, Asia",
+      "condition": "Church in Kabul, Afghanistan",
+      "summary": "Our Lady of Divine Providence Chapel, Kabul — Church in Kabul, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Divine_Providence_Chapel,_Kabul",
+      "notability": 31
+    },
+    {
+      "id": "afghanistan-darunta-dam",
+      "name": "Darunta Dam",
+      "built": 1964,
+      "yearDisplay": "1964",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 34.641111,
-      "lng": 69.716944,
+      "lat": 34.484722,
+      "lng": 70.363333,
       "location": "Afghanistan, Asia",
       "condition": "Dam in Afghanistan",
-      "summary": "Naghlu Dam — Dam in Afghanistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naghlu_Dam",
+      "summary": "Darunta Dam — Dam in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Darunta_Dam",
       "notability": 34
+    },
+    {
+      "id": "afghanistan-kabul-synagogue",
+      "name": "Kabul synagogue",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.5315,
+      "lng": 69.1729,
+      "location": "Afghanistan, Asia",
+      "condition": "Abandoned synagogue in Afghanistan",
+      "summary": "Kabul synagogue — Abandoned synagogue in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_synagogue",
+      "notability": 38
     },
     {
       "id": "afghanistan-kabul-zoo",
@@ -1874,6 +1763,24 @@
       "summary": "Kabul Zoo — Zoo in Kabul, Afghanistan, opened in 1967.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_Zoo",
       "notability": 40
+    },
+    {
+      "id": "afghanistan-naghlu-dam",
+      "name": "Naghlu Dam",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.641111,
+      "lng": 69.716944,
+      "location": "Afghanistan, Asia",
+      "condition": "Dam in Afghanistan",
+      "summary": "Naghlu Dam — Dam in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naghlu_Dam",
+      "notability": 34
     },
     {
       "id": "afghanistan-hotel-inter-continental-kabul",
@@ -1988,6 +1895,27 @@
       "notability": 77
     },
     {
+      "id": "afghanistan-kabul-national-cricket-stadium",
+      "name": "Kabul National Cricket Stadium",
+      "aliases": "Kabul International Cricket Stadium",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.515,
+      "lng": 69.198333,
+      "location": "Afghanistan, Asia",
+      "condition": "Cricket ground",
+      "summary": "Kabul National Cricket Stadium — Cricket ground in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabul_International_Cricket_Stadium",
+      "notability": 33
+    },
+    {
       "id": "afghanistan-afghanistan-football-federation-stadium",
       "name": "Afghanistan Football Federation Stadium",
       "built": 2012,
@@ -2006,6 +1934,80 @@
       "summary": "Afghanistan Football Federation Stadium — Football stadium in Afghanistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Afghanistan_Football_Federation_Stadium",
       "notability": 30
+    },
+    {
+      "id": "afghanistan-paghman-hill-castle",
+      "name": "Paghman Hill Castle",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.583717,
+      "lng": 68.971633,
+      "location": "Afghanistan, Asia",
+      "condition": "Palace in Afghanistan",
+      "summary": "Paghman Hill Castle — Palace in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Paghman_Hill_Castle",
+      "notability": 26
+    },
+    {
+      "id": "afghanistan-salma-dam",
+      "name": "Salma Dam",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.330833,
+      "lng": 63.825278,
+      "location": "Afghanistan, Asia",
+      "condition": "Hydroelectric and irrigation dam project in Afganistan",
+      "summary": "Salma Dam — Hydroelectric and irrigation dam project in Afganistan, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Salma_Dam",
+      "notability": 35
+    },
+    {
+      "id": "afghanistan-kamal-khan-dam",
+      "name": "Kamal Khan Dam",
+      "built": 2021,
+      "yearDisplay": "2021",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 30.35,
+      "lng": 61.916667,
+      "location": "Afghanistan, Asia",
+      "condition": "Dam in Chahar Burjak District, Nimruz Province",
+      "summary": "Kamal Khan Dam — Dam in Chahar Burjak District, Nimruz Province, Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamal_Khan_Dam",
+      "notability": 26
+    },
+    {
+      "id": "afghanistan-qosh-tepa-canal",
+      "name": "Qosh Tepa Canal",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 37.084797,
+      "lng": 67.773767,
+      "location": "Afghanistan, Asia",
+      "condition": "Canal being dug in Afghanistan",
+      "summary": "Qosh Tepa Canal — Canal being dug in Afghanistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qosh_Tepa_Canal",
+      "notability": 46
     }
   ]
 }

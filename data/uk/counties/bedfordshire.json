@@ -405,6 +405,26 @@
       "notability": 28
     },
     {
+      "id": "bedfordshire-someries-castle",
+      "name": "Someries Castle",
+      "built": 1400,
+      "yearDisplay": "1400",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 51.86912,
+      "lng": -0.37561,
+      "location": "Bedfordshire, England",
+      "condition": "Fortified manor house in Hyde, Bedfordshire, England, UK",
+      "summary": "Someries Castle — Fortified manor house in Hyde, Bedfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Someries_Castle",
+      "notability": 43
+    },
+    {
       "id": "bedfordshire-church-of-all-saints-cople",
       "name": "Church of All Saints, Cople",
       "built": 1430,
@@ -447,6 +467,66 @@
       "notability": 28
     },
     {
+      "id": "bedfordshire-de-grey-mausoleum",
+      "name": "De Grey Mausoleum",
+      "built": 1614,
+      "yearDisplay": "c. 1614",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.0111,
+      "lng": -0.45769,
+      "location": "Bedfordshire, England",
+      "condition": "Grade I listed building in Flitton, Central Bedfordshire, England, UK",
+      "summary": "De Grey Mausoleum — Grade I listed building in Flitton, Central Bedfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/De_Grey_Mausoleum",
+      "notability": 33
+    },
+    {
+      "id": "bedfordshire-houghton-house",
+      "name": "Houghton House",
+      "built": 1621,
+      "yearDisplay": "1621",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.044,
+      "lng": -0.48626,
+      "location": "Bedfordshire, England",
+      "condition": "Grade I listed English country house in Central Bedfordshire, England, UK",
+      "summary": "Houghton House — Grade I listed English country house in Central Bedfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Houghton_House",
+      "notability": 40
+    },
+    {
+      "id": "bedfordshire-ailesbury-mausoleum",
+      "name": "Ailesbury Mausoleum",
+      "built": 1656,
+      "yearDisplay": "1656",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.030929,
+      "lng": -0.458817,
+      "location": "Bedfordshire, England",
+      "condition": "Mausoleum in Maulden, Central Bedfordshire, England, UK",
+      "summary": "Ailesbury Mausoleum — Mausoleum in Maulden, Central Bedfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ailesbury_Mausoleum",
+      "notability": 35
+    },
+    {
       "id": "bedfordshire-hinwick-house",
       "name": "Hinwick House",
       "built": 1710,
@@ -465,6 +545,46 @@
       "summary": "Hinwick House — Grade I listed country house in Podington, Bedfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hinwick_House",
       "notability": 35
+    },
+    {
+      "id": "bedfordshire-colworth-house",
+      "name": "Colworth House",
+      "built": 1715,
+      "yearDisplay": "1715",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 52.230556,
+      "lng": -0.565,
+      "location": "Bedfordshire, England",
+      "condition": "Country house in Bedfordshire, England, UK",
+      "summary": "Colworth House — Country house in Bedfordshire, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colworth_House",
+      "notability": 36
+    },
+    {
+      "id": "bedfordshire-luton-hoo",
+      "name": "Luton Hoo",
+      "built": 1774,
+      "yearDisplay": "1767–1774",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.85464,
+      "lng": -0.3977,
+      "location": "Bedfordshire, England",
+      "condition": "Country house and estate in Hyde, Bedfordshire, England",
+      "summary": "Luton Hoo — Country house and estate in Hyde, Bedfordshire, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luton_Hoo",
+      "notability": 49
     },
     {
       "id": "bedfordshire-hm-prison-bedford",
@@ -506,26 +626,6 @@
       "summary": "Moggerhanger House — Grade I listed historic house museum in Central Bedfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moggerhanger_House",
       "notability": 36
-    },
-    {
-      "id": "bedfordshire-ailesbury-mausoleum",
-      "name": "Ailesbury Mausoleum",
-      "built": 1656,
-      "yearDisplay": "1656",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.030929,
-      "lng": -0.458817,
-      "location": "Bedfordshire, England",
-      "condition": "Mausoleum in Maulden, Central Bedfordshire, England, UK",
-      "summary": "Ailesbury Mausoleum — Mausoleum in Maulden, Central Bedfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ailesbury_Mausoleum",
-      "notability": 35
     },
     {
       "id": "bedfordshire-ampthill-park",
@@ -649,46 +749,6 @@
       "summary": "Church of Saint Mary — Church in Woburn, Bedfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Woburn",
       "notability": 27
-    },
-    {
-      "id": "bedfordshire-colworth-house",
-      "name": "Colworth House",
-      "built": 1715,
-      "yearDisplay": "1715",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.230556,
-      "lng": -0.565,
-      "location": "Bedfordshire, England",
-      "condition": "Country house in Bedfordshire, England, UK",
-      "summary": "Colworth House — Country house in Bedfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Colworth_House",
-      "notability": 36
-    },
-    {
-      "id": "bedfordshire-de-grey-mausoleum",
-      "name": "De Grey Mausoleum",
-      "built": 1614,
-      "yearDisplay": "c. 1614",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.0111,
-      "lng": -0.45769,
-      "location": "Bedfordshire, England",
-      "condition": "Grade I listed building in Flitton, Central Bedfordshire, England, UK",
-      "summary": "De Grey Mausoleum — Grade I listed building in Flitton, Central Bedfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/De_Grey_Mausoleum",
-      "notability": 33
     },
     {
       "id": "bedfordshire-eggington-house",
@@ -832,26 +892,6 @@
       "notability": 30
     },
     {
-      "id": "bedfordshire-houghton-house",
-      "name": "Houghton House",
-      "built": 1621,
-      "yearDisplay": "1621",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 52.044,
-      "lng": -0.48626,
-      "location": "Bedfordshire, England",
-      "condition": "Grade I listed English country house in Central Bedfordshire, England, UK",
-      "summary": "Houghton House — Grade I listed English country house in Central Bedfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Houghton_House",
-      "notability": 40
-    },
-    {
       "id": "bedfordshire-katherine-s-cross-ampthill-park",
       "name": "Katherine's Cross Ampthill Park",
       "aliases": "Katherine cross, Ampthill Park",
@@ -871,46 +911,6 @@
       "summary": "Katherine's Cross Ampthill Park — Architectural structure in Ampthill, Central Bedfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Katherine_cross,_Ampthill_Park",
       "notability": 27
-    },
-    {
-      "id": "bedfordshire-luton-hoo",
-      "name": "Luton Hoo",
-      "built": 1774,
-      "yearDisplay": "1767–1774",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.85464,
-      "lng": -0.3977,
-      "location": "Bedfordshire, England",
-      "condition": "Country house and estate in Hyde, Bedfordshire, England",
-      "summary": "Luton Hoo — Country house and estate in Hyde, Bedfordshire, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luton_Hoo",
-      "notability": 49
-    },
-    {
-      "id": "bedfordshire-luton-town-hall",
-      "name": "Luton Town Hall",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 51.8799,
-      "lng": -0.4178,
-      "location": "Bedfordshire, England",
-      "condition": "British civic building",
-      "summary": "Luton Town Hall — British civic building in Bedfordshire.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luton_Town_Hall",
-      "notability": 30
     },
     {
       "id": "bedfordshire-milton-ernest-hall",
@@ -971,26 +971,6 @@
       "summary": "Santa Pod Raceway — Europe's first permanent drag racing venue for 1/4 and 1/8 mile racing in Bedfordshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Pod_Raceway",
       "notability": 33
-    },
-    {
-      "id": "bedfordshire-someries-castle",
-      "name": "Someries Castle",
-      "built": 1400,
-      "yearDisplay": "1400",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 51.86912,
-      "lng": -0.37561,
-      "location": "Bedfordshire, England",
-      "condition": "Fortified manor house in Hyde, Bedfordshire, England, UK",
-      "summary": "Someries Castle — Fortified manor house in Hyde, Bedfordshire, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Someries_Castle",
-      "notability": 43
     },
     {
       "id": "bedfordshire-southill-park",
@@ -1094,26 +1074,6 @@
       "summary": "Turvey House — Grade I listed house in Turvey, Bedford, Bedfordshire, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Turvey_House_and_Gardens",
       "notability": 33
-    },
-    {
-      "id": "bedfordshire-universal-united-kingdom-resort",
-      "name": "Universal United Kingdom Resort",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 52.08975,
-      "lng": -0.499583,
-      "location": "Bedfordshire, England",
-      "condition": "Planned Universal Studios theme park in Bedford, England",
-      "summary": "Universal United Kingdom Resort — Planned Universal Studios theme park in Bedford, Bedfordshire, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_United_Kingdom",
-      "notability": 44
     },
     {
       "id": "bedfordshire-waulud-s-bank",
@@ -1257,6 +1217,26 @@
       "notability": 47
     },
     {
+      "id": "bedfordshire-luton-town-hall",
+      "name": "Luton Town Hall",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 51.8799,
+      "lng": -0.4178,
+      "location": "Bedfordshire, England",
+      "condition": "British civic building",
+      "summary": "Luton Town Hall — British civic building in Bedfordshire.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Luton_Town_Hall",
+      "notability": 30
+    },
+    {
       "id": "bedfordshire-woburn-safari-park",
       "name": "Woburn Safari Park",
       "built": 1970,
@@ -1275,6 +1255,26 @@
       "summary": "Woburn Safari Park — Safari park located in Woburn, Bedfordshire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Woburn_Safari_Park",
       "notability": 34
+    },
+    {
+      "id": "bedfordshire-universal-united-kingdom-resort",
+      "name": "Universal United Kingdom Resort",
+      "built": 2031,
+      "yearDisplay": "Expected 2031",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 52.08975,
+      "lng": -0.499583,
+      "location": "Bedfordshire, England",
+      "condition": "Universal Studios theme park in Bedford, England",
+      "summary": "Universal United Kingdom Resort — Universal Studios theme park in Bedford, Bedfordshire, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_United_Kingdom",
+      "notability": 44
     }
   ]
 }

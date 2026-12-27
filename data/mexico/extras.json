@@ -38,5 +38,6 @@
 ["mexico-city-the-st-regis-mexico-city","The St. Regis Mexico City",2008,"2008",null,"standing","modern","modern",19.42558,-99.17213,"Skyscrapers in Mexico City","https://en.wikipedia.org/wiki/The_St._Regis_Mexico_City",31,"mexico-city",[],""],
 ["mexico-city-tlatelolco","Tlatelolco",1850,"Historic",null,"ruined","ancient","industrial",19.4511,-99.1375,"Archaeological site in Mexico City","https://en.wikipedia.org/wiki/Tlatelolco_(archaeological_site)",33,"mexico-city",["historic"],""],
 ["mexico-city-torre-bbva-mexico","Torre BBVA Mexico",2015,"2015",null,"standing","engineering","modern",19.4227,-99.1747,"Skyscraper in Mexico City","https://en.wikipedia.org/wiki/Torre_BBVA_México",34,"mexico-city",[],""],
-["mexico-city-torre-insignia","Torre Insignia",1962,"1962",null,"standing","engineering","modern",19.454537,-99.151109,"Mexico City skyscraper","https://en.wikipedia.org/wiki/Torre_Insignia",33,"mexico-city",[],""]
+["mexico-city-torre-insignia","Torre Insignia",1962,"1962",null,"standing","engineering","modern",19.454537,-99.151109,"Mexico City skyscraper","https://en.wikipedia.org/wiki/Torre_Insignia",33,"mexico-city",[],""],
+["mexico-city-university-tower","University Tower",2040,"Under construction",null,"building","engineering","modern",19.430528,-99.157832,"Skyscraper located in Mexico City","https://en.wikipedia.org/wiki/University_Tower_(Mexico_City)",21,"mexico-city",["future"],""]
 ]}

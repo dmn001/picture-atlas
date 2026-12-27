@@ -40,24 +40,6 @@
       "summary": "Monterrey Cathedral — Church in Monterrey, Nuevo León, Mexico."
     },
     {
-      "id": "nuevo-leon-torre-rise",
-      "name": "Torre Rise",
-      "built": 2022,
-      "yearDisplay": "2022",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 25.671349,
-      "lng": -100.346634,
-      "condition": "Skyscraper in Nuevo Leon, Nuevo León, Mexico",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_Rise",
-      "notability": 44,
-      "themes": [],
-      "location": "Nuevo León, Northern Mexico",
-      "summary": "Torre Rise — Skyscraper in Nuevo Leon, Nuevo León, Mexico."
-    },
-    {
       "id": "nuevo-leon-cerro-el-potos",
       "name": "Cerro El Potosí",
       "built": 1950,
@@ -299,6 +281,26 @@
       "aliases": "Estadio Banorte (Monterrey)",
       "location": "Nuevo León, Northern Mexico",
       "summary": "Estadio Borregos — Multi-purpose stadium in Monterrey, Nuevo León, Mexico."
+    },
+    {
+      "id": "nuevo-leon-torre-rise",
+      "name": "Torre Rise",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "era": "modern",
+      "lat": 25.671349,
+      "lng": -100.346634,
+      "condition": "Skyscraper in Nuevo Leon, Nuevo León, Mexico",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_Rise",
+      "notability": 44,
+      "themes": [
+        "future"
+      ],
+      "location": "Nuevo León, Northern Mexico",
+      "summary": "Torre Rise — Skyscraper in Nuevo Leon, Nuevo León, Mexico."
     }
   ]
 }

@@ -63,6 +63,47 @@
   ],
   "landmarks": [
     {
+      "id": "albania-butrint",
+      "name": "Butrint",
+      "built": -950,
+      "yearDisplay": "10th–8th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.757066,
+      "lng": 20.016628,
+      "location": "Albania, Europe",
+      "condition": "UNESCO World Heritage Site · Ancient city of Albania",
+      "summary": "Butrint — UNESCO World Heritage Site · Ancient city of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Butrint",
+      "notability": 119
+    },
+    {
+      "id": "albania-epidamnos",
+      "name": "Epidamnos",
+      "built": -650,
+      "yearDisplay": "7th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.3167,
+      "lng": 19.45,
+      "location": "Albania, Europe",
+      "condition": "Greek colonial city in South Illyria",
+      "summary": "Epidamnos — Greek colonial city in South Illyria, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Epidamnos",
+      "notability": 43
+    },
+    {
       "id": "albania-apollonia",
       "name": "Apollonia",
       "built": -588,
@@ -84,6 +125,26 @@
       "notability": 83
     },
     {
+      "id": "albania-phoenice",
+      "name": "Phoenice",
+      "built": -450,
+      "yearDisplay": "5th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 39.912324,
+      "lng": 20.057744,
+      "location": "Albania, Europe",
+      "condition": "Ancient city and archaeological site in Albania",
+      "summary": "Phoenice — Ancient city and archaeological site in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenice",
+      "notability": 47
+    },
+    {
       "id": "albania-berat",
       "name": "Berat",
       "built": -314,
@@ -103,6 +164,151 @@
       "summary": "Berat — City located in south-central Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Berat",
       "notability": 152
+    },
+    {
+      "id": "albania-kanina-fortress",
+      "name": "Kanina Fortress",
+      "aliases": "Kaninë Castle",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 40.44402,
+      "lng": 19.5206,
+      "location": "Albania, Europe",
+      "condition": "Cultural heritage monument of Albania",
+      "summary": "Kanina Fortress — Cultural heritage monument of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaninë_Castle",
+      "notability": 39
+    },
+    {
+      "id": "albania-rozafa-fortress",
+      "name": "Rozafa Fortress",
+      "aliases": "Rozafa Castle",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 42.046332,
+      "lng": 19.493,
+      "location": "Albania, Europe",
+      "condition": "Cultural heritage monument of Albania",
+      "summary": "Rozafa Fortress — Cultural heritage monument of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rozafa_Castle",
+      "notability": 57
+    },
+    {
+      "id": "albania-saint-nicholas-church",
+      "name": "Saint Nicholas Church",
+      "aliases": "St. Nicholas Church, Lezhë",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.7825,
+      "lng": 19.643056,
+      "location": "Albania, Europe",
+      "condition": "Mosque and former church in Lezha, Albania",
+      "summary": "Saint Nicholas Church — Mosque and former church in Lezha, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Lezhë",
+      "notability": 41
+    },
+    {
+      "id": "albania-roman-amphitheatre-of-durr-s",
+      "name": "Roman amphitheatre of Durrës",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.312191,
+      "lng": 19.445263,
+      "location": "Albania, Europe",
+      "condition": "Roman amphitheatre in Durrës, Albania",
+      "summary": "Roman amphitheatre of Durrës — Roman amphitheatre in Durrës, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amphitheatre_of_Durrës",
+      "notability": 61
+    },
+    {
+      "id": "albania-durr-s-castle",
+      "name": "Durrës Castle",
+      "built": 450,
+      "yearDisplay": "5th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.3097,
+      "lng": 19.447,
+      "location": "Albania, Europe",
+      "condition": "Cultural heritage monument of Albania",
+      "summary": "Durrës Castle — Cultural heritage monument of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Durrës_Castle",
+      "notability": 38
+    },
+    {
+      "id": "albania-bashtov-fortress",
+      "name": "Bashtovë Fortress",
+      "aliases": "Fortress of Bashtovë",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 41.047,
+      "lng": 19.4967,
+      "location": "Albania, Europe",
+      "condition": "Cultural heritage monument of Albania",
+      "summary": "Bashtovë Fortress — Cultural heritage monument of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortress_of_Bashtovë",
+      "notability": 45
+    },
+    {
+      "id": "albania-petrel-fortress",
+      "name": "Petrelë Fortress",
+      "aliases": "Petrelë Castle",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 41.255,
+      "lng": 19.854,
+      "location": "Albania, Europe",
+      "condition": "Cultural heritage monument of Albania",
+      "summary": "Petrelë Fortress — Cultural heritage monument of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Petrelë_Castle",
+      "notability": 41
     },
     {
       "id": "albania-ardenica-monastery",
@@ -145,6 +351,48 @@
       "notability": 35
     },
     {
+      "id": "albania-white-mosque",
+      "name": "White Mosque",
+      "aliases": "White Mosque, Berat",
+      "built": 1417,
+      "yearDisplay": "1417",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 40.708576,
+      "lng": 19.944938,
+      "location": "Albania, Europe",
+      "condition": "Former mosque in Berat, Albania",
+      "summary": "White Mosque — Former mosque in Berat, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Mosque,_Berat",
+      "notability": 35
+    },
+    {
+      "id": "albania-red-mosque",
+      "name": "Red Mosque",
+      "aliases": "Red Mosque, Berat",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 40.70726,
+      "lng": 19.94572,
+      "location": "Albania, Europe",
+      "condition": "Mosque in Albania",
+      "summary": "Red Mosque — Mosque in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Mosque,_Berat",
+      "notability": 34
+    },
+    {
       "id": "albania-king-mosque-berat",
       "name": "King Mosque, Berat",
       "built": 1492,
@@ -162,6 +410,26 @@
       "condition": "Cultural heritage monument of Albania",
       "summary": "King Mosque, Berat — Cultural heritage monument of Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Mosque,_Berat",
+      "notability": 37
+    },
+    {
+      "id": "albania-mirahori-mosque",
+      "name": "Mirahori Mosque",
+      "built": 1496,
+      "yearDisplay": "1496",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 40.615908,
+      "lng": 20.775386,
+      "location": "Albania, Europe",
+      "condition": "Cultural monument and mosque in Albania",
+      "summary": "Mirahori Mosque — Cultural monument and mosque in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mirahori_Mosque",
       "notability": 37
     },
     {
@@ -185,24 +453,24 @@
       "notability": 39
     },
     {
-      "id": "albania-mirahori-mosque",
-      "name": "Mirahori Mosque",
-      "built": 1496,
-      "yearDisplay": "1496",
+      "id": "albania-bazaar-mosque",
+      "name": "Bazaar Mosque",
+      "built": 1533,
+      "yearDisplay": "1533",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
-      "lat": 40.615908,
-      "lng": 20.775386,
+      "era": "renaissance",
+      "lat": 41.509666,
+      "lng": 19.794523,
       "location": "Albania, Europe",
-      "condition": "Cultural monument and mosque in Albania",
-      "summary": "Mirahori Mosque — Cultural monument and mosque in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mirahori_Mosque",
-      "notability": 37
+      "condition": "Mosque in Krujë, Albania",
+      "summary": "Bazaar Mosque — Mosque in Krujë, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bazaar_Mosque",
+      "notability": 33
     },
     {
       "id": "albania-lead-mosque-q883658",
@@ -244,6 +512,67 @@
       "summary": "Naziresha Mosque — Mosque in Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Naziresha_Mosque",
       "notability": 33
+    },
+    {
+      "id": "albania-clock-mosque",
+      "name": "Clock Mosque",
+      "built": 1666,
+      "yearDisplay": "1666",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 41.045954,
+      "lng": 19.750472,
+      "location": "Albania, Europe",
+      "condition": "Mosque in Albania",
+      "summary": "Clock Mosque — Mosque in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clock_Mosque",
+      "notability": 35
+    },
+    {
+      "id": "albania-tanners-bridge",
+      "name": "Tanners' Bridge",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 41.32642,
+      "lng": 19.826052,
+      "location": "Albania, Europe",
+      "condition": "Cultural Monument in Albania",
+      "summary": "Tanners' Bridge — Cultural Monument in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanners'_Bridge",
+      "notability": 41
+    },
+    {
+      "id": "albania-mes-bridge",
+      "name": "Mes Bridge",
+      "aliases": "Mesi Bridge",
+      "built": 1770,
+      "yearDisplay": "1770",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 42.11448,
+      "lng": 19.574976,
+      "location": "Albania, Europe",
+      "condition": "Bridge and cultural heritage monument of Albania",
+      "summary": "Mes Bridge — Bridge and cultural heritage monument of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mesi_Bridge",
+      "notability": 50
     },
     {
       "id": "albania-lead-mosque",
@@ -328,68 +657,6 @@
       "notability": 41
     },
     {
-      "id": "albania-bashtov-fortress",
-      "name": "Bashtovë Fortress",
-      "aliases": "Fortress of Bashtovë",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 41.047,
-      "lng": 19.4967,
-      "location": "Albania, Europe",
-      "condition": "Cultural heritage monument of Albania",
-      "summary": "Bashtovë Fortress — Cultural heritage monument of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortress_of_Bashtovë",
-      "notability": 45
-    },
-    {
-      "id": "albania-bazaar-mosque",
-      "name": "Bazaar Mosque",
-      "built": 1533,
-      "yearDisplay": "1533",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 41.509666,
-      "lng": 19.794523,
-      "location": "Albania, Europe",
-      "condition": "Mosque in Krujë, Albania",
-      "summary": "Bazaar Mosque — Mosque in Krujë, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bazaar_Mosque",
-      "notability": 33
-    },
-    {
-      "id": "albania-butrint",
-      "name": "Butrint",
-      "built": -950,
-      "yearDisplay": "10th–8th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 39.757066,
-      "lng": 20.016628,
-      "location": "Albania, Europe",
-      "condition": "UNESCO World Heritage Site · Ancient city of Albania",
-      "summary": "Butrint — UNESCO World Heritage Site · Ancient city of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Butrint",
-      "notability": 119
-    },
-    {
       "id": "albania-byllis",
       "name": "Byllis",
       "built": 1850,
@@ -408,84 +675,6 @@
       "summary": "Byllis — Archaeological site, largest city of ancient southern Illyria in Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Byllis",
       "notability": 47
-    },
-    {
-      "id": "albania-clock-mosque",
-      "name": "Clock Mosque",
-      "built": 1666,
-      "yearDisplay": "1666",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 41.045954,
-      "lng": 19.750472,
-      "location": "Albania, Europe",
-      "condition": "Mosque in Albania",
-      "summary": "Clock Mosque — Mosque in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Clock_Mosque",
-      "notability": 35
-    },
-    {
-      "id": "albania-durr-s-castle",
-      "name": "Durrës Castle",
-      "built": 450,
-      "yearDisplay": "5th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 41.3097,
-      "lng": 19.447,
-      "location": "Albania, Europe",
-      "condition": "Cultural heritage monument of Albania",
-      "summary": "Durrës Castle — Cultural heritage monument of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Durrës_Castle",
-      "notability": 38
-    },
-    {
-      "id": "albania-ebu-beker-mosque",
-      "name": "Ebu Beker Mosque",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 42.067717,
-      "lng": 19.514042,
-      "location": "Albania, Europe",
-      "condition": "Mosque in Albania",
-      "summary": "Ebu Beker Mosque — Mosque in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ebu_Beker_Mosque",
-      "notability": 36
-    },
-    {
-      "id": "albania-epidamnos",
-      "name": "Epidamnos",
-      "built": -650,
-      "yearDisplay": "7th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 41.3167,
-      "lng": 19.45,
-      "location": "Albania, Europe",
-      "condition": "Greek colonial city in South Illyria",
-      "summary": "Epidamnos — Greek colonial city in South Illyria, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Epidamnos",
-      "notability": 43
     },
     {
       "id": "albania-gorica-bridge",
@@ -549,27 +738,6 @@
       "notability": 37
     },
     {
-      "id": "albania-kanina-fortress",
-      "name": "Kanina Fortress",
-      "aliases": "Kaninë Castle",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 40.44402,
-      "lng": 19.5206,
-      "location": "Albania, Europe",
-      "condition": "Cultural heritage monument of Albania",
-      "summary": "Kanina Fortress — Cultural heritage monument of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaninë_Castle",
-      "notability": 39
-    },
-    {
       "id": "albania-kruj-fortress",
       "name": "Krujë Fortress",
       "aliases": "Fortress of Krujë",
@@ -589,47 +757,6 @@
       "summary": "Krujë Fortress — Cultural heritage monument of Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fortress_of_Krujë",
       "notability": 47
-    },
-    {
-      "id": "albania-loro-bori-i-stadium",
-      "name": "Loro Boriçi Stadium",
-      "built": 1952,
-      "yearDisplay": "1952",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 42.070031,
-      "lng": 19.506558,
-      "location": "Albania, Europe",
-      "condition": "Multi-purpose stadium in Shkodër, Albania",
-      "summary": "Loro Boriçi Stadium — Multi-purpose stadium in Shkodër, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loro_Boriçi_Stadium",
-      "notability": 55
-    },
-    {
-      "id": "albania-mes-bridge",
-      "name": "Mes Bridge",
-      "aliases": "Mesi Bridge",
-      "built": 1770,
-      "yearDisplay": "1770",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 42.11448,
-      "lng": 19.574976,
-      "location": "Albania, Europe",
-      "condition": "Bridge and cultural heritage monument of Albania",
-      "summary": "Mes Bridge — Bridge and cultural heritage monument of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mesi_Bridge",
-      "notability": 50
     },
     {
       "id": "albania-oricum",
@@ -672,47 +799,6 @@
       "notability": 36
     },
     {
-      "id": "albania-petrel-fortress",
-      "name": "Petrelë Fortress",
-      "aliases": "Petrelë Castle",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 41.255,
-      "lng": 19.854,
-      "location": "Albania, Europe",
-      "condition": "Cultural heritage monument of Albania",
-      "summary": "Petrelë Fortress — Cultural heritage monument of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Petrelë_Castle",
-      "notability": 41
-    },
-    {
-      "id": "albania-phoenice",
-      "name": "Phoenice",
-      "built": -450,
-      "yearDisplay": "5th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 39.912324,
-      "lng": 20.057744,
-      "location": "Albania, Europe",
-      "condition": "Ancient city and archaeological site in Albania",
-      "summary": "Phoenice — Ancient city and archaeological site in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Phoenice",
-      "notability": 47
-    },
-    {
       "id": "albania-porto-palermo-fortress",
       "name": "Porto Palermo Fortress",
       "aliases": "Porto Palermo Castle",
@@ -734,67 +820,6 @@
       "notability": 47
     },
     {
-      "id": "albania-pyramid-of-tirana",
-      "name": "Pyramid of Tirana",
-      "built": 1988,
-      "yearDisplay": "1988",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 41.323022,
-      "lng": 19.821567,
-      "location": "Albania, Europe",
-      "condition": "Structure and former museum located in Tirana, the capital of Albania",
-      "summary": "Pyramid of Tirana — Structure and former museum located in Tirana, the capital of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Tirana",
-      "notability": 55
-    },
-    {
-      "id": "albania-red-mosque",
-      "name": "Red Mosque",
-      "aliases": "Red Mosque, Berat",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 40.70726,
-      "lng": 19.94572,
-      "location": "Albania, Europe",
-      "condition": "Mosque in Albania",
-      "summary": "Red Mosque — Mosque in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Mosque,_Berat",
-      "notability": 34
-    },
-    {
-      "id": "albania-roman-amphitheatre-of-durr-s",
-      "name": "Roman amphitheatre of Durrës",
-      "built": 150,
-      "yearDisplay": "2nd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 41.312191,
-      "lng": 19.445263,
-      "location": "Albania, Europe",
-      "condition": "Roman amphitheatre in Durrës, Albania",
-      "summary": "Roman amphitheatre of Durrës — Roman amphitheatre in Durrës, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amphitheatre_of_Durrës",
-      "notability": 61
-    },
-    {
       "id": "albania-royal-tombs-of-selca-e-poshtme",
       "name": "Royal Tombs of Selca e Poshtme",
       "built": 1850,
@@ -813,48 +838,6 @@
       "summary": "Royal Tombs of Selca e Poshtme — Tentative World Heritage site in Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Tombs_of_Selca_e_Poshtme",
       "notability": 46
-    },
-    {
-      "id": "albania-rozafa-fortress",
-      "name": "Rozafa Fortress",
-      "aliases": "Rozafa Castle",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 42.046332,
-      "lng": 19.493,
-      "location": "Albania, Europe",
-      "condition": "Cultural heritage monument of Albania",
-      "summary": "Rozafa Fortress — Cultural heritage monument of Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rozafa_Castle",
-      "notability": 57
-    },
-    {
-      "id": "albania-saint-nicholas-church",
-      "name": "Saint Nicholas Church",
-      "aliases": "St. Nicholas Church, Lezhë",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 41.7825,
-      "lng": 19.643056,
-      "location": "Albania, Europe",
-      "condition": "Mosque and former church in Lezha, Albania",
-      "summary": "Saint Nicholas Church — Mosque and former church in Lezha, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Lezhë",
-      "notability": 41
     },
     {
       "id": "albania-skanderbeg-square",
@@ -897,44 +880,6 @@
       "notability": 33
     },
     {
-      "id": "albania-tanners-bridge",
-      "name": "Tanners' Bridge",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 41.32642,
-      "lng": 19.826052,
-      "location": "Albania, Europe",
-      "condition": "Cultural Monument in Albania",
-      "summary": "Tanners' Bridge — Cultural Monument in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tanners'_Bridge",
-      "notability": 41
-    },
-    {
-      "id": "albania-tirana-s-rock",
-      "name": "Tirana's Rock",
-      "built": 2021,
-      "yearDisplay": "2021",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 41.32999,
-      "lng": 19.81931,
-      "location": "Albania, Europe",
-      "condition": "Highrise building in Tirana, Albania",
-      "summary": "Tirana's Rock — Highrise building in Tirana, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tirana's_Rock",
-      "notability": 40
-    },
-    {
       "id": "albania-vivari-fortress",
       "name": "Vivari Fortress",
       "aliases": "Ali Pasha Castle",
@@ -954,48 +899,6 @@
       "summary": "Vivari Fortress — Cultural heritage monument of Albaniafort in Southern Albania, on the west end of the Vivari Channel near Butrint.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ali_Pasha_Castle",
       "notability": 40
-    },
-    {
-      "id": "albania-white-mosque",
-      "name": "White Mosque",
-      "aliases": "White Mosque, Berat",
-      "built": 1417,
-      "yearDisplay": "1417",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 40.708576,
-      "lng": 19.944938,
-      "location": "Albania, Europe",
-      "condition": "Former mosque in Berat, Albania",
-      "summary": "White Mosque — Former mosque in Berat, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Mosque,_Berat",
-      "notability": 35
-    },
-    {
-      "id": "albania-zemra-e-krishtit-catholic-church-of-tirana",
-      "name": "Zemra e Krishtit Catholic Church of Tirana",
-      "aliases": "Sacred Heart Church (Tirana)",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 41.327194,
-      "lng": 19.8095,
-      "location": "Albania, Europe",
-      "condition": "Cultural Monument in Albania",
-      "summary": "Zemra e Krishtit Catholic Church of Tirana — Cultural Monument in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Church_(Tirana)",
-      "notability": 34
     },
     {
       "id": "albania-shkod-r-cathedral",
@@ -1073,6 +976,27 @@
       "summary": "Burrel prison — 1938 establishments in Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Burrel_Prison",
       "notability": 33
+    },
+    {
+      "id": "albania-zemra-e-krishtit-catholic-church-of-tirana",
+      "name": "Zemra e Krishtit Catholic Church of Tirana",
+      "aliases": "Sacred Heart Church (Tirana)",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 41.327194,
+      "lng": 19.8095,
+      "location": "Albania, Europe",
+      "condition": "Cultural Monument in Albania",
+      "summary": "Zemra e Krishtit Catholic Church of Tirana — Cultural Monument in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Church_(Tirana)",
+      "notability": 34
     },
     {
       "id": "albania-d-shmor-t-e-kombit-boulevard",
@@ -1457,6 +1381,26 @@
       "notability": 65
     },
     {
+      "id": "albania-loro-bori-i-stadium",
+      "name": "Loro Boriçi Stadium",
+      "built": 1952,
+      "yearDisplay": "1952",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 42.070031,
+      "lng": 19.506558,
+      "location": "Albania, Europe",
+      "condition": "Multi-purpose stadium in Shkodër, Albania",
+      "summary": "Loro Boriçi Stadium — Multi-purpose stadium in Shkodër, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Loro_Boriçi_Stadium",
+      "notability": 55
+    },
+    {
       "id": "albania-selman-st-rmasi-stadium",
       "name": "Selman Stërmasi Stadium",
       "built": 1956,
@@ -1659,24 +1603,6 @@
       "notability": 50
     },
     {
-      "id": "albania-fierza-hydroelectric-power-station",
-      "name": "Fierza Hydroelectric Power Station",
-      "built": 1978,
-      "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 42.25,
-      "lng": 20.041667,
-      "location": "Albania, Europe",
-      "condition": "Dam in Albania",
-      "summary": "Fierza Hydroelectric Power Station — Dam in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fierza_Hydroelectric_Power_Station",
-      "notability": 33
-    },
-    {
       "id": "albania-mother-albania",
       "name": "Mother Albania",
       "built": 1971,
@@ -1697,21 +1623,21 @@
       "notability": 55
     },
     {
-      "id": "albania-koman-hydroelectric-power-station",
-      "name": "Koman Hydroelectric Power Station",
-      "built": 1985,
-      "yearDisplay": "1985",
+      "id": "albania-fierza-hydroelectric-power-station",
+      "name": "Fierza Hydroelectric Power Station",
+      "built": 1978,
+      "yearDisplay": "1978",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 42.103237,
-      "lng": 19.822321,
+      "lat": 42.25,
+      "lng": 20.041667,
       "location": "Albania, Europe",
       "condition": "Dam in Albania",
-      "summary": "Koman Hydroelectric Power Station — Dam in Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koman_Hydroelectric_Power_Station",
+      "summary": "Fierza Hydroelectric Power Station — Dam in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fierza_Hydroelectric_Power_Station",
       "notability": 33
     },
     {
@@ -1757,6 +1683,24 @@
       "notability": 91
     },
     {
+      "id": "albania-koman-hydroelectric-power-station",
+      "name": "Koman Hydroelectric Power Station",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 42.103237,
+      "lng": 19.822321,
+      "location": "Albania, Europe",
+      "condition": "Dam in Albania",
+      "summary": "Koman Hydroelectric Power Station — Dam in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koman_Hydroelectric_Power_Station",
+      "notability": 33
+    },
+    {
       "id": "albania-palace-of-congresses",
       "name": "Palace of Congresses",
       "built": 1986,
@@ -1777,6 +1721,26 @@
       "notability": 39
     },
     {
+      "id": "albania-pyramid-of-tirana",
+      "name": "Pyramid of Tirana",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 41.323022,
+      "lng": 19.821567,
+      "location": "Albania, Europe",
+      "condition": "Structure and former museum located in Tirana, the capital of Albania",
+      "summary": "Pyramid of Tirana — Structure and former museum located in Tirana, the capital of Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Tirana",
+      "notability": 55
+    },
+    {
       "id": "albania-resurrection-cathedral-kor",
       "name": "Resurrection Cathedral Korçë",
       "built": 1994,
@@ -1793,6 +1757,24 @@
       "summary": "Resurrection Cathedral Korçë — Cathedral in Korçë, Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Resurrection_Cathedral,_Korçë",
       "notability": 34
+    },
+    {
+      "id": "albania-ebu-beker-mosque",
+      "name": "Ebu Beker Mosque",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 42.067717,
+      "lng": 19.514042,
+      "location": "Albania, Europe",
+      "condition": "Mosque in Albania",
+      "summary": "Ebu Beker Mosque — Mosque in Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ebu_Beker_Mosque",
+      "notability": 36
     },
     {
       "id": "albania-blue-eye",
@@ -1898,25 +1880,6 @@
       "notability": 44
     },
     {
-      "id": "albania-resurrection-of-christ-orthodox-cathedral",
-      "name": "Resurrection of Christ Orthodox Cathedral",
-      "aliases": "Resurrection Cathedral, Tirana",
-      "built": 2012,
-      "yearDisplay": "2012",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 41.326469,
-      "lng": 19.817369,
-      "location": "Albania, Europe",
-      "condition": "Church in Tirana",
-      "summary": "Resurrection of Christ Orthodox Cathedral — Church in Tirana, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Resurrection_Cathedral,_Tirana",
-      "notability": 47
-    },
-    {
       "id": "albania-divjak-karavasta-national-park",
       "name": "Divjakë-Karavasta National Park",
       "built": 2007,
@@ -1978,6 +1941,25 @@
       "notability": 40
     },
     {
+      "id": "albania-resurrection-of-christ-orthodox-cathedral",
+      "name": "Resurrection of Christ Orthodox Cathedral",
+      "aliases": "Resurrection Cathedral, Tirana",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 41.326469,
+      "lng": 19.817369,
+      "location": "Albania, Europe",
+      "condition": "Church in Tirana",
+      "summary": "Resurrection of Christ Orthodox Cathedral — Church in Tirana, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Resurrection_Cathedral,_Tirana",
+      "notability": 47
+    },
+    {
       "id": "albania-air-albania-stadium",
       "name": "Air Albania Stadium",
       "aliases": "Arena Kombëtare",
@@ -2020,25 +2002,6 @@
       "notability": 33
     },
     {
-      "id": "albania-great-mosque-of-tirana",
-      "name": "Great Mosque of Tirana",
-      "aliases": "Namazgah Mosque",
-      "built": 2024,
-      "yearDisplay": "2024",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 41.3256,
-      "lng": 19.8242,
-      "location": "Albania, Europe",
-      "condition": "Mosque in Tirana, Tirana County, Albania",
-      "summary": "Great Mosque of Tirana — Mosque in Tirana, Tirana County, Albania.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namazgah_Mosque",
-      "notability": 52
-    },
-    {
       "id": "albania-partizani-complex",
       "name": "Partizani Complex",
       "aliases": "Arena e Demave",
@@ -2078,6 +2041,45 @@
       "summary": "Vjosa Wild River National Park — National park in Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vjosa_Wild_River_National_Park",
       "notability": 33
+    },
+    {
+      "id": "albania-great-mosque-of-tirana",
+      "name": "Great Mosque of Tirana",
+      "aliases": "Namazgah Mosque",
+      "built": 2024,
+      "yearDisplay": "2024",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 41.3256,
+      "lng": 19.8242,
+      "location": "Albania, Europe",
+      "condition": "Mosque in Tirana, Tirana County, Albania",
+      "summary": "Great Mosque of Tirana — Mosque in Tirana, Tirana County, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Namazgah_Mosque",
+      "notability": 52
+    },
+    {
+      "id": "albania-tirana-s-rock",
+      "name": "Tirana's Rock",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 41.32999,
+      "lng": 19.81931,
+      "location": "Albania, Europe",
+      "condition": "Highrise building in Tirana, Albania",
+      "summary": "Tirana's Rock — Highrise building in Tirana, Albania.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tirana's_Rock",
+      "notability": 40
     }
   ]
 }

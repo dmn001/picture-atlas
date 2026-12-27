@@ -20,42 +20,6 @@
   },
   "landmarks": [
     {
-      "id": "hainan-hainan-center",
-      "name": "Hainan Center",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 20.01563,
-      "lng": 110.35925,
-      "condition": "Skyscraper in Haikou, Hainan, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hainan_Center",
-      "notability": 30,
-      "themes": [],
-      "location": "Hainan, South Central China",
-      "summary": "Hainan Center — Skyscraper in Haikou, Hainan, China."
-    },
-    {
-      "id": "hainan-nanshan-temple",
-      "name": "Nanshan Temple",
-      "built": 1998,
-      "yearDisplay": "1998",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "modern",
-      "lat": 18.304336,
-      "lng": 109.206161,
-      "condition": "Buddhist temple located in Sanya, Hainan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Sanya)",
-      "notability": 30,
-      "themes": [],
-      "location": "Hainan, South Central China",
-      "summary": "Nanshan Temple — Buddhist temple located in Sanya, Hainan."
-    },
-    {
       "id": "hainan-sanya-street-circuit",
       "name": "Sanya Street Circuit",
       "built": 1850,
@@ -139,6 +103,24 @@
       "summary": "Wuzhi Mountain — Mountain in Hainan, China."
     },
     {
+      "id": "hainan-nanshan-temple",
+      "name": "Nanshan Temple",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 18.304336,
+      "lng": 109.206161,
+      "condition": "Buddhist temple located in Sanya, Hainan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Sanya)",
+      "notability": 30,
+      "themes": [],
+      "location": "Hainan, South Central China",
+      "summary": "Nanshan Temple — Buddhist temple located in Sanya, Hainan."
+    },
+    {
       "id": "hainan-guanyin-of-nanshan",
       "name": "Guanyin of Nanshan",
       "built": 2005,
@@ -157,6 +139,26 @@
       ],
       "location": "Hainan, South Central China",
       "summary": "Guanyin of Nanshan — Statue in Sanya, Hainan, China."
+    },
+    {
+      "id": "hainan-hainan-center",
+      "name": "Hainan Center",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 20.01563,
+      "lng": 110.35925,
+      "condition": "Skyscraper in Haikou, Hainan, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hainan_Center",
+      "notability": 30,
+      "themes": [
+        "future"
+      ],
+      "location": "Hainan, South Central China",
+      "summary": "Hainan Center — Skyscraper in Haikou, Hainan, China."
     }
   ]
 }

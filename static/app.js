@@ -49,7 +49,11 @@
     old: "#f472b6",
     new: "#fbbf24",
     landmark: "#a78bfa",
+    future: "#fb7a1e",
   };
+
+  // Not ready yet, on hold, or never built. These are in data/future-places.json, and have no place in the past
+  const FUTURE_STATUS = { building: "Under construction", planned: "Planned", paused: "On hold", "never-built": "Never built" };
 
   const VEGAS_STRIP_LINE = [
     [-115.1728, 36.0820],
@@ -107,7 +111,7 @@
     timelineStops: [],
     // "natural" was a category pill before the Nature button replaced it
     filter: saved.filter && saved.filter !== "natural" ? saved.filter : "all",
-    placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature"].includes(saved.placeGroup) ? saved.placeGroup : "all",
+    placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature", "future"].includes(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     dockShown: saved.dockShown === true, // hidden until asked for: the photos are on the map
@@ -533,6 +537,7 @@
       if (item.status === "closed") return COLORS.old;
       return COLORS.present;
     }
+    if (FUTURE_STATUS[item.status]) return COLORS.future;
     return COLORS[item.category] || COLORS.castle;
   }
 
@@ -544,6 +549,7 @@
       if (item.category === "new") return { text: "New", cls: "tag-castle" };
       return { text: "Open", cls: "tag-open" };
     }
+    if (FUTURE_STATUS[item.status]) return { text: FUTURE_STATUS[item.status], short: item.status === "building" ? "Future" : null, cls: "tag-future" };
     if (item.status === "ruined") return { text: "Ruin", cls: "tag-ruin" };
     if (item.status === "gone") return { text: item.ruinedYear ? `Gone since ${formatYear(item.ruinedYear)}` : "No longer there", cls: "tag-ruin" };
     if (item.category === "ancient") return { text: "Ancient", cls: "tag-ancient" };
@@ -574,8 +580,8 @@
     } else {
       const castleLabel = state.atlas === "us" ? "Forts & Mon." : "Castles";
       const estateLabel = state.atlas === "us" || state.atlas === "uk" ? "Estates & Kirks" : "Palaces & Sacred";
-      // Nature places are nearly all one category, so there is nothing to narrow down
-      const pills = state.placeGroup === "nature" ? [] : [
+      // Nature places are nearly all one category, and future ones are few, so there is nothing to narrow down
+      const pills = ["nature", "future"].includes(state.placeGroup) ? [] : [
         ["castle", castleLabel, "dot-castle"],
         ["ancient", "Ancient", "dot-ancient"],
         ["estate", estateLabel, "dot-estate"],
@@ -595,6 +601,10 @@
     }
 
     placeGroupsEl.classList.toggle("hidden", state.atlas === "vegas");
+    const soonest = state.atlas !== "vegas" && state.placeGroup === "future";
+    const chronoBtn = document.getElementById("sortChronoBtn");
+    chronoBtn.textContent = soonest ? "Soonest" : "Oldest";
+    chronoBtn.title = soonest ? "The first to be ready on top" : "Oldest places first";
     placeGroupsEl.querySelectorAll("button").forEach((b) => {
       const on = b.dataset.group === state.placeGroup;
       b.classList.toggle("active", on);
@@ -796,7 +806,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=24`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=25`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -859,26 +869,49 @@
     return !region.groupFilter || item.groupName === region.groupFilter;
   }
 
+  /* The Future button shows all that is being built, however far the map is zoomed out: there are few, and most are lesser places */
+
+  const futureExtras = new Map(); // atlas -> Promise of its lesser places that are not ready yet
+  const wantsFuture = () => state.placeGroup === "future" && state.atlas !== "vegas" && !roundMap;
+
+  function loadFutureExtras() {
+    const { atlas, meta } = state;
+    if (!meta || meta.atlas !== atlas) return Promise.resolve([]);
+    if (!futureExtras.has(atlas)) {
+      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/future?v=1`)
+        .then((file) => readExtras(file, atlas, meta))
+        .catch((e) => {
+          futureExtras.delete(atlas); // try again on the next move
+          console.warn("Future places load error:", e);
+          return [];
+        });
+      futureExtras.set(atlas, promise);
+    }
+    return futureExtras.get(atlas);
+  }
+
   async function extraTilesInView() {
     if (!mlMap || !state.styleReady || state.atlas === "vegas" || roundMap || mlMap.getZoom() < EXTRA_MIN_ZOOM) return [];
     return Promise.all(extraTileKeysInView().map(loadExtraTile));
   }
 
   const extrasToShow = (tiles) =>
-    tiles.length ? thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item))) : [];
+    wantsFuture() ? tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item)) : tiles.length ? thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item))) : [];
 
   async function refreshExtras() {
     if (!mlMap || mlMap.isMoving()) return; // moveend starts the next run
     const run = ++extraRun;
     const region = state.region;
     const wantTiles = Boolean(state.styleReady && state.atlas !== "vegas" && !roundMap && mlMap.getZoom() >= EXTRA_MIN_ZOOM);
-    if (!wantTiles && !state.extras.length) return;
-    const tiles = wantTiles ? await extraTilesInView() : [];
+    const future = wantsFuture();
+    if (!wantTiles && !future && !state.extras.length) return;
+    const tiles = future ? [await loadFutureExtras()] : wantTiles ? await extraTilesInView() : [];
     if (run !== extraRun || region !== state.region) return;
     const extras = extrasToShow(tiles);
     const old = state.extras;
     if (old.length === extras.length && extras.every((item, i) => item === old[i])) return;
     state.extras = extras;
+    if (future) return renderAll(); // the list has them too
     if (state.viewOnly) scheduleViewRefresh();
     if (!mapDrawsWholeRegion()) return; // ranked maps only change with the list
     const onMap = getMapLandmarks();
@@ -896,7 +929,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=24`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=25`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -997,7 +1030,7 @@
 
   // The list covers the whole region, so extra places only join it while it follows the map. The map
   // itself always shows them, without a rank number when the list does not include them.
-  // The Historic / Attractions / Nature buttons and the category pills
+  // The Historic / Attractions / Nature / Future buttons and the category pills
   function matchesPlaceFilters(item) {
     if (state.placeGroup !== "all" && !(item.themes || []).includes(state.placeGroup)) return false;
     if (state.filter === "all") return true;
@@ -1022,7 +1055,7 @@
       if (state.eraFilter !== "all" && item.era !== state.eraFilter) return false;
 
       if (state.timeMachine) {
-        if (item.built > state.year) return false;
+        if (item.built > state.year || FUTURE_STATUS[item.status]) return false;
         if (state.atlas === "vegas" && item.closed !== null && item.closed !== undefined && item.closed < state.year) {
           return false;
         }
@@ -1032,7 +1065,7 @@
     };
     // While the map flies to a region there is no view yet, so list that region
     const flying = state.viewOnly && !state.viewIds && !wholeRegionForMap;
-    const base = (flying ? state.region.landmarks : state.viewOnly ? allPlaces() : state.landmarks).filter(matches);
+    const base = (flying ? state.region.landmarks : state.viewOnly || wantsFuture() ? allPlaces() : state.landmarks).filter(matches);
 
     // Rank by notability (Wikipedia sitelinks)
     const byRank = [...base].sort((a, b) => (b.notability || 0) - (a.notability || 0) || a.built - b.built);
@@ -1073,7 +1106,7 @@
     } else {
       enriched.sort((a, b) => a.built - b.built || a.name.localeCompare(b.name));
     }
-    if (wholeRegionForMap && !state.viewOnly) {
+    if (wholeRegionForMap && !state.viewOnly && !wantsFuture()) {
       state.extras.filter(matches).forEach((item) => {
         enriched.push({ ...item, _viewRank: byRank.length + 1000 - item.notability, _displayRank: null });
       });
@@ -2848,9 +2881,9 @@
       ],
       "circle-stroke-width": [
         "interpolate", ["linear"], ["zoom"],
-        2, ["case", selected, 2.8, byFame(0, 0, 0.6, 1.1)],
-        5, ["case", selected, 2.8, byFame(0.4, 0.7, 1.3, 1.4)],
-        8, ["case", selected, 2.8, 1.4],
+        2, ["case", selected, 2.8, ["has", "ring"], 1.6, byFame(0, 0, 0.6, 1.1)],
+        5, ["case", selected, 2.8, ["has", "ring"], 2.2, byFame(0.4, 0.7, 1.3, 1.4)],
+        8, ["case", selected, 2.8, ["has", "ring"], 2.8, 1.4],
       ],
       "circle-opacity": ["interpolate", ["linear"], ["zoom"], 2, ["case", selected, 1, byFame(0.55, 0.7, 0.9, 1)], 7, 0.95],
     };
@@ -2868,8 +2901,8 @@
           12,
           ["case", selected, 11, ["==", ["get", "extra"], 1], 5, 7.2],
         ],
-        "circle-stroke-color": ["case", selected, "#ffffff", "#0b1116"],
-        "circle-stroke-width": ["case", selected, 2.8, 1.4],
+        "circle-stroke-color": ["case", selected, "#ffffff", ["coalesce", ["get", "ring"], "#0b1116"]],
+        "circle-stroke-width": ["case", selected, 2.8, ["has", "ring"], 2.6, 1.4],
         ...auto,
       },
       nameOrder: ["case", selected, -1000, ["-", 0, ["coalesce", ["get", "notability"], 1]]],
@@ -2913,14 +2946,14 @@
   // Main landmarks rarely change while panning or zooming; cache their name zooms and GeoJSON features
   // so adding or clearing nearby extra places does not recompute 15,000+ world landmarks.
   function gpuFeaturesFor(visible) {
-    const key = [state.atlas, state.rankMode, state.theme, Boolean(roundMap)].join("|");
+    const key = [state.atlas, state.rankMode, state.theme, Boolean(roundMap), wantsFuture()].join("|");
     const main = [];
     const extras = [];
-    for (const item of visible) (item.isExtra ? extras : main).push(item);
+    for (const item of visible) (item.isExtra && !wantsFuture() ? extras : main).push(item);
     const toPoint = (item) => ({
       type: "Feature",
       geometry: { type: "Point", coordinates: onMap(item) },
-      properties: { id: item.id, notability: item.notability || 1, color: markerColor(item), extra: item.isExtra ? 1 : 0 },
+      properties: { id: item.id, notability: item.notability || 1, color: FUTURE_STATUS[item.status] ? "#ffffff" : markerColor(item), extra: item.isExtra ? 1 : 0, ...(FUTURE_STATUS[item.status] && { ring: COLORS.future }) },
     });
     const toName = (item, from) => ({
       type: "Feature",
@@ -2994,6 +3027,7 @@
       const isSelected = item.id === state.selectedId;
       const isDiamond = item.category === "ancient" || item.category === "natural" || item.isLandmark;
       const shortName = item.name.replace(/\s*\(orig\.[^)]+\)/i, "");
+      const isFuture = Boolean(FUTURE_STATUS[item.status]);
       const look = [shortName, item.yearDisplay, markerColor(item), isDiamond].join("|");
 
       const same = old.get(placeKey(item));
@@ -3016,7 +3050,7 @@
           <div class="atlas-pin-label">${escapeHtml(
         shortName
       )}<span class="label-year">(${escapeHtml(item.yearDisplay)})</span></div>
-          <div class="atlas-pin ${isDiamond ? "diamond" : ""} ${isSelected ? "selected" : ""}" style="background:${markerColor(item)}"></div>
+          <div class="atlas-pin ${isDiamond ? "diamond" : ""} ${isFuture ? "future" : ""} ${isSelected ? "selected" : ""}" style="background:${markerColor(item)}"></div>
         </div>
       `;
       const labelEl = el.querySelector(".atlas-pin-label");
@@ -3714,7 +3748,7 @@
               <div class="landmark-meta">
                 <div class="landmark-title-row">
                   <span class="landmark-name">${escapeHtml(item.name)}</span>
-                  <span class="status-tag ${tag.cls}">${tag.text}</span>
+                  <span class="status-tag ${tag.cls}">${tag.short || tag.text}</span>
                 </div>
                 <span class="landmark-year">${escapeHtml(sub)}</span>
                 <p class="landmark-snippet">${escapeHtml(item.summary)}</p>
@@ -3788,7 +3822,7 @@
       .map((s) => `<span>${escapeHtml(s.label)}</span>`)
       .join("");
 
-    const items = state.viewOnly && state.viewIds ? allPlaces().filter((x) => state.viewIds.has(x.id)) : state.landmarks;
+    const items = (state.viewOnly && state.viewIds ? allPlaces().filter((x) => state.viewIds.has(x.id)) : state.landmarks).filter((item) => !FUTURE_STATUS[item.status]);
     const step = items.length > 120 ? Math.ceil(items.length / 120) : 1;
     const sampled = step === 1 ? items : items.filter((_, idx) => idx % step === 0);
 
@@ -3845,7 +3879,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=10`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=11`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -4101,7 +4135,7 @@
         <div id="detailPhotoCredit" class="detail-photo-credit hidden"></div>
       </div>
       ${today?.id === item.id ? `<div class="detail-day"><b>Today's landmark · ${escapeHtml(today.dateText)}</b>${escapeHtml(today.text || "")}</div>` : ""}
-      <div class="detail-era">${escapeHtml(era ? era.name : item.era)}</div>
+      <div class="detail-era">${FUTURE_STATUS[item.status] && item.status !== "never-built" ? "Future" : escapeHtml(era ? era.name : item.era)}</div>
       <h2 class="detail-title">${escapeHtml(item.name)}${
         canSpeak
           ? `<button id="speakBtn" class="speak-btn"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" /><path d="M15 9.5a4 4 0 0 1 0 5M17.8 7a8 8 0 0 1 0 10" /></svg></button>`
@@ -4109,7 +4143,7 @@
       }<button id="favoriteBtn" class="heart-btn">${HEART}</button></h2>
       <div class="detail-badges">
         <span class="status-tag ${tag.cls}">${tag.text}</span>
-        <span class="detail-chip">${escapeHtml(item.yearDisplay)}</span>
+        ${item.yearDisplay === tag.text ? "" : `<span class="detail-chip">${escapeHtml(item.yearDisplay)}</span>`}
         ${rankLabel ? `<span class="detail-chip" title="Ranked by how well known the place is">★ ${escapeHtml(rankLabel)}</span>` : ""}
         ${item.rooms ? `<span class="detail-chip">${item.rooms.toLocaleString()} rooms</span>` : ""}
       </div>
@@ -5105,7 +5139,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=24`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=25`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -5169,7 +5203,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=20`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=21`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -5593,7 +5627,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=23")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=24")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -5776,7 +5810,7 @@
     const key = `${atlas}/${region.slug}`;
     if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
     try {
-      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=4`;
+      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=5`;
       const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
       datedExtras.set(key, readExtras(file, atlas, meta));
     } catch (e) {
@@ -5787,7 +5821,7 @@
   function historyPlaces() {
     return (state.region?.landmarks || [])
       .concat(datedExtras.get(`${state.atlas}/${state.region?.slug}`) || [])
-      .filter((item) => item.category !== "natural" && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE))
+      .filter((item) => item.category !== "natural" && !FUTURE_STATUS[item.status] && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE))
       .map((item) => ({ item, pos: yearToPos(item.built) }))
       .sort((a, b) => a.pos - b.pos);
   }
@@ -6017,9 +6051,11 @@
     const show = historyRun;
     if (!state.selectedId) show.resume = !show.paused;
     pauseHistory(true);
-    // On the side where the place is not
-    const { x } = mlMap.project(nearestCopy(onMap(item), mlMap.getCenter().lng));
-    detailCard.classList.toggle("on-left", show.framed && x > mlMap.getContainer().clientWidth / 2);
+    // On the side of its photo; one in the middle opens on the right
+    const middle = mlMap.getContainer().clientWidth / 2;
+    const box = show.faces?.find((face) => face.item.id === item.id && face.box)?.box;
+    const end = box ? box.x2 : mlMap.project(nearestCopy(onMap(item), mlMap.getCenter().lng)).x;
+    detailCard.classList.toggle("on-left", show.framed && end <= middle);
     selectLandmark(item.id);
     detailCard.scrollTop = 0;
     markHistoryCard();

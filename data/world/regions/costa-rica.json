@@ -2,7 +2,7 @@
   "slug": "costa-rica",
   "name": "Costa Rica",
   "nation": "North America",
-  "tagline": "North America · 98 Notable Landmarks",
+  "tagline": "North America · 99 Notable Landmarks",
   "description": "Explore 2 iconic landmarks in Costa Rica (North America) in 3D.",
   "bbox": [
     -85.908,
@@ -63,302 +63,25 @@
   ],
   "landmarks": [
     {
-      "id": "costa-rica-africa-safari-adventure-park",
-      "name": "Africa Safari Adventure Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 10.564229,
-      "lng": -85.399931,
-      "location": "Costa Rica, North America",
-      "condition": "Park in Liberia, Costa Rica",
-      "summary": "Africa Safari Adventure Park — Park in Liberia, Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Africa_Safari_Adventure_Park",
-      "notability": 17
-    },
-    {
-      "id": "costa-rica-area-de-conservaci-n-guanacaste-world-heritage-site",
-      "name": "Area de Conservación Guanacaste World Heritage Site",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 10.85,
-      "lng": -85.616667,
-      "location": "Costa Rica, North America",
-      "condition": "UNESCO World Heritage Site · Protected area",
-      "summary": "Area de Conservación Guanacaste World Heritage Site — UNESCO World Heritage Site · Protected area in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Area_de_Conservación_Guanacaste_World_Heritage_Site",
-      "notability": 73
-    },
-    {
-      "id": "costa-rica-carlos-alvarado-stadium",
-      "name": "Carlos Alvarado Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 10.040833,
-      "lng": -84.160556,
-      "location": "Costa Rica, North America",
-      "condition": "Football stadium in Costa Rica",
-      "summary": "Carlos Alvarado Stadium — Football stadium in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carlos_Alvarado_Stadium",
-      "notability": 21
-    },
-    {
-      "id": "costa-rica-costa-rican-museum-of-art",
-      "name": "Costa Rican Museum of Art",
-      "built": 1978,
-      "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 9.935389,
-      "lng": -84.099055,
-      "location": "Costa Rica, North America",
-      "condition": "Art museum in Costa Rica",
-      "summary": "Costa Rican Museum of Art — Art museum in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Costa_Rican_Museum_of_Art",
-      "notability": 27
-    },
-    {
-      "id": "costa-rica-el-diqu-s-hydroelectric-project",
-      "name": "El Diquís Hydroelectric Project",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 9.082222,
-      "lng": -83.295556,
-      "location": "Costa Rica, North America",
-      "condition": "Wachu machi pachi luco whatc",
-      "summary": "El Diquís Hydroelectric Project — Wachu machi pachi luco whatc in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Diquís_Hydroelectric_Project",
-      "notability": 19
-    },
-    {
-      "id": "costa-rica-estadio-ebal-rodr-guez",
-      "name": "Estadio Ebal Rodríguez",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 10.211389,
-      "lng": -83.789722,
-      "location": "Costa Rica, North America",
-      "condition": "Association football stadium",
-      "summary": "Estadio Ebal Rodríguez — Association football stadium in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Ebal_Rodríguez",
-      "notability": 20
-    },
-    {
-      "id": "costa-rica-estadio-jorge-cuty-monge",
-      "name": "Estadio Jorge \"Cuty\" Monge",
-      "aliases": "Jorge Hernán \"Cuty\" Monge Stadium",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 9.889628,
-      "lng": -84.049322,
-      "location": "Costa Rica, North America",
-      "condition": "Costa Rican sports stadium",
-      "summary": "Estadio Jorge \"Cuty\" Monge — Costa Rican sports stadium in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jorge_Hernán_\"Cuty\"_Monge_Stadium",
-      "notability": 4
-    },
-    {
-      "id": "costa-rica-estadio-ricardo-saprissa-aym",
-      "name": "Estadio Ricardo Saprissa Aymá",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 9.965427,
-      "lng": -84.075455,
-      "location": "Costa Rica, North America",
-      "condition": "Deportivo Saprissa soccer stadium in Costa Rica",
-      "summary": "Estadio Ricardo Saprissa Aymá — Deportivo Saprissa soccer stadium in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Ricardo_Saprissa_Aymá",
-      "notability": 44
-    },
-    {
-      "id": "costa-rica-guayabo-national-monument",
-      "name": "Guayabo National Monument",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "id": "costa-rica-stone-spheres-of-costa-rica",
+      "name": "Stone spheres of Costa Rica",
+      "built": 600,
+      "yearDisplay": "600",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 9.972444,
-      "lng": -83.691398,
-      "location": "Costa Rica, North America",
-      "condition": "Protected area in Costa Rica",
-      "summary": "Guayabo National Monument — Protected area in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guayabo_National_Monument",
-      "notability": 44
-    },
-    {
-      "id": "costa-rica-metropolitan-cathedral-of-san-jos",
-      "name": "Metropolitan Cathedral of San José",
-      "built": 1802,
-      "yearDisplay": "1802",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 9.93275,
-      "lng": -84.078789,
-      "location": "Costa Rica, North America",
-      "condition": "Cathedral in Costa Rica",
-      "summary": "Metropolitan Cathedral of San José — Cathedral in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metropolitan_Cathedral_of_San_José",
-      "notability": 31
-    },
-    {
-      "id": "costa-rica-museo-de-ciencias-naturales-la-salle",
-      "name": "Museo de Ciencias Naturales La Salle",
-      "aliases": "Museo La Salle",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
+        "historic",
         "attraction"
       ],
-      "era": "modern",
-      "lat": 9.9325,
-      "lng": -84.110833,
+      "era": "medieval",
+      "lat": 8.911389,
+      "lng": -83.4775,
       "location": "Costa Rica, North America",
-      "condition": "Museum in Costa Rica",
-      "summary": "Museo de Ciencias Naturales La Salle — Museum in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_La_Salle",
-      "notability": 17
-    },
-    {
-      "id": "costa-rica-museo-de-cultura-popular",
-      "name": "Museo de Cultura Popular",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 10.0177,
-      "lng": -84.1153,
-      "location": "Costa Rica, North America",
-      "condition": "Museum in the district of Santa Lucía, just south of Barva, Costa Rica",
-      "summary": "Museo de Cultura Popular — Museum in the district of Santa Lucía, just south of Barva, Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_de_Cultura_Popular",
-      "notability": 16
-    },
-    {
-      "id": "costa-rica-osa-wildlife-sanctuary",
-      "name": "Osa Wildlife Sanctuary",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 8.673801,
-      "lng": -83.317099,
-      "location": "Costa Rica, North America",
-      "condition": "Animal rescue center in Costa Rica",
-      "summary": "Osa Wildlife Sanctuary — Animal rescue center in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osa_Wildlife_Sanctuary",
-      "notability": 17
-    },
-    {
-      "id": "costa-rica-our-lady-of-carmel-cathedral-cartago",
-      "name": "Our Lady of Carmel Cathedral, Cartago",
-      "built": 2005,
-      "yearDisplay": "2005",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 9.86531,
-      "lng": -83.92256,
-      "location": "Costa Rica, North America",
-      "condition": "Church in Cartago, Costa Rica",
-      "summary": "Our Lady of Carmel Cathedral, Cartago — Church in Cartago, Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Carmel_Cathedral,_Cartago",
-      "notability": 16
-    },
-    {
-      "id": "costa-rica-our-lady-of-mount-carmel-cathedral-puntarenas",
-      "name": "Our Lady of Mount Carmel Cathedral, Puntarenas",
-      "aliases": "Puntarenas Cathedral",
-      "built": 1902,
-      "yearDisplay": "1902",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 9.97766,
-      "lng": -84.83486,
-      "location": "Costa Rica, North America",
-      "condition": "Church in Puntarenas, Costa Rica",
-      "summary": "Our Lady of Mount Carmel Cathedral, Puntarenas — Church in Puntarenas, Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puntarenas_Cathedral",
-      "notability": 18
+      "condition": "UNESCO World Heritage Site · Assortment of over three hundred precolumbian petrospheres in Costa Rica",
+      "summary": "Stone spheres of Costa Rica — UNESCO World Heritage Site · Assortment of over three hundred precolumbian petrospheres in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stone_spheres_of_Costa_Rica",
+      "notability": 102
     },
     {
       "id": "costa-rica-our-lady-of-the-pillar-cathedral-alajuela",
@@ -382,64 +105,122 @@
       "notability": 19
     },
     {
-      "id": "costa-rica-parque-de-diversiones",
-      "name": "Parque de Diversiones",
-      "aliases": "Parque Diversiones",
-      "built": 1981,
-      "yearDisplay": "1981",
+      "id": "costa-rica-metropolitan-cathedral-of-san-jos",
+      "name": "Metropolitan Cathedral of San José",
+      "built": 1802,
+      "yearDisplay": "1802",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 9.93275,
+      "lng": -84.078789,
+      "location": "Costa Rica, North America",
+      "condition": "Cathedral in Costa Rica",
+      "summary": "Metropolitan Cathedral of San José — Cathedral in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Metropolitan_Cathedral_of_San_José",
+      "notability": 31
+    },
+    {
+      "id": "costa-rica-africa-safari-adventure-park",
+      "name": "Africa Safari Adventure Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "modern",
-      "lat": 9.959951,
-      "lng": -84.127478,
+      "era": "industrial",
+      "lat": 10.564229,
+      "lng": -85.399931,
       "location": "Costa Rica, North America",
-      "condition": "Amusement park in San José, Costa Rica",
-      "summary": "Parque de Diversiones — Amusement park in San José, Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parque_Diversiones",
+      "condition": "Park in Liberia, Costa Rica",
+      "summary": "Africa Safari Adventure Park — Park in Liberia, Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Africa_Safari_Adventure_Park",
+      "notability": 17
+    },
+    {
+      "id": "costa-rica-carlos-alvarado-stadium",
+      "name": "Carlos Alvarado Stadium",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 10.040833,
+      "lng": -84.160556,
+      "location": "Costa Rica, North America",
+      "condition": "Football stadium in Costa Rica",
+      "summary": "Carlos Alvarado Stadium — Football stadium in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carlos_Alvarado_Stadium",
       "notability": 21
     },
     {
-      "id": "costa-rica-puente-la-amistad-de-taiw-n",
-      "name": "Puente La Amistad de Taiwán",
-      "built": 2003,
-      "yearDisplay": "2003",
+      "id": "costa-rica-el-diqu-s-hydroelectric-project",
+      "name": "El Diquís Hydroelectric Project",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
-      "era": "modern",
-      "lat": 10.247222,
-      "lng": -85.245833,
+      "era": "industrial",
+      "lat": 9.082222,
+      "lng": -83.295556,
       "location": "Costa Rica, North America",
-      "condition": "Bridge in Costa Rica",
-      "summary": "Puente La Amistad de Taiwán — Bridge in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puente_La_Amistad_de_Taiwán",
-      "notability": 23
+      "condition": "Wachu machi pachi luco whatc",
+      "summary": "El Diquís Hydroelectric Project — Wachu machi pachi luco whatc in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Diquís_Hydroelectric_Project",
+      "notability": 19
     },
     {
-      "id": "costa-rica-stone-spheres-of-costa-rica",
-      "name": "Stone spheres of Costa Rica",
-      "built": 600,
-      "yearDisplay": "600",
+      "id": "costa-rica-guayabo-national-monument",
+      "name": "Guayabo National Monument",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
-        "historic",
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 9.972444,
+      "lng": -83.691398,
+      "location": "Costa Rica, North America",
+      "condition": "Protected area in Costa Rica",
+      "summary": "Guayabo National Monument — Protected area in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Guayabo_National_Monument",
+      "notability": 44
+    },
+    {
+      "id": "costa-rica-museo-de-cultura-popular",
+      "name": "Museo de Cultura Popular",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
         "attraction"
       ],
-      "era": "medieval",
-      "lat": 8.911389,
-      "lng": -83.4775,
+      "era": "industrial",
+      "lat": 10.0177,
+      "lng": -84.1153,
       "location": "Costa Rica, North America",
-      "condition": "UNESCO World Heritage Site · Assortment of over three hundred precolumbian petrospheres in Costa Rica",
-      "summary": "Stone spheres of Costa Rica — UNESCO World Heritage Site · Assortment of over three hundred precolumbian petrospheres in Costa Rica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stone_spheres_of_Costa_Rica",
-      "notability": 102
+      "condition": "Museum in the district of Santa Lucía, just south of Barva, Costa Rica",
+      "summary": "Museo de Cultura Popular — Museum in the district of Santa Lucía, just south of Barva, Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_de_Cultura_Popular",
+      "notability": 16
     },
     {
       "id": "costa-rica-national-museum-of-costa-rica",
@@ -483,6 +264,25 @@
       "summary": "National Theatre of Costa Rica — Theatre in San José, Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Theatre_of_Costa_Rica",
       "notability": 36
+    },
+    {
+      "id": "costa-rica-our-lady-of-mount-carmel-cathedral-puntarenas",
+      "name": "Our Lady of Mount Carmel Cathedral, Puntarenas",
+      "aliases": "Puntarenas Cathedral",
+      "built": 1902,
+      "yearDisplay": "1902",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 9.97766,
+      "lng": -84.83486,
+      "location": "Costa Rica, North America",
+      "condition": "Church in Puntarenas, Costa Rica",
+      "summary": "Our Lady of Mount Carmel Cathedral, Puntarenas — Church in Puntarenas, Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puntarenas_Cathedral",
+      "notability": 18
     },
     {
       "id": "costa-rica-parque-zool-gico-nacional-sim-n-bol-var",
@@ -581,6 +381,27 @@
       "summary": "Estadio José Rafael Fello Meza Ivankovich — Multi-use stadium in Cartago, Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_José_Rafael_Fello_Meza_Ivankovich",
       "notability": 30
+    },
+    {
+      "id": "costa-rica-area-de-conservaci-n-guanacaste-world-heritage-site",
+      "name": "Area de Conservación Guanacaste World Heritage Site",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 10.85,
+      "lng": -85.616667,
+      "location": "Costa Rica, North America",
+      "condition": "UNESCO World Heritage Site · Protected area",
+      "summary": "Area de Conservación Guanacaste World Heritage Site — UNESCO World Heritage Site · Protected area in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Area_de_Conservación_Guanacaste_World_Heritage_Site",
+      "notability": 73
     },
     {
       "id": "costa-rica-arenal-volcano",
@@ -1357,6 +1178,27 @@
       "notability": 23
     },
     {
+      "id": "costa-rica-museo-de-ciencias-naturales-la-salle",
+      "name": "Museo de Ciencias Naturales La Salle",
+      "aliases": "Museo La Salle",
+      "built": 1960,
+      "yearDisplay": "1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 9.9325,
+      "lng": -84.110833,
+      "location": "Costa Rica, North America",
+      "condition": "Museum in Costa Rica",
+      "summary": "Museo de Ciencias Naturales La Salle — Museum in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_La_Salle",
+      "notability": 17
+    },
+    {
       "id": "costa-rica-estadio-carlos-roldan",
       "name": "Estadio Carlos Roldan",
       "aliases": "Estadio Guillermo Vargas Roldán",
@@ -1376,6 +1218,26 @@
       "summary": "Estadio Carlos Roldan — Multi-use stadium in Alajuela, Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Vargas_Roldán",
       "notability": 15
+    },
+    {
+      "id": "costa-rica-estadio-ebal-rodr-guez",
+      "name": "Estadio Ebal Rodríguez",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 10.211389,
+      "lng": -83.789722,
+      "location": "Costa Rica, North America",
+      "condition": "Association football stadium",
+      "summary": "Estadio Ebal Rodríguez — Association football stadium in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Ebal_Rodríguez",
+      "notability": 20
     },
     {
       "id": "costa-rica-estadio-carlos-ugalde-lvarez",
@@ -1436,6 +1298,26 @@
       "summary": "Poás Volcano National Park — National park in Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Poás_Volcano_National_Park",
       "notability": 40
+    },
+    {
+      "id": "costa-rica-estadio-ricardo-saprissa-aym",
+      "name": "Estadio Ricardo Saprissa Aymá",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 9.965427,
+      "lng": -84.075455,
+      "location": "Costa Rica, North America",
+      "condition": "Deportivo Saprissa soccer stadium in Costa Rica",
+      "summary": "Estadio Ricardo Saprissa Aymá — Deportivo Saprissa soccer stadium in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Ricardo_Saprissa_Aymá",
+      "notability": 44
     },
     {
       "id": "costa-rica-manuel-antonio-national-park",
@@ -1618,6 +1500,26 @@
       "notability": 39
     },
     {
+      "id": "costa-rica-costa-rican-museum-of-art",
+      "name": "Costa Rican Museum of Art",
+      "built": 1978,
+      "yearDisplay": "1978",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 9.935389,
+      "lng": -84.099055,
+      "location": "Costa Rica, North America",
+      "condition": "Art museum in Costa Rica",
+      "summary": "Costa Rican Museum of Art — Art museum in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Costa_Rican_Museum_of_Art",
+      "notability": 27
+    },
+    {
       "id": "costa-rica-braulio-carrillo-national-park",
       "name": "Braulio Carrillo National Park",
       "built": 1978,
@@ -1696,6 +1598,27 @@
       "summary": "Palo Verde National Park — National Park of Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palo_Verde_National_Park",
       "notability": 37
+    },
+    {
+      "id": "costa-rica-parque-de-diversiones",
+      "name": "Parque de Diversiones",
+      "aliases": "Parque Diversiones",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 9.959951,
+      "lng": -84.127478,
+      "location": "Costa Rica, North America",
+      "condition": "Amusement park in San José, Costa Rica",
+      "summary": "Parque de Diversiones — Amusement park in San José, Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parque_Diversiones",
+      "notability": 21
     },
     {
       "id": "costa-rica-barbilla-national-park",
@@ -1920,6 +1843,27 @@
       "notability": 22
     },
     {
+      "id": "costa-rica-estadio-jorge-cuty-monge",
+      "name": "Estadio Jorge \"Cuty\" Monge",
+      "aliases": "Jorge Hernán \"Cuty\" Monge Stadium",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 9.889628,
+      "lng": -84.049322,
+      "location": "Costa Rica, North America",
+      "condition": "Costa Rican sports stadium",
+      "summary": "Estadio Jorge \"Cuty\" Monge — Costa Rican sports stadium in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jorge_Hernán_\"Cuty\"_Monge_Stadium",
+      "notability": 4
+    },
+    {
       "id": "costa-rica-omar-mosque-and-islamic-center-of-costa-rica",
       "name": "Omar Mosque and Islamic Center of Costa Rica",
       "built": 2002,
@@ -1936,6 +1880,62 @@
       "summary": "Omar Mosque and Islamic Center of Costa Rica — Mosque in San José, Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Omar_Mosque_and_Islamic_Center_of_Costa_Rica",
       "notability": 23
+    },
+    {
+      "id": "costa-rica-osa-wildlife-sanctuary",
+      "name": "Osa Wildlife Sanctuary",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 8.673801,
+      "lng": -83.317099,
+      "location": "Costa Rica, North America",
+      "condition": "Animal rescue center in Costa Rica",
+      "summary": "Osa Wildlife Sanctuary — Animal rescue center in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Osa_Wildlife_Sanctuary",
+      "notability": 17
+    },
+    {
+      "id": "costa-rica-puente-la-amistad-de-taiw-n",
+      "name": "Puente La Amistad de Taiwán",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 10.247222,
+      "lng": -85.245833,
+      "location": "Costa Rica, North America",
+      "condition": "Bridge in Costa Rica",
+      "summary": "Puente La Amistad de Taiwán — Bridge in Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Puente_La_Amistad_de_Taiwán",
+      "notability": 23
+    },
+    {
+      "id": "costa-rica-our-lady-of-carmel-cathedral-cartago",
+      "name": "Our Lady of Carmel Cathedral, Cartago",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 9.86531,
+      "lng": -83.92256,
+      "location": "Costa Rica, North America",
+      "condition": "Church in Cartago, Costa Rica",
+      "summary": "Our Lady of Carmel Cathedral, Cartago — Church in Cartago, Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Carmel_Cathedral,_Cartago",
+      "notability": 16
     },
     {
       "id": "costa-rica-los-quetzales-national-park",
@@ -2032,6 +2032,26 @@
       "summary": "Leumi Business Center — San José Skyscraper in Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Leumi_Business_Center",
       "notability": 21
+    },
+    {
+      "id": "costa-rica-eladio-rosabal-cordero-stadium",
+      "name": "Eladio Rosabal Cordero Stadium",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 9.99963,
+      "lng": -84.12306,
+      "location": "Costa Rica, North America",
+      "condition": "Stadium under construction in Heredia, Costa Rica",
+      "summary": "Eladio Rosabal Cordero Stadium — Stadium under construction in Heredia, Costa Rica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eladio_Rosabal_Cordero_Stadium",
+      "notability": 22
     }
   ]
 }

@@ -63,63 +63,24 @@
   ],
   "landmarks": [
     {
-      "id": "venezuela-baralt-theatre",
-      "name": "Baralt Theatre",
-      "built": 1883,
-      "yearDisplay": "1883",
+      "id": "venezuela-san-carlos-de-la-barra-fortress",
+      "name": "San Carlos de la Barra Fortress",
+      "built": 1623,
+      "yearDisplay": "1623",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 10.642222,
-      "lng": -71.608056,
-      "location": "Venezuela, South America",
-      "condition": "Theatre in Maracaibo, Venezuela",
-      "summary": "Baralt Theatre — Theatre in Maracaibo, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baralt_Theatre",
-      "notability": 28
-    },
-    {
-      "id": "venezuela-basilica-of-our-lady-of-el-valle",
-      "name": "Basilica of Our Lady of El Valle",
-      "built": 1733,
-      "yearDisplay": "1733",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
+      "category": "castle",
       "themes": [
         "historic"
       ],
       "era": "renaissance",
-      "lat": 10.982694,
-      "lng": -63.884167,
+      "lat": 10.986442,
+      "lng": -71.607624,
       "location": "Venezuela, South America",
-      "condition": "Basilica in El Valle del Espíritu Santo, Margarita Island, Venezuela",
-      "summary": "Basilica of Our Lady of El Valle — Basilica in El Valle del Espíritu Santo, Margarita Island, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_El_Valle",
+      "condition": "National historical monument of Venezuela in Isla de San Carlos",
+      "summary": "San Carlos de la Barra Fortress — National historical monument of Venezuela in Isla de San Carlos.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Carlos_de_la_Barra_Fortress",
       "notability": 30
-    },
-    {
-      "id": "venezuela-basilica-of-the-national-shrine-of-our-lady-of-coromoto",
-      "name": "Basilica of the National Shrine of Our Lady of Coromoto",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 8.915417,
-      "lng": -69.772889,
-      "location": "Venezuela, South America",
-      "condition": "Church in San Genaro de Boconoíto, Venezuela",
-      "summary": "Basilica of the National Shrine of Our Lady of Coromoto — Church in San Genaro de Boconoíto, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_National_Shrine_of_Our_Lady_of_Coromoto",
-      "notability": 27
     },
     {
       "id": "venezuela-caracas-cathedral",
@@ -140,6 +101,66 @@
       "summary": "Caracas Cathedral — National historical monument of Venezuela in Caracas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Caracas_Cathedral",
       "notability": 44
+    },
+    {
+      "id": "venezuela-santa-rosa-de-la-eminencia-castle",
+      "name": "Santa Rosa de la Eminencia Castle",
+      "built": 1682,
+      "yearDisplay": "1682",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 11.026877,
+      "lng": -63.86727,
+      "location": "Venezuela, South America",
+      "condition": "Colonial castle in La Asunción, Margarita Island, Venezuela",
+      "summary": "Santa Rosa de la Eminencia Castle — Colonial castle in La Asunción, Margarita Island, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Rosa_de_la_Eminencia_castle",
+      "notability": 28
+    },
+    {
+      "id": "venezuela-san-carlos-de-borromeo-fortress",
+      "name": "San Carlos de Borromeo Fortress",
+      "built": 1684,
+      "yearDisplay": "1664–1684",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 10.997513,
+      "lng": -63.798485,
+      "location": "Venezuela, South America",
+      "condition": "Colonial fortress in Pampatar, Margarita Island, Venezuela",
+      "summary": "San Carlos de Borromeo Fortress — Colonial fortress in Pampatar, Margarita Island, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Carlos_de_Borromeo_Fortress",
+      "notability": 29
+    },
+    {
+      "id": "venezuela-basilica-of-our-lady-of-el-valle",
+      "name": "Basilica of Our Lady of El Valle",
+      "built": 1733,
+      "yearDisplay": "1733",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 10.982694,
+      "lng": -63.884167,
+      "location": "Venezuela, South America",
+      "condition": "Basilica in El Valle del Espíritu Santo, Margarita Island, Venezuela",
+      "summary": "Basilica of Our Lady of El Valle — Basilica in El Valle del Espíritu Santo, Margarita Island, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_El_Valle",
+      "notability": 30
     },
     {
       "id": "venezuela-cathedral-basilica-of-the-immaculate-conception",
@@ -181,62 +202,6 @@
       "summary": "Coro and its Port — World Heritage site in Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Coro_and_its_Port",
       "notability": 56
-    },
-    {
-      "id": "venezuela-el-helicoide",
-      "name": "El Helicoide",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 10.4892,
-      "lng": -66.9101,
-      "location": "Venezuela, South America",
-      "condition": "Venezuelan prison and torture center",
-      "summary": "El Helicoide — Venezuelan prison and torture center in Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Helicoide",
-      "notability": 42
-    },
-    {
-      "id": "venezuela-estadio-agust-n-tovar",
-      "name": "Estadio Agustín Tovar",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 8.62443,
-      "lng": -70.207401,
-      "location": "Venezuela, South America",
-      "condition": "Multi-purpose stadium in Barinas, Venezuela",
-      "summary": "Estadio Agustín Tovar — Multi-purpose stadium in Barinas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Agustín_Tovar",
-      "notability": 34
-    },
-    {
-      "id": "venezuela-la-tumba",
-      "name": "La Tumba",
-      "built": 2005,
-      "yearDisplay": "2005",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 10.4954,
-      "lng": -66.8826,
-      "location": "Venezuela, South America",
-      "condition": "Prison and torture center in Caracas, Venezuela",
-      "summary": "La Tumba — Prison and torture center in Caracas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Tumba",
-      "notability": 29
     },
     {
       "id": "venezuela-llano-del-hato-national-astronomical-observatory",
@@ -317,47 +282,6 @@
       "notability": 33
     },
     {
-      "id": "venezuela-plaza-francia",
-      "name": "Plaza Francia",
-      "built": 1945,
-      "yearDisplay": "1945",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 10.4964,
-      "lng": -66.849,
-      "location": "Venezuela, South America",
-      "condition": "Square in Caracas, Venezuela",
-      "summary": "Plaza Francia — Square in Caracas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_Francia_(Caracas)",
-      "notability": 36
-    },
-    {
-      "id": "venezuela-plaza-venezuela",
-      "name": "Plaza Venezuela",
-      "built": 1940,
-      "yearDisplay": "1940",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 10.4975,
-      "lng": -66.885556,
-      "location": "Venezuela, South America",
-      "condition": "Urban park in Caracas, Venezuela",
-      "summary": "Plaza Venezuela — Urban park in Caracas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_Venezuela",
-      "notability": 36
-    },
-    {
       "id": "venezuela-potos",
       "name": "Potosí",
       "aliases": "Potosi, Venezuela",
@@ -379,86 +303,6 @@
       "notability": 28
     },
     {
-      "id": "venezuela-san-carlos-circuit",
-      "name": "San Carlos Circuit",
-      "built": 1970,
-      "yearDisplay": "1970",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 9.664363,
-      "lng": -68.553942,
-      "location": "Venezuela, South America",
-      "condition": "Sports venue",
-      "summary": "San Carlos Circuit — Sports venue in Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Carlos_Circuit",
-      "notability": 34
-    },
-    {
-      "id": "venezuela-san-carlos-de-borromeo-fortress",
-      "name": "San Carlos de Borromeo Fortress",
-      "built": 1684,
-      "yearDisplay": "1664–1684",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 10.997513,
-      "lng": -63.798485,
-      "location": "Venezuela, South America",
-      "condition": "Colonial fortress in Pampatar, Margarita Island, Venezuela",
-      "summary": "San Carlos de Borromeo Fortress — Colonial fortress in Pampatar, Margarita Island, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Carlos_de_Borromeo_Fortress",
-      "notability": 29
-    },
-    {
-      "id": "venezuela-san-carlos-de-la-barra-fortress",
-      "name": "San Carlos de la Barra Fortress",
-      "built": 1623,
-      "yearDisplay": "1623",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 10.986442,
-      "lng": -71.607624,
-      "location": "Venezuela, South America",
-      "condition": "National historical monument of Venezuela in Isla de San Carlos",
-      "summary": "San Carlos de la Barra Fortress — National historical monument of Venezuela in Isla de San Carlos.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Carlos_de_la_Barra_Fortress",
-      "notability": 30
-    },
-    {
-      "id": "venezuela-santa-rosa-de-la-eminencia-castle",
-      "name": "Santa Rosa de la Eminencia Castle",
-      "built": 1682,
-      "yearDisplay": "1682",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 11.026877,
-      "lng": -63.86727,
-      "location": "Venezuela, South America",
-      "condition": "Colonial castle in La Asunción, Margarita Island, Venezuela",
-      "summary": "Santa Rosa de la Eminencia Castle — Colonial castle in La Asunción, Margarita Island, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Rosa_de_la_Eminencia_castle",
-      "notability": 28
-    },
-    {
       "id": "venezuela-taima-taima",
       "name": "Taima-Taima",
       "built": 1850,
@@ -477,70 +321,6 @@
       "summary": "Taima-Taima — Archaeological site in Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taima-Taima",
       "notability": 29
-    },
-    {
-      "id": "venezuela-teatro-municipal-de-caracas",
-      "name": "Teatro Municipal de Caracas",
-      "aliases": "Teatro Municipal of Caracas",
-      "built": 1881,
-      "yearDisplay": "1881",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 10.50207,
-      "lng": -66.9174,
-      "location": "Venezuela, South America",
-      "condition": "Municipal theatre of Caracas, Venezuela",
-      "summary": "Teatro Municipal de Caracas — Municipal theatre of Caracas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Municipal_of_Caracas",
-      "notability": 28
-    },
-    {
-      "id": "venezuela-teresa-carre-o-cultural-complex",
-      "name": "Teresa Carreño Cultural Complex",
-      "built": 1983,
-      "yearDisplay": "1983",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 10.498778,
-      "lng": -66.897989,
-      "location": "Venezuela, South America",
-      "condition": "Opera house in Caracas, Venezuela",
-      "summary": "Teresa Carreño Cultural Complex — Opera house in Caracas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teresa_Carreño_Cultural_Complex",
-      "notability": 41
-    },
-    {
-      "id": "venezuela-university-city-of-caracas",
-      "name": "University City of Caracas",
-      "built": 1960,
-      "yearDisplay": "1940–1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 10.490833,
-      "lng": -66.890556,
-      "location": "Venezuela, South America",
-      "condition": "UNESCO World Heritage Site · Main campus of the Central University of Venezuela in Caracas",
-      "summary": "University City of Caracas — UNESCO World Heritage Site · Main campus of the Central University of Venezuela in Caracas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/University_City_of_Caracas",
-      "notability": 82
     },
     {
       "id": "venezuela-national-pantheon",
@@ -582,6 +362,49 @@
       "summary": "Palacio Federal Legislativo — Seat of the legislative power in Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_Federal_Legislativo",
       "notability": 35
+    },
+    {
+      "id": "venezuela-teatro-municipal-de-caracas",
+      "name": "Teatro Municipal de Caracas",
+      "aliases": "Teatro Municipal of Caracas",
+      "built": 1881,
+      "yearDisplay": "1881",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 10.50207,
+      "lng": -66.9174,
+      "location": "Venezuela, South America",
+      "condition": "Municipal theatre of Caracas, Venezuela",
+      "summary": "Teatro Municipal de Caracas — Municipal theatre of Caracas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Municipal_of_Caracas",
+      "notability": 28
+    },
+    {
+      "id": "venezuela-baralt-theatre",
+      "name": "Baralt Theatre",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 10.642222,
+      "lng": -71.608056,
+      "location": "Venezuela, South America",
+      "condition": "Theatre in Maracaibo, Venezuela",
+      "summary": "Baralt Theatre — Theatre in Maracaibo, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baralt_Theatre",
+      "notability": 28
     },
     {
       "id": "venezuela-miraflores-palace",
@@ -646,6 +469,26 @@
       "notability": 45
     },
     {
+      "id": "venezuela-plaza-venezuela",
+      "name": "Plaza Venezuela",
+      "built": 1940,
+      "yearDisplay": "1940",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 10.4975,
+      "lng": -66.885556,
+      "location": "Venezuela, South America",
+      "condition": "Urban park in Caracas, Venezuela",
+      "summary": "Plaza Venezuela — Urban park in Caracas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_Venezuela",
+      "notability": 36
+    },
+    {
       "id": "venezuela-la-chiquinquir-church",
       "name": "La Chiquinquirá Church",
       "aliases": "Basilica of Our Lady of Chiquinquirá, Maracaibo",
@@ -663,6 +506,27 @@
       "summary": "La Chiquinquirá Church — Church in Maracaibo, Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Chiquinquirá,_Maracaibo",
       "notability": 32
+    },
+    {
+      "id": "venezuela-plaza-francia",
+      "name": "Plaza Francia",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 10.4964,
+      "lng": -66.849,
+      "location": "Venezuela, South America",
+      "condition": "Square in Caracas, Venezuela",
+      "summary": "Plaza Francia — Square in Caracas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_Francia_(Caracas)",
+      "notability": 36
     },
     {
       "id": "venezuela-angel-falls",
@@ -1290,6 +1154,45 @@
       "notability": 39
     },
     {
+      "id": "venezuela-university-city-of-caracas",
+      "name": "University City of Caracas",
+      "built": 1960,
+      "yearDisplay": "1940–1960",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 10.490833,
+      "lng": -66.890556,
+      "location": "Venezuela, South America",
+      "condition": "UNESCO World Heritage Site · Main campus of the Central University of Venezuela in Caracas",
+      "summary": "University City of Caracas — UNESCO World Heritage Site · Main campus of the Central University of Venezuela in Caracas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/University_City_of_Caracas",
+      "notability": 82
+    },
+    {
+      "id": "venezuela-el-helicoide",
+      "name": "El Helicoide",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 10.4892,
+      "lng": -66.9101,
+      "location": "Venezuela, South America",
+      "condition": "Venezuelan prison and torture center",
+      "summary": "El Helicoide — Venezuelan prison and torture center in Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Helicoide",
+      "notability": 42
+    },
+    {
       "id": "venezuela-east-park-of-caracas",
       "name": "East Park of Caracas",
       "aliases": "Parque del Este",
@@ -1387,6 +1290,26 @@
       "notability": 31
     },
     {
+      "id": "venezuela-san-carlos-circuit",
+      "name": "San Carlos Circuit",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 9.664363,
+      "lng": -68.553942,
+      "location": "Venezuela, South America",
+      "condition": "Sports venue",
+      "summary": "San Carlos Circuit — Sports venue in Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Carlos_Circuit",
+      "notability": 34
+    },
+    {
       "id": "venezuela-estadio-jos-pachencho-romero",
       "name": "Estadio José Pachencho Romero",
       "built": 1971,
@@ -1405,24 +1328,6 @@
       "summary": "Estadio José Pachencho Romero — Soccer stadium in Maracaibo, Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_José_Pachencho_Romero",
       "notability": 44
-    },
-    {
-      "id": "venezuela-parque-central-complex",
-      "name": "Parque Central Complex",
-      "built": 1983,
-      "yearDisplay": "1983",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 10.498306,
-      "lng": -66.901306,
-      "location": "Venezuela, South America",
-      "condition": "Skyscraper complex in Caracas, Venezuela",
-      "summary": "Parque Central Complex — Skyscraper complex in Caracas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parque_Central_Complex",
-      "notability": 39
     },
     {
       "id": "venezuela-contemporary-art-museum-of-caracas",
@@ -1741,6 +1646,45 @@
       "notability": 28
     },
     {
+      "id": "venezuela-teresa-carre-o-cultural-complex",
+      "name": "Teresa Carreño Cultural Complex",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 10.498778,
+      "lng": -66.897989,
+      "location": "Venezuela, South America",
+      "condition": "Opera house in Caracas, Venezuela",
+      "summary": "Teresa Carreño Cultural Complex — Opera house in Caracas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Teresa_Carreño_Cultural_Complex",
+      "notability": 41
+    },
+    {
+      "id": "venezuela-parque-central-complex",
+      "name": "Parque Central Complex",
+      "built": 1983,
+      "yearDisplay": "1983",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 10.498306,
+      "lng": -66.901306,
+      "location": "Venezuela, South America",
+      "condition": "Skyscraper complex in Caracas, Venezuela",
+      "summary": "Parque Central Complex — Skyscraper complex in Caracas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Parque_Central_Complex",
+      "notability": 39
+    },
+    {
       "id": "venezuela-monumento-a-la-virgen-de-la-paz",
       "name": "Monumento a la Virgen de la Paz",
       "built": 1983,
@@ -1878,6 +1822,42 @@
       "notability": 51
     },
     {
+      "id": "venezuela-basilica-of-the-national-shrine-of-our-lady-of-coromoto",
+      "name": "Basilica of the National Shrine of Our Lady of Coromoto",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 8.915417,
+      "lng": -69.772889,
+      "location": "Venezuela, South America",
+      "condition": "Church in San Genaro de Boconoíto, Venezuela",
+      "summary": "Basilica of the National Shrine of Our Lady of Coromoto — Church in San Genaro de Boconoíto, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_National_Shrine_of_Our_Lady_of_Coromoto",
+      "notability": 27
+    },
+    {
+      "id": "venezuela-la-tumba",
+      "name": "La Tumba",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 10.4954,
+      "lng": -66.8826,
+      "location": "Venezuela, South America",
+      "condition": "Prison and torture center in Caracas, Venezuela",
+      "summary": "La Tumba — Prison and torture center in Caracas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Tumba",
+      "notability": 29
+    },
+    {
       "id": "venezuela-caruachi-dam",
       "name": "Caruachi Dam",
       "built": 2006,
@@ -1896,22 +1876,24 @@
       "notability": 28
     },
     {
-      "id": "venezuela-tocoma-dam",
-      "name": "Tocoma Dam",
-      "built": 2002,
-      "yearDisplay": "2002",
+      "id": "venezuela-estadio-agust-n-tovar",
+      "name": "Estadio Agustín Tovar",
+      "built": 2007,
+      "yearDisplay": "2007",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "themes": [],
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
-      "lat": 7.906274,
-      "lng": -63.023673,
+      "lat": 8.62443,
+      "lng": -70.207401,
       "location": "Venezuela, South America",
-      "condition": "Hydroelectric dam on the Caroní River, Venezuela",
-      "summary": "Tocoma Dam — Hydroelectric dam on the Caroní River, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tocoma_Dam",
-      "notability": 28
+      "condition": "Multi-purpose stadium in Barinas, Venezuela",
+      "summary": "Estadio Agustín Tovar — Multi-purpose stadium in Barinas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Agustín_Tovar",
+      "notability": 34
     },
     {
       "id": "venezuela-estadio-jos-antonio-anzo-tegui",
@@ -1995,27 +1977,6 @@
       "notability": 43
     },
     {
-      "id": "venezuela-caracas-monumental-stadium",
-      "name": "Caracas Monumental Stadium",
-      "aliases": "Estadio Monumental de Caracas Simón Bolívar",
-      "built": 2023,
-      "yearDisplay": "2013–2023",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 10.436556,
-      "lng": -66.940167,
-      "location": "Venezuela, South America",
-      "condition": "Baseball stadium located in Caracas, Venezuela",
-      "summary": "Caracas Monumental Stadium — Baseball stadium located in Caracas, Venezuela.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Monumental_de_Caracas_Simón_Bolívar",
-      "notability": 32
-    },
-    {
       "id": "venezuela-playa-el-agua",
       "name": "Playa El Agua",
       "built": 2013,
@@ -2054,6 +2015,47 @@
       "summary": "Caura National Park — Protected area in Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Caura_National_Park",
       "notability": 27
+    },
+    {
+      "id": "venezuela-caracas-monumental-stadium",
+      "name": "Caracas Monumental Stadium",
+      "aliases": "Estadio Monumental de Caracas Simón Bolívar",
+      "built": 2023,
+      "yearDisplay": "2013–2023",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 10.436556,
+      "lng": -66.940167,
+      "location": "Venezuela, South America",
+      "condition": "Baseball stadium located in Caracas, Venezuela",
+      "summary": "Caracas Monumental Stadium — Baseball stadium located in Caracas, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Monumental_de_Caracas_Simón_Bolívar",
+      "notability": 32
+    },
+    {
+      "id": "venezuela-tocoma-dam",
+      "name": "Tocoma Dam",
+      "built": 2040,
+      "yearDisplay": "On hold",
+      "ruinedYear": null,
+      "status": "paused",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 7.906274,
+      "lng": -63.023673,
+      "location": "Venezuela, South America",
+      "condition": "Hydroelectric dam on the Caroní River, Venezuela",
+      "summary": "Tocoma Dam — Hydroelectric dam on the Caroní River, Venezuela.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tocoma_Dam",
+      "notability": 28
     }
   ]
 }

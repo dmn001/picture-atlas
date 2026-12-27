@@ -2,7 +2,7 @@
   "slug": "tasmania",
   "name": "Tasmania",
   "nation": "Eastern Australia",
-  "tagline": "Eastern Australia · 44 Notable Landmarks",
+  "tagline": "Eastern Australia · 45 Notable Landmarks",
   "bbox": [
     143.8372,
     -54.7504,
@@ -39,6 +39,26 @@
       ],
       "location": "Tasmania, Eastern Australia",
       "summary": "Royal Tasmanian Botanical Gardens — Botanical garden in Hobart, Tasmania, Australia."
+    },
+    {
+      "id": "tasmania-richmond-bridge",
+      "name": "Richmond Bridge",
+      "built": 1825,
+      "yearDisplay": "1825",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": -42.733611,
+      "lng": 147.439444,
+      "condition": "1820s stone bridge in Richmond, Tasmania, Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richmond_Bridge_(Tasmania)",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Tasmania, Eastern Australia",
+      "summary": "Richmond Bridge — 1820s stone bridge in Richmond, Tasmania, Australia."
     },
     {
       "id": "tasmania-cascades-female-factory",
@@ -164,27 +184,6 @@
       "summary": "Hobart Synagogue — Synagogue in Tasmania, Australia."
     },
     {
-      "id": "tasmania-macquarie-island",
-      "name": "Macquarie Island",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": -54.63,
-      "lng": 158.86,
-      "location": "Tasmania, Eastern Australia",
-      "condition": "UNESCO World Heritage Site · Sub-Antarctic island of Australia",
-      "summary": "Macquarie Island — UNESCO World Heritage Site · Sub-Antarctic island of Australia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Macquarie_Island",
-      "notability": 133
-    },
-    {
       "id": "tasmania-mount-pleasant-radio-observatory",
       "name": "Mount Pleasant Radio Observatory",
       "built": 1850,
@@ -201,26 +200,6 @@
       "themes": [],
       "location": "Tasmania, Eastern Australia",
       "summary": "Mount Pleasant Radio Observatory — Tasmania, Australia."
-    },
-    {
-      "id": "tasmania-richmond-bridge",
-      "name": "Richmond Bridge",
-      "built": 1825,
-      "yearDisplay": "1825",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
-      "lat": -42.733611,
-      "lng": 147.439444,
-      "condition": "1820s stone bridge in Richmond, Tasmania, Australia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richmond_Bridge_(Tasmania)",
-      "notability": 45,
-      "themes": [
-        "historic"
-      ],
-      "location": "Tasmania, Eastern Australia",
-      "summary": "Richmond Bridge — 1820s stone bridge in Richmond, Tasmania, Australia."
     },
     {
       "id": "tasmania-salamanca-place",
@@ -241,26 +220,6 @@
       ],
       "location": "Tasmania, Eastern Australia",
       "summary": "Salamanca Place — Historic precinct and marketplace in Hobart, Tasmania, Australia."
-    },
-    {
-      "id": "tasmania-symmons-plains-raceway",
-      "name": "Symmons Plains Raceway",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": -41.659444,
-      "lng": 147.252778,
-      "condition": "Motor sport race track in Tasmania, Australia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Symmons_Plains_Raceway",
-      "notability": 37,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Tasmania, Eastern Australia",
-      "summary": "Symmons Plains Raceway — Motor sport race track in Tasmania, Australia."
     },
     {
       "id": "tasmania-franklin-gordon-wild-rivers-national-park",
@@ -341,6 +300,27 @@
       ],
       "location": "Tasmania, Eastern Australia",
       "summary": "Cradle Mountain-Lake St Clair National Park — National park in Tasmania, Australia."
+    },
+    {
+      "id": "tasmania-macquarie-island",
+      "name": "Macquarie Island",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -54.63,
+      "lng": 158.86,
+      "location": "Tasmania, Eastern Australia",
+      "condition": "UNESCO World Heritage Site · Sub-Antarctic island of Australia",
+      "summary": "Macquarie Island — UNESCO World Heritage Site · Sub-Antarctic island of Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Macquarie_Island",
+      "notability": 133
     },
     {
       "id": "tasmania-barn-bluff",
@@ -684,22 +664,24 @@
       "summary": "Southwest National Park — National park in Tasmania, Australia."
     },
     {
-      "id": "tasmania-gordon-dam",
-      "name": "Gordon Dam",
-      "built": 1974,
-      "yearDisplay": "1974",
+      "id": "tasmania-symmons-plains-raceway",
+      "name": "Symmons Plains Raceway",
+      "built": 1960,
+      "yearDisplay": "1960",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "modern",
       "era": "modern",
-      "lat": -42.73028,
-      "lng": 145.97642,
-      "condition": "Dam in South West Tasmania, Australia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gordon_Dam",
-      "notability": 46,
-      "themes": [],
+      "lat": -41.659444,
+      "lng": 147.252778,
+      "condition": "Motor sport race track in Tasmania, Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Symmons_Plains_Raceway",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
       "location": "Tasmania, Eastern Australia",
-      "summary": "Gordon Dam — Dam in South West Tasmania, Australia."
+      "summary": "Symmons Plains Raceway — Motor sport race track in Tasmania, Australia."
     },
     {
       "id": "tasmania-tasman-bridge",
@@ -756,6 +738,24 @@
       ],
       "location": "Tasmania, Eastern Australia",
       "summary": "Wrest Point Hotel Casino — Hotel and casino complex in Hobart, Tasmania, Australia."
+    },
+    {
+      "id": "tasmania-gordon-dam",
+      "name": "Gordon Dam",
+      "built": 1974,
+      "yearDisplay": "1974",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": -42.73028,
+      "lng": 145.97642,
+      "condition": "Dam in South West Tasmania, Australia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gordon_Dam",
+      "notability": 46,
+      "themes": [],
+      "location": "Tasmania, Eastern Australia",
+      "summary": "Gordon Dam — Dam in South West Tasmania, Australia."
     },
     {
       "id": "tasmania-narawntapu-national-park",
@@ -898,6 +898,26 @@
       ],
       "location": "Tasmania, Eastern Australia",
       "summary": "Museum of Old and New Art — Art museum in Hobart, Tasmania, Australia."
+    },
+    {
+      "id": "tasmania-macquarie-point-stadium",
+      "name": "Macquarie Point Stadium",
+      "built": 2031,
+      "yearDisplay": "Expected 2031",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -42.87949,
+      "lng": 147.3364,
+      "location": "Tasmania, Eastern Australia",
+      "condition": "Stadium in Hobart, Tasmania, Australia",
+      "summary": "Macquarie Point Stadium — Stadium in Hobart, Tasmania, Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Macquarie_Point_Stadium",
+      "notability": 37
     }
   ]
 }

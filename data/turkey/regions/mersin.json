@@ -2,7 +2,7 @@
   "slug": "mersin",
   "name": "Mersin",
   "nation": "Mediterranean",
-  "tagline": "Mediterranean · 17 Notable Landmarks",
+  "tagline": "Mediterranean · 18 Notable Landmarks",
   "bbox": [
     32.5718,
     36.0272,
@@ -19,6 +19,26 @@
     "bearing": 0
   },
   "landmarks": [
+    {
+      "id": "mersin-elaiussa-sebaste",
+      "name": "Elaiussa Sebaste",
+      "built": -150,
+      "yearDisplay": "2nd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 36.483624,
+      "lng": 34.173725,
+      "condition": "Human settlement in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elaiussa_Sebaste",
+      "notability": 35,
+      "themes": [
+        "historic"
+      ],
+      "location": "Mersin, Mediterranean",
+      "summary": "Elaiussa Sebaste — Human settlement in Mersin, Turkey."
+    },
     {
       "id": "mersin-lampron",
       "name": "Lampron",
@@ -163,44 +183,6 @@
       "summary": "Corycus — Archeological site in Mersin, Turkey."
     },
     {
-      "id": "mersin-elaiussa-sebaste",
-      "name": "Elaiussa Sebaste",
-      "built": -150,
-      "yearDisplay": "2nd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 36.483624,
-      "lng": 34.173725,
-      "condition": "Human settlement in Mersin, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Elaiussa_Sebaste",
-      "notability": 35,
-      "themes": [
-        "historic"
-      ],
-      "location": "Mersin, Mediterranean",
-      "summary": "Elaiussa Sebaste — Human settlement in Mersin, Turkey."
-    },
-    {
-      "id": "mersin-gezende-dam",
-      "name": "Gezende Dam",
-      "built": 1990,
-      "yearDisplay": "1990",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 36.528508,
-      "lng": 33.194423,
-      "condition": "Arch dam in Mersin, Turkey",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gezende_Dam",
-      "notability": 33,
-      "themes": [],
-      "location": "Mersin, Mediterranean",
-      "summary": "Gezende Dam — Arch dam in Mersin, Turkey."
-    },
-    {
       "id": "mersin-kanl-divane",
       "name": "Kanlıdivane",
       "built": 1850,
@@ -342,6 +324,24 @@
       "summary": "Morca Cave — Third-deepest cave in Mersin, Turkey."
     },
     {
+      "id": "mersin-gezende-dam",
+      "name": "Gezende Dam",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 36.528508,
+      "lng": 33.194423,
+      "condition": "Arch dam in Mersin, Turkey",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gezende_Dam",
+      "notability": 33,
+      "themes": [],
+      "location": "Mersin, Mediterranean",
+      "summary": "Gezende Dam — Arch dam in Mersin, Turkey."
+    },
+    {
       "id": "mersin-mersin-arena",
       "name": "Mersin Arena",
       "built": 2013,
@@ -361,6 +361,26 @@
       "aliases": "Mersin Stadium",
       "location": "Mersin, Mediterranean",
       "summary": "Mersin Arena — Multipurpose stadium, Mersin in Turkey."
+    },
+    {
+      "id": "mersin-akkuyu-nuclear-power-plant",
+      "name": "Akkuyu Nuclear Power Plant",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 36.14444,
+      "lng": 33.54111,
+      "location": "Mersin, Mediterranean",
+      "condition": "Nuclear power plant in the stage of commissioning in Turkey",
+      "summary": "Akkuyu Nuclear Power Plant — Nuclear power plant in the stage of commissioning in Mersin, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akkuyu_Nuclear_Power_Plant",
+      "notability": 60
     }
   ]
 }

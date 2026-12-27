@@ -2,7 +2,7 @@
   "slug": "haryana",
   "name": "Haryana",
   "nation": "North India",
-  "tagline": "North India · 26 Notable Landmarks",
+  "tagline": "North India · 27 Notable Landmarks",
   "bbox": [
     74.4594,
     27.6704,
@@ -531,6 +531,26 @@
       "themes": [],
       "location": "Haryana, North India",
       "summary": "Munak canal — Canal in Haryana, India."
+    },
+    {
+      "id": "haryana-gorakhpur-nuclear-power-plant",
+      "name": "Gorakhpur Nuclear Power Plant",
+      "built": 2028,
+      "yearDisplay": "Expected 2028",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 29.44139,
+      "lng": 75.63222,
+      "location": "Haryana, North India",
+      "condition": "Nuclear power station in Haryana, India",
+      "summary": "Gorakhpur Nuclear Power Plant — Nuclear power station in Haryana, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gorakhpur_Nuclear_Power_Plant",
+      "notability": 35
     }
   ]
 }

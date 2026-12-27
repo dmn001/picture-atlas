@@ -2,7 +2,7 @@
   "slug": "nauru",
   "name": "Nauru",
   "nation": "Oceania",
-  "tagline": "Oceania · 10 Notable Landmarks",
+  "tagline": "Oceania · 11 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Nauru (Oceania) in 3D.",
   "bbox": [
     166.907,
@@ -101,26 +101,6 @@
       "summary": "Denig Stadium — Stadium in Nauru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Denig_Stadium",
       "notability": 23
-    },
-    {
-      "id": "nauru-nauru-museum",
-      "name": "Nauru Museum",
-      "built": 2019,
-      "yearDisplay": "2019",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -0.545113,
-      "lng": 166.914786,
-      "location": "Nauru, Oceania",
-      "condition": "Museum in Nauru",
-      "summary": "Nauru Museum — Museum in Nauru.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nauru_Museum",
-      "notability": 25
     },
     {
       "id": "nauru-od-n-aiwo-hotel",
@@ -258,6 +238,46 @@
       "summary": "Meneng Stadium — Former stadium in Nauru.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Meneñ_Stadium",
       "notability": 27
+    },
+    {
+      "id": "nauru-nauru-museum",
+      "name": "Nauru Museum",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -0.545113,
+      "lng": 166.914786,
+      "location": "Nauru, Oceania",
+      "condition": "Museum in Nauru",
+      "summary": "Nauru Museum — Museum in Nauru.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nauru_Museum",
+      "notability": 25
+    },
+    {
+      "id": "nauru-naoero-sports-centre",
+      "name": "Naoero Sports Centre",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -0.54,
+      "lng": 166.936,
+      "location": "Nauru, Oceania",
+      "condition": "Sports venue in Nauru",
+      "summary": "Naoero Sports Centre — Sports venue in Nauru.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Naoero_Sports_Centre",
+      "notability": 24
     }
   ]
 }

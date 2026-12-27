@@ -2,7 +2,7 @@
   "slug": "jakarta",
   "name": "Jakarta",
   "nation": "Java",
-  "tagline": "Java · 41 Notable Landmarks",
+  "tagline": "Java · 42 Notable Landmarks",
   "bbox": [
     106.6841,
     -6.3815,
@@ -19,6 +19,26 @@
     "bearing": 0
   },
   "landmarks": [
+    {
+      "id": "jakarta-kim-tek-ie-temple",
+      "name": "Kim Tek Ie Temple",
+      "built": 1650,
+      "yearDisplay": "1650",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "renaissance",
+      "lat": -6.143889,
+      "lng": 106.812778,
+      "condition": "A Chinese temple located in the China Town neighborhood of Glodok, Jakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kim_Tek_Ie_Temple",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Jakarta, Java",
+      "summary": "Kim Tek Ie Temple — A Chinese temple located in the China Town neighborhood of Glodok, Jakarta, Indonesia."
+    },
     {
       "id": "jakarta-gereja-sion",
       "name": "Gereja Sion",
@@ -38,6 +58,27 @@
       ],
       "location": "Jakarta, Java",
       "summary": "Gereja Sion — Church in Jakarta, Indonesia."
+    },
+    {
+      "id": "jakarta-jakarta-history-museum",
+      "name": "Jakarta History Museum",
+      "built": 1707,
+      "yearDisplay": "1707",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": -6.13506,
+      "lng": 106.81329,
+      "location": "Jakarta, Java",
+      "condition": "Museum in West Jakarta, Indonesia",
+      "summary": "Jakarta History Museum — Museum in West Jakarta, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakarta_History_Museum",
+      "notability": 49
     },
     {
       "id": "jakarta-national-museum-of-indonesia",
@@ -81,6 +122,27 @@
       "summary": "Istana Negara — Official residence and office of the President of Indonesia."
     },
     {
+      "id": "jakarta-jakarta-art-building",
+      "name": "Jakarta Art Building",
+      "built": 1821,
+      "yearDisplay": "1821",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": -6.16654,
+      "lng": 106.834417,
+      "condition": "Concert hall in Jakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakarta_Art_Building",
+      "notability": 31,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Jakarta, Java",
+      "summary": "Jakarta Art Building — Concert hall in Jakarta, Indonesia."
+    },
+    {
       "id": "jakarta-a-a-maramis-building",
       "name": "A.A. Maramis Building",
       "built": 1828,
@@ -121,89 +183,6 @@
       "summary": "Batavia Castle — VOC fort in Jakarta, Indonesia."
     },
     {
-      "id": "jakarta-grand-indonesia",
-      "name": "Grand Indonesia",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": -6.19518,
-      "lng": 106.820441,
-      "condition": "Shopping mall in Jakarta, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Indonesia_Shopping_Town",
-      "notability": 30,
-      "themes": [
-        "attraction"
-      ],
-      "aliases": "Grand Indonesia Shopping Town",
-      "location": "Jakarta, Java",
-      "summary": "Grand Indonesia — Shopping mall in Jakarta, Indonesia."
-    },
-    {
-      "id": "jakarta-jakarta-art-building",
-      "name": "Jakarta Art Building",
-      "built": 1821,
-      "yearDisplay": "1821",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": -6.16654,
-      "lng": 106.834417,
-      "condition": "Concert hall in Jakarta, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakarta_Art_Building",
-      "notability": 31,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Jakarta, Java",
-      "summary": "Jakarta Art Building — Concert hall in Jakarta, Indonesia."
-    },
-    {
-      "id": "jakarta-jakarta-history-museum",
-      "name": "Jakarta History Museum",
-      "built": 1707,
-      "yearDisplay": "1707",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": -6.13506,
-      "lng": 106.81329,
-      "location": "Jakarta, Java",
-      "condition": "Museum in West Jakarta, Indonesia",
-      "summary": "Jakarta History Museum — Museum in West Jakarta, Indonesia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakarta_History_Museum",
-      "notability": 49
-    },
-    {
-      "id": "jakarta-jakarta-international-velodrome",
-      "name": "Jakarta International Velodrome",
-      "built": 1973,
-      "yearDisplay": "1973",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": -6.191085,
-      "lng": 106.890227,
-      "condition": "Velodrome in East Jakarta, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakarta_International_Velodrome",
-      "notability": 30,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Jakarta, Java",
-      "summary": "Jakarta International Velodrome — Velodrome in East Jakarta, Indonesia."
-    },
-    {
       "id": "jakarta-karet-bivak-cemetery",
       "name": "Karet Bivak Cemetery",
       "built": 1850,
@@ -220,87 +199,6 @@
       "themes": [],
       "location": "Jakarta, Java",
       "summary": "Karet Bivak Cemetery — Cemetery in Jakarta, Indonesia."
-    },
-    {
-      "id": "jakarta-kim-tek-ie-temple",
-      "name": "Kim Tek Ie Temple",
-      "built": 1650,
-      "yearDisplay": "1650",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "renaissance",
-      "lat": -6.143889,
-      "lng": 106.812778,
-      "condition": "A Chinese temple located in the China Town neighborhood of Glodok, Jakarta, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kim_Tek_Ie_Temple",
-      "notability": 32,
-      "themes": [
-        "historic"
-      ],
-      "location": "Jakarta, Java",
-      "summary": "Kim Tek Ie Temple — A Chinese temple located in the China Town neighborhood of Glodok, Jakarta, Indonesia."
-    },
-    {
-      "id": "jakarta-madya-stadium",
-      "name": "Madya Stadium",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": -6.216944,
-      "lng": 106.799167,
-      "condition": "Sports stadium in Central Jakarta, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gelora_Bung_Karno_Madya_Stadium",
-      "notability": 31,
-      "themes": [
-        "attraction"
-      ],
-      "aliases": "Gelora Bung Karno Madya Stadium",
-      "location": "Jakarta, Java",
-      "summary": "Madya Stadium — Sports stadium in Central Jakarta, Indonesia."
-    },
-    {
-      "id": "jakarta-mall-taman-anggrek",
-      "name": "Mall Taman Anggrek",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": -6.178372,
-      "lng": 106.792,
-      "condition": "Shopping mall in Jakarta, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mall_Taman_Anggrek",
-      "notability": 32,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Jakarta, Java",
-      "summary": "Mall Taman Anggrek — Shopping mall in Jakarta, Indonesia."
-    },
-    {
-      "id": "jakarta-merdeka-palace",
-      "name": "Merdeka Palace",
-      "built": 1873,
-      "yearDisplay": "1873",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": -6.170167,
-      "lng": 106.824097,
-      "location": "Jakarta, Java",
-      "condition": "Official residence and office of the President of Indonesia",
-      "summary": "Merdeka Palace — Official residence and office of the President of Indonesia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Merdeka_Palace",
-      "notability": 56
     },
     {
       "id": "jakarta-signature-tower-jakarta",
@@ -340,6 +238,26 @@
       ],
       "location": "Jakarta, Java",
       "summary": "Ragunan Zoo — Zoo in Jakarta, Indonesia."
+    },
+    {
+      "id": "jakarta-merdeka-palace",
+      "name": "Merdeka Palace",
+      "built": 1873,
+      "yearDisplay": "1873",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -6.170167,
+      "lng": 106.824097,
+      "location": "Jakarta, Java",
+      "condition": "Official residence and office of the President of Indonesia",
+      "summary": "Merdeka Palace — Official residence and office of the President of Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Merdeka_Palace",
+      "notability": 56
     },
     {
       "id": "jakarta-jakarta-cathedral",
@@ -394,6 +312,27 @@
       "themes": [],
       "location": "Jakarta, Java",
       "summary": "Al-Azhar Great Mosque — Mosque in Jakarta, Indonesia."
+    },
+    {
+      "id": "jakarta-madya-stadium",
+      "name": "Madya Stadium",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -6.216944,
+      "lng": 106.799167,
+      "condition": "Sports stadium in Central Jakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gelora_Bung_Karno_Madya_Stadium",
+      "notability": 31,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Gelora Bung Karno Madya Stadium",
+      "location": "Jakarta, Java",
+      "summary": "Madya Stadium — Sports stadium in Central Jakarta, Indonesia."
     },
     {
       "id": "jakarta-istora-gelora-bung-karno",
@@ -509,6 +448,26 @@
       ],
       "location": "Jakarta, Java",
       "summary": "Satriamandala Museum — Military museum in South Jakarta, Indonesia."
+    },
+    {
+      "id": "jakarta-jakarta-international-velodrome",
+      "name": "Jakarta International Velodrome",
+      "built": 1973,
+      "yearDisplay": "1973",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -6.191085,
+      "lng": 106.890227,
+      "condition": "Velodrome in East Jakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakarta_International_Velodrome",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jakarta, Java",
+      "summary": "Jakarta International Velodrome — Velodrome in East Jakarta, Indonesia."
     },
     {
       "id": "jakarta-jakarta-international-convention-center",
@@ -671,6 +630,26 @@
       "summary": "Parliamentary Complex of Indonesia — Seat of People's Consultative Assembly in Jakarta, Indonesia."
     },
     {
+      "id": "jakarta-mall-taman-anggrek",
+      "name": "Mall Taman Anggrek",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -6.178372,
+      "lng": 106.792,
+      "condition": "Shopping mall in Jakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mall_Taman_Anggrek",
+      "notability": 32,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Jakarta, Java",
+      "summary": "Mall Taman Anggrek — Shopping mall in Jakarta, Indonesia."
+    },
+    {
       "id": "jakarta-wisma-46",
       "name": "Wisma 46",
       "built": 1996,
@@ -710,6 +689,27 @@
       "summary": "Museum Bank Indonesia — Museum in Jakarta, Indonesia."
     },
     {
+      "id": "jakarta-grand-indonesia",
+      "name": "Grand Indonesia",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": -6.19518,
+      "lng": 106.820441,
+      "condition": "Shopping mall in Jakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Indonesia_Shopping_Town",
+      "notability": 30,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Grand Indonesia Shopping Town",
+      "location": "Jakarta, Java",
+      "summary": "Grand Indonesia — Shopping mall in Jakarta, Indonesia."
+    },
+    {
       "id": "jakarta-messiah-cathedral",
       "name": "Messiah Cathedral",
       "built": 2008,
@@ -726,24 +726,6 @@
       "themes": [],
       "location": "Jakarta, Java",
       "summary": "Messiah Cathedral — Indonesian megachurch in Jakarta, Indonesia."
-    },
-    {
-      "id": "jakarta-thamrin-nine",
-      "name": "Thamrin Nine",
-      "built": 2022,
-      "yearDisplay": "2022",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -6.19914,
-      "lng": 106.82263,
-      "location": "Jakarta, Java",
-      "condition": "Mixed use in Jakarta, Indonesia",
-      "summary": "Thamrin Nine — Mixed use in Jakarta, Indonesia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thamrin_Nine",
-      "notability": 47
     },
     {
       "id": "jakarta-gama-tower",
@@ -764,22 +746,22 @@
       "summary": "Gama Tower — Skyscraper in Jakarta, Indonesia."
     },
     {
-      "id": "jakarta-indonesia-1-tower",
-      "name": "Indonesia-1 Tower",
-      "built": 2019,
-      "yearDisplay": "2019",
+      "id": "jakarta-thamrin-nine",
+      "name": "Thamrin Nine",
+      "built": 2022,
+      "yearDisplay": "2022",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": -6.192011,
-      "lng": 106.822436,
-      "condition": "Mixed in Jakarta, Indonesia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indonesia-1_Tower",
-      "notability": 32,
+      "category": "engineering",
       "themes": [],
+      "era": "modern",
+      "lat": -6.19914,
+      "lng": 106.82263,
       "location": "Jakarta, Java",
-      "summary": "Indonesia-1 Tower — Mixed in Jakarta, Indonesia."
+      "condition": "Mixed use in Jakarta, Indonesia",
+      "summary": "Thamrin Nine — Mixed use in Jakarta, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thamrin_Nine",
+      "notability": 47
     },
     {
       "id": "jakarta-jakarta-international-stadium",
@@ -820,6 +802,46 @@
       ],
       "location": "Jakarta, Java",
       "summary": "Jakarta International e-Prix Circuit — Street circuit in Ancol, North Jakarta, Indonesia, built for Formula E."
+    },
+    {
+      "id": "jakarta-indonesia-1-tower",
+      "name": "Indonesia-1 Tower",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "era": "modern",
+      "lat": -6.192011,
+      "lng": 106.822436,
+      "condition": "Mixed in Jakarta, Indonesia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indonesia-1_Tower",
+      "notability": 32,
+      "themes": [
+        "future"
+      ],
+      "location": "Jakarta, Java",
+      "summary": "Indonesia-1 Tower — Mixed in Jakarta, Indonesia."
+    },
+    {
+      "id": "jakarta-icon-towers-jakarta",
+      "name": "Icon Towers Jakarta",
+      "built": 2029,
+      "yearDisplay": "Expected 2029",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -6.23799,
+      "lng": 106.77818,
+      "location": "Jakarta, Java",
+      "condition": "Mixed in Jakarta, Indonesia",
+      "summary": "Icon Towers Jakarta — Mixed in Jakarta, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Icon_Towers_Jakarta",
+      "notability": 27
     }
   ]
 }

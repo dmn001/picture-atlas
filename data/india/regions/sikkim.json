@@ -2,7 +2,7 @@
   "slug": "sikkim",
   "name": "Sikkim",
   "nation": "Northeast India",
-  "tagline": "Northeast India · 17 Notable Landmarks",
+  "tagline": "Northeast India · 19 Notable Landmarks",
   "bbox": [
     88.0047,
     27.0846,
@@ -361,6 +361,46 @@
       ],
       "location": "Sikkim, Northeast India",
       "summary": "Buddha Park of Ravangla — Park in Sikkim, India."
+    },
+    {
+      "id": "sikkim-sivok-rangpo-line",
+      "name": "Sivok–Rangpo line",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 27.18,
+      "lng": 88.53,
+      "location": "Sikkim, Northeast India",
+      "condition": "Northwest Frontier Railway extension",
+      "summary": "Sivok–Rangpo line — Northwest Frontier Railway extension in Sikkim.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sivok–Rangpo_line",
+      "notability": 35
+    },
+    {
+      "id": "sikkim-kanaka-bridge",
+      "name": "Kanaka Bridge",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 27.53912,
+      "lng": 88.48404,
+      "location": "Sikkim, Northeast India",
+      "condition": "Bridge in India",
+      "summary": "Kanaka Bridge — Bridge in Sikkim, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanaka_Bridge",
+      "notability": 14
     }
   ]
 }

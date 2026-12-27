@@ -429,7 +429,18 @@ def api_atlas_extras(atlas, key):
 
 def is_dated(place):
     """Whether Play history can show a place. Keep in sync with build-worker-assets.mjs and historyPlaces in app.js"""
-    return place["category"] != "natural" and bool(re.search(r"[0-9]", place["yearDisplay"] or ""))
+    return place["category"] != "natural" and "future" not in place["themes"] and bool(re.search(r"[0-9]", place["yearDisplay"] or ""))
+
+
+@app.route("/api/atlas/<atlas>/future")
+def api_atlas_future(atlas):
+    """The extra places that are not ready yet. The Future button shows all of them, at any zoom"""
+    if atlas not in ATLAS_CONFIG or atlas == "vegas":
+        return jsonify({"error": "Unknown atlas"}), 404
+    fields, tiles = load_extra_tiles(atlas)
+    themes, link = fields.index("themes"), fields.index("wikipediaUrl")
+    rows = [row for tile in tiles.values() for row in tile if "future" in row[themes]]
+    return jsonify({"fields": fields, "places": rows, "photos": [photo_of(row[link]) for row in rows]})
 
 
 @app.route("/api/atlas/<atlas>/dated/<slug>")

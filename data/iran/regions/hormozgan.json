@@ -2,7 +2,7 @@
   "slug": "hormozgan",
   "name": "Hormozgan",
   "nation": "Southern Iran",
-  "tagline": "Southern Iran · 4 Notable Landmarks",
+  "tagline": "Southern Iran · 5 Notable Landmarks",
   "bbox": [
     52.6788,
     25.3942,
@@ -98,6 +98,26 @@
       "themes": [],
       "location": "Hormozgan, Southern Iran",
       "summary": "Dariush Grand Hotel — Hotel in Kish, Hormozgan, Iran."
+    },
+    {
+      "id": "hormozgan-persian-gulf-bridge",
+      "name": "Persian Gulf Bridge",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 26.96239,
+      "lng": 55.759812,
+      "location": "Hormozgan, Southern Iran",
+      "condition": "Bridge in Iran",
+      "summary": "Persian Gulf Bridge — Bridge in Hormozgan, Iran.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Persian_Gulf_Bridge",
+      "notability": 25
     }
   ]
 }

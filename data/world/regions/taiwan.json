@@ -184,24 +184,6 @@
       "notability": 36
     },
     {
-      "id": "taiwan-cihu-mausoleum",
-      "name": "Cihu Mausoleum",
-      "built": 1975,
-      "yearDisplay": "1975",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 24.8422,
-      "lng": 121.2993,
-      "location": "Taiwan, Asia",
-      "condition": "Chiang Kai-shek mausoleum",
-      "summary": "Cihu Mausoleum — Chiang Kai-shek mausoleum in Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cihu_Mausoleum",
-      "notability": 44
-    },
-    {
       "id": "taiwan-danjiang-bridge",
       "name": "Danjiang Bridge",
       "built": 1850,
@@ -218,68 +200,6 @@
       "summary": "Danjiang Bridge — Bridge spanning the mouth of the Tamsui River, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Danjiang_Bridge",
       "notability": 39
-    },
-    {
-      "id": "taiwan-kaohsiung-arena",
-      "name": "Kaohsiung Arena",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.668607,
-      "lng": 120.30191,
-      "location": "Taiwan, Asia",
-      "condition": "Arena in Zhuyin District, Kaohsiung City, Taiwan",
-      "summary": "Kaohsiung Arena — Arena in Zhuyin District, Kaohsiung City, Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaohsiung_Arena",
-      "notability": 33
-    },
-    {
-      "id": "taiwan-koxinga-s-shrine",
-      "name": "Koxinga's Shrine",
-      "aliases": "Koxinga Shrine",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 22.987778,
-      "lng": 120.2075,
-      "location": "Taiwan, Asia",
-      "condition": "Temple in Taiwan, formerly a Shinto Shrine",
-      "summary": "Koxinga's Shrine — Temple in Taiwan, formerly a Shinto Shrine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koxinga_Shrine",
-      "notability": 31
-    },
-    {
-      "id": "taiwan-north-gate-of-taipei-city",
-      "name": "North Gate of Taipei City",
-      "aliases": "Taipei North Gate",
-      "built": 1884,
-      "yearDisplay": "1884",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 25.04772,
-      "lng": 121.51121,
-      "location": "Taiwan, Asia",
-      "condition": "Main gate of Taipei City Walls",
-      "summary": "North Gate of Taipei City — Main gate of Taipei City Walls in Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_North_Gate",
-      "notability": 35
     },
     {
       "id": "taiwan-official-residence-of-the-president",
@@ -318,140 +238,6 @@
       "summary": "Snake Alley — Market in Taipei, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Snake_Alley_(Taipei)",
       "notability": 33
-    },
-    {
-      "id": "taiwan-taipei-arena",
-      "name": "Taipei Arena",
-      "built": 2005,
-      "yearDisplay": "2005",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 25.050698,
-      "lng": 121.550122,
-      "location": "Taiwan, Asia",
-      "condition": "Indoor sporting arena, multi-purpose stadium, located in Songshan District, Taipei, Taiwan",
-      "summary": "Taipei Arena — Indoor sporting arena, multi-purpose stadium, located in Songshan District, Taipei, Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Arena",
-      "notability": 45
-    },
-    {
-      "id": "taiwan-taipei-nan-shan-plaza",
-      "name": "Taipei Nan Shan Plaza",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 25.0344,
-      "lng": 121.5669,
-      "location": "Taiwan, Asia",
-      "condition": "Building in Taipei",
-      "summary": "Taipei Nan Shan Plaza — Building in Taipei, Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Nan_Shan_Plaza",
-      "notability": 34
-    },
-    {
-      "id": "taiwan-taipei-twins",
-      "name": "Taipei Twins",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 25.0487,
-      "lng": 121.5127,
-      "location": "Taiwan, Asia",
-      "condition": "Twin skyscrapers in Zhongzheng District, Taipei, Taiwan",
-      "summary": "Taipei Twins — Twin skyscrapers in Zhongzheng District, Taipei, Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Twins",
-      "notability": 35
-    },
-    {
-      "id": "taiwan-taipei-world-trade-center",
-      "name": "Taipei World Trade Center",
-      "built": 1985,
-      "yearDisplay": "1985",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 25.033889,
-      "lng": 121.562222,
-      "location": "Taiwan, Asia",
-      "condition": "Convention center in Taipei",
-      "summary": "Taipei World Trade Center — Convention center in Taipei, Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_World_Trade_Center",
-      "notability": 33
-    },
-    {
-      "id": "taiwan-tao-zhu-yin-yuan",
-      "name": "Tao Zhu Yin Yuan",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 25.03854,
-      "lng": 121.57042,
-      "location": "Taiwan, Asia",
-      "condition": "Residential in Taipei, Taiwan",
-      "summary": "Tao Zhu Yin Yuan — Residential in Taipei, Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tao_Zhu_Yin_Yuan",
-      "notability": 36
-    },
-    {
-      "id": "taiwan-the-red-house",
-      "name": "The Red House",
-      "aliases": "Red House Theater",
-      "built": 1908,
-      "yearDisplay": "1908",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 25.042138,
-      "lng": 121.506282,
-      "location": "Taiwan, Asia",
-      "condition": "Historic theater in Ximending, Taiwan",
-      "summary": "The Red House — Historic theater in Ximending, Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_House_Theater",
-      "notability": 35
-    },
-    {
-      "id": "taiwan-holy-rosary-cathedral",
-      "name": "Holy Rosary Cathedral",
-      "aliases": "Holy Rosary Cathedral, Kaohsiung",
-      "built": 1928,
-      "yearDisplay": "1860–1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 22.62022,
-      "lng": 120.29165,
-      "location": "Taiwan, Asia",
-      "condition": "Cathedral of Kaohsiung",
-      "summary": "Holy Rosary Cathedral — Cathedral of Kaohsiung in Taiwan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Rosary_Cathedral,_Kaohsiung",
-      "notability": 40
     },
     {
       "id": "taiwan-eternal-golden-castle",
@@ -512,6 +298,27 @@
       "summary": "Kaohsiung Lighthouse — Lighthouse in Kaohsiung, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaohsiung_Lighthouse",
       "notability": 31
+    },
+    {
+      "id": "taiwan-north-gate-of-taipei-city",
+      "name": "North Gate of Taipei City",
+      "aliases": "Taipei North Gate",
+      "built": 1884,
+      "yearDisplay": "1884",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 25.04772,
+      "lng": 121.51121,
+      "location": "Taiwan, Asia",
+      "condition": "Main gate of Taipei City Walls",
+      "summary": "North Gate of Taipei City — Main gate of Taipei City Walls in Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_North_Gate",
+      "notability": 35
     },
     {
       "id": "taiwan-hobe-fort",
@@ -593,6 +400,27 @@
       "summary": "Taipei Guest House — House in Zhongzheng District, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Guest_House",
       "notability": 36
+    },
+    {
+      "id": "taiwan-the-red-house",
+      "name": "The Red House",
+      "aliases": "Red House Theater",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 25.042138,
+      "lng": 121.506282,
+      "location": "Taiwan, Asia",
+      "condition": "Historic theater in Ximending, Taiwan",
+      "summary": "The Red House — Historic theater in Ximending, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_House_Theater",
+      "notability": 35
     },
     {
       "id": "taiwan-national-taiwan-museum",
@@ -696,6 +524,27 @@
       "summary": "National Palace Museum — Ancient Chinese imperial artifacts and artworks museum in Taipei, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Palace_Museum",
       "notability": 92
+    },
+    {
+      "id": "taiwan-holy-rosary-cathedral",
+      "name": "Holy Rosary Cathedral",
+      "aliases": "Holy Rosary Cathedral, Kaohsiung",
+      "built": 1928,
+      "yearDisplay": "1860–1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 22.62022,
+      "lng": 120.29165,
+      "location": "Taiwan, Asia",
+      "condition": "Cathedral of Kaohsiung",
+      "summary": "Holy Rosary Cathedral — Cathedral of Kaohsiung in Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Rosary_Cathedral,_Kaohsiung",
+      "notability": 40
     },
     {
       "id": "taiwan-legislative-yuan",
@@ -1205,6 +1054,27 @@
       "notability": 39
     },
     {
+      "id": "taiwan-koxinga-s-shrine",
+      "name": "Koxinga's Shrine",
+      "aliases": "Koxinga Shrine",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 22.987778,
+      "lng": 120.2075,
+      "location": "Taiwan, Asia",
+      "condition": "Temple in Taiwan, formerly a Shinto Shrine",
+      "summary": "Koxinga's Shrine — Temple in Taiwan, formerly a Shinto Shrine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Koxinga_Shrine",
+      "notability": 31
+    },
+    {
       "id": "taiwan-chung-shan-building",
       "name": "Chung-Shan Building",
       "built": 1966,
@@ -1263,6 +1133,24 @@
       "summary": "Guang Hua Digital Plaza — Shopping mall in Taipei, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guang_Hua_Digital_Plaza",
       "notability": 34
+    },
+    {
+      "id": "taiwan-cihu-mausoleum",
+      "name": "Cihu Mausoleum",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 24.8422,
+      "lng": 121.2993,
+      "location": "Taiwan, Asia",
+      "condition": "Chiang Kai-shek mausoleum",
+      "summary": "Cihu Mausoleum — Chiang Kai-shek mausoleum in Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cihu_Mausoleum",
+      "notability": 44
     },
     {
       "id": "taiwan-dragon-and-tiger-pagodas",
@@ -1359,6 +1247,24 @@
       "summary": "Kenting National Park — National park of Hengchun Township, Pintong County, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kenting_National_Park",
       "notability": 55
+    },
+    {
+      "id": "taiwan-taipei-world-trade-center",
+      "name": "Taipei World Trade Center",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 25.033889,
+      "lng": 121.562222,
+      "location": "Taiwan, Asia",
+      "condition": "Convention center in Taipei",
+      "summary": "Taipei World Trade Center — Convention center in Taipei, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_World_Trade_Center",
+      "notability": 33
     },
     {
       "id": "taiwan-yangmingshan-national-park",
@@ -1717,6 +1623,26 @@
       "notability": 33
     },
     {
+      "id": "taiwan-taipei-arena",
+      "name": "Taipei Arena",
+      "built": 2005,
+      "yearDisplay": "2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.050698,
+      "lng": 121.550122,
+      "location": "Taiwan, Asia",
+      "condition": "Indoor sporting arena, multi-purpose stadium, located in Songshan District, Taipei, Taiwan",
+      "summary": "Taipei Arena — Indoor sporting arena, multi-purpose stadium, located in Songshan District, Taipei, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Arena",
+      "notability": 45
+    },
+    {
       "id": "taiwan-taipei-101",
       "name": "Taipei 101",
       "built": 2005,
@@ -1835,6 +1761,26 @@
       "summary": "Jing-Mei Human Rights Memorial and Cultural Park — Museum in New Taipei, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jing-Mei_White_Terror_Memorial_Park",
       "notability": 32
+    },
+    {
+      "id": "taiwan-kaohsiung-arena",
+      "name": "Kaohsiung Arena",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.668607,
+      "lng": 120.30191,
+      "location": "Taiwan, Asia",
+      "condition": "Arena in Zhuyin District, Kaohsiung City, Taiwan",
+      "summary": "Kaohsiung Arena — Arena in Zhuyin District, Kaohsiung City, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaohsiung_Arena",
+      "notability": 33
     },
     {
       "id": "taiwan-national-stadium",
@@ -2017,6 +1963,42 @@
       "notability": 32
     },
     {
+      "id": "taiwan-taipei-nan-shan-plaza",
+      "name": "Taipei Nan Shan Plaza",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 25.0344,
+      "lng": 121.5669,
+      "location": "Taiwan, Asia",
+      "condition": "Building in Taipei",
+      "summary": "Taipei Nan Shan Plaza — Building in Taipei, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Nan_Shan_Plaza",
+      "notability": 34
+    },
+    {
+      "id": "taiwan-tao-zhu-yin-yuan",
+      "name": "Tao Zhu Yin Yuan",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 25.03854,
+      "lng": 121.57042,
+      "location": "Taiwan, Asia",
+      "condition": "Residential in Taipei, Taiwan",
+      "summary": "Tao Zhu Yin Yuan — Residential in Taipei, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tao_Zhu_Yin_Yuan",
+      "notability": 36
+    },
+    {
       "id": "taiwan-the-sky-taipei",
       "name": "The Sky Taipei",
       "built": 2020,
@@ -2053,6 +2035,26 @@
       "summary": "Taipei Dome — Dome stadium in Taipei, Taiwan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Dome",
       "notability": 46
+    },
+    {
+      "id": "taiwan-taipei-twins",
+      "name": "Taipei Twins",
+      "built": 2028,
+      "yearDisplay": "Expected 2028",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 25.0487,
+      "lng": 121.5127,
+      "location": "Taiwan, Asia",
+      "condition": "Twin skyscrapers in Zhongzheng District, Taipei, Taiwan",
+      "summary": "Taipei Twins — Twin skyscrapers in Zhongzheng District, Taipei, Taiwan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taipei_Twins",
+      "notability": 35
     }
   ]
 }

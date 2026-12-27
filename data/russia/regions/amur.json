@@ -2,7 +2,7 @@
   "slug": "amur",
   "name": "Amur",
   "nation": "Russian Far East",
-  "tagline": "Russian Far East · 3 Notable Landmarks",
+  "tagline": "Russian Far East · 4 Notable Landmarks",
   "bbox": [
     119.6695,
     48.8535,
@@ -74,6 +74,26 @@
       "themes": [],
       "location": "Amur, Russian Far East",
       "summary": "Blagoveshchensk–Heihe Bridge — Road bridge that connects China and Russia by the Amur River."
+    },
+    {
+      "id": "amur-vostochny-airport",
+      "name": "Vostochny Airport",
+      "built": 2029,
+      "yearDisplay": "Expected 2029",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 51.88186,
+      "lng": 128.09944,
+      "location": "Amur, Russian Far East",
+      "condition": "Airport in Russia",
+      "summary": "Vostochny Airport — Airport in Amur, Russia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vostochny_Airport_(Amur_Oblast)",
+      "notability": 22
     }
   ]
 }

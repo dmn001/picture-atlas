@@ -103,6 +103,47 @@
       "notability": 43
     },
     {
+      "id": "glasgow-city-glasgow-green",
+      "name": "Glasgow Green",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 55.850264,
+      "lng": -4.239283,
+      "location": "Glasgow City, Scotland",
+      "condition": "Park in Glasgow, Scotland, UK",
+      "summary": "Glasgow Green — Park in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasgow_Green",
+      "notability": 39
+    },
+    {
+      "id": "glasgow-city-provan-hall",
+      "name": "Provan Hall",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 55.871602,
+      "lng": -4.131076,
+      "location": "Glasgow City, Scotland",
+      "condition": "House in Glasgow City, Scotland, UK",
+      "summary": "Provan Hall — House in Glasgow City, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Provan_Hall",
+      "notability": 33
+    },
+    {
       "id": "glasgow-city-provand-s-lordship",
       "name": "Provand's Lordship",
       "built": 1471,
@@ -122,6 +163,48 @@
       "summary": "Provand's Lordship — Historic house museum in Glasgow, Scotland, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Provand's_Lordship",
       "notability": 34
+    },
+    {
+      "id": "glasgow-city-tolbooth-steeple",
+      "name": "Tolbooth Steeple",
+      "aliases": "Glasgow Tolbooth",
+      "built": 1634,
+      "yearDisplay": "1634",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 55.8568,
+      "lng": -4.24365,
+      "location": "Glasgow City, Scotland",
+      "condition": "Tower in Glasgow, Scotland, UK",
+      "summary": "Tolbooth Steeple — Tower in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasgow_Tolbooth",
+      "notability": 33
+    },
+    {
+      "id": "glasgow-city-pollok-house",
+      "name": "Pollok House",
+      "built": 1752,
+      "yearDisplay": "1752",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 55.828,
+      "lng": -4.31851,
+      "location": "Glasgow City, Scotland",
+      "condition": "Category A listed building in Glasgow, Scotland, UK",
+      "summary": "Pollok House — Category A listed building in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pollok_House",
+      "notability": 40
     },
     {
       "id": "glasgow-city-nelson-monument",
@@ -249,24 +332,6 @@
       "notability": 54
     },
     {
-      "id": "glasgow-city-bbc-pacific-quay",
-      "name": "BBC Pacific Quay",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 55.858025,
-      "lng": -4.290924,
-      "location": "Glasgow City, Scotland",
-      "condition": "Headquarters of BBC Scotland",
-      "summary": "BBC Pacific Quay — Headquarters of BBC Scotland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/BBC_Pacific_Quay",
-      "notability": 35
-    },
-    {
       "id": "glasgow-city-balmuildy-roman-fort",
       "name": "Balmuildy Roman fort",
       "built": 1850,
@@ -287,27 +352,6 @@
       "notability": 34
     },
     {
-      "id": "glasgow-city-britannia-music-hall",
-      "name": "Britannia Music Hall",
-      "built": 1859,
-      "yearDisplay": "1859",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 55.856903,
-      "lng": -4.246964,
-      "location": "Glasgow City, Scotland",
-      "condition": "Theatre in Glasgow, Scotland",
-      "summary": "Britannia Music Hall — Theatre in Glasgow, Scotland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Britannia_Music_Hall",
-      "notability": 36
-    },
-    {
       "id": "glasgow-city-buchanan-street",
       "name": "Buchanan Street",
       "built": 1850,
@@ -326,310 +370,6 @@
       "summary": "Buchanan Street — Street in Glasgow, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Buchanan_Street",
       "notability": 37
-    },
-    {
-      "id": "glasgow-city-glasgow-city-chambers",
-      "name": "Glasgow City Chambers",
-      "built": 1888,
-      "yearDisplay": "1888",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 55.860988,
-      "lng": -4.24867,
-      "location": "Glasgow City, Scotland",
-      "condition": "City hall of Glasgow",
-      "summary": "Glasgow City Chambers — City hall of Glasgow.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasgow_City_Chambers",
-      "notability": 45
-    },
-    {
-      "id": "glasgow-city-glasgow-green",
-      "name": "Glasgow Green",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 55.850264,
-      "lng": -4.239283,
-      "location": "Glasgow City, Scotland",
-      "condition": "Park in Glasgow, Scotland, UK",
-      "summary": "Glasgow Green — Park in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasgow_Green",
-      "notability": 39
-    },
-    {
-      "id": "glasgow-city-govan-old-parish-church",
-      "name": "Govan Old Parish Church",
-      "built": 1888,
-      "yearDisplay": "1888",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 55.864658,
-      "lng": -4.312987,
-      "location": "Glasgow City, Scotland",
-      "condition": "Church in Glasgow, Scotland, UK",
-      "summary": "Govan Old Parish Church — Church in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Govan_Old_Parish_Church",
-      "notability": 33
-    },
-    {
-      "id": "glasgow-city-hampden-park",
-      "name": "Hampden Park",
-      "built": 1903,
-      "yearDisplay": "1903",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 55.825864,
-      "lng": -4.252003,
-      "location": "Glasgow City, Scotland",
-      "condition": "Association football stadium in Glasgow, Scotland, UK",
-      "summary": "Hampden Park — Association football stadium in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hampden_Park",
-      "notability": 98
-    },
-    {
-      "id": "glasgow-city-hielanman-s-umbrella",
-      "name": "Hielanman's Umbrella",
-      "built": 1879,
-      "yearDisplay": "1879",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 55.8585,
-      "lng": -4.25824,
-      "location": "Glasgow City, Scotland",
-      "condition": "Glass-walled railway bridge carrying platforms of Glasgow Central station across Argyle Street, Scotland, UK",
-      "summary": "Hielanman's Umbrella — Glass-walled railway bridge carrying platforms of Glasgow Central station across Argyle Street, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hielanman's_Umbrella",
-      "notability": 33
-    },
-    {
-      "id": "glasgow-city-kelvin-hall",
-      "name": "Kelvin Hall",
-      "built": 1927,
-      "yearDisplay": "1927",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 55.8684,
-      "lng": -4.29449,
-      "location": "Glasgow City, Scotland",
-      "condition": "Multi-purpose hall in Glasgow, Scotland, UK",
-      "summary": "Kelvin Hall — Multi-purpose hall in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelvin_Hall",
-      "notability": 35
-    },
-    {
-      "id": "glasgow-city-kelvinbridge",
-      "name": "Kelvinbridge",
-      "built": 1891,
-      "yearDisplay": "1891",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 55.8748,
-      "lng": -4.27977,
-      "location": "Glasgow City, Scotland",
-      "condition": "Cast-iron bridge in Glasgow, Scotland",
-      "summary": "Kelvinbridge — Cast-iron bridge in Glasgow, Scotland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelvinbridge",
-      "notability": 34
-    },
-    {
-      "id": "glasgow-city-pollok-house",
-      "name": "Pollok House",
-      "built": 1752,
-      "yearDisplay": "1752",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 55.828,
-      "lng": -4.31851,
-      "location": "Glasgow City, Scotland",
-      "condition": "Category A listed building in Glasgow, Scotland, UK",
-      "summary": "Pollok House — Category A listed building in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pollok_House",
-      "notability": 40
-    },
-    {
-      "id": "glasgow-city-provan-hall",
-      "name": "Provan Hall",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 55.871602,
-      "lng": -4.131076,
-      "location": "Glasgow City, Scotland",
-      "condition": "House in Glasgow City, Scotland, UK",
-      "summary": "Provan Hall — House in Glasgow City, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Provan_Hall",
-      "notability": 33
-    },
-    {
-      "id": "glasgow-city-queen-s-cross-church",
-      "name": "Queen's Cross Church",
-      "aliases": "Queen's Cross Church, Glasgow",
-      "built": 1899,
-      "yearDisplay": "1899",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 55.880298,
-      "lng": -4.271915,
-      "location": "Glasgow City, Scotland",
-      "condition": "Church building in Glasgow, Scotland, UK",
-      "summary": "Queen's Cross Church — Church building in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen's_Cross_Church,_Glasgow",
-      "notability": 35
-    },
-    {
-      "id": "glasgow-city-tall-ship-glenlee",
-      "name": "Tall Ship Glenlee",
-      "aliases": "Glenlee (ship)",
-      "built": 1896,
-      "yearDisplay": "1896",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 55.8626,
-      "lng": -4.29806,
-      "location": "Glasgow City, Scotland",
-      "condition": "1896 steel-hulled three-masted barque and museum in Glasgow, Scotland, United Kingdom",
-      "summary": "Tall Ship Glenlee — 1896 steel-hulled three-masted barque and museum in Glasgow, Scotland, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glenlee_(ship)",
-      "notability": 34
-    },
-    {
-      "id": "glasgow-city-templeton-on-the-green",
-      "name": "Templeton On The Green",
-      "built": 1892,
-      "yearDisplay": "1892",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 55.850379,
-      "lng": -4.23264,
-      "location": "Glasgow City, Scotland",
-      "condition": "Distinctive building near the People's Palace, in Glasgow, Scotland",
-      "summary": "Templeton On The Green — Distinctive building near the People's Palace, in Glasgow, Scotland.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Templeton_On_The_Green",
-      "notability": 36
-    },
-    {
-      "id": "glasgow-city-the-ard",
-      "name": "The Ard",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "victorian",
-      "lat": 55.863382,
-      "lng": -4.268906,
-      "location": "Glasgow City, Scotland",
-      "condition": "Building in Glasgow, Scotland, UK",
-      "summary": "The Ard — Building in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Ard",
-      "notability": 33
-    },
-    {
-      "id": "glasgow-city-the-ovo-hydro",
-      "name": "The OVO Hydro",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 55.860297,
-      "lng": -4.284926,
-      "location": "Glasgow City, Scotland",
-      "condition": "Arena in Glasgow, Scotland, UK",
-      "summary": "The OVO Hydro — Arena in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/OVO_Hydro",
-      "notability": 52
-    },
-    {
-      "id": "glasgow-city-tolbooth-steeple",
-      "name": "Tolbooth Steeple",
-      "aliases": "Glasgow Tolbooth",
-      "built": 1634,
-      "yearDisplay": "1634",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 55.8568,
-      "lng": -4.24365,
-      "location": "Glasgow City, Scotland",
-      "condition": "Tower in Glasgow, Scotland, UK",
-      "summary": "Tolbooth Steeple — Tower in Glasgow, Scotland, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasgow_Tolbooth",
-      "notability": 33
     },
     {
       "id": "glasgow-city-kelvingrove-park",
@@ -672,6 +412,27 @@
       "summary": "Kelvinside Free Church, 731 Great Western Road, Glasgow — Church building in Glasgow, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Òran_Mór",
       "notability": 34
+    },
+    {
+      "id": "glasgow-city-britannia-music-hall",
+      "name": "Britannia Music Hall",
+      "built": 1859,
+      "yearDisplay": "1859",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 55.856903,
+      "lng": -4.246964,
+      "location": "Glasgow City, Scotland",
+      "condition": "Theatre in Glasgow, Scotland",
+      "summary": "Britannia Music Hall — Theatre in Glasgow, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Britannia_Music_Hall",
+      "notability": 36
     },
     {
       "id": "glasgow-city-st-vincent-street-church-glasgow",
@@ -778,6 +539,26 @@
       "notability": 35
     },
     {
+      "id": "glasgow-city-hielanman-s-umbrella",
+      "name": "Hielanman's Umbrella",
+      "built": 1879,
+      "yearDisplay": "1879",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 55.8585,
+      "lng": -4.25824,
+      "location": "Glasgow City, Scotland",
+      "condition": "Glass-walled railway bridge carrying platforms of Glasgow Central station across Argyle Street, Scotland, UK",
+      "summary": "Hielanman's Umbrella — Glass-walled railway bridge carrying platforms of Glasgow Central station across Argyle Street, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hielanman's_Umbrella",
+      "notability": 33
+    },
+    {
       "id": "glasgow-city-garnethill-synagogue",
       "name": "Garnethill Synagogue",
       "built": 1881,
@@ -817,6 +598,86 @@
       "summary": "Cathkin Park — Municipal park in Glasgow, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathkin_Park",
       "notability": 46
+    },
+    {
+      "id": "glasgow-city-glasgow-city-chambers",
+      "name": "Glasgow City Chambers",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 55.860988,
+      "lng": -4.24867,
+      "location": "Glasgow City, Scotland",
+      "condition": "City hall of Glasgow",
+      "summary": "Glasgow City Chambers — City hall of Glasgow.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glasgow_City_Chambers",
+      "notability": 45
+    },
+    {
+      "id": "glasgow-city-govan-old-parish-church",
+      "name": "Govan Old Parish Church",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 55.864658,
+      "lng": -4.312987,
+      "location": "Glasgow City, Scotland",
+      "condition": "Church in Glasgow, Scotland, UK",
+      "summary": "Govan Old Parish Church — Church in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Govan_Old_Parish_Church",
+      "notability": 33
+    },
+    {
+      "id": "glasgow-city-kelvinbridge",
+      "name": "Kelvinbridge",
+      "built": 1891,
+      "yearDisplay": "1891",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 55.8748,
+      "lng": -4.27977,
+      "location": "Glasgow City, Scotland",
+      "condition": "Cast-iron bridge in Glasgow, Scotland",
+      "summary": "Kelvinbridge — Cast-iron bridge in Glasgow, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelvinbridge",
+      "notability": 34
+    },
+    {
+      "id": "glasgow-city-templeton-on-the-green",
+      "name": "Templeton On The Green",
+      "built": 1892,
+      "yearDisplay": "1892",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 55.850379,
+      "lng": -4.23264,
+      "location": "Glasgow City, Scotland",
+      "condition": "Distinctive building near the People's Palace, in Glasgow, Scotland",
+      "summary": "Templeton On The Green — Distinctive building near the People's Palace, in Glasgow, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Templeton_On_The_Green",
+      "notability": 36
     },
     {
       "id": "glasgow-city-celtic-park",
@@ -861,6 +722,28 @@
       "notability": 44
     },
     {
+      "id": "glasgow-city-tall-ship-glenlee",
+      "name": "Tall Ship Glenlee",
+      "aliases": "Glenlee (ship)",
+      "built": 1896,
+      "yearDisplay": "1896",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 55.8626,
+      "lng": -4.29806,
+      "location": "Glasgow City, Scotland",
+      "condition": "1896 steel-hulled three-masted barque and museum in Glasgow, Scotland, United Kingdom",
+      "summary": "Tall Ship Glenlee — 1896 steel-hulled three-masted barque and museum in Glasgow, Scotland, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Glenlee_(ship)",
+      "notability": 34
+    },
+    {
       "id": "glasgow-city-people-s-palace",
       "name": "People's Palace",
       "aliases": "People's Palace, Glasgow",
@@ -881,6 +764,27 @@
       "summary": "People's Palace — Museum and glasshouse in Glasgow Green, Glasgow, Scotland, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/People's_Palace,_Glasgow",
       "notability": 38
+    },
+    {
+      "id": "glasgow-city-queen-s-cross-church",
+      "name": "Queen's Cross Church",
+      "aliases": "Queen's Cross Church, Glasgow",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 55.880298,
+      "lng": -4.271915,
+      "location": "Glasgow City, Scotland",
+      "condition": "Church building in Glasgow, Scotland, UK",
+      "summary": "Queen's Cross Church — Church building in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen's_Cross_Church,_Glasgow",
+      "notability": 35
     },
     {
       "id": "glasgow-city-ibrox-stadium",
@@ -923,6 +827,26 @@
       "summary": "Kelvingrove Art Gallery and Museum — Museum and art gallery near Glasgow in Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelvingrove_Art_Gallery_and_Museum",
       "notability": 72
+    },
+    {
+      "id": "glasgow-city-hampden-park",
+      "name": "Hampden Park",
+      "built": 1903,
+      "yearDisplay": "1903",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 55.825864,
+      "lng": -4.252003,
+      "location": "Glasgow City, Scotland",
+      "condition": "Association football stadium in Glasgow, Scotland, UK",
+      "summary": "Hampden Park — Association football stadium in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hampden_Park",
+      "notability": 98
     },
     {
       "id": "glasgow-city-king-s-theatre",
@@ -1026,6 +950,26 @@
       "summary": "Lesser Hampden — Stadium in Glasgow City, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lesser_Hampden",
       "notability": 38
+    },
+    {
+      "id": "glasgow-city-kelvin-hall",
+      "name": "Kelvin Hall",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 55.8684,
+      "lng": -4.29449,
+      "location": "Glasgow City, Scotland",
+      "condition": "Multi-purpose hall in Glasgow, Scotland, UK",
+      "summary": "Kelvin Hall — Multi-purpose hall in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kelvin_Hall",
+      "notability": 35
     },
     {
       "id": "glasgow-city-barrowland-ballroom",
@@ -1264,6 +1208,24 @@
       "notability": 39
     },
     {
+      "id": "glasgow-city-bbc-pacific-quay",
+      "name": "BBC Pacific Quay",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 55.858025,
+      "lng": -4.290924,
+      "location": "Glasgow City, Scotland",
+      "condition": "Headquarters of BBC Scotland",
+      "summary": "BBC Pacific Quay — Headquarters of BBC Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BBC_Pacific_Quay",
+      "notability": 35
+    },
+    {
       "id": "glasgow-city-commonwealth-arena-and-sir-chris-hoy-velodrome",
       "name": "Commonwealth Arena and Sir Chris Hoy Velodrome",
       "built": 2012,
@@ -1282,6 +1244,46 @@
       "summary": "Commonwealth Arena and Sir Chris Hoy Velodrome — Arena in Glasgow, Scotland, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Commonwealth_Arena_and_Sir_Chris_Hoy_Velodrome",
       "notability": 38
+    },
+    {
+      "id": "glasgow-city-the-ovo-hydro",
+      "name": "The OVO Hydro",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 55.860297,
+      "lng": -4.284926,
+      "location": "Glasgow City, Scotland",
+      "condition": "Arena in Glasgow, Scotland, UK",
+      "summary": "The OVO Hydro — Arena in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/OVO_Hydro",
+      "notability": 52
+    },
+    {
+      "id": "glasgow-city-the-ard",
+      "name": "The Ard",
+      "built": 2028,
+      "yearDisplay": "Expected 2028",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 55.863382,
+      "lng": -4.268906,
+      "location": "Glasgow City, Scotland",
+      "condition": "Building in Glasgow, Scotland, UK",
+      "summary": "The Ard — Building in Glasgow, Scotland, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Ard",
+      "notability": 33
     }
   ]
 }

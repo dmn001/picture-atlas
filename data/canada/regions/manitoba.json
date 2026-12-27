@@ -2,7 +2,7 @@
   "slug": "manitoba",
   "name": "Manitoba",
   "nation": "Western Canada",
-  "tagline": "Western Canada · 40 Notable Landmarks",
+  "tagline": "Western Canada · 41 Notable Landmarks",
   "bbox": [
     -102.0016,
     48.9927,
@@ -58,24 +58,6 @@
       ],
       "location": "Manitoba, Western Canada",
       "summary": "Fort La Reine — Historic fort in Manitoba, Canada."
-    },
-    {
-      "id": "manitoba-esplanade-riel",
-      "name": "Esplanade Riel",
-      "built": 2004,
-      "yearDisplay": "2004",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 49.8908,
-      "lng": -97.1269,
-      "condition": "Footbridge in Winnipeg, Manitoba, Canada",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esplanade_Riel",
-      "notability": 32,
-      "themes": [],
-      "location": "Manitoba, Western Canada",
-      "summary": "Esplanade Riel — Footbridge in Winnipeg, Manitoba, Canada."
     },
     {
       "id": "manitoba-gimli-motorsports-park",
@@ -719,6 +701,24 @@
       "summary": "Ralph Cantafio Soccer Complex — Sporting venue in Winnipeg, Manitoba, Canada."
     },
     {
+      "id": "manitoba-esplanade-riel",
+      "name": "Esplanade Riel",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 49.8908,
+      "lng": -97.1269,
+      "condition": "Footbridge in Winnipeg, Manitoba, Canada",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Esplanade_Riel",
+      "notability": 32,
+      "themes": [],
+      "location": "Manitoba, Western Canada",
+      "summary": "Esplanade Riel — Footbridge in Winnipeg, Manitoba, Canada."
+    },
+    {
       "id": "manitoba-canada-life-centre",
       "name": "Canada Life Centre",
       "built": 2004,
@@ -815,6 +815,26 @@
       ],
       "location": "Manitoba, Western Canada",
       "summary": "Princess Auto Stadium — Stadium in Winnipeg, Manitoba, Canada."
+    },
+    {
+      "id": "manitoba-true-north-square",
+      "name": "True North Square",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 49.8913,
+      "lng": -97.14449,
+      "location": "Manitoba, Western Canada",
+      "condition": "Mixed-use complex in Winnipeg, Canada",
+      "summary": "True North Square — Mixed-use complex in Winnipeg, Manitoba, Canada.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/True_North_Square",
+      "notability": 24
     }
   ]
 }

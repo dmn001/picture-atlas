@@ -2,7 +2,7 @@
   "slug": "latvia",
   "name": "Latvia",
   "nation": "Europe",
-  "tagline": "Europe · 100 Notable Landmarks",
+  "tagline": "Europe · 101 Notable Landmarks",
   "description": "Explore 6 iconic landmarks in Latvia (Europe) in 3D.",
   "bbox": [
     21.0314,
@@ -62,6 +62,26 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "latvia-zvejnieki-burial-ground",
+      "name": "Zvejnieki burial ground",
+      "built": -7500,
+      "yearDisplay": "7500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 57.776,
+      "lng": 25.226,
+      "location": "Latvia, Europe",
+      "condition": "Stone Age cemetery",
+      "summary": "Zvejnieki burial ground — Stone Age cemetery in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zvejnieki_burial_ground",
+      "notability": 33
+    },
     {
       "id": "latvia-dundaga-castle",
       "name": "Dundaga Castle",
@@ -226,6 +246,27 @@
       "notability": 32
     },
     {
+      "id": "latvia-riga-cathedral",
+      "name": "Riga Cathedral",
+      "built": 1211,
+      "yearDisplay": "1211",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 56.949167,
+      "lng": 24.104444,
+      "location": "Latvia, Europe",
+      "condition": "Cathedral in Riga, Latvia",
+      "summary": "Riga Cathedral — Cathedral in Riga, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riga_Cathedral",
+      "notability": 73
+    },
+    {
       "id": "latvia-aizkraukle-castle",
       "name": "Aizkraukle Castle",
       "built": 1213,
@@ -264,6 +305,46 @@
       "summary": "Turaida Castle — Notable landmark in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Turaida_Castle",
       "notability": 48
+    },
+    {
+      "id": "latvia-lielstraupe-castle",
+      "name": "Lielstraupe Castle",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 57.3473,
+      "lng": 24.9474,
+      "location": "Latvia, Europe",
+      "condition": "Castle in Latvia",
+      "summary": "Lielstraupe Castle — Castle in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lielstraupe_Castle",
+      "notability": 32
+    },
+    {
+      "id": "latvia-dole-castle",
+      "name": "Ēdole Castle",
+      "built": 1250,
+      "yearDisplay": "13th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 57.0175,
+      "lng": 21.696944,
+      "location": "Latvia, Europe",
+      "condition": "Manor house in Latvia",
+      "summary": "Ēdole Castle — Manor house in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ēdole_Castle",
+      "notability": 31
     },
     {
       "id": "latvia-grobi-a-castle",
@@ -346,27 +427,6 @@
       "notability": 35
     },
     {
-      "id": "latvia-riga-castle",
-      "name": "Riga Castle",
-      "built": 1515,
-      "yearDisplay": "1515",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 56.95095,
-      "lng": 24.100636,
-      "location": "Latvia, Europe",
-      "condition": "Castle in Riga, Latvia",
-      "summary": "Riga Castle — Castle in Riga, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riga_Castle",
-      "notability": 73
-    },
-    {
       "id": "latvia-dobele-castle",
       "name": "Dobele Castle",
       "built": 1339,
@@ -405,6 +465,26 @@
       "summary": "Alūksne Castle — Castle in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alūksne_Castle",
       "notability": 31
+    },
+    {
+      "id": "latvia-krimulda-castle",
+      "name": "Krimulda Castle",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 57.170936,
+      "lng": 24.832058,
+      "location": "Latvia, Europe",
+      "condition": "Medieval castle ruins in Sigulda, Sigulda Municipality, Latvia",
+      "summary": "Krimulda Castle — Medieval castle ruins in Sigulda, Sigulda Municipality, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Krimulda_Castle",
+      "notability": 33
     },
     {
       "id": "latvia-ludza-castle",
@@ -448,6 +528,27 @@
       "summary": "Three Brothers — Cluster of medieval houses in Riga, Latvia."
     },
     {
+      "id": "latvia-riga-castle",
+      "name": "Riga Castle",
+      "built": 1515,
+      "yearDisplay": "1515",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 56.95095,
+      "lng": 24.100636,
+      "location": "Latvia, Europe",
+      "condition": "Castle in Riga, Latvia",
+      "summary": "Riga Castle — Castle in Riga, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riga_Castle",
+      "notability": 73
+    },
+    {
       "id": "latvia-daugavgr-va-fortress",
       "name": "Daugavgrīva Fortress",
       "built": 1641,
@@ -468,24 +569,25 @@
       "notability": 32
     },
     {
-      "id": "latvia-rund-le-palace",
-      "name": "Rundāle Palace",
-      "built": 1768,
-      "yearDisplay": "1736–1768",
+      "id": "latvia-powder-tower",
+      "name": "Powder Tower",
+      "aliases": "Powder Tower, Riga",
+      "built": 1650,
+      "yearDisplay": "1650",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "engineering",
       "themes": [
         "historic"
       ],
       "era": "renaissance",
-      "lat": 56.413301,
-      "lng": 24.024835,
+      "lat": 56.95125,
+      "lng": 24.108667,
       "location": "Latvia, Europe",
-      "condition": "Two major baroque palaces",
-      "summary": "Rundāle Palace — Two major baroque palaces in Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rundāle_Palace",
-      "notability": 67
+      "condition": "Tower in Riga, Latvia",
+      "summary": "Powder Tower — Tower in Riga, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Powder_Tower,_Riga",
+      "notability": 39
     },
     {
       "id": "latvia-holy-trinity-cathedral-liep-ja",
@@ -529,6 +631,46 @@
       "notability": 33
     },
     {
+      "id": "latvia-rund-le-palace",
+      "name": "Rundāle Palace",
+      "built": 1768,
+      "yearDisplay": "1736–1768",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 56.413301,
+      "lng": 24.024835,
+      "location": "Latvia, Europe",
+      "condition": "Two major baroque palaces",
+      "summary": "Rundāle Palace — Two major baroque palaces in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rundāle_Palace",
+      "notability": 67
+    },
+    {
+      "id": "latvia-great-cemetery",
+      "name": "Great Cemetery",
+      "built": 1773,
+      "yearDisplay": "1773",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 56.970556,
+      "lng": 24.143056,
+      "location": "Latvia, Europe",
+      "condition": "Cemetery in Riga",
+      "summary": "Great Cemetery — Cemetery in Riga, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Cemetery",
+      "notability": 38
+    },
+    {
       "id": "latvia-aglona-basilica",
       "name": "Aglona Basilica",
       "aliases": "Basilica of the Assumption, Aglona",
@@ -550,24 +692,24 @@
       "notability": 46
     },
     {
-      "id": "latvia-great-cemetery",
-      "name": "Great Cemetery",
-      "built": 1773,
-      "yearDisplay": "1773",
+      "id": "latvia-kolka-lighthouse",
+      "name": "Kolka lighthouse",
+      "built": 1801,
+      "yearDisplay": "1801",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "renaissance",
-      "lat": 56.970556,
-      "lng": 24.143056,
+      "era": "industrial",
+      "lat": 57.802392,
+      "lng": 22.633959,
       "location": "Latvia, Europe",
-      "condition": "Cemetery in Riga",
-      "summary": "Great Cemetery — Cemetery in Riga, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Cemetery",
-      "notability": 38
+      "condition": "Lighthouse in Latvia",
+      "summary": "Kolka lighthouse — Lighthouse in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolka_Lighthouse",
+      "notability": 32
     },
     {
       "id": "latvia-me-otne-palace",
@@ -608,46 +750,6 @@
       "summary": "Kazdanga Palace — Manor house in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazdanga_Palace",
       "notability": 30
-    },
-    {
-      "id": "latvia-kolka-lighthouse",
-      "name": "Kolka lighthouse",
-      "built": 1801,
-      "yearDisplay": "1801",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 57.802392,
-      "lng": 22.633959,
-      "location": "Latvia, Europe",
-      "condition": "Lighthouse in Latvia",
-      "summary": "Kolka lighthouse — Lighthouse in Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolka_Lighthouse",
-      "notability": 32
-    },
-    {
-      "id": "latvia-st-meriena-palace",
-      "name": "Stāmeriena Palace",
-      "built": 1908,
-      "yearDisplay": "1908",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 57.216472,
-      "lng": 26.899467,
-      "location": "Latvia, Europe",
-      "condition": "Manor house in Latvia",
-      "summary": "Stāmeriena Palace — Manor house in Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stāmeriena_Palace",
-      "notability": 31
     },
     {
       "id": "latvia-daugavpils-fortress",
@@ -755,25 +857,6 @@
       "notability": 35
     },
     {
-      "id": "latvia-alberta-iela",
-      "name": "Alberta iela",
-      "aliases": "Albert Street, Riga",
-      "built": 1901,
-      "yearDisplay": "1901",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 56.95904,
-      "lng": 24.109712,
-      "location": "Latvia, Europe",
-      "condition": "Street in Riga, Latvia",
-      "summary": "Alberta iela — Street in Riga, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Street,_Riga",
-      "notability": 38
-    },
-    {
       "id": "latvia-bauska-castle",
       "name": "Bauska Castle",
       "built": 1850,
@@ -834,64 +917,6 @@
       "notability": 33
     },
     {
-      "id": "latvia-krimulda-castle",
-      "name": "Krimulda Castle",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 57.170936,
-      "lng": 24.832058,
-      "location": "Latvia, Europe",
-      "condition": "Medieval castle ruins in Sigulda, Sigulda Municipality, Latvia",
-      "summary": "Krimulda Castle — Medieval castle ruins in Sigulda, Sigulda Municipality, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Krimulda_Castle",
-      "notability": 33
-    },
-    {
-      "id": "latvia-lielstraupe-castle",
-      "name": "Lielstraupe Castle",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 57.3473,
-      "lng": 24.9474,
-      "location": "Latvia, Europe",
-      "condition": "Castle in Latvia",
-      "summary": "Lielstraupe Castle — Castle in Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lielstraupe_Castle",
-      "notability": 32
-    },
-    {
-      "id": "latvia-lokstene-shrine-of-dievturi",
-      "name": "Lokstene Shrine of Dievturi",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 56.599444,
-      "lng": 25.6575,
-      "location": "Latvia, Europe",
-      "condition": "Modern Pagan religious building",
-      "summary": "Lokstene Shrine of Dievturi — Modern Pagan religious building in Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lokstene_Shrine_of_Dievturi",
-      "notability": 31
-    },
-    {
       "id": "latvia-olympic-sports-center-of-zemgale",
       "name": "Olympic Sports Center of Zemgale",
       "aliases": "Zemgale Olympic Center",
@@ -911,85 +936,6 @@
       "summary": "Olympic Sports Center of Zemgale — Multi-purpose sports complex in Jelgava, Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zemgale_Olympic_Center",
       "notability": 31
-    },
-    {
-      "id": "latvia-powder-tower",
-      "name": "Powder Tower",
-      "aliases": "Powder Tower, Riga",
-      "built": 1650,
-      "yearDisplay": "1650",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 56.95125,
-      "lng": 24.108667,
-      "location": "Latvia, Europe",
-      "condition": "Tower in Riga, Latvia",
-      "summary": "Powder Tower — Tower in Riga, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Powder_Tower,_Riga",
-      "notability": 39
-    },
-    {
-      "id": "latvia-railway-bridge-over-daugava-in-riga",
-      "name": "Railway Bridge over Daugava in Riga",
-      "aliases": "Railway Bridge, Riga",
-      "built": 1955,
-      "yearDisplay": "1955",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 56.942222,
-      "lng": 24.106667,
-      "location": "Latvia, Europe",
-      "condition": "Bridge that crosses the Daugava river in Riga, the capital of Latvia",
-      "summary": "Railway Bridge over Daugava in Riga — Bridge that crosses the Daugava river in Riga, the capital of Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Railway_Bridge,_Riga",
-      "notability": 29
-    },
-    {
-      "id": "latvia-riga-cathedral",
-      "name": "Riga Cathedral",
-      "built": 1211,
-      "yearDisplay": "1211",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 56.949167,
-      "lng": 24.104444,
-      "location": "Latvia, Europe",
-      "condition": "Cathedral in Riga, Latvia",
-      "summary": "Riga Cathedral — Cathedral in Riga, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Riga_Cathedral",
-      "notability": 73
-    },
-    {
-      "id": "latvia-van-u-bridge",
-      "name": "Vanšu Bridge",
-      "built": 1981,
-      "yearDisplay": "1981",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 56.951111,
-      "lng": 24.095278,
-      "location": "Latvia, Europe",
-      "condition": "Cable-stayed bridge in Riga, Latvia",
-      "summary": "Vanšu Bridge — Cable-stayed bridge in Riga, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vanšu_Bridge",
-      "notability": 42
     },
     {
       "id": "latvia-vecr-ga",
@@ -1030,46 +976,6 @@
       "condition": "Multi-purpose stadium in Latvia",
       "summary": "Ventspils Olimpiskais Stadions — Multi-purpose stadium in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ventspils_Olimpiskais_Stadions",
-      "notability": 31
-    },
-    {
-      "id": "latvia-zvejnieki-burial-ground",
-      "name": "Zvejnieki burial ground",
-      "built": -7500,
-      "yearDisplay": "7500 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 57.776,
-      "lng": 25.226,
-      "location": "Latvia, Europe",
-      "condition": "Stone Age cemetery",
-      "summary": "Zvejnieki burial ground — Stone Age cemetery in Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zvejnieki_burial_ground",
-      "notability": 33
-    },
-    {
-      "id": "latvia-dole-castle",
-      "name": "Ēdole Castle",
-      "built": 1250,
-      "yearDisplay": "13th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 57.0175,
-      "lng": 21.696944,
-      "location": "Latvia, Europe",
-      "condition": "Manor house in Latvia",
-      "summary": "Ēdole Castle — Manor house in Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ēdole_Castle",
       "notability": 31
     },
     {
@@ -1279,6 +1185,25 @@
       "notability": 31
     },
     {
+      "id": "latvia-alberta-iela",
+      "name": "Alberta iela",
+      "aliases": "Albert Street, Riga",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 56.95904,
+      "lng": 24.109712,
+      "location": "Latvia, Europe",
+      "condition": "Street in Riga, Latvia",
+      "summary": "Alberta iela — Street in Riga, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Street,_Riga",
+      "notability": 38
+    },
+    {
       "id": "latvia-naval-cathedral-of-st-nicholas",
       "name": "Naval cathedral of St. Nicholas",
       "aliases": "St. Nicholas Naval Cathedral, Karosta",
@@ -1298,6 +1223,26 @@
       "summary": "Naval cathedral of St. Nicholas — Orthodox church in Liepāja, Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Naval_Cathedral,_Karosta",
       "notability": 34
+    },
+    {
+      "id": "latvia-ss-boris-and-gleb-cathedral-daugavpils",
+      "name": "Ss. Boris and Gleb Cathedral, Daugavpils",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 55.870708,
+      "lng": 26.537897,
+      "location": "Latvia, Europe",
+      "condition": "Orthodox church in Daugavpils, Latvia",
+      "summary": "Ss. Boris and Gleb Cathedral, Daugavpils — Orthodox church in Daugavpils, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ss._Boris_and_Gleb_Cathedral,_Daugavpils",
+      "notability": 42
     },
     {
       "id": "latvia-st-gertrude-new-church",
@@ -1321,26 +1266,6 @@
       "notability": 29
     },
     {
-      "id": "latvia-ss-boris-and-gleb-cathedral-daugavpils",
-      "name": "Ss. Boris and Gleb Cathedral, Daugavpils",
-      "built": 1904,
-      "yearDisplay": "1904",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 55.870708,
-      "lng": 26.537897,
-      "location": "Latvia, Europe",
-      "condition": "Orthodox church in Daugavpils, Latvia",
-      "summary": "Ss. Boris and Gleb Cathedral, Daugavpils — Orthodox church in Daugavpils, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ss._Boris_and_Gleb_Cathedral,_Daugavpils",
-      "notability": 42
-    },
-    {
       "id": "latvia-jelgava-immaculate-virgin-mary-roman-catholic-cathedral",
       "name": "Jelgava Immaculate Virgin Mary Roman Catholic Cathedral",
       "aliases": "Cathedral of the Immaculate Virgin Mary, Jelgava",
@@ -1360,6 +1285,26 @@
       "summary": "Jelgava Immaculate Virgin Mary Roman Catholic Cathedral — Church in Jelgava, Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Immaculate_Virgin_Mary,_Jelgava",
       "notability": 33
+    },
+    {
+      "id": "latvia-st-meriena-palace",
+      "name": "Stāmeriena Palace",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 57.216472,
+      "lng": 26.899467,
+      "location": "Latvia, Europe",
+      "condition": "Manor house in Latvia",
+      "summary": "Stāmeriena Palace — Manor house in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stāmeriena_Palace",
+      "notability": 31
     },
     {
       "id": "latvia-st-albert-s-church-riga",
@@ -1782,23 +1727,23 @@
       "notability": 33
     },
     {
-      "id": "latvia-akmens-tilts",
-      "name": "Akmens tilts",
-      "aliases": "Stone Bridge, Riga",
-      "built": 1957,
-      "yearDisplay": "1957",
+      "id": "latvia-railway-bridge-over-daugava-in-riga",
+      "name": "Railway Bridge over Daugava in Riga",
+      "aliases": "Railway Bridge, Riga",
+      "built": 1955,
+      "yearDisplay": "1955",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 56.944722,
-      "lng": 24.101389,
+      "lat": 56.942222,
+      "lng": 24.106667,
       "location": "Latvia, Europe",
-      "condition": "Bridge in Riga, Latvia",
-      "summary": "Akmens tilts — Bridge in Riga, Latvia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stone_Bridge,_Riga",
-      "notability": 32
+      "condition": "Bridge that crosses the Daugava river in Riga, the capital of Latvia",
+      "summary": "Railway Bridge over Daugava in Riga — Bridge that crosses the Daugava river in Riga, the capital of Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Railway_Bridge,_Riga",
+      "notability": 29
     },
     {
       "id": "latvia-national-botanic-garden-of-latvia",
@@ -1821,6 +1766,25 @@
       "notability": 31
     },
     {
+      "id": "latvia-akmens-tilts",
+      "name": "Akmens tilts",
+      "aliases": "Stone Bridge, Riga",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 56.944722,
+      "lng": 24.101389,
+      "location": "Latvia, Europe",
+      "condition": "Bridge in Riga, Latvia",
+      "summary": "Akmens tilts — Bridge in Riga, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stone_Bridge,_Riga",
+      "notability": 32
+    },
+    {
       "id": "latvia-gauja-national-park",
       "name": "Gauja National Park",
       "built": 1973,
@@ -1839,6 +1803,24 @@
       "summary": "Gauja National Park — Largest and oldest national park in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gauja_National_Park",
       "notability": 59
+    },
+    {
+      "id": "latvia-van-u-bridge",
+      "name": "Vanšu Bridge",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 56.951111,
+      "lng": 24.095278,
+      "location": "Latvia, Europe",
+      "condition": "Cable-stayed bridge in Riga, Latvia",
+      "summary": "Vanšu Bridge — Cable-stayed bridge in Riga, Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vanšu_Bridge",
+      "notability": 42
     },
     {
       "id": "latvia-riga-radio-and-tv-tower",
@@ -2057,6 +2039,24 @@
       "notability": 37
     },
     {
+      "id": "latvia-lokstene-shrine-of-dievturi",
+      "name": "Lokstene Shrine of Dievturi",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 56.599444,
+      "lng": 25.6575,
+      "location": "Latvia, Europe",
+      "condition": "Modern Pagan religious building",
+      "summary": "Lokstene Shrine of Dievturi — Modern Pagan religious building in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lokstene_Shrine_of_Dievturi",
+      "notability": 31
+    },
+    {
       "id": "latvia-lnk-sporta-parks",
       "name": "LNK Sporta Parks",
       "built": 2022,
@@ -2075,6 +2075,26 @@
       "summary": "LNK Sporta Parks — Football stadium in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/LNK_Sporta_Parks",
       "notability": 30
+    },
+    {
+      "id": "latvia-rail-baltica",
+      "name": "Rail Baltica",
+      "built": 2030,
+      "yearDisplay": "Expected 2030",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 56.946278,
+      "lng": 24.121833,
+      "location": "Latvia, Europe",
+      "condition": "Railway network across the Baltic states",
+      "summary": "Rail Baltica — Railway network across the Baltic states in Latvia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rail_Baltica",
+      "notability": 75
     }
   ]
 }

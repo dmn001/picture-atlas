@@ -40,25 +40,6 @@
       "summary": "Permafrost Kingdom — Tourist complex in Yakutsk, Sakha Republic, Russia."
     },
     {
-      "id": "sakha-republic-udachnaya-diamond-mine",
-      "name": "Udachnaya diamond mine",
-      "built": 1971,
-      "yearDisplay": "1971",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 66.434167,
-      "lng": 112.3175,
-      "condition": "Russian diamond mine in Sakha Republic, Russia",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Udachnaya_pipe",
-      "notability": 49,
-      "themes": [],
-      "aliases": "Udachnaya pipe",
-      "location": "Sakha Republic, Russian Far East",
-      "summary": "Udachnaya diamond mine — Russian diamond mine in Sakha Republic, Russia."
-    },
-    {
       "id": "sakha-republic-yana-rhinoceros-horn-site",
       "name": "Yana Rhinoceros Horn Site",
       "built": 1850,
@@ -260,6 +241,25 @@
       "summary": "Vilyuy Dam — Dam in Sakha Republic, Russia."
     },
     {
+      "id": "sakha-republic-udachnaya-diamond-mine",
+      "name": "Udachnaya diamond mine",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 66.434167,
+      "lng": 112.3175,
+      "condition": "Russian diamond mine in Sakha Republic, Russia",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Udachnaya_pipe",
+      "notability": 49,
+      "themes": [],
+      "aliases": "Udachnaya pipe",
+      "location": "Sakha Republic, Russian Far East",
+      "summary": "Udachnaya diamond mine — Russian diamond mine in Sakha Republic, Russia."
+    },
+    {
       "id": "sakha-republic-lena-pillars",
       "name": "Lena Pillars",
       "built": 1995,
@@ -304,9 +304,9 @@
       "id": "sakha-republic-lena-bridge",
       "name": "Lena Bridge",
       "built": 2028,
-      "yearDisplay": "2028",
+      "yearDisplay": "Expected 2028",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "building",
       "category": "engineering",
       "era": "modern",
       "lat": 61.801111,
@@ -314,7 +314,9 @@
       "condition": "Bridge over the Lena River in Sakha Republic, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lena_Bridge",
       "notability": 40,
-      "themes": [],
+      "themes": [
+        "future"
+      ],
       "location": "Sakha Republic, Russian Far East",
       "summary": "Lena Bridge — Bridge over the Lena River in Sakha Republic, Russia."
     }

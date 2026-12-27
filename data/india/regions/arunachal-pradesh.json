@@ -20,44 +20,6 @@
   },
   "landmarks": [
     {
-      "id": "arunachal-pradesh-bhismaknagar-ruins",
-      "name": "Bhismaknagar ruins",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "industrial",
-      "lat": 28.048267,
-      "lng": 96.004528,
-      "condition": "Archeological site in Arunachal Pradesh, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhismaknagar",
-      "notability": 39,
-      "themes": [
-        "historic"
-      ],
-      "location": "Arunachal Pradesh, Northeast India",
-      "summary": "Bhismaknagar ruins — Archeological site in Arunachal Pradesh, India."
-    },
-    {
-      "id": "arunachal-pradesh-dibang-dam",
-      "name": "Dibang Dam",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
-      "lat": 28.3375,
-      "lng": 95.770833,
-      "condition": "A planned concrete gravity dam, located in the Lower Dibang Valley District in Arunachal Pradesh, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dibang_Dam",
-      "notability": 31,
-      "themes": [],
-      "location": "Arunachal Pradesh, Northeast India",
-      "summary": "Dibang Dam — A planned concrete gravity dam, located in the Lower Dibang Valley District in Arunachal Pradesh, India."
-    },
-    {
       "id": "arunachal-pradesh-ita-fort",
       "name": "Ita Fort",
       "built": 1050,
@@ -76,6 +38,26 @@
       ],
       "location": "Arunachal Pradesh, Northeast India",
       "summary": "Ita Fort — Fort in Arunachal Pradesh, India."
+    },
+    {
+      "id": "arunachal-pradesh-bhismaknagar-ruins",
+      "name": "Bhismaknagar ruins",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 28.048267,
+      "lng": 96.004528,
+      "condition": "Archeological site in Arunachal Pradesh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhismaknagar",
+      "notability": 39,
+      "themes": [
+        "historic"
+      ],
+      "location": "Arunachal Pradesh, Northeast India",
+      "summary": "Bhismaknagar ruins — Archeological site in Arunachal Pradesh, India."
     },
     {
       "id": "arunachal-pradesh-tamresari-temple",
@@ -255,6 +237,26 @@
       "themes": [],
       "location": "Arunachal Pradesh, Northeast India",
       "summary": "Golden Pagoda, Namsai — Burmese style Buddhist temple in Arunachal Pradesh, India."
+    },
+    {
+      "id": "arunachal-pradesh-dibang-dam",
+      "name": "Dibang Dam",
+      "built": 2032,
+      "yearDisplay": "Expected 2032",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 28.3375,
+      "lng": 95.770833,
+      "condition": "Concrete gravity dam, located in the Lower Dibang Valley District in Arunachal Pradesh, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dibang_Dam",
+      "notability": 31,
+      "themes": [
+        "future"
+      ],
+      "location": "Arunachal Pradesh, Northeast India",
+      "summary": "Dibang Dam — Concrete gravity dam, located in the Lower Dibang Valley District in Arunachal Pradesh, India."
     }
   ]
 }

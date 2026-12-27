@@ -185,6 +185,48 @@
       "notability": 56
     },
     {
+      "id": "morocco-jemaa-el-fnaa",
+      "name": "Jemaa el-Fnaa",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 31.625971,
+      "lng": -7.989098,
+      "location": "Morocco, Africa",
+      "condition": "Urban square and market in Marrakech and Moroccan cultural heritage site",
+      "summary": "Jemaa el-Fnaa — Urban square and market in Marrakech and Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa",
+      "notability": 77
+    },
+    {
+      "id": "morocco-medina-of-marrakech",
+      "name": "Medina of Marrakech",
+      "aliases": "Medina of Marrakesh",
+      "built": 1070,
+      "yearDisplay": "1070",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 31.63139,
+      "lng": -7.98667,
+      "location": "Morocco, Africa",
+      "condition": "UNESCO World Heritage Site · Moroccan cultural heritage site",
+      "summary": "Medina of Marrakech — UNESCO World Heritage Site · Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medina_of_Marrakesh",
+      "notability": 60
+    },
+    {
       "aliases": "Almoravid Qubba",
       "id": "morocco-almoravid-koubba",
       "name": "Almoravid Koubba",
@@ -205,6 +247,26 @@
       ],
       "location": "Morocco, Africa",
       "summary": "Almoravid Koubba — Old water fountain in Marrakesh, Morocco."
+    },
+    {
+      "id": "morocco-the-great-mosque-of-taza",
+      "name": "The Great Mosque of Taza",
+      "built": 1142,
+      "yearDisplay": "c. 1142",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.2125,
+      "lng": -4.018889,
+      "location": "Morocco, Africa",
+      "condition": "Mosque in Taza, Morocco",
+      "summary": "The Great Mosque of Taza — Mosque in Taza, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Taza",
+      "notability": 43
     },
     {
       "id": "morocco-rabat",
@@ -228,26 +290,25 @@
       "notability": 259
     },
     {
-      "id": "morocco-koutoubia-mosque",
-      "name": "Koutoubia Mosque",
-      "aliases": "Kutubiyya Mosque",
-      "built": 1195,
-      "yearDisplay": "1147–1195",
+      "id": "morocco-meknes-grand-mosque",
+      "name": "Meknes Grand Mosque",
+      "aliases": "Grand Mosque of Meknes",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
-        "attraction"
+        "historic"
       ],
       "era": "medieval",
-      "lat": 31.624124,
-      "lng": -7.993541,
+      "lat": 33.895278,
+      "lng": -5.565833,
       "location": "Morocco, Africa",
-      "condition": "Mosque in Marrakesh, Morocco",
-      "summary": "Koutoubia Mosque — Mosque in Marrakesh, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque",
-      "notability": 82
+      "condition": "Mosque in Meknes, Morocco",
+      "summary": "Meknes Grand Mosque — Mosque in Meknes, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Meknes",
+      "notability": 40
     },
     {
       "id": "morocco-great-mosque-of-tinmal",
@@ -269,6 +330,27 @@
       "summary": "Great Mosque of Tinmal — Mosque in Tinmel, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tinmal_Mosque",
       "notability": 45
+    },
+    {
+      "id": "morocco-menara-gardens",
+      "name": "Menara gardens",
+      "built": 1157,
+      "yearDisplay": "1157",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 31.616703,
+      "lng": -8.024237,
+      "location": "Morocco, Africa",
+      "condition": "Moroccan cultural heritage site",
+      "summary": "Menara gardens — Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menara_Gardens",
+      "notability": 54
     },
     {
       "id": "morocco-bab-agnaou",
@@ -310,6 +392,48 @@
       ],
       "location": "Morocco, Africa",
       "summary": "Al-Mansour Mosque — Mosque in Marrakesh, Morocco."
+    },
+    {
+      "id": "morocco-koutoubia-mosque",
+      "name": "Koutoubia Mosque",
+      "aliases": "Kutubiyya Mosque",
+      "built": 1195,
+      "yearDisplay": "1147–1195",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 31.624124,
+      "lng": -7.993541,
+      "location": "Morocco, Africa",
+      "condition": "Mosque in Marrakesh, Morocco",
+      "summary": "Koutoubia Mosque — Mosque in Marrakesh, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kutubiyya_Mosque",
+      "notability": 82
+    },
+    {
+      "id": "morocco-bab-mahrouk",
+      "name": "Bab Mahrouk",
+      "built": 1212,
+      "yearDisplay": "c. 1212",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 34.062606,
+      "lng": -4.985626,
+      "location": "Morocco, Africa",
+      "condition": "Moroccan cultural heritage site",
+      "summary": "Bab Mahrouk — Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Mahrouk",
+      "notability": 36
     },
     {
       "id": "morocco-the-great-mosque-of-new-fez",
@@ -371,6 +495,26 @@
       "summary": "Dar al-Magana — 14th-century building in Fes, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_al-Magana",
       "notability": 41
+    },
+    {
+      "id": "morocco-slat-al-azama-synagogue",
+      "name": "Slat Al Azama Synagogue",
+      "built": 1492,
+      "yearDisplay": "c. 1492",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 31.620167,
+      "lng": -7.982385,
+      "location": "Morocco, Africa",
+      "condition": "Synagogue in Marrakesh, Morocco",
+      "summary": "Slat Al Azama Synagogue — Synagogue in Marrakesh, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Slat_al-Azama_Synagogue",
+      "notability": 38
     },
     {
       "id": "morocco-kasbah-of-agadir",
@@ -454,6 +598,27 @@
       "notability": 41
     },
     {
+      "id": "morocco-a-t-benhaddou",
+      "name": "Aït Benhaddou",
+      "built": 1650,
+      "yearDisplay": "17th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": 31.05,
+      "lng": -7.133333,
+      "location": "Morocco, Africa",
+      "condition": "UNESCO World Heritage Site · Historical village in southeastern Morocco",
+      "summary": "Aït Benhaddou — UNESCO World Heritage Site · Historical village in southeastern Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aït_Benhaddou",
+      "notability": 132
+    },
+    {
       "id": "morocco-mausoleum-of-moulay-ismail",
       "name": "Mausoleum of Moulay Ismail",
       "built": 1703,
@@ -471,6 +636,27 @@
       "condition": "Historic monument in Meknes, Morocco",
       "summary": "Mausoleum of Moulay Ismail — Historic monument in Meknes, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Moulay_Ismail",
+      "notability": 41
+    },
+    {
+      "id": "morocco-bab-el-baradeiyin-mosque",
+      "name": "Bab El-Baradeiyin Mosque",
+      "aliases": "Bab Berdieyinne Mosque",
+      "built": 1709,
+      "yearDisplay": "1709",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 33.89972,
+      "lng": -5.5675,
+      "location": "Morocco, Africa",
+      "condition": "Mosque in Meknes, Morocco",
+      "summary": "Bab El-Baradeiyin Mosque — Mosque in Meknes, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Berdieyinne_Mosque",
       "notability": 41
     },
     {
@@ -493,6 +679,27 @@
       "summary": "Bab Mansour — Moroccan cultural heritage site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Mansur_al-'Alj",
       "notability": 51
+    },
+    {
+      "id": "morocco-ahl-fez-mosque",
+      "name": "Ahl Fez Mosque",
+      "aliases": "Ahl Fas Mosque",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 34.007662,
+      "lng": -6.83486,
+      "location": "Morocco, Africa",
+      "condition": "Mosque in Rabat, Morocco",
+      "summary": "Ahl Fez Mosque — Mosque in Rabat, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahl_Fas_Mosque",
+      "notability": 38
     },
     {
       "id": "morocco-the-great-mosque-of-tangier",
@@ -557,27 +764,6 @@
       "notability": 44
     },
     {
-      "id": "morocco-ahl-fez-mosque",
-      "name": "Ahl Fez Mosque",
-      "aliases": "Ahl Fas Mosque",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 34.007662,
-      "lng": -6.83486,
-      "location": "Morocco, Africa",
-      "condition": "Mosque in Rabat, Morocco",
-      "summary": "Ahl Fez Mosque — Mosque in Rabat, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahl_Fas_Mosque",
-      "notability": 38
-    },
-    {
       "id": "morocco-ain-diab-circuit",
       "name": "Ain-Diab Circuit",
       "built": 1850,
@@ -598,47 +784,6 @@
       "notability": 61
     },
     {
-      "id": "morocco-al-massira-dam",
-      "name": "Al Massira Dam",
-      "built": 1979,
-      "yearDisplay": "1979",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 32.47546,
-      "lng": -7.63756,
-      "location": "Morocco, Africa",
-      "condition": "Dam in Settat",
-      "summary": "Al Massira Dam — Dam in Settat, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Massira_Dam",
-      "notability": 39
-    },
-    {
-      "id": "morocco-a-t-benhaddou",
-      "name": "Aït Benhaddou",
-      "built": 1650,
-      "yearDisplay": "17th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": 31.05,
-      "lng": -7.133333,
-      "location": "Morocco, Africa",
-      "condition": "UNESCO World Heritage Site · Historical village in southeastern Morocco",
-      "summary": "Aït Benhaddou — UNESCO World Heritage Site · Historical village in southeastern Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aït_Benhaddou",
-      "notability": 132
-    },
-    {
       "id": "morocco-bab-bou-jeloud",
       "name": "Bab Bou Jeloud",
       "built": 1850,
@@ -657,67 +802,6 @@
       "summary": "Bab Bou Jeloud — Moroccan cultural heritage site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Bou_Jeloud",
       "notability": 46
-    },
-    {
-      "id": "morocco-bab-el-baradeiyin-mosque",
-      "name": "Bab El-Baradeiyin Mosque",
-      "aliases": "Bab Berdieyinne Mosque",
-      "built": 1709,
-      "yearDisplay": "1709",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 33.89972,
-      "lng": -5.5675,
-      "location": "Morocco, Africa",
-      "condition": "Mosque in Meknes, Morocco",
-      "summary": "Bab El-Baradeiyin Mosque — Mosque in Meknes, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Berdieyinne_Mosque",
-      "notability": 41
-    },
-    {
-      "id": "morocco-bab-mahrouk",
-      "name": "Bab Mahrouk",
-      "built": 1212,
-      "yearDisplay": "c. 1212",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.062606,
-      "lng": -4.985626,
-      "location": "Morocco, Africa",
-      "condition": "Moroccan cultural heritage site",
-      "summary": "Bab Mahrouk — Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_Mahrouk",
-      "notability": 36
-    },
-    {
-      "id": "morocco-circuit-international-automobile-moulay-el-hassan",
-      "name": "Circuit International Automobile Moulay El Hassan",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.586389,
-      "lng": -7.986111,
-      "location": "Morocco, Africa",
-      "condition": "Motorsport track in Morocco",
-      "summary": "Circuit International Automobile Moulay El Hassan — Motorsport track in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_International_Automobile_Moulay_El_Hassan",
-      "notability": 47
     },
     {
       "id": "morocco-dar-al-makhzen-fez",
@@ -784,26 +868,6 @@
       "notability": 38
     },
     {
-      "id": "morocco-hassan-ii-stadium",
-      "name": "Hassan II Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 33.678222,
-      "lng": -7.274333,
-      "location": "Morocco, Africa",
-      "condition": "Football stadium to be built in Benslimane, Morocco will be open in 2028",
-      "summary": "Hassan II Stadium — Football stadium to be built in Benslimane, Morocco will be open in 2028.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hassan_II_Stadium",
-      "notability": 52
-    },
-    {
       "id": "morocco-jebel-irhoud",
       "name": "Jebel Irhoud",
       "built": 1850,
@@ -826,45 +890,6 @@
       "notability": 72
     },
     {
-      "id": "morocco-jemaa-el-fnaa",
-      "name": "Jemaa el-Fnaa",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 31.625971,
-      "lng": -7.989098,
-      "location": "Morocco, Africa",
-      "condition": "Urban square and market in Marrakech and Moroccan cultural heritage site",
-      "summary": "Jemaa el-Fnaa — Urban square and market in Marrakech and Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa",
-      "notability": 77
-    },
-    {
-      "id": "morocco-la-mamounia",
-      "name": "La Mamounia",
-      "built": 1929,
-      "yearDisplay": "1929",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 31.620833,
-      "lng": -7.997222,
-      "location": "Morocco, Africa",
-      "condition": "Hotel de luxo em Marraquexe, no Marrocos",
-      "summary": "La Mamounia — Hotel de luxo em Marraquexe, no Marrocos in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Mamounia",
-      "notability": 42
-    },
-    {
       "id": "morocco-marinid-tombs",
       "name": "Marinid Tombs",
       "built": 1850,
@@ -883,26 +908,6 @@
       "summary": "Marinid Tombs — Moroccan cultural heritage site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marinid_Tombs",
       "notability": 38
-    },
-    {
-      "id": "morocco-mausoleum-of-mohammed-v",
-      "name": "Mausoleum of Mohammed V",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 34.022614,
-      "lng": -6.821947,
-      "location": "Morocco, Africa",
-      "condition": "Moroccan cultural heritage site",
-      "summary": "Mausoleum of Mohammed V — Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Mohammed_V",
-      "notability": 58
     },
     {
       "id": "morocco-medina-of-essaouira",
@@ -925,69 +930,6 @@
       "notability": 64
     },
     {
-      "id": "morocco-medina-of-marrakech",
-      "name": "Medina of Marrakech",
-      "aliases": "Medina of Marrakesh",
-      "built": 1070,
-      "yearDisplay": "1070",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 31.63139,
-      "lng": -7.98667,
-      "location": "Morocco, Africa",
-      "condition": "UNESCO World Heritage Site · Moroccan cultural heritage site",
-      "summary": "Medina of Marrakech — UNESCO World Heritage Site · Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Medina_of_Marrakesh",
-      "notability": 60
-    },
-    {
-      "id": "morocco-meknes-grand-mosque",
-      "name": "Meknes Grand Mosque",
-      "aliases": "Grand Mosque of Meknes",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 33.895278,
-      "lng": -5.565833,
-      "location": "Morocco, Africa",
-      "condition": "Mosque in Meknes, Morocco",
-      "summary": "Meknes Grand Mosque — Mosque in Meknes, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Meknes",
-      "notability": 40
-    },
-    {
-      "id": "morocco-menara-gardens",
-      "name": "Menara gardens",
-      "built": 1157,
-      "yearDisplay": "1157",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 31.616703,
-      "lng": -8.024237,
-      "location": "Morocco, Africa",
-      "condition": "Moroccan cultural heritage site",
-      "summary": "Menara gardens — Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menara_Gardens",
-      "notability": 54
-    },
-    {
       "id": "morocco-mohammed-vi-tower",
       "name": "Mohammed VI Tower",
       "built": 1850,
@@ -1004,45 +946,6 @@
       "summary": "Mohammed VI Tower — Skyscraper in Sale, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_VI_Tower",
       "notability": 41
-    },
-    {
-      "id": "morocco-notre-dame-de-lourdes-church",
-      "name": "Notre-Dame-de-Lourdes Church",
-      "aliases": "Notre-Dame de Lourdes Church (Casablanca)",
-      "built": 1954,
-      "yearDisplay": "1954",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.582676,
-      "lng": -7.615759,
-      "location": "Morocco, Africa",
-      "condition": "Moroccan cultural heritage site",
-      "summary": "Notre-Dame-de-Lourdes Church — Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Lourdes_Church_(Casablanca)",
-      "notability": 38
-    },
-    {
-      "id": "morocco-slat-al-azama-synagogue",
-      "name": "Slat Al Azama Synagogue",
-      "built": 1492,
-      "yearDisplay": "c. 1492",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 31.620167,
-      "lng": -7.982385,
-      "location": "Morocco, Africa",
-      "condition": "Synagogue in Marrakesh, Morocco",
-      "summary": "Slat Al Azama Synagogue — Synagogue in Marrakesh, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Slat_al-Azama_Synagogue",
-      "notability": 38
     },
     {
       "id": "morocco-taforalt-cave",
@@ -1064,45 +967,6 @@
       "summary": "Taforalt Cave — Cave and archaeological site in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taforalt",
       "notability": 51
-    },
-    {
-      "id": "morocco-tangier-cathedral",
-      "name": "Tangier Cathedral",
-      "aliases": "Roman Catholic Cathedral of Tangier",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 35.78181,
-      "lng": -5.81778,
-      "location": "Morocco, Africa",
-      "condition": "Moroccan cultural heritage site",
-      "summary": "Tangier Cathedral — Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Catholic_Cathedral_of_Tangier",
-      "notability": 36
-    },
-    {
-      "id": "morocco-the-great-mosque-of-taza",
-      "name": "The Great Mosque of Taza",
-      "built": 1142,
-      "yearDisplay": "c. 1142",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 34.2125,
-      "lng": -4.018889,
-      "location": "Morocco, Africa",
-      "condition": "Mosque in Taza, Morocco",
-      "summary": "The Great Mosque of Taza — Mosque in Taza, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Mosque_of_Taza",
-      "notability": 43
     },
     {
       "id": "morocco-dar-al-makhzen",
@@ -1147,27 +1011,6 @@
       "notability": 56
     },
     {
-      "id": "morocco-dar-batha",
-      "name": "Dar Batha",
-      "built": 1907,
-      "yearDisplay": "1907",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.060583,
-      "lng": -4.982722,
-      "location": "Morocco, Africa",
-      "condition": "Moroccan cultural heritage site",
-      "summary": "Dar Batha — Moroccan cultural heritage site in Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_Batha",
-      "notability": 39
-    },
-    {
       "id": "morocco-dar-si-said-museum",
       "name": "Dar Si Said Museum",
       "built": 1900,
@@ -1187,6 +1030,27 @@
       "summary": "Dar Si Said Museum — Museum in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_Si_Said",
       "notability": 36
+    },
+    {
+      "id": "morocco-dar-batha",
+      "name": "Dar Batha",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.060583,
+      "lng": -4.982722,
+      "location": "Morocco, Africa",
+      "condition": "Moroccan cultural heritage site",
+      "summary": "Dar Batha — Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_Batha",
+      "notability": 39
     },
     {
       "id": "morocco-dar-el-bacha",
@@ -1248,6 +1112,24 @@
       "summary": "Majorelle Garden — Art museum garden in Marrakesh, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Majorelle_Garden",
       "notability": 71
+    },
+    {
+      "id": "morocco-la-mamounia",
+      "name": "La Mamounia",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 31.620833,
+      "lng": -7.997222,
+      "location": "Morocco, Africa",
+      "condition": "Hotel de luxo em Marraquexe, no Marrocos",
+      "summary": "La Mamounia — Hotel de luxo em Marraquexe, no Marrocos in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Mamounia",
+      "notability": 42
     },
     {
       "id": "morocco-casablanca-cathedral",
@@ -1752,6 +1634,25 @@
       "notability": 38
     },
     {
+      "id": "morocco-notre-dame-de-lourdes-church",
+      "name": "Notre-Dame-de-Lourdes Church",
+      "aliases": "Notre-Dame de Lourdes Church (Casablanca)",
+      "built": 1954,
+      "yearDisplay": "1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.582676,
+      "lng": -7.615759,
+      "location": "Morocco, Africa",
+      "condition": "Moroccan cultural heritage site",
+      "summary": "Notre-Dame-de-Lourdes Church — Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Notre-Dame_de_Lourdes_Church_(Casablanca)",
+      "notability": 38
+    },
+    {
       "id": "morocco-st-francis-of-assisi-cathedral",
       "name": "St. Francis of Assisi Cathedral",
       "aliases": "St. Francis of Assisi Cathedral, Laayoune",
@@ -1790,6 +1691,65 @@
       "summary": "Mohammed V Stadium — Association football stadium in Casablanca, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Mohammed_V",
       "notability": 59
+    },
+    {
+      "id": "morocco-mausoleum-of-mohammed-v",
+      "name": "Mausoleum of Mohammed V",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 34.022614,
+      "lng": -6.821947,
+      "location": "Morocco, Africa",
+      "condition": "Moroccan cultural heritage site",
+      "summary": "Mausoleum of Mohammed V — Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Mohammed_V",
+      "notability": 58
+    },
+    {
+      "id": "morocco-tangier-cathedral",
+      "name": "Tangier Cathedral",
+      "aliases": "Roman Catholic Cathedral of Tangier",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 35.78181,
+      "lng": -5.81778,
+      "location": "Morocco, Africa",
+      "condition": "Moroccan cultural heritage site",
+      "summary": "Tangier Cathedral — Moroccan cultural heritage site in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Catholic_Cathedral_of_Tangier",
+      "notability": 36
+    },
+    {
+      "id": "morocco-al-massira-dam",
+      "name": "Al Massira Dam",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 32.47546,
+      "lng": -7.63756,
+      "location": "Morocco, Africa",
+      "condition": "Dam in Settat",
+      "summary": "Al Massira Dam — Dam in Settat, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Massira_Dam",
+      "notability": 39
     },
     {
       "id": "morocco-souss-massa-national-park",
@@ -1992,6 +1952,26 @@
       "notability": 49
     },
     {
+      "id": "morocco-circuit-international-automobile-moulay-el-hassan",
+      "name": "Circuit International Automobile Moulay El Hassan",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.586389,
+      "lng": -7.986111,
+      "location": "Morocco, Africa",
+      "condition": "Motorsport track in Morocco",
+      "summary": "Circuit International Automobile Moulay El Hassan — Motorsport track in Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_International_Automobile_Moulay_El_Hassan",
+      "notability": 47
+    },
+    {
       "id": "morocco-tangier-grand-stadium",
       "name": "Tangier Grand Stadium",
       "built": 2011,
@@ -2090,6 +2070,26 @@
       ],
       "location": "Morocco, Africa",
       "summary": "Al Medina Stadium — Football stadium in Rabat, Morocco."
+    },
+    {
+      "id": "morocco-hassan-ii-stadium",
+      "name": "Hassan II Stadium",
+      "built": 2028,
+      "yearDisplay": "Expected 2028",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 33.678222,
+      "lng": -7.274333,
+      "location": "Morocco, Africa",
+      "condition": "Football stadium to be built in Benslimane, Morocco will be open in 2028",
+      "summary": "Hassan II Stadium — Football stadium to be built in Benslimane, Morocco will be open in 2028.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hassan_II_Stadium",
+      "notability": 52
     }
   ]
 }

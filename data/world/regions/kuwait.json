@@ -2,7 +2,7 @@
   "slug": "kuwait",
   "name": "Kuwait",
   "nation": "Asia",
-  "tagline": "Asia · 42 Notable Landmarks",
+  "tagline": "Asia · 43 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Kuwait (Asia) in 3D.",
   "bbox": [
     46.5314,
@@ -62,47 +62,6 @@
     }
   ],
   "landmarks": [
-    {
-      "id": "kuwait-al-kuwait-sports-club-stadium",
-      "name": "Al Kuwait Sports Club Stadium",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 29.3425,
-      "lng": 47.951944,
-      "location": "Kuwait, Asia",
-      "condition": "Stadium used for many purposes",
-      "summary": "Al Kuwait Sports Club Stadium — Stadium used for many purposes in Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Kuwait_Sports_Club_Stadium",
-      "notability": 39
-    },
-    {
-      "id": "kuwait-al-salibikhaet-stadium",
-      "name": "Al Salibikhaet Stadium",
-      "aliases": "Jaber Al-Mubarak Al-Hamad Stadium",
-      "built": 2024,
-      "yearDisplay": "2024",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 29.321484,
-      "lng": 47.825471,
-      "location": "Kuwait, Asia",
-      "condition": "Stadium in Kuwait",
-      "summary": "Al Salibikhaet Stadium — Stadium in Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaber_Al-Mubarak_Al-Hamad_Stadium",
-      "notability": 31
-    },
     {
       "id": "kuwait-al-shabab-mubarak-alaiar-stadium",
       "name": "Al Shabab Mubarak Alaiar Stadium",
@@ -206,45 +165,6 @@
       "notability": 23
     },
     {
-      "id": "kuwait-bayan-palace",
-      "name": "Bayan Palace",
-      "built": 1986,
-      "yearDisplay": "1986",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 29.300556,
-      "lng": 48.031944,
-      "location": "Kuwait, Asia",
-      "condition": "Main palace of the Emir of Kuwait",
-      "summary": "Bayan Palace — Main palace of the Emir of Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayan_Palace",
-      "notability": 34
-    },
-    {
-      "id": "kuwait-fahaheel-stadium",
-      "name": "Fahaheel Stadium",
-      "aliases": "Nayef Al-Dabbous Stadium",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 29.092772,
-      "lng": 48.117592,
-      "location": "Kuwait, Asia",
-      "condition": "Stadium in Kuwait",
-      "summary": "Fahaheel Stadium — Stadium in Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nayef_Al-Dabbous_Stadium",
-      "notability": 15
-    },
-    {
       "id": "kuwait-farwaniya-stadium",
       "name": "Farwaniya Stadium",
       "built": 1850,
@@ -285,24 +205,6 @@
       "notability": 17
     },
     {
-      "id": "kuwait-jw-marriott-kuwait-city",
-      "name": "JW Marriott Kuwait City",
-      "built": 1980,
-      "yearDisplay": "1980",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 29.365,
-      "lng": 47.9675,
-      "location": "Kuwait, Asia",
-      "condition": "Hotel in Kuwait City",
-      "summary": "JW Marriott Kuwait City — Hotel in Kuwait City.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/JW_Marriott_Kuwait_City",
-      "notability": 17
-    },
-    {
       "id": "kuwait-khaitan-stadium",
       "name": "Khaitan Stadium",
       "built": 1850,
@@ -323,46 +225,6 @@
       "notability": 19
     },
     {
-      "id": "kuwait-kuwait-entertainment-city",
-      "name": "Kuwait Entertainment City",
-      "built": 1984,
-      "yearDisplay": "1984",
-      "ruinedYear": 2020,
-      "status": "gone",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 29.348,
-      "lng": 47.8166,
-      "location": "Kuwait, Asia",
-      "condition": "Amusement park in Kuwait",
-      "summary": "Kuwait Entertainment City — Amusement park in Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_Entertainment_City",
-      "notability": 28
-    },
-    {
-      "id": "kuwait-kuwait-motor-town",
-      "name": "Kuwait Motor Town",
-      "built": 2019,
-      "yearDisplay": "2019",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 28.93,
-      "lng": 48.141667,
-      "location": "Kuwait, Asia",
-      "condition": "Race track in Kuwait",
-      "summary": "Kuwait Motor Town — Race track in Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_Motor_Town",
-      "notability": 35
-    },
-    {
       "id": "kuwait-madinat-al-hareer",
       "name": "Madinat al-Hareer",
       "built": 1850,
@@ -379,25 +241,6 @@
       "summary": "Madinat al-Hareer — Planned urban area in Subiya, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Madinat_al-Hareer",
       "notability": 39
-    },
-    {
-      "id": "kuwait-our-lady-of-arabia-parish-ahmadi",
-      "name": "Our Lady of Arabia Parish, Ahmadi",
-      "aliases": "Minor Basilica of Our Lady of Arabia",
-      "built": 1956,
-      "yearDisplay": "1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 29.091944,
-      "lng": 48.0675,
-      "location": "Kuwait, Asia",
-      "condition": "Church in Kuwait",
-      "summary": "Our Lady of Arabia Parish, Ahmadi — Church in Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Minor_Basilica_of_Our_Lady_of_Arabia",
-      "notability": 25
     },
     {
       "id": "kuwait-seif-palace",
@@ -418,63 +261,6 @@
       "summary": "Seif Palace — Historical palace located in Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Seif_Palace",
       "notability": 32
-    },
-    {
-      "id": "kuwait-shaheed-park",
-      "name": "Shaheed Park",
-      "aliases": "Al Shaheed Park",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 29.37,
-      "lng": 47.994,
-      "location": "Kuwait, Asia",
-      "condition": "Largest public park in Kuwait City, first phase open in 2015",
-      "summary": "Shaheed Park — Largest public park in Kuwait City, first phase open in 2015.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Shaheed_Park",
-      "notability": 28
-    },
-    {
-      "id": "kuwait-sheikh-jaber-al-ahmad-al-sabah-causeway",
-      "name": "Sheikh Jaber al-Ahmad al-Sabah Causeway",
-      "built": 2019,
-      "yearDisplay": "2019",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 29.371186,
-      "lng": 47.910154,
-      "location": "Kuwait, Asia",
-      "condition": "Bridge in Kuwait",
-      "summary": "Sheikh Jaber al-Ahmad al-Sabah Causeway — Bridge in Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Jaber_Al-Ahmad_Al-Sabah_Causeway",
-      "notability": 39
-    },
-    {
-      "id": "kuwait-square-capital-tower",
-      "name": "Square Capital Tower",
-      "built": 2005,
-      "yearDisplay": "2005",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 29.384857,
-      "lng": 47.988659,
-      "location": "Kuwait, Asia",
-      "condition": "Skyscraper in Kuwait City, Kuwait",
-      "summary": "Square Capital Tower — Skyscraper in Kuwait City, Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Square_Capital_Tower",
-      "notability": 34
     },
     {
       "id": "kuwait-kuwait-high-point",
@@ -517,6 +303,25 @@
       "notability": 35
     },
     {
+      "id": "kuwait-our-lady-of-arabia-parish-ahmadi",
+      "name": "Our Lady of Arabia Parish, Ahmadi",
+      "aliases": "Minor Basilica of Our Lady of Arabia",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 29.091944,
+      "lng": 48.0675,
+      "location": "Kuwait, Asia",
+      "condition": "Church in Kuwait",
+      "summary": "Our Lady of Arabia Parish, Ahmadi — Church in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Minor_Basilica_of_Our_Lady_of_Arabia",
+      "notability": 25
+    },
+    {
       "id": "kuwait-holy-family-cathedral-kuwait",
       "name": "Holy Family Cathedral, Kuwait",
       "aliases": "Holy Family Co-Cathedral, Kuwait",
@@ -556,22 +361,45 @@
       "notability": 33
     },
     {
-      "id": "kuwait-kuwait-water-towers",
-      "name": "Kuwait Water Towers",
-      "built": 1976,
-      "yearDisplay": "1976",
+      "id": "kuwait-al-kuwait-sports-club-stadium",
+      "name": "Al Kuwait Sports Club Stadium",
+      "built": 1964,
+      "yearDisplay": "1964",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "themes": [],
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
-      "lat": 29.329444,
-      "lng": 47.984444,
+      "lat": 29.3425,
+      "lng": 47.951944,
       "location": "Kuwait, Asia",
-      "condition": "Water tower in Kuwait City, Kuwait",
-      "summary": "Kuwait Water Towers — Water tower in Kuwait City, Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_Water_Towers",
-      "notability": 37
+      "condition": "Stadium used for many purposes",
+      "summary": "Al Kuwait Sports Club Stadium — Stadium used for many purposes in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Kuwait_Sports_Club_Stadium",
+      "notability": 39
+    },
+    {
+      "id": "kuwait-fahaheel-stadium",
+      "name": "Fahaheel Stadium",
+      "aliases": "Nayef Al-Dabbous Stadium",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 29.092772,
+      "lng": 48.117592,
+      "location": "Kuwait, Asia",
+      "condition": "Stadium in Kuwait",
+      "summary": "Fahaheel Stadium — Stadium in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nayef_Al-Dabbous_Stadium",
+      "notability": 15
     },
     {
       "id": "kuwait-kuwait-zoo",
@@ -592,6 +420,24 @@
       "summary": "Kuwait Zoo — Zoo in Omariya, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_Zoo",
       "notability": 25
+    },
+    {
+      "id": "kuwait-kuwait-water-towers",
+      "name": "Kuwait Water Towers",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 29.329444,
+      "lng": 47.984444,
+      "location": "Kuwait, Asia",
+      "condition": "Water tower in Kuwait City, Kuwait",
+      "summary": "Kuwait Water Towers — Water tower in Kuwait City, Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_Water_Towers",
+      "notability": 37
     },
     {
       "id": "kuwait-kuwait-towers",
@@ -635,6 +481,24 @@
       "notability": 33
     },
     {
+      "id": "kuwait-jw-marriott-kuwait-city",
+      "name": "JW Marriott Kuwait City",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 29.365,
+      "lng": 47.9675,
+      "location": "Kuwait, Asia",
+      "condition": "Hotel in Kuwait City",
+      "summary": "JW Marriott Kuwait City — Hotel in Kuwait City.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/JW_Marriott_Kuwait_City",
+      "notability": 17
+    },
+    {
       "id": "kuwait-tareq-rajab-museum",
       "name": "Tareq Rajab Museum",
       "built": 1980,
@@ -673,6 +537,44 @@
       "summary": "Kuwait National Museum — National Museum in Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_National_Museum",
       "notability": 30
+    },
+    {
+      "id": "kuwait-kuwait-entertainment-city",
+      "name": "Kuwait Entertainment City",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": 2020,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 29.348,
+      "lng": 47.8166,
+      "location": "Kuwait, Asia",
+      "condition": "Amusement park in Kuwait",
+      "summary": "Kuwait Entertainment City — Amusement park in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_Entertainment_City",
+      "notability": 28
+    },
+    {
+      "id": "kuwait-bayan-palace",
+      "name": "Bayan Palace",
+      "built": 1986,
+      "yearDisplay": "1986",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 29.300556,
+      "lng": 48.031944,
+      "location": "Kuwait, Asia",
+      "condition": "Main palace of the Emir of Kuwait",
+      "summary": "Bayan Palace — Main palace of the Emir of Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bayan_Palace",
+      "notability": 34
     },
     {
       "id": "kuwait-grand-mosque",
@@ -751,26 +653,6 @@
       "notability": 20
     },
     {
-      "id": "kuwait-jaber-al-ahmad-international-stadium",
-      "name": "Jaber Al-Ahmad International Stadium",
-      "built": 2010,
-      "yearDisplay": "2006–2010",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 29.271428,
-      "lng": 47.918611,
-      "location": "Kuwait, Asia",
-      "condition": "Multi-purpose stadium in Ardiya, Kuwait City, Kuwait",
-      "summary": "Jaber Al-Ahmad International Stadium — Multi-purpose stadium in Ardiya, Kuwait City, Kuwait.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaber_Al-Ahmad_International_Stadium",
-      "notability": 49
-    },
-    {
       "id": "kuwait-360-mall",
       "name": "360 Mall",
       "built": 2009,
@@ -809,6 +691,26 @@
       "notability": 43
     },
     {
+      "id": "kuwait-jaber-al-ahmad-international-stadium",
+      "name": "Jaber Al-Ahmad International Stadium",
+      "built": 2010,
+      "yearDisplay": "2006–2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 29.271428,
+      "lng": 47.918611,
+      "location": "Kuwait, Asia",
+      "condition": "Multi-purpose stadium in Ardiya, Kuwait City, Kuwait",
+      "summary": "Jaber Al-Ahmad International Stadium — Multi-purpose stadium in Ardiya, Kuwait City, Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaber_Al-Ahmad_International_Stadium",
+      "notability": 49
+    },
+    {
       "id": "kuwait-al-hamra-tower",
       "name": "Al Hamra Tower",
       "built": 2011,
@@ -845,6 +747,27 @@
       "summary": "Siddiqa Fatima Zahra Mosque — Mosque in Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Siddiqa_Fatima_Zahra_Mosque",
       "notability": 31
+    },
+    {
+      "id": "kuwait-shaheed-park",
+      "name": "Shaheed Park",
+      "aliases": "Al Shaheed Park",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 29.37,
+      "lng": 47.994,
+      "location": "Kuwait, Asia",
+      "condition": "Largest public park in Kuwait City, first phase open in 2015",
+      "summary": "Shaheed Park — Largest public park in Kuwait City, first phase open in 2015.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Shaheed_Park",
+      "notability": 28
     },
     {
       "id": "kuwait-sheikh-jaber-al-ahmad-cultural-centre",
@@ -886,6 +809,105 @@
       "summary": "Mishref Stadium — Multi-use stadium in Mishref, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdullah_Alkhalifa_Alsabah_Stadium",
       "notability": 19
+    },
+    {
+      "id": "kuwait-kuwait-motor-town",
+      "name": "Kuwait Motor Town",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.93,
+      "lng": 48.141667,
+      "location": "Kuwait, Asia",
+      "condition": "Race track in Kuwait",
+      "summary": "Kuwait Motor Town — Race track in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuwait_Motor_Town",
+      "notability": 35
+    },
+    {
+      "id": "kuwait-sheikh-jaber-al-ahmad-al-sabah-causeway",
+      "name": "Sheikh Jaber al-Ahmad al-Sabah Causeway",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 29.371186,
+      "lng": 47.910154,
+      "location": "Kuwait, Asia",
+      "condition": "Bridge in Kuwait",
+      "summary": "Sheikh Jaber al-Ahmad al-Sabah Causeway — Bridge in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Jaber_Al-Ahmad_Al-Sabah_Causeway",
+      "notability": 39
+    },
+    {
+      "id": "kuwait-al-salibikhaet-stadium",
+      "name": "Al Salibikhaet Stadium",
+      "aliases": "Jaber Al-Mubarak Al-Hamad Stadium",
+      "built": 2024,
+      "yearDisplay": "2024",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 29.321484,
+      "lng": 47.825471,
+      "location": "Kuwait, Asia",
+      "condition": "Stadium in Kuwait",
+      "summary": "Al Salibikhaet Stadium — Stadium in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaber_Al-Mubarak_Al-Hamad_Stadium",
+      "notability": 31
+    },
+    {
+      "id": "kuwait-square-capital-tower",
+      "name": "Square Capital Tower",
+      "built": 2040,
+      "yearDisplay": "On hold",
+      "ruinedYear": null,
+      "status": "paused",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 29.384857,
+      "lng": 47.988659,
+      "location": "Kuwait, Asia",
+      "condition": "Skyscraper in Kuwait City, Kuwait",
+      "summary": "Square Capital Tower — Skyscraper in Kuwait City, Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Square_Capital_Tower",
+      "notability": 34
+    },
+    {
+      "id": "kuwait-mubarak-al-kabeer-port",
+      "name": "Mubarak Al Kabeer Port",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 29.865,
+      "lng": 48.318,
+      "location": "Kuwait, Asia",
+      "condition": "Port in Kuwait",
+      "summary": "Mubarak Al Kabeer Port — Port in Kuwait.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mubarak_Al_Kabeer_Port",
+      "notability": 30
     }
   ]
 }

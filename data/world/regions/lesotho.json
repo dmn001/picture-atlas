@@ -2,7 +2,7 @@
   "slug": "lesotho",
   "name": "Lesotho",
   "nation": "Africa",
-  "tagline": "Africa · 17 Notable Landmarks",
+  "tagline": "Africa · 18 Notable Landmarks",
   "description": "Explore 0 iconic landmarks in Lesotho (Africa) in 3D.",
   "bbox": [
     27.0569,
@@ -83,24 +83,6 @@
       "notability": 18
     },
     {
-      "id": "lesotho-katse-dam",
-      "name": "Katse Dam",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -29.337083,
-      "lng": 28.506031,
-      "location": "Lesotho, Africa",
-      "condition": "Dam",
-      "summary": "Katse Dam — Dam in Lesotho.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katse_Dam",
-      "notability": 45
-    },
-    {
       "id": "lesotho-liphofung-historical-site",
       "name": "Liphofung Historical Site",
       "built": 1850,
@@ -119,24 +101,6 @@
       "summary": "Liphofung Historical Site — Historical site in Lesotho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Liphofung_Historical_Site",
       "notability": 16
-    },
-    {
-      "id": "lesotho-mohale-dam",
-      "name": "Mohale Dam",
-      "built": 2004,
-      "yearDisplay": "2003–2004",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -29.456667,
-      "lng": 28.095833,
-      "location": "Lesotho, Africa",
-      "condition": "Concrete faced rock-fill dam in Lesotho",
-      "summary": "Mohale Dam — Concrete faced rock-fill dam in Lesotho.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohale_Dam",
-      "notability": 31
     },
     {
       "id": "lesotho-setsoto-stadium",
@@ -394,6 +358,62 @@
       "summary": "Letseng diamond mine — Maluti Mts., Mokhotlong District, Lesotho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Letseng_diamond_mine",
       "notability": 33
+    },
+    {
+      "id": "lesotho-katse-dam",
+      "name": "Katse Dam",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -29.337083,
+      "lng": 28.506031,
+      "location": "Lesotho, Africa",
+      "condition": "Dam",
+      "summary": "Katse Dam — Dam in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Katse_Dam",
+      "notability": 45
+    },
+    {
+      "id": "lesotho-mohale-dam",
+      "name": "Mohale Dam",
+      "built": 2004,
+      "yearDisplay": "2003–2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -29.456667,
+      "lng": 28.095833,
+      "location": "Lesotho, Africa",
+      "condition": "Concrete faced rock-fill dam in Lesotho",
+      "summary": "Mohale Dam — Concrete faced rock-fill dam in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohale_Dam",
+      "notability": 31
+    },
+    {
+      "id": "lesotho-polihali-dam",
+      "name": "Polihali Dam",
+      "built": 2028,
+      "yearDisplay": "Expected 2028",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -29.29,
+      "lng": 28.85,
+      "location": "Lesotho, Africa",
+      "condition": "Dam in Lesotho",
+      "summary": "Polihali Dam — Dam in Lesotho.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Polihali_Dam",
+      "notability": 26
     }
   ]
 }

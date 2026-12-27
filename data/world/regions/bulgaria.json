@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "bulgaria-perperikon",
+      "name": "Perperikon",
+      "built": -5000,
+      "yearDisplay": "5000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.714722,
+      "lng": 25.465278,
+      "location": "Bulgaria, Europe",
+      "condition": "Archaeological site in Bulgaria",
+      "summary": "Perperikon — Archaeological site in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perperikon",
+      "notability": 58
+    },
+    {
       "id": "bulgaria-solnitsata",
       "name": "Solnitsata",
       "built": -4700,
@@ -81,6 +101,26 @@
       "summary": "Solnitsata — Prehistoric town near Provadia, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Solnitsata",
       "notability": 46
+    },
+    {
+      "id": "bulgaria-varna-necropolis",
+      "name": "Varna Necropolis",
+      "built": -4569,
+      "yearDisplay": "c. 4569 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 43.213056,
+      "lng": 27.864444,
+      "location": "Bulgaria, Europe",
+      "condition": "Burial site in Bulgaria",
+      "summary": "Varna Necropolis — Burial site in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Varna_Necropolis",
+      "notability": 60
     },
     {
       "id": "bulgaria-mesembria",
@@ -103,6 +143,27 @@
       "notability": 42
     },
     {
+      "id": "bulgaria-nesebar",
+      "name": "Nesebar",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 42.659507,
+      "lng": 27.724724,
+      "location": "Bulgaria, Europe",
+      "condition": "UNESCO World Heritage Site · City in Nesebar municipality, Burgas oblast, Bulgaria",
+      "summary": "Nesebar — UNESCO World Heritage Site · City in Nesebar municipality, Burgas oblast, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nesebar",
+      "notability": 119
+    },
+    {
       "id": "bulgaria-heraclea-sintica",
       "name": "Heraclea Sintica",
       "built": -356,
@@ -121,6 +182,88 @@
       "summary": "Heraclea Sintica — Ancient city, archaeological site in southwestern Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heraclea_Sintica",
       "notability": 39
+    },
+    {
+      "id": "bulgaria-thracian-tomb-of-kazanlak",
+      "name": "Thracian Tomb of Kazanlak",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 42.625556,
+      "lng": 25.399167,
+      "location": "Bulgaria, Europe",
+      "condition": "UNESCO World Heritage Site · Vaulted-brickwork tomb in Kazanlak, Bulgaria",
+      "summary": "Thracian Tomb of Kazanlak — UNESCO World Heritage Site · Vaulted-brickwork tomb in Kazanlak, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thracian_Tomb_of_Kazanlak",
+      "notability": 96
+    },
+    {
+      "id": "bulgaria-thracian-tomb-of-aleksandrovo",
+      "name": "Thracian tomb of Aleksandrovo",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 41.979722,
+      "lng": 25.738056,
+      "location": "Bulgaria, Europe",
+      "condition": "Thracian burial mound and tomb",
+      "summary": "Thracian tomb of Aleksandrovo — Thracian burial mound and tomb in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thracian_tomb_of_Aleksandrovo",
+      "notability": 42
+    },
+    {
+      "id": "bulgaria-seuthopolis",
+      "name": "Seuthopolis",
+      "built": -315,
+      "yearDisplay": "325–315 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 42.618056,
+      "lng": 25.305556,
+      "location": "Bulgaria, Europe",
+      "condition": "Archeological site in Bulgaria",
+      "summary": "Seuthopolis — Archeological site in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seuthopolis",
+      "notability": 54
+    },
+    {
+      "id": "bulgaria-thracian-tomb-of-sveshtari",
+      "name": "Thracian Tomb of Sveshtari",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 43.744964,
+      "lng": 26.7663,
+      "location": "Bulgaria, Europe",
+      "condition": "UNESCO World Heritage Site · Tomb in Bulgaria",
+      "summary": "Thracian Tomb of Sveshtari — UNESCO World Heritage Site · Tomb in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thracian_Tomb_of_Sveshtari",
+      "notability": 95
     },
     {
       "id": "bulgaria-rock-hewn-churches-of-ivanovo",
@@ -142,6 +285,28 @@
       "summary": "Rock-hewn Churches of Ivanovo — UNESCO World Heritage Site in Ruse Province, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock-hewn_Churches_of_Ivanovo",
       "notability": 94
+    },
+    {
+      "id": "bulgaria-roman-thermae-in-varna",
+      "name": "Roman Thermae in Varna",
+      "aliases": "Roman Thermae (Varna)",
+      "built": 150,
+      "yearDisplay": "2nd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 43.2,
+      "lng": 27.918056,
+      "location": "Bulgaria, Europe",
+      "condition": "Varna's archeological site, Bulgaria",
+      "summary": "Roman Thermae in Varna — Varna's archeological site, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Thermae_(Varna)",
+      "notability": 36
     },
     {
       "id": "bulgaria-saint-george-rotunda-church",
@@ -309,6 +474,28 @@
       "notability": 42
     },
     {
+      "id": "bulgaria-holy-forty-martyrs-church",
+      "name": "Holy Forty Martyrs Church",
+      "aliases": "Holy Forty Martyrs Church, Veliko Tarnovo",
+      "built": 1230,
+      "yearDisplay": "1230",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 43.084444,
+      "lng": 25.65,
+      "location": "Bulgaria, Europe",
+      "condition": "Church in Veliko Tarnovo, Bulgaria",
+      "summary": "Holy Forty Martyrs Church — Church in Veliko Tarnovo, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Forty_Martyrs_Church,_Veliko_Tarnovo",
+      "notability": 45
+    },
+    {
       "id": "bulgaria-dzhumaya-mosque",
       "name": "Dzhumaya Mosque",
       "built": 1363,
@@ -472,46 +659,6 @@
       "notability": 38
     },
     {
-      "id": "bulgaria-alyosha-monument",
-      "name": "Alyosha Monument",
-      "aliases": "Alyosha Monument, Plovdiv",
-      "built": 1957,
-      "yearDisplay": "1957",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 42.143611,
-      "lng": 24.7375,
-      "location": "Bulgaria, Europe",
-      "condition": "11-metre-tall ferroconcrete statue of a Soviet soldier on Bunarjik Hill in Plovdiv, Bulgaria",
-      "summary": "Alyosha Monument — 11-metre-tall ferroconcrete statue of a Soviet soldier on Bunarjik Hill in Plovdiv, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alyosha_Monument,_Plovdiv",
-      "notability": 40
-    },
-    {
-      "id": "bulgaria-arena-8888-sofia",
-      "name": "Arena 8888 Sofia",
-      "aliases": "Arena Sofia",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 42.671111,
-      "lng": 23.369167,
-      "location": "Bulgaria, Europe",
-      "condition": "Multi-purpose indoor arena in Sofia, Bulgaria",
-      "summary": "Arena 8888 Sofia — Multi-purpose indoor arena in Sofia, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Sofia",
-      "notability": 46
-    },
-    {
       "id": "bulgaria-asen-s-fortress",
       "name": "Asen's Fortress",
       "built": 1850,
@@ -596,24 +743,6 @@
       "notability": 52
     },
     {
-      "id": "bulgaria-buzludzha-monument",
-      "name": "Buzludzha monument",
-      "built": 1981,
-      "yearDisplay": "1981",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 42.73581,
-      "lng": 25.39385,
-      "location": "Bulgaria, Europe",
-      "condition": "Abandoned communist monument house in Bulgaria",
-      "summary": "Buzludzha monument — Abandoned communist monument house in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buzludzha_monument",
-      "notability": 57
-    },
-    {
       "id": "bulgaria-durankulak-archaeological-complex",
       "name": "Durankulak archaeological complex",
       "aliases": "Durankulak (archaeological site)",
@@ -633,70 +762,6 @@
       "summary": "Durankulak archaeological complex — Archaeological site in Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Durankulak_(archaeological_site)",
       "notability": 44
-    },
-    {
-      "id": "bulgaria-georgi-asparuhov-stadium",
-      "name": "Georgi Asparuhov Stadium",
-      "aliases": "Stadion Georgi Asparuhov",
-      "built": 1963,
-      "yearDisplay": "1963",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 42.705467,
-      "lng": 23.363197,
-      "location": "Bulgaria, Europe",
-      "condition": "Football stadium in Sofia, Bulgaria, and home ground of PFC Levski Sofia",
-      "summary": "Georgi Asparuhov Stadium — Football stadium in Sofia, Bulgaria, and home ground of PFC Levski Sofia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Georgi_Asparuhov",
-      "notability": 49
-    },
-    {
-      "id": "bulgaria-holy-forty-martyrs-church",
-      "name": "Holy Forty Martyrs Church",
-      "aliases": "Holy Forty Martyrs Church, Veliko Tarnovo",
-      "built": 1230,
-      "yearDisplay": "1230",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 43.084444,
-      "lng": 25.65,
-      "location": "Bulgaria, Europe",
-      "condition": "Church in Veliko Tarnovo, Bulgaria",
-      "summary": "Holy Forty Martyrs Church — Church in Veliko Tarnovo, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Forty_Martyrs_Church,_Veliko_Tarnovo",
-      "notability": 45
-    },
-    {
-      "id": "bulgaria-lions-bridge",
-      "name": "Lions' Bridge",
-      "aliases": "Lions' Bridge, Sofia",
-      "built": 1891,
-      "yearDisplay": "1891",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 42.705,
-      "lng": 23.323889,
-      "location": "Bulgaria, Europe",
-      "condition": "Bridge over the Vladaya River in the centre of Sofia, the capital of Bulgaria",
-      "summary": "Lions' Bridge — Bridge over the Vladaya River in the centre of Sofia, the capital of Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lions'_Bridge,_Sofia",
-      "notability": 37
     },
     {
       "id": "bulgaria-magura-cave",
@@ -741,27 +806,6 @@
       "notability": 43
     },
     {
-      "id": "bulgaria-nesebar",
-      "name": "Nesebar",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 42.659507,
-      "lng": 27.724724,
-      "location": "Bulgaria, Europe",
-      "condition": "UNESCO World Heritage Site · City in Nesebar municipality, Burgas oblast, Bulgaria",
-      "summary": "Nesebar — UNESCO World Heritage Site · City in Nesebar municipality, Burgas oblast, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nesebar",
-      "notability": 119
-    },
-    {
       "id": "bulgaria-nicopolis-ad-istrum",
       "name": "Nicopolis ad Istrum",
       "built": 1850,
@@ -780,69 +824,6 @@
       "summary": "Nicopolis ad Istrum — Ancient Roman city in Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicopolis_ad_Istrum",
       "notability": 52
-    },
-    {
-      "id": "bulgaria-ovcha-kupel-stadium",
-      "name": "Ovcha Kupel Stadium",
-      "aliases": "Stadion Aleksandar Shalamanov",
-      "built": 1958,
-      "yearDisplay": "1958",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 42.675361,
-      "lng": 23.272028,
-      "location": "Bulgaria, Europe",
-      "condition": "Stadium in Sofia, Bulgaria",
-      "summary": "Ovcha Kupel Stadium — Stadium in Sofia, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Aleksandar_Shalamanov",
-      "notability": 40
-    },
-    {
-      "id": "bulgaria-perperikon",
-      "name": "Perperikon",
-      "built": -5000,
-      "yearDisplay": "5000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 41.714722,
-      "lng": 25.465278,
-      "location": "Bulgaria, Europe",
-      "condition": "Archaeological site in Bulgaria",
-      "summary": "Perperikon — Archaeological site in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Perperikon",
-      "notability": 58
-    },
-    {
-      "id": "bulgaria-roman-thermae-in-varna",
-      "name": "Roman Thermae in Varna",
-      "aliases": "Roman Thermae (Varna)",
-      "built": 150,
-      "yearDisplay": "2nd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 43.2,
-      "lng": 27.918056,
-      "location": "Bulgaria, Europe",
-      "condition": "Varna's archeological site, Bulgaria",
-      "summary": "Roman Thermae in Varna — Varna's archeological site, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Thermae_(Varna)",
-      "notability": 36
     },
     {
       "id": "bulgaria-serdica",
@@ -865,106 +846,6 @@
       "notability": 43
     },
     {
-      "id": "bulgaria-seuthopolis",
-      "name": "Seuthopolis",
-      "built": -315,
-      "yearDisplay": "325–315 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 42.618056,
-      "lng": 25.305556,
-      "location": "Bulgaria, Europe",
-      "condition": "Archeological site in Bulgaria",
-      "summary": "Seuthopolis — Archeological site in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Seuthopolis",
-      "notability": 54
-    },
-    {
-      "id": "bulgaria-sky-fort",
-      "name": "Sky Fort",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 42.6464,
-      "lng": 23.3958,
-      "location": "Bulgaria, Europe",
-      "condition": "Office building in Sofia (under construction)",
-      "summary": "Sky Fort — Office building in Sofia (under construction) in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sky_Fort",
-      "notability": 37
-    },
-    {
-      "id": "bulgaria-thracian-tomb-of-kazanlak",
-      "name": "Thracian Tomb of Kazanlak",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 42.625556,
-      "lng": 25.399167,
-      "location": "Bulgaria, Europe",
-      "condition": "UNESCO World Heritage Site · Vaulted-brickwork tomb in Kazanlak, Bulgaria",
-      "summary": "Thracian Tomb of Kazanlak — UNESCO World Heritage Site · Vaulted-brickwork tomb in Kazanlak, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thracian_Tomb_of_Kazanlak",
-      "notability": 96
-    },
-    {
-      "id": "bulgaria-thracian-tomb-of-sveshtari",
-      "name": "Thracian Tomb of Sveshtari",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 43.744964,
-      "lng": 26.7663,
-      "location": "Bulgaria, Europe",
-      "condition": "UNESCO World Heritage Site · Tomb in Bulgaria",
-      "summary": "Thracian Tomb of Sveshtari — UNESCO World Heritage Site · Tomb in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thracian_Tomb_of_Sveshtari",
-      "notability": 95
-    },
-    {
-      "id": "bulgaria-thracian-tomb-of-aleksandrovo",
-      "name": "Thracian tomb of Aleksandrovo",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 41.979722,
-      "lng": 25.738056,
-      "location": "Bulgaria, Europe",
-      "condition": "Thracian burial mound and tomb",
-      "summary": "Thracian tomb of Aleksandrovo — Thracian burial mound and tomb in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thracian_tomb_of_Aleksandrovo",
-      "notability": 42
-    },
-    {
       "id": "bulgaria-tsarevets",
       "name": "Tsarevets",
       "built": 1850,
@@ -984,26 +865,6 @@
       "summary": "Tsarevets — Medieval stronghold in northern Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsarevets_(fortress)",
       "notability": 55
-    },
-    {
-      "id": "bulgaria-varna-necropolis",
-      "name": "Varna Necropolis",
-      "built": -4569,
-      "yearDisplay": "c. 4569 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 43.213056,
-      "lng": 27.864444,
-      "location": "Bulgaria, Europe",
-      "condition": "Burial site in Bulgaria",
-      "summary": "Varna Necropolis — Burial site in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Varna_Necropolis",
-      "notability": 60
     },
     {
       "id": "bulgaria-cathedral-of-st-louis",
@@ -1067,25 +928,25 @@
       "notability": 45
     },
     {
-      "id": "bulgaria-alexander-nevsky-cathedral",
-      "name": "Alexander Nevsky Cathedral",
-      "aliases": "Saint Alexander Nevsky Cathedral, Sofia",
-      "built": 1912,
-      "yearDisplay": "1882–1912",
+      "id": "bulgaria-lions-bridge",
+      "name": "Lions' Bridge",
+      "aliases": "Lions' Bridge, Sofia",
+      "built": 1891,
+      "yearDisplay": "1891",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "engineering",
       "themes": [
-        "attraction"
+        "historic"
       ],
       "era": "industrial",
-      "lat": 42.695839,
-      "lng": 23.332969,
+      "lat": 42.705,
+      "lng": 23.323889,
       "location": "Bulgaria, Europe",
-      "condition": "Bulgarian Orthodox cathedral in Sofia, Bulgaria",
-      "summary": "Alexander Nevsky Cathedral — Bulgarian Orthodox cathedral in Sofia, Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Alexander_Nevsky_Cathedral,_Sofia",
-      "notability": 86
+      "condition": "Bridge over the Vladaya River in the centre of Sofia, the capital of Bulgaria",
+      "summary": "Lions' Bridge — Bridge over the Vladaya River in the centre of Sofia, the capital of Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lions'_Bridge,_Sofia",
+      "notability": 37
     },
     {
       "id": "bulgaria-euxinograd",
@@ -1128,24 +989,6 @@
       "summary": "National Archaeological Museum, Bulgaria — Archaeological museum in Sofia, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Archaeological_Museum,_Bulgaria",
       "notability": 47
-    },
-    {
-      "id": "bulgaria-danube-bridge",
-      "name": "Danube Bridge",
-      "built": 1954,
-      "yearDisplay": "1895–1954",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 43.8875,
-      "lng": 26.007222,
-      "location": "Bulgaria, Europe",
-      "condition": "Road–rail bridge over the Danube river",
-      "summary": "Danube Bridge — Road–rail bridge over the Danube river in Bulgaria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Danube_Bridge",
-      "notability": 61
     },
     {
       "id": "bulgaria-battenberg-mausoleum",
@@ -1243,6 +1086,27 @@
       "summary": "Central Synagogue of Sofia — Sephardic Jewish congregation and synagogue in Sofia, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sofia_Synagogue",
       "notability": 48
+    },
+    {
+      "id": "bulgaria-alexander-nevsky-cathedral",
+      "name": "Alexander Nevsky Cathedral",
+      "aliases": "Saint Alexander Nevsky Cathedral, Sofia",
+      "built": 1912,
+      "yearDisplay": "1882–1912",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.695839,
+      "lng": 23.332969,
+      "location": "Bulgaria, Europe",
+      "condition": "Bulgarian Orthodox cathedral in Sofia, Bulgaria",
+      "summary": "Alexander Nevsky Cathedral — Bulgarian Orthodox cathedral in Sofia, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Alexander_Nevsky_Cathedral,_Sofia",
+      "notability": 86
     },
     {
       "id": "bulgaria-vrana-palace",
@@ -1812,6 +1676,24 @@
       "notability": 66
     },
     {
+      "id": "bulgaria-danube-bridge",
+      "name": "Danube Bridge",
+      "built": 1954,
+      "yearDisplay": "1895–1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 43.8875,
+      "lng": 26.007222,
+      "location": "Bulgaria, Europe",
+      "condition": "Road–rail bridge over the Danube river",
+      "summary": "Danube Bridge — Road–rail bridge over the Danube river in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Danube_Bridge",
+      "notability": 61
+    },
+    {
       "id": "bulgaria-monument-to-the-soviet-army",
       "name": "Monument to the Soviet Army",
       "aliases": "Monument to the Soviet Army, Sofia",
@@ -1829,6 +1711,46 @@
       "summary": "Monument to the Soviet Army — Monument located in Sofia, the capital of Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_the_Soviet_Army,_Sofia",
       "notability": 37
+    },
+    {
+      "id": "bulgaria-alyosha-monument",
+      "name": "Alyosha Monument",
+      "aliases": "Alyosha Monument, Plovdiv",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 42.143611,
+      "lng": 24.7375,
+      "location": "Bulgaria, Europe",
+      "condition": "11-metre-tall ferroconcrete statue of a Soviet soldier on Bunarjik Hill in Plovdiv, Bulgaria",
+      "summary": "Alyosha Monument — 11-metre-tall ferroconcrete statue of a Soviet soldier on Bunarjik Hill in Plovdiv, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Alyosha_Monument,_Plovdiv",
+      "notability": 40
+    },
+    {
+      "id": "bulgaria-ovcha-kupel-stadium",
+      "name": "Ovcha Kupel Stadium",
+      "aliases": "Stadion Aleksandar Shalamanov",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 42.675361,
+      "lng": 23.272028,
+      "location": "Bulgaria, Europe",
+      "condition": "Stadium in Sofia, Bulgaria",
+      "summary": "Ovcha Kupel Stadium — Stadium in Sofia, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Aleksandar_Shalamanov",
+      "notability": 40
     },
     {
       "id": "bulgaria-hristo-botev-stadium",
@@ -1871,6 +1793,27 @@
       "summary": "Pirin National Park — UNESCO World Heritage Site · National park in Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pirin_National_Park",
       "notability": 103
+    },
+    {
+      "id": "bulgaria-georgi-asparuhov-stadium",
+      "name": "Georgi Asparuhov Stadium",
+      "aliases": "Stadion Georgi Asparuhov",
+      "built": 1963,
+      "yearDisplay": "1963",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 42.705467,
+      "lng": 23.363197,
+      "location": "Bulgaria, Europe",
+      "condition": "Football stadium in Sofia, Bulgaria, and home ground of PFC Levski Sofia",
+      "summary": "Georgi Asparuhov Stadium — Football stadium in Sofia, Bulgaria, and home ground of PFC Levski Sofia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Georgi_Asparuhov",
+      "notability": 49
     },
     {
       "id": "bulgaria-balgarska-armia-stadium",
@@ -1933,6 +1876,24 @@
       "summary": "National History Museum — Museum in Sofia, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Historical_Museum,_Bulgaria",
       "notability": 46
+    },
+    {
+      "id": "bulgaria-buzludzha-monument",
+      "name": "Buzludzha monument",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 42.73581,
+      "lng": 25.39385,
+      "location": "Bulgaria, Europe",
+      "condition": "Abandoned communist monument house in Bulgaria",
+      "summary": "Buzludzha monument — Abandoned communist monument house in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Buzludzha_monument",
+      "notability": 57
     },
     {
       "id": "bulgaria-national-palace-of-culture",
@@ -2071,6 +2032,27 @@
       "notability": 39
     },
     {
+      "id": "bulgaria-arena-8888-sofia",
+      "name": "Arena 8888 Sofia",
+      "aliases": "Arena Sofia",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 42.671111,
+      "lng": 23.369167,
+      "location": "Bulgaria, Europe",
+      "condition": "Multi-purpose indoor arena in Sofia, Bulgaria",
+      "summary": "Arena 8888 Sofia — Multi-purpose indoor arena in Sofia, Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Sofia",
+      "notability": 46
+    },
+    {
       "id": "bulgaria-huvepharma-arena",
       "name": "Huvepharma Arena",
       "built": 2011,
@@ -2089,6 +2071,26 @@
       "summary": "Huvepharma Arena — Multi-purpose stadium in Razgrad, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Huvepharma_Arena",
       "notability": 50
+    },
+    {
+      "id": "bulgaria-sky-fort",
+      "name": "Sky Fort",
+      "built": 2040,
+      "yearDisplay": "Under construction",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 42.6464,
+      "lng": 23.3958,
+      "location": "Bulgaria, Europe",
+      "condition": "Office building in Sofia (under construction)",
+      "summary": "Sky Fort — Office building in Sofia (under construction) in Bulgaria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sky_Fort",
+      "notability": 37
     }
   ]
 }

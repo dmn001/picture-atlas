@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "hawaii-kamakahonu",
+      "name": "Kamakahonu",
+      "built": 1812,
+      "yearDisplay": "1812",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 19.639006,
+      "lng": -155.997586,
+      "location": "Hawaii, West",
+      "condition": "Historic Place in Hawaii County, Hawaii",
+      "summary": "Kamakahonu — Historic Place in Hawaii County, Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamakahonu",
+      "notability": 41
+    },
+    {
       "id": "hawaii-russian-fort-elizabeth",
       "name": "Russian Fort Elizabeth",
       "built": 1816,
@@ -143,102 +163,6 @@
       "notability": 52
     },
     {
-      "id": "hawaii-ala-moana-center",
-      "name": "Ala Moana Center",
-      "built": 1959,
-      "yearDisplay": "1959",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 21.291111,
-      "lng": -157.843611,
-      "location": "Hawaii, West",
-      "condition": "World's largest open-air shopping center, located in Honolulu, Hawaii, United States",
-      "summary": "Ala Moana Center — World's largest open-air shopping center, located in Honolulu, Hawaii, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ala_Moana_Center",
-      "notability": 39
-    },
-    {
-      "id": "hawaii-aliiolani-hale",
-      "name": "Aliiolani Hale",
-      "built": 1874,
-      "yearDisplay": "1871–1874",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 21.305278,
-      "lng": -157.86,
-      "location": "Hawaii, West",
-      "condition": "United States historic place",
-      "summary": "Aliiolani Hale — United States historic place.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aliʻiōlani_Hale",
-      "notability": 44
-    },
-    {
-      "id": "hawaii-aloha-stadium",
-      "name": "Aloha Stadium",
-      "built": 1975,
-      "yearDisplay": "1975",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 21.372778,
-      "lng": -157.93,
-      "location": "Hawaii, West",
-      "condition": "Multi-purpose stadium located in Halawa, Hawaii; the largest stadium in Hawaii",
-      "summary": "Aloha Stadium — Multi-purpose stadium located in Halawa, Hawaii; the largest stadium in Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aloha_Stadium",
-      "notability": 54
-    },
-    {
-      "id": "hawaii-coco-palms-resort",
-      "name": "Coco Palms Resort",
-      "built": 1953,
-      "yearDisplay": "1953",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 22.0493,
-      "lng": -159.336,
-      "location": "Hawaii, West",
-      "condition": "Resort hotel in Wailuā, Kauaʻi, Hawaiʻi",
-      "summary": "Coco Palms Resort — Resort hotel in Wailuā, Kauaʻi, Hawaiʻi, Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coco_Palms_Resort",
-      "notability": 41
-    },
-    {
-      "id": "hawaii-haleakal-observatory",
-      "name": "Haleakalā Observatory",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 20.7083,
-      "lng": -156.2571,
-      "location": "Hawaii, West",
-      "condition": "First astronomical research observatory in Hawai'i",
-      "summary": "Haleakalā Observatory — First astronomical research observatory in Hawai'i, Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haleakalā_Observatory",
-      "notability": 46
-    },
-    {
       "id": "hawaii-ka-lae",
       "name": "Ka Lae",
       "built": 1850,
@@ -258,47 +182,6 @@
       "summary": "Ka Lae — Historic Place in Hawaii County, Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ka_Lae",
       "notability": 45
-    },
-    {
-      "id": "hawaii-kamakahonu",
-      "name": "Kamakahonu",
-      "built": 1812,
-      "yearDisplay": "1812",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 19.639006,
-      "lng": -155.997586,
-      "location": "Hawaii, West",
-      "condition": "Historic Place in Hawaii County, Hawaii",
-      "summary": "Kamakahonu — Historic Place in Hawaii County, Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamakahonu",
-      "notability": 41
-    },
-    {
-      "id": "hawaii-n-pali-coast-state-park",
-      "name": "Nā Pali Coast State Park",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "industrial",
-      "lat": 22.183333,
-      "lng": -159.641667,
-      "location": "Hawaii, West",
-      "condition": "State park in Hawaii, United States",
-      "summary": "Nā Pali Coast State Park — State park in Hawaii, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nā_Pali_Coast_State_Park",
-      "notability": 40
     },
     {
       "id": "hawaii-royal-mausoleum-of-hawaii",
@@ -322,105 +205,24 @@
       "notability": 41
     },
     {
-      "id": "hawaii-thirty-meter-telescope",
-      "name": "Thirty Meter Telescope",
-      "built": 2014,
-      "yearDisplay": "2014",
+      "id": "hawaii-aliiolani-hale",
+      "name": "Aliiolani Hale",
+      "built": 1874,
+      "yearDisplay": "1871–1874",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 19.8327,
-      "lng": -155.4816,
-      "location": "Hawaii, West",
-      "condition": "Future observatory in the United States",
-      "summary": "Thirty Meter Telescope — Future observatory in Hawaii, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thirty_Meter_Telescope",
-      "notability": 57
-    },
-    {
-      "id": "hawaii-uss-arizona",
-      "name": "USS Arizona",
-      "built": 1916,
-      "yearDisplay": "1916",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
+      "category": "estate",
       "themes": [
-        "historic",
-        "attraction"
+        "historic"
       ],
-      "era": "industrial",
-      "lat": 21.364775,
-      "lng": -157.950112,
+      "era": "frontier",
+      "lat": 21.305278,
+      "lng": -157.86,
       "location": "Hawaii, West",
-      "condition": "1915 Pennsylvania-class battleship",
-      "summary": "USS Arizona — 1915 Pennsylvania-class battleship in Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Arizona",
-      "notability": 92
-    },
-    {
-      "id": "hawaii-uss-bowfin",
-      "name": "USS Bowfin",
-      "built": 1942,
-      "yearDisplay": "1942",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 21.368692,
-      "lng": -157.939419,
-      "location": "Hawaii, West",
-      "condition": "1942 Balao-class submarine",
-      "summary": "USS Bowfin — 1942 Balao-class submarine in Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Bowfin",
-      "notability": 56
-    },
-    {
-      "id": "hawaii-uss-missouri",
-      "name": "USS Missouri",
-      "built": 1944,
-      "yearDisplay": "1944",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 21.362222,
-      "lng": -157.953333,
-      "location": "Hawaii, West",
-      "condition": "1944 Iowa-class battleship",
-      "summary": "USS Missouri — 1944 Iowa-class battleship in Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Missouri_(BB-63)",
-      "notability": 100
-    },
-    {
-      "id": "hawaii-w-m-keck-observatory",
-      "name": "W. M. Keck Observatory",
-      "built": 1993,
-      "yearDisplay": "1993",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 19.8263,
-      "lng": -155.47441,
-      "location": "Hawaii, West",
-      "condition": "Astronomical observatory located in Hawaii",
-      "summary": "W. M. Keck Observatory — Astronomical observatory located in Hawaii.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/W._M._Keck_Observatory",
-      "notability": 80
+      "condition": "United States historic place",
+      "summary": "Aliiolani Hale — United States historic place.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aliʻiōlani_Hale",
+      "notability": 44
     },
     {
       "id": "hawaii-iolani-palace",
@@ -505,6 +307,27 @@
       "notability": 38
     },
     {
+      "id": "hawaii-uss-arizona",
+      "name": "USS Arizona",
+      "built": 1916,
+      "yearDisplay": "1916",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 21.364775,
+      "lng": -157.950112,
+      "location": "Hawaii, West",
+      "condition": "1915 Pennsylvania-class battleship",
+      "summary": "USS Arizona — 1915 Pennsylvania-class battleship in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Arizona",
+      "notability": 92
+    },
+    {
       "id": "hawaii-hawai-i-volcanoes-national-park",
       "name": "Hawaiʻi Volcanoes National Park",
       "built": 1916,
@@ -567,6 +390,48 @@
       "notability": 45
     },
     {
+      "id": "hawaii-uss-bowfin",
+      "name": "USS Bowfin",
+      "built": 1942,
+      "yearDisplay": "1942",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 21.368692,
+      "lng": -157.939419,
+      "location": "Hawaii, West",
+      "condition": "1942 Balao-class submarine",
+      "summary": "USS Bowfin — 1942 Balao-class submarine in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Bowfin",
+      "notability": 56
+    },
+    {
+      "id": "hawaii-uss-missouri",
+      "name": "USS Missouri",
+      "built": 1944,
+      "yearDisplay": "1944",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 21.362222,
+      "lng": -157.953333,
+      "location": "Hawaii, West",
+      "condition": "1944 Iowa-class battleship",
+      "summary": "USS Missouri — 1944 Iowa-class battleship in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Missouri_(BB-63)",
+      "notability": 100
+    },
+    {
       "id": "hawaii-national-memorial-cemetery-of-the-pacific",
       "name": "National Memorial Cemetery of the Pacific",
       "built": 1949,
@@ -585,6 +450,27 @@
       "summary": "National Memorial Cemetery of the Pacific — National cemetery in Honolulu, Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Memorial_Cemetery_of_the_Pacific",
       "notability": 46
+    },
+    {
+      "id": "hawaii-n-pali-coast-state-park",
+      "name": "Nā Pali Coast State Park",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 22.183333,
+      "lng": -159.641667,
+      "location": "Hawaii, West",
+      "condition": "State park in Hawaii, United States",
+      "summary": "Nā Pali Coast State Park — State park in Hawaii, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nā_Pali_Coast_State_Park",
+      "notability": 40
     },
     {
       "id": "hawaii-diamond-head",
@@ -888,6 +774,24 @@
       "notability": 41
     },
     {
+      "id": "hawaii-coco-palms-resort",
+      "name": "Coco Palms Resort",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 22.0493,
+      "lng": -159.336,
+      "location": "Hawaii, West",
+      "condition": "Resort hotel in Wailuā, Kauaʻi, Hawaiʻi",
+      "summary": "Coco Palms Resort — Resort hotel in Wailuā, Kauaʻi, Hawaiʻi, Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coco_Palms_Resort",
+      "notability": 41
+    },
+    {
       "id": "hawaii-hilton-hawaiian-village",
       "name": "Hilton Hawaiian Village",
       "built": 1957,
@@ -904,6 +808,44 @@
       "summary": "Hilton Hawaiian Village — Largest beachfront resort in Hawaii, located on 22 acres in Waikīkī, Honolulu, Hawaii, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hilton_Hawaiian_Village",
       "notability": 41
+    },
+    {
+      "id": "hawaii-ala-moana-center",
+      "name": "Ala Moana Center",
+      "built": 1959,
+      "yearDisplay": "1959",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 21.291111,
+      "lng": -157.843611,
+      "location": "Hawaii, West",
+      "condition": "World's largest open-air shopping center, located in Honolulu, Hawaii, United States",
+      "summary": "Ala Moana Center — World's largest open-air shopping center, located in Honolulu, Hawaii, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ala_Moana_Center",
+      "notability": 39
+    },
+    {
+      "id": "hawaii-haleakal-observatory",
+      "name": "Haleakalā Observatory",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 20.7083,
+      "lng": -156.2571,
+      "location": "Hawaii, West",
+      "condition": "First astronomical research observatory in Hawai'i",
+      "summary": "Haleakalā Observatory — First astronomical research observatory in Hawai'i, Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haleakalā_Observatory",
+      "notability": 46
     },
     {
       "id": "hawaii-haleakal-national-park",
@@ -964,6 +906,26 @@
       "notability": 48
     },
     {
+      "id": "hawaii-aloha-stadium",
+      "name": "Aloha Stadium",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 21.372778,
+      "lng": -157.93,
+      "location": "Hawaii, West",
+      "condition": "Multi-purpose stadium located in Halawa, Hawaii; the largest stadium in Hawaii",
+      "summary": "Aloha Stadium — Multi-purpose stadium located in Halawa, Hawaii; the largest stadium in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aloha_Stadium",
+      "notability": 54
+    },
+    {
       "id": "hawaii-canada-france-hawaii-telescope",
       "name": "Canada–France–Hawaii Telescope",
       "built": 1979,
@@ -980,6 +942,26 @@
       "summary": "Canada–France–Hawaii Telescope — Observatory in Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Canada–France–Hawaii_Telescope",
       "notability": 48
+    },
+    {
+      "id": "hawaii-w-m-keck-observatory",
+      "name": "W. M. Keck Observatory",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 19.8263,
+      "lng": -155.47441,
+      "location": "Hawaii, West",
+      "condition": "Astronomical observatory located in Hawaii",
+      "summary": "W. M. Keck Observatory — Astronomical observatory located in Hawaii.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/W._M._Keck_Observatory",
+      "notability": 80
     },
     {
       "id": "hawaii-first-hawaiian-center",
@@ -1052,6 +1034,26 @@
       "summary": "Aulani — A Disney Resort and Spa in Ko Olina, Oahu, Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aulani",
       "notability": 39
+    },
+    {
+      "id": "hawaii-thirty-meter-telescope",
+      "name": "Thirty Meter Telescope",
+      "built": 2040,
+      "yearDisplay": "Planned",
+      "ruinedYear": null,
+      "status": "planned",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 19.8327,
+      "lng": -155.4816,
+      "location": "Hawaii, West",
+      "condition": "Future observatory in the United States",
+      "summary": "Thirty Meter Telescope — Future observatory in Hawaii, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Thirty_Meter_Telescope",
+      "notability": 57
     }
   ]
 }

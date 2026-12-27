@@ -2,7 +2,7 @@
   "slug": "liaoning",
   "name": "Liaoning",
   "nation": "Northeast China",
-  "tagline": "Northeast China · 30 Notable Landmarks",
+  "tagline": "Northeast China · 33 Notable Landmarks",
   "bbox": [
     118.8476,
     38.7209,
@@ -121,63 +121,6 @@
       "summary": "Benxihu Colliery — Historic mine in Liaoning, China."
     },
     {
-      "id": "liaoning-dalian-eton-center",
-      "name": "Dalian Eton Center",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 38.9175,
-      "lng": 121.624444,
-      "condition": "Skyscraper complex in Dalian, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eton_Place_Dalian",
-      "notability": 37,
-      "themes": [],
-      "aliases": "Eton Place Dalian",
-      "location": "Liaoning, Northeast China",
-      "summary": "Dalian Eton Center — Skyscraper complex in Dalian, Liaoning, China."
-    },
-    {
-      "id": "liaoning-dalian-greenland-center",
-      "name": "Dalian Greenland Center",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 38.926559,
-      "lng": 121.66687,
-      "condition": "Skyscraper in Dalian, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_Greenland_Center",
-      "notability": 32,
-      "themes": [],
-      "location": "Liaoning, Northeast China",
-      "summary": "Dalian Greenland Center — Skyscraper in Dalian, Liaoning, China."
-    },
-    {
-      "id": "liaoning-dalian-suoyuwan-football-stadium",
-      "name": "Dalian Suoyuwan Football Stadium",
-      "built": 2023,
-      "yearDisplay": "2023",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 38.951342,
-      "lng": 121.61985,
-      "condition": "Football stadium in Dalian, Liaoning, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_Suoyuwan_Football_Stadium",
-      "notability": 44,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Liaoning, Northeast China",
-      "summary": "Dalian Suoyuwan Football Stadium — Football stadium in Dalian, Liaoning, China."
-    },
-    {
       "id": "liaoning-fuling-tomb",
       "name": "Fuling Tomb",
       "built": 1850,
@@ -197,26 +140,6 @@
       "aliases": "Fuling Mausoleum",
       "location": "Liaoning, Northeast China",
       "summary": "Fuling Tomb — Tomb of Nurhachi in Shenyang, Liaoning, China."
-    },
-    {
-      "id": "liaoning-fushun-war-criminals-management-centre",
-      "name": "Fushun War Criminals Management Centre",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 41.883889,
-      "lng": 123.901389,
-      "condition": "Prison in Liaoning, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushun_War_Criminals_Management_Centre",
-      "notability": 44,
-      "themes": [
-        "historic"
-      ],
-      "location": "Liaoning, Northeast China",
-      "summary": "Fushun War Criminals Management Centre — Prison in Liaoning, China."
     },
     {
       "id": "liaoning-hetu-ala-city",
@@ -299,26 +222,6 @@
       "summary": "Niuheliang — Archaeological site in Liaoning, China."
     },
     {
-      "id": "liaoning-shenyang-railway-station",
-      "name": "Shenyang railway station",
-      "built": 1899,
-      "yearDisplay": "1899",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 41.7921,
-      "lng": 123.3885,
-      "condition": "Railway station in Shenyang, China (for metro station, see Q11138985)",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shenyang_railway_station",
-      "notability": 34,
-      "themes": [
-        "historic"
-      ],
-      "location": "Liaoning, Northeast China",
-      "summary": "Shenyang railway station — Railway station in Shenyang, China (for metro station, see Q11138985)."
-    },
-    {
       "id": "liaoning-tiexi-new-district-sports-center",
       "name": "Tiexi New District Sports Center",
       "built": 1850,
@@ -362,24 +265,24 @@
       "summary": "Wunü Mountain — Mountain in Liaoning, People's Republic of China."
     },
     {
-      "id": "liaoning-zhao-mausoleum-q8189796",
-      "name": "Zhao Mausoleum",
-      "built": 1928,
-      "yearDisplay": "1928",
+      "id": "liaoning-shenyang-railway-station",
+      "name": "Shenyang railway station",
+      "built": 1899,
+      "yearDisplay": "1899",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "era": "industrial",
-      "lat": 41.85038,
-      "lng": 123.4213,
-      "condition": "Tomb of the second Qing emperor, Huang Taji, and his empress Xiaoduanwen Borjite in Liaoning, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)",
-      "notability": 41,
+      "lat": 41.7921,
+      "lng": 123.3885,
+      "condition": "Railway station in Shenyang, China (for metro station, see Q11138985)",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shenyang_railway_station",
+      "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Liaoning, Northeast China",
-      "summary": "Zhao Mausoleum — Tomb of the second Qing emperor, Huang Taji, and his empress Xiaoduanwen Borjite in Liaoning, China."
+      "summary": "Shenyang railway station — Railway station in Shenyang, China (for metro station, see Q11138985)."
     },
     {
       "id": "liaoning-dalian-railway-station",
@@ -439,6 +342,46 @@
       "aliases": "Sacred Heart of Jesus Cathedral, Shenyang",
       "location": "Liaoning, Northeast China",
       "summary": "Sacred Heart Cathedral of Shenyang — Church building in Sacred Heart Cathedral of Shenyang, Liaoning, China."
+    },
+    {
+      "id": "liaoning-zhao-mausoleum-q8189796",
+      "name": "Zhao Mausoleum",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.85038,
+      "lng": 123.4213,
+      "condition": "Tomb of the second Qing emperor, Huang Taji, and his empress Xiaoduanwen Borjite in Liaoning, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)",
+      "notability": 41,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liaoning, Northeast China",
+      "summary": "Zhao Mausoleum — Tomb of the second Qing emperor, Huang Taji, and his empress Xiaoduanwen Borjite in Liaoning, China."
+    },
+    {
+      "id": "liaoning-fushun-war-criminals-management-centre",
+      "name": "Fushun War Criminals Management Centre",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 41.883889,
+      "lng": 123.901389,
+      "condition": "Prison in Liaoning, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fushun_War_Criminals_Management_Centre",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "location": "Liaoning, Northeast China",
+      "summary": "Fushun War Criminals Management Centre — Prison in Liaoning, China."
     },
     {
       "id": "liaoning-sino-korean-friendship-bridge",
@@ -580,6 +523,25 @@
       "summary": "Dalian Sports Center — Sports venue in Dalian, Liaoning, China."
     },
     {
+      "id": "liaoning-dalian-eton-center",
+      "name": "Dalian Eton Center",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 38.9175,
+      "lng": 121.624444,
+      "condition": "Skyscraper complex in Dalian, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eton_Place_Dalian",
+      "notability": 37,
+      "themes": [],
+      "aliases": "Eton Place Dalian",
+      "location": "Liaoning, Northeast China",
+      "summary": "Dalian Eton Center — Skyscraper complex in Dalian, Liaoning, China."
+    },
+    {
       "id": "liaoning-forum-66",
       "name": "Forum 66",
       "built": 2015,
@@ -614,6 +576,106 @@
       "themes": [],
       "location": "Liaoning, Northeast China",
       "summary": "Dalian International Trade Center — Supertall skyscraper in Dalian, Liaoning, China."
+    },
+    {
+      "id": "liaoning-dalian-suoyuwan-football-stadium",
+      "name": "Dalian Suoyuwan Football Stadium",
+      "built": 2023,
+      "yearDisplay": "2023",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.951342,
+      "lng": 121.61985,
+      "condition": "Football stadium in Dalian, Liaoning, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_Suoyuwan_Football_Stadium",
+      "notability": 44,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Liaoning, Northeast China",
+      "summary": "Dalian Suoyuwan Football Stadium — Football stadium in Dalian, Liaoning, China."
+    },
+    {
+      "id": "liaoning-baoneng-shenyang-global-financial-center",
+      "name": "Baoneng Shenyang Global Financial Center",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 41.779,
+      "lng": 123.4348,
+      "location": "Liaoning, Northeast China",
+      "condition": "Building in Shenyang, China",
+      "summary": "Baoneng Shenyang Global Financial Center — Building in Shenyang, Liaoning, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baoneng_Shenyang_Global_Financial_Center",
+      "notability": 30
+    },
+    {
+      "id": "liaoning-xudabao-nuclear-power-plant",
+      "name": "Xudabao Nuclear Power Plant",
+      "built": 2028,
+      "yearDisplay": "Expected 2028",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 40.35139,
+      "lng": 120.54583,
+      "location": "Liaoning, Northeast China",
+      "condition": "Nuclear power plant in Liaoning, China",
+      "summary": "Xudabao Nuclear Power Plant — Nuclear power plant in Liaoning, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xudabao_Nuclear_Power_Plant",
+      "notability": 33
+    },
+    {
+      "id": "liaoning-dalian-jinzhouwan-international-airport",
+      "name": "Dalian Jinzhouwan International Airport",
+      "built": 2030,
+      "yearDisplay": "Expected 2030",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 39.10889,
+      "lng": 121.61556,
+      "location": "Liaoning, Northeast China",
+      "condition": "Airport to serve Dalian, Liaoning, China",
+      "summary": "Dalian Jinzhouwan International Airport — Airport to serve Dalian, Liaoning, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_Jinzhouwan_International_Airport",
+      "notability": 38
+    },
+    {
+      "id": "liaoning-dalian-greenland-center",
+      "name": "Dalian Greenland Center",
+      "built": 2040,
+      "yearDisplay": "On hold",
+      "ruinedYear": null,
+      "status": "paused",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 38.926559,
+      "lng": 121.66687,
+      "condition": "Skyscraper in Dalian, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_Greenland_Center",
+      "notability": 32,
+      "themes": [
+        "future"
+      ],
+      "location": "Liaoning, Northeast China",
+      "summary": "Dalian Greenland Center — Skyscraper in Dalian, Liaoning, China."
     }
   ]
 }

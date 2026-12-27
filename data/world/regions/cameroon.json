@@ -2,7 +2,7 @@
   "slug": "cameroon",
   "name": "Cameroon",
   "nation": "Africa",
-  "tagline": "Africa · 88 Notable Landmarks",
+  "tagline": "Africa · 89 Notable Landmarks",
   "description": "Explore 2 iconic landmarks in Cameroon (Africa) in 3D.",
   "bbox": [
     8.5559,
@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "cameroon-gurin-central-mosque",
+      "name": "Gurin Central Mosque",
+      "built": 1806,
+      "yearDisplay": "1806",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 9.111369,
+      "lng": 12.88555,
+      "location": "Cameroon, Africa",
+      "condition": "Mosque in Gurin, Adamawa state, Nigeria",
+      "summary": "Gurin Central Mosque — Mosque in Gurin, Adamawa state, Nigeria.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gurin_Central_Mosque",
+      "notability": 18
+    },
+    {
       "id": "cameroon-babungo-museum",
       "name": "Babungo Museum",
       "built": 1850,
@@ -81,27 +101,6 @@
       "summary": "Babungo Museum — Hospital in Ndop, Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Babungo_Museum",
       "notability": 14
-    },
-    {
-      "id": "cameroon-bamun-sultan-palace",
-      "name": "Bamun sultan palace",
-      "aliases": "Foumban Royal Palace",
-      "built": 1917,
-      "yearDisplay": "1917",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 5.73291,
-      "lng": 10.9013,
-      "location": "Cameroon, Africa",
-      "condition": "Monument of Cameroon",
-      "summary": "Bamun sultan palace — Monument of Cameroon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Foumban_Royal_Palace",
-      "notability": 31
     },
     {
       "id": "cameroon-bidzar",
@@ -182,63 +181,6 @@
       "notability": 11
     },
     {
-      "id": "cameroon-gurin-central-mosque",
-      "name": "Gurin Central Mosque",
-      "built": 1806,
-      "yearDisplay": "1806",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 9.111369,
-      "lng": 12.88555,
-      "location": "Cameroon, Africa",
-      "condition": "Mosque in Gurin, Adamawa state, Nigeria",
-      "summary": "Gurin Central Mosque — Mosque in Gurin, Adamawa state, Nigeria.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Gurin_Central_Mosque",
-      "notability": 18
-    },
-    {
-      "id": "cameroon-kondengui-central-prison",
-      "name": "Kondengui Central Prison",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 3.85561,
-      "lng": 11.542249,
-      "location": "Cameroon, Africa",
-      "condition": "Maximum security prison in Cameroon",
-      "summary": "Kondengui Central Prison — Maximum security prison in Cameroon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kondengui_Central_Prison",
-      "notability": 24
-    },
-    {
-      "id": "cameroon-kribi-range-front-lighthouse",
-      "name": "Kribi Range Front Lighthouse",
-      "aliases": "Kribi Lighthouse",
-      "built": 1906,
-      "yearDisplay": "1906",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 2.939556,
-      "lng": 9.903944,
-      "location": "Cameroon, Africa",
-      "condition": "Lighthouse in Cameroon",
-      "summary": "Kribi Range Front Lighthouse — Lighthouse in Cameroon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kribi_Lighthouse",
-      "notability": 21
-    },
-    {
       "id": "cameroon-lamido-grand-mosque",
       "name": "Lamido Grand Mosque",
       "built": 1850,
@@ -257,42 +199,6 @@
       "summary": "Lamido Grand Mosque — Mosque in N'Gaoundere, Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lamido_Grand_Mosque",
       "notability": 25
-    },
-    {
-      "id": "cameroon-lom-pangar-dam",
-      "name": "Lom Pangar Dam",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 5.37135,
-      "lng": 13.5124,
-      "location": "Cameroon, Africa",
-      "condition": "Dam in Bertoua",
-      "summary": "Lom Pangar Dam — Dam in Bertoua, Cameroon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lom_Pangar_Dam",
-      "notability": 28
-    },
-    {
-      "id": "cameroon-maga-dam",
-      "name": "Maga Dam",
-      "built": 1979,
-      "yearDisplay": "1979",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 10.8277,
-      "lng": 15.0655,
-      "location": "Cameroon, Africa",
-      "condition": "Dam in Cameroon",
-      "summary": "Maga Dam — Dam in Cameroon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maga_Dam",
-      "notability": 17
     },
     {
       "id": "cameroon-molyko-omnisport-stadium",
@@ -435,6 +341,25 @@
       "notability": 23
     },
     {
+      "id": "cameroon-kribi-range-front-lighthouse",
+      "name": "Kribi Range Front Lighthouse",
+      "aliases": "Kribi Lighthouse",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 2.939556,
+      "lng": 9.903944,
+      "location": "Cameroon, Africa",
+      "condition": "Lighthouse in Cameroon",
+      "summary": "Kribi Range Front Lighthouse — Lighthouse in Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kribi_Lighthouse",
+      "notability": 21
+    },
+    {
       "id": "cameroon-villa-mandessi-bell",
       "name": "Villa Mandessi Bell",
       "built": 1910,
@@ -473,6 +398,27 @@
       "summary": "Japoma Bridge — Railway bridge in Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Japoma_Bridge",
       "notability": 25
+    },
+    {
+      "id": "cameroon-bamun-sultan-palace",
+      "name": "Bamun sultan palace",
+      "aliases": "Foumban Royal Palace",
+      "built": 1917,
+      "yearDisplay": "1917",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 5.73291,
+      "lng": 10.9013,
+      "location": "Cameroon, Africa",
+      "condition": "Monument of Cameroon",
+      "summary": "Bamun sultan palace — Monument of Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Foumban_Royal_Palace",
+      "notability": 31
     },
     {
       "id": "cameroon-cameroon-chamber-of-commerce-industry-mines-and-crafts",
@@ -1136,6 +1082,24 @@
       "notability": 23
     },
     {
+      "id": "cameroon-kondengui-central-prison",
+      "name": "Kondengui Central Prison",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 3.85561,
+      "lng": 11.542249,
+      "location": "Cameroon, Africa",
+      "condition": "Maximum security prison in Cameroon",
+      "summary": "Kondengui Central Prison — Maximum security prison in Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kondengui_Central_Prison",
+      "notability": 24
+    },
+    {
       "id": "cameroon-bouba-njida-national-park",
       "name": "Bouba Njida National Park",
       "built": 1968,
@@ -1236,6 +1200,24 @@
       "summary": "Roumdé Adjia Stadium — Sports venue in Garoua, Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roumdé_Adjia_Stadium",
       "notability": 41
+    },
+    {
+      "id": "cameroon-maga-dam",
+      "name": "Maga Dam",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 10.8277,
+      "lng": 15.0655,
+      "location": "Cameroon, Africa",
+      "condition": "Dam in Cameroon",
+      "summary": "Maga Dam — Dam in Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maga_Dam",
+      "notability": 17
     },
     {
       "id": "cameroon-faro-national-park",
@@ -1720,6 +1702,24 @@
       "notability": 37
     },
     {
+      "id": "cameroon-lom-pangar-dam",
+      "name": "Lom Pangar Dam",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 5.37135,
+      "lng": 13.5124,
+      "location": "Cameroon, Africa",
+      "condition": "Dam in Bertoua",
+      "summary": "Lom Pangar Dam — Dam in Bertoua, Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lom_Pangar_Dam",
+      "notability": 28
+    },
+    {
       "id": "cameroon-nachtigal-hydroelectric-power-station",
       "name": "Nachtigal Hydroelectric Power Station",
       "built": 2017,
@@ -1736,27 +1736,6 @@
       "summary": "Nachtigal Hydroelectric Power Station — Dam in Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nachtigal_Hydroelectric_Power_Station",
       "notability": 25
-    },
-    {
-      "id": "cameroon-paul-biya-stadium",
-      "name": "Paul Biya Stadium",
-      "aliases": "Olembe Stadium",
-      "built": 2021,
-      "yearDisplay": "2018–2021",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 3.950833,
-      "lng": 11.540556,
-      "location": "Cameroon, Africa",
-      "condition": "Stadium in Cameroon",
-      "summary": "Paul Biya Stadium — Stadium in Cameroon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olembe_Stadium",
-      "notability": 50
     },
     {
       "id": "cameroon-bapa-museum",
@@ -1800,6 +1779,27 @@
       "notability": 49
     },
     {
+      "id": "cameroon-paul-biya-stadium",
+      "name": "Paul Biya Stadium",
+      "aliases": "Olembe Stadium",
+      "built": 2021,
+      "yearDisplay": "2018–2021",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 3.950833,
+      "lng": 11.540556,
+      "location": "Cameroon, Africa",
+      "condition": "Stadium in Cameroon",
+      "summary": "Paul Biya Stadium — Stadium in Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Olembe_Stadium",
+      "notability": 50
+    },
+    {
       "id": "cameroon-mbakaou-hydroelectric-power-station",
       "name": "Mbakaou Hydroelectric Power Station",
       "built": 2021,
@@ -1816,6 +1816,26 @@
       "summary": "Mbakaou Hydroelectric Power Station — Hydroelectric power stations in Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mbakaou_Hydroelectric_Power_Station",
       "notability": 18
+    },
+    {
+      "id": "cameroon-kempinski-shekinah-palace-douala",
+      "name": "Kempinski Shekinah Palace Douala",
+      "built": 2029,
+      "yearDisplay": "Expected 2029",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 4.04302,
+      "lng": 9.6865,
+      "location": "Cameroon, Africa",
+      "condition": "Hotel and business complex under construction in Douala, Cameroon",
+      "summary": "Kempinski Shekinah Palace Douala — Hotel and business complex under construction in Douala, Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kempinski_Shekinah_Palace_Douala",
+      "notability": 15
     }
   ]
 }

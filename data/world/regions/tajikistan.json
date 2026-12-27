@@ -63,6 +63,67 @@
   ],
   "landmarks": [
     {
+      "id": "tajikistan-sarazm",
+      "name": "Sarazm",
+      "built": -3500,
+      "yearDisplay": "4th millennium BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 39.508333,
+      "lng": 67.461111,
+      "location": "Tajikistan, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site",
+      "summary": "Sarazm — UNESCO World Heritage Site · Archaeological site in Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarazm",
+      "notability": 94
+    },
+    {
+      "id": "tajikistan-takht-i-kuwad",
+      "name": "Takht-i Kuwad",
+      "built": -350,
+      "yearDisplay": "4th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 37.053819,
+      "lng": 68.281938,
+      "location": "Tajikistan, Asia",
+      "condition": "Tajikistan archeological site",
+      "summary": "Takht-i Kuwad — Tajikistan archeological site.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht-i_Kuwad",
+      "notability": 20
+    },
+    {
+      "id": "tajikistan-sheikh-muslihiddin-mosque-and-mausoleum",
+      "name": "Sheikh Muslihiddin Mosque and Mausoleum",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 40.2794,
+      "lng": 69.6308,
+      "location": "Tajikistan, Asia",
+      "condition": "Memorial complex in Khujand, Tajikistan",
+      "summary": "Sheikh Muslihiddin Mosque and Mausoleum — Memorial complex in Khujand, Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Muslihiddin_Mosque_and_Mausoleum",
+      "notability": 26
+    },
+    {
       "id": "tajikistan-buddhistic-cloister-of-ajina-tepa",
       "name": "Buddhistic cloister of Ajina-Tepa",
       "aliases": "Ajinateppa",
@@ -82,27 +143,6 @@
       "summary": "Buddhistic cloister of Ajina-Tepa — UNESCO World Heritage Site in Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ajinateppa",
       "notability": 43
-    },
-    {
-      "id": "tajikistan-central-stadium-of-hisor-city",
-      "name": "Central Stadium of Hisor City",
-      "aliases": "Hisor Central Stadium",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 38.54929,
-      "lng": 68.556478,
-      "location": "Tajikistan, Asia",
-      "condition": "Multi-purpose stadium in Hisor, Tajikistan",
-      "summary": "Central Stadium of Hisor City — Multi-purpose stadium in Hisor, Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hisor_Central_Stadium",
-      "notability": 35
     },
     {
       "id": "tajikistan-dushanbe-stadium",
@@ -143,25 +183,6 @@
       "summary": "Gharm Stadium — Multi-use stadium in Gharm, Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gharm_Stadium",
       "notability": 13
-    },
-    {
-      "id": "tajikistan-great-farg-ona-canal",
-      "name": "Great Farg'ona Canal",
-      "aliases": "Great Fergana Canal",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 40.2,
-      "lng": 69.9,
-      "location": "Tajikistan, Asia",
-      "condition": "Canal in Uzbekistan, geonames ID = 1514341",
-      "summary": "Great Farg'ona Canal — Canal in Uzbekistan, geonames ID = 1514341 in Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Fergana_Canal",
-      "notability": 39
     },
     {
       "id": "tajikistan-historical-museum-of-sughd",
@@ -245,26 +266,6 @@
       "notability": 31
     },
     {
-      "id": "tajikistan-langari-langarieva-stadium",
-      "name": "Langari Langarieva Stadium",
-      "built": 1966,
-      "yearDisplay": "1966",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.915917,
-      "lng": 69.800944,
-      "location": "Tajikistan, Asia",
-      "condition": "Stadium in the city of Kulob, Tajikistan",
-      "summary": "Langari Langarieva Stadium — Stadium in the city of Kulob, Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Langari_Langarieva_Stadium",
-      "notability": 21
-    },
-    {
       "id": "tajikistan-mausoleum-of-mukhammad-bashoro",
       "name": "Mausoleum of \"Mukhammad Bashoro\"",
       "built": 1850,
@@ -343,67 +344,6 @@
       "notability": 23
     },
     {
-      "id": "tajikistan-rudaki-republican-museum-of-regional-history-panjakent",
-      "name": "Rudaki Republican Museum of Regional History, Panjakent",
-      "built": 1958,
-      "yearDisplay": "1958",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.4952,
-      "lng": 67.5963,
-      "location": "Tajikistan, Asia",
-      "condition": "Museum named after Rudaki, a poet, singer",
-      "summary": "Rudaki Republican Museum of Regional History, Panjakent — Museum named after Rudaki, a poet, singer in Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudaki_Republican_Museum_of_Regional_History,_Panjakent",
-      "notability": 22
-    },
-    {
-      "id": "tajikistan-sarazm",
-      "name": "Sarazm",
-      "built": -3500,
-      "yearDisplay": "4th millennium BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 39.508333,
-      "lng": 67.461111,
-      "location": "Tajikistan, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site",
-      "summary": "Sarazm — UNESCO World Heritage Site · Archaeological site in Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarazm",
-      "notability": 94
-    },
-    {
-      "id": "tajikistan-sheikh-muslihiddin-mosque-and-mausoleum",
-      "name": "Sheikh Muslihiddin Mosque and Mausoleum",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 40.2794,
-      "lng": 69.6308,
-      "location": "Tajikistan, Asia",
-      "condition": "Memorial complex in Khujand, Tajikistan",
-      "summary": "Sheikh Muslihiddin Mosque and Mausoleum — Memorial complex in Khujand, Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Muslihiddin_Mosque_and_Mausoleum",
-      "notability": 26
-    },
-    {
       "id": "tajikistan-silk-roads-zarafshan-karakum-corridor",
       "name": "Silk Roads: Zarafshan-Karakum Corridor",
       "built": 1850,
@@ -423,26 +363,6 @@
       "summary": "Silk Roads: Zarafshan-Karakum Corridor — UNESCO World Heritage Site in Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Silk_Roads:_Zarafshan-Karakum_Corridor",
       "notability": 72
-    },
-    {
-      "id": "tajikistan-takht-i-kuwad",
-      "name": "Takht-i Kuwad",
-      "built": -350,
-      "yearDisplay": "4th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 37.053819,
-      "lng": 68.281938,
-      "location": "Tajikistan, Asia",
-      "condition": "Tajikistan archeological site",
-      "summary": "Takht-i Kuwad — Tajikistan archeological site.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Takht-i_Kuwad",
-      "notability": 20
     },
     {
       "id": "tajikistan-takhti-sangin",
@@ -638,6 +558,25 @@
       "summary": "Tigrovaya Balka Nature Reserve — UNESCO World Heritage Site · Protected area in Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tigrovaya_Balka_Nature_Reserve",
       "notability": 70
+    },
+    {
+      "id": "tajikistan-great-farg-ona-canal",
+      "name": "Great Farg'ona Canal",
+      "aliases": "Great Fergana Canal",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 40.2,
+      "lng": 69.9,
+      "location": "Tajikistan, Asia",
+      "condition": "Canal in Uzbekistan, geonames ID = 1514341",
+      "summary": "Great Farg'ona Canal — Canal in Uzbekistan, geonames ID = 1514341 in Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Fergana_Canal",
+      "notability": 39
     },
     {
       "id": "tajikistan-state-academic-opera-and-ballet-theatre-of-tajikistan-sadrid",
@@ -1307,6 +1246,26 @@
       "notability": 70
     },
     {
+      "id": "tajikistan-rudaki-republican-museum-of-regional-history-panjakent",
+      "name": "Rudaki Republican Museum of Regional History, Panjakent",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.4952,
+      "lng": 67.5963,
+      "location": "Tajikistan, Asia",
+      "condition": "Museum named after Rudaki, a poet, singer",
+      "summary": "Rudaki Republican Museum of Regional History, Panjakent — Museum named after Rudaki, a poet, singer in Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudaki_Republican_Museum_of_Regional_History,_Panjakent",
+      "notability": 22
+    },
+    {
       "id": "tajikistan-kayrakkum-dam",
       "name": "Kayrakkum Dam",
       "built": 1959,
@@ -1323,24 +1282,6 @@
       "summary": "Kayrakkum Dam — Dam in Kayrakkum Ghafurov District, Sughd Province, Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kayrakkum_Dam",
       "notability": 26
-    },
-    {
-      "id": "tajikistan-golovnaya-dam",
-      "name": "Golovnaya Dam",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.8839,
-      "lng": 68.937,
-      "location": "Tajikistan, Asia",
-      "condition": "Dam in Levakant, Sarband District, Khatlon Province",
-      "summary": "Golovnaya Dam — Dam in Levakant, Sarband District, Khatlon Province, Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golovnaya_Dam",
-      "notability": 25
     },
     {
       "id": "tajikistan-ramit-state-nature-reserve",
@@ -1424,23 +1365,42 @@
       "notability": 32
     },
     {
-      "id": "tajikistan-norak-dam",
-      "name": "Norak Dam",
-      "aliases": "Nurek Dam",
-      "built": 1980,
-      "yearDisplay": "1980",
+      "id": "tajikistan-golovnaya-dam",
+      "name": "Golovnaya Dam",
+      "built": 1962,
+      "yearDisplay": "1962",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 38.37121,
-      "lng": 69.34823,
+      "lat": 37.8839,
+      "lng": 68.937,
       "location": "Tajikistan, Asia",
-      "condition": "Earth-fill embankment dam on the Vakhsh River in Tajikistan, near Norak",
-      "summary": "Norak Dam — Earth-fill embankment dam on the Vakhsh River in Tajikistan, near Norak.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nurek_Dam",
-      "notability": 70
+      "condition": "Dam in Levakant, Sarband District, Khatlon Province",
+      "summary": "Golovnaya Dam — Dam in Levakant, Sarband District, Khatlon Province, Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golovnaya_Dam",
+      "notability": 25
+    },
+    {
+      "id": "tajikistan-langari-langarieva-stadium",
+      "name": "Langari Langarieva Stadium",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.915917,
+      "lng": 69.800944,
+      "location": "Tajikistan, Asia",
+      "condition": "Stadium in the city of Kulob, Tajikistan",
+      "summary": "Langari Langarieva Stadium — Stadium in the city of Kulob, Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Langari_Langarieva_Stadium",
+      "notability": 21
     },
     {
       "id": "tajikistan-st-joseph-church",
@@ -1519,22 +1479,23 @@
       "notability": 25
     },
     {
-      "id": "tajikistan-rogun-dam",
-      "name": "Rogun Dam",
-      "built": 1976,
-      "yearDisplay": "1976",
+      "id": "tajikistan-norak-dam",
+      "name": "Norak Dam",
+      "aliases": "Nurek Dam",
+      "built": 1980,
+      "yearDisplay": "1980",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 38.6825,
-      "lng": 69.7725,
+      "lat": 38.37121,
+      "lng": 69.34823,
       "location": "Tajikistan, Asia",
-      "condition": "Dam under construction in Tajikistan",
-      "summary": "Rogun Dam — Dam under construction in Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rogun_Dam",
-      "notability": 56
+      "condition": "Earth-fill embankment dam on the Vakhsh River in Tajikistan, near Norak",
+      "summary": "Norak Dam — Earth-fill embankment dam on the Vakhsh River in Tajikistan, near Norak.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nurek_Dam",
+      "notability": 70
     },
     {
       "id": "tajikistan-dashti-jum-nature-reserve",
@@ -1654,24 +1615,6 @@
       "notability": 37
     },
     {
-      "id": "tajikistan-sangtuda-2-hydroelectric-power-plant",
-      "name": "Sangtuda 2 Hydroelectric Power Plant",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.970833,
-      "lng": 69.026944,
-      "location": "Tajikistan, Asia",
-      "condition": "Dam in Danghara District, Khatlon Province",
-      "summary": "Sangtuda 2 Hydroelectric Power Plant — Dam in Danghara District, Khatlon Province, Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sangtuda_2_Hydroelectric_Power_Plant",
-      "notability": 23
-    },
-    {
       "id": "tajikistan-tajikistan-afghanistan-bridge-at-panji-poyon",
       "name": "Tajikistan–Afghanistan bridge at Panji Poyon",
       "aliases": "Tajik–Afghan bridge at Panji Poyon",
@@ -1730,6 +1673,45 @@
       "notability": 29
     },
     {
+      "id": "tajikistan-sangtuda-2-hydroelectric-power-plant",
+      "name": "Sangtuda 2 Hydroelectric Power Plant",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.970833,
+      "lng": 69.026944,
+      "location": "Tajikistan, Asia",
+      "condition": "Dam in Danghara District, Khatlon Province",
+      "summary": "Sangtuda 2 Hydroelectric Power Plant — Dam in Danghara District, Khatlon Province, Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sangtuda_2_Hydroelectric_Power_Plant",
+      "notability": 23
+    },
+    {
+      "id": "tajikistan-central-stadium-of-hisor-city",
+      "name": "Central Stadium of Hisor City",
+      "aliases": "Hisor Central Stadium",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 38.54929,
+      "lng": 68.556478,
+      "location": "Tajikistan, Asia",
+      "condition": "Multi-purpose stadium in Hisor, Tajikistan",
+      "summary": "Central Stadium of Hisor City — Multi-purpose stadium in Hisor, Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hisor_Central_Stadium",
+      "notability": 35
+    },
+    {
       "id": "tajikistan-imam-abu-hanifa-grand-mosque",
       "name": "Imam Abu Hanifa Grand Mosque",
       "aliases": "Imam Abu Hanifa Cathedral Mosque",
@@ -1747,6 +1729,26 @@
       "summary": "Imam Abu Hanifa Grand Mosque — Mosque in Dushanbe, Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Imam_Abu_Hanifa_Cathedral_Mosque",
       "notability": 29
+    },
+    {
+      "id": "tajikistan-rogun-dam",
+      "name": "Rogun Dam",
+      "built": 2029,
+      "yearDisplay": "Expected 2029",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 38.6825,
+      "lng": 69.7725,
+      "location": "Tajikistan, Asia",
+      "condition": "Dam under construction in Tajikistan",
+      "summary": "Rogun Dam — Dam under construction in Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rogun_Dam",
+      "notability": 56
     }
   ]
 }

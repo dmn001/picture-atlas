@@ -2,7 +2,7 @@
   "slug": "new-zealand",
   "name": "New Zealand",
   "nation": "Oceania",
-  "tagline": "Oceania · 99 Notable Landmarks",
+  "tagline": "Oceania · 100 Notable Landmarks",
   "description": "Explore 4 iconic landmarks in New Zealand (Oceania) in 3D.",
   "bbox": [
     -176.8477,
@@ -121,86 +121,6 @@
       "notability": 48
     },
     {
-      "id": "new-zealand-bruce-mclaren-motorsport-park",
-      "name": "Bruce McLaren Motorsport Park",
-      "aliases": "Taupo International Motorsport Park",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -38.665556,
-      "lng": 176.144167,
-      "location": "New Zealand, Oceania",
-      "condition": "Motorsports circuit in New Zealand",
-      "summary": "Bruce McLaren Motorsport Park — Motorsports circuit in New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taupo_International_Motorsport_Park",
-      "notability": 38
-    },
-    {
-      "id": "new-zealand-cardboard-cathedral",
-      "name": "Cardboard Cathedral",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": -43.5324,
-      "lng": 172.643,
-      "location": "New Zealand, Oceania",
-      "condition": "Cathedral in Christchurch, New Zealand",
-      "summary": "Cardboard Cathedral — Cathedral in Christchurch, New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cardboard_Cathedral",
-      "notability": 41
-    },
-    {
-      "id": "new-zealand-cardrona-bra-fence",
-      "name": "Cardrona Bra Fence",
-      "built": 1999,
-      "yearDisplay": "1999",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -44.860432,
-      "lng": 169.022169,
-      "location": "New Zealand, Oceania",
-      "condition": "Tourist attraction in New Zealand",
-      "summary": "Cardrona Bra Fence — Tourist attraction in New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cardrona_Bra_Fence",
-      "notability": 45
-    },
-    {
-      "id": "new-zealand-christchurch-town-hall",
-      "name": "Christchurch Town Hall",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -43.527,
-      "lng": 172.635,
-      "location": "New Zealand, Oceania",
-      "condition": "Performing arts centre in Christchurch, New Zealand",
-      "summary": "Christchurch Town Hall — Performing arts centre in Christchurch, New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christchurch_Town_Hall",
-      "notability": 43
-    },
-    {
       "id": "new-zealand-city-rail-link",
       "name": "City Rail Link",
       "built": 1850,
@@ -217,45 +137,6 @@
       "summary": "City Rail Link — Tunneled railway line in Auckland, New Zealand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/City_Rail_Link",
       "notability": 40
-    },
-    {
-      "id": "new-zealand-linwood-islamic-centre",
-      "name": "Linwood Islamic Centre",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": 2023,
-      "status": "gone",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": -43.532389,
-      "lng": 172.6725,
-      "location": "New Zealand, Oceania",
-      "condition": "Islamic centre in Christchurch, New Zealand",
-      "summary": "Linwood Islamic Centre — Islamic centre in Christchurch, New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Linwood_Islamic_Centre",
-      "notability": 47
-    },
-    {
-      "id": "new-zealand-new-zealand-subantarctic-islands",
-      "name": "New Zealand Subantarctic Islands",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": -50.75,
-      "lng": 166.104,
-      "location": "New Zealand, Oceania",
-      "condition": "World heritage site in New Zealand",
-      "summary": "New Zealand Subantarctic Islands — World heritage site in New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Zealand_Subantarctic_Islands",
-      "notability": 98
     },
     {
       "id": "new-zealand-saxton-oval",
@@ -298,26 +179,6 @@
       "notability": 46
     },
     {
-      "id": "new-zealand-spark-arena",
-      "name": "Spark Arena",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -36.8472,
-      "lng": 174.777,
-      "location": "New Zealand, Oceania",
-      "condition": "Multipurpose arena in New Zealand",
-      "summary": "Spark Arena — Multipurpose arena in New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spark_Arena",
-      "notability": 48
-    },
-    {
       "id": "new-zealand-te-kaha",
       "name": "Te Kaha",
       "built": 1850,
@@ -336,27 +197,6 @@
       "summary": "Te Kaha — Stadium in Christchurch, New Zealand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)",
       "notability": 41
-    },
-    {
-      "id": "new-zealand-te-wahipounamu",
-      "name": "Te Wahipounamu",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": -45.036,
-      "lng": 167.32,
-      "location": "New Zealand, Oceania",
-      "condition": "World Heritage Site in the south west corner of the South Island of New Zealand",
-      "summary": "Te Wahipounamu — World Heritage Site in the south west corner of the South Island of New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Wahipounamu",
-      "notability": 94
     },
     {
       "id": "new-zealand-auckland-war-memorial-museum-t-maki-paenga-hira",
@@ -747,6 +587,48 @@
       "summary": "Abel Tasman National Park — National park of New Zealand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abel_Tasman_National_Park",
       "notability": 63
+    },
+    {
+      "id": "new-zealand-new-zealand-subantarctic-islands",
+      "name": "New Zealand Subantarctic Islands",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -50.75,
+      "lng": 166.104,
+      "location": "New Zealand, Oceania",
+      "condition": "World heritage site in New Zealand",
+      "summary": "New Zealand Subantarctic Islands — World heritage site in New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Zealand_Subantarctic_Islands",
+      "notability": 98
+    },
+    {
+      "id": "new-zealand-te-wahipounamu",
+      "name": "Te Wahipounamu",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -45.036,
+      "lng": 167.32,
+      "location": "New Zealand, Oceania",
+      "condition": "World Heritage Site in the south west corner of the South Island of New Zealand",
+      "summary": "Te Wahipounamu — World Heritage Site in the south west corner of the South Island of New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Wahipounamu",
+      "notability": 94
     },
     {
       "id": "new-zealand-aoraki-mount-cook",
@@ -1809,6 +1691,27 @@
       "notability": 53
     },
     {
+      "id": "new-zealand-christchurch-town-hall",
+      "name": "Christchurch Town Hall",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -43.527,
+      "lng": 172.635,
+      "location": "New Zealand, Oceania",
+      "condition": "Performing arts centre in Christchurch, New Zealand",
+      "summary": "Christchurch Town Hall — Performing arts centre in Christchurch, New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christchurch_Town_Hall",
+      "notability": 43
+    },
+    {
       "id": "new-zealand-beehive",
       "name": "Beehive",
       "aliases": "The Beehive",
@@ -1969,6 +1872,26 @@
       "notability": 74
     },
     {
+      "id": "new-zealand-cardrona-bra-fence",
+      "name": "Cardrona Bra Fence",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -44.860432,
+      "lng": 169.022169,
+      "location": "New Zealand, Oceania",
+      "condition": "Tourist attraction in New Zealand",
+      "summary": "Cardrona Bra Fence — Tourist attraction in New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cardrona_Bra_Fence",
+      "notability": 45
+    },
+    {
       "id": "new-zealand-wellington-regional-stadium",
       "name": "Wellington Regional Stadium",
       "built": 2000,
@@ -2029,6 +1952,47 @@
       "notability": 53
     },
     {
+      "id": "new-zealand-bruce-mclaren-motorsport-park",
+      "name": "Bruce McLaren Motorsport Park",
+      "aliases": "Taupo International Motorsport Park",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -38.665556,
+      "lng": 176.144167,
+      "location": "New Zealand, Oceania",
+      "condition": "Motorsports circuit in New Zealand",
+      "summary": "Bruce McLaren Motorsport Park — Motorsports circuit in New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Taupo_International_Motorsport_Park",
+      "notability": 38
+    },
+    {
+      "id": "new-zealand-spark-arena",
+      "name": "Spark Arena",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -36.8472,
+      "lng": 174.777,
+      "location": "New Zealand, Oceania",
+      "condition": "Multipurpose arena in New Zealand",
+      "summary": "Spark Arena — Multipurpose arena in New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spark_Arena",
+      "notability": 48
+    },
+    {
       "id": "new-zealand-forsyth-barr-stadium",
       "name": "Forsyth Barr Stadium",
       "built": 2011,
@@ -2047,6 +2011,62 @@
       "summary": "Forsyth Barr Stadium — Multi-purpose stadium in Dunedin, New Zealand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Forsyth_Barr_Stadium",
       "notability": 52
+    },
+    {
+      "id": "new-zealand-cardboard-cathedral",
+      "name": "Cardboard Cathedral",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": -43.5324,
+      "lng": 172.643,
+      "location": "New Zealand, Oceania",
+      "condition": "Cathedral in Christchurch, New Zealand",
+      "summary": "Cardboard Cathedral — Cathedral in Christchurch, New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cardboard_Cathedral",
+      "notability": 41
+    },
+    {
+      "id": "new-zealand-linwood-islamic-centre",
+      "name": "Linwood Islamic Centre",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": 2023,
+      "status": "gone",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": -43.532389,
+      "lng": 172.6725,
+      "location": "New Zealand, Oceania",
+      "condition": "Islamic centre in Christchurch, New Zealand",
+      "summary": "Linwood Islamic Centre — Islamic centre in Christchurch, New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Linwood_Islamic_Centre",
+      "notability": 47
+    },
+    {
+      "id": "new-zealand-auckland-surf-park",
+      "name": "Auckland Surf Park",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -36.65643,
+      "lng": 174.64177,
+      "location": "New Zealand, Oceania",
+      "condition": "Surf park in Dairy Flat, Auckland, New Zealand",
+      "summary": "Auckland Surf Park — Surf park in Dairy Flat, Auckland, New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Auckland_Surf_Park",
+      "notability": 25
     }
   ]
 }

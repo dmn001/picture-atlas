@@ -2,7 +2,7 @@
   "slug": "greater-london",
   "name": "Greater London",
   "nation": "England",
-  "tagline": "England · 222 Notable Landmarks",
+  "tagline": "England · 223 Notable Landmarks",
   "description": "Explore 60 historic and modern landmarks across Greater London, England, in 3D terrain.",
   "bbox": [
     -0.5097,
@@ -84,6 +84,27 @@
       "notability": 59
     },
     {
+      "id": "greater-london-london-wall",
+      "name": "London Wall",
+      "built": 200,
+      "yearDisplay": "c. 200",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 51.5175,
+      "lng": -0.096944,
+      "location": "Greater London, England",
+      "condition": "Ancient defensive wall built by the Romans around Londinium",
+      "summary": "London Wall — Ancient defensive wall built by the Romans around Londinium in Greater London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/London_Wall",
+      "notability": 72
+    },
+    {
       "id": "greater-london-all-hallows-by-the-tower",
       "name": "All Hallows-by-the-Tower",
       "built": 675,
@@ -125,27 +146,6 @@
       "notability": 147
     },
     {
-      "id": "greater-london-st-margaret-s-church-westminster",
-      "name": "St Margaret's Church, Westminster",
-      "aliases": "St Margaret's, Westminster",
-      "built": 1523,
-      "yearDisplay": "1523",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 51.499882,
-      "lng": -0.126735,
-      "location": "Greater London, England",
-      "condition": "Church in Westminster, London, United Kingdom",
-      "summary": "St Margaret's Church, Westminster — Church in Westminster, London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Margaret's,_Westminster",
-      "notability": 84
-    },
-    {
       "id": "greater-london-tower-of-london",
       "name": "Tower of London",
       "built": 1066,
@@ -165,6 +165,26 @@
       "summary": "Tower of London — UNESCO World Heritage Site · Castle in central London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_of_London",
       "notability": 159
+    },
+    {
+      "id": "greater-london-st-bartholomew-s-hospital",
+      "name": "St Bartholomew's Hospital",
+      "built": 1123,
+      "yearDisplay": "1123",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 51.5177,
+      "lng": -0.100519,
+      "location": "Greater London, England",
+      "condition": "UK public sector teaching hospital in the City of London, England, UK",
+      "summary": "St Bartholomew's Hospital — UK public sector teaching hospital in the City of London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Bartholomew's_Hospital",
+      "notability": 61
     },
     {
       "id": "greater-london-southwark-cathedral",
@@ -250,6 +270,26 @@
       "notability": 67
     },
     {
+      "id": "greater-london-richmond-palace",
+      "name": "Richmond Palace",
+      "built": 1501,
+      "yearDisplay": "1501",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 51.460389,
+      "lng": -0.310219,
+      "location": "Greater London, England",
+      "condition": "Former royal residence in London, England, UK",
+      "summary": "Richmond Palace — Former royal residence in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richmond_Palace",
+      "notability": 69
+    },
+    {
       "id": "greater-london-hampton-court-palace",
       "name": "Hampton Court Palace",
       "built": 1515,
@@ -271,6 +311,27 @@
       "notability": 105
     },
     {
+      "id": "greater-london-st-margaret-s-church-westminster",
+      "name": "St Margaret's Church, Westminster",
+      "aliases": "St Margaret's, Westminster",
+      "built": 1523,
+      "yearDisplay": "1523",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 51.499882,
+      "lng": -0.126735,
+      "location": "Greater London, England",
+      "condition": "Church in Westminster, London, United Kingdom",
+      "summary": "St Margaret's Church, Westminster — Church in Westminster, London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Margaret's,_Westminster",
+      "notability": 84
+    },
+    {
       "id": "greater-london-st-james-s-palace",
       "name": "St James's Palace",
       "built": 1536,
@@ -290,6 +351,27 @@
       "summary": "St James's Palace — Royal palace in London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_James's_Palace",
       "notability": 103
+    },
+    {
+      "id": "greater-london-syon-house",
+      "name": "Syon House",
+      "built": 1547,
+      "yearDisplay": "1547",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 51.4767,
+      "lng": -0.3125,
+      "location": "Greater London, England",
+      "condition": "House with park in Isleworth, west London, England, UK",
+      "summary": "Syon House — House with park in Isleworth, west London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Syon_House",
+      "notability": 61
     },
     {
       "id": "greater-london-globe-theatre",
@@ -376,27 +458,6 @@
       "notability": 54
     },
     {
-      "id": "greater-london-queen-s-house",
-      "name": "Queen's House",
-      "built": 1635,
-      "yearDisplay": "1635",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.4812,
-      "lng": -0.003783,
-      "location": "Greater London, England",
-      "condition": "Historic house museum in London, UK",
-      "summary": "Queen's House — Historic house museum in London, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen's_House",
-      "notability": 77
-    },
-    {
       "id": "greater-london-banqueting-house",
       "name": "Banqueting House",
       "built": 1622,
@@ -479,6 +540,91 @@
       "summary": "St Paul's Church, Covent Garden — Church in Covent Garden, London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Paul's,_Covent_Garden",
       "notability": 56
+    },
+    {
+      "id": "greater-london-queen-s-house",
+      "name": "Queen's House",
+      "built": 1635,
+      "yearDisplay": "1635",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.4812,
+      "lng": -0.003783,
+      "location": "Greater London, England",
+      "condition": "Historic house museum in London, UK",
+      "summary": "Queen's House — Historic house museum in London, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen's_House",
+      "notability": 77
+    },
+    {
+      "id": "greater-london-hyde-park",
+      "name": "Hyde Park",
+      "aliases": "Hyde Park, London",
+      "built": 1637,
+      "yearDisplay": "1637",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.508611,
+      "lng": -0.163611,
+      "location": "Greater London, England",
+      "condition": "Royal Park in London, England, UK",
+      "summary": "Hyde Park — Royal Park in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
+      "notability": 107
+    },
+    {
+      "id": "greater-london-vauxhall-gardens",
+      "name": "Vauxhall Gardens",
+      "built": 1660,
+      "yearDisplay": "1660",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.48667,
+      "lng": -0.12183,
+      "location": "Greater London, England",
+      "condition": "Urban park and former garden on the south bank of the river Thames in London, England, UK",
+      "summary": "Vauxhall Gardens — Urban park and former garden on the south bank of the river Thames in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vauxhall_Gardens",
+      "notability": 55
+    },
+    {
+      "id": "greater-london-pall-mall",
+      "name": "Pall Mall",
+      "aliases": "Pall Mall, London",
+      "built": 1661,
+      "yearDisplay": "1661",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.506944,
+      "lng": -0.133056,
+      "location": "Greater London, England",
+      "condition": "A street in Central London",
+      "summary": "Pall Mall — A street in Central London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pall_Mall,_London",
+      "notability": 67
     },
     {
       "id": "greater-london-the-theatre-royal",
@@ -607,27 +753,6 @@
       "notability": 107
     },
     {
-      "id": "greater-london-st-paul-s-cathedral",
-      "name": "St Paul's Cathedral",
-      "built": 1710,
-      "yearDisplay": "1675–1710",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.513778,
-      "lng": -0.098306,
-      "location": "Greater London, England",
-      "condition": "Cathedral in the City of London, England, UK",
-      "summary": "St Paul's Cathedral — Cathedral in the City of London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
-      "notability": 129
-    },
-    {
       "id": "greater-london-downing-street",
       "name": "Downing Street",
       "built": 1680,
@@ -689,6 +814,27 @@
       "notability": 52
     },
     {
+      "id": "greater-london-carnaby-street",
+      "name": "Carnaby Street",
+      "built": 1685,
+      "yearDisplay": "1685",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.513333,
+      "lng": -0.138889,
+      "location": "Greater London, England",
+      "condition": "Street in London",
+      "summary": "Carnaby Street — Street in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carnaby_Street",
+      "notability": 59
+    },
+    {
       "id": "greater-london-old-royal-naval-college",
       "name": "Old Royal Naval College",
       "built": 1696,
@@ -731,26 +877,25 @@
       "notability": 151
     },
     {
-      "id": "greater-london-his-majesty-s-theatre",
-      "name": "His Majesty's Theatre",
-      "aliases": "His Majesty's Theatre, London",
-      "built": 1897,
-      "yearDisplay": "1897",
+      "id": "greater-london-st-paul-s-cathedral",
+      "name": "St Paul's Cathedral",
+      "built": 1710,
+      "yearDisplay": "1675–1710",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
         "historic",
         "attraction"
       ],
-      "era": "victorian",
-      "lat": 51.5081,
-      "lng": -0.132,
+      "era": "georgian",
+      "lat": 51.513778,
+      "lng": -0.098306,
       "location": "Greater London, England",
-      "condition": "Theatre in London, England, UK",
-      "summary": "His Majesty's Theatre — Theatre in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/His_Majesty's_Theatre,_London",
-      "notability": 65
+      "condition": "Cathedral in the City of London, England, UK",
+      "summary": "St Paul's Cathedral — Cathedral in the City of London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
+      "notability": 129
     },
     {
       "id": "greater-london-marlborough-house",
@@ -772,6 +917,27 @@
       "summary": "Marlborough House — Mansion in the City of Westminster, London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marlborough_House",
       "notability": 76
+    },
+    {
+      "id": "greater-london-bond-street",
+      "name": "Bond Street",
+      "built": 1720,
+      "yearDisplay": "1720s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.5126,
+      "lng": -0.1448,
+      "location": "Greater London, England",
+      "condition": "Street in the West End of London (officially Old Bond Street and New Bond Street)",
+      "summary": "Bond Street — Street in the West End of London (officially Old Bond Street and New Bond Street).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bond_Street",
+      "notability": 62
     },
     {
       "id": "greater-london-st-martin-in-the-fields",
@@ -816,6 +982,27 @@
       "notability": 59
     },
     {
+      "id": "greater-london-white-lodge",
+      "name": "White Lodge",
+      "aliases": "White Lodge, Richmond Park",
+      "built": 1730,
+      "yearDisplay": "1727–1730",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.4452,
+      "lng": -0.2648,
+      "location": "Greater London, England",
+      "condition": "Georgian house situated in Richmond Park, in the London Borough of Richmond upon Thames",
+      "summary": "White Lodge — Georgian house situated in Richmond Park, in the London Borough of Richmond upon Thames.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Lodge,_Richmond_Park",
+      "notability": 53
+    },
+    {
       "id": "greater-london-royal-opera-house",
       "name": "Royal Opera House",
       "built": 1732,
@@ -837,6 +1024,26 @@
       "notability": 103
     },
     {
+      "id": "greater-london-savile-row",
+      "name": "Savile Row",
+      "built": 1735,
+      "yearDisplay": "1735",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.5113,
+      "lng": -0.140853,
+      "location": "Greater London, England",
+      "condition": "Street in Mayfair, London, England",
+      "summary": "Savile Row — Street in Mayfair, London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Savile_Row",
+      "notability": 62
+    },
+    {
       "id": "greater-london-strawberry-hill-house",
       "name": "Strawberry Hill House",
       "built": 1749,
@@ -856,6 +1063,48 @@
       "summary": "Strawberry Hill House — Villa and house museum in Twickenham, London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Strawberry_Hill_House",
       "notability": 62
+    },
+    {
+      "id": "greater-london-baker-street",
+      "name": "Baker Street",
+      "built": 1750,
+      "yearDisplay": "18th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.52,
+      "lng": -0.1566,
+      "location": "Greater London, England",
+      "condition": "Street in the Marylebone district of the City of Westminster in London",
+      "summary": "Baker Street — Street in the Marylebone district of the City of Westminster in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baker_Street",
+      "notability": 73
+    },
+    {
+      "id": "greater-london-westminster-bridge",
+      "name": "Westminster Bridge",
+      "built": 1750,
+      "yearDisplay": "1750",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.500833,
+      "lng": -0.121944,
+      "location": "Greater London, England",
+      "condition": "Bridge over the River Thames in London",
+      "summary": "Westminster Bridge — Bridge over the River Thames in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+      "notability": 88
     },
     {
       "id": "greater-london-mansion-house",
@@ -901,6 +1150,48 @@
       "notability": 163
     },
     {
+      "id": "greater-london-kew-gardens",
+      "name": "Kew Gardens",
+      "built": 1759,
+      "yearDisplay": "1759",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.478889,
+      "lng": -0.293611,
+      "location": "Greater London, England",
+      "condition": "UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames",
+      "summary": "Kew Gardens — UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kew_Gardens",
+      "notability": 116
+    },
+    {
+      "id": "greater-london-royal-botanic-gardens-kew",
+      "name": "Royal Botanic Gardens, Kew",
+      "built": 1759,
+      "yearDisplay": "1759",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.478694,
+      "lng": -0.295611,
+      "location": "Greater London, England",
+      "condition": "UNESCO World Heritage Site · Government botanical research institute in the UK",
+      "summary": "Royal Botanic Gardens, Kew — UNESCO World Heritage Site · Government botanical research institute in Greater London, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew",
+      "notability": 90
+    },
+    {
       "id": "greater-london-osterley-house",
       "name": "Osterley House",
       "aliases": "Osterley Park",
@@ -921,6 +1212,28 @@
       "summary": "Osterley House — Historic house museum in London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Osterley_Park",
       "notability": 54
+    },
+    {
+      "id": "greater-london-spencer-house",
+      "name": "Spencer House",
+      "aliases": "Spencer House, Westminster",
+      "built": 1766,
+      "yearDisplay": "1766",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.505278,
+      "lng": -0.14,
+      "location": "Greater London, England",
+      "condition": "Grade I listed historic house museum in City of Westminster, United Kingdom",
+      "summary": "Spencer House — Grade I listed historic house museum in City of Westminster, Greater London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spencer_House,_Westminster",
+      "notability": 59
     },
     {
       "id": "greater-london-royal-academy-of-arts",
@@ -944,6 +1257,48 @@
       "notability": 82
     },
     {
+      "id": "greater-london-richmond-bridge",
+      "name": "Richmond Bridge",
+      "aliases": "Richmond Bridge, London",
+      "built": 1777,
+      "yearDisplay": "1777",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.45725,
+      "lng": -0.307319,
+      "location": "Greater London, England",
+      "condition": "18th-century bridge in London, England",
+      "summary": "Richmond Bridge — 18th-century bridge in London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richmond_Bridge,_London",
+      "notability": 51
+    },
+    {
+      "id": "greater-london-apsley-house",
+      "name": "Apsley House",
+      "built": 1778,
+      "yearDisplay": "1771–1778",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.503472,
+      "lng": -0.151667,
+      "location": "Greater London, England",
+      "condition": "London townhouse of the Dukes of Wellington",
+      "summary": "Apsley House — London townhouse of the Dukes of Wellington.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apsley_House",
+      "notability": 71
+    },
+    {
       "id": "greater-london-craven-cottage",
       "name": "Craven Cottage",
       "built": 1780,
@@ -965,6 +1320,27 @@
       "notability": 84
     },
     {
+      "id": "greater-london-somerset-house",
+      "name": "Somerset House",
+      "built": 1796,
+      "yearDisplay": "1776–1796",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.511111,
+      "lng": -0.117778,
+      "location": "Greater London, England",
+      "condition": "Building on the Strand, London",
+      "summary": "Somerset House — Building on the Strand, London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Somerset_House",
+      "notability": 83
+    },
+    {
       "id": "greater-london-adelphi-theatre",
       "name": "Adelphi Theatre",
       "built": 1806,
@@ -983,6 +1359,46 @@
       "condition": "West End theatre in London, England, fourth of that name on this site",
       "summary": "Adelphi Theatre — West End theatre in London, England, fourth of that name on this site.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Adelphi_Theatre",
+      "notability": 53
+    },
+    {
+      "id": "greater-london-claridge-s",
+      "name": "Claridge's",
+      "built": 1812,
+      "yearDisplay": "1812",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.5125,
+      "lng": -0.1475,
+      "location": "Greater London, England",
+      "condition": "Hotel in Mayfair, London, England, UK",
+      "summary": "Claridge's — Hotel in Mayfair, London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Claridge's",
+      "notability": 57
+    },
+    {
+      "id": "greater-london-regent-s-canal",
+      "name": "Regent's Canal",
+      "built": 1816,
+      "yearDisplay": "1816",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.5094,
+      "lng": -0.0373,
+      "location": "Greater London, England",
+      "condition": "Canal across an area just north of central London, England",
+      "summary": "Regent's Canal — Canal across an area just north of central London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Regent's_Canal",
       "notability": 53
     },
     {
@@ -1007,44 +1423,25 @@
       "notability": 60
     },
     {
-      "id": "greater-london-claridge-s",
-      "name": "Claridge's",
-      "built": 1812,
-      "yearDisplay": "1812",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.5125,
-      "lng": -0.1475,
-      "location": "Greater London, England",
-      "condition": "Hotel in Mayfair, London, England, UK",
-      "summary": "Claridge's — Hotel in Mayfair, London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Claridge's",
-      "notability": 57
-    },
-    {
-      "id": "greater-london-vauxhall-bridge",
-      "name": "Vauxhall Bridge",
-      "built": 1906,
-      "yearDisplay": "1906",
+      "id": "greater-london-waterloo-bridge",
+      "name": "Waterloo Bridge",
+      "built": 1817,
+      "yearDisplay": "1817",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
-      "era": "victorian",
-      "lat": 51.4875,
-      "lng": -0.126944,
+      "era": "georgian",
+      "lat": 51.508611,
+      "lng": -0.116944,
       "location": "Greater London, England",
-      "condition": "Arch bridge in central London",
-      "summary": "Vauxhall Bridge — Arch bridge in central London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vauxhall_Bridge",
-      "notability": 67
+      "condition": "Bridge in London, England, UK",
+      "summary": "Waterloo Bridge — Bridge in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
+      "notability": 81
     },
     {
       "id": "greater-london-the-old-vic",
@@ -1152,6 +1549,26 @@
       "notability": 87
     },
     {
+      "id": "greater-london-hammersmith-bridge",
+      "name": "Hammersmith Bridge",
+      "built": 1827,
+      "yearDisplay": "1827",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "georgian",
+      "lat": 51.4889,
+      "lng": -0.229735,
+      "location": "Greater London, England",
+      "condition": "Suspension bridge in London, England, UK",
+      "summary": "Hammersmith Bridge — Suspension bridge in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hammersmith_Bridge",
+      "notability": 64
+    },
+    {
       "id": "greater-london-london-zoo",
       "name": "London Zoo",
       "built": 1828,
@@ -1253,6 +1670,27 @@
       "summary": "Harrods — British department store in Greater London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harrods",
       "notability": 95
+    },
+    {
+      "id": "greater-london-regent-s-park",
+      "name": "Regent's Park",
+      "built": 1835,
+      "yearDisplay": "1835",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "georgian",
+      "lat": 51.532222,
+      "lng": -0.156667,
+      "location": "Greater London, England",
+      "condition": "Royal Park of London, England, UK",
+      "summary": "Regent's Park — Royal Park of London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Regent's_Park",
+      "notability": 83
     },
     {
       "id": "greater-london-charles-dickens-museum",
@@ -1379,27 +1817,6 @@
       "notability": 119
     },
     {
-      "id": "greater-london-big-ben",
-      "name": "Big Ben",
-      "built": 1859,
-      "yearDisplay": "1859",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 51.50067,
-      "lng": -0.12457,
-      "location": "Greater London, England",
-      "condition": "Tower of the Palace of Westminster, London containing the bell Big Ben",
-      "summary": "Big Ben — Tower of the Palace of Westminster, London containing the bell Big Ben.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Ben",
-      "notability": 135
-    },
-    {
       "id": "greater-london-thames-tunnel",
       "name": "Thames Tunnel",
       "built": 1843,
@@ -1420,24 +1837,26 @@
       "notability": 65
     },
     {
-      "id": "greater-london-hungerford-bridge-and-golden-jubilee-bridges",
-      "name": "Hungerford Bridge and Golden Jubilee Bridges",
-      "built": 1864,
-      "yearDisplay": "1864",
+      "id": "greater-london-royal-exchange",
+      "name": "Royal Exchange",
+      "aliases": "Royal Exchange, London",
+      "built": 1844,
+      "yearDisplay": "1844",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "modern",
       "themes": [
-        "historic"
+        "historic",
+        "attraction"
       ],
       "era": "victorian",
-      "lat": 51.506111,
-      "lng": -0.12,
+      "lat": 51.513611,
+      "lng": -0.087222,
       "location": "Greater London, England",
-      "condition": "Railway bridge and footbridge over the Thames",
-      "summary": "Hungerford Bridge and Golden Jubilee Bridges — Railway bridge and footbridge over the Thames in Greater London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hungerford_Bridge_and_Golden_Jubilee_Bridges",
-      "notability": 59
+      "condition": "Commercial building in London (built 1571, rebuilt 1844)",
+      "summary": "Royal Exchange — Commercial building in London (built 1571, rebuilt 1844).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
+      "notability": 71
     },
     {
       "id": "greater-london-roundhouse",
@@ -1500,27 +1919,6 @@
       "notability": 64
     },
     {
-      "id": "greater-london-albert-bridge",
-      "name": "Albert Bridge",
-      "aliases": "Albert Bridge, London",
-      "built": 1873,
-      "yearDisplay": "1873",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 51.48237,
-      "lng": -0.166778,
-      "location": "Greater London, England",
-      "condition": "Road bridge over the River Thames in West London",
-      "summary": "Albert Bridge — Road bridge over the River Thames in West London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Bridge,_London",
-      "notability": 67
-    },
-    {
       "id": "greater-london-aldwych",
       "name": "Aldwych",
       "built": 1850,
@@ -1537,107 +1935,6 @@
       "summary": "Aldwych — Street, and area, in the City of Westminster in London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aldwych",
       "notability": 56
-    },
-    {
-      "id": "greater-london-aldwych-tube-station",
-      "name": "Aldwych tube station",
-      "built": 1907,
-      "yearDisplay": "1907",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "victorian",
-      "lat": 51.51215,
-      "lng": -0.11595,
-      "location": "Greater London, England",
-      "condition": "Closed London Underground station",
-      "summary": "Aldwych tube station — Closed London Underground station.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aldwych_tube_station",
-      "notability": 54
-    },
-    {
-      "id": "greater-london-apollo-theatre",
-      "name": "Apollo Theatre",
-      "built": 1901,
-      "yearDisplay": "1901",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 51.5115,
-      "lng": -0.133417,
-      "location": "Greater London, England",
-      "condition": "Theatre on Shaftesbury Avenue in London, England, UK",
-      "summary": "Apollo Theatre — Theatre on Shaftesbury Avenue in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apollo_Theatre",
-      "notability": 55
-    },
-    {
-      "id": "greater-london-apsley-house",
-      "name": "Apsley House",
-      "built": 1778,
-      "yearDisplay": "1771–1778",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.503472,
-      "lng": -0.151667,
-      "location": "Greater London, England",
-      "condition": "London townhouse of the Dukes of Wellington",
-      "summary": "Apsley House — London townhouse of the Dukes of Wellington.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apsley_House",
-      "notability": 71
-    },
-    {
-      "id": "greater-london-baker-street",
-      "name": "Baker Street",
-      "built": 1750,
-      "yearDisplay": "18th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.52,
-      "lng": -0.1566,
-      "location": "Greater London, England",
-      "condition": "Street in the Marylebone district of the City of Westminster in London",
-      "summary": "Baker Street — Street in the Marylebone district of the City of Westminster in London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baker_Street",
-      "notability": 73
-    },
-    {
-      "id": "greater-london-battersea-bridge",
-      "name": "Battersea Bridge",
-      "built": 1890,
-      "yearDisplay": "1890",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 51.481111,
-      "lng": -0.1725,
-      "location": "Greater London, England",
-      "condition": "Arch bridge with cast-iron girders and granite piers crossing the River Thames in London",
-      "summary": "Battersea Bridge — Arch bridge with cast-iron girders and granite piers crossing the River Thames in London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Battersea_Bridge",
-      "notability": 54
     },
     {
       "id": "greater-london-belgrave-square",
@@ -1661,27 +1958,6 @@
       "notability": 53
     },
     {
-      "id": "greater-london-bond-street",
-      "name": "Bond Street",
-      "built": 1720,
-      "yearDisplay": "1720s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.5126,
-      "lng": -0.1448,
-      "location": "Greater London, England",
-      "condition": "Street in the West End of London (officially Old Bond Street and New Bond Street)",
-      "summary": "Bond Street — Street in the West End of London (officially Old Bond Street and New Bond Street).",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bond_Street",
-      "notability": 62
-    },
-    {
       "id": "greater-london-brick-lane",
       "name": "Brick Lane",
       "built": 1850,
@@ -1698,26 +1974,6 @@
       "summary": "Brick Lane — Street in the London Borough of Tower Hamlets.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Brick_Lane",
       "notability": 57
-    },
-    {
-      "id": "greater-london-brisbane-road",
-      "name": "Brisbane Road",
-      "built": 1937,
-      "yearDisplay": "1937",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.560139,
-      "lng": -0.012639,
-      "location": "Greater London, England",
-      "condition": "Football Stadium in east London",
-      "summary": "Brisbane Road — Football Stadium in east London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brisbane_Road",
-      "notability": 53
     },
     {
       "id": "greater-london-bushy-park",
@@ -1762,27 +2018,6 @@
       "notability": 50
     },
     {
-      "id": "greater-london-carnaby-street",
-      "name": "Carnaby Street",
-      "built": 1685,
-      "yearDisplay": "1685",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.513333,
-      "lng": -0.138889,
-      "location": "Greater London, England",
-      "condition": "Street in London",
-      "summary": "Carnaby Street — Street in London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Carnaby_Street",
-      "notability": 59
-    },
-    {
       "id": "greater-london-charing-cross",
       "name": "Charing Cross",
       "built": 1850,
@@ -1801,107 +2036,6 @@
       "summary": "Charing Cross — Point from which distances from London are measured.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Charing_Cross",
       "notability": 85
-    },
-    {
-      "id": "greater-london-charing-cross-railway-station",
-      "name": "Charing Cross railway station",
-      "built": 1864,
-      "yearDisplay": "1864",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 51.5075,
-      "lng": -0.123611,
-      "location": "Greater London, England",
-      "condition": "Railway terminus in Westminster, central London, England, UK",
-      "summary": "Charing Cross railway station — Railway terminus in Westminster, central London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charing_Cross_railway_station",
-      "notability": 65
-    },
-    {
-      "id": "greater-london-chelsea-bridge",
-      "name": "Chelsea Bridge",
-      "built": 1937,
-      "yearDisplay": "1937",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 51.484722,
-      "lng": -0.15,
-      "location": "Greater London, England",
-      "condition": "Bridge over the River Thames in west London",
-      "summary": "Chelsea Bridge — Bridge over the River Thames in west London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chelsea_Bridge",
-      "notability": 61
-    },
-    {
-      "id": "greater-london-copper-box",
-      "name": "Copper Box",
-      "aliases": "Copper Box Arena",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.5444,
-      "lng": -0.0201,
-      "location": "Greater London, England",
-      "condition": "Sports arena in Hackney Wick, London, England, UK",
-      "summary": "Copper Box — Sports arena in Hackney Wick, London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Copper_Box_Arena",
-      "notability": 61
-    },
-    {
-      "id": "greater-london-crystal-palace-national-sports-centre",
-      "name": "Crystal Palace National Sports Centre",
-      "built": 1964,
-      "yearDisplay": "1964",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.419167,
-      "lng": -0.069167,
-      "location": "Greater London, England",
-      "condition": "National Sports Centre at Crystal Palace in south London, United Kingdom",
-      "summary": "Crystal Palace National Sports Centre — National Sports Centre at Crystal Palace in south London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crystal_Palace_National_Sports_Centre",
-      "notability": 51
-    },
-    {
-      "id": "greater-london-cutty-sark",
-      "name": "Cutty Sark",
-      "built": 1869,
-      "yearDisplay": "1869",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 51.482778,
-      "lng": -0.009722,
-      "location": "Greater London, England",
-      "condition": "British clipper ship",
-      "summary": "Cutty Sark — British clipper ship in Greater London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cutty_Sark",
-      "notability": 95
     },
     {
       "id": "greater-london-down-house",
@@ -1987,87 +2121,6 @@
       "notability": 69
     },
     {
-      "id": "greater-london-griffin-park",
-      "name": "Griffin Park",
-      "built": 1904,
-      "yearDisplay": "1904",
-      "ruinedYear": 2021,
-      "status": "gone",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 51.488167,
-      "lng": -0.302639,
-      "location": "Greater London, England",
-      "condition": "Association football stadium in London",
-      "summary": "Griffin Park — Association football stadium in London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Griffin_Park",
-      "notability": 59
-    },
-    {
-      "id": "greater-london-hms-belfast",
-      "name": "HMS Belfast",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.506667,
-      "lng": -0.081389,
-      "location": "Greater London, England",
-      "condition": "1938 Edinburgh-class light cruiser",
-      "summary": "HMS Belfast — 1938 Edinburgh-class light cruiser in Greater London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/HMS_Belfast",
-      "notability": 76
-    },
-    {
-      "id": "greater-london-hammersmith-apollo",
-      "name": "Hammersmith Apollo",
-      "built": 1932,
-      "yearDisplay": "1932",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.4907,
-      "lng": -0.224458,
-      "location": "Greater London, England",
-      "condition": "Music and entertainment venue in Hammersmith, London, England, UK",
-      "summary": "Hammersmith Apollo — Music and entertainment venue in Hammersmith, London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hammersmith_Apollo",
-      "notability": 65
-    },
-    {
-      "id": "greater-london-hammersmith-bridge",
-      "name": "Hammersmith Bridge",
-      "built": 1827,
-      "yearDisplay": "1827",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.4889,
-      "lng": -0.229735,
-      "location": "Greater London, England",
-      "condition": "Suspension bridge in London, England, UK",
-      "summary": "Hammersmith Bridge — Suspension bridge in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hammersmith_Bridge",
-      "notability": 64
-    },
-    {
       "id": "greater-london-hampstead-heath",
       "name": "Hampstead Heath",
       "built": 1850,
@@ -2105,28 +2158,6 @@
       "summary": "Harley Street — Street in Marylebone, central London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Harley_Street",
       "notability": 54
-    },
-    {
-      "id": "greater-london-hyde-park",
-      "name": "Hyde Park",
-      "aliases": "Hyde Park, London",
-      "built": 1637,
-      "yearDisplay": "1637",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.508611,
-      "lng": -0.163611,
-      "location": "Greater London, England",
-      "condition": "Royal Park in London, England, UK",
-      "summary": "Hyde Park — Royal Park in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyde_Park,_London",
-      "notability": 107
     },
     {
       "id": "greater-london-jermyn-street",
@@ -2168,27 +2199,6 @@
       "notability": 74
     },
     {
-      "id": "greater-london-kew-gardens",
-      "name": "Kew Gardens",
-      "built": 1759,
-      "yearDisplay": "1759",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.478889,
-      "lng": -0.293611,
-      "location": "Greater London, England",
-      "condition": "UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames",
-      "summary": "Kew Gardens — UNESCO World Heritage Site · Botanical garden and world's largest collection of living plants in the London Borough of Richmond upon Thames.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kew_Gardens",
-      "notability": 116
-    },
-    {
       "id": "greater-london-king-s-road",
       "name": "King's Road",
       "built": 1850,
@@ -2205,45 +2215,6 @@
       "summary": "King's Road — Major street stretching through Chelsea and Fulham in west London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King's_Road",
       "notability": 51
-    },
-    {
-      "id": "greater-london-london-aquatics-centre",
-      "name": "London Aquatics Centre",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 51.539722,
-      "lng": -0.010556,
-      "location": "Greater London, England",
-      "condition": "Sports venue in London, UK",
-      "summary": "London Aquatics Centre — Sports venue in London, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/London_Aquatics_Centre",
-      "notability": 66
-    },
-    {
-      "id": "greater-london-london-wall",
-      "name": "London Wall",
-      "built": 200,
-      "yearDisplay": "c. 200",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 51.5175,
-      "lng": -0.096944,
-      "location": "Greater London, England",
-      "condition": "Ancient defensive wall built by the Romans around Londinium",
-      "summary": "London Wall — Ancient defensive wall built by the Romans around Londinium in Greater London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/London_Wall",
-      "notability": 72
     },
     {
       "id": "greater-london-marshalsea",
@@ -2264,48 +2235,6 @@
       "notability": 50
     },
     {
-      "id": "greater-london-o2-academy-brixton",
-      "name": "O2 Academy Brixton",
-      "aliases": "Brixton Academy",
-      "built": 1929,
-      "yearDisplay": "1929",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.4651,
-      "lng": -0.114922,
-      "location": "Greater London, England",
-      "condition": "Music venue in London, a former cinema",
-      "summary": "O2 Academy Brixton — Music venue in London, a former cinema.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brixton_Academy",
-      "notability": 60
-    },
-    {
-      "id": "greater-london-old-bailey",
-      "name": "Old Bailey",
-      "built": 1907,
-      "yearDisplay": "1907",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 51.515833,
-      "lng": -0.101944,
-      "location": "Greater London, England",
-      "condition": "Court in London and one of a number of buildings housing the Crown Court",
-      "summary": "Old Bailey — Court in London and one of a number of buildings housing the Crown Court.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Bailey",
-      "notability": 70
-    },
-    {
       "id": "greater-london-oxford-street",
       "name": "Oxford Street",
       "built": 1850,
@@ -2324,48 +2253,6 @@
       "summary": "Oxford Street — Major road in the City of Westminster in London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oxford_Street",
       "notability": 84
-    },
-    {
-      "id": "greater-london-palace-of-westminster",
-      "name": "Palace of Westminster",
-      "built": 1876,
-      "yearDisplay": "1840–1876",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 51.499444,
-      "lng": -0.124167,
-      "location": "Greater London, England",
-      "condition": "Meeting place of the Parliament of the United Kingdom, located in London, England, UK",
-      "summary": "Palace of Westminster — Meeting place of the Parliament of the United Kingdom, located in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
-      "notability": 141
-    },
-    {
-      "id": "greater-london-pall-mall",
-      "name": "Pall Mall",
-      "aliases": "Pall Mall, London",
-      "built": 1661,
-      "yearDisplay": "1661",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.506944,
-      "lng": -0.133056,
-      "location": "Greater London, England",
-      "condition": "A street in Central London",
-      "summary": "Pall Mall — A street in Central London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pall_Mall,_London",
-      "notability": 67
     },
     {
       "id": "greater-london-portobello-road",
@@ -2404,213 +2291,6 @@
       "notability": 54
     },
     {
-      "id": "greater-london-regent-s-canal",
-      "name": "Regent's Canal",
-      "built": 1816,
-      "yearDisplay": "1816",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.5094,
-      "lng": -0.0373,
-      "location": "Greater London, England",
-      "condition": "Canal across an area just north of central London, England",
-      "summary": "Regent's Canal — Canal across an area just north of central London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Regent's_Canal",
-      "notability": 53
-    },
-    {
-      "id": "greater-london-regent-s-park",
-      "name": "Regent's Park",
-      "built": 1835,
-      "yearDisplay": "1835",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.532222,
-      "lng": -0.156667,
-      "location": "Greater London, England",
-      "condition": "Royal Park of London, England, UK",
-      "summary": "Regent's Park — Royal Park of London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Regent's_Park",
-      "notability": 83
-    },
-    {
-      "id": "greater-london-richmond-bridge",
-      "name": "Richmond Bridge",
-      "aliases": "Richmond Bridge, London",
-      "built": 1777,
-      "yearDisplay": "1777",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.45725,
-      "lng": -0.307319,
-      "location": "Greater London, England",
-      "condition": "18th-century bridge in London, England",
-      "summary": "Richmond Bridge — 18th-century bridge in London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richmond_Bridge,_London",
-      "notability": 51
-    },
-    {
-      "id": "greater-london-richmond-palace",
-      "name": "Richmond Palace",
-      "built": 1501,
-      "yearDisplay": "1501",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 51.460389,
-      "lng": -0.310219,
-      "location": "Greater London, England",
-      "condition": "Former royal residence in London, England, UK",
-      "summary": "Richmond Palace — Former royal residence in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Richmond_Palace",
-      "notability": 69
-    },
-    {
-      "id": "greater-london-royal-botanic-gardens-kew",
-      "name": "Royal Botanic Gardens, Kew",
-      "built": 1759,
-      "yearDisplay": "1759",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.478694,
-      "lng": -0.295611,
-      "location": "Greater London, England",
-      "condition": "UNESCO World Heritage Site · Government botanical research institute in the UK",
-      "summary": "Royal Botanic Gardens, Kew — UNESCO World Heritage Site · Government botanical research institute in Greater London, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Botanic_Gardens,_Kew",
-      "notability": 90
-    },
-    {
-      "id": "greater-london-royal-exchange",
-      "name": "Royal Exchange",
-      "aliases": "Royal Exchange, London",
-      "built": 1844,
-      "yearDisplay": "1844",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 51.513611,
-      "lng": -0.087222,
-      "location": "Greater London, England",
-      "condition": "Commercial building in London (built 1571, rebuilt 1844)",
-      "summary": "Royal Exchange — Commercial building in London (built 1571, rebuilt 1844).",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
-      "notability": 71
-    },
-    {
-      "id": "greater-london-royal-festival-hall",
-      "name": "Royal Festival Hall",
-      "built": 1951,
-      "yearDisplay": "1951",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.505836,
-      "lng": -0.116789,
-      "location": "Greater London, England",
-      "condition": "Multi-purpose venue in London, England, UK",
-      "summary": "Royal Festival Hall — Multi-purpose venue in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Festival_Hall",
-      "notability": 69
-    },
-    {
-      "id": "greater-london-savile-row",
-      "name": "Savile Row",
-      "built": 1735,
-      "yearDisplay": "1735",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.5113,
-      "lng": -0.140853,
-      "location": "Greater London, England",
-      "condition": "Street in Mayfair, London, England",
-      "summary": "Savile Row — Street in Mayfair, London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Savile_Row",
-      "notability": 62
-    },
-    {
-      "id": "greater-london-somerset-house",
-      "name": "Somerset House",
-      "built": 1796,
-      "yearDisplay": "1776–1796",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.511111,
-      "lng": -0.117778,
-      "location": "Greater London, England",
-      "condition": "Building on the Strand, London",
-      "summary": "Somerset House — Building on the Strand, London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Somerset_House",
-      "notability": 83
-    },
-    {
-      "id": "greater-london-southwark-bridge",
-      "name": "Southwark Bridge",
-      "built": 1921,
-      "yearDisplay": "1921",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 51.508889,
-      "lng": -0.094444,
-      "location": "Greater London, England",
-      "condition": "Grade II listed steel bridge in London Borough of Southwark, United Kingdom",
-      "summary": "Southwark Bridge — Grade II listed steel bridge in London Borough of Southwark, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Southwark_Bridge",
-      "notability": 64
-    },
-    {
       "id": "greater-london-speakers-corner",
       "name": "Speakers' Corner",
       "built": 1850,
@@ -2629,48 +2309,6 @@
       "summary": "Speakers' Corner — Square in the City of Westminster, London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Speakers'_Corner",
       "notability": 63
-    },
-    {
-      "id": "greater-london-spencer-house",
-      "name": "Spencer House",
-      "aliases": "Spencer House, Westminster",
-      "built": 1766,
-      "yearDisplay": "1766",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.505278,
-      "lng": -0.14,
-      "location": "Greater London, England",
-      "condition": "Grade I listed historic house museum in City of Westminster, United Kingdom",
-      "summary": "Spencer House — Grade I listed historic house museum in City of Westminster, Greater London, United Kingdom.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Spencer_House,_Westminster",
-      "notability": 59
-    },
-    {
-      "id": "greater-london-st-bartholomew-s-hospital",
-      "name": "St Bartholomew's Hospital",
-      "built": 1123,
-      "yearDisplay": "1123",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 51.5177,
-      "lng": -0.100519,
-      "location": "Greater London, England",
-      "condition": "UK public sector teaching hospital in the City of London, England, UK",
-      "summary": "St Bartholomew's Hospital — UK public sector teaching hospital in the City of London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Bartholomew's_Hospital",
-      "notability": 61
     },
     {
       "id": "greater-london-strand",
@@ -2692,172 +2330,6 @@
       "summary": "Strand — Major thoroughfare in the City of Westminster, London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Strand,_London",
       "notability": 73
-    },
-    {
-      "id": "greater-london-syon-house",
-      "name": "Syon House",
-      "built": 1547,
-      "yearDisplay": "1547",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 51.4767,
-      "lng": -0.3125,
-      "location": "Greater London, England",
-      "condition": "House with park in Isleworth, west London, England, UK",
-      "summary": "Syon House — House with park in Isleworth, west London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Syon_House",
-      "notability": 61
-    },
-    {
-      "id": "greater-london-the-shard",
-      "name": "The Shard",
-      "built": 2013,
-      "yearDisplay": "2013",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.504444,
-      "lng": -0.086667,
-      "location": "Greater London, England",
-      "condition": "Skyscraper in London, England",
-      "summary": "The Shard — Skyscraper in London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Shard",
-      "notability": 105
-    },
-    {
-      "id": "greater-london-tottenham-hotspur-stadium",
-      "name": "Tottenham Hotspur Stadium",
-      "built": 2019,
-      "yearDisplay": "2019",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.604444,
-      "lng": -0.066389,
-      "location": "Greater London, England",
-      "condition": "Stadium in London, England",
-      "summary": "Tottenham Hotspur Stadium — Stadium in London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
-      "notability": 90
-    },
-    {
-      "id": "greater-london-vauxhall-gardens",
-      "name": "Vauxhall Gardens",
-      "built": 1660,
-      "yearDisplay": "1660",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.48667,
-      "lng": -0.12183,
-      "location": "Greater London, England",
-      "condition": "Urban park and former garden on the south bank of the river Thames in London, England, UK",
-      "summary": "Vauxhall Gardens — Urban park and former garden on the south bank of the river Thames in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vauxhall_Gardens",
-      "notability": 55
-    },
-    {
-      "id": "greater-london-waterloo-bridge",
-      "name": "Waterloo Bridge",
-      "built": 1817,
-      "yearDisplay": "1817",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.508611,
-      "lng": -0.116944,
-      "location": "Greater London, England",
-      "condition": "Bridge in London, England, UK",
-      "summary": "Waterloo Bridge — Bridge in London, England, UK.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
-      "notability": 81
-    },
-    {
-      "id": "greater-london-wembley-arena",
-      "name": "Wembley Arena",
-      "built": 1934,
-      "yearDisplay": "1934",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.558081,
-      "lng": -0.282773,
-      "location": "Greater London, England",
-      "condition": "Indoor arena adjacent to Wembley Stadium in Wembley, London",
-      "summary": "Wembley Arena — Indoor arena adjacent to Wembley Stadium in Wembley, London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Arena",
-      "notability": 76
-    },
-    {
-      "id": "greater-london-westminster-bridge",
-      "name": "Westminster Bridge",
-      "built": 1750,
-      "yearDisplay": "1750",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "georgian",
-      "lat": 51.500833,
-      "lng": -0.121944,
-      "location": "Greater London, England",
-      "condition": "Bridge over the River Thames in London",
-      "summary": "Westminster Bridge — Bridge over the River Thames in London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westminster_Bridge",
-      "notability": 88
-    },
-    {
-      "id": "greater-london-white-lodge",
-      "name": "White Lodge",
-      "aliases": "White Lodge, Richmond Park",
-      "built": 1730,
-      "yearDisplay": "1727–1730",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "georgian",
-      "lat": 51.4452,
-      "lng": -0.2648,
-      "location": "Greater London, England",
-      "condition": "Georgian house situated in Richmond Park, in the London Borough of Richmond upon Thames",
-      "summary": "White Lodge — Georgian house situated in Richmond Park, in the London Borough of Richmond upon Thames.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Lodge,_Richmond_Park",
-      "notability": 53
     },
     {
       "id": "greater-london-whitehall",
@@ -2965,6 +2437,27 @@
       "notability": 55
     },
     {
+      "id": "greater-london-big-ben",
+      "name": "Big Ben",
+      "built": 1859,
+      "yearDisplay": "1859",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 51.50067,
+      "lng": -0.12457,
+      "location": "Greater London, England",
+      "condition": "Tower of the Palace of Westminster, London containing the bell Big Ben",
+      "summary": "Big Ben — Tower of the Palace of Westminster, London containing the bell Big Ben.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Ben",
+      "notability": 135
+    },
+    {
       "id": "greater-london-red-house",
       "name": "Red House",
       "aliases": "Red House, Bexleyheath",
@@ -3005,6 +2498,67 @@
       "summary": "Victoria Tower — Tallest tower of the Palace of Westminster in London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Tower",
       "notability": 52
+    },
+    {
+      "id": "greater-london-hungerford-bridge-and-golden-jubilee-bridges",
+      "name": "Hungerford Bridge and Golden Jubilee Bridges",
+      "built": 1864,
+      "yearDisplay": "1864",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.506111,
+      "lng": -0.12,
+      "location": "Greater London, England",
+      "condition": "Railway bridge and footbridge over the Thames",
+      "summary": "Hungerford Bridge and Golden Jubilee Bridges — Railway bridge and footbridge over the Thames in Greater London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hungerford_Bridge_and_Golden_Jubilee_Bridges",
+      "notability": 59
+    },
+    {
+      "id": "greater-london-charing-cross-railway-station",
+      "name": "Charing Cross railway station",
+      "built": 1864,
+      "yearDisplay": "1864",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.5075,
+      "lng": -0.123611,
+      "location": "Greater London, England",
+      "condition": "Railway terminus in Westminster, central London, England, UK",
+      "summary": "Charing Cross railway station — Railway terminus in Westminster, central London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Charing_Cross_railway_station",
+      "notability": 65
+    },
+    {
+      "id": "greater-london-cutty-sark",
+      "name": "Cutty Sark",
+      "built": 1869,
+      "yearDisplay": "1869",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 51.482778,
+      "lng": -0.009722,
+      "location": "Greater London, England",
+      "condition": "British clipper ship",
+      "summary": "Cutty Sark — British clipper ship in Greater London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cutty_Sark",
+      "notability": 95
     },
     {
       "id": "greater-london-blackfriars-bridge",
@@ -3090,6 +2644,27 @@
       "notability": 77
     },
     {
+      "id": "greater-london-albert-bridge",
+      "name": "Albert Bridge",
+      "aliases": "Albert Bridge, London",
+      "built": 1873,
+      "yearDisplay": "1873",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.48237,
+      "lng": -0.166778,
+      "location": "Greater London, England",
+      "condition": "Road bridge over the River Thames in West London",
+      "summary": "Albert Bridge — Road bridge over the River Thames in West London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Bridge,_London",
+      "notability": 67
+    },
+    {
       "id": "greater-london-alexandra-palace",
       "name": "Alexandra Palace",
       "built": 1875,
@@ -3109,6 +2684,27 @@
       "summary": "Alexandra Palace — Entertainment venue in Alexandra Park, London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexandra_Palace",
       "notability": 75
+    },
+    {
+      "id": "greater-london-palace-of-westminster",
+      "name": "Palace of Westminster",
+      "built": 1876,
+      "yearDisplay": "1840–1876",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 51.499444,
+      "lng": -0.124167,
+      "location": "Greater London, England",
+      "condition": "Meeting place of the Parliament of the United Kingdom, located in London, England, UK",
+      "summary": "Palace of Westminster — Meeting place of the Parliament of the United Kingdom, located in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+      "notability": 141
     },
     {
       "id": "greater-london-stamford-bridge",
@@ -3174,27 +2770,6 @@
       "notability": 52
     },
     {
-      "id": "greater-london-tower-bridge",
-      "name": "Tower Bridge",
-      "built": 1894,
-      "yearDisplay": "1894",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "victorian",
-      "lat": 51.505556,
-      "lng": -0.075278,
-      "location": "Greater London, England",
-      "condition": "Bascule and suspension bridge in London",
-      "summary": "Tower Bridge — Bascule and suspension bridge in London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_Bridge",
-      "notability": 139
-    },
-    {
       "id": "greater-london-savoy-hotel",
       "name": "Savoy Hotel",
       "built": 1889,
@@ -3236,6 +2811,26 @@
       "notability": 100
     },
     {
+      "id": "greater-london-battersea-bridge",
+      "name": "Battersea Bridge",
+      "built": 1890,
+      "yearDisplay": "1890",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.481111,
+      "lng": -0.1725,
+      "location": "Greater London, England",
+      "condition": "Arch bridge with cast-iron girders and granite piers crossing the River Thames in London",
+      "summary": "Battersea Bridge — Arch bridge with cast-iron girders and granite piers crossing the River Thames in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Battersea_Bridge",
+      "notability": 54
+    },
+    {
       "id": "greater-london-petrie-museum-of-egyptian-archaeology",
       "name": "Petrie Museum of Egyptian Archaeology",
       "built": 1892,
@@ -3257,6 +2852,27 @@
       "notability": 53
     },
     {
+      "id": "greater-london-tower-bridge",
+      "name": "Tower Bridge",
+      "built": 1894,
+      "yearDisplay": "1894",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 51.505556,
+      "lng": -0.075278,
+      "location": "Greater London, England",
+      "condition": "Bascule and suspension bridge in London",
+      "summary": "Tower Bridge — Bascule and suspension bridge in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_Bridge",
+      "notability": 139
+    },
+    {
       "id": "greater-london-westminster-cathedral",
       "name": "Westminster Cathedral",
       "built": 1895,
@@ -3276,6 +2892,28 @@
       "summary": "Westminster Cathedral — Catholic cathedral in London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Westminster_Cathedral",
       "notability": 95
+    },
+    {
+      "id": "greater-london-his-majesty-s-theatre",
+      "name": "His Majesty's Theatre",
+      "aliases": "His Majesty's Theatre, London",
+      "built": 1897,
+      "yearDisplay": "1897",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 51.5081,
+      "lng": -0.132,
+      "location": "Greater London, England",
+      "condition": "Theatre in London, England, UK",
+      "summary": "His Majesty's Theatre — Theatre in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/His_Majesty's_Theatre,_London",
+      "notability": 65
     },
     {
       "id": "greater-london-tate-britain",
@@ -3317,6 +2955,27 @@
       "summary": "Wallace Collection — Art museum in London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wallace_Collection",
       "notability": 65
+    },
+    {
+      "id": "greater-london-apollo-theatre",
+      "name": "Apollo Theatre",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 51.5115,
+      "lng": -0.133417,
+      "location": "Greater London, England",
+      "condition": "Theatre on Shaftesbury Avenue in London, England, UK",
+      "summary": "Apollo Theatre — Theatre on Shaftesbury Avenue in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apollo_Theatre",
+      "notability": 55
     },
     {
       "id": "greater-london-horniman-museum-and-gardens",
@@ -3382,6 +3041,26 @@
       "notability": 52
     },
     {
+      "id": "greater-london-griffin-park",
+      "name": "Griffin Park",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": 2021,
+      "status": "gone",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "victorian",
+      "lat": 51.488167,
+      "lng": -0.302639,
+      "location": "Greater London, England",
+      "condition": "Association football stadium in London",
+      "summary": "Griffin Park — Association football stadium in London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Griffin_Park",
+      "notability": 59
+    },
+    {
       "id": "greater-london-kiyan-prince-foundation-stadium",
       "name": "Loftus Road",
       "aliases": "Kiyan Prince Foundation Stadium",
@@ -3403,6 +3082,26 @@
       "notability": 75
     },
     {
+      "id": "greater-london-vauxhall-bridge",
+      "name": "Vauxhall Bridge",
+      "built": 1906,
+      "yearDisplay": "1906",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.4875,
+      "lng": -0.126944,
+      "location": "Greater London, England",
+      "condition": "Arch bridge in central London",
+      "summary": "Vauxhall Bridge — Arch bridge in central London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Vauxhall_Bridge",
+      "notability": 67
+    },
+    {
       "id": "greater-london-the-ritz-london",
       "name": "The Ritz London",
       "aliases": "The Ritz Hotel, London",
@@ -3422,6 +3121,44 @@
       "summary": "The Ritz London — Luxury hotel in London, England, UK.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Ritz_Hotel,_London",
       "notability": 69
+    },
+    {
+      "id": "greater-london-aldwych-tube-station",
+      "name": "Aldwych tube station",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "victorian",
+      "lat": 51.51215,
+      "lng": -0.11595,
+      "location": "Greater London, England",
+      "condition": "Closed London Underground station",
+      "summary": "Aldwych tube station — Closed London Underground station.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aldwych_tube_station",
+      "notability": 54
+    },
+    {
+      "id": "greater-london-old-bailey",
+      "name": "Old Bailey",
+      "built": 1907,
+      "yearDisplay": "1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 51.515833,
+      "lng": -0.101944,
+      "location": "Greater London, England",
+      "condition": "Court in London and one of a number of buildings housing the Crown Court",
+      "summary": "Old Bailey — Court in London and one of a number of buildings housing the Crown Court.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Bailey",
+      "notability": 70
     },
     {
       "id": "greater-london-twickenham-stadium",
@@ -3569,6 +3306,26 @@
       "notability": 65
     },
     {
+      "id": "greater-london-southwark-bridge",
+      "name": "Southwark Bridge",
+      "built": 1921,
+      "yearDisplay": "1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 51.508889,
+      "lng": -0.094444,
+      "location": "Greater London, England",
+      "condition": "Grade II listed steel bridge in London Borough of Southwark, United Kingdom",
+      "summary": "Southwark Bridge — Grade II listed steel bridge in London Borough of Southwark, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Southwark_Bridge",
+      "notability": 64
+    },
+    {
       "id": "greater-london-selhurst-park",
       "name": "Selhurst Park",
       "built": 1924,
@@ -3587,6 +3344,28 @@
       "summary": "Selhurst Park — Football stadium in Selhurst, in the London Borough of Croydon, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Selhurst_Park",
       "notability": 95
+    },
+    {
+      "id": "greater-london-o2-academy-brixton",
+      "name": "O2 Academy Brixton",
+      "aliases": "Brixton Academy",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.4651,
+      "lng": -0.114922,
+      "location": "Greater London, England",
+      "condition": "Music venue in London, a former cinema",
+      "summary": "O2 Academy Brixton — Music venue in London, a former cinema.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brixton_Academy",
+      "notability": 60
     },
     {
       "id": "greater-london-kenwood-house",
@@ -3630,6 +3409,26 @@
       "notability": 55
     },
     {
+      "id": "greater-london-hammersmith-apollo",
+      "name": "Hammersmith Apollo",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.4907,
+      "lng": -0.224458,
+      "location": "Greater London, England",
+      "condition": "Music and entertainment venue in Hammersmith, London, England, UK",
+      "summary": "Hammersmith Apollo — Music and entertainment venue in Hammersmith, London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hammersmith_Apollo",
+      "notability": 65
+    },
+    {
       "id": "greater-london-lambeth-bridge",
       "name": "Lambeth Bridge",
       "built": 1932,
@@ -3648,27 +3447,6 @@
       "summary": "Lambeth Bridge — Grade II listed road bridge in London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lambeth_Bridge",
       "notability": 65
-    },
-    {
-      "id": "greater-london-county-hall",
-      "name": "County Hall",
-      "aliases": "County Hall, London",
-      "built": 1939,
-      "yearDisplay": "1911–1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 51.501944,
-      "lng": -0.118889,
-      "location": "Greater London, England",
-      "condition": "Former HQ of Greater London Council and County of London",
-      "summary": "County Hall — Former HQ of Greater London Council and County of London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/County_Hall,_London",
-      "notability": 57
     },
     {
       "id": "greater-london-eltham-palace",
@@ -3690,6 +3468,27 @@
       "summary": "Eltham Palace — Historic house museum in Greater London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eltham_Palace",
       "notability": 63
+    },
+    {
+      "id": "greater-london-wembley-arena",
+      "name": "Wembley Arena",
+      "built": 1934,
+      "yearDisplay": "1934",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.558081,
+      "lng": -0.282773,
+      "location": "Greater London, England",
+      "condition": "Indoor arena adjacent to Wembley Stadium in Wembley, London",
+      "summary": "Wembley Arena — Indoor arena adjacent to Wembley Stadium in Wembley, London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Arena",
+      "notability": 76
     },
     {
       "id": "greater-london-florin-court",
@@ -3732,6 +3531,44 @@
       "notability": 58
     },
     {
+      "id": "greater-london-brisbane-road",
+      "name": "Brisbane Road",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.560139,
+      "lng": -0.012639,
+      "location": "Greater London, England",
+      "condition": "Football Stadium in east London",
+      "summary": "Brisbane Road — Football Stadium in east London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brisbane_Road",
+      "notability": 53
+    },
+    {
+      "id": "greater-london-chelsea-bridge",
+      "name": "Chelsea Bridge",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 51.484722,
+      "lng": -0.15,
+      "location": "Greater London, England",
+      "condition": "Bridge over the River Thames in west London",
+      "summary": "Chelsea Bridge — Bridge over the River Thames in west London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chelsea_Bridge",
+      "notability": 61
+    },
+    {
       "id": "greater-london-national-maritime-museum",
       "name": "National Maritime Museum",
       "built": 1937,
@@ -3770,6 +3607,48 @@
       "summary": "Hayes Lane — Association football stadium in Greater London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hayes_Lane",
       "notability": 50
+    },
+    {
+      "id": "greater-london-hms-belfast",
+      "name": "HMS Belfast",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.506667,
+      "lng": -0.081389,
+      "location": "Greater London, England",
+      "condition": "1938 Edinburgh-class light cruiser",
+      "summary": "HMS Belfast — 1938 Edinburgh-class light cruiser in Greater London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/HMS_Belfast",
+      "notability": 76
+    },
+    {
+      "id": "greater-london-county-hall",
+      "name": "County Hall",
+      "aliases": "County Hall, London",
+      "built": 1939,
+      "yearDisplay": "1911–1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 51.501944,
+      "lng": -0.118889,
+      "location": "Greater London, England",
+      "condition": "Former HQ of Greater London Council and County of London",
+      "summary": "County Hall — Former HQ of Greater London Council and County of London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/County_Hall,_London",
+      "notability": 57
     },
     {
       "id": "greater-london-primrose-hill",
@@ -3812,6 +3691,27 @@
       "summary": "Serpentine — Lake in Hyde Park, London, United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Serpentine",
       "notability": 55
+    },
+    {
+      "id": "greater-london-royal-festival-hall",
+      "name": "Royal Festival Hall",
+      "built": 1951,
+      "yearDisplay": "1951",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.505836,
+      "lng": -0.116789,
+      "location": "Greater London, England",
+      "condition": "Multi-purpose venue in London, England, UK",
+      "summary": "Royal Festival Hall — Multi-purpose venue in London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Festival_Hall",
+      "notability": 69
     },
     {
       "id": "greater-london-tomb-of-karl-marx",
@@ -3873,6 +3773,27 @@
       "summary": "Royal National Theatre — Theatre company in London, Great Britain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_National_Theatre",
       "notability": 74
+    },
+    {
+      "id": "greater-london-crystal-palace-national-sports-centre",
+      "name": "Crystal Palace National Sports Centre",
+      "built": 1964,
+      "yearDisplay": "1964",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.419167,
+      "lng": -0.069167,
+      "location": "Greater London, England",
+      "condition": "National Sports Centre at Crystal Palace in south London, United Kingdom",
+      "summary": "Crystal Palace National Sports Centre — National Sports Centre at Crystal Palace in south London, United Kingdom.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crystal_Palace_National_Sports_Centre",
+      "notability": 51
     },
     {
       "id": "greater-london-bt-tower",
@@ -4349,26 +4270,6 @@
       "notability": 65
     },
     {
-      "id": "greater-london-wembley-stadium",
-      "name": "Wembley Stadium",
-      "built": 2007,
-      "yearDisplay": "2003–2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.555556,
-      "lng": -0.279444,
-      "location": "Greater London, England",
-      "condition": "Stadium in London, England",
-      "summary": "Wembley Stadium — Stadium in London, England.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Stadium",
-      "notability": 125
-    },
-    {
       "id": "greater-london-baitul-futuh-mosque",
       "name": "Baitul Futuh Mosque",
       "built": 2003,
@@ -4428,6 +4329,26 @@
       "notability": 119
     },
     {
+      "id": "greater-london-wembley-stadium",
+      "name": "Wembley Stadium",
+      "built": 2007,
+      "yearDisplay": "2003–2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.555556,
+      "lng": -0.279444,
+      "location": "Greater London, England",
+      "condition": "Stadium in London, England",
+      "summary": "Wembley Stadium — Stadium in London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wembley_Stadium",
+      "notability": 125
+    },
+    {
       "id": "greater-london-the-o2-arena",
       "name": "The O2 Arena",
       "built": 2007,
@@ -4446,6 +4367,45 @@
       "summary": "The O2 Arena — Indoor arena in the O2, London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_O2_Arena",
       "notability": 81
+    },
+    {
+      "id": "greater-london-copper-box",
+      "name": "Copper Box",
+      "aliases": "Copper Box Arena",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.5444,
+      "lng": -0.0201,
+      "location": "Greater London, England",
+      "condition": "Sports arena in Hackney Wick, London, England, UK",
+      "summary": "Copper Box — Sports arena in Hackney Wick, London, England, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Copper_Box_Arena",
+      "notability": 61
+    },
+    {
+      "id": "greater-london-london-aquatics-centre",
+      "name": "London Aquatics Centre",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 51.539722,
+      "lng": -0.010556,
+      "location": "Greater London, England",
+      "condition": "Sports venue in London, UK",
+      "summary": "London Aquatics Centre — Sports venue in London, UK.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/London_Aquatics_Centre",
+      "notability": 66
     },
     {
       "id": "greater-london-london-stadium",
@@ -4507,26 +4467,6 @@
       "notability": 56
     },
     {
-      "id": "greater-london-arcelormittal-orbit",
-      "name": "ArcelorMittal Orbit",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 51.538333,
-      "lng": -0.013333,
-      "location": "Greater London, England",
-      "condition": "Sculpture and observation tower in the Olympic Park in Stratford, London",
-      "summary": "ArcelorMittal Orbit — Sculpture and observation tower in the Olympic Park in Stratford, London.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/ArcelorMittal_Orbit",
-      "notability": 64
-    },
-    {
       "id": "greater-london-queen-elizabeth-olympic-park",
       "name": "Queen Elizabeth Olympic Park",
       "built": 2012,
@@ -4547,6 +4487,46 @@
       "notability": 72
     },
     {
+      "id": "greater-london-the-shard",
+      "name": "The Shard",
+      "built": 2013,
+      "yearDisplay": "2013",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.504444,
+      "lng": -0.086667,
+      "location": "Greater London, England",
+      "condition": "Skyscraper in London, England",
+      "summary": "The Shard — Skyscraper in London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Shard",
+      "notability": 105
+    },
+    {
+      "id": "greater-london-arcelormittal-orbit",
+      "name": "ArcelorMittal Orbit",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.538333,
+      "lng": -0.013333,
+      "location": "Greater London, England",
+      "condition": "Sculpture and observation tower in the Olympic Park in Stratford, London",
+      "summary": "ArcelorMittal Orbit — Sculpture and observation tower in the Olympic Park in Stratford, London.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ArcelorMittal_Orbit",
+      "notability": 64
+    },
+    {
       "id": "greater-london-20-fenchurch-street",
       "name": "20 Fenchurch Street",
       "built": 2014,
@@ -4563,6 +4543,26 @@
       "summary": "20 Fenchurch Street — Skyscraper in London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/20_Fenchurch_Street",
       "notability": 64
+    },
+    {
+      "id": "greater-london-tottenham-hotspur-stadium",
+      "name": "Tottenham Hotspur Stadium",
+      "built": 2019,
+      "yearDisplay": "2019",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 51.604444,
+      "lng": -0.066389,
+      "location": "Greater London, England",
+      "condition": "Stadium in London, England",
+      "summary": "Tottenham Hotspur Stadium — Stadium in London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tottenham_Hotspur_Stadium",
+      "notability": 90
     },
     {
       "id": "greater-london-brentford-community-stadium",
@@ -4603,6 +4603,26 @@
       "summary": "Plough Lane — Football stadium opened in 2020 in London.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plough_Lane",
       "notability": 52
+    },
+    {
+      "id": "greater-london-high-speed-2",
+      "name": "High Speed 2",
+      "built": 2036,
+      "yearDisplay": "Expected 2036–2039",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 51.5859,
+      "lng": -0.49,
+      "location": "Greater London, England",
+      "condition": "High-speed rail project in England",
+      "summary": "High Speed 2 — High-speed rail project in Greater London, England.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/High_Speed_2",
+      "notability": 63
     }
   ]
 }

@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "libya-wadi-mathendous",
+      "name": "Wadi Mathendous",
+      "built": -6000,
+      "yearDisplay": "c. 6000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 25.763381,
+      "lng": 12.170392,
+      "location": "Libya, Africa",
+      "condition": "Archaeological site in Libya",
+      "summary": "Wadi Mathendous — Archaeological site in Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Mathendous",
+      "notability": 32
+    },
+    {
       "id": "libya-leptis-magna",
       "name": "Leptis Magna",
       "built": -700,
@@ -82,6 +102,47 @@
       "summary": "Leptis Magna — UNESCO World Heritage Site · Ancient city in modern Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Leptis_Magna",
       "notability": 133
+    },
+    {
+      "id": "libya-apollonia",
+      "name": "Apollonia",
+      "built": -650,
+      "yearDisplay": "7th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 32.9,
+      "lng": 21.9667,
+      "location": "Libya, Africa",
+      "condition": "Former city of Cyrenaica, located in modern-day Libya",
+      "summary": "Apollonia — Former city of Cyrenaica, located in modern-day Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apollonia_(Cyrenaica)",
+      "notability": 45
+    },
+    {
+      "id": "libya-extramural-sanctuary-of-demeter-and-persephone-at-cyrene-lib",
+      "name": "Extramural Sanctuary of Demeter and Persephone at Cyrene, Libya",
+      "aliases": "Extramural Sanctuary of Demeter and Persephone, Cyrene",
+      "built": -650,
+      "yearDisplay": "7th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 32.817042,
+      "lng": 21.853663,
+      "location": "Libya, Africa",
+      "condition": "Sanctuary in Cyrene, Libya",
+      "summary": "Extramural Sanctuary of Demeter and Persephone at Cyrene, Libya — Sanctuary in Cyrene, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Extramural_Sanctuary_of_Demeter_and_Persephone,_Cyrene",
+      "notability": 22
     },
     {
       "id": "libya-cyrene",
@@ -106,6 +167,48 @@
       "notability": 139
     },
     {
+      "id": "libya-greek-theatre-of-cyrene",
+      "name": "Greek Theatre of Cyrene",
+      "built": -550,
+      "yearDisplay": "6th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 32.825,
+      "lng": 21.851,
+      "location": "Libya, Africa",
+      "condition": "Roman amphitheatre in Cyrene, Libya",
+      "summary": "Greek Theatre of Cyrene — Roman amphitheatre in Cyrene, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Greek_Theatre_of_Cyrene",
+      "notability": 22
+    },
+    {
+      "id": "libya-temple-of-zeus",
+      "name": "Temple of Zeus",
+      "aliases": "Temple of Zeus, Cyrene",
+      "built": -480,
+      "yearDisplay": "500–480 BC",
+      "ruinedYear": 115,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 32.822325,
+      "lng": 21.862467,
+      "location": "Libya, Africa",
+      "condition": "Extramural temple in Cyrene",
+      "summary": "Temple of Zeus — Extramural temple in Cyrene, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Zeus,_Cyrene",
+      "notability": 31
+    },
+    {
       "id": "libya-arch-of-marcus-aurelius",
       "name": "Arch of Marcus Aurelius",
       "built": 165,
@@ -124,6 +227,107 @@
       "summary": "Arch of Marcus Aurelius — Triumphal arch in Tripoli, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Marcus_Aurelius_(Tripoli)",
       "notability": 40
+    },
+    {
+      "id": "libya-arch-of-septimius-severus-leptis-magna",
+      "name": "Arch of Septimius Severus (Leptis Magna)",
+      "built": 250,
+      "yearDisplay": "3rd century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 32.6357,
+      "lng": 14.2891,
+      "location": "Libya, Africa",
+      "condition": "Celebratory monument/triumphal arch in Leptis Magna, Libya",
+      "summary": "Arch of Septimius Severus (Leptis Magna) — Celebratory monument/triumphal arch in Leptis Magna, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Septimius_Severus_(Leptis_Magna)",
+      "notability": 37
+    },
+    {
+      "id": "libya-castle-nalut",
+      "name": "Castle Nalut",
+      "aliases": "Ksar Nalut",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 31.868,
+      "lng": 10.9855,
+      "location": "Libya, Africa",
+      "condition": "Castle in Libya",
+      "summary": "Castle Nalut — Castle in Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ksar_Nalut",
+      "notability": 25
+    },
+    {
+      "id": "libya-atiq-mosque-awjila",
+      "name": "Atiq Mosque, Awjila",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 29.127464,
+      "lng": 21.291016,
+      "location": "Libya, Africa",
+      "condition": "Mosque in the oasis village of Awjila in the Sahara desert of the Cyrenaica region of eastern Libya",
+      "summary": "Atiq Mosque, Awjila — Mosque in the oasis village of Awjila in the Sahara desert of the Cyrenaica region of eastern Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atiq_Mosque,_Awjila",
+      "notability": 32
+    },
+    {
+      "id": "libya-atiq-mosque",
+      "name": "Atiq Mosque",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 32.12155,
+      "lng": 20.06154,
+      "location": "Libya, Africa",
+      "condition": "Mosque in Benghazi, Libya",
+      "summary": "Atiq Mosque — Mosque in Benghazi, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atiq_Mosque_(Benghazi)",
+      "notability": 29
+    },
+    {
+      "id": "libya-murad-agha-mosque",
+      "name": "Murad Agha Mosque",
+      "built": 1550,
+      "yearDisplay": "1550s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 32.881667,
+      "lng": 13.340278,
+      "location": "Libya, Africa",
+      "condition": "Mosque in Tajura, Libya",
+      "summary": "Murad Agha Mosque — Mosque in Tajura, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murad_Agha_Mosque",
+      "notability": 25
     },
     {
       "id": "libya-sidi-darghut-mosque",
@@ -146,6 +350,26 @@
       "notability": 35
     },
     {
+      "id": "libya-st-francis-pro-cathedral-tripoli",
+      "name": "St. Francis Pro-Cathedral, Tripoli",
+      "built": 1643,
+      "yearDisplay": "c. 1643",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 32.891733,
+      "lng": 13.193817,
+      "location": "Libya, Africa",
+      "condition": "Catholic church in Tripoli, Libya",
+      "summary": "St. Francis Pro-Cathedral, Tripoli — Catholic church in Tripoli, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Francis_Pro-Cathedral,_Tripoli",
+      "notability": 30
+    },
+    {
       "id": "libya-caramanli-mosque",
       "name": "Caramanli mosque",
       "aliases": "Karamanli Mosque",
@@ -165,26 +389,6 @@
       "summary": "Caramanli mosque — Mosque in Tripoli, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Karamanli_Mosque",
       "notability": 33
-    },
-    {
-      "id": "libya-7-october-stadium",
-      "name": "7 October Stadium",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 32.8883,
-      "lng": 13.1652,
-      "location": "Libya, Africa",
-      "condition": "Football stadium in Tripoli, Libya",
-      "summary": "7 October Stadium — Football stadium in Tripoli, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/7_October_Stadium",
-      "notability": 18
     },
     {
       "id": "libya-abyar-concentration-camp",
@@ -227,26 +431,6 @@
       "notability": 16
     },
     {
-      "id": "libya-al-kremiah-stadium",
-      "name": "Al Kremiah Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 32.743778,
-      "lng": 13.100361,
-      "location": "Libya, Africa",
-      "condition": "Sports venue in Tripoli, Libya",
-      "summary": "Al Kremiah Stadium — Sports venue in Tripoli, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Kremiah_Stadium",
-      "notability": 21
-    },
-    {
       "id": "libya-ali-bin-abi-talib-mosque",
       "name": "Ali bin Abi Talib Mosque",
       "built": 1850,
@@ -267,46 +451,6 @@
       "notability": 16
     },
     {
-      "id": "libya-apollonia",
-      "name": "Apollonia",
-      "built": -650,
-      "yearDisplay": "7th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 32.9,
-      "lng": 21.9667,
-      "location": "Libya, Africa",
-      "condition": "Former city of Cyrenaica, located in modern-day Libya",
-      "summary": "Apollonia — Former city of Cyrenaica, located in modern-day Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apollonia_(Cyrenaica)",
-      "notability": 45
-    },
-    {
-      "id": "libya-arch-of-septimius-severus-leptis-magna",
-      "name": "Arch of Septimius Severus (Leptis Magna)",
-      "built": 250,
-      "yearDisplay": "3rd century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 32.6357,
-      "lng": 14.2891,
-      "location": "Libya, Africa",
-      "condition": "Celebratory monument/triumphal arch in Leptis Magna, Libya",
-      "summary": "Arch of Septimius Severus (Leptis Magna) — Celebratory monument/triumphal arch in Leptis Magna, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Arch_of_Septimius_Severus_(Leptis_Magna)",
-      "notability": 37
-    },
-    {
       "id": "libya-archaeological-site-of-sabratha",
       "name": "Archaeological Site of Sabratha",
       "built": 1850,
@@ -325,24 +469,6 @@
       "summary": "Archaeological Site of Sabratha — UNESCO World Heritage Site · Archaeological Site in Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Site_of_Sabratha",
       "notability": 63
-    },
-    {
-      "id": "libya-as-sahabah-mosque",
-      "name": "As-Sahabah Mosque",
-      "built": 1975,
-      "yearDisplay": "1975",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.761384,
-      "lng": 22.642372,
-      "location": "Libya, Africa",
-      "condition": "Mosque and cemetery in Derna, Libya",
-      "summary": "As-Sahabah Mosque — Mosque and cemetery in Derna, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/As-Sahabah_Mosque",
-      "notability": 25
     },
     {
       "id": "libya-athrun",
@@ -366,66 +492,6 @@
       "notability": 24
     },
     {
-      "id": "libya-atiq-mosque",
-      "name": "Atiq Mosque",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 32.12155,
-      "lng": 20.06154,
-      "location": "Libya, Africa",
-      "condition": "Mosque in Benghazi, Libya",
-      "summary": "Atiq Mosque — Mosque in Benghazi, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atiq_Mosque_(Benghazi)",
-      "notability": 29
-    },
-    {
-      "id": "libya-atiq-mosque-awjila",
-      "name": "Atiq Mosque, Awjila",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 29.127464,
-      "lng": 21.291016,
-      "location": "Libya, Africa",
-      "condition": "Mosque in the oasis village of Awjila in the Sahara desert of the Cyrenaica region of eastern Libya",
-      "summary": "Atiq Mosque, Awjila — Mosque in the oasis village of Awjila in the Sahara desert of the Cyrenaica region of eastern Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Atiq_Mosque,_Awjila",
-      "notability": 32
-    },
-    {
-      "id": "libya-benghazi-international-stadium",
-      "name": "Benghazi International Stadium",
-      "built": 1970,
-      "yearDisplay": "1970",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 32.1018,
-      "lng": 20.0724,
-      "location": "Libya, Africa",
-      "condition": "A football stadium in Benghazi, Libya",
-      "summary": "Benghazi International Stadium — A football stadium in Benghazi, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benghazi_International_Stadium",
-      "notability": 38
-    },
-    {
       "id": "libya-benghazi-lighthouse",
       "name": "Benghazi Lighthouse",
       "built": 1850,
@@ -442,26 +508,6 @@
       "summary": "Benghazi Lighthouse — Lighthouse in Benghazi, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Benghazi_Lighthouse",
       "notability": 23
-    },
-    {
-      "id": "libya-benghazi-zoo",
-      "name": "Benghazi Zoo",
-      "built": 1956,
-      "yearDisplay": "1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 32.0825,
-      "lng": 20.0956,
-      "location": "Libya, Africa",
-      "condition": "Zoo in Benghazi, Libya",
-      "summary": "Benghazi Zoo — Zoo in Benghazi, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benghazi_Zoo",
-      "notability": 25
     },
     {
       "id": "libya-bir-hakeim",
@@ -484,27 +530,6 @@
       "notability": 45
     },
     {
-      "id": "libya-castle-nalut",
-      "name": "Castle Nalut",
-      "aliases": "Ksar Nalut",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 31.868,
-      "lng": 10.9855,
-      "location": "Libya, Africa",
-      "condition": "Castle in Libya",
-      "summary": "Castle Nalut — Castle in Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ksar_Nalut",
-      "notability": 25
-    },
-    {
       "id": "libya-cyrene-museum",
       "name": "Cyrene Museum",
       "aliases": "Cyrene Antiquity Museum",
@@ -524,27 +549,6 @@
       "summary": "Cyrene Museum — Museum in Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyrene_Antiquity_Museum",
       "notability": 21
-    },
-    {
-      "id": "libya-extramural-sanctuary-of-demeter-and-persephone-at-cyrene-lib",
-      "name": "Extramural Sanctuary of Demeter and Persephone at Cyrene, Libya",
-      "aliases": "Extramural Sanctuary of Demeter and Persephone, Cyrene",
-      "built": -650,
-      "yearDisplay": "7th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 32.817042,
-      "lng": 21.853663,
-      "location": "Libya, Africa",
-      "condition": "Sanctuary in Cyrene, Libya",
-      "summary": "Extramural Sanctuary of Demeter and Persephone at Cyrene, Libya — Sanctuary in Cyrene, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Extramural_Sanctuary_of_Demeter_and_Persephone,_Cyrene",
-      "notability": 22
     },
     {
       "id": "libya-fist-crushing-a-u-s-fighter-plane-sculpture",
@@ -707,24 +711,6 @@
       "notability": 32
     },
     {
-      "id": "libya-giuliana-bridge",
-      "name": "Giuliana Bridge",
-      "built": 1970,
-      "yearDisplay": "1970s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.104089,
-      "lng": 20.058007,
-      "location": "Libya, Africa",
-      "condition": "Bridge in Benghazi",
-      "summary": "Giuliana Bridge — Bridge in Benghazi, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giuliana_Bridge",
-      "notability": 17
-    },
-    {
       "id": "libya-governor-s-palace",
       "name": "Governor's Palace",
       "aliases": "Governor's Palace, Benghazi",
@@ -741,48 +727,6 @@
       "condition": "Palace in Benghazi",
       "summary": "Governor's Palace — Palace in Benghazi, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Governor's_Palace,_Benghazi",
-      "notability": 22
-    },
-    {
-      "id": "libya-great-manmade-river",
-      "name": "Great Manmade River",
-      "built": 1984,
-      "yearDisplay": "1984",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 25.455556,
-      "lng": 21.600833,
-      "location": "Libya, Africa",
-      "condition": "Underground network of pipes that supplies water to the Sahara Desert in Libya",
-      "summary": "Great Manmade River — Underground network of pipes that supplies water to the Sahara Desert in Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
-      "notability": 80
-    },
-    {
-      "id": "libya-greek-theatre-of-cyrene",
-      "name": "Greek Theatre of Cyrene",
-      "built": -550,
-      "yearDisplay": "6th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 32.825,
-      "lng": 21.851,
-      "location": "Libya, Africa",
-      "condition": "Roman amphitheatre in Cyrene, Libya",
-      "summary": "Greek Theatre of Cyrene — Roman amphitheatre in Cyrene, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Greek_Theatre_of_Cyrene",
       "notability": 22
     },
     {
@@ -804,26 +748,6 @@
       "summary": "Haua Fteah — Cave and archaeological site in Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Haua_Fteah",
       "notability": 37
-    },
-    {
-      "id": "libya-liangzhu-culture-park",
-      "name": "Liangzhu Culture Park",
-      "built": 1999,
-      "yearDisplay": "1999",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 29.910556,
-      "lng": 21.480278,
-      "location": "Libya, Africa",
-      "condition": "Theme park in Ningbo, China",
-      "summary": "Liangzhu Culture Park — Theme park in Ningbo, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liangzhu_Culture_Park",
-      "notability": 21
     },
     {
       "id": "libya-limes-tripolitanus",
@@ -907,46 +831,6 @@
       "notability": 22
     },
     {
-      "id": "libya-murad-agha-mosque",
-      "name": "Murad Agha Mosque",
-      "built": 1550,
-      "yearDisplay": "1550s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 32.881667,
-      "lng": 13.340278,
-      "location": "Libya, Africa",
-      "condition": "Mosque in Tajura, Libya",
-      "summary": "Murad Agha Mosque — Mosque in Tajura, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murad_Agha_Mosque",
-      "notability": 25
-    },
-    {
-      "id": "libya-murbat-stadium",
-      "name": "Murbat Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 32.407444,
-      "lng": 15.071778,
-      "location": "Libya, Africa",
-      "condition": "Sports venue in Misrata, Libya",
-      "summary": "Murbat Stadium — Sports venue in Misrata, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murbat_Stadium",
-      "notability": 20
-    },
-    {
       "id": "libya-olbia",
       "name": "Olbia",
       "aliases": "Olbia, Libya",
@@ -1028,42 +912,6 @@
       "notability": 54
     },
     {
-      "id": "libya-radisson-blu-al-mahary-hotel-tripoli",
-      "name": "Radisson Blu Al Mahary Hotel Tripoli",
-      "built": 1989,
-      "yearDisplay": "1989",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.896209,
-      "lng": 13.199816,
-      "location": "Libya, Africa",
-      "condition": "Hotel in Tripoli, Libya",
-      "summary": "Radisson Blu Al Mahary Hotel Tripoli — Hotel in Tripoli, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Radisson_Blu_Al_Mahary_Hotel_Tripoli",
-      "notability": 23
-    },
-    {
-      "id": "libya-royal-palace-of-tripoli",
-      "name": "Royal Palace of Tripoli",
-      "built": 1931,
-      "yearDisplay": "1924–1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 32.8878,
-      "lng": 13.1892,
-      "location": "Libya, Africa",
-      "condition": "Residence of the Libyan monarch",
-      "summary": "Royal Palace of Tripoli — Residence of the Libyan monarch in Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Tripoli",
-      "notability": 35
-    },
-    {
       "id": "libya-sheraton-tripoli-hotel",
       "name": "Sheraton Tripoli Hotel",
       "built": 1850,
@@ -1122,48 +970,6 @@
       "notability": 25
     },
     {
-      "id": "libya-st-francis-pro-cathedral-tripoli",
-      "name": "St. Francis Pro-Cathedral, Tripoli",
-      "built": 1643,
-      "yearDisplay": "c. 1643",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 32.891733,
-      "lng": 13.193817,
-      "location": "Libya, Africa",
-      "condition": "Catholic church in Tripoli, Libya",
-      "summary": "St. Francis Pro-Cathedral, Tripoli — Catholic church in Tripoli, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Francis_Pro-Cathedral,_Tripoli",
-      "notability": 30
-    },
-    {
-      "id": "libya-tadrart-acacus",
-      "name": "Tadrart Acacus",
-      "aliases": "Acacus Mountains",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 24.833429,
-      "lng": 10.333319,
-      "location": "Libya, Africa",
-      "condition": "UNESCO World Heritage Site · Mountain range in the desert of the Ghat District in western Libya",
-      "summary": "Tadrart Acacus — UNESCO World Heritage Site · Mountain range in the desert of the Ghat District in western Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acacus_Mountains",
-      "notability": 109
-    },
-    {
       "id": "libya-takarkori",
       "name": "Takarkori",
       "built": 1850,
@@ -1184,45 +990,6 @@
       "notability": 33
     },
     {
-      "id": "libya-temple-of-zeus",
-      "name": "Temple of Zeus",
-      "aliases": "Temple of Zeus, Cyrene",
-      "built": -480,
-      "yearDisplay": "500–480 BC",
-      "ruinedYear": 115,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 32.822325,
-      "lng": 21.862467,
-      "location": "Libya, Africa",
-      "condition": "Extramural temple in Cyrene",
-      "summary": "Temple of Zeus — Extramural temple in Cyrene, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Zeus,_Cyrene",
-      "notability": 31
-    },
-    {
-      "id": "libya-tibesti-hotel",
-      "name": "Tibesti Hotel",
-      "built": 1989,
-      "yearDisplay": "1989",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.11071,
-      "lng": 20.068353,
-      "location": "Libya, Africa",
-      "condition": "Hotel situated overlooking the harbour of the 23rd July Lake in the city centre of Benghazi, Libya",
-      "summary": "Tibesti Hotel — Hotel situated overlooking the harbour of the 23rd July Lake in the city centre of Benghazi, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tibesti_Hotel",
-      "notability": 23
-    },
-    {
       "id": "libya-tripoli-zoo",
       "name": "Tripoli Zoo",
       "built": 1850,
@@ -1241,152 +1008,6 @@
       "summary": "Tripoli Zoo — Zoo in Tripoli, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tripoli_Zoo",
       "notability": 24
-    },
-    {
-      "id": "libya-uzu-hotel",
-      "name": "Uzu Hotel",
-      "built": 1989,
-      "yearDisplay": "1989",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.101111,
-      "lng": 20.058889,
-      "location": "Libya, Africa",
-      "condition": "Hotel in Benghazi, Libya, overlooking the 23 July Lake of the inner harbour",
-      "summary": "Uzu Hotel — Hotel in Benghazi, Libya, overlooking the 23 July Lake of the inner harbour.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uzu_Hotel",
-      "notability": 18
-    },
-    {
-      "id": "libya-wadi-ghan-dam",
-      "name": "Wadi Ghan Dam",
-      "built": 1982,
-      "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.2442,
-      "lng": 13.1358,
-      "location": "Libya, Africa",
-      "condition": "Dam in Gharyan",
-      "summary": "Wadi Ghan Dam — Dam in Gharyan, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Ghan_Dam",
-      "notability": 18
-    },
-    {
-      "id": "libya-wadi-kaam-dam",
-      "name": "Wadi Kaam Dam",
-      "built": 1979,
-      "yearDisplay": "1979",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.409444,
-      "lng": 14.340833,
-      "location": "Libya, Africa",
-      "condition": "Dam in Zliten",
-      "summary": "Wadi Kaam Dam — Dam in Zliten, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Kaam_Dam",
-      "notability": 20
-    },
-    {
-      "id": "libya-wadi-lebda-dam",
-      "name": "Wadi Lebda Dam",
-      "built": 1982,
-      "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.6,
-      "lng": 14.2819,
-      "location": "Libya, Africa",
-      "condition": "Dam in Khoms",
-      "summary": "Wadi Lebda Dam — Dam in Khoms, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Lebda_Dam",
-      "notability": 19
-    },
-    {
-      "id": "libya-wadi-mathendous",
-      "name": "Wadi Mathendous",
-      "built": -6000,
-      "yearDisplay": "c. 6000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 25.763381,
-      "lng": 12.170392,
-      "location": "Libya, Africa",
-      "condition": "Archaeological site in Libya",
-      "summary": "Wadi Mathendous — Archaeological site in Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Mathendous",
-      "notability": 32
-    },
-    {
-      "id": "libya-wadi-mejenin-dam",
-      "name": "Wadi Mejenin Dam",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.2942,
-      "lng": 13.2475,
-      "location": "Libya, Africa",
-      "condition": "Dam in Tripoli",
-      "summary": "Wadi Mejenin Dam — Dam in Tripoli, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Mejenin_Dam",
-      "notability": 18
-    },
-    {
-      "id": "libya-wadi-qattara-dam",
-      "name": "Wadi Qattara Dam",
-      "built": 1971,
-      "yearDisplay": "1971",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 32.0267,
-      "lng": 20.405,
-      "location": "Libya, Africa",
-      "condition": "Dam in Benghazi",
-      "summary": "Wadi Qattara Dam — Dam in Benghazi, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Qattara_Dam",
-      "notability": 20
-    },
-    {
-      "id": "libya-wadi-wishka-dam",
-      "name": "Wadi Wishka Dam",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 28.8322,
-      "lng": 15.6233,
-      "location": "Libya, Africa",
-      "condition": "Dam in Sokna",
-      "summary": "Wadi Wishka Dam — Dam in Sokna, Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Wishka_Dam",
-      "notability": 16
     },
     {
       "id": "libya-zaawia-stadium",
@@ -1448,6 +1069,24 @@
       "notability": 44
     },
     {
+      "id": "libya-royal-palace-of-tripoli",
+      "name": "Royal Palace of Tripoli",
+      "built": 1931,
+      "yearDisplay": "1924–1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 32.8878,
+      "lng": 13.1892,
+      "location": "Libya, Africa",
+      "condition": "Residence of the Libyan monarch",
+      "summary": "Royal Palace of Tripoli — Residence of the Libyan monarch in Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Tripoli",
+      "notability": 35
+    },
+    {
       "id": "libya-al-waddan-hotel",
       "name": "Al Waddan Hotel",
       "built": 1935,
@@ -1484,6 +1123,26 @@
       "notability": 19
     },
     {
+      "id": "libya-7-october-stadium",
+      "name": "7 October Stadium",
+      "built": 1939,
+      "yearDisplay": "1939",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 32.8883,
+      "lng": 13.1652,
+      "location": "Libya, Africa",
+      "condition": "Football stadium in Tripoli, Libya",
+      "summary": "7 October Stadium — Football stadium in Tripoli, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/7_October_Stadium",
+      "notability": 18
+    },
+    {
       "id": "libya-benghazi-cathedral",
       "name": "Benghazi Cathedral",
       "built": 1939,
@@ -1500,6 +1159,28 @@
       "summary": "Benghazi Cathedral — Former Roman Catholic church in Benghazi, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Benghazi_Cathedral",
       "notability": 40
+    },
+    {
+      "id": "libya-tadrart-acacus",
+      "name": "Tadrart Acacus",
+      "aliases": "Acacus Mountains",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 24.833429,
+      "lng": 10.333319,
+      "location": "Libya, Africa",
+      "condition": "UNESCO World Heritage Site · Mountain range in the desert of the Ghat District in western Libya",
+      "summary": "Tadrart Acacus — UNESCO World Heritage Site · Mountain range in the desert of the Ghat District in western Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acacus_Mountains",
+      "notability": 109
     },
     {
       "id": "libya-23rd-july-lake",
@@ -1746,22 +1427,62 @@
       "notability": 56
     },
     {
-      "id": "libya-wadi-el-kuf-bridge",
-      "name": "Wadi el Kuf Bridge",
-      "built": 1972,
-      "yearDisplay": "1972",
+      "id": "libya-benghazi-zoo",
+      "name": "Benghazi Zoo",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.0825,
+      "lng": 20.0956,
+      "location": "Libya, Africa",
+      "condition": "Zoo in Benghazi, Libya",
+      "summary": "Benghazi Zoo — Zoo in Benghazi, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benghazi_Zoo",
+      "notability": 25
+    },
+    {
+      "id": "libya-benghazi-international-stadium",
+      "name": "Benghazi International Stadium",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.1018,
+      "lng": 20.0724,
+      "location": "Libya, Africa",
+      "condition": "A football stadium in Benghazi, Libya",
+      "summary": "Benghazi International Stadium — A football stadium in Benghazi, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Benghazi_International_Stadium",
+      "notability": 38
+    },
+    {
+      "id": "libya-giuliana-bridge",
+      "name": "Giuliana Bridge",
+      "built": 1970,
+      "yearDisplay": "1970s",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
       "era": "modern",
-      "lat": 32.696667,
-      "lng": 21.565556,
+      "lat": 32.104089,
+      "lng": 20.058007,
       "location": "Libya, Africa",
-      "condition": "Bridge in Libya",
-      "summary": "Wadi el Kuf Bridge — Bridge in Libya.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_el_Kuf_Bridge",
-      "notability": 35
+      "condition": "Bridge in Benghazi",
+      "summary": "Giuliana Bridge — Bridge in Benghazi, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Giuliana_Bridge",
+      "notability": 17
     },
     {
       "id": "libya-tripoli-stadium-international",
@@ -1784,6 +1505,60 @@
       "notability": 49
     },
     {
+      "id": "libya-wadi-qattara-dam",
+      "name": "Wadi Qattara Dam",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.0267,
+      "lng": 20.405,
+      "location": "Libya, Africa",
+      "condition": "Dam in Benghazi",
+      "summary": "Wadi Qattara Dam — Dam in Benghazi, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Qattara_Dam",
+      "notability": 20
+    },
+    {
+      "id": "libya-wadi-mejenin-dam",
+      "name": "Wadi Mejenin Dam",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.2942,
+      "lng": 13.2475,
+      "location": "Libya, Africa",
+      "condition": "Dam in Tripoli",
+      "summary": "Wadi Mejenin Dam — Dam in Tripoli, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Mejenin_Dam",
+      "notability": 18
+    },
+    {
+      "id": "libya-wadi-el-kuf-bridge",
+      "name": "Wadi el Kuf Bridge",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.696667,
+      "lng": 21.565556,
+      "location": "Libya, Africa",
+      "condition": "Bridge in Libya",
+      "summary": "Wadi el Kuf Bridge — Bridge in Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_el_Kuf_Bridge",
+      "notability": 35
+    },
+    {
       "id": "libya-national-library-of-libya",
       "name": "National Library of Libya",
       "built": 1972,
@@ -1800,6 +1575,24 @@
       "summary": "National Library of Libya — National library in Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Libya",
       "notability": 28
+    },
+    {
+      "id": "libya-as-sahabah-mosque",
+      "name": "As-Sahabah Mosque",
+      "built": 1975,
+      "yearDisplay": "1975",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.761384,
+      "lng": 22.642372,
+      "location": "Libya, Africa",
+      "condition": "Mosque and cemetery in Derna, Libya",
+      "summary": "As-Sahabah Mosque — Mosque and cemetery in Derna, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/As-Sahabah_Mosque",
+      "notability": 25
     },
     {
       "id": "libya-el-kouf-national-park",
@@ -1822,6 +1615,60 @@
       "notability": 26
     },
     {
+      "id": "libya-wadi-kaam-dam",
+      "name": "Wadi Kaam Dam",
+      "built": 1979,
+      "yearDisplay": "1979",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.409444,
+      "lng": 14.340833,
+      "location": "Libya, Africa",
+      "condition": "Dam in Zliten",
+      "summary": "Wadi Kaam Dam — Dam in Zliten, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Kaam_Dam",
+      "notability": 20
+    },
+    {
+      "id": "libya-wadi-ghan-dam",
+      "name": "Wadi Ghan Dam",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.2442,
+      "lng": 13.1358,
+      "location": "Libya, Africa",
+      "condition": "Dam in Gharyan",
+      "summary": "Wadi Ghan Dam — Dam in Gharyan, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Ghan_Dam",
+      "notability": 18
+    },
+    {
+      "id": "libya-wadi-lebda-dam",
+      "name": "Wadi Lebda Dam",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.6,
+      "lng": 14.2819,
+      "location": "Libya, Africa",
+      "condition": "Dam in Khoms",
+      "summary": "Wadi Lebda Dam — Dam in Khoms, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Lebda_Dam",
+      "notability": 19
+    },
+    {
       "id": "libya-grand-hotel-tripoli",
       "name": "Grand Hotel Tripoli",
       "built": 1982,
@@ -1838,6 +1685,27 @@
       "summary": "Grand Hotel Tripoli — Defunct hotel on El-Fatah Street in Tripoli, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Hotel_Tripoli",
       "notability": 24
+    },
+    {
+      "id": "libya-great-manmade-river",
+      "name": "Great Manmade River",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.455556,
+      "lng": 21.600833,
+      "location": "Libya, Africa",
+      "condition": "Underground network of pipes that supplies water to the Sahara Desert in Libya",
+      "summary": "Great Manmade River — Underground network of pipes that supplies water to the Sahara Desert in Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Man-Made_River",
+      "notability": 80
     },
     {
       "id": "libya-al-bayda-stadium",
@@ -1858,6 +1726,60 @@
       "summary": "Al Bayda Stadium — Sports venue in Bayda, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Bayda_Stadium",
       "notability": 20
+    },
+    {
+      "id": "libya-radisson-blu-al-mahary-hotel-tripoli",
+      "name": "Radisson Blu Al Mahary Hotel Tripoli",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.896209,
+      "lng": 13.199816,
+      "location": "Libya, Africa",
+      "condition": "Hotel in Tripoli, Libya",
+      "summary": "Radisson Blu Al Mahary Hotel Tripoli — Hotel in Tripoli, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Radisson_Blu_Al_Mahary_Hotel_Tripoli",
+      "notability": 23
+    },
+    {
+      "id": "libya-tibesti-hotel",
+      "name": "Tibesti Hotel",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.11071,
+      "lng": 20.068353,
+      "location": "Libya, Africa",
+      "condition": "Hotel situated overlooking the harbour of the 23rd July Lake in the city centre of Benghazi, Libya",
+      "summary": "Tibesti Hotel — Hotel situated overlooking the harbour of the 23rd July Lake in the city centre of Benghazi, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tibesti_Hotel",
+      "notability": 23
+    },
+    {
+      "id": "libya-uzu-hotel",
+      "name": "Uzu Hotel",
+      "built": 1989,
+      "yearDisplay": "1989",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 32.101111,
+      "lng": 20.058889,
+      "location": "Libya, Africa",
+      "condition": "Hotel in Benghazi, Libya, overlooking the 23 July Lake of the inner harbour",
+      "summary": "Uzu Hotel — Hotel in Benghazi, Libya, overlooking the 23 July Lake of the inner harbour.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uzu_Hotel",
+      "notability": 18
     },
     {
       "id": "libya-that-el-emad-towers",
@@ -1918,6 +1840,26 @@
       "notability": 17
     },
     {
+      "id": "libya-liangzhu-culture-park",
+      "name": "Liangzhu Culture Park",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 29.910556,
+      "lng": 21.480278,
+      "location": "Libya, Africa",
+      "condition": "Theme park in Ningbo, China",
+      "summary": "Liangzhu Culture Park — Theme park in Ningbo, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Liangzhu_Culture_Park",
+      "notability": 21
+    },
+    {
       "id": "libya-ain-elshakika-wetland",
       "name": "Ain Elshakika Wetland",
       "built": 2000,
@@ -1974,6 +1916,24 @@
       "summary": "Corinthia Hotel Tripoli — Five star skyscraper hotel in Tripoli, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Corinthia_Hotel_Tripoli",
       "notability": 27
+    },
+    {
+      "id": "libya-wadi-wishka-dam",
+      "name": "Wadi Wishka Dam",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 28.8322,
+      "lng": 15.6233,
+      "location": "Libya, Africa",
+      "condition": "Dam in Sokna",
+      "summary": "Wadi Wishka Dam — Dam in Sokna, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Wishka_Dam",
+      "notability": 16
     },
     {
       "id": "libya-martyrs-of-february-stadium",
@@ -2034,6 +1994,46 @@
       "summary": "JW Marriott Tripoli — Hotel in Tripoli, Libya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Hayat_Tower",
       "notability": 24
+    },
+    {
+      "id": "libya-al-kremiah-stadium",
+      "name": "Al Kremiah Stadium",
+      "built": 2040,
+      "yearDisplay": "On hold",
+      "ruinedYear": null,
+      "status": "paused",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 32.743778,
+      "lng": 13.100361,
+      "location": "Libya, Africa",
+      "condition": "Sports venue in Tripoli, Libya",
+      "summary": "Al Kremiah Stadium — Sports venue in Tripoli, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Kremiah_Stadium",
+      "notability": 21
+    },
+    {
+      "id": "libya-murbat-stadium",
+      "name": "Murbat Stadium",
+      "built": 2040,
+      "yearDisplay": "On hold",
+      "ruinedYear": null,
+      "status": "paused",
+      "category": "modern",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 32.407444,
+      "lng": 15.071778,
+      "location": "Libya, Africa",
+      "condition": "Sports venue in Misrata, Libya",
+      "summary": "Murbat Stadium — Sports venue in Misrata, Libya.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Murbat_Stadium",
+      "notability": 20
     }
   ]
 }

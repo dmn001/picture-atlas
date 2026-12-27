@@ -2,7 +2,7 @@
   "slug": "california",
   "name": "California",
   "nation": "West",
-  "tagline": "West · 168 Notable Landmarks",
+  "tagline": "West · 170 Notable Landmarks",
   "description": "Explore 28 landmarks across California, United States, in 3D.",
   "bbox": [
     -124.4108,
@@ -166,84 +166,24 @@
       "notability": 56
     },
     {
-      "id": "california-angel-stadium-of-anaheim",
-      "name": "Angel Stadium of Anaheim",
-      "built": 1966,
-      "yearDisplay": "1966",
+      "id": "california-sutter-s-fort",
+      "name": "Sutter's Fort",
+      "built": 1839,
+      "yearDisplay": "1839",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.800278,
-      "lng": -117.882778,
-      "location": "California, West",
-      "condition": "Baseball stadium in Anaheim, California, United States",
-      "summary": "Angel Stadium of Anaheim — Baseball stadium in Anaheim, California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angel_Stadium",
-      "notability": 62
-    },
-    {
-      "id": "california-angels-flight",
-      "name": "Angels Flight",
-      "built": 1901,
-      "yearDisplay": "1901",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.051339,
-      "lng": -118.250211,
-      "location": "California, West",
-      "condition": "Funicular in Downtown Los Angeles",
-      "summary": "Angels Flight — Funicular in Downtown Los Angeles, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angels_Flight",
-      "notability": 56
-    },
-    {
-      "id": "california-angelus-temple",
-      "name": "Angelus Temple",
-      "built": 1923,
-      "yearDisplay": "1923",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
+      "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
-      "lat": 34.076331,
-      "lng": -118.260831,
+      "era": "frontier",
+      "lat": 38.572222,
+      "lng": -121.47,
       "location": "California, West",
-      "condition": "Historic church in Los Angeles",
-      "summary": "Angelus Temple — Historic church in Los Angeles, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angelus_Temple",
-      "notability": 53
-    },
-    {
-      "id": "california-bmo-stadium",
-      "name": "BMO Stadium",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.013,
-      "lng": -118.285,
-      "location": "California, West",
-      "condition": "Soccer stadium in Los Angeles, California, USA",
-      "summary": "BMO Stadium — Soccer stadium in Los Angeles, California, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/BMO_Stadium",
-      "notability": 61
+      "condition": "Historic park in Sacramento, California",
+      "summary": "Sutter's Fort — Historic park in Sacramento, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sutter's_Fort",
+      "notability": 50
     },
     {
       "id": "california-blythe-intaglios",
@@ -266,210 +206,6 @@
       "notability": 51
     },
     {
-      "id": "california-california-memorial-stadium",
-      "name": "California Memorial Stadium",
-      "built": 1923,
-      "yearDisplay": "1923",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 37.871111,
-      "lng": -122.250833,
-      "location": "California, West",
-      "condition": "Stadium located on the campus of the University of California in Berkeley, California, United States",
-      "summary": "California Memorial Stadium — Stadium located on the campus of the University of California in Berkeley, California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/California_Memorial_Stadium",
-      "notability": 52
-    },
-    {
-      "id": "california-coit-tower",
-      "name": "Coit Tower",
-      "built": 1933,
-      "yearDisplay": "1933",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 37.8025,
-      "lng": -122.405833,
-      "location": "California, West",
-      "condition": "Observation tower",
-      "summary": "Coit Tower — Observation tower in California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coit_Tower",
-      "notability": 63
-    },
-    {
-      "id": "california-crypto-com-arena",
-      "name": "Crypto.com Arena",
-      "built": 1999,
-      "yearDisplay": "1999",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.043056,
-      "lng": -118.267222,
-      "location": "California, West",
-      "condition": "Multi-purpose arena in Los Angeles, California, United States",
-      "summary": "Crypto.com Arena — Multi-purpose arena in Los Angeles, California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crypto.com_Arena",
-      "notability": 90
-    },
-    {
-      "id": "california-disneyland-resort",
-      "name": "Disneyland Resort",
-      "built": 1955,
-      "yearDisplay": "1955",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 33.811111,
-      "lng": -117.918889,
-      "location": "California, West",
-      "condition": "Theme park, tourist and entertainment complex in Anaheim, California, United States",
-      "summary": "Disneyland Resort — Theme park, tourist and entertainment complex in Anaheim, California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Disneyland_Resort",
-      "notability": 68
-    },
-    {
-      "id": "california-googleplex",
-      "name": "Googleplex",
-      "built": 2004,
-      "yearDisplay": "2004",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.422053,
-      "lng": -122.084442,
-      "location": "California, West",
-      "condition": "Google headquarters in Mountain View, CA",
-      "summary": "Googleplex — Google headquarters in Mountain View, CA, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Googleplex",
-      "notability": 82
-    },
-    {
-      "id": "california-grauman-s-egyptian-theatre",
-      "name": "Grauman's Egyptian Theatre",
-      "built": 1922,
-      "yearDisplay": "1922",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 34.10099,
-      "lng": -118.33658,
-      "location": "California, West",
-      "condition": "Movie theater in Hollywood, Los Angeles, California",
-      "summary": "Grauman's Egyptian Theatre — Movie theater in Hollywood, Los Angeles, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grauman's_Egyptian_Theatre",
-      "notability": 53
-    },
-    {
-      "id": "california-hotel-del-coronado",
-      "name": "Hotel del Coronado",
-      "built": 1888,
-      "yearDisplay": "1888",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 32.680956,
-      "lng": -117.178417,
-      "location": "California, West",
-      "condition": "Hotel in Coronado, California",
-      "summary": "Hotel del Coronado — Hotel in Coronado, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_del_Coronado",
-      "notability": 59
-    },
-    {
-      "id": "california-kia-forum",
-      "name": "Kia Forum",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.95821,
-      "lng": -118.342,
-      "location": "California, West",
-      "condition": "Multi-purpose indoor arena in Inglewood, California, United States",
-      "summary": "Kia Forum — Multi-purpose indoor arena in Inglewood, California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kia_Forum",
-      "notability": 70
-    },
-    {
-      "id": "california-knott-s-berry-farm",
-      "name": "Knott's Berry Farm",
-      "built": 1923,
-      "yearDisplay": "1923",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 33.844178,
-      "lng": -118.000267,
-      "location": "California, West",
-      "condition": "Amusement park in Buena Park, California, United States",
-      "summary": "Knott's Berry Farm — Amusement park in Buena Park, California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Knott's_Berry_Farm",
-      "notability": 56
-    },
-    {
-      "id": "california-la-brea-tar-pits",
-      "name": "La Brea Tar Pits",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "industrial",
-      "lat": 34.063056,
-      "lng": -118.355833,
-      "location": "California, West",
-      "condition": "Protected area",
-      "summary": "La Brea Tar Pits — Protected area in California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Brea_Tar_Pits",
-      "notability": 77
-    },
-    {
       "id": "california-lombard-street",
       "name": "Lombard Street",
       "built": 1850,
@@ -488,67 +224,6 @@
       "notability": 67
     },
     {
-      "id": "california-los-angeles-aqueduct",
-      "name": "Los Angeles Aqueduct",
-      "built": 1913,
-      "yearDisplay": "1913",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 36.975556,
-      "lng": -118.210278,
-      "location": "California, West",
-      "condition": "Canal in Los Angeles County, California, United States of America",
-      "summary": "Los Angeles Aqueduct — Canal in Los Angeles County, California, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct",
-      "notability": 55
-    },
-    {
-      "id": "california-los-angeles-memorial-coliseum",
-      "name": "Los Angeles Memorial Coliseum",
-      "built": 1923,
-      "yearDisplay": "1923",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.014167,
-      "lng": -118.287778,
-      "location": "California, West",
-      "condition": "Stadium in Los Angeles, California, USA",
-      "summary": "Los Angeles Memorial Coliseum — Stadium in Los Angeles, California, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Los_Angeles_Memorial_Coliseum",
-      "notability": 91
-    },
-    {
-      "id": "california-oracle-park",
-      "name": "Oracle Park",
-      "built": 2000,
-      "yearDisplay": "2000",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.778333,
-      "lng": -122.389444,
-      "location": "California, West",
-      "condition": "Baseball stadium in San Francisco, California, USA",
-      "summary": "Oracle Park — Baseball stadium in San Francisco, California, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oracle_Park",
-      "notability": 66
-    },
-    {
       "id": "california-painted-ladies",
       "name": "Painted Ladies",
       "built": 1850,
@@ -565,85 +240,6 @@
       "summary": "Painted Ladies — Series of row houses in San Francisco, California, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Painted_ladies",
       "notability": 54
-    },
-    {
-      "id": "california-peacock-theater",
-      "name": "Peacock Theater",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.044444,
-      "lng": -118.2675,
-      "location": "California, West",
-      "condition": "Music and theatre venue in downtown Los Angeles, California at L.A. Live",
-      "summary": "Peacock Theater — Music and theatre venue in downtown Los Angeles, California at L.A. Live.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peacock_Theater",
-      "notability": 58
-    },
-    {
-      "id": "california-petco-park",
-      "name": "Petco Park",
-      "built": 2004,
-      "yearDisplay": "2004",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 32.707333,
-      "lng": -117.156944,
-      "location": "California, West",
-      "condition": "Stadium in San Diego, California",
-      "summary": "Petco Park — Stadium in San Diego, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Petco_Park",
-      "notability": 60
-    },
-    {
-      "id": "california-playboy-mansion",
-      "name": "Playboy Mansion",
-      "built": 1927,
-      "yearDisplay": "1927",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 34.076389,
-      "lng": -118.429625,
-      "location": "California, West",
-      "condition": "Home of Playboy magazine founder Hugh Hefner",
-      "summary": "Playboy Mansion — Home of Playboy magazine founder Hugh Hefner in California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Playboy_Mansion",
-      "notability": 59
-    },
-    {
-      "id": "california-rms-queen-mary",
-      "name": "RMS Queen Mary",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 33.753056,
-      "lng": -118.189722,
-      "location": "California, West",
-      "condition": "Retired British ocean liner",
-      "summary": "RMS Queen Mary — Retired British ocean liner in California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/RMS_Queen_Mary",
-      "notability": 88
     },
     {
       "id": "california-rodeo-drive",
@@ -666,146 +262,6 @@
       "notability": 56
     },
     {
-      "id": "california-ss-jeremiah-o-brien",
-      "name": "SS Jeremiah O'Brien",
-      "built": 1943,
-      "yearDisplay": "1943",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 37.808667,
-      "lng": -122.407111,
-      "location": "California, West",
-      "condition": "US military ship from World War II, today on display in San Francisco",
-      "summary": "SS Jeremiah O'Brien — US military ship from World War II, today on display in San Francisco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Jeremiah_O'Brien",
-      "notability": 51
-    },
-    {
-      "id": "california-santa-monica-pier",
-      "name": "Santa Monica Pier",
-      "built": 1909,
-      "yearDisplay": "1909",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 34.008611,
-      "lng": -118.498611,
-      "location": "California, West",
-      "condition": "Pier in Santa Monica, California, USA",
-      "summary": "Santa Monica Pier — Pier in Santa Monica, California, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Monica_Pier",
-      "notability": 56
-    },
-    {
-      "id": "california-sleeping-beauty-castle",
-      "name": "Sleeping Beauty Castle",
-      "built": 1955,
-      "yearDisplay": "1955",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 33.812796,
-      "lng": -117.918971,
-      "location": "California, West",
-      "condition": "Castle at Disneyland",
-      "summary": "Sleeping Beauty Castle — Castle at Disneyland, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sleeping_Beauty_Castle",
-      "notability": 55
-    },
-    {
-      "id": "california-sofi-stadium",
-      "name": "SoFi Stadium",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.953,
-      "lng": -118.339,
-      "location": "California, West",
-      "condition": "Stadium in Inglewood, California",
-      "summary": "SoFi Stadium — Stadium in Inglewood, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/SoFi_Stadium",
-      "notability": 98
-    },
-    {
-      "id": "california-sonoma-raceway",
-      "name": "Sonoma Raceway",
-      "built": 1969,
-      "yearDisplay": "1969",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 38.160833,
-      "lng": -122.455,
-      "location": "California, West",
-      "condition": "Motorsport track in the United States",
-      "summary": "Sonoma Raceway — Motorsport track in California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sonoma_Raceway",
-      "notability": 51
-    },
-    {
-      "id": "california-stahl-house",
-      "name": "Stahl House",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 34.1005,
-      "lng": -118.370194,
-      "location": "California, West",
-      "condition": "Historic house in California, United States",
-      "summary": "Stahl House — Historic house in California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stahl_House",
-      "notability": 57
-    },
-    {
-      "id": "california-star-of-india",
-      "name": "Star of India",
-      "built": 1863,
-      "yearDisplay": "1863",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 32.720417,
-      "lng": -117.173528,
-      "location": "California, West",
-      "condition": "1863 sailing ship, on display at San Diego, California, United States",
-      "summary": "Star of India — 1863 sailing ship, on display at San Diego, California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Star_of_India_(ship)",
-      "notability": 51
-    },
-    {
       "id": "california-sunset-boulevard",
       "name": "Sunset Boulevard",
       "built": 1850,
@@ -822,68 +278,6 @@
       "summary": "Sunset Boulevard — Thoroughfare in Beverly Hills, West Hollywood and Los Angeles, California, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sunset_Boulevard",
       "notability": 70
-    },
-    {
-      "id": "california-sutter-s-fort",
-      "name": "Sutter's Fort",
-      "built": 1839,
-      "yearDisplay": "1839",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 38.572222,
-      "lng": -121.47,
-      "location": "California, West",
-      "condition": "Historic park in Sacramento, California",
-      "summary": "Sutter's Fort — Historic park in Sacramento, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sutter's_Fort",
-      "notability": 50
-    },
-    {
-      "id": "california-uss-hornet",
-      "name": "USS Hornet",
-      "built": 1943,
-      "yearDisplay": "1943",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 37.772778,
-      "lng": -122.302778,
-      "location": "California, West",
-      "condition": "1943 Essex-class aircraft carrier",
-      "summary": "USS Hornet — 1943 Essex-class aircraft carrier in California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-12)",
-      "notability": 78
-    },
-    {
-      "id": "california-uss-pampanito",
-      "name": "USS Pampanito",
-      "built": 1945,
-      "yearDisplay": "1944–1945",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 37.81,
-      "lng": -122.416389,
-      "location": "California, West",
-      "condition": "1943 Balao-class submarine",
-      "summary": "USS Pampanito — 1943 Balao-class submarine in California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Pampanito",
-      "notability": 58
     },
     {
       "id": "california-vasquez-rocks",
@@ -905,46 +299,6 @@
       "summary": "Vasquez Rocks — Natural Area Park in California, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vasquez_Rocks",
       "notability": 52
-    },
-    {
-      "id": "california-watts-towers",
-      "name": "Watts Towers",
-      "built": 1954,
-      "yearDisplay": "1921–1954",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 33.938739,
-      "lng": -118.241047,
-      "location": "California, West",
-      "condition": "Towers in Los Angeles",
-      "summary": "Watts Towers — Towers in Los Angeles, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Watts_Towers",
-      "notability": 62
-    },
-    {
-      "id": "california-weathertech-raceway-laguna-seca",
-      "name": "WeatherTech Raceway Laguna Seca",
-      "built": 1957,
-      "yearDisplay": "1957",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 36.584722,
-      "lng": -121.752778,
-      "location": "California, West",
-      "condition": "Motorsport track in the United States",
-      "summary": "WeatherTech Raceway Laguna Seca — Motorsport track in California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laguna_Seca",
-      "notability": 65
     },
     {
       "id": "california-wilshire-boulevard",
@@ -984,6 +338,27 @@
       "summary": "California Academy of Sciences — Natural history museum in San Francisco, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/California_Academy_of_Sciences",
       "notability": 57
+    },
+    {
+      "id": "california-star-of-india",
+      "name": "Star of India",
+      "built": 1863,
+      "yearDisplay": "1863",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "frontier",
+      "lat": 32.720417,
+      "lng": -117.173528,
+      "location": "California, West",
+      "condition": "1863 sailing ship, on display at San Diego, California, United States",
+      "summary": "Star of India — 1863 sailing ship, on display at San Diego, California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Star_of_India_(ship)",
+      "notability": 51
     },
     {
       "id": "california-balboa-park",
@@ -1153,6 +528,26 @@
       "notability": 73
     },
     {
+      "id": "california-hotel-del-coronado",
+      "name": "Hotel del Coronado",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 32.680956,
+      "lng": -117.178417,
+      "location": "California, West",
+      "condition": "Hotel in Coronado, California",
+      "summary": "Hotel del Coronado — Hotel in Coronado, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_del_Coronado",
+      "notability": 59
+    },
+    {
       "id": "california-sequoia-national-park",
       "name": "Sequoia National Park",
       "built": 1890,
@@ -1276,6 +671,26 @@
       "notability": 71
     },
     {
+      "id": "california-angels-flight",
+      "name": "Angels Flight",
+      "built": 1901,
+      "yearDisplay": "1901",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.051339,
+      "lng": -118.250211,
+      "location": "California, West",
+      "condition": "Funicular in Downtown Los Angeles",
+      "summary": "Angels Flight — Funicular in Downtown Los Angeles, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angels_Flight",
+      "notability": 56
+    },
+    {
       "id": "california-mount-wilson-observatory",
       "name": "Mount Wilson Observatory",
       "built": 1904,
@@ -1352,6 +767,26 @@
       "notability": 54
     },
     {
+      "id": "california-santa-monica-pier",
+      "name": "Santa Monica Pier",
+      "built": 1909,
+      "yearDisplay": "1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.008611,
+      "lng": -118.498611,
+      "location": "California, West",
+      "condition": "Pier in Santa Monica, California, USA",
+      "summary": "Santa Monica Pier — Pier in Santa Monica, California, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Monica_Pier",
+      "notability": 56
+    },
+    {
       "id": "california-los-angeles-county-museum-of-art",
       "name": "Los Angeles County Museum of Art",
       "built": 1910,
@@ -1370,6 +805,26 @@
       "summary": "Los Angeles County Museum of Art — Art museum in Los Angeles, California, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Los_Angeles_County_Museum_of_Art",
       "notability": 68
+    },
+    {
+      "id": "california-los-angeles-aqueduct",
+      "name": "Los Angeles Aqueduct",
+      "built": 1913,
+      "yearDisplay": "1913",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 36.975556,
+      "lng": -118.210278,
+      "location": "California, West",
+      "condition": "Canal in Los Angeles County, California, United States of America",
+      "summary": "Los Angeles Aqueduct — Canal in Los Angeles County, California, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Los_Angeles_Aqueduct",
+      "notability": 55
     },
     {
       "id": "california-natural-history-museum-of-los-angeles-county",
@@ -1451,27 +906,6 @@
       "notability": 74
     },
     {
-      "id": "california-hearst-castle",
-      "name": "Hearst Castle",
-      "built": 1947,
-      "yearDisplay": "1919–1947",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 35.685278,
-      "lng": -121.167778,
-      "location": "California, West",
-      "condition": "National Historic Landmark and California Historical Landmark located on the Central Coast of California, United States",
-      "summary": "Hearst Castle — National Historic Landmark and California Historical Landmark located on the Central Coast of California, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hearst_Castle",
-      "notability": 81
-    },
-    {
       "id": "california-the-huntington-library-art-museum-and-botanical-gardens",
       "name": "The Huntington Library, Art Museum, and Botanical Gardens",
       "built": 1919,
@@ -1513,6 +947,26 @@
       "notability": 59
     },
     {
+      "id": "california-grauman-s-egyptian-theatre",
+      "name": "Grauman's Egyptian Theatre",
+      "built": 1922,
+      "yearDisplay": "1922",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.10099,
+      "lng": -118.33658,
+      "location": "California, West",
+      "condition": "Movie theater in Hollywood, Los Angeles, California",
+      "summary": "Grauman's Egyptian Theatre — Movie theater in Hollywood, Los Angeles, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grauman's_Egyptian_Theatre",
+      "notability": 53
+    },
+    {
       "id": "california-hollywood-bowl",
       "name": "Hollywood Bowl",
       "built": 1922,
@@ -1531,6 +985,88 @@
       "summary": "Hollywood Bowl — Open-air theatre in Hollywood, Los Angeles, California, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hollywood_Bowl",
       "notability": 65
+    },
+    {
+      "id": "california-angelus-temple",
+      "name": "Angelus Temple",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.076331,
+      "lng": -118.260831,
+      "location": "California, West",
+      "condition": "Historic church in Los Angeles",
+      "summary": "Angelus Temple — Historic church in Los Angeles, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angelus_Temple",
+      "notability": 53
+    },
+    {
+      "id": "california-california-memorial-stadium",
+      "name": "California Memorial Stadium",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.871111,
+      "lng": -122.250833,
+      "location": "California, West",
+      "condition": "Stadium located on the campus of the University of California in Berkeley, California, United States",
+      "summary": "California Memorial Stadium — Stadium located on the campus of the University of California in Berkeley, California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/California_Memorial_Stadium",
+      "notability": 52
+    },
+    {
+      "id": "california-knott-s-berry-farm",
+      "name": "Knott's Berry Farm",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 33.844178,
+      "lng": -118.000267,
+      "location": "California, West",
+      "condition": "Amusement park in Buena Park, California, United States",
+      "summary": "Knott's Berry Farm — Amusement park in Buena Park, California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Knott's_Berry_Farm",
+      "notability": 56
+    },
+    {
+      "id": "california-los-angeles-memorial-coliseum",
+      "name": "Los Angeles Memorial Coliseum",
+      "built": 1923,
+      "yearDisplay": "1923",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 34.014167,
+      "lng": -118.287778,
+      "location": "California, West",
+      "condition": "Stadium in Los Angeles, California, USA",
+      "summary": "Los Angeles Memorial Coliseum — Stadium in Los Angeles, California, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Los_Angeles_Memorial_Coliseum",
+      "notability": 91
     },
     {
       "id": "california-hollywood-sign",
@@ -1616,24 +1152,22 @@
       "notability": 57
     },
     {
-      "id": "california-chateau-marmont",
-      "name": "Chateau Marmont",
-      "built": 1929,
-      "yearDisplay": "1929",
+      "id": "california-playboy-mansion",
+      "name": "Playboy Mansion",
+      "built": 1927,
+      "yearDisplay": "1927",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "category": "estate",
+      "themes": [],
       "era": "industrial",
-      "lat": 34.0982,
-      "lng": -118.3684,
+      "lat": 34.076389,
+      "lng": -118.429625,
       "location": "California, West",
-      "condition": "Hotel in Los Angeles, California, U.S.",
-      "summary": "Chateau Marmont — Hotel in Los Angeles, California, U.S.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chateau_Marmont",
-      "notability": 57
+      "condition": "Home of Playboy magazine founder Hugh Hefner",
+      "summary": "Playboy Mansion — Home of Playboy magazine founder Hugh Hefner in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Playboy_Mansion",
+      "notability": 59
     },
     {
       "id": "california-grauman-s-chinese-theatre",
@@ -1715,6 +1249,26 @@
       "notability": 97
     },
     {
+      "id": "california-chateau-marmont",
+      "name": "Chateau Marmont",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 34.0982,
+      "lng": -118.3684,
+      "location": "California, West",
+      "condition": "Hotel in Los Angeles, California, U.S.",
+      "summary": "Chateau Marmont — Hotel in Los Angeles, California, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chateau_Marmont",
+      "notability": 57
+    },
+    {
       "id": "california-san-francisco-zoo",
       "name": "San Francisco Zoo",
       "built": 1929,
@@ -1735,10 +1289,10 @@
       "notability": 51
     },
     {
-      "id": "california-san-francisco-oakland-bay-bridge",
-      "name": "San Francisco–Oakland Bay Bridge",
-      "built": 1936,
-      "yearDisplay": "1936",
+      "id": "california-coit-tower",
+      "name": "Coit Tower",
+      "built": 1933,
+      "yearDisplay": "1933",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -1747,13 +1301,13 @@
         "attraction"
       ],
       "era": "industrial",
-      "lat": 37.818056,
-      "lng": -122.346667,
+      "lat": 37.8025,
+      "lng": -122.405833,
       "location": "California, West",
-      "condition": "Suspension bridge connecting San Francisco and Oakland, California, USA",
-      "summary": "San Francisco–Oakland Bay Bridge — Suspension bridge connecting San Francisco and Oakland, California, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Francisco–Oakland_Bay_Bridge",
-      "notability": 84
+      "condition": "Observation tower",
+      "summary": "Coit Tower — Observation tower in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Coit_Tower",
+      "notability": 63
     },
     {
       "id": "california-griffith-observatory",
@@ -1795,6 +1349,48 @@
       "summary": "San Francisco Museum of Modern Art — Modern art museum in San Francisco, California, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Francisco_Museum_of_Modern_Art",
       "notability": 66
+    },
+    {
+      "id": "california-rms-queen-mary",
+      "name": "RMS Queen Mary",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 33.753056,
+      "lng": -118.189722,
+      "location": "California, West",
+      "condition": "Retired British ocean liner",
+      "summary": "RMS Queen Mary — Retired British ocean liner in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/RMS_Queen_Mary",
+      "notability": 88
+    },
+    {
+      "id": "california-san-francisco-oakland-bay-bridge",
+      "name": "San Francisco–Oakland Bay Bridge",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.818056,
+      "lng": -122.346667,
+      "location": "California, West",
+      "condition": "Suspension bridge connecting San Francisco and Oakland, California, USA",
+      "summary": "San Francisco–Oakland Bay Bridge — Suspension bridge connecting San Francisco and Oakland, California, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Francisco–Oakland_Bay_Bridge",
+      "notability": 84
     },
     {
       "id": "california-golden-gate-bridge",
@@ -1934,6 +1530,111 @@
       "summary": "Norton Simon Museum — Art museum in Pasadena, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Norton_Simon_Museum",
       "notability": 52
+    },
+    {
+      "id": "california-ss-jeremiah-o-brien",
+      "name": "SS Jeremiah O'Brien",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.808667,
+      "lng": -122.407111,
+      "location": "California, West",
+      "condition": "US military ship from World War II, today on display in San Francisco",
+      "summary": "SS Jeremiah O'Brien — US military ship from World War II, today on display in San Francisco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Jeremiah_O'Brien",
+      "notability": 51
+    },
+    {
+      "id": "california-uss-hornet",
+      "name": "USS Hornet",
+      "built": 1943,
+      "yearDisplay": "1943",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.772778,
+      "lng": -122.302778,
+      "location": "California, West",
+      "condition": "1943 Essex-class aircraft carrier",
+      "summary": "USS Hornet — 1943 Essex-class aircraft carrier in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Hornet_(CV-12)",
+      "notability": 78
+    },
+    {
+      "id": "california-uss-pampanito",
+      "name": "USS Pampanito",
+      "built": 1945,
+      "yearDisplay": "1944–1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 37.81,
+      "lng": -122.416389,
+      "location": "California, West",
+      "condition": "1943 Balao-class submarine",
+      "summary": "USS Pampanito — 1943 Balao-class submarine in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Pampanito",
+      "notability": 58
+    },
+    {
+      "id": "california-hearst-castle",
+      "name": "Hearst Castle",
+      "built": 1947,
+      "yearDisplay": "1919–1947",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 35.685278,
+      "lng": -121.167778,
+      "location": "California, West",
+      "condition": "National Historic Landmark and California Historical Landmark located on the Central Coast of California, United States",
+      "summary": "Hearst Castle — National Historic Landmark and California Historical Landmark located on the Central Coast of California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hearst_Castle",
+      "notability": 81
+    },
+    {
+      "id": "california-la-brea-tar-pits",
+      "name": "La Brea Tar Pits",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "industrial",
+      "lat": 34.063056,
+      "lng": -118.355833,
+      "location": "California, West",
+      "condition": "Protected area",
+      "summary": "La Brea Tar Pits — Protected area in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Brea_Tar_Pits",
+      "notability": 77
     },
     {
       "id": "california-el-capitan",
@@ -2278,6 +1979,26 @@
       "notability": 51
     },
     {
+      "id": "california-watts-towers",
+      "name": "Watts Towers",
+      "built": 1954,
+      "yearDisplay": "1921–1954",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 33.938739,
+      "lng": -118.241047,
+      "location": "California, West",
+      "condition": "Towers in Los Angeles",
+      "summary": "Watts Towers — Towers in Los Angeles, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Watts_Towers",
+      "notability": 62
+    },
+    {
       "id": "california-getty-villa",
       "name": "Getty Villa",
       "built": 1954,
@@ -2296,6 +2017,44 @@
       "summary": "Getty Villa — Art museum in Los Angeles, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Getty_Villa",
       "notability": 58
+    },
+    {
+      "id": "california-disneyland-resort",
+      "name": "Disneyland Resort",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 33.811111,
+      "lng": -117.918889,
+      "location": "California, West",
+      "condition": "Theme park, tourist and entertainment complex in Anaheim, California, United States",
+      "summary": "Disneyland Resort — Theme park, tourist and entertainment complex in Anaheim, California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Disneyland_Resort",
+      "notability": 68
+    },
+    {
+      "id": "california-sleeping-beauty-castle",
+      "name": "Sleeping Beauty Castle",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 33.812796,
+      "lng": -117.918971,
+      "location": "California, West",
+      "condition": "Castle at Disneyland",
+      "summary": "Sleeping Beauty Castle — Castle at Disneyland, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sleeping_Beauty_Castle",
+      "notability": 55
     },
     {
       "id": "california-disneyland",
@@ -2356,6 +2115,26 @@
       "notability": 52
     },
     {
+      "id": "california-weathertech-raceway-laguna-seca",
+      "name": "WeatherTech Raceway Laguna Seca",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 36.584722,
+      "lng": -121.752778,
+      "location": "California, West",
+      "condition": "Motorsport track in the United States",
+      "summary": "WeatherTech Raceway Laguna Seca — Motorsport track in California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Laguna_Seca",
+      "notability": 65
+    },
+    {
       "id": "california-goldstone-deep-space-communications-complex",
       "name": "Goldstone Deep Space Communications Complex",
       "built": 1958,
@@ -2397,24 +2176,24 @@
       "notability": 126
     },
     {
-      "id": "california-dodger-stadium",
-      "name": "Dodger Stadium",
-      "built": 1962,
-      "yearDisplay": "1962",
+      "id": "california-stahl-house",
+      "name": "Stahl House",
+      "built": 1960,
+      "yearDisplay": "1960",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "estate",
       "themes": [
-        "attraction"
+        "historic"
       ],
       "era": "modern",
-      "lat": 34.073611,
-      "lng": -118.24,
+      "lat": 34.1005,
+      "lng": -118.370194,
       "location": "California, West",
-      "condition": "Baseball park in Los Angeles, US",
-      "summary": "Dodger Stadium — Baseball park in Los Angeles, California, US.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dodger_Stadium",
-      "notability": 69
+      "condition": "Historic house in California, United States",
+      "summary": "Stahl House — Historic house in California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Stahl_House",
+      "notability": 57
     },
     {
       "id": "california-marin-county-civic-center",
@@ -2437,22 +2216,24 @@
       "notability": 52
     },
     {
-      "id": "california-oroville-dam",
-      "name": "Oroville Dam",
-      "built": 1968,
-      "yearDisplay": "1968",
+      "id": "california-dodger-stadium",
+      "name": "Dodger Stadium",
+      "built": 1962,
+      "yearDisplay": "1962",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "themes": [],
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
-      "lat": 39.5389,
-      "lng": -121.486,
+      "lat": 34.073611,
+      "lng": -118.24,
       "location": "California, West",
-      "condition": "Earthfill embankment dam in Oroville, California",
-      "summary": "Oroville Dam — Earthfill embankment dam in Oroville, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oroville_Dam",
-      "notability": 59
+      "condition": "Baseball park in Los Angeles, US",
+      "summary": "Dodger Stadium — Baseball park in Los Angeles, California, US.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dodger_Stadium",
+      "notability": 69
     },
     {
       "id": "california-slac-national-accelerator-laboratory",
@@ -2571,6 +2352,26 @@
       "notability": 60
     },
     {
+      "id": "california-angel-stadium-of-anaheim",
+      "name": "Angel Stadium of Anaheim",
+      "built": 1966,
+      "yearDisplay": "1966",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.800278,
+      "lng": -117.882778,
+      "location": "California, West",
+      "condition": "Baseball stadium in Anaheim, California, United States",
+      "summary": "Angel Stadium of Anaheim — Baseball stadium in Anaheim, California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Angel_Stadium",
+      "notability": 62
+    },
+    {
       "id": "california-los-angeles-zoo",
       "name": "Los Angeles Zoo",
       "built": 1966,
@@ -2631,6 +2432,45 @@
       "notability": 70
     },
     {
+      "id": "california-kia-forum",
+      "name": "Kia Forum",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.95821,
+      "lng": -118.342,
+      "location": "California, West",
+      "condition": "Multi-purpose indoor arena in Inglewood, California, United States",
+      "summary": "Kia Forum — Multi-purpose indoor arena in Inglewood, California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kia_Forum",
+      "notability": 70
+    },
+    {
+      "id": "california-oroville-dam",
+      "name": "Oroville Dam",
+      "built": 1968,
+      "yearDisplay": "1968",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 39.5389,
+      "lng": -121.486,
+      "location": "California, West",
+      "condition": "Earthfill embankment dam in Oroville, California",
+      "summary": "Oroville Dam — Earthfill embankment dam in Oroville, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oroville_Dam",
+      "notability": 59
+    },
+    {
       "id": "california-redwood-national-park",
       "name": "Redwood National Park",
       "built": 1968,
@@ -2671,6 +2511,26 @@
       "notability": 94
     },
     {
+      "id": "california-sonoma-raceway",
+      "name": "Sonoma Raceway",
+      "built": 1969,
+      "yearDisplay": "1969",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 38.160833,
+      "lng": -122.455,
+      "location": "California, West",
+      "condition": "Motorsport track in the United States",
+      "summary": "Sonoma Raceway — Motorsport track in California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sonoma_Raceway",
+      "notability": 51
+    },
+    {
       "id": "california-555-california-street",
       "name": "555 California Street",
       "built": 1969,
@@ -2687,26 +2547,6 @@
       "summary": "555 California Street — Skyscraper in California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/555_California_Street",
       "notability": 55
-    },
-    {
-      "id": "california-transamerica-pyramid",
-      "name": "Transamerica Pyramid",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.795135,
-      "lng": -122.402748,
-      "location": "California, West",
-      "condition": "Distinctive tower in San Francisco, California, USA",
-      "summary": "Transamerica Pyramid — Distinctive tower in San Francisco, California, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transamerica_Pyramid",
-      "notability": 78
     },
     {
       "id": "california-los-angeles-convention-center",
@@ -2749,6 +2589,26 @@
       "notability": 59
     },
     {
+      "id": "california-transamerica-pyramid",
+      "name": "Transamerica Pyramid",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.795135,
+      "lng": -122.402748,
+      "location": "California, West",
+      "condition": "Distinctive tower in San Francisco, California, USA",
+      "summary": "Transamerica Pyramid — Distinctive tower in San Francisco, California, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Transamerica_Pyramid",
+      "notability": 78
+    },
+    {
       "id": "california-aon-center",
       "name": "Aon Center",
       "built": 1973,
@@ -2787,25 +2647,6 @@
       "notability": 78
     },
     {
-      "id": "california-crystal-cathedral",
-      "name": "Crystal Cathedral",
-      "aliases": "Christ Cathedral (Garden Grove, California)",
-      "built": 1980,
-      "yearDisplay": "1980",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 33.787396,
-      "lng": -117.898933,
-      "location": "California, West",
-      "condition": "Church building in Garden Grove, Orange County, California, United States of America",
-      "summary": "Crystal Cathedral — Church building in Garden Grove, Orange County, California, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ_Cathedral_(Garden_Grove,_California)",
-      "notability": 62
-    },
-    {
       "id": "california-museum-of-contemporary-art-los-angeles",
       "name": "Museum of Contemporary Art, Los Angeles",
       "built": 1979,
@@ -2824,6 +2665,25 @@
       "summary": "Museum of Contemporary Art, Los Angeles — Art museum in Los Angeles, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Contemporary_Art,_Los_Angeles",
       "notability": 52
+    },
+    {
+      "id": "california-crystal-cathedral",
+      "name": "Crystal Cathedral",
+      "aliases": "Christ Cathedral (Garden Grove, California)",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 33.787396,
+      "lng": -117.898933,
+      "location": "California, West",
+      "condition": "Church building in Garden Grove, Orange County, California, United States of America",
+      "summary": "Crystal Cathedral — Church building in Garden Grove, Orange County, California, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ_Cathedral_(Garden_Grove,_California)",
+      "notability": 62
     },
     {
       "id": "california-neverland-ranch",
@@ -3084,6 +2944,46 @@
       "notability": 81
     },
     {
+      "id": "california-crypto-com-arena",
+      "name": "Crypto.com Arena",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.043056,
+      "lng": -118.267222,
+      "location": "California, West",
+      "condition": "Multi-purpose arena in Los Angeles, California, United States",
+      "summary": "Crypto.com Arena — Multi-purpose arena in Los Angeles, California, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Crypto.com_Arena",
+      "notability": 90
+    },
+    {
+      "id": "california-oracle-park",
+      "name": "Oracle Park",
+      "built": 2000,
+      "yearDisplay": "2000",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.778333,
+      "lng": -122.389444,
+      "location": "California, West",
+      "condition": "Baseball stadium in San Francisco, California, USA",
+      "summary": "Oracle Park — Baseball stadium in San Francisco, California, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oracle_Park",
+      "notability": 66
+    },
+    {
       "id": "california-kxtv-kovr-tower",
       "name": "KXTV/KOVR tower",
       "built": 2000,
@@ -3180,6 +3080,46 @@
       "notability": 74
     },
     {
+      "id": "california-googleplex",
+      "name": "Googleplex",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.422053,
+      "lng": -122.084442,
+      "location": "California, West",
+      "condition": "Google headquarters in Mountain View, CA",
+      "summary": "Googleplex — Google headquarters in Mountain View, CA, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Googleplex",
+      "notability": 82
+    },
+    {
+      "id": "california-petco-park",
+      "name": "Petco Park",
+      "built": 2004,
+      "yearDisplay": "2004",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 32.707333,
+      "lng": -117.156944,
+      "location": "California, West",
+      "condition": "Stadium in San Diego, California",
+      "summary": "Petco Park — Stadium in San Diego, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Petco_Park",
+      "notability": 60
+    },
+    {
       "id": "california-uss-midway",
       "name": "USS Midway",
       "built": 2004,
@@ -3201,6 +3141,26 @@
       "notability": 69
     },
     {
+      "id": "california-peacock-theater",
+      "name": "Peacock Theater",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.044444,
+      "lng": -118.2675,
+      "location": "California, West",
+      "condition": "Music and theatre venue in downtown Los Angeles, California at L.A. Live",
+      "summary": "Peacock Theater — Music and theatre venue in downtown Los Angeles, California at L.A. Live.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peacock_Theater",
+      "notability": 58
+    },
+    {
       "id": "california-academy-museum-of-motion-pictures",
       "name": "Academy Museum of Motion Pictures",
       "built": 2012,
@@ -3219,26 +3179,6 @@
       "summary": "Academy Museum of Motion Pictures — Los Angeles museum dedicated to films and filmmaking in California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Academy_Museum_of_Motion_Pictures",
       "notability": 60
-    },
-    {
-      "id": "california-paypal-park",
-      "name": "PayPal Park",
-      "built": 2015,
-      "yearDisplay": "2015",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 37.351389,
-      "lng": -121.925,
-      "location": "California, West",
-      "condition": "Soccer-specific stadium in San Jose, California, USA",
-      "summary": "PayPal Park — Soccer-specific stadium in San Jose, California, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/PayPal_Park",
-      "notability": 56
     },
     {
       "id": "california-pinnacles-national-park",
@@ -3301,6 +3241,26 @@
       "notability": 51
     },
     {
+      "id": "california-paypal-park",
+      "name": "PayPal Park",
+      "built": 2015,
+      "yearDisplay": "2015",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 37.351389,
+      "lng": -121.925,
+      "location": "California, West",
+      "condition": "Soccer-specific stadium in San Jose, California, USA",
+      "summary": "PayPal Park — Soccer-specific stadium in San Jose, California, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/PayPal_Park",
+      "notability": 56
+    },
+    {
       "id": "california-golden-1-center",
       "name": "Golden 1 Center",
       "built": 2016,
@@ -3337,6 +3297,26 @@
       "summary": "Wilshire Grand Center — 335-meter (1,099 ft) skyscraper in Los Angeles, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wilshire_Grand_Center",
       "notability": 59
+    },
+    {
+      "id": "california-bmo-stadium",
+      "name": "BMO Stadium",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.013,
+      "lng": -118.285,
+      "location": "California, West",
+      "condition": "Soccer stadium in Los Angeles, California, USA",
+      "summary": "BMO Stadium — Soccer stadium in Los Angeles, California, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BMO_Stadium",
+      "notability": 61
     },
     {
       "id": "california-salesforce-tower",
@@ -3377,6 +3357,26 @@
       "notability": 66
     },
     {
+      "id": "california-sofi-stadium",
+      "name": "SoFi Stadium",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.953,
+      "lng": -118.339,
+      "location": "California, West",
+      "condition": "Stadium in Inglewood, California",
+      "summary": "SoFi Stadium — Stadium in Inglewood, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SoFi_Stadium",
+      "notability": 98
+    },
+    {
       "id": "california-snapdragon-stadium",
       "name": "Snapdragon Stadium",
       "built": 2022,
@@ -3415,6 +3415,46 @@
       "summary": "Intuit Dome — Indoor basketball arena in Inglewood, California, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Intuit_Dome",
       "notability": 66
+    },
+    {
+      "id": "california-brightline-west",
+      "name": "Brightline West",
+      "built": 2029,
+      "yearDisplay": "Expected 2029",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 34.091,
+      "lng": -117.56,
+      "location": "California, West",
+      "condition": "American high-speed rail route",
+      "summary": "Brightline West — American high-speed rail route in California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Brightline_West",
+      "notability": 50
+    },
+    {
+      "id": "california-california-high-speed-rail",
+      "name": "California High-Speed Rail",
+      "built": 2033,
+      "yearDisplay": "Expected 2033",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 36.7384,
+      "lng": -119.7827,
+      "location": "California, West",
+      "condition": "Under-construction passenger rail system in the US",
+      "summary": "California High-Speed Rail — Under-construction passenger rail system in California, US.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/California_High-Speed_Rail",
+      "notability": 60
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "sirnak",
   "name": "Şırnak",
   "nation": "Southeastern Anatolia",
-  "tagline": "Southeastern Anatolia · 1 Notable Landmarks",
+  "tagline": "Southeastern Anatolia · 2 Notable Landmarks",
   "bbox": [
     41.6818,
     37.11,
@@ -38,6 +38,26 @@
       ],
       "location": "Şırnak, Southeastern Anatolia",
       "summary": "Mount Judi — Mountain in Şırnak, Turkey."
+    },
+    {
+      "id": "sirnak-cizre-dam",
+      "name": "Cizre Dam",
+      "built": 2027,
+      "yearDisplay": "Expected 2027",
+      "ruinedYear": null,
+      "status": "building",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": 37.36306,
+      "lng": 42.15472,
+      "location": "Şırnak, Southeastern Anatolia",
+      "condition": "Dam in Cizre, Şırnak Province, Turkey",
+      "summary": "Cizre Dam — Dam in Cizre, Şırnak Province, Turkey.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cizre_Dam",
+      "notability": 25
     }
   ]
 }

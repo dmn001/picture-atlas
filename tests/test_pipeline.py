@@ -438,6 +438,26 @@ class ServedExtrasTest(unittest.TestCase):
         for missing in ("world/dated/atlantis", "world/dated/all-world", "world/dated/group-asia", "vegas/dated/strip", "mars/dated/x"):
             self.assertEqual(client.get(f"/api/atlas/{missing}").status_code, 404, missing)
 
+    def test_future_places_are_all_there_and_not_in_the_past(self) -> None:
+        future = json.loads(Path("data/future-places.json").read_text(encoding="utf-8"))
+        waiting = {title for title, entry in future.items() if entry["status"] in ("building", "planned", "paused")}
+        client = app.test_client()
+        lesser = client.get("/api/atlas/world/future").get_json()
+        places = [dict(zip(lesser["fields"], row)) for row in lesser["places"]]
+        self.assertEqual(len(places), len(lesser["photos"]))
+        places += [lm for lm in client.get("/api/atlas/world/region/all-world").get_json()["landmarks"] if "future" in lm["themes"]]
+        titles = [article_of(place["wikipediaUrl"]) for place in places]
+        self.assertEqual(sorted(titles), sorted(waiting))  # each once
+        for place in places:
+            self.assertEqual(place["themes"], ["future"], place["name"])
+            self.assertGreater(place["built"], 2026, place["name"])
+            self.assertIn(place["status"], ("building", "planned", "paused"))
+        self.assertIn("Expected 2036–2039", {place["yearDisplay"] for place in places if place["name"] == "High Speed 2"})
+        uk = client.get("/api/atlas/world/dated/united-kingdom").get_json()
+        self.assertNotIn("future", {theme for row in uk["places"] for theme in dict(zip(uk["fields"], row))["themes"]})
+        for missing in ("vegas", "mars"):
+            self.assertEqual(client.get(f"/api/atlas/{missing}/future").status_code, 404)
+
     def test_added_years_are_in_the_atlas(self) -> None:
         fixes = json.loads(Path("data/year-fixes.json").read_text(encoding="utf-8"))
         self.assertTrue(all(any(c.isdigit() for c in fix["text"]) and fix["year"] <= 2025 for fix in fixes.values()))
