@@ -855,6 +855,11 @@ html, body {
 .app-shell.history-on #zoomSiteBtn { display: none; }
 .history-show { position: absolute; inset: 0; z-index: 560; pointer-events: none; }
 .history-show.hidden { display: none; }
+/* The map credits go under the panel, where nothing else is, so that photos fit on both sides of it */
+@media (min-width: 901px) and (min-height: 501px) {
+  .app-shell.history-on .maplibregl-ctrl-bottom-right { right: auto; bottom: 0; left: 50%; transform: translateX(-50%); }
+  .app-shell.history-on .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib { margin: 0 0 4px; white-space: nowrap; }
+}
 .history-foot {
   position: absolute;
   left: 50%;
