@@ -101,161 +101,6 @@
       "notability": 37
     },
     {
-      "id": "hong-kong-hong-kong-central-harbourfront-circuit",
-      "name": "Hong Kong Central Harbourfront Circuit",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.281944,
-      "lng": 114.158056,
-      "location": "Hong Kong, Asia",
-      "condition": "Hong Kong Formula E street circuit, 2016–2019",
-      "summary": "Hong Kong Central Harbourfront Circuit — Hong Kong Formula E street circuit, 2016–2019.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Central_Harbourfront_Circuit",
-      "notability": 39
-    },
-    {
-      "id": "hong-kong-hong-kong-city-hall",
-      "name": "Hong Kong City Hall",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 22.282,
-      "lng": 114.16128,
-      "location": "Hong Kong, Asia",
-      "condition": "Amenity building in Central, Hong Kong",
-      "summary": "Hong Kong City Hall — Amenity building in Central, Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_City_Hall",
-      "notability": 37
-    },
-    {
-      "id": "hong-kong-hong-kong-convention-and-exhibition-centre",
-      "name": "Hong Kong Convention and Exhibition Centre",
-      "built": 1988,
-      "yearDisplay": "1988",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 22.283661,
-      "lng": 114.172847,
-      "location": "Hong Kong, Asia",
-      "condition": "Events venue in Wan Chai, Hong Kong",
-      "summary": "Hong Kong Convention and Exhibition Centre — Events venue in Wan Chai, Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Convention_and_Exhibition_Centre",
-      "notability": 43
-    },
-    {
-      "id": "hong-kong-hong-kong-football-club-stadium",
-      "name": "Hong Kong Football Club Stadium",
-      "built": 1886,
-      "yearDisplay": "1886",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 22.2744,
-      "lng": 114.182,
-      "location": "Hong Kong, Asia",
-      "condition": "Stadium Kelab Bola Sepak Hong Kong",
-      "summary": "Hong Kong Football Club Stadium — Stadium Kelab Bola Sepak Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Football_Club_Stadium",
-      "notability": 36
-    },
-    {
-      "id": "hong-kong-hong-kong-park",
-      "name": "Hong Kong Park",
-      "built": 1991,
-      "yearDisplay": "1991",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.27716,
-      "lng": 114.16146,
-      "location": "Hong Kong, Asia",
-      "condition": "A public park next to Cotton Tree Drive in Central, Hong Kong",
-      "summary": "Hong Kong Park — A public park next to Cotton Tree Drive in Central, Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Park",
-      "notability": 43
-    },
-    {
-      "id": "hong-kong-hong-kong-stadium",
-      "name": "Hong Kong Stadium",
-      "built": 1953,
-      "yearDisplay": "1953",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.272861,
-      "lng": 114.188444,
-      "location": "Hong Kong, Asia",
-      "condition": "Stadium in Hong Kong",
-      "summary": "Hong Kong Stadium — Stadium in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Stadium",
-      "notability": 54
-    },
-    {
-      "id": "hong-kong-hong-kong-zhuhai-macau-bridge",
-      "name": "Hong Kong–Zhuhai–Macau Bridge",
-      "built": 2018,
-      "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.2824,
-      "lng": 113.775,
-      "location": "Hong Kong, Asia",
-      "condition": "Fixed link consisting of tunnel and multiple bridges",
-      "summary": "Hong Kong–Zhuhai–Macau Bridge — Fixed link consisting of tunnel and multiple bridges in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong–Zhuhai–Macau_Bridge",
-      "notability": 88
-    },
-    {
-      "id": "hong-kong-kap-shui-mun-bridge",
-      "name": "Kap Shui Mun Bridge",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 22.34425,
-      "lng": 114.055361,
-      "location": "Hong Kong, Asia",
-      "condition": "Bridge in Hong Kong",
-      "summary": "Kap Shui Mun Bridge — Bridge in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kap_Shui_Mun_Bridge",
-      "notability": 34
-    },
-    {
       "id": "hong-kong-lan-kwai-fong",
       "name": "Lan Kwai Fong",
       "built": 1850,
@@ -293,223 +138,6 @@
       "summary": "Lei Cheng Uk Han Tomb Museum — Museum and ancient tomb in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lei_Cheng_Uk_Han_Tomb_Museum",
       "notability": 35
-    },
-    {
-      "id": "hong-kong-m",
-      "name": "M+",
-      "built": 2021,
-      "yearDisplay": "2021",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.300958,
-      "lng": 114.159645,
-      "location": "Hong Kong, Asia",
-      "condition": "Museum in Hong Kong",
-      "summary": "M+ — Museum in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/M+",
-      "notability": 43
-    },
-    {
-      "id": "hong-kong-mission-road-ground",
-      "name": "Mission Road Ground",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.323056,
-      "lng": 114.185,
-      "location": "Hong Kong, Asia",
-      "condition": "Sports venue in Hong Kong",
-      "summary": "Mission Road Ground — Sports venue in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mission_Road_Ground",
-      "notability": 36
-    },
-    {
-      "id": "hong-kong-mong-kok-stadium",
-      "name": "Mong Kok Stadium",
-      "built": 1961,
-      "yearDisplay": "1961",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.3261,
-      "lng": 114.173,
-      "location": "Hong Kong, Asia",
-      "condition": "Football stadium in Hong Kong",
-      "summary": "Mong Kok Stadium — Football stadium in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mong_Kok_Stadium",
-      "notability": 45
-    },
-    {
-      "id": "hong-kong-nam-koo-terrace",
-      "name": "Nam Koo Terrace",
-      "built": 1921,
-      "yearDisplay": "1915–1921",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 22.275,
-      "lng": 114.169722,
-      "location": "Hong Kong, Asia",
-      "condition": "Mansion in Hong Kong",
-      "summary": "Nam Koo Terrace — Mansion in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nam_Koo_Terrace",
-      "notability": 35
-    },
-    {
-      "id": "hong-kong-ocean-park-hong-kong",
-      "name": "Ocean Park Hong Kong",
-      "built": 1977,
-      "yearDisplay": "1977",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.245861,
-      "lng": 114.175917,
-      "location": "Hong Kong, Asia",
-      "condition": "Amusement park in Wong Chuk Hang, Hong Kong",
-      "summary": "Ocean Park Hong Kong — Amusement park in Wong Chuk Hang, Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ocean_Park_Hong_Kong",
-      "notability": 47
-    },
-    {
-      "id": "hong-kong-peak-tram",
-      "name": "Peak Tram",
-      "built": 1888,
-      "yearDisplay": "1888",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 22.272044,
-      "lng": 114.154867,
-      "location": "Hong Kong, Asia",
-      "condition": "1.4 kilometer funicular railway in Hong Kong, serving 6 stations (with the 4 intermediate stations availlible only upon request) from Garden Road to The Peak (Victoria Peak)",
-      "summary": "Peak Tram — 1.4 kilometer funicular railway in Hong Kong, serving 6 stations (with the 4 intermediate stations availlible only upon request) from Garden Road to The Peak (Victoria Peak).",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peak_Tram",
-      "notability": 46
-    },
-    {
-      "id": "hong-kong-siu-sai-wan-sports-ground",
-      "name": "Siu Sai Wan Sports Ground",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.267434,
-      "lng": 114.249063,
-      "location": "Hong Kong, Asia",
-      "condition": "Hong Kong stadium",
-      "summary": "Siu Sai Wan Sports Ground — Hong Kong stadium.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siu_Sai_Wan_Sports_Ground",
-      "notability": 34
-    },
-    {
-      "id": "hong-kong-tai-kwun",
-      "name": "Tai Kwun",
-      "built": 1925,
-      "yearDisplay": "1925",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "industrial",
-      "lat": 22.281262,
-      "lng": 114.154045,
-      "location": "Hong Kong, Asia",
-      "condition": "Cultural centre in Central, Hong Kong",
-      "summary": "Tai Kwun — Cultural centre in Central, Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tai_Kwun",
-      "notability": 37
-    },
-    {
-      "id": "hong-kong-tseung-kwan-o-sports-ground",
-      "name": "Tseung Kwan O Sports Ground",
-      "built": 2009,
-      "yearDisplay": "2009",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.311292,
-      "lng": 114.263417,
-      "location": "Hong Kong, Asia",
-      "condition": "Stadium in Hong Kong",
-      "summary": "Tseung Kwan O Sports Ground — Stadium in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tseung_Kwan_O_Sports_Ground",
-      "notability": 35
-    },
-    {
-      "id": "hong-kong-tsing-ma-bridge",
-      "name": "Tsing Ma Bridge",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 22.351389,
-      "lng": 114.074167,
-      "location": "Hong Kong, Asia",
-      "condition": "Suspension bridge in Hong Kong",
-      "summary": "Tsing Ma Bridge — Suspension bridge in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsing_Ma_Bridge",
-      "notability": 63
-    },
-    {
-      "id": "hong-kong-victoria-park",
-      "name": "Victoria Park",
-      "built": 1957,
-      "yearDisplay": "1957",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.281944,
-      "lng": 114.188056,
-      "location": "Hong Kong, Asia",
-      "condition": "Park in Causeway Bay, Hong Kong",
-      "summary": "Victoria Park — Park in Causeway Bay, Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Park_(Hong_Kong)",
-      "notability": 42
     },
     {
       "id": "hong-kong-government-house",
@@ -573,26 +201,6 @@
       "notability": 43
     },
     {
-      "id": "hong-kong-cathedral-of-the-immaculate-conception",
-      "name": "Cathedral of the Immaculate Conception",
-      "built": 1888,
-      "yearDisplay": "1888",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 22.278678,
-      "lng": 114.153892,
-      "location": "Hong Kong, Asia",
-      "condition": "Cathedral in Hong Kong",
-      "summary": "Cathedral of the Immaculate Conception — Cathedral in Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Immaculate_Conception_(Hong_Kong)",
-      "notability": 43
-    },
-    {
       "id": "hong-kong-hong-kong-observatory",
       "name": "Hong Kong Observatory",
       "built": 1883,
@@ -611,6 +219,68 @@
       "summary": "Hong Kong Observatory — Meteorological department of the Hong Kong Government.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Observatory",
       "notability": 45
+    },
+    {
+      "id": "hong-kong-hong-kong-football-club-stadium",
+      "name": "Hong Kong Football Club Stadium",
+      "built": 1886,
+      "yearDisplay": "1886",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 22.2744,
+      "lng": 114.182,
+      "location": "Hong Kong, Asia",
+      "condition": "Stadium Kelab Bola Sepak Hong Kong",
+      "summary": "Hong Kong Football Club Stadium — Stadium Kelab Bola Sepak Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Football_Club_Stadium",
+      "notability": 36
+    },
+    {
+      "id": "hong-kong-peak-tram",
+      "name": "Peak Tram",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 22.272044,
+      "lng": 114.154867,
+      "location": "Hong Kong, Asia",
+      "condition": "1.4 kilometer funicular railway in Hong Kong, serving 6 stations (with the 4 intermediate stations availlible only upon request) from Garden Road to The Peak (Victoria Peak)",
+      "summary": "Peak Tram — 1.4 kilometer funicular railway in Hong Kong, serving 6 stations (with the 4 intermediate stations availlible only upon request) from Garden Road to The Peak (Victoria Peak).",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Peak_Tram",
+      "notability": 46
+    },
+    {
+      "id": "hong-kong-cathedral-of-the-immaculate-conception",
+      "name": "Cathedral of the Immaculate Conception",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 22.278678,
+      "lng": 114.153892,
+      "location": "Hong Kong, Asia",
+      "condition": "Cathedral in Hong Kong",
+      "summary": "Cathedral of the Immaculate Conception — Cathedral in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Immaculate_Conception_(Hong_Kong)",
+      "notability": 43
     },
     {
       "id": "hong-kong-jamia-mosque",
@@ -753,6 +423,44 @@
       "summary": "Clock Tower in Tsim Sha Tsui, Hong Kong — Former Kowloon-Canton Railway Clock Tower in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Clock_Tower,_Hong_Kong",
       "notability": 50
+    },
+    {
+      "id": "hong-kong-nam-koo-terrace",
+      "name": "Nam Koo Terrace",
+      "built": 1921,
+      "yearDisplay": "1915–1921",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 22.275,
+      "lng": 114.169722,
+      "location": "Hong Kong, Asia",
+      "condition": "Mansion in Hong Kong",
+      "summary": "Nam Koo Terrace — Mansion in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nam_Koo_Terrace",
+      "notability": 35
+    },
+    {
+      "id": "hong-kong-tai-kwun",
+      "name": "Tai Kwun",
+      "built": 1925,
+      "yearDisplay": "1925",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "industrial",
+      "lat": 22.281262,
+      "lng": 114.154045,
+      "location": "Hong Kong, Asia",
+      "condition": "Cultural centre in Central, Hong Kong",
+      "summary": "Tai Kwun — Cultural centre in Central, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tai_Kwun",
+      "notability": 37
     },
     {
       "id": "hong-kong-the-peninsula-hong-kong",
@@ -1052,6 +760,26 @@
       "notability": 72
     },
     {
+      "id": "hong-kong-hong-kong-stadium",
+      "name": "Hong Kong Stadium",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.272861,
+      "lng": 114.188444,
+      "location": "Hong Kong, Asia",
+      "condition": "Stadium in Hong Kong",
+      "summary": "Hong Kong Stadium — Stadium in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Stadium",
+      "notability": 54
+    },
+    {
       "id": "hong-kong-kadoorie-farm-and-botanic-garden",
       "name": "Kadoorie Farm and Botanic Garden",
       "built": 1956,
@@ -1070,6 +798,64 @@
       "summary": "Kadoorie Farm and Botanic Garden — Botanical garden in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kadoorie_Farm_and_Botanic_Garden",
       "notability": 35
+    },
+    {
+      "id": "hong-kong-victoria-park",
+      "name": "Victoria Park",
+      "built": 1957,
+      "yearDisplay": "1957",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.281944,
+      "lng": 114.188056,
+      "location": "Hong Kong, Asia",
+      "condition": "Park in Causeway Bay, Hong Kong",
+      "summary": "Victoria Park — Park in Causeway Bay, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Park_(Hong_Kong)",
+      "notability": 42
+    },
+    {
+      "id": "hong-kong-mong-kok-stadium",
+      "name": "Mong Kok Stadium",
+      "built": 1961,
+      "yearDisplay": "1961",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.3261,
+      "lng": 114.173,
+      "location": "Hong Kong, Asia",
+      "condition": "Football stadium in Hong Kong",
+      "summary": "Mong Kok Stadium — Football stadium in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mong_Kok_Stadium",
+      "notability": 45
+    },
+    {
+      "id": "hong-kong-hong-kong-city-hall",
+      "name": "Hong Kong City Hall",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 22.282,
+      "lng": 114.16128,
+      "location": "Hong Kong, Asia",
+      "condition": "Amenity building in Central, Hong Kong",
+      "summary": "Hong Kong City Hall — Amenity building in Central, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_City_Hall",
+      "notability": 37
     },
     {
       "id": "hong-kong-hong-kong-museum-of-art",
@@ -1185,6 +971,46 @@
       "summary": "Hong Kong Museum of History — History museum in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Museum_of_History",
       "notability": 42
+    },
+    {
+      "id": "hong-kong-mission-road-ground",
+      "name": "Mission Road Ground",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.323056,
+      "lng": 114.185,
+      "location": "Hong Kong, Asia",
+      "condition": "Sports venue in Hong Kong",
+      "summary": "Mission Road Ground — Sports venue in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mission_Road_Ground",
+      "notability": 36
+    },
+    {
+      "id": "hong-kong-ocean-park-hong-kong",
+      "name": "Ocean Park Hong Kong",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.245861,
+      "lng": 114.175917,
+      "location": "Hong Kong, Asia",
+      "condition": "Amusement park in Wong Chuk Hang, Hong Kong",
+      "summary": "Ocean Park Hong Kong — Amusement park in Wong Chuk Hang, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ocean_Park_Hong_Kong",
+      "notability": 47
     },
     {
       "id": "hong-kong-hong-kong-space-museum",
@@ -1303,6 +1129,24 @@
       "notability": 53
     },
     {
+      "id": "hong-kong-hong-kong-convention-and-exhibition-centre",
+      "name": "Hong Kong Convention and Exhibition Centre",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 22.283661,
+      "lng": 114.172847,
+      "location": "Hong Kong, Asia",
+      "condition": "Events venue in Wan Chai, Hong Kong",
+      "summary": "Hong Kong Convention and Exhibition Centre — Events venue in Wan Chai, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Convention_and_Exhibition_Centre",
+      "notability": 43
+    },
+    {
       "id": "hong-kong-hong-kong-cultural-centre",
       "name": "Hong Kong Cultural Centre",
       "built": 1989,
@@ -1362,6 +1206,26 @@
       "summary": "Tian Tan Buddha — Statue of Buddha in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Big_Buddha_(Hong_Kong)",
       "notability": 70
+    },
+    {
+      "id": "hong-kong-hong-kong-park",
+      "name": "Hong Kong Park",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.27716,
+      "lng": 114.16146,
+      "location": "Hong Kong, Asia",
+      "condition": "A public park next to Cotton Tree Drive in Central, Hong Kong",
+      "summary": "Hong Kong Park — A public park next to Cotton Tree Drive in Central, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Park",
+      "notability": 43
     },
     {
       "id": "hong-kong-island-shangri-la-hong-kong",
@@ -1456,6 +1320,62 @@
       "summary": "Kowloon Walled City Park — Park in Kowloon City, Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kowloon_Walled_City_Park",
       "notability": 49
+    },
+    {
+      "id": "hong-kong-siu-sai-wan-sports-ground",
+      "name": "Siu Sai Wan Sports Ground",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.267434,
+      "lng": 114.249063,
+      "location": "Hong Kong, Asia",
+      "condition": "Hong Kong stadium",
+      "summary": "Siu Sai Wan Sports Ground — Hong Kong stadium.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siu_Sai_Wan_Sports_Ground",
+      "notability": 34
+    },
+    {
+      "id": "hong-kong-kap-shui-mun-bridge",
+      "name": "Kap Shui Mun Bridge",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 22.34425,
+      "lng": 114.055361,
+      "location": "Hong Kong, Asia",
+      "condition": "Bridge in Hong Kong",
+      "summary": "Kap Shui Mun Bridge — Bridge in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kap_Shui_Mun_Bridge",
+      "notability": 34
+    },
+    {
+      "id": "hong-kong-tsing-ma-bridge",
+      "name": "Tsing Ma Bridge",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 22.351389,
+      "lng": 114.074167,
+      "location": "Hong Kong, Asia",
+      "condition": "Suspension bridge in Hong Kong",
+      "summary": "Tsing Ma Bridge — Suspension bridge in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsing_Ma_Bridge",
+      "notability": 63
     },
     {
       "id": "hong-kong-cosco-tower",
@@ -1831,6 +1751,24 @@
       "notability": 59
     },
     {
+      "id": "hong-kong-the-masterpiece",
+      "name": "The Masterpiece",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 22.2975,
+      "lng": 114.173889,
+      "location": "Hong Kong, Asia",
+      "condition": "64-floor, 261 metre tall luxury apartment in Tsim Sha Tsui, Kowloon Peninsula, Hong Kong",
+      "summary": "The Masterpiece — 64-floor, 261 metre tall luxury apartment in Tsim Sha Tsui, Kowloon Peninsula, Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Masterpiece_(Hong_Kong)",
+      "notability": 41
+    },
+    {
       "id": "hong-kong-one-island-east",
       "name": "One Island East",
       "built": 2008,
@@ -1849,6 +1787,26 @@
       "notability": 49
     },
     {
+      "id": "hong-kong-tseung-kwan-o-sports-ground",
+      "name": "Tseung Kwan O Sports Ground",
+      "built": 2009,
+      "yearDisplay": "2009",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.311292,
+      "lng": 114.263417,
+      "location": "Hong Kong, Asia",
+      "condition": "Stadium in Hong Kong",
+      "summary": "Tseung Kwan O Sports Ground — Stadium in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tseung_Kwan_O_Sports_Ground",
+      "notability": 35
+    },
+    {
       "id": "hong-kong-stonecutters-bridge",
       "name": "Stonecutters Bridge",
       "built": 2009,
@@ -1865,24 +1823,6 @@
       "summary": "Stonecutters Bridge — Bridge in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stonecutters_Bridge",
       "notability": 43
-    },
-    {
-      "id": "hong-kong-the-masterpiece",
-      "name": "The Masterpiece",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 22.2975,
-      "lng": 114.173889,
-      "location": "Hong Kong, Asia",
-      "condition": "64-floor, 261 metre tall luxury apartment in Tsim Sha Tsui, Kowloon Peninsula, Hong Kong",
-      "summary": "The Masterpiece — 64-floor, 261 metre tall luxury apartment in Tsim Sha Tsui, Kowloon Peninsula, Hong Kong.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Masterpiece_(Hong_Kong)",
-      "notability": 41
     },
     {
       "id": "hong-kong-international-commerce-centre",
@@ -1923,6 +1863,46 @@
       "notability": 38
     },
     {
+      "id": "hong-kong-hong-kong-central-harbourfront-circuit",
+      "name": "Hong Kong Central Harbourfront Circuit",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.281944,
+      "lng": 114.158056,
+      "location": "Hong Kong, Asia",
+      "condition": "Hong Kong Formula E street circuit, 2016–2019",
+      "summary": "Hong Kong Central Harbourfront Circuit — Hong Kong Formula E street circuit, 2016–2019.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Central_Harbourfront_Circuit",
+      "notability": 39
+    },
+    {
+      "id": "hong-kong-hong-kong-zhuhai-macau-bridge",
+      "name": "Hong Kong–Zhuhai–Macau Bridge",
+      "built": 2018,
+      "yearDisplay": "2018",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.2824,
+      "lng": 113.775,
+      "location": "Hong Kong, Asia",
+      "condition": "Fixed link consisting of tunnel and multiple bridges",
+      "summary": "Hong Kong–Zhuhai–Macau Bridge — Fixed link consisting of tunnel and multiple bridges in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong–Zhuhai–Macau_Bridge",
+      "notability": 88
+    },
+    {
       "id": "hong-kong-rosewood-hong-kong",
       "name": "Rosewood Hong Kong",
       "built": 2018,
@@ -1959,6 +1939,26 @@
       "notability": 40
     },
     {
+      "id": "hong-kong-m",
+      "name": "M+",
+      "built": 2021,
+      "yearDisplay": "2021",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.300958,
+      "lng": 114.159645,
+      "location": "Hong Kong, Asia",
+      "condition": "Museum in Hong Kong",
+      "summary": "M+ — Museum in Hong Kong.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/M+",
+      "notability": 43
+    },
+    {
       "id": "hong-kong-hong-kong-palace-museum",
       "name": "Hong Kong Palace Museum",
       "built": 2022,
@@ -1993,8 +1993,8 @@
       "lat": 22.321944,
       "lng": 114.196889,
       "location": "Hong Kong, Asia",
-      "condition": "Multi-purpose sports venue being built at the site of the original Kai Tak Airport",
-      "summary": "Kai Tak Sports Park — Multi-purpose sports venue being built at the site of the original Kai Tak Airport in Hong Kong.",
+      "condition": "Multi-purpose sports venue at the site of the original Kai Tak Airport",
+      "summary": "Kai Tak Sports Park — Multi-purpose sports venue at the site of the original Kai Tak Airport in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kai_Tak_Sports_Park",
       "notability": 50
     }

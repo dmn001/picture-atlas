@@ -930,24 +930,6 @@
       "notability": 64
     },
     {
-      "id": "morocco-mohammed-vi-tower",
-      "name": "Mohammed VI Tower",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 34.019018,
-      "lng": -6.80513,
-      "location": "Morocco, Africa",
-      "condition": "Skyscraper in Sale, Morocco",
-      "summary": "Mohammed VI Tower — Skyscraper in Sale, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_VI_Tower",
-      "notability": 41
-    },
-    {
       "id": "morocco-taforalt-cave",
       "name": "Taforalt Cave",
       "built": 1850,
@@ -1992,26 +1974,6 @@
       "notability": 51
     },
     {
-      "id": "morocco-moulay-el-hassan-stadium",
-      "name": "Moulay El Hassan Stadium",
-      "built": 2012,
-      "yearDisplay": "2012",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 33.975719,
-      "lng": -6.824167,
-      "location": "Morocco, Africa",
-      "condition": "Football stadium in Rabat, Morocco",
-      "summary": "Moulay El Hassan Stadium — Football stadium in Rabat, Morocco.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moulay_El_Hassan_Stadium",
-      "notability": 41
-    },
-    {
       "id": "morocco-yves-saint-laurent-museum-in-marrakesh",
       "name": "Yves Saint Laurent Museum in Marrakesh",
       "built": 2017,
@@ -2030,6 +1992,26 @@
       ],
       "location": "Morocco, Africa",
       "summary": "Yves Saint Laurent Museum in Marrakesh — Museum dedicated to the fashion designer Yves Saint Laurent in Morocco."
+    },
+    {
+      "id": "morocco-moulay-el-hassan-stadium",
+      "name": "Moulay El Hassan Stadium",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 33.975719,
+      "lng": -6.824167,
+      "location": "Morocco, Africa",
+      "condition": "Football stadium in Rabat, Morocco",
+      "summary": "Moulay El Hassan Stadium — Football stadium in Rabat, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Moulay_El_Hassan_Stadium",
+      "notability": 41
     },
     {
       "id": "morocco-prince-moulay-abdellah-stadium",
@@ -2070,6 +2052,24 @@
       ],
       "location": "Morocco, Africa",
       "summary": "Al Medina Stadium — Football stadium in Rabat, Morocco."
+    },
+    {
+      "id": "morocco-mohammed-vi-tower",
+      "name": "Mohammed VI Tower",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 34.019018,
+      "lng": -6.80513,
+      "location": "Morocco, Africa",
+      "condition": "Skyscraper in Sale, Morocco",
+      "summary": "Mohammed VI Tower — Skyscraper in Sale, Morocco.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_VI_Tower",
+      "notability": 41
     },
     {
       "id": "morocco-hassan-ii-stadium",

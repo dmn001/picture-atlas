@@ -1720,24 +1720,6 @@
       "notability": 28
     },
     {
-      "id": "cameroon-nachtigal-hydroelectric-power-station",
-      "name": "Nachtigal Hydroelectric Power Station",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 4.3803,
-      "lng": 11.7152,
-      "location": "Cameroon, Africa",
-      "condition": "Dam in Cameroon",
-      "summary": "Nachtigal Hydroelectric Power Station — Dam in Cameroon.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nachtigal_Hydroelectric_Power_Station",
-      "notability": 25
-    },
-    {
       "id": "cameroon-bapa-museum",
       "name": "Bapa Museum",
       "built": 2018,
@@ -1816,6 +1798,24 @@
       "summary": "Mbakaou Hydroelectric Power Station — Hydroelectric power stations in Cameroon.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mbakaou_Hydroelectric_Power_Station",
       "notability": 18
+    },
+    {
+      "id": "cameroon-nachtigal-hydroelectric-power-station",
+      "name": "Nachtigal Hydroelectric Power Station",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 4.3803,
+      "lng": 11.7152,
+      "location": "Cameroon, Africa",
+      "condition": "Dam in Cameroon",
+      "summary": "Nachtigal Hydroelectric Power Station — Dam in Cameroon.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nachtigal_Hydroelectric_Power_Station",
+      "notability": 25
     },
     {
       "id": "cameroon-kempinski-shekinah-palace-douala",

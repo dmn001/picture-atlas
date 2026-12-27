@@ -145,26 +145,6 @@
       "notability": 43
     },
     {
-      "id": "tajikistan-dushanbe-stadium",
-      "name": "Dushanbe Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 38.586667,
-      "lng": 68.774722,
-      "location": "Tajikistan, Asia",
-      "condition": "Football stadium in Tajikistan",
-      "summary": "Dushanbe Stadium — Football stadium in Tajikistan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dushanbe_Stadium",
-      "notability": 27
-    },
-    {
       "id": "tajikistan-gharm-stadium",
       "name": "Gharm Stadium",
       "built": 1850,
@@ -1729,6 +1709,26 @@
       "summary": "Imam Abu Hanifa Grand Mosque — Mosque in Dushanbe, Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Imam_Abu_Hanifa_Cathedral_Mosque",
       "notability": 29
+    },
+    {
+      "id": "tajikistan-dushanbe-stadium",
+      "name": "Dushanbe Stadium",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 38.586667,
+      "lng": 68.774722,
+      "location": "Tajikistan, Asia",
+      "condition": "Football stadium in Tajikistan",
+      "summary": "Dushanbe Stadium — Football stadium in Tajikistan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dushanbe_Stadium",
+      "notability": 27
     },
     {
       "id": "tajikistan-rogun-dam",

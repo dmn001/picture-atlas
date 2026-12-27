@@ -105,67 +105,6 @@
       "notability": 76
     },
     {
-      "id": "florida-florida-state-capitol",
-      "name": "Florida State Capitol",
-      "built": 1845,
-      "yearDisplay": "1845",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 30.438056,
-      "lng": -84.281389,
-      "location": "Florida, South",
-      "condition": "State capitol building of the U.S. state of Florida",
-      "summary": "Florida State Capitol — State capitol building of the U.S. state of Florida.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Florida_State_Capitol",
-      "notability": 54
-    },
-    {
-      "id": "florida-amerant-bank-arena",
-      "name": "Amerant Bank Arena",
-      "built": 1998,
-      "yearDisplay": "1998",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 26.158333,
-      "lng": -80.325556,
-      "location": "Florida, South",
-      "condition": "Indoor arena in Sunrise, Florida, USA",
-      "summary": "Amerant Bank Arena — Indoor arena in Sunrise, Florida, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amerant_Bank_Arena",
-      "notability": 67
-    },
-    {
-      "id": "florida-bok-tower-gardens",
-      "name": "Bok Tower Gardens",
-      "built": 1928,
-      "yearDisplay": "1924–1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 27.935333,
-      "lng": -81.5775,
-      "location": "Florida, South",
-      "condition": "Garden and bird sanctuary in Florida, United States",
-      "summary": "Bok Tower Gardens — Garden and bird sanctuary in Florida, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bok_Tower_Gardens",
-      "notability": 48
-    },
-    {
       "id": "florida-cathedral-basilica-of-st-augustine",
       "name": "Cathedral Basilica of St. Augustine",
       "built": 1797,
@@ -186,125 +125,24 @@
       "notability": 50
     },
     {
-      "id": "florida-espn-wide-world-of-sports-complex",
-      "name": "ESPN Wide World of Sports Complex",
-      "built": 1997,
-      "yearDisplay": "1997",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 28.337083,
-      "lng": -81.556,
-      "location": "Florida, South",
-      "condition": "Sports complex in Walt Disney World",
-      "summary": "ESPN Wide World of Sports Complex — Sports complex in Walt Disney World, Florida.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/ESPN_Wide_World_of_Sports_Complex",
-      "notability": 50
-    },
-    {
-      "id": "florida-everbank-field",
-      "name": "EverBank Field",
-      "aliases": "EverBank Stadium",
-      "built": 1995,
-      "yearDisplay": "1995",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 30.323889,
-      "lng": -81.6375,
-      "location": "Florida, South",
-      "condition": "Home venue of Jacksonville Jaguars",
-      "summary": "EverBank Field — Home venue of Jacksonville Jaguars in Florida.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/EverBank_Stadium",
-      "notability": 67
-    },
-    {
-      "id": "florida-inter-miami-cf-stadium",
-      "name": "Inter Miami CF Stadium",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 26.193056,
-      "lng": -80.161111,
-      "location": "Florida, South",
-      "condition": "Soccer stadium in Fort Lauderdale, Florida, USA",
-      "summary": "Inter Miami CF Stadium — Soccer stadium in Fort Lauderdale, Florida, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inter_Miami_CF_Stadium",
-      "notability": 55
-    },
-    {
-      "id": "florida-inter-co-stadium",
-      "name": "Inter&Co Stadium",
-      "built": 2017,
-      "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 28.541065,
-      "lng": -81.389035,
-      "location": "Florida, South",
-      "condition": "Soccer stadium in Orlando, Florida, USA",
-      "summary": "Inter&Co Stadium — Soccer stadium in Orlando, Florida, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inter.co_Stadium",
-      "notability": 61
-    },
-    {
-      "id": "florida-magic-kingdom",
-      "name": "Magic Kingdom",
-      "built": 1971,
-      "yearDisplay": "1971",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 28.418611,
-      "lng": -81.581111,
-      "location": "Florida, South",
-      "condition": "Theme park at Walt Disney World Resort in Florida",
-      "summary": "Magic Kingdom — Theme park at Walt Disney World Resort in Florida.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magic_Kingdom",
-      "notability": 70
-    },
-    {
-      "id": "florida-mar-a-lago",
-      "name": "Mar-a-Lago",
-      "built": 1927,
-      "yearDisplay": "1924–1927",
+      "id": "florida-florida-state-capitol",
+      "name": "Florida State Capitol",
+      "built": 1845,
+      "yearDisplay": "1845",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
-        "attraction"
+        "historic"
       ],
-      "era": "industrial",
-      "lat": 26.677044,
-      "lng": -80.037128,
+      "era": "frontier",
+      "lat": 30.438056,
+      "lng": -84.281389,
       "location": "Florida, South",
-      "condition": "Resort and National Historic Landmark in Palm Beach, Florida, United States of America",
-      "summary": "Mar-a-Lago — Resort and National Historic Landmark in Palm Beach, Florida, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mar-a-Lago",
-      "notability": 91
+      "condition": "State capitol building of the U.S. state of Florida",
+      "summary": "Florida State Capitol — State capitol building of the U.S. state of Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Florida_State_Capitol",
+      "notability": 54
     },
     {
       "id": "florida-miami-international-autodrome",
@@ -325,107 +163,6 @@
       "summary": "Miami International Autodrome — Formula One track in Miami Gardens, Florida.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Miami_International_Autodrome",
       "notability": 68
-    },
-    {
-      "id": "florida-nu-stadium",
-      "name": "Nu Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 25.7931,
-      "lng": -80.259,
-      "location": "Florida, South",
-      "condition": "Soccer stadium in Miami, Florida, United States",
-      "summary": "Nu Stadium — Soccer stadium in Miami, Florida, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nu_Stadium",
-      "notability": 57
-    },
-    {
-      "id": "florida-raymond-james-stadium",
-      "name": "Raymond James Stadium",
-      "built": 1998,
-      "yearDisplay": "1998",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 27.975833,
-      "lng": -82.503333,
-      "location": "Florida, South",
-      "condition": "American football stadium in Tampa, Florida",
-      "summary": "Raymond James Stadium — American football stadium in Tampa, Florida.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raymond_James_Stadium",
-      "notability": 68
-    },
-    {
-      "id": "florida-sebring-international-raceway",
-      "name": "Sebring International Raceway",
-      "built": 1950,
-      "yearDisplay": "1950",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 27.4547,
-      "lng": -81.3483,
-      "location": "Florida, South",
-      "condition": "Motorsport track in the United States",
-      "summary": "Sebring International Raceway — Motorsport track in Florida, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sebring_International_Raceway",
-      "notability": 63
-    },
-    {
-      "id": "florida-tropicana-field",
-      "name": "Tropicana Field",
-      "built": 1990,
-      "yearDisplay": "1990",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 27.768333,
-      "lng": -82.653333,
-      "location": "Florida, South",
-      "condition": "Stadium in St. Petersburg, Florida",
-      "summary": "Tropicana Field — Stadium in St. Petersburg, Florida.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tropicana_Field",
-      "notability": 64
-    },
-    {
-      "id": "florida-universal-s-islands-of-adventure",
-      "name": "Universal's Islands of Adventure",
-      "aliases": "Universal Islands of Adventure",
-      "built": 1999,
-      "yearDisplay": "1999",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 28.471667,
-      "lng": -81.471389,
-      "location": "Florida, South",
-      "condition": "Theme park, part of Universal Orlando Resort",
-      "summary": "Universal's Islands of Adventure — Theme park, part of Universal Orlando Resort in Florida.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_Islands_of_Adventure",
-      "notability": 54
     },
     {
       "id": "florida-windover-archaeological-site",
@@ -511,6 +248,26 @@
       "notability": 50
     },
     {
+      "id": "florida-mar-a-lago",
+      "name": "Mar-a-Lago",
+      "built": 1927,
+      "yearDisplay": "1924–1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 26.677044,
+      "lng": -80.037128,
+      "location": "Florida, South",
+      "condition": "Resort and National Historic Landmark in Palm Beach, Florida, United States of America",
+      "summary": "Mar-a-Lago — Resort and National Historic Landmark in Palm Beach, Florida, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mar-a-Lago",
+      "notability": 91
+    },
+    {
       "id": "florida-john-and-mable-ringling-museum-of-art",
       "name": "John and Mable Ringling Museum of Art",
       "built": 1927,
@@ -528,6 +285,27 @@
       "condition": "Art museum in Sarasota, Florida",
       "summary": "John and Mable Ringling Museum of Art — Art museum in Sarasota, Florida.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/John_and_Mable_Ringling_Museum_of_Art",
+      "notability": 48
+    },
+    {
+      "id": "florida-bok-tower-gardens",
+      "name": "Bok Tower Gardens",
+      "built": 1928,
+      "yearDisplay": "1924–1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 27.935333,
+      "lng": -81.5775,
+      "location": "Florida, South",
+      "condition": "Garden and bird sanctuary in Florida, United States",
+      "summary": "Bok Tower Gardens — Garden and bird sanctuary in Florida, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bok_Tower_Gardens",
       "notability": 48
     },
     {
@@ -569,6 +347,26 @@
       "summary": "Everglades National Park — UNESCO World Heritage Site · One-and-a-half million acres in Florida (US) managed by the National Park Service.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Everglades_National_Park",
       "notability": 136
+    },
+    {
+      "id": "florida-sebring-international-raceway",
+      "name": "Sebring International Raceway",
+      "built": 1950,
+      "yearDisplay": "1950",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 27.4547,
+      "lng": -81.3483,
+      "location": "Florida, South",
+      "condition": "Motorsport track in the United States",
+      "summary": "Sebring International Raceway — Motorsport track in Florida, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sebring_International_Raceway",
+      "notability": 63
     },
     {
       "id": "florida-britton-hill",
@@ -711,6 +509,26 @@
       "summary": "Vehicle Assembly Building — Building used by NASA to assemble rockets at the Kennedy Space Center, Florida.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vehicle_Assembly_Building",
       "notability": 71
+    },
+    {
+      "id": "florida-magic-kingdom",
+      "name": "Magic Kingdom",
+      "built": 1971,
+      "yearDisplay": "1971",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.418611,
+      "lng": -81.581111,
+      "location": "Florida, South",
+      "condition": "Theme park at Walt Disney World Resort in Florida",
+      "summary": "Magic Kingdom — Theme park at Walt Disney World Resort in Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Magic_Kingdom",
+      "notability": 70
     },
     {
       "id": "florida-walt-disney-world-resort",
@@ -891,6 +709,26 @@
       "notability": 67
     },
     {
+      "id": "florida-tropicana-field",
+      "name": "Tropicana Field",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 27.768333,
+      "lng": -82.653333,
+      "location": "Florida, South",
+      "condition": "Stadium in St. Petersburg, Florida",
+      "summary": "Tropicana Field — Stadium in St. Petersburg, Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tropicana_Field",
+      "notability": 64
+    },
+    {
       "id": "florida-universal-orlando-resort",
       "name": "Universal Orlando Resort",
       "built": 1990,
@@ -951,6 +789,27 @@
       "notability": 48
     },
     {
+      "id": "florida-everbank-field",
+      "name": "EverBank Field",
+      "aliases": "EverBank Stadium",
+      "built": 1995,
+      "yearDisplay": "1995",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 30.323889,
+      "lng": -81.6375,
+      "location": "Florida, South",
+      "condition": "Home venue of Jacksonville Jaguars",
+      "summary": "EverBank Field — Home venue of Jacksonville Jaguars in Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/EverBank_Stadium",
+      "notability": 67
+    },
+    {
       "id": "florida-benchmark-international-arena",
       "name": "Benchmark International Arena",
       "built": 1996,
@@ -971,6 +830,66 @@
       "notability": 66
     },
     {
+      "id": "florida-espn-wide-world-of-sports-complex",
+      "name": "ESPN Wide World of Sports Complex",
+      "built": 1997,
+      "yearDisplay": "1997",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.337083,
+      "lng": -81.556,
+      "location": "Florida, South",
+      "condition": "Sports complex in Walt Disney World",
+      "summary": "ESPN Wide World of Sports Complex — Sports complex in Walt Disney World, Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ESPN_Wide_World_of_Sports_Complex",
+      "notability": 50
+    },
+    {
+      "id": "florida-amerant-bank-arena",
+      "name": "Amerant Bank Arena",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 26.158333,
+      "lng": -80.325556,
+      "location": "Florida, South",
+      "condition": "Indoor arena in Sunrise, Florida, USA",
+      "summary": "Amerant Bank Arena — Indoor arena in Sunrise, Florida, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Amerant_Bank_Arena",
+      "notability": 67
+    },
+    {
+      "id": "florida-raymond-james-stadium",
+      "name": "Raymond James Stadium",
+      "built": 1998,
+      "yearDisplay": "1998",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 27.975833,
+      "lng": -82.503333,
+      "location": "Florida, South",
+      "condition": "American football stadium in Tampa, Florida",
+      "summary": "Raymond James Stadium — American football stadium in Tampa, Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raymond_James_Stadium",
+      "notability": 68
+    },
+    {
       "id": "florida-disney-s-animal-kingdom",
       "name": "Disney's Animal Kingdom",
       "built": 1998,
@@ -989,6 +908,27 @@
       "summary": "Disney's Animal Kingdom — Theme park at Walt Disney World, Florida.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Disney's_Animal_Kingdom",
       "notability": 65
+    },
+    {
+      "id": "florida-universal-s-islands-of-adventure",
+      "name": "Universal's Islands of Adventure",
+      "aliases": "Universal Islands of Adventure",
+      "built": 1999,
+      "yearDisplay": "1999",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.471667,
+      "lng": -81.471389,
+      "location": "Florida, South",
+      "condition": "Theme park, part of Universal Orlando Resort",
+      "summary": "Universal's Islands of Adventure — Theme park, part of Universal Orlando Resort in Florida.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_Islands_of_Adventure",
+      "notability": 54
     },
     {
       "id": "florida-kaseya-center",
@@ -1051,6 +991,46 @@
       "notability": 59
     },
     {
+      "id": "florida-inter-co-stadium",
+      "name": "Inter&Co Stadium",
+      "built": 2017,
+      "yearDisplay": "2017",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 28.541065,
+      "lng": -81.389035,
+      "location": "Florida, South",
+      "condition": "Soccer stadium in Orlando, Florida, USA",
+      "summary": "Inter&Co Stadium — Soccer stadium in Orlando, Florida, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inter.co_Stadium",
+      "notability": 61
+    },
+    {
+      "id": "florida-inter-miami-cf-stadium",
+      "name": "Inter Miami CF Stadium",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 26.193056,
+      "lng": -80.161111,
+      "location": "Florida, South",
+      "condition": "Soccer stadium in Fort Lauderdale, Florida, USA",
+      "summary": "Inter Miami CF Stadium — Soccer stadium in Fort Lauderdale, Florida, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Inter_Miami_CF_Stadium",
+      "notability": 55
+    },
+    {
       "id": "florida-universal-epic-universe",
       "name": "Universal Epic Universe",
       "built": 2025,
@@ -1069,6 +1049,26 @@
       "summary": "Universal Epic Universe — Theme park in Orlando, Florida.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Universal_Epic_Universe",
       "notability": 53
+    },
+    {
+      "id": "florida-nu-stadium",
+      "name": "Nu Stadium",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.7931,
+      "lng": -80.259,
+      "location": "Florida, South",
+      "condition": "Soccer stadium in Miami, Florida, United States",
+      "summary": "Nu Stadium — Soccer stadium in Miami, Florida, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nu_Stadium",
+      "notability": 57
     }
   ]
 }

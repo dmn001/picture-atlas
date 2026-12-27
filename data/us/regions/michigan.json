@@ -63,24 +63,44 @@
   ],
   "landmarks": [
     {
-      "id": "michigan-mariners-church",
-      "name": "Mariners' Church",
-      "built": 1849,
-      "yearDisplay": "1849",
+      "id": "michigan-fort-michilimackinac",
+      "name": "Fort Michilimackinac",
+      "built": 1715,
+      "yearDisplay": "1715",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "colonial",
+      "lat": 45.786667,
+      "lng": -84.735978,
+      "location": "Michigan, Midwest",
+      "condition": "Fort on the south side of the straits",
+      "summary": "Fort Michilimackinac — Fort on the south side of the straits in Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Michilimackinac",
+      "notability": 49
+    },
+    {
+      "id": "michigan-michigan-state-prison",
+      "name": "Michigan State Prison",
+      "built": 1842,
+      "yearDisplay": "1842",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
       "themes": [
         "historic"
       ],
       "era": "frontier",
-      "lat": 42.329425,
-      "lng": -83.042042,
+      "lat": 42.2575,
+      "lng": -84.405833,
       "location": "Michigan, Midwest",
-      "condition": "Anglican church in Detroit, Michigan, USA",
-      "summary": "Mariners' Church — Anglican church in Detroit, Michigan, USA.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariners'_Church",
-      "notability": 52
+      "condition": "Former prison in Jackson, Michigan",
+      "summary": "Michigan State Prison — Former prison in Jackson, Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michigan_State_Prison",
+      "notability": 40
     },
     {
       "id": "michigan-belle-isle-park",
@@ -104,193 +124,10 @@
       "notability": 50
     },
     {
-      "id": "michigan-fort-michilimackinac",
-      "name": "Fort Michilimackinac",
-      "built": 1715,
-      "yearDisplay": "1715",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "colonial",
-      "lat": 45.786667,
-      "lng": -84.735978,
-      "location": "Michigan, Midwest",
-      "condition": "Fort on the south side of the straits",
-      "summary": "Fort Michilimackinac — Fort on the south side of the straits in Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Michilimackinac",
-      "notability": 49
-    },
-    {
-      "id": "michigan-grand-hotel",
-      "name": "Grand Hotel",
-      "built": 1887,
-      "yearDisplay": "1887",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 45.851111,
-      "lng": -84.625833,
-      "location": "Michigan, Midwest",
-      "condition": "Historic hotel on Mackinac Island, Michigan",
-      "summary": "Grand Hotel — Historic hotel on Mackinac Island, Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Hotel_(Mackinac_Island)",
-      "notability": 49
-    },
-    {
-      "id": "michigan-hudson-s-site-development",
-      "name": "Hudson's Site Development",
-      "aliases": "Hudson's Detroit",
-      "built": 2025,
-      "yearDisplay": "2025",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 42.33389,
-      "lng": -83.04809,
-      "location": "Michigan, Midwest",
-      "condition": "Mixed-use skyscraper development in Downtown Detroit",
-      "summary": "Hudson's Site Development — Mixed-use skyscraper development in Downtown Detroit, Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hudson's_Detroit",
-      "notability": 40
-    },
-    {
-      "id": "michigan-michigan-international-speedway",
-      "name": "Michigan International Speedway",
-      "built": 1968,
-      "yearDisplay": "1968",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 42.0663,
-      "lng": -84.241439,
-      "location": "Michigan, Midwest",
-      "condition": "Motorsport track in the United States",
-      "summary": "Michigan International Speedway — Motorsport track in Michigan, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michigan_International_Speedway",
-      "notability": 45
-    },
-    {
-      "id": "michigan-michigan-stadium",
-      "name": "Michigan Stadium",
-      "built": 1927,
-      "yearDisplay": "1927",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 42.265833,
-      "lng": -83.748611,
-      "location": "Michigan, Midwest",
-      "condition": "American football stadium in Ann Arbor, Michigan: home of the Michigan Wolverines football team",
-      "summary": "Michigan Stadium — American football stadium in Ann Arbor, Michigan: home of the Michigan Wolverines football team.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michigan_Stadium",
-      "notability": 70
-    },
-    {
-      "id": "michigan-michigan-state-prison",
-      "name": "Michigan State Prison",
-      "built": 1842,
-      "yearDisplay": "1842",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 42.2575,
-      "lng": -84.405833,
-      "location": "Michigan, Midwest",
-      "condition": "Former prison in Jackson, Michigan",
-      "summary": "Michigan State Prison — Former prison in Jackson, Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michigan_State_Prison",
-      "notability": 40
-    },
-    {
-      "id": "michigan-milwaukee-clipper",
-      "name": "Milwaukee Clipper",
-      "aliases": "SS Milwaukee Clipper",
-      "built": 1904,
-      "yearDisplay": "1904",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 43.221944,
-      "lng": -86.295833,
-      "location": "Michigan, Midwest",
-      "condition": "Car transport ship",
-      "summary": "Milwaukee Clipper — Car transport ship in Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Milwaukee_Clipper",
-      "notability": 43
-    },
-    {
-      "id": "michigan-ss-city-of-milwaukee",
-      "name": "SS City of Milwaukee",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 44.259444,
-      "lng": -86.315,
-      "location": "Michigan, Midwest",
-      "condition": "Great Lakes railroad car ferry",
-      "summary": "SS City of Milwaukee — Great Lakes railroad car ferry in Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_City_of_Milwaukee",
-      "notability": 41
-    },
-    {
-      "id": "michigan-ss-kamloops",
-      "name": "SS Kamloops",
-      "built": 1924,
-      "yearDisplay": "1924",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 48.085,
-      "lng": -88.764722,
-      "location": "Michigan, Midwest",
-      "condition": "Lake freighter of Canada Steamship Lines",
-      "summary": "SS Kamloops — Lake freighter of Canada Steamship Lines in Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Kamloops",
-      "notability": 47
-    },
-    {
-      "id": "michigan-ste-anne-de-detroit-catholic-church",
-      "name": "Ste. Anne de Detroit Catholic Church",
-      "aliases": "Basilica of Sainte Anne de Détroit",
-      "built": 1887,
-      "yearDisplay": "1886–1887",
+      "id": "michigan-mariners-church",
+      "name": "Mariners' Church",
+      "built": 1849,
+      "yearDisplay": "1849",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -298,55 +135,13 @@
         "historic"
       ],
       "era": "frontier",
-      "lat": 42.320833,
-      "lng": -83.076667,
+      "lat": 42.329425,
+      "lng": -83.042042,
       "location": "Michigan, Midwest",
-      "condition": "Church building in Detroit, United States of America",
-      "summary": "Ste. Anne de Detroit Catholic Church — Church building in Detroit, Michigan, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Sainte_Anne_de_Détroit",
-      "notability": 45
-    },
-    {
-      "id": "michigan-uss-edson",
-      "name": "USS Edson",
-      "built": 1958,
-      "yearDisplay": "1958",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 43.6139,
-      "lng": -83.8689,
-      "location": "Michigan, Midwest",
-      "condition": "1958 Forrest Sherman-class destroyer",
-      "summary": "USS Edson — 1958 Forrest Sherman-class destroyer in Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Edson",
-      "notability": 48
-    },
-    {
-      "id": "michigan-uss-silversides",
-      "name": "USS Silversides",
-      "built": 1941,
-      "yearDisplay": "1941",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 43.23,
-      "lng": -86.332778,
-      "location": "Michigan, Midwest",
-      "condition": "1941 Gato-class submarine",
-      "summary": "USS Silversides — 1941 Gato-class submarine in Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Silversides_(SS-236)",
-      "notability": 56
+      "condition": "Anglican church in Detroit, Michigan, USA",
+      "summary": "Mariners' Church — Anglican church in Detroit, Michigan, USA.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mariners'_Church",
+      "notability": 52
     },
     {
       "id": "michigan-whitefish-point-light",
@@ -430,6 +225,47 @@
       "notability": 67
     },
     {
+      "id": "michigan-grand-hotel",
+      "name": "Grand Hotel",
+      "built": 1887,
+      "yearDisplay": "1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 45.851111,
+      "lng": -84.625833,
+      "location": "Michigan, Midwest",
+      "condition": "Historic hotel on Mackinac Island, Michigan",
+      "summary": "Grand Hotel — Historic hotel on Mackinac Island, Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Hotel_(Mackinac_Island)",
+      "notability": 49
+    },
+    {
+      "id": "michigan-ste-anne-de-detroit-catholic-church",
+      "name": "Ste. Anne de Detroit Catholic Church",
+      "aliases": "Basilica of Sainte Anne de Détroit",
+      "built": 1887,
+      "yearDisplay": "1886–1887",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 42.320833,
+      "lng": -83.076667,
+      "location": "Michigan, Midwest",
+      "condition": "Church building in Detroit, United States of America",
+      "summary": "Ste. Anne de Detroit Catholic Church — Church building in Detroit, Michigan, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Sainte_Anne_de_Détroit",
+      "notability": 45
+    },
+    {
       "id": "michigan-ernest-hemingway-cottage",
       "name": "Ernest Hemingway Cottage",
       "built": 1900,
@@ -447,6 +283,28 @@
       "condition": "Boyhood summer home of author Ernest Hemingway, on Walloon Lake in Michigan",
       "summary": "Ernest Hemingway Cottage — Boyhood summer home of author Ernest Hemingway, on Walloon Lake in Michigan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ernest_Hemingway_Cottage",
+      "notability": 43
+    },
+    {
+      "id": "michigan-milwaukee-clipper",
+      "name": "Milwaukee Clipper",
+      "aliases": "SS Milwaukee Clipper",
+      "built": 1904,
+      "yearDisplay": "1904",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.221944,
+      "lng": -86.295833,
+      "location": "Michigan, Midwest",
+      "condition": "Car transport ship",
+      "summary": "Milwaukee Clipper — Car transport ship in Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Milwaukee_Clipper",
       "notability": 43
     },
     {
@@ -549,6 +407,46 @@
       "summary": "Detroit Masonic Temple — Masonic building in Detroit, Michigan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Detroit_Masonic_Temple",
       "notability": 51
+    },
+    {
+      "id": "michigan-ss-kamloops",
+      "name": "SS Kamloops",
+      "built": 1924,
+      "yearDisplay": "1924",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 48.085,
+      "lng": -88.764722,
+      "location": "Michigan, Midwest",
+      "condition": "Lake freighter of Canada Steamship Lines",
+      "summary": "SS Kamloops — Lake freighter of Canada Steamship Lines in Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Kamloops",
+      "notability": 47
+    },
+    {
+      "id": "michigan-michigan-stadium",
+      "name": "Michigan Stadium",
+      "built": 1927,
+      "yearDisplay": "1927",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 42.265833,
+      "lng": -83.748611,
+      "location": "Michigan, Midwest",
+      "condition": "American football stadium in Ann Arbor, Michigan: home of the Michigan Wolverines football team",
+      "summary": "Michigan Stadium — American football stadium in Ann Arbor, Michigan: home of the Michigan Wolverines football team.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michigan_Stadium",
+      "notability": 70
     },
     {
       "id": "michigan-detroit-zoo",
@@ -710,6 +608,45 @@
       "notability": 62
     },
     {
+      "id": "michigan-ss-city-of-milwaukee",
+      "name": "SS City of Milwaukee",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 44.259444,
+      "lng": -86.315,
+      "location": "Michigan, Midwest",
+      "condition": "Great Lakes railroad car ferry",
+      "summary": "SS City of Milwaukee — Great Lakes railroad car ferry in Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_City_of_Milwaukee",
+      "notability": 41
+    },
+    {
+      "id": "michigan-blue-water-bridge",
+      "name": "Blue Water Bridge",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 42.998611,
+      "lng": -82.423611,
+      "location": "Michigan, Midwest",
+      "condition": "Bridge across the St. Clair River, connecting Port Huron, Michigan and Sarnia, Ontario",
+      "summary": "Blue Water Bridge — Bridge across the St. Clair River, connecting Port Huron, Michigan and Sarnia, Ontario.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Water_Bridge",
+      "notability": 43
+    },
+    {
       "id": "michigan-isle-royale-national-park",
       "name": "Isle Royale National Park",
       "built": 1940,
@@ -728,6 +665,27 @@
       "summary": "Isle Royale National Park — United States National Park on Isle Royale in the Upper Peninsula of Michigan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Isle_Royale_National_Park",
       "notability": 69
+    },
+    {
+      "id": "michigan-uss-silversides",
+      "name": "USS Silversides",
+      "built": 1941,
+      "yearDisplay": "1941",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.23,
+      "lng": -86.332778,
+      "location": "Michigan, Midwest",
+      "condition": "1941 Gato-class submarine",
+      "summary": "USS Silversides — 1941 Gato-class submarine in Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Silversides_(SS-236)",
+      "notability": 56
     },
     {
       "id": "michigan-birwood-wall",
@@ -851,6 +809,27 @@
       "notability": 73
     },
     {
+      "id": "michigan-uss-edson",
+      "name": "USS Edson",
+      "built": 1958,
+      "yearDisplay": "1958",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 43.6139,
+      "lng": -83.8689,
+      "location": "Michigan, Midwest",
+      "condition": "1958 Forrest Sherman-class destroyer",
+      "summary": "USS Edson — 1958 Forrest Sherman-class destroyer in Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Edson",
+      "notability": 48
+    },
+    {
       "id": "michigan-huntington-place",
       "name": "Huntington Place",
       "built": 1960,
@@ -871,22 +850,24 @@
       "notability": 45
     },
     {
-      "id": "michigan-islamic-center-of-america",
-      "name": "Islamic Center of America",
-      "built": 2005,
-      "yearDisplay": "1963–2005",
+      "id": "michigan-michigan-international-speedway",
+      "name": "Michigan International Speedway",
+      "built": 1968,
+      "yearDisplay": "1968",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "themes": [],
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
-      "lat": 42.3301,
-      "lng": -83.2296,
+      "lat": 42.0663,
+      "lng": -84.241439,
       "location": "Michigan, Midwest",
-      "condition": "Mosque",
-      "summary": "Islamic Center of America — Mosque in Michigan.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Islamic_Center_of_America",
-      "notability": 54
+      "condition": "Motorsport track in the United States",
+      "summary": "Michigan International Speedway — Motorsport track in Michigan, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Michigan_International_Speedway",
+      "notability": 45
     },
     {
       "id": "michigan-renaissance-center",
@@ -965,24 +946,6 @@
       "notability": 44
     },
     {
-      "id": "michigan-blue-water-bridge",
-      "name": "Blue Water Bridge",
-      "built": 1938,
-      "yearDisplay": "1938",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 42.998611,
-      "lng": -82.423611,
-      "location": "Michigan, Midwest",
-      "condition": "Bridge across the St. Clair River, connecting Port Huron, Michigan and Sarnia, Ontario",
-      "summary": "Blue Water Bridge — Bridge across the St. Clair River, connecting Port Huron, Michigan and Sarnia, Ontario.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Water_Bridge",
-      "notability": 43
-    },
-    {
       "id": "michigan-comerica-park",
       "name": "Comerica Park",
       "built": 2000,
@@ -1023,6 +986,24 @@
       "notability": 72
     },
     {
+      "id": "michigan-islamic-center-of-america",
+      "name": "Islamic Center of America",
+      "built": 2005,
+      "yearDisplay": "1963–2005",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 42.3301,
+      "lng": -83.2296,
+      "location": "Michigan, Midwest",
+      "condition": "Mosque",
+      "summary": "Islamic Center of America — Mosque in Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Islamic_Center_of_America",
+      "notability": 54
+    },
+    {
       "id": "michigan-little-caesars-arena",
       "name": "Little Caesars Arena",
       "built": 2017,
@@ -1043,10 +1024,29 @@
       "notability": 68
     },
     {
+      "id": "michigan-hudson-s-site-development",
+      "name": "Hudson's Site Development",
+      "aliases": "Hudson's Detroit",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 42.33389,
+      "lng": -83.04809,
+      "location": "Michigan, Midwest",
+      "condition": "Mixed-use skyscraper development in Downtown Detroit",
+      "summary": "Hudson's Site Development — Mixed-use skyscraper development in Downtown Detroit, Michigan.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hudson's_Detroit",
+      "notability": 40
+    },
+    {
       "id": "michigan-gordie-howe-international-bridge",
       "name": "Gordie Howe International Bridge",
-      "built": 2018,
-      "yearDisplay": "2018",
+      "built": 2026,
+      "yearDisplay": "2026",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

@@ -2,7 +2,7 @@
   "slug": "west-dunbartonshire",
   "name": "West Dunbartonshire",
   "nation": "Scotland",
-  "tagline": "Scotland · 18 Notable Landmarks",
+  "tagline": "Scotland · 19 Notable Landmarks",
   "description": "Explore 2 historic and modern landmarks across West Dunbartonshire, Scotland, in 3D terrain.",
   "bbox": [
     -4.65991,
@@ -246,26 +246,6 @@
       "notability": 21
     },
     {
-      "id": "west-dunbartonshire-overtoun-bridge",
-      "name": "Overtoun Bridge",
-      "built": 1895,
-      "yearDisplay": "1895",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "victorian",
-      "lat": 55.952694,
-      "lng": -4.525333,
-      "location": "West Dunbartonshire, Scotland",
-      "condition": "Road bridge in West Dunbartonshire, Scotland, UK, carries an estate driveway across Overtoun Burn",
-      "summary": "Overtoun Bridge — Road bridge in West Dunbartonshire, Scotland, UK, carries an estate driveway across Overtoun Burn.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Overtoun_Bridge",
-      "notability": 52
-    },
-    {
       "id": "west-dunbartonshire-tullichewan-castle",
       "name": "Tullichewan Castle",
       "built": 1850,
@@ -348,6 +328,26 @@
       "notability": 21
     },
     {
+      "id": "west-dunbartonshire-overtoun-bridge",
+      "name": "Overtoun Bridge",
+      "built": 1895,
+      "yearDisplay": "1895",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "victorian",
+      "lat": 55.952694,
+      "lng": -4.525333,
+      "location": "West Dunbartonshire, Scotland",
+      "condition": "Road bridge in West Dunbartonshire, Scotland, UK, carries an estate driveway across Overtoun Burn",
+      "summary": "Overtoun Bridge — Road bridge in West Dunbartonshire, Scotland, UK, carries an estate driveway across Overtoun Burn.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Overtoun_Bridge",
+      "notability": 52
+    },
+    {
       "id": "west-dunbartonshire-duncolm",
       "name": "Duncolm",
       "built": 1950,
@@ -427,6 +427,24 @@
       "summary": "Dumbarton Football Stadium — Association football stadium with a single stand, in Dumbarton, Scotland, UK, opened 2000.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Rock,_Dumbarton",
       "notability": 35
+    },
+    {
+      "id": "west-dunbartonshire-renfrew-bridge",
+      "name": "Renfrew Bridge",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 55.88914,
+      "lng": -4.39289,
+      "location": "West Dunbartonshire, Scotland",
+      "condition": "Bridge in Renfrewshrie, Scotland",
+      "summary": "Renfrew Bridge — Bridge in Renfrewshrie, West Dunbartonshire, Scotland.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Renfrew_Bridge",
+      "notability": 30
     }
   ]
 }

@@ -2,7 +2,7 @@
   "slug": "bihar",
   "name": "Bihar",
   "nation": "East India",
-  "tagline": "East India · 47 Notable Landmarks",
+  "tagline": "East India · 48 Notable Landmarks",
   "bbox": [
     83.323,
     24.3017,
@@ -937,6 +937,24 @@
       "aliases": "Nitish Setu",
       "location": "Bihar, East India",
       "summary": "Kacchi Dargah-Bidupur Bridge — Bridge in Bihar, India."
+    },
+    {
+      "id": "bihar-purnia-airport",
+      "name": "Purnia Airport",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 25.75972,
+      "lng": 87.41,
+      "location": "Bihar, East India",
+      "condition": "Domestic airport in Purnea, Bihar, India",
+      "summary": "Purnia Airport — Domestic airport in Purnea, Bihar, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Purnia_Airport",
+      "notability": 48
     },
     {
       "id": "bihar-virat-angkor-wat-ram-mandir",

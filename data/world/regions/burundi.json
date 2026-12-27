@@ -63,24 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "burundi-akanyaru-multipurpose-dam",
-      "name": "Akanyaru Multipurpose Dam",
-      "built": 2025,
-      "yearDisplay": "2025",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -2.623611,
-      "lng": 29.930833,
-      "location": "Burundi, Africa",
-      "condition": "Multipurpose dam in Burundi and Rwanda",
-      "summary": "Akanyaru Multipurpose Dam — Multipurpose dam in Burundi and Rwanda.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akanyaru_Multipurpose_Dam",
-      "notability": 15
-    },
-    {
       "id": "burundi-christ-the-king-cathedral",
       "name": "Christ the King Cathedral",
       "aliases": "Christ the King Cathedral, Gitega",
@@ -520,6 +502,26 @@
       "summary": "Ruvubu National Park — National park in Burundi.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruvubu_National_Park",
       "notability": 42
+    },
+    {
+      "id": "burundi-akanyaru-multipurpose-dam",
+      "name": "Akanyaru Multipurpose Dam",
+      "built": 2040,
+      "yearDisplay": "Planned",
+      "ruinedYear": null,
+      "status": "planned",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -2.623611,
+      "lng": 29.930833,
+      "location": "Burundi, Africa",
+      "condition": "Multipurpose dam in Burundi and Rwanda",
+      "summary": "Akanyaru Multipurpose Dam — Multipurpose dam in Burundi and Rwanda.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Akanyaru_Multipurpose_Dam",
+      "notability": 15
     }
   ]
 }

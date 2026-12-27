@@ -2,7 +2,7 @@
   "slug": "jakarta",
   "name": "Jakarta",
   "nation": "Java",
-  "tagline": "Java · 42 Notable Landmarks",
+  "tagline": "Java · 43 Notable Landmarks",
   "bbox": [
     106.6841,
     -6.3815,
@@ -802,6 +802,24 @@
       ],
       "location": "Jakarta, Java",
       "summary": "Jakarta International e-Prix Circuit — Street circuit in Ancol, North Jakarta, Indonesia, built for Formula E."
+    },
+    {
+      "id": "jakarta-menara-jakarta-at-kemayoran",
+      "name": "Menara Jakarta at Kemayoran",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -6.14814,
+      "lng": 106.84625,
+      "location": "Jakarta, Java",
+      "condition": "Hotel, Commercial offices, Residential in Jakarta, Indonesia",
+      "summary": "Menara Jakarta at Kemayoran — Hotel, Commercial offices, Residential in Jakarta, Indonesia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Menara_Jakarta_at_Kemayoran",
+      "notability": 28
     },
     {
       "id": "jakarta-indonesia-1-tower",

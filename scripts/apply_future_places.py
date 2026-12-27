@@ -1,4 +1,5 @@
-"""Put the places in data/future-places.json into every atlas: what is being built now, and should be ready in the next ten years.
+"""Put the places in data/future-places.json into every atlas: what is being built now, and should be ready in the next ten years,
+and what opened lately.
 
 Each entry has the title of the Wikipedia article and what is known about it:
 
@@ -6,10 +7,10 @@ Each entry has the title of the Wikipedia article and what is known about it:
               and "open" once it is ready: with its year it is then a place like any other
     year      when it should be ready. Left out if nobody says
     text      what the atlas shows for the year, if not "Expected 2031": "Expected 2036-2039"
-    name, at, description, category, notability   for a place that is not in the atlas yet
+    name, at, description, category, notability, themes   for a place that is not in the atlas yet
 
 With "moved", which scripts/build_routes.py adds, the pin goes to "at" also for a place that the atlas has. Else a place
-that the atlas has keeps its name, location and description; with "renamed" it gets the name given here, where the atlas
+that the atlas has keeps its name, location and description (unless "redescribed"); with "renamed" it gets the name given here, where the atlas
 had that of an earlier plan. New ones go to the region that they are in: the best known
 to its main places, the others to the lesser ones. Railways and roads have one pin, at a station or on the route.
 
@@ -84,15 +85,22 @@ def updated(place: dict, entry: dict, atlas: str, region: str) -> dict:
         if "summary" in place:
             new["summary"] = summary(new["name"], place_text(place["condition"], region, atlas))
     # "Proposed skyscraper in Dubai" next to "Under construction" would contradict itself
-    if entry["status"] == "building" and (text := without_plans(place["condition"])) != place["condition"]:
+    text = place["condition"]
+    if entry.get("redescribed"):
+        text = entry["description"]
+    elif entry["status"] in ("building", "open"):
+        text = without_plans(text, entry["status"] == "open")
+    if text != place["condition"]:
         new["condition"] = text
         if "summary" in place:
             new["summary"] = summary(new["name"], place_text(text, region, atlas))
     return new
 
 
-def without_plans(text: str) -> str:
+def without_plans(text: str, ready: bool = False) -> str:
     text = re.sub(r"^(an? )?(proposed|planned|future|upcoming|approved) ", "", text, flags=re.I)
+    if ready:
+        text = re.sub(r" ?\b(under[- ]construction|being built)\b(?= )", "", text, flags=re.I).strip()
     return text[:1].upper() + text[1:]
 
 
@@ -157,9 +165,9 @@ def main() -> None:
                 number += 1
                 place_id = f"{base}-{number}"
             ids.add(place_id)
-            condition = without_plans(tidy_condition(entry["description"]))
+            condition = without_plans(tidy_condition(entry["description"]), entry["status"] == "open")
             text = place_text(condition, names[region], slug)
-            fields = future_fields(entry, [])
+            fields = future_fields(entry, entry.get("themes") or [])
             place = {
                 "id": place_id, "name": entry["name"], "built": fields["built"], "yearDisplay": fields["yearDisplay"], "ruinedYear": None,
                 "status": fields["status"], "category": entry["category"], "themes": fields["themes"], "era": era_for_atlas(slug, fields["built"]),

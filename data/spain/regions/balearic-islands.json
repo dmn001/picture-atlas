@@ -2,7 +2,7 @@
   "slug": "balearic-islands",
   "name": "Balearic Islands",
   "nation": "Spanish Islands",
-  "tagline": "Spanish Islands · 33 Notable Landmarks",
+  "tagline": "Spanish Islands · 34 Notable Landmarks",
   "bbox": [
     1.2122,
     38.6386,
@@ -143,6 +143,48 @@
       "summary": "Bellver Castle — Castle in Mallorca, Balearic Islands, Spain."
     },
     {
+      "id": "balearic-islands-royal-palace-of-la-almudaina",
+      "name": "Royal Palace of La Almudaina",
+      "built": 1343,
+      "yearDisplay": "1343",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 39.5675,
+      "lng": 2.64722,
+      "condition": "Alcazar palace in Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_La_Almudaina",
+      "notability": 51,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Balearic Islands, Spanish Islands",
+      "summary": "Royal Palace of La Almudaina — Alcazar palace in the Balearic Islands, Spain."
+    },
+    {
+      "id": "balearic-islands-castell-de-cabrera",
+      "name": "Castell de Cabrera",
+      "built": 1350,
+      "yearDisplay": "14th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 39.152591,
+      "lng": 2.931742,
+      "condition": "Castle on Cabrera, one of the Balearic Islands in Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Cabrera",
+      "notability": 30,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Castle of Cabrera",
+      "location": "Balearic Islands, Spanish Islands",
+      "summary": "Castell de Cabrera — Castle on Cabrera, one of the Balearic Islands in Spain."
+    },
+    {
       "id": "balearic-islands-st-philip-s-castle",
       "name": "St. Philip's Castle",
       "built": 1600,
@@ -161,26 +203,6 @@
       ],
       "location": "Balearic Islands, Spanish Islands",
       "summary": "St. Philip's Castle — Menorca in the Balearic Islands, Spain."
-    },
-    {
-      "id": "balearic-islands-mola-fortress",
-      "name": "Mola Fortress",
-      "built": 1875,
-      "yearDisplay": "1849–1875",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "industrial",
-      "lat": 39.8742,
-      "lng": 4.31306,
-      "condition": "Cultural property in Mahon, Balearic Islands, Spain",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mola_Fortress",
-      "notability": 32,
-      "themes": [
-        "historic"
-      ],
-      "location": "Balearic Islands, Spanish Islands",
-      "summary": "Mola Fortress — Cultural property in Mahon, Balearic Islands, Spain."
     },
     {
       "id": "balearic-islands-cam-de-cavalls",
@@ -221,27 +243,6 @@
       ],
       "location": "Balearic Islands, Spanish Islands",
       "summary": "Capocorb Vell — Archaeological site in the Balearic Islands, Spain."
-    },
-    {
-      "id": "balearic-islands-castell-de-cabrera",
-      "name": "Castell de Cabrera",
-      "built": 1350,
-      "yearDisplay": "14th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 39.152591,
-      "lng": 2.931742,
-      "condition": "Castle on Cabrera, one of the Balearic Islands in Spain",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Cabrera",
-      "notability": 30,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Castle of Cabrera",
-      "location": "Balearic Islands, Spanish Islands",
-      "summary": "Castell de Cabrera — Castle on Cabrera, one of the Balearic Islands in Spain."
     },
     {
       "id": "balearic-islands-castle-of-santa-gueda",
@@ -286,68 +287,6 @@
       "summary": "Coves del Drach — Cave on Mallorca, Balearic Islands, Spain."
     },
     {
-      "id": "balearic-islands-estadi-municipal-de-can-misses",
-      "name": "Estadi Municipal de Can Misses",
-      "built": 1991,
-      "yearDisplay": "1991",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 38.9138,
-      "lng": 1.41511,
-      "condition": "Multi-use stadium in Ibiza, Balearic Islands, Spain",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadi_Municipal_de_Can_Misses",
-      "notability": 37,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Balearic Islands, Spanish Islands",
-      "summary": "Estadi Municipal de Can Misses — Multi-use stadium in Ibiza, Balearic Islands, Spain."
-    },
-    {
-      "id": "balearic-islands-far-de-formentor",
-      "name": "Far de Formentor",
-      "built": 1863,
-      "yearDisplay": "1863",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
-      "lat": 39.961389,
-      "lng": 3.212222,
-      "condition": "Lighthouse in the Balearic Islands, Spain",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Formentor_Lighthouse",
-      "notability": 31,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Formentor Lighthouse",
-      "location": "Balearic Islands, Spanish Islands",
-      "summary": "Far de Formentor — Lighthouse in the Balearic Islands, Spain."
-    },
-    {
-      "id": "balearic-islands-royal-palace-of-la-almudaina",
-      "name": "Royal Palace of La Almudaina",
-      "built": 1343,
-      "yearDisplay": "1343",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 39.5675,
-      "lng": 2.64722,
-      "condition": "Alcazar palace in Spain",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_La_Almudaina",
-      "notability": 51,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Balearic Islands, Spanish Islands",
-      "summary": "Royal Palace of La Almudaina — Alcazar palace in the Balearic Islands, Spain."
-    },
-    {
       "id": "balearic-islands-sanisera",
       "name": "Sanisera",
       "built": 1850,
@@ -386,6 +325,47 @@
       ],
       "location": "Balearic Islands, Spanish Islands",
       "summary": "Santuari de Lluc — Sanctuary in the Balearic Islands, Spain."
+    },
+    {
+      "id": "balearic-islands-far-de-formentor",
+      "name": "Far de Formentor",
+      "built": 1863,
+      "yearDisplay": "1863",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "industrial",
+      "lat": 39.961389,
+      "lng": 3.212222,
+      "condition": "Lighthouse in the Balearic Islands, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Formentor_Lighthouse",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Formentor Lighthouse",
+      "location": "Balearic Islands, Spanish Islands",
+      "summary": "Far de Formentor — Lighthouse in the Balearic Islands, Spain."
+    },
+    {
+      "id": "balearic-islands-mola-fortress",
+      "name": "Mola Fortress",
+      "built": 1875,
+      "yearDisplay": "1849–1875",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "industrial",
+      "lat": 39.8742,
+      "lng": 4.31306,
+      "condition": "Cultural property in Mahon, Balearic Islands, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mola_Fortress",
+      "notability": 32,
+      "themes": [
+        "historic"
+      ],
+      "location": "Balearic Islands, Spanish Islands",
+      "summary": "Mola Fortress — Cultural property in Mahon, Balearic Islands, Spain."
     },
     {
       "id": "balearic-islands-gran-hotel",
@@ -603,6 +583,26 @@
       "summary": "Fundació Miró Mallorca — Art museum in Palma de Mallorca, Balearic Islands, Spain."
     },
     {
+      "id": "balearic-islands-estadi-municipal-de-can-misses",
+      "name": "Estadi Municipal de Can Misses",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 38.9138,
+      "lng": 1.41511,
+      "condition": "Multi-use stadium in Ibiza, Balearic Islands, Spain",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadi_Municipal_de_Can_Misses",
+      "notability": 37,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Balearic Islands, Spanish Islands",
+      "summary": "Estadi Municipal de Can Misses — Multi-use stadium in Ibiza, Balearic Islands, Spain."
+    },
+    {
       "id": "balearic-islands-cabrera-national-park",
       "name": "Cabrera National Park",
       "built": 1991,
@@ -682,6 +682,24 @@
       "aliases": "Palma Arena",
       "location": "Balearic Islands, Spanish Islands",
       "summary": "Velòdrom Illes Balears — Palma Velodrome in the Balearic Islands, Spain."
+    },
+    {
+      "id": "balearic-islands-unvrs",
+      "name": "UNVRS",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 38.95778,
+      "lng": 1.40806,
+      "location": "Balearic Islands, Spanish Islands",
+      "condition": "Superclub in Ibiza",
+      "summary": "UNVRS — Superclub in Ibiza, Balearic Islands.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/UNVRS",
+      "notability": 39
     }
   ]
 }

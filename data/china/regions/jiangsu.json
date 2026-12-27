@@ -951,24 +951,6 @@
       "summary": "Gate to the East — Supertall skyscraper in Suzhou, Jiangsu, China."
     },
     {
-      "id": "jiangsu-changtai-yangtze-river-bridge",
-      "name": "Changtai Yangtze River Bridge",
-      "built": 2019,
-      "yearDisplay": "2019",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 32.008611,
-      "lng": 119.968333,
-      "condition": "Cable-stayed bridge, Jiangsu, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changtai_Yangtze_River_Bridge",
-      "notability": 40,
-      "themes": [],
-      "location": "Jiangsu, East China",
-      "summary": "Changtai Yangtze River Bridge — Cable-stayed bridge, Jiangsu, China."
-    },
-    {
       "id": "jiangsu-suzhou-ifs",
       "name": "Suzhou IFS",
       "built": 2019,
@@ -985,6 +967,24 @@
       "themes": [],
       "location": "Jiangsu, East China",
       "summary": "Suzhou IFS — Skyscraper in Jiangsu, China."
+    },
+    {
+      "id": "jiangsu-changtai-yangtze-river-bridge",
+      "name": "Changtai Yangtze River Bridge",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 32.008611,
+      "lng": 119.968333,
+      "condition": "Cable-stayed bridge, Jiangsu, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changtai_Yangtze_River_Bridge",
+      "notability": 40,
+      "themes": [],
+      "location": "Jiangsu, East China",
+      "summary": "Changtai Yangtze River Bridge — Cable-stayed bridge, Jiangsu, China."
     },
     {
       "id": "jiangsu-suzhou-zhongnan-center",

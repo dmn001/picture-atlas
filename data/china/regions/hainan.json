@@ -2,7 +2,7 @@
   "slug": "hainan",
   "name": "Hainan",
   "nation": "South Central China",
-  "tagline": "South Central China · 7 Notable Landmarks",
+  "tagline": "South Central China · 8 Notable Landmarks",
   "bbox": [
     108.6152,
     18.1693,
@@ -139,6 +139,24 @@
       ],
       "location": "Hainan, South Central China",
       "summary": "Guanyin of Nanshan — Statue in Sanya, Hainan, China."
+    },
+    {
+      "id": "hainan-hainan-science-and-technology-museum",
+      "name": "Hainan Science and Technology Museum",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 20.02092,
+      "lng": 110.21684,
+      "location": "Hainan, South Central China",
+      "condition": "Building in Haikou, China",
+      "summary": "Hainan Science and Technology Museum — Building in Haikou, Hainan, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hainan_Science_and_Technology_Museum",
+      "notability": 22
     },
     {
       "id": "hainan-hainan-center",

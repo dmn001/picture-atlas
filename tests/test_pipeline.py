@@ -458,6 +458,20 @@ class ServedExtrasTest(unittest.TestCase):
         for missing in ("vegas", "mars"):
             self.assertEqual(client.get(f"/api/atlas/{missing}/future").status_code, 404)
 
+    def test_new_places_opened_this_year_or_last_year(self) -> None:
+        client = app.test_client()
+        doc = client.get("/api/atlas/world/new").get_json()
+        places = [dict(zip(doc["fields"], row)) for row in doc["places"]]
+        self.assertGreater(len(places), 100)
+        self.assertEqual(len(places), len(doc["photos"]))
+        for place in places:
+            self.assertIn(place["built"], (2025, 2026), place["name"])
+            self.assertNotIn("future", place["themes"])
+            self.assertNotRegex(place["condition"], r"(?i)\b(under[- ]construction|proposed|planned)\b", place["name"])
+        self.assertIn("Gordie Howe International Bridge", {place["name"] for place in places})
+        for missing in ("vegas/new", "mars/new"):
+            self.assertEqual(client.get(f"/api/atlas/{missing}").status_code, 404)
+
     def test_routes_belong_to_future_places_and_go_through_their_pins(self) -> None:
         future = json.loads(Path("data/future-places.json").read_text(encoding="utf-8"))
         file = json.loads(Path("static/routes.json").read_text(encoding="utf-8"))

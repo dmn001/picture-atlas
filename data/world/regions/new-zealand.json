@@ -179,26 +179,6 @@
       "notability": 46
     },
     {
-      "id": "new-zealand-te-kaha",
-      "name": "Te Kaha",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": -43.5336,
-      "lng": 172.6442,
-      "location": "New Zealand, Oceania",
-      "condition": "Stadium in Christchurch, New Zealand",
-      "summary": "Te Kaha — Stadium in Christchurch, New Zealand.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)",
-      "notability": 41
-    },
-    {
       "id": "new-zealand-auckland-war-memorial-museum-t-maki-paenga-hira",
       "name": "Auckland War Memorial Museum Tāmaki Paenga Hira",
       "built": 1852,
@@ -2047,6 +2027,26 @@
       "summary": "Linwood Islamic Centre — Islamic centre in Christchurch, New Zealand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Linwood_Islamic_Centre",
       "notability": 47
+    },
+    {
+      "id": "new-zealand-te-kaha",
+      "name": "Te Kaha",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -43.5336,
+      "lng": 172.6442,
+      "location": "New Zealand, Oceania",
+      "condition": "Stadium in Christchurch, New Zealand",
+      "summary": "Te Kaha — Stadium in Christchurch, New Zealand.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Kaha_(stadium)",
+      "notability": 41
     },
     {
       "id": "new-zealand-auckland-surf-park",

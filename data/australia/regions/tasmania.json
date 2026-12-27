@@ -2,7 +2,7 @@
   "slug": "tasmania",
   "name": "Tasmania",
   "nation": "Eastern Australia",
-  "tagline": "Eastern Australia · 45 Notable Landmarks",
+  "tagline": "Eastern Australia · 46 Notable Landmarks",
   "bbox": [
     143.8372,
     -54.7504,
@@ -898,6 +898,24 @@
       ],
       "location": "Tasmania, Eastern Australia",
       "summary": "Museum of Old and New Art — Art museum in Hobart, Tasmania, Australia."
+    },
+    {
+      "id": "tasmania-bridgewater-bridge",
+      "name": "Bridgewater Bridge",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -42.745,
+      "lng": 147.22583,
+      "location": "Tasmania, Eastern Australia",
+      "condition": "Road bridge in Tasmania, Australia",
+      "summary": "Bridgewater Bridge — Road bridge in Tasmania, Australia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bridgewater_Bridge",
+      "notability": 32
     },
     {
       "id": "tasmania-macquarie-point-stadium",

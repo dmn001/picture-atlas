@@ -2,7 +2,7 @@
   "slug": "qatar",
   "name": "Qatar",
   "nation": "Asia",
-  "tagline": "Asia · 83 Notable Landmarks",
+  "tagline": "Asia · 84 Notable Landmarks",
   "description": "Explore 9 iconic landmarks in Qatar (Asia) in 3D.",
   "bbox": [
     50.7546,
@@ -1648,6 +1648,26 @@
       "summary": "Lusail Plaza Towers — Commercial offices in Lusail, Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lusail_Plaza_Towers",
       "notability": 36
+    },
+    {
+      "id": "qatar-lawh-wa-qalam",
+      "name": "Lawh Wa Qalam",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 25.30944,
+      "lng": 51.43167,
+      "location": "Qatar, Asia",
+      "condition": "Museum in Qatar dedicated to M. F. Husain",
+      "summary": "Lawh Wa Qalam — Museum in Qatar dedicated to M. F. Husain.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lawh_Wa_Qalam",
+      "notability": 21
     },
     {
       "id": "qatar-doha-convention-center-tower",

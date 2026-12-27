@@ -432,14 +432,24 @@ def is_dated(place):
     return place["category"] != "natural" and "future" not in place["themes"] and bool(re.search(r"[0-9]", place["yearDisplay"] or ""))
 
 
-@app.route("/api/atlas/<atlas>/future")
-def api_atlas_future(atlas):
-    """The extra places that are not ready yet. The Future button shows all of them, at any zoom"""
+NEW_YEARS = 1  # "New" is this year and so many before it. Keep in sync with build-worker-assets.mjs and app.js
+
+
+@app.route("/api/atlas/<atlas>/<any(new, future):kind>")
+def api_atlas_short_list(atlas, kind):
+    """The extra places that opened lately, or are not ready yet. The New and Future buttons show all of them, at any zoom"""
     if atlas not in ATLAS_CONFIG or atlas == "vegas":
         return jsonify({"error": "Unknown atlas"}), 404
     fields, tiles = load_extra_tiles(atlas)
-    themes, link = fields.index("themes"), fields.index("wikipediaUrl")
-    rows = [row for tile in tiles.values() for row in tile if "future" in row[themes]]
+    first = ATLAS_CONFIG[atlas]["timelineStops"][-1]["year"] - NEW_YEARS
+
+    def wanted(place):
+        if kind == "future":
+            return "future" in place["themes"]
+        return place["status"] == "standing" and place["category"] != "natural" and place["built"] >= first
+
+    link = fields.index("wikipediaUrl")
+    rows = [row for tile in tiles.values() for row in tile if wanted(dict(zip(fields, row)))]
     return jsonify({"fields": fields, "places": rows, "photos": [photo_of(row[link]) for row in rows]})
 
 

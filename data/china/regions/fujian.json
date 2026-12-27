@@ -485,25 +485,6 @@
       "summary": "Shimao Cross-Strait Plaza — Skyscraper complex in Xiamen, Fujian, China."
     },
     {
-      "id": "fujian-xiamen-international-centre",
-      "name": "Xiamen International Centre",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 24.467512,
-      "lng": 118.070599,
-      "condition": "Skyscraper in Xiamen, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_International_Center",
-      "notability": 31,
-      "themes": [],
-      "aliases": "Xiamen International Center",
-      "location": "Fujian, East China",
-      "summary": "Xiamen International Centre — Skyscraper in Xiamen, Fujian, China."
-    },
-    {
       "id": "fujian-xiamen-egret-stadium",
       "name": "Xiamen Egret Stadium",
       "built": 2023,
@@ -522,6 +503,25 @@
       "summary": "Xiamen Egret Stadium — Stadium in Xiamen, Fujian province, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_Egret_Stadium",
       "notability": 33
+    },
+    {
+      "id": "fujian-xiamen-international-centre",
+      "name": "Xiamen International Centre",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 24.467512,
+      "lng": 118.070599,
+      "condition": "Skyscraper in Xiamen, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_International_Center",
+      "notability": 31,
+      "themes": [],
+      "aliases": "Xiamen International Center",
+      "location": "Fujian, East China",
+      "summary": "Xiamen International Centre — Skyscraper in Xiamen, Fujian, China."
     },
     {
       "id": "fujian-xiamen-xiang-an-international-airport",

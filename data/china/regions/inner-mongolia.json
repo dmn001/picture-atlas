@@ -2,7 +2,7 @@
   "slug": "inner-mongolia",
   "name": "Inner Mongolia",
   "nation": "North China",
-  "tagline": "North China · 19 Notable Landmarks",
+  "tagline": "North China · 20 Notable Landmarks",
   "bbox": [
     97.1907,
     37.3903,
@@ -19,6 +19,87 @@
     "bearing": 0
   },
   "landmarks": [
+    {
+      "id": "inner-mongolia-khara-khoto",
+      "name": "Khara-Khoto",
+      "built": 1032,
+      "yearDisplay": "1032",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 41.765,
+      "lng": 101.145,
+      "condition": "Ruins of a medieval city in western Inner Mongolia in China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khara-Khoto",
+      "notability": 61,
+      "themes": [
+        "historic"
+      ],
+      "location": "Inner Mongolia, North China",
+      "summary": "Khara-Khoto — Ruins of a medieval city in western Inner Mongolia in China."
+    },
+    {
+      "id": "inner-mongolia-wanbu-huayanjing-pagoda",
+      "name": "Wanbu Huayanjing Pagoda",
+      "built": 1110,
+      "yearDisplay": "1055–1110",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 40.836915,
+      "lng": 111.879882,
+      "condition": "Large pagoda located in Saihan District, Hohhot, Inner Mongolia, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanbu_Huayanjing_Pagoda",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Inner Mongolia, North China",
+      "summary": "Wanbu Huayanjing Pagoda — Large pagoda located in Saihan District, Hohhot, Inner Mongolia, China."
+    },
+    {
+      "id": "inner-mongolia-shangdu",
+      "name": "Shangdu",
+      "built": 1256,
+      "yearDisplay": "1252–1256",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 42.358021,
+      "lng": 116.185159,
+      "location": "Inner Mongolia, North China",
+      "condition": "UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty in Inner Mongolia",
+      "summary": "Shangdu — UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty in Inner Mongolia.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shangdu",
+      "notability": 113
+    },
+    {
+      "id": "inner-mongolia-yingchang",
+      "name": "Yingchang",
+      "built": 1271,
+      "yearDisplay": "1271",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "medieval",
+      "lat": 43.254288,
+      "lng": 116.461859,
+      "condition": "One of the important cities in the Yuan dynasty in Inner Mongolia, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yingchang",
+      "notability": 37,
+      "themes": [
+        "historic"
+      ],
+      "location": "Inner Mongolia, North China",
+      "summary": "Yingchang — One of the important cities in the Yuan dynasty in Inner Mongolia, China."
+    },
     {
       "id": "inner-mongolia-dazhao-temple",
       "name": "Dazhao Temple",
@@ -102,127 +183,6 @@
       "summary": "Five Pagoda Temple of Hohhot — Buddhist temple in Hohhot, Inner Mongolia, China."
     },
     {
-      "id": "inner-mongolia-badain-jaran-desert",
-      "name": "Badain Jaran Desert",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": 40.0725,
-      "lng": 102.21,
-      "location": "Inner Mongolia, North China",
-      "condition": "UNESCO World Heritage Site · Desert in Inner Mongolia, China",
-      "summary": "Badain Jaran Desert — UNESCO World Heritage Site · Desert in Inner Mongolia, China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badain_Jaran_Desert",
-      "notability": 96
-    },
-    {
-      "id": "inner-mongolia-baogang-tailings-dam",
-      "name": "Baogang Tailings Dam",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 40.637861,
-      "lng": 109.687972,
-      "condition": "Dam in Baotou, Inner Mongolia, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baogang_Tailings_Dam",
-      "notability": 32,
-      "themes": [],
-      "location": "Inner Mongolia, North China",
-      "summary": "Baogang Tailings Dam — Dam in Baotou, Inner Mongolia, China."
-    },
-    {
-      "id": "inner-mongolia-khara-khoto",
-      "name": "Khara-Khoto",
-      "built": 1032,
-      "yearDisplay": "1032",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "medieval",
-      "lat": 41.765,
-      "lng": 101.145,
-      "condition": "Ruins of a medieval city in western Inner Mongolia in China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khara-Khoto",
-      "notability": 61,
-      "themes": [
-        "historic"
-      ],
-      "location": "Inner Mongolia, North China",
-      "summary": "Khara-Khoto — Ruins of a medieval city in western Inner Mongolia in China."
-    },
-    {
-      "id": "inner-mongolia-mausoleum-of-genghis-khan",
-      "name": "Mausoleum of Genghis Khan",
-      "built": 1956,
-      "yearDisplay": "1954–1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "modern",
-      "lat": 39.371153,
-      "lng": 109.779397,
-      "condition": "Mausoleum dedicated to Genghis Khan",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Genghis_Khan",
-      "notability": 53,
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "location": "Inner Mongolia, North China",
-      "summary": "Mausoleum of Genghis Khan — Mausoleum dedicated to Genghis Khan in Inner Mongolia."
-    },
-    {
-      "id": "inner-mongolia-ordos-international-circuit",
-      "name": "Ordos International Circuit",
-      "built": 2010,
-      "yearDisplay": "2010",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 39.62194,
-      "lng": 109.87083,
-      "condition": "Motorsport track in Inner Mongolia, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ordos_International_Circuit",
-      "notability": 34,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Inner Mongolia, North China",
-      "summary": "Ordos International Circuit — Motorsport track in Inner Mongolia, China."
-    },
-    {
-      "id": "inner-mongolia-shangdu",
-      "name": "Shangdu",
-      "built": 1256,
-      "yearDisplay": "1252–1256",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 42.358021,
-      "lng": 116.185159,
-      "location": "Inner Mongolia, North China",
-      "condition": "UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty in Inner Mongolia",
-      "summary": "Shangdu — UNESCO World Heritage Site · Former summer capital of Kublai Khan's Yuan Dynasty in Inner Mongolia.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shangdu",
-      "notability": 113
-    },
-    {
       "id": "inner-mongolia-shengle",
       "name": "Shengle",
       "built": 1850,
@@ -285,46 +245,6 @@
       "summary": "Tongwan — Ruined city in Inner Mongolia, China."
     },
     {
-      "id": "inner-mongolia-wanbu-huayanjing-pagoda",
-      "name": "Wanbu Huayanjing Pagoda",
-      "built": 1110,
-      "yearDisplay": "1055–1110",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 40.836915,
-      "lng": 111.879882,
-      "condition": "Large pagoda located in Saihan District, Hohhot, Inner Mongolia, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wanbu_Huayanjing_Pagoda",
-      "notability": 33,
-      "themes": [
-        "historic"
-      ],
-      "location": "Inner Mongolia, North China",
-      "summary": "Wanbu Huayanjing Pagoda — Large pagoda located in Saihan District, Hohhot, Inner Mongolia, China."
-    },
-    {
-      "id": "inner-mongolia-yingchang",
-      "name": "Yingchang",
-      "built": 1271,
-      "yearDisplay": "1271",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "medieval",
-      "lat": 43.254288,
-      "lng": 116.461859,
-      "condition": "One of the important cities in the Yuan dynasty in Inner Mongolia, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yingchang",
-      "notability": 37,
-      "themes": [
-        "historic"
-      ],
-      "location": "Inner Mongolia, North China",
-      "summary": "Yingchang — One of the important cities in the Yuan dynasty in Inner Mongolia, China."
-    },
-    {
       "id": "inner-mongolia-zhaojun-tomb",
       "name": "Zhaojun Tomb",
       "built": 1850,
@@ -343,6 +263,27 @@
       ],
       "location": "Inner Mongolia, North China",
       "summary": "Zhaojun Tomb — Tomb near Hohhot, Inner Mongolia."
+    },
+    {
+      "id": "inner-mongolia-badain-jaran-desert",
+      "name": "Badain Jaran Desert",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": 40.0725,
+      "lng": 102.21,
+      "location": "Inner Mongolia, North China",
+      "condition": "UNESCO World Heritage Site · Desert in Inner Mongolia, China",
+      "summary": "Badain Jaran Desert — UNESCO World Heritage Site · Desert in Inner Mongolia, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Badain_Jaran_Desert",
+      "notability": 96
     },
     {
       "id": "inner-mongolia-helan-mountains",
@@ -385,6 +326,27 @@
       "notability": 71
     },
     {
+      "id": "inner-mongolia-mausoleum-of-genghis-khan",
+      "name": "Mausoleum of Genghis Khan",
+      "built": 1956,
+      "yearDisplay": "1954–1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 39.371153,
+      "lng": 109.779397,
+      "condition": "Mausoleum dedicated to Genghis Khan",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Genghis_Khan",
+      "notability": 53,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Inner Mongolia, North China",
+      "summary": "Mausoleum of Genghis Khan — Mausoleum dedicated to Genghis Khan in Inner Mongolia."
+    },
+    {
       "id": "inner-mongolia-inner-mongolia-museum",
       "name": "Inner Mongolia Museum",
       "built": 1957,
@@ -403,6 +365,62 @@
       ],
       "location": "Inner Mongolia, North China",
       "summary": "Inner Mongolia Museum — Museum in Hohhot, Inner Mongolia, China."
+    },
+    {
+      "id": "inner-mongolia-baogang-tailings-dam",
+      "name": "Baogang Tailings Dam",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 40.637861,
+      "lng": 109.687972,
+      "condition": "Dam in Baotou, Inner Mongolia, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Baogang_Tailings_Dam",
+      "notability": 32,
+      "themes": [],
+      "location": "Inner Mongolia, North China",
+      "summary": "Baogang Tailings Dam — Dam in Baotou, Inner Mongolia, China."
+    },
+    {
+      "id": "inner-mongolia-ordos-international-circuit",
+      "name": "Ordos International Circuit",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 39.62194,
+      "lng": 109.87083,
+      "condition": "Motorsport track in Inner Mongolia, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ordos_International_Circuit",
+      "notability": 34,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Inner Mongolia, North China",
+      "summary": "Ordos International Circuit — Motorsport track in Inner Mongolia, China."
+    },
+    {
+      "id": "inner-mongolia-hohhot-shengle-international-airport",
+      "name": "Hohhot Shengle International Airport",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.479722,
+      "lng": 111.573056,
+      "location": "Inner Mongolia, North China",
+      "condition": "New airport serving Hohhot, Inner Mongolia, China",
+      "summary": "Hohhot Shengle International Airport — New airport serving Hohhot, Inner Mongolia, China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hohhot_Shengle_International_Airport",
+      "notability": 40
     }
   ]
 }

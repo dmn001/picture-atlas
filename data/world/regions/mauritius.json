@@ -2,7 +2,7 @@
   "slug": "mauritius",
   "name": "Mauritius",
   "nation": "Africa",
-  "tagline": "Africa · 25 Notable Landmarks",
+  "tagline": "Africa · 26 Notable Landmarks",
   "description": "Explore 25 landmarks in Mauritius (Africa) in 3D.",
   "bbox": [
     56.5242,
@@ -63,6 +63,48 @@
   ],
   "landmarks": [
     {
+      "id": "mauritius-state-house",
+      "name": "State House",
+      "aliases": "State House, Mauritius",
+      "built": 1748,
+      "yearDisplay": "1748",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": -20.229,
+      "lng": 57.487,
+      "location": "Mauritius, Africa",
+      "condition": "The official residence of the President of the Republic of Mauritius",
+      "summary": "State House — The official residence of the President of the Republic of Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/State_House,_Mauritius",
+      "notability": 25
+    },
+    {
+      "id": "mauritius-sir-seewoosagur-ramgoolam-botanical-garden",
+      "name": "Sir Seewoosagur Ramgoolam Botanical Garden",
+      "built": 1770,
+      "yearDisplay": "1770",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "renaissance",
+      "lat": -20.108153,
+      "lng": 57.577253,
+      "location": "Mauritius, Africa",
+      "condition": "Garden in Pamplemousses, near Port Louis, Mauritius",
+      "summary": "Sir Seewoosagur Ramgoolam Botanical Garden — Garden in Pamplemousses, near Port Louis, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sir_Seewoosagur_Ramgoolam_Botanical_Garden",
+      "notability": 39
+    },
+    {
       "id": "mauritius-aapravasi-ghat",
       "name": "Aapravasi Ghat",
       "built": 1849,
@@ -84,24 +126,63 @@
       "notability": 90
     },
     {
-      "id": "mauritius-black-river-gorges-national-park",
-      "name": "Black River Gorges National Park",
-      "built": 1994,
-      "yearDisplay": "1994",
+      "id": "mauritius-port-louis-jummah-mosque",
+      "name": "Port Louis Jummah Mosque",
+      "aliases": "Jummah Mosque (Mauritius)",
+      "built": 1852,
+      "yearDisplay": "1852",
       "ruinedYear": null,
       "status": "standing",
-      "category": "natural",
+      "category": "estate",
       "themes": [
-        "nature"
+        "historic"
       ],
-      "era": "modern",
-      "lat": -20.416667,
-      "lng": 57.416667,
+      "era": "industrial",
+      "lat": -20.159684,
+      "lng": 57.505028,
       "location": "Mauritius, Africa",
-      "condition": "National park in Mauritius",
-      "summary": "Black River Gorges National Park — National park in Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_River_Gorges_National_Park",
-      "notability": 47
+      "condition": "Mosque in Port Louis, Mauritius",
+      "summary": "Port Louis Jummah Mosque — Mosque in Port Louis, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jummah_Mosque_(Mauritius)",
+      "notability": 25
+    },
+    {
+      "id": "mauritius-maheswarnath-mandir",
+      "name": "Maheswarnath Mandir",
+      "built": 1888,
+      "yearDisplay": "1888",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": -20.0424,
+      "lng": 57.5524,
+      "location": "Mauritius, Africa",
+      "condition": "Hindu temple located in the town of Triolet, Mauritius",
+      "summary": "Maheswarnath Mandir — Hindu temple located in the town of Triolet, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maheswarnath_Mandir",
+      "notability": 26
+    },
+    {
+      "id": "mauritius-st-gabriel-cathedral-rodrigues",
+      "name": "St. Gabriel Cathedral, Rodrigues",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": -19.7179,
+      "lng": 63.4385,
+      "location": "Mauritius, Africa",
+      "condition": "Cathedral in Rodruigues, Mauritius",
+      "summary": "St. Gabriel Cathedral, Rodrigues — Cathedral in Rodruigues, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Gabriel_Cathedral,_Rodrigues",
+      "notability": 23
     },
     {
       "id": "mauritius-piton-de-la-petite-rivi-re-noire",
@@ -164,27 +245,6 @@
       "notability": 43
     },
     {
-      "id": "mauritius-sir-seewoosagur-ramgoolam-botanical-garden",
-      "name": "Sir Seewoosagur Ramgoolam Botanical Garden",
-      "built": 1770,
-      "yearDisplay": "1770",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "renaissance",
-      "lat": -20.108153,
-      "lng": 57.577253,
-      "location": "Mauritius, Africa",
-      "condition": "Garden in Pamplemousses, near Port Louis, Mauritius",
-      "summary": "Sir Seewoosagur Ramgoolam Botanical Garden — Garden in Pamplemousses, near Port Louis, Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sir_Seewoosagur_Ramgoolam_Botanical_Garden",
-      "notability": 39
-    },
-    {
       "id": "mauritius-pieter-both",
       "name": "Pieter Both",
       "built": 1950,
@@ -225,26 +285,6 @@
       "notability": 34
     },
     {
-      "id": "mauritius-mangal-mahadev",
-      "name": "Mangal Mahadev",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -20.4164,
-      "lng": 57.4924,
-      "location": "Mauritius, Africa",
-      "condition": "Shiva statue in Mauritius",
-      "summary": "Mangal Mahadev — Shiva statue in Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangal_Mahadev",
-      "notability": 32
-    },
-    {
       "id": "mauritius-mare-aux-vacoas",
       "name": "Mare aux Vacoas",
       "built": 1950,
@@ -263,66 +303,6 @@
       "summary": "Mare aux Vacoas — Largest reservoir in Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mare_aux_Vacoas",
       "notability": 31
-    },
-    {
-      "id": "mauritius-bank-of-mauritius-tower",
-      "name": "Bank of Mauritius Tower",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -20.161841,
-      "lng": 57.503752,
-      "location": "Mauritius, Africa",
-      "condition": "Skyscraper in Port Louis, Mauritius",
-      "summary": "Bank of Mauritius Tower — Skyscraper in Port Louis, Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_of_Mauritius_Tower",
-      "notability": 29
-    },
-    {
-      "id": "mauritius-stade-anjalay",
-      "name": "Stade Anjalay",
-      "aliases": "Anjalay Stadium",
-      "built": 1991,
-      "yearDisplay": "1991",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -20.078889,
-      "lng": 57.6,
-      "location": "Mauritius, Africa",
-      "condition": "Stadium in Mauritius",
-      "summary": "Stade Anjalay — Stadium in Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anjalay_Stadium",
-      "notability": 28
-    },
-    {
-      "id": "mauritius-stade-george-v",
-      "name": "Stade George V",
-      "aliases": "George V Stadium",
-      "built": 1955,
-      "yearDisplay": "1955",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -20.321267,
-      "lng": 57.52965,
-      "location": "Mauritius, Africa",
-      "condition": "Stadium in Curepipe, Mauritius",
-      "summary": "Stade George V — Stadium in Curepipe, Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_V_Stadium",
-      "notability": 28
     },
     {
       "id": "mauritius-tamarind-falls",
@@ -345,65 +325,6 @@
       "notability": 28
     },
     {
-      "id": "mauritius-maheswarnath-mandir",
-      "name": "Maheswarnath Mandir",
-      "built": 1888,
-      "yearDisplay": "1888",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": -20.0424,
-      "lng": 57.5524,
-      "location": "Mauritius, Africa",
-      "condition": "Hindu temple located in the town of Triolet, Mauritius",
-      "summary": "Maheswarnath Mandir — Hindu temple located in the town of Triolet, Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Maheswarnath_Mandir",
-      "notability": 26
-    },
-    {
-      "id": "mauritius-port-louis-jummah-mosque",
-      "name": "Port Louis Jummah Mosque",
-      "aliases": "Jummah Mosque (Mauritius)",
-      "built": 1852,
-      "yearDisplay": "1852",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": -20.159684,
-      "lng": 57.505028,
-      "location": "Mauritius, Africa",
-      "condition": "Mosque in Port Louis, Mauritius",
-      "summary": "Port Louis Jummah Mosque — Mosque in Port Louis, Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jummah_Mosque_(Mauritius)",
-      "notability": 25
-    },
-    {
-      "id": "mauritius-national-library-of-mauritius",
-      "name": "National Library of Mauritius",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": -20.164527,
-      "lng": 57.500344,
-      "location": "Mauritius, Africa",
-      "condition": "National library",
-      "summary": "National Library of Mauritius — National library in Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Mauritius",
-      "notability": 25
-    },
-    {
       "id": "mauritius-rempart-mountain",
       "name": "Rempart Mountain",
       "built": 1950,
@@ -422,45 +343,6 @@
       "summary": "Rempart Mountain — Mountain in Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rempart_Mountain",
       "notability": 25
-    },
-    {
-      "id": "mauritius-state-house",
-      "name": "State House",
-      "aliases": "State House, Mauritius",
-      "built": 1748,
-      "yearDisplay": "1748",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": -20.229,
-      "lng": 57.487,
-      "location": "Mauritius, Africa",
-      "condition": "The official residence of the President of the Republic of Mauritius",
-      "summary": "State House — The official residence of the President of the Republic of Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/State_House,_Mauritius",
-      "notability": 25
-    },
-    {
-      "id": "mauritius-st-gabriel-cathedral-rodrigues",
-      "name": "St. Gabriel Cathedral, Rodrigues",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": -19.7179,
-      "lng": 63.4385,
-      "location": "Mauritius, Africa",
-      "condition": "Cathedral in Rodruigues, Mauritius",
-      "summary": "St. Gabriel Cathedral, Rodrigues — Cathedral in Rodruigues, Mauritius.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Gabriel_Cathedral,_Rodrigues",
-      "notability": 23
     },
     {
       "id": "mauritius-rochester-falls",
@@ -562,6 +444,144 @@
       "summary": "Mont Malartic — Mountain in Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Malartic",
       "notability": 16
+    },
+    {
+      "id": "mauritius-stade-george-v",
+      "name": "Stade George V",
+      "aliases": "George V Stadium",
+      "built": 1955,
+      "yearDisplay": "1955",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -20.321267,
+      "lng": 57.52965,
+      "location": "Mauritius, Africa",
+      "condition": "Stadium in Curepipe, Mauritius",
+      "summary": "Stade George V — Stadium in Curepipe, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/George_V_Stadium",
+      "notability": 28
+    },
+    {
+      "id": "mauritius-stade-anjalay",
+      "name": "Stade Anjalay",
+      "aliases": "Anjalay Stadium",
+      "built": 1991,
+      "yearDisplay": "1991",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -20.078889,
+      "lng": 57.6,
+      "location": "Mauritius, Africa",
+      "condition": "Stadium in Mauritius",
+      "summary": "Stade Anjalay — Stadium in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anjalay_Stadium",
+      "notability": 28
+    },
+    {
+      "id": "mauritius-black-river-gorges-national-park",
+      "name": "Black River Gorges National Park",
+      "built": 1994,
+      "yearDisplay": "1994",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -20.416667,
+      "lng": 57.416667,
+      "location": "Mauritius, Africa",
+      "condition": "National park in Mauritius",
+      "summary": "Black River Gorges National Park — National park in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_River_Gorges_National_Park",
+      "notability": 47
+    },
+    {
+      "id": "mauritius-national-library-of-mauritius",
+      "name": "National Library of Mauritius",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -20.164527,
+      "lng": 57.500344,
+      "location": "Mauritius, Africa",
+      "condition": "National library",
+      "summary": "National Library of Mauritius — National library in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Mauritius",
+      "notability": 25
+    },
+    {
+      "id": "mauritius-bank-of-mauritius-tower",
+      "name": "Bank of Mauritius Tower",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -20.161841,
+      "lng": 57.503752,
+      "location": "Mauritius, Africa",
+      "condition": "Skyscraper in Port Louis, Mauritius",
+      "summary": "Bank of Mauritius Tower — Skyscraper in Port Louis, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_of_Mauritius_Tower",
+      "notability": 29
+    },
+    {
+      "id": "mauritius-mangal-mahadev",
+      "name": "Mangal Mahadev",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -20.4164,
+      "lng": 57.4924,
+      "location": "Mauritius, Africa",
+      "condition": "Shiva statue in Mauritius",
+      "summary": "Mangal Mahadev — Shiva statue in Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mangal_Mahadev",
+      "notability": 32
+    },
+    {
+      "id": "mauritius-dodo-museum",
+      "name": "Dodo Museum",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -20.10633,
+      "lng": 57.57792,
+      "location": "Mauritius, Africa",
+      "condition": "Museum in Pamplemousses, Mauritius",
+      "summary": "Dodo Museum — Museum in Pamplemousses, Mauritius.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dodo_Museum",
+      "notability": 22
     }
   ]
 }

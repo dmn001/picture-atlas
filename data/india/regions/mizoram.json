@@ -2,7 +2,7 @@
   "slug": "mizoram",
   "name": "Mizoram",
   "nation": "Northeast India",
-  "tagline": "Northeast India · 7 Notable Landmarks",
+  "tagline": "Northeast India · 8 Notable Landmarks",
   "bbox": [
     92.25,
     21.957,
@@ -38,24 +38,6 @@
       ],
       "location": "Mizoram, Northeast India",
       "summary": "Kawtchhuah Ropui — Kawtchhuah Ropui (literally The Great Entranceway in the Mizo language) is an archaeological heritage site located near Vangchhia village in Champhai district, Mizoram, India."
-    },
-    {
-      "id": "mizoram-solomon-s-temple-aizawl-mizoram-india",
-      "name": "Solomon's Temple, Aizawl Mizoram, India",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "modern",
-      "lat": 23.7479,
-      "lng": 92.6884,
-      "condition": "Church in Mizoram, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solomon's_Temple,_Aizawl",
-      "notability": 34,
-      "themes": [],
-      "location": "Mizoram, Northeast India",
-      "summary": "Solomon's Temple, Aizawl Mizoram, India — Church in Mizoram, India."
     },
     {
       "id": "mizoram-dampa-tiger-reserve",
@@ -156,6 +138,42 @@
       ],
       "location": "Mizoram, Northeast India",
       "summary": "Phawngpui National Park — National park in Mizoram, India."
+    },
+    {
+      "id": "mizoram-solomon-s-temple-aizawl-mizoram-india",
+      "name": "Solomon's Temple, Aizawl Mizoram, India",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 23.7479,
+      "lng": 92.6884,
+      "condition": "Church in Mizoram, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solomon's_Temple,_Aizawl",
+      "notability": 34,
+      "themes": [],
+      "location": "Mizoram, Northeast India",
+      "summary": "Solomon's Temple, Aizawl Mizoram, India — Church in Mizoram, India."
+    },
+    {
+      "id": "mizoram-sairang-railway-station",
+      "name": "Sairang railway station",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.79887,
+      "lng": 92.65224,
+      "location": "Mizoram, Northeast India",
+      "condition": "Railway station in Mizoram, India",
+      "summary": "Sairang railway station — Railway station in Mizoram, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sairang_railway_station",
+      "notability": 32
     }
   ]
 }

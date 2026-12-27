@@ -63,107 +63,6 @@
   ],
   "landmarks": [
     {
-      "id": "nebraska-ash-hollow-state-historical-park",
-      "name": "Ash Hollow State Historical Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 41.298056,
-      "lng": -102.12,
-      "location": "Nebraska, Midwest",
-      "condition": "Park in Nebraska, United States of America",
-      "summary": "Ash Hollow State Historical Park — Park in Nebraska, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ash_Hollow_State_Historical_Park",
-      "notability": 37
-    },
-    {
-      "id": "nebraska-chi-health-center-omaha",
-      "name": "CHI Health Center Omaha",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.262667,
-      "lng": -95.928206,
-      "location": "Nebraska, Midwest",
-      "condition": "Indoor arena in Omaha, Nebraska",
-      "summary": "CHI Health Center Omaha — Indoor arena in Omaha, Nebraska.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/CHI_Health_Center_Omaha",
-      "notability": 40
-    },
-    {
-      "id": "nebraska-captain-meriwether-lewis",
-      "name": "Captain Meriwether Lewis",
-      "built": 1932,
-      "yearDisplay": "1932",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.394722,
-      "lng": -95.650556,
-      "location": "Nebraska, Midwest",
-      "condition": "Historic paddle steamship and museum in Nebraska, United States",
-      "summary": "Captain Meriwether Lewis — Historic paddle steamship and museum in Nebraska, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Captain_Meriwether_Lewis",
-      "notability": 33
-    },
-    {
-      "id": "nebraska-courthouse-and-jail-rocks",
-      "name": "Courthouse and Jail Rocks",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 41.596944,
-      "lng": -103.115833,
-      "location": "Nebraska, Midwest",
-      "condition": "Prison in Nebraska, United States of America",
-      "summary": "Courthouse and Jail Rocks — Prison in Nebraska, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Courthouse_and_Jail_Rocks",
-      "notability": 34
-    },
-    {
-      "id": "nebraska-dowse-sod-house",
-      "name": "Dowse Sod House",
-      "built": 1900,
-      "yearDisplay": "1900",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 41.511083,
-      "lng": -99.261306,
-      "location": "Nebraska, Midwest",
-      "condition": "Historic house in Nebraska, United States",
-      "summary": "Dowse Sod House — Historic house in Nebraska, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dowse_Sod_House",
-      "notability": 33
-    },
-    {
       "id": "nebraska-fort-kearny",
       "name": "Fort Kearny",
       "built": 1848,
@@ -184,24 +83,44 @@
       "notability": 42
     },
     {
-      "id": "nebraska-fort-robinson",
-      "name": "Fort Robinson",
-      "built": 1873,
-      "yearDisplay": "1873",
+      "id": "nebraska-ash-hollow-state-historical-park",
+      "name": "Ash Hollow State Historical Park",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
+      "status": "ruined",
+      "category": "ancient",
       "themes": [
         "historic"
       ],
       "era": "frontier",
-      "lat": 42.668889,
-      "lng": -103.467222,
+      "lat": 41.298056,
+      "lng": -102.12,
       "location": "Nebraska, Midwest",
-      "condition": "Former U.S. Army fort, Nebraska",
-      "summary": "Fort Robinson — Former U.S. Army fort, Nebraska.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Robinson",
-      "notability": 49
+      "condition": "Park in Nebraska, United States of America",
+      "summary": "Ash Hollow State Historical Park — Park in Nebraska, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ash_Hollow_State_Historical_Park",
+      "notability": 37
+    },
+    {
+      "id": "nebraska-courthouse-and-jail-rocks",
+      "name": "Courthouse and Jail Rocks",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 41.596944,
+      "lng": -103.115833,
+      "location": "Nebraska, Midwest",
+      "condition": "Prison in Nebraska, United States of America",
+      "summary": "Courthouse and Jail Rocks — Prison in Nebraska, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Courthouse_and_Jail_Rocks",
+      "notability": 34
     },
     {
       "id": "nebraska-great-platte-river-road-archway-monument",
@@ -282,26 +201,6 @@
       "notability": 29
     },
     {
-      "id": "nebraska-memorial-stadium",
-      "name": "Memorial Stadium",
-      "built": 1923,
-      "yearDisplay": "1923",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 40.821023,
-      "lng": -96.705499,
-      "location": "Nebraska, Midwest",
-      "condition": "Stadium in Nebraska",
-      "summary": "Memorial Stadium — Stadium in Nebraska.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_Stadium_(Lincoln)",
-      "notability": 46
-    },
-    {
       "id": "nebraska-peony-park",
       "name": "Peony Park",
       "built": 1850,
@@ -340,26 +239,6 @@
       "summary": "Plattsmouth Bridge — Bridge in Nebraska and Mills County, Iowa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plattsmouth_Bridge",
       "notability": 30
-    },
-    {
-      "id": "nebraska-st-cecilia-cathedral",
-      "name": "St. Cecilia Cathedral",
-      "built": 1905,
-      "yearDisplay": "1905",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 41.266389,
-      "lng": -95.972222,
-      "location": "Nebraska, Midwest",
-      "condition": "Roman Catholic cathedral in Omaha, Nebraska",
-      "summary": "St. Cecilia Cathedral — Roman Catholic cathedral in Omaha, Nebraska.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Cecilia_Cathedral_(Omaha)",
-      "notability": 35
     },
     {
       "id": "nebraska-st-frances-cabrini-catholic-church",
@@ -401,26 +280,6 @@
       "summary": "Warren's Opera House — Friend, Nebraska.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Warren's_Opera_House",
       "notability": 29
-    },
-    {
-      "id": "nebraska-westroads-mall",
-      "name": "Westroads Mall",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.266389,
-      "lng": -96.068333,
-      "location": "Nebraska, Midwest",
-      "condition": "Shopping mall in Omaha, Nebraska, United States",
-      "summary": "Westroads Mall — Shopping mall in Omaha, Nebraska, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westroads_Mall",
-      "notability": 35
     },
     {
       "id": "nebraska-willa-cather-house",
@@ -524,6 +383,26 @@
       "notability": 29
     },
     {
+      "id": "nebraska-fort-robinson",
+      "name": "Fort Robinson",
+      "built": 1873,
+      "yearDisplay": "1873",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 42.668889,
+      "lng": -103.467222,
+      "location": "Nebraska, Midwest",
+      "condition": "Former U.S. Army fort, Nebraska",
+      "summary": "Fort Robinson — Former U.S. Army fort, Nebraska.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Robinson",
+      "notability": 49
+    },
+    {
       "id": "nebraska-omaha-s-henry-doorly-zoo-and-aquarium",
       "name": "Omaha’s Henry Doorly Zoo and Aquarium",
       "built": 1894,
@@ -543,6 +422,46 @@
       "summary": "Omaha’s Henry Doorly Zoo and Aquarium — Zoo in Nebraska, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Omaha's_Henry_Doorly_Zoo_and_Aquarium",
       "notability": 44
+    },
+    {
+      "id": "nebraska-dowse-sod-house",
+      "name": "Dowse Sod House",
+      "built": 1900,
+      "yearDisplay": "1900",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 41.511083,
+      "lng": -99.261306,
+      "location": "Nebraska, Midwest",
+      "condition": "Historic house in Nebraska, United States",
+      "summary": "Dowse Sod House — Historic house in Nebraska, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dowse_Sod_House",
+      "notability": 33
+    },
+    {
+      "id": "nebraska-st-cecilia-cathedral",
+      "name": "St. Cecilia Cathedral",
+      "built": 1905,
+      "yearDisplay": "1905",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 41.266389,
+      "lng": -95.972222,
+      "location": "Nebraska, Midwest",
+      "condition": "Roman Catholic cathedral in Omaha, Nebraska",
+      "summary": "St. Cecilia Cathedral — Roman Catholic cathedral in Omaha, Nebraska.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Cecilia_Cathedral_(Omaha)",
+      "notability": 35
     },
     {
       "id": "nebraska-scotts-bluff-national-monument",
@@ -583,24 +502,24 @@
       "notability": 31
     },
     {
-      "id": "nebraska-cathedral-of-the-nativity-of-the-blessed-virgin-mary-grand-i",
-      "name": "Cathedral of the Nativity of the Blessed Virgin Mary (Grand Island, Nebraska)",
-      "built": 1928,
-      "yearDisplay": "1926–1928",
+      "id": "nebraska-memorial-stadium",
+      "name": "Memorial Stadium",
+      "built": 1923,
+      "yearDisplay": "1923",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "modern",
       "themes": [
-        "historic"
+        "attraction"
       ],
       "era": "industrial",
-      "lat": 40.9211,
-      "lng": -98.3422,
+      "lat": 40.821023,
+      "lng": -96.705499,
       "location": "Nebraska, Midwest",
-      "condition": "Historic church in Nebraska, United States",
-      "summary": "Cathedral of the Nativity of the Blessed Virgin Mary (Grand Island, Nebraska) — Historic church in Nebraska, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Nativity_of_the_Blessed_Virgin_Mary_(Grand_Island,_Nebraska)",
-      "notability": 31
+      "condition": "Stadium in Nebraska",
+      "summary": "Memorial Stadium — Stadium in Nebraska.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_Stadium_(Lincoln)",
+      "notability": 46
     },
     {
       "id": "nebraska-rose-blumkin-performing-arts-center",
@@ -624,6 +543,26 @@
       "notability": 30
     },
     {
+      "id": "nebraska-cathedral-of-the-nativity-of-the-blessed-virgin-mary-grand-i",
+      "name": "Cathedral of the Nativity of the Blessed Virgin Mary (Grand Island, Nebraska)",
+      "built": 1928,
+      "yearDisplay": "1926–1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 40.9211,
+      "lng": -98.3422,
+      "location": "Nebraska, Midwest",
+      "condition": "Historic church in Nebraska, United States",
+      "summary": "Cathedral of the Nativity of the Blessed Virgin Mary (Grand Island, Nebraska) — Historic church in Nebraska, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Nativity_of_the_Blessed_Virgin_Mary_(Grand_Island,_Nebraska)",
+      "notability": 31
+    },
+    {
       "id": "nebraska-joslyn-art-museum",
       "name": "Joslyn Art Museum",
       "built": 1931,
@@ -642,6 +581,27 @@
       "summary": "Joslyn Art Museum — Art museum in Omaha, Nebraska.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Joslyn_Art_Museum",
       "notability": 39
+    },
+    {
+      "id": "nebraska-captain-meriwether-lewis",
+      "name": "Captain Meriwether Lewis",
+      "built": 1932,
+      "yearDisplay": "1932",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 40.394722,
+      "lng": -95.650556,
+      "location": "Nebraska, Midwest",
+      "condition": "Historic paddle steamship and museum in Nebraska, United States",
+      "summary": "Captain Meriwether Lewis — Historic paddle steamship and museum in Nebraska, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Captain_Meriwether_Lewis",
+      "notability": 33
     },
     {
       "id": "nebraska-nebraska-state-capitol",
@@ -803,6 +763,26 @@
       "notability": 34
     },
     {
+      "id": "nebraska-westroads-mall",
+      "name": "Westroads Mall",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.266389,
+      "lng": -96.068333,
+      "location": "Nebraska, Midwest",
+      "condition": "Shopping mall in Omaha, Nebraska, United States",
+      "summary": "Westroads Mall — Shopping mall in Omaha, Nebraska, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Westroads_Mall",
+      "notability": 35
+    },
+    {
       "id": "nebraska-woodmenlife-tower",
       "name": "WoodmenLife Tower",
       "built": 1969,
@@ -935,6 +915,26 @@
       "notability": 36
     },
     {
+      "id": "nebraska-chi-health-center-omaha",
+      "name": "CHI Health Center Omaha",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.262667,
+      "lng": -95.928206,
+      "location": "Nebraska, Midwest",
+      "condition": "Indoor arena in Omaha, Nebraska",
+      "summary": "CHI Health Center Omaha — Indoor arena in Omaha, Nebraska.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/CHI_Health_Center_Omaha",
+      "notability": 40
+    },
+    {
       "id": "nebraska-charles-schwab-field-omaha",
       "name": "Charles Schwab Field Omaha",
       "built": 2011,
@@ -1039,8 +1039,8 @@
       "id": "nebraska-mutual-of-omaha-tower",
       "name": "Mutual of Omaha Tower",
       "aliases": "Mutual of Omaha Headquarters Tower",
-      "built": 2022,
-      "yearDisplay": "2022",
+      "built": 2026,
+      "yearDisplay": "2026",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

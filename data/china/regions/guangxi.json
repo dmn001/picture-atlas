@@ -20,23 +20,24 @@
   },
   "landmarks": [
     {
-      "id": "guangxi-chengyang-yongji-bridge",
-      "name": "Chengyang Yongji Bridge",
-      "built": 1912,
-      "yearDisplay": "1912",
+      "id": "guangxi-zengpiyan",
+      "name": "Zengpiyan",
+      "built": -10000,
+      "yearDisplay": "c. 10000 BC",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 25.90045,
-      "lng": 109.638061,
-      "condition": "Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengyang_Bridge",
-      "notability": 51,
-      "themes": [],
-      "aliases": "Chengyang Bridge",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 25.215556,
+      "lng": 110.277778,
+      "condition": "Archaeological site in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zengpiyan",
+      "notability": 31,
+      "themes": [
+        "historic"
+      ],
       "location": "Guangxi, South Central China",
-      "summary": "Chengyang Yongji Bridge — Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China."
+      "summary": "Zengpiyan — Archaeological site in Guangxi, China."
     },
     {
       "id": "guangxi-jingjiang-princes-city",
@@ -81,24 +82,6 @@
       "summary": "Lingqu — Canal in China built during the Qin Dynasty (221–206 BC) that connects a tributary of the Yangtze River with part of the Pearl River."
     },
     {
-      "id": "guangxi-pinglu-canal",
-      "name": "Pinglu Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
-      "lat": 22.4525,
-      "lng": 108.94,
-      "condition": "Canal in Guangxi, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinglu_Canal",
-      "notability": 49,
-      "themes": [],
-      "location": "Guangxi, South Central China",
-      "summary": "Pinglu Canal — Canal in Guangxi, China."
-    },
-    {
       "id": "guangxi-rock-paintings-of-hua-mountain",
       "name": "Rock Paintings of Hua Mountain",
       "aliases": "Zuojiang Huashan Rock Art",
@@ -141,42 +124,23 @@
       "summary": "Sun and Moon Pagodas — Twin pagodas in Guilin, Guangxi, China."
     },
     {
-      "id": "guangxi-tian-e-longtan-bridge",
-      "name": "Tian'e Longtan Bridge",
-      "built": 2024,
-      "yearDisplay": "2024",
+      "id": "guangxi-chengyang-yongji-bridge",
+      "name": "Chengyang Yongji Bridge",
+      "built": 1912,
+      "yearDisplay": "1912",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 25.078056,
-      "lng": 107.021111,
-      "condition": "Notable landmark in Guangxi, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tian'e_Longtan_Bridge",
-      "notability": 32,
+      "category": "estate",
+      "era": "industrial",
+      "lat": 25.90045,
+      "lng": 109.638061,
+      "condition": "Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengyang_Bridge",
+      "notability": 51,
       "themes": [],
+      "aliases": "Chengyang Bridge",
       "location": "Guangxi, South Central China",
-      "summary": "Tian'e Longtan Bridge — Notable landmark in Guangxi, China."
-    },
-    {
-      "id": "guangxi-zengpiyan",
-      "name": "Zengpiyan",
-      "built": -10000,
-      "yearDisplay": "c. 10000 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 25.215556,
-      "lng": 110.277778,
-      "condition": "Archaeological site in Guangxi, China",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zengpiyan",
-      "notability": 31,
-      "themes": [
-        "historic"
-      ],
-      "location": "Guangxi, South Central China",
-      "summary": "Zengpiyan — Archaeological site in Guangxi, China."
+      "summary": "Chengyang Yongji Bridge — Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China."
     },
     {
       "id": "guangxi-ban-gioc-detian-falls",
@@ -335,6 +299,42 @@
       "aliases": "Guangxi China Resources Tower",
       "location": "Guangxi, South Central China",
       "summary": "Nanning China Resources Tower — Supertall skyscraper in Nanning, Guangxi, China."
+    },
+    {
+      "id": "guangxi-tian-e-longtan-bridge",
+      "name": "Tian'e Longtan Bridge",
+      "built": 2024,
+      "yearDisplay": "2024",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 25.078056,
+      "lng": 107.021111,
+      "condition": "Notable landmark in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tian'e_Longtan_Bridge",
+      "notability": 32,
+      "themes": [],
+      "location": "Guangxi, South Central China",
+      "summary": "Tian'e Longtan Bridge — Notable landmark in Guangxi, China."
+    },
+    {
+      "id": "guangxi-pinglu-canal",
+      "name": "Pinglu Canal",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 22.4525,
+      "lng": 108.94,
+      "condition": "Canal in Guangxi, China",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinglu_Canal",
+      "notability": 49,
+      "themes": [],
+      "location": "Guangxi, South Central China",
+      "summary": "Pinglu Canal — Canal in Guangxi, China."
     }
   ]
 }

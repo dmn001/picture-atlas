@@ -1254,15 +1254,15 @@
     {
       "id": "cheshire-crewe-hall",
       "name": "Crewe Hall",
-      "built": 2026,
-      "yearDisplay": "2026",
+      "built": 1636,
+      "yearDisplay": "1615–1636",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "modern",
+      "era": "georgian",
       "lat": 53.083,
       "lng": -2.399,
       "location": "Cheshire, England",

@@ -3221,26 +3221,6 @@
       "notability": 85
     },
     {
-      "id": "california-lucas-museum-of-narrative-art",
-      "name": "Lucas Museum of Narrative Art",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 34.015278,
-      "lng": -118.290833,
-      "location": "California, West",
-      "condition": "Planned museum in Los Angeles",
-      "summary": "Lucas Museum of Narrative Art — Planned museum in Los Angeles, California.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lucas_Museum_of_Narrative_Art",
-      "notability": 51
-    },
-    {
       "id": "california-paypal-park",
       "name": "PayPal Park",
       "built": 2015,
@@ -3415,6 +3395,26 @@
       "summary": "Intuit Dome — Indoor basketball arena in Inglewood, California, USA.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Intuit_Dome",
       "notability": 66
+    },
+    {
+      "id": "california-lucas-museum-of-narrative-art",
+      "name": "Lucas Museum of Narrative Art",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 34.015278,
+      "lng": -118.290833,
+      "location": "California, West",
+      "condition": "Museum in Los Angeles",
+      "summary": "Lucas Museum of Narrative Art — Museum in Los Angeles, California.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Lucas_Museum_of_Narrative_Art",
+      "notability": 51
     },
     {
       "id": "california-brightline-west",

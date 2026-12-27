@@ -126,84 +126,6 @@
       "notability": 60
     },
     {
-      "id": "illinois-barack-obama-presidential-center",
-      "name": "Barack Obama Presidential Center",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "frontier",
-      "lat": 41.78625,
-      "lng": -87.585889,
-      "location": "Illinois, Midwest",
-      "condition": "Presidential museum in Chicago, Illinois",
-      "summary": "Barack Obama Presidential Center — Presidential museum in Chicago, Illinois.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barack_Obama_Presidential_Center",
-      "notability": 61
-    },
-    {
-      "id": "illinois-chain-of-rocks-bridge",
-      "name": "Chain of Rocks Bridge",
-      "built": 1929,
-      "yearDisplay": "1929",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 38.7606,
-      "lng": -90.1764,
-      "location": "Illinois, Midwest",
-      "condition": "Historic bridge between St. Louis, Missouri and Madison, Illinois, United States",
-      "summary": "Chain of Rocks Bridge — Historic bridge between St. Louis, Missouri and Madison, Illinois, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chain_of_Rocks_Bridge",
-      "notability": 48
-    },
-    {
-      "id": "illinois-eads-bridge",
-      "name": "Eads Bridge",
-      "built": 1874,
-      "yearDisplay": "1874",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 38.628056,
-      "lng": -90.171389,
-      "location": "Illinois, Midwest",
-      "condition": "Bridge spanning the Mississippi River in St. Louis, Missouri",
-      "summary": "Eads Bridge — Bridge spanning the Mississippi River in St. Louis, Missouri, Illinois.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eads_Bridge",
-      "notability": 57
-    },
-    {
-      "id": "illinois-haymarket-martyrs-monument",
-      "name": "Haymarket Martyrs' Monument",
-      "built": 1893,
-      "yearDisplay": "1893",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "frontier",
-      "lat": 41.869722,
-      "lng": -87.819722,
-      "location": "Illinois, Midwest",
-      "condition": "Tomb in Forest Park, United States of America",
-      "summary": "Haymarket Martyrs' Monument — Tomb in Forest Park, Illinois, United States of America.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haymarket_Martyrs'_Monument",
-      "notability": 49
-    },
-    {
       "id": "illinois-illinois-and-michigan-canal",
       "name": "Illinois and Michigan Canal",
       "built": 1848,
@@ -263,166 +185,6 @@
       "summary": "Mosque Maryam — Mosque in Illinois, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_Maryam",
       "notability": 53
-    },
-    {
-      "id": "illinois-navy-pier",
-      "name": "Navy Pier",
-      "built": 1916,
-      "yearDisplay": "1916",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.891389,
-      "lng": -87.599722,
-      "location": "Illinois, Midwest",
-      "condition": "Amusement pier in Chicago",
-      "summary": "Navy Pier — Amusement pier in Chicago, Illinois.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Navy_Pier",
-      "notability": 56
-    },
-    {
-      "id": "illinois-seatgeek-stadium",
-      "name": "SeatGeek Stadium",
-      "built": 2006,
-      "yearDisplay": "2006",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 41.764722,
-      "lng": -87.806111,
-      "location": "Illinois, Midwest",
-      "condition": "Stadium",
-      "summary": "SeatGeek Stadium — Stadium in Illinois.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/SeatGeek_Stadium",
-      "notability": 61
-    },
-    {
-      "id": "illinois-six-flags-great-america",
-      "name": "Six Flags Great America",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 42.3675,
-      "lng": -87.934444,
-      "location": "Illinois, Midwest",
-      "condition": "Amusement park in Gurnee, Illinois, United States",
-      "summary": "Six Flags Great America — Amusement park in Gurnee, Illinois, United States.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Six_Flags_Great_America",
-      "notability": 49
-    },
-    {
-      "id": "illinois-st-regis-chicago",
-      "name": "St. Regis Chicago",
-      "built": 2020,
-      "yearDisplay": "2020",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 41.887222,
-      "lng": -87.617222,
-      "location": "Illinois, Midwest",
-      "condition": "Supertall skyscraper in Chicago, Illinois, U.S.",
-      "summary": "St. Regis Chicago — Supertall skyscraper in Chicago, Illinois, U.S.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Regis_Chicago",
-      "notability": 54
-    },
-    {
-      "id": "illinois-sullivan-center",
-      "name": "Sullivan Center",
-      "built": 1907,
-      "yearDisplay": "1906–1907",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.881711,
-      "lng": -87.62755,
-      "location": "Illinois, Midwest",
-      "condition": "Former Carson, Pirie, Scott & Co. building in the Chicago Loop",
-      "summary": "Sullivan Center — Former Carson, Pirie, Scott & Co. building in the Chicago Loop, Illinois.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sullivan_Center",
-      "notability": 60
-    },
-    {
-      "id": "illinois-u-505",
-      "name": "U-505",
-      "aliases": "German submarine U-505",
-      "built": 1941,
-      "yearDisplay": "1941",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.791787,
-      "lng": -87.58139,
-      "location": "Illinois, Midwest",
-      "condition": "1941 Type IXC submarine",
-      "summary": "U-505 — 1941 Type IXC submarine in Illinois.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/German_submarine_U-505",
-      "notability": 67
-    },
-    {
-      "id": "illinois-unity-temple",
-      "name": "Unity Temple",
-      "built": 1908,
-      "yearDisplay": "1905–1908",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 41.888389,
-      "lng": -87.796806,
-      "location": "Illinois, Midwest",
-      "condition": "Church in Oak Park, Illinois",
-      "summary": "Unity Temple — Church in Oak Park, Illinois.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unity_Temple",
-      "notability": 57
-    },
-    {
-      "id": "illinois-wrigley-field",
-      "name": "Wrigley Field",
-      "built": 1914,
-      "yearDisplay": "1914",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 41.948056,
-      "lng": -87.655556,
-      "location": "Illinois, Midwest",
-      "condition": "Baseball stadium in Chicago, Illinois, USA; home venue of the Chicago Cubs",
-      "summary": "Wrigley Field — Baseball stadium in Chicago, Illinois, USA; home venue of the Chicago Cubs.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wrigley_Field",
-      "notability": 81
     },
     {
       "id": "illinois-hull-house",
@@ -504,6 +266,26 @@
       "summary": "Illinois State Capitol — State capitol building of the U.S. state of Illinois.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Illinois_State_Capitol",
       "notability": 55
+    },
+    {
+      "id": "illinois-eads-bridge",
+      "name": "Eads Bridge",
+      "built": 1874,
+      "yearDisplay": "1874",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 38.628056,
+      "lng": -90.171389,
+      "location": "Illinois, Midwest",
+      "condition": "Bridge spanning the Mississippi River in St. Louis, Missouri",
+      "summary": "Eads Bridge — Bridge spanning the Mississippi River in St. Louis, Missouri, Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Eads_Bridge",
+      "notability": 57
     },
     {
       "id": "illinois-holy-name-cathedral-chicago",
@@ -588,6 +370,26 @@
       "notability": 73
     },
     {
+      "id": "illinois-haymarket-martyrs-monument",
+      "name": "Haymarket Martyrs' Monument",
+      "built": 1893,
+      "yearDisplay": "1893",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "frontier",
+      "lat": 41.869722,
+      "lng": -87.819722,
+      "location": "Illinois, Midwest",
+      "condition": "Tomb in Forest Park, United States of America",
+      "summary": "Haymarket Martyrs' Monument — Tomb in Forest Park, Illinois, United States of America.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Haymarket_Martyrs'_Monument",
+      "notability": 49
+    },
+    {
       "id": "illinois-monadnock-building",
       "name": "Monadnock Building",
       "built": 1893,
@@ -649,6 +451,65 @@
       "notability": 60
     },
     {
+      "id": "illinois-sullivan-center",
+      "name": "Sullivan Center",
+      "built": 1907,
+      "yearDisplay": "1906–1907",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.881711,
+      "lng": -87.62755,
+      "location": "Illinois, Midwest",
+      "condition": "Former Carson, Pirie, Scott & Co. building in the Chicago Loop",
+      "summary": "Sullivan Center — Former Carson, Pirie, Scott & Co. building in the Chicago Loop, Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sullivan_Center",
+      "notability": 60
+    },
+    {
+      "id": "illinois-unity-temple",
+      "name": "Unity Temple",
+      "built": 1908,
+      "yearDisplay": "1905–1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 41.888389,
+      "lng": -87.796806,
+      "location": "Illinois, Midwest",
+      "condition": "Church in Oak Park, Illinois",
+      "summary": "Unity Temple — Church in Oak Park, Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unity_Temple",
+      "notability": 57
+    },
+    {
+      "id": "illinois-wrigley-field",
+      "name": "Wrigley Field",
+      "built": 1914,
+      "yearDisplay": "1914",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.948056,
+      "lng": -87.655556,
+      "location": "Illinois, Midwest",
+      "condition": "Baseball stadium in Chicago, Illinois, USA; home venue of the Chicago Cubs",
+      "summary": "Wrigley Field — Baseball stadium in Chicago, Illinois, USA; home venue of the Chicago Cubs.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Wrigley_Field",
+      "notability": 81
+    },
+    {
       "id": "illinois-biograph-theater",
       "name": "Biograph Theater",
       "built": 1914,
@@ -668,6 +529,27 @@
       "summary": "Biograph Theater — Theater and former movie theater in Chicago, Illinois, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Biograph_Theater",
       "notability": 48
+    },
+    {
+      "id": "illinois-navy-pier",
+      "name": "Navy Pier",
+      "built": 1916,
+      "yearDisplay": "1916",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.891389,
+      "lng": -87.599722,
+      "location": "Illinois, Midwest",
+      "condition": "Amusement pier in Chicago",
+      "summary": "Navy Pier — Amusement pier in Chicago, Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Navy_Pier",
+      "notability": 56
     },
     {
       "id": "illinois-institute-for-the-study-of-ancient-cultures-west-asia-north-",
@@ -751,6 +633,24 @@
       "notability": 58
     },
     {
+      "id": "illinois-chain-of-rocks-bridge",
+      "name": "Chain of Rocks Bridge",
+      "built": 1929,
+      "yearDisplay": "1929",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 38.7606,
+      "lng": -90.1764,
+      "location": "Illinois, Midwest",
+      "condition": "Historic bridge between St. Louis, Missouri and Madison, Illinois, United States",
+      "summary": "Chain of Rocks Bridge — Historic bridge between St. Louis, Missouri and Madison, Illinois, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chain_of_Rocks_Bridge",
+      "notability": 48
+    },
+    {
       "id": "illinois-chicago-board-of-trade-building",
       "name": "Chicago Board of Trade Building",
       "built": 1930,
@@ -812,6 +712,28 @@
       "summary": "Kenneth C. Griffin Museum of Science and Industry — Museum in Chicago, Illinois, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Science_and_Industry_(Chicago)",
       "notability": 66
+    },
+    {
+      "id": "illinois-u-505",
+      "name": "U-505",
+      "aliases": "German submarine U-505",
+      "built": 1941,
+      "yearDisplay": "1941",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 41.791787,
+      "lng": -87.58139,
+      "location": "Illinois, Midwest",
+      "condition": "1941 Type IXC submarine",
+      "summary": "U-505 — 1941 Type IXC submarine in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/German_submarine_U-505",
+      "notability": 67
     },
     {
       "id": "illinois-marina-city",
@@ -912,6 +834,26 @@
       "summary": "Aon Center — Skyscraper in the Chicago Loop, Chicago, Illinois, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aon_Center_(Chicago)",
       "notability": 78
+    },
+    {
+      "id": "illinois-six-flags-great-america",
+      "name": "Six Flags Great America",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 42.3675,
+      "lng": -87.934444,
+      "location": "Illinois, Midwest",
+      "condition": "Amusement park in Gurnee, Illinois, United States",
+      "summary": "Six Flags Great America — Amusement park in Gurnee, Illinois, United States.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Six_Flags_Great_America",
+      "notability": 49
     },
     {
       "id": "illinois-allstate-arena",
@@ -1032,6 +974,26 @@
       "notability": 66
     },
     {
+      "id": "illinois-seatgeek-stadium",
+      "name": "SeatGeek Stadium",
+      "built": 2006,
+      "yearDisplay": "2006",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.764722,
+      "lng": -87.806111,
+      "location": "Illinois, Midwest",
+      "condition": "Stadium",
+      "summary": "SeatGeek Stadium — Stadium in Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/SeatGeek_Stadium",
+      "notability": 61
+    },
+    {
       "id": "illinois-aqua",
       "name": "Aqua",
       "built": 2009,
@@ -1068,6 +1030,44 @@
       "summary": "Trump International Hotel and Tower — Skyscraper condo-hotel in downtown Chicago, Illinois.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trump_International_Hotel_and_Tower_(Chicago)",
       "notability": 80
+    },
+    {
+      "id": "illinois-st-regis-chicago",
+      "name": "St. Regis Chicago",
+      "built": 2020,
+      "yearDisplay": "2020",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 41.887222,
+      "lng": -87.617222,
+      "location": "Illinois, Midwest",
+      "condition": "Supertall skyscraper in Chicago, Illinois, U.S.",
+      "summary": "St. Regis Chicago — Supertall skyscraper in Chicago, Illinois, U.S.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Regis_Chicago",
+      "notability": 54
+    },
+    {
+      "id": "illinois-barack-obama-presidential-center",
+      "name": "Barack Obama Presidential Center",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 41.78625,
+      "lng": -87.585889,
+      "location": "Illinois, Midwest",
+      "condition": "Presidential museum in Chicago, Illinois",
+      "summary": "Barack Obama Presidential Center — Presidential museum in Chicago, Illinois.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Barack_Obama_Presidential_Center",
+      "notability": 61
     }
   ]
 }

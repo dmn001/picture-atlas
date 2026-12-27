@@ -2,7 +2,7 @@
   "slug": "oman",
   "name": "Oman",
   "nation": "Asia",
-  "tagline": "Asia · 72 Notable Landmarks",
+  "tagline": "Asia · 73 Notable Landmarks",
   "description": "Explore 7 iconic landmarks in Oman (Asia) in 3D.",
   "bbox": [
     51.9776,
@@ -63,6 +63,111 @@
   ],
   "landmarks": [
     {
+      "id": "oman-bat-al-khutm-and-al-ayn-archaeological-sites",
+      "name": "Bat, Al-Khutm and Al-Ayn archaeological sites",
+      "aliases": "Archaeological Sites of Bat, Al-Khutm and Al-Ayn",
+      "built": -2500,
+      "yearDisplay": "3rd millennium BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 23.27,
+      "lng": 56.745,
+      "location": "Oman, Asia",
+      "condition": "UNESCO World Heritage Site · Archaeological site",
+      "summary": "Bat, Al-Khutm and Al-Ayn archaeological sites — UNESCO World Heritage Site · Archaeological site in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Sites_of_Bat,_Al-Khutm_and_Al-Ayn",
+      "notability": 82
+    },
+    {
+      "id": "oman-khor-rori",
+      "name": "Khor Rori",
+      "built": -250,
+      "yearDisplay": "3rd century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 17.039,
+      "lng": 54.4344,
+      "location": "Oman, Asia",
+      "condition": "Archaeological site in Oman",
+      "summary": "Khor Rori — Archaeological site in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khor_Rori",
+      "notability": 39
+    },
+    {
+      "id": "oman-archaeological-site-of-shisr",
+      "name": "Archaeological Site of Shisr",
+      "built": 350,
+      "yearDisplay": "4th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 18.2551,
+      "lng": 53.6489,
+      "location": "Oman, Asia",
+      "condition": "Archeological site in Oman",
+      "summary": "Archaeological Site of Shisr — Archeological site in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_site_of_Shisr",
+      "notability": 40
+    },
+    {
+      "id": "oman-aflaj-irrigation-system-of-oman",
+      "name": "Aflaj Irrigation System of Oman",
+      "aliases": "Aflaj Irrigation Systems of Oman",
+      "built": 500,
+      "yearDisplay": "500",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 22.998889,
+      "lng": 57.536056,
+      "location": "Oman, Asia",
+      "condition": "UNESCO World Heritage Site · Irrigation system in Oman",
+      "summary": "Aflaj Irrigation System of Oman — UNESCO World Heritage Site · Irrigation system in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aflaj_Irrigation_Systems_of_Oman",
+      "notability": 94
+    },
+    {
+      "id": "oman-al-baleed-archeological-park",
+      "name": "Al Baleed Archeological Park",
+      "aliases": "Al-Baleed Archaeological Park",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 17.008917,
+      "lng": 54.134556,
+      "location": "Oman, Asia",
+      "condition": "Archaeological site in Oman",
+      "summary": "Al Baleed Archeological Park — Archaeological site in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Baleed_Archaeological_Park",
+      "notability": 35
+    },
+    {
       "id": "oman-al-shawathna-mosque",
       "name": "Al-Shawathna Mosque",
       "aliases": "Al-Shawadhna Mosque",
@@ -82,6 +187,47 @@
       "summary": "Al-Shawathna Mosque — Historic mosque in Nizwa, Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Shawadhna_Mosque",
       "notability": 27
+    },
+    {
+      "id": "oman-mazin-bin-ghadoubah-mosque",
+      "name": "Mazin Bin Ghadoubah Mosque",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 23.311388,
+      "lng": 58.010619,
+      "location": "Oman, Asia",
+      "condition": "Oldest mosque in Oman",
+      "summary": "Mazin Bin Ghadoubah Mosque — Oldest mosque in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mazin_Bin_Ghadoubah_Mosque",
+      "notability": 30
+    },
+    {
+      "id": "oman-bahla-fort",
+      "name": "Bahla Fort",
+      "built": 1150,
+      "yearDisplay": "12th–15th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 22.9644,
+      "lng": 57.3007,
+      "location": "Oman, Asia",
+      "condition": "UNESCO World Heritage Site · Medieval Islamic fort in Oman",
+      "summary": "Bahla Fort — UNESCO World Heritage Site · Medieval Islamic fort in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahla_Fort",
+      "notability": 100
     },
     {
       "id": "oman-bibi-maryam-mausoleum",
@@ -126,106 +272,24 @@
       "notability": 42
     },
     {
-      "id": "oman-nakhal-fort",
-      "name": "Nakhal Fort",
-      "built": 1834,
-      "yearDisplay": "1834",
+      "id": "oman-nizwa-fort",
+      "name": "Nizwa Fort",
+      "built": 1650,
+      "yearDisplay": "1650s",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
-      "lat": 23.3947,
-      "lng": 57.8285,
+      "era": "renaissance",
+      "lat": 22.933333,
+      "lng": 57.530278,
       "location": "Oman, Asia",
-      "condition": "Fort in Oman",
-      "summary": "Nakhal Fort — Fort in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nakhal_Fort",
-      "notability": 42
-    },
-    {
-      "id": "oman-aflaj-irrigation-system-of-oman",
-      "name": "Aflaj Irrigation System of Oman",
-      "aliases": "Aflaj Irrigation Systems of Oman",
-      "built": 500,
-      "yearDisplay": "500",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 22.998889,
-      "lng": 57.536056,
-      "location": "Oman, Asia",
-      "condition": "UNESCO World Heritage Site · Irrigation system in Oman",
-      "summary": "Aflaj Irrigation System of Oman — UNESCO World Heritage Site · Irrigation system in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Aflaj_Irrigation_Systems_of_Oman",
-      "notability": 94
-    },
-    {
-      "id": "oman-al-alam-palace",
-      "name": "Al Alam Palace",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 23.616,
-      "lng": 58.5947,
-      "location": "Oman, Asia",
-      "condition": "Ceremonial palace of the Sultan of Oman",
-      "summary": "Al Alam Palace — Ceremonial palace of the Sultan of Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Alam_Palace",
-      "notability": 50
-    },
-    {
-      "id": "oman-al-baleed-archeological-park",
-      "name": "Al Baleed Archeological Park",
-      "aliases": "Al-Baleed Archaeological Park",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 17.008917,
-      "lng": 54.134556,
-      "location": "Oman, Asia",
-      "condition": "Archaeological site in Oman",
-      "summary": "Al Baleed Archeological Park — Archaeological site in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Baleed_Archaeological_Park",
-      "notability": 35
-    },
-    {
-      "id": "oman-al-emarat-cricket-stadium",
-      "name": "Al Emarat Cricket Stadium",
-      "aliases": "Oman Cricket Academy Ground",
-      "built": 2012,
-      "yearDisplay": "2012",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 23.488083,
-      "lng": 58.493972,
-      "location": "Oman, Asia",
-      "condition": "Cricket ground",
-      "summary": "Al Emarat Cricket Stadium — Cricket ground in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oman_Cricket_Academy_Ground",
-      "notability": 42
+      "condition": "Fortress in Oman",
+      "summary": "Nizwa Fort — Fortress in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizwa_Fort",
+      "notability": 41
     },
     {
       "id": "oman-al-hazm-castle",
@@ -246,6 +310,26 @@
       "summary": "Al Hazm Castle — Castle in Rustaq, Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Hazm_Castle",
       "notability": 25
+    },
+    {
+      "id": "oman-nakhal-fort",
+      "name": "Nakhal Fort",
+      "built": 1834,
+      "yearDisplay": "1834",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 23.3947,
+      "lng": 57.8285,
+      "location": "Oman, Asia",
+      "condition": "Fort in Oman",
+      "summary": "Nakhal Fort — Fort in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nakhal_Fort",
+      "notability": 42
     },
     {
       "id": "oman-al-maamoura-palace",
@@ -286,69 +370,6 @@
       "summary": "Al Shomoukh Palace — Sultan of Oman's palace in Manah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Shomoukh_Palace",
       "notability": 26
-    },
-    {
-      "id": "oman-archaeological-site-of-shisr",
-      "name": "Archaeological Site of Shisr",
-      "built": 350,
-      "yearDisplay": "4th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 18.2551,
-      "lng": 53.6489,
-      "location": "Oman, Asia",
-      "condition": "Archeological site in Oman",
-      "summary": "Archaeological Site of Shisr — Archeological site in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_site_of_Shisr",
-      "notability": 40
-    },
-    {
-      "id": "oman-bahla-fort",
-      "name": "Bahla Fort",
-      "built": 1150,
-      "yearDisplay": "12th–15th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 22.9644,
-      "lng": 57.3007,
-      "location": "Oman, Asia",
-      "condition": "UNESCO World Heritage Site · Medieval Islamic fort in Oman",
-      "summary": "Bahla Fort — UNESCO World Heritage Site · Medieval Islamic fort in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahla_Fort",
-      "notability": 100
-    },
-    {
-      "id": "oman-bat-al-khutm-and-al-ayn-archaeological-sites",
-      "name": "Bat, Al-Khutm and Al-Ayn archaeological sites",
-      "aliases": "Archaeological Sites of Bat, Al-Khutm and Al-Ayn",
-      "built": -2500,
-      "yearDisplay": "3rd millennium BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 23.27,
-      "lng": 56.745,
-      "location": "Oman, Asia",
-      "condition": "UNESCO World Heritage Site · Archaeological site",
-      "summary": "Bat, Al-Khutm and Al-Ayn archaeological sites — UNESCO World Heritage Site · Archaeological site in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Sites_of_Bat,_Al-Khutm_and_Al-Ayn",
-      "notability": 82
     },
     {
       "id": "oman-beit-al-barakah",
@@ -433,26 +454,6 @@
       "notability": 31
     },
     {
-      "id": "oman-khor-rori",
-      "name": "Khor Rori",
-      "built": -250,
-      "yearDisplay": "3rd century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 17.039,
-      "lng": 54.4344,
-      "location": "Oman, Asia",
-      "condition": "Archaeological site in Oman",
-      "summary": "Khor Rori — Archaeological site in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khor_Rori",
-      "notability": 39
-    },
-    {
       "id": "oman-land-of-frankincense",
       "name": "Land of Frankincense",
       "built": 1850,
@@ -472,44 +473,6 @@
       "summary": "Land of Frankincense — UNESCO World Heritage Site · Cultural landscape in Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Land_of_Frankincense",
       "notability": 86
-    },
-    {
-      "id": "oman-mazin-bin-ghadoubah-mosque",
-      "name": "Mazin Bin Ghadoubah Mosque",
-      "built": 650,
-      "yearDisplay": "7th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 23.311388,
-      "lng": 58.010619,
-      "location": "Oman, Asia",
-      "condition": "Oldest mosque in Oman",
-      "summary": "Mazin Bin Ghadoubah Mosque — Oldest mosque in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mazin_Bin_Ghadoubah_Mosque",
-      "notability": 30
-    },
-    {
-      "id": "oman-mohammed-al-ameen-mosque",
-      "name": "Mohammed Al Ameen Mosque",
-      "built": 2014,
-      "yearDisplay": "2014",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 23.578532,
-      "lng": 58.414223,
-      "location": "Oman, Asia",
-      "condition": "Mosque in Bawshar Governarate, Muscat, Oman Sultanate",
-      "summary": "Mohammed Al Ameen Mosque — Mosque in Bawshar Governarate, Muscat, Oman Sultanate.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_Al_Ameen_Mosque",
-      "notability": 31
     },
     {
       "id": "oman-museum-of-the-land-of-frankincense",
@@ -552,26 +515,6 @@
       "notability": 22
     },
     {
-      "id": "oman-nizwa-fort",
-      "name": "Nizwa Fort",
-      "built": 1650,
-      "yearDisplay": "1650s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 22.933333,
-      "lng": 57.530278,
-      "location": "Oman, Asia",
-      "condition": "Fortress in Oman",
-      "summary": "Nizwa Fort — Fortress in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Nizwa_Fort",
-      "notability": 41
-    },
-    {
       "id": "oman-nizwa-sports-complex",
       "name": "Nizwa Sports Complex",
       "built": 1850,
@@ -610,26 +553,6 @@
       "summary": "Oman Botanic Garden — Botanical gardens in Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oman_Botanic_Garden",
       "notability": 29
-    },
-    {
-      "id": "oman-omani-french-museum",
-      "name": "Omani French Museum",
-      "built": 1992,
-      "yearDisplay": "1992",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 23.6149,
-      "lng": 58.5917,
-      "location": "Oman, Asia",
-      "condition": "Omani-french heritage museum. in Muscat, Oman",
-      "summary": "Omani French Museum — Omani-french heritage museum. in Muscat, Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omani_French_Museum",
-      "notability": 23
     },
     {
       "id": "oman-qalhat",
@@ -694,25 +617,6 @@
       "notability": 22
     },
     {
-      "id": "oman-shiva-temple-muscat",
-      "name": "Shiva temple, Muscat",
-      "aliases": "Motishwar Mandir",
-      "built": 1909,
-      "yearDisplay": "1892–1909",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": 23.609729,
-      "lng": 58.588217,
-      "location": "Oman, Asia",
-      "condition": "Hindu temple in Oman",
-      "summary": "Shiva temple, Muscat — Hindu temple in Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Motishwar_Mandir",
-      "notability": 34
-    },
-    {
       "id": "oman-sohar-regional-sports-complex",
       "name": "Sohar Regional Sports Complex",
       "built": 1850,
@@ -733,99 +637,6 @@
       "notability": 21
     },
     {
-      "id": "oman-st-francis-xavier-church-salalah",
-      "name": "St. Francis Xavier Church, Salalah",
-      "built": 1981,
-      "yearDisplay": "1981",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 17.03065,
-      "lng": 54.1572,
-      "location": "Oman, Asia",
-      "condition": "Church in Salalah, Oman",
-      "summary": "St. Francis Xavier Church, Salalah — Church in Salalah, Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Francis_Xavier_Church,_Salalah",
-      "notability": 21
-    },
-    {
-      "id": "oman-sts-peter-and-paul-church-muscat",
-      "name": "Sts. Peter and Paul Church, Muscat",
-      "built": 1977,
-      "yearDisplay": "1977",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 23.606665,
-      "lng": 58.535846,
-      "location": "Oman, Asia",
-      "condition": "Church in Muscat, Oman",
-      "summary": "Sts. Peter and Paul Church, Muscat — Church in Muscat, Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sts._Peter_and_Paul_Church,_Muscat",
-      "notability": 23
-    },
-    {
-      "id": "oman-sultan-qaboos-grand-mosque-q29514082",
-      "name": "Sultan Qaboos Grand Mosque",
-      "aliases": "Sultan Qaboos Grand Mosque, Sohar",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 24.31268,
-      "lng": 56.75695,
-      "location": "Oman, Asia",
-      "condition": "Mosque in Sohar, Oman",
-      "summary": "Sultan Qaboos Grand Mosque — Mosque in Sohar, Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque,_Sohar",
-      "notability": 29
-    },
-    {
-      "id": "oman-sultan-qaboos-grand-mosque-al-buraimi",
-      "name": "Sultan Qaboos Grand Mosque, Al-Buraimi",
-      "built": 1993,
-      "yearDisplay": "1993",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 24.261264,
-      "lng": 55.784392,
-      "location": "Oman, Asia",
-      "condition": "Mosque in the Sultanate of Oman",
-      "summary": "Sultan Qaboos Grand Mosque, Al-Buraimi — Mosque in the Sultanate of Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque,_Al-Buraimi",
-      "notability": 23
-    },
-    {
-      "id": "oman-sur-sports-complex",
-      "name": "Sur Sports Complex",
-      "built": 1996,
-      "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 22.5277,
-      "lng": 59.4735,
-      "location": "Oman, Asia",
-      "condition": "Multi-use stadium in Sur, Oman",
-      "summary": "Sur Sports Complex — Multi-use stadium in Sur, Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sur_Sports_Complex",
-      "notability": 20
-    },
-    {
       "id": "oman-tomb-of-job",
       "name": "Tomb of Job",
       "built": 1850,
@@ -844,6 +655,25 @@
       "summary": "Tomb of Job — Alleged tomb of Abrahamic prophet in Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Job",
       "notability": 38
+    },
+    {
+      "id": "oman-shiva-temple-muscat",
+      "name": "Shiva temple, Muscat",
+      "aliases": "Motishwar Mandir",
+      "built": 1909,
+      "yearDisplay": "1892–1909",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 23.609729,
+      "lng": 58.588217,
+      "location": "Oman, Asia",
+      "condition": "Hindu temple in Oman",
+      "summary": "Shiva temple, Muscat — Hindu temple in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Motishwar_Mandir",
+      "notability": 34
     },
     {
       "id": "oman-al-hoota-cave",
@@ -1087,6 +917,24 @@
       "notability": 21
     },
     {
+      "id": "oman-al-alam-palace",
+      "name": "Al Alam Palace",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.616,
+      "lng": 58.5947,
+      "location": "Oman, Asia",
+      "condition": "Ceremonial palace of the Sultan of Oman",
+      "summary": "Al Alam Palace — Ceremonial palace of the Sultan of Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Alam_Palace",
+      "notability": 50
+    },
+    {
       "id": "oman-museum-of-omani-heritage",
       "name": "Museum of Omani Heritage",
       "built": 1974,
@@ -1127,6 +975,24 @@
       "notability": 30
     },
     {
+      "id": "oman-sts-peter-and-paul-church-muscat",
+      "name": "Sts. Peter and Paul Church, Muscat",
+      "built": 1977,
+      "yearDisplay": "1977",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.606665,
+      "lng": 58.535846,
+      "location": "Oman, Asia",
+      "condition": "Church in Muscat, Oman",
+      "summary": "Sts. Peter and Paul Church, Muscat — Church in Muscat, Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sts._Peter_and_Paul_Church,_Muscat",
+      "notability": 23
+    },
+    {
       "id": "oman-the-national-museum-sultanate-of-oman",
       "name": "The National Museum - Sultanate of Oman",
       "aliases": "National Museum (Oman)",
@@ -1146,6 +1012,24 @@
       "summary": "The National Museum - Sultanate of Oman — National museum in Old Muscat, Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_(Oman)",
       "notability": 35
+    },
+    {
+      "id": "oman-st-francis-xavier-church-salalah",
+      "name": "St. Francis Xavier Church, Salalah",
+      "built": 1981,
+      "yearDisplay": "1981",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 17.03065,
+      "lng": 54.1572,
+      "location": "Oman, Asia",
+      "condition": "Church in Salalah, Oman",
+      "summary": "St. Francis Xavier Church, Salalah — Church in Salalah, Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Francis_Xavier_Church,_Salalah",
+      "notability": 21
     },
     {
       "id": "oman-oman-natural-history-museum",
@@ -1284,22 +1168,24 @@
       "notability": 25
     },
     {
-      "id": "oman-sultan-qaboos-grand-mosque",
-      "name": "Sultan Qaboos Grand Mosque",
-      "built": 2001,
-      "yearDisplay": "2001",
+      "id": "oman-omani-french-museum",
+      "name": "Omani French Museum",
+      "built": 1992,
+      "yearDisplay": "1992",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "themes": [],
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
-      "lat": 23.583889,
-      "lng": 58.389167,
+      "lat": 23.6149,
+      "lng": 58.5917,
       "location": "Oman, Asia",
-      "condition": "Mosque in Muscat, Sultanate of Oman",
-      "summary": "Sultan Qaboos Grand Mosque — Mosque in Muscat, Sultanate of Oman.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
-      "notability": 69
+      "condition": "Omani-french heritage museum. in Muscat, Oman",
+      "summary": "Omani French Museum — Omani-french heritage museum. in Muscat, Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Omani_French_Museum",
+      "notability": 23
     },
     {
       "id": "oman-sultan-s-armed-forces-museum",
@@ -1320,6 +1206,24 @@
       "summary": "Sultan's Armed Forces Museum — Military history museum. in Ruwi, Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan's_Armed_Forces_Museum",
       "notability": 21
+    },
+    {
+      "id": "oman-sultan-qaboos-grand-mosque-al-buraimi",
+      "name": "Sultan Qaboos Grand Mosque, Al-Buraimi",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 24.261264,
+      "lng": 55.784392,
+      "location": "Oman, Asia",
+      "condition": "Mosque in the Sultanate of Oman",
+      "summary": "Sultan Qaboos Grand Mosque, Al-Buraimi — Mosque in the Sultanate of Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque,_Al-Buraimi",
+      "notability": 23
     },
     {
       "id": "oman-arabian-oryx-sanctuary",
@@ -1363,6 +1267,26 @@
       "notability": 21
     },
     {
+      "id": "oman-sur-sports-complex",
+      "name": "Sur Sports Complex",
+      "built": 1996,
+      "yearDisplay": "1996",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 22.5277,
+      "lng": 59.4735,
+      "location": "Oman, Asia",
+      "condition": "Multi-use stadium in Sur, Oman",
+      "summary": "Sur Sports Complex — Multi-use stadium in Sur, Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sur_Sports_Complex",
+      "notability": 20
+    },
+    {
       "id": "oman-al-saleel-national-park",
       "name": "Al Saleel National Park",
       "built": 1997,
@@ -1401,6 +1325,24 @@
       "summary": "Bait al Zubair Museum — Ethnographic museum in Muscat, Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bait_Al_Zubair",
       "notability": 27
+    },
+    {
+      "id": "oman-sultan-qaboos-grand-mosque",
+      "name": "Sultan Qaboos Grand Mosque",
+      "built": 2001,
+      "yearDisplay": "2001",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.583889,
+      "lng": 58.389167,
+      "location": "Oman, Asia",
+      "condition": "Mosque in Muscat, Sultanate of Oman",
+      "summary": "Sultan Qaboos Grand Mosque — Mosque in Muscat, Sultanate of Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque",
+      "notability": 69
     },
     {
       "id": "oman-muscat-city-centre",
@@ -1502,6 +1444,82 @@
       "summary": "Royal Opera House Muscat — Opera house in Oman.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Opera_House_Muscat",
       "notability": 43
+    },
+    {
+      "id": "oman-al-emarat-cricket-stadium",
+      "name": "Al Emarat Cricket Stadium",
+      "aliases": "Oman Cricket Academy Ground",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 23.488083,
+      "lng": 58.493972,
+      "location": "Oman, Asia",
+      "condition": "Cricket ground",
+      "summary": "Al Emarat Cricket Stadium — Cricket ground in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Oman_Cricket_Academy_Ground",
+      "notability": 42
+    },
+    {
+      "id": "oman-mohammed-al-ameen-mosque",
+      "name": "Mohammed Al Ameen Mosque",
+      "built": 2014,
+      "yearDisplay": "2014",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.578532,
+      "lng": 58.414223,
+      "location": "Oman, Asia",
+      "condition": "Mosque in Bawshar Governarate, Muscat, Oman Sultanate",
+      "summary": "Mohammed Al Ameen Mosque — Mosque in Bawshar Governarate, Muscat, Oman Sultanate.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_Al_Ameen_Mosque",
+      "notability": 31
+    },
+    {
+      "id": "oman-sultan-qaboos-grand-mosque-q29514082",
+      "name": "Sultan Qaboos Grand Mosque",
+      "aliases": "Sultan Qaboos Grand Mosque, Sohar",
+      "built": 2016,
+      "yearDisplay": "2016",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 24.31268,
+      "lng": 56.75695,
+      "location": "Oman, Asia",
+      "condition": "Mosque in Sohar, Oman",
+      "summary": "Sultan Qaboos Grand Mosque — Mosque in Sohar, Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sultan_Qaboos_Grand_Mosque,_Sohar",
+      "notability": 29
+    },
+    {
+      "id": "oman-muscat-flagpole",
+      "name": "Muscat flagpole",
+      "built": 2025,
+      "yearDisplay": "2025",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 23.59801,
+      "lng": 58.43196,
+      "location": "Oman, Asia",
+      "condition": "Flagpole in Oman",
+      "summary": "Muscat flagpole — Flagpole in Oman.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Muscat_flagpole",
+      "notability": 24
     }
   ]
 }

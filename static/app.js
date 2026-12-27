@@ -112,7 +112,7 @@
     timelineStops: [],
     // "natural" was a category pill before the Nature button replaced it
     filter: saved.filter && saved.filter !== "natural" ? saved.filter : "all",
-    placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature", "future"].includes(saved.placeGroup) ? saved.placeGroup : "all",
+    placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature", "new", "future"].includes(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     dockShown: saved.dockShown === true, // hidden until asked for: the photos are on the map
@@ -581,8 +581,8 @@
     } else {
       const castleLabel = state.atlas === "us" ? "Forts & Mon." : "Castles";
       const estateLabel = state.atlas === "us" || state.atlas === "uk" ? "Estates & Kirks" : "Palaces & Sacred";
-      // Nature places are nearly all one category, and future ones are few, so there is nothing to narrow down
-      const pills = ["nature", "future"].includes(state.placeGroup) ? [] : [
+      // Nature places are nearly all one category, and new and future ones are few, so there is nothing to narrow down
+      const pills = ["nature", "new", "future"].includes(state.placeGroup) ? [] : [
         ["castle", castleLabel, "dot-castle"],
         ["ancient", "Ancient", "dot-ancient"],
         ["estate", estateLabel, "dot-estate"],
@@ -602,10 +602,10 @@
     }
 
     placeGroupsEl.classList.toggle("hidden", state.atlas === "vegas");
-    const soonest = state.atlas !== "vegas" && state.placeGroup === "future";
+    const [order, orderTitle] = { new: ["Newest", "Newest places first"], future: ["Soonest", "The first to be ready on top"] }[state.atlas === "vegas" ? "" : state.placeGroup] || ["Oldest", "Oldest places first"];
     const chronoBtn = document.getElementById("sortChronoBtn");
-    chronoBtn.textContent = soonest ? "Soonest" : "Oldest";
-    chronoBtn.title = soonest ? "The first to be ready on top" : "Oldest places first";
+    chronoBtn.textContent = order;
+    chronoBtn.title = orderTitle;
     placeGroupsEl.querySelectorAll("button").forEach((b) => {
       const on = b.dataset.group === state.placeGroup;
       b.classList.toggle("active", on);
@@ -807,7 +807,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=27`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=28`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -870,25 +870,29 @@
     return !region.groupFilter || item.groupName === region.groupFilter;
   }
 
-  /* The Future button shows all that is being built, however far the map is zoomed out: there are few, and most are lesser places */
+  /* The New and Future buttons show all of their places, however far the map is zoomed out: there are few, and most are lesser ones */
 
-  const futureExtras = new Map(); // atlas -> Promise of its lesser places that are not ready yet
+  const NEW_YEARS = 1; // "New" is this year and so many before it. Keep in sync with app.py and build-worker-assets.mjs
+  const shortLists = new Map(); // "atlas/new" or "atlas/future" -> Promise of the lesser places
   const wantsFuture = () => state.placeGroup === "future" && state.atlas !== "vegas" && !roundMap;
+  const wantsShortList = () => (wantsFuture() || state.placeGroup === "new") && state.atlas !== "vegas" && !roundMap;
+  const isNew = (item) => item.status === "standing" && item.category !== "natural" && item.built >= posToYear(1000) - NEW_YEARS;
 
-  function loadFutureExtras() {
+  function loadShortList(kind) {
     const { atlas, meta } = state;
     if (!meta || meta.atlas !== atlas) return Promise.resolve([]);
-    if (!futureExtras.has(atlas)) {
-      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/future?v=3`)
+    const key = `${atlas}/${kind}`;
+    if (!shortLists.has(key)) {
+      const promise = fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/${kind}?v=4`)
         .then((file) => readExtras(file, atlas, meta))
         .catch((e) => {
-          futureExtras.delete(atlas); // try again on the next move
-          console.warn("Future places load error:", e);
+          shortLists.delete(key); // try again on the next move
+          console.warn("Places load error:", e);
           return [];
         });
-      futureExtras.set(atlas, promise);
+      shortLists.set(key, promise);
     }
-    return futureExtras.get(atlas);
+    return shortLists.get(key);
   }
 
   async function extraTilesInView() {
@@ -897,22 +901,22 @@
   }
 
   const extrasToShow = (tiles) =>
-    wantsFuture() ? tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item)) : tiles.length ? thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item))) : [];
+    wantsShortList() ? tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item)) : tiles.length ? thinOutExtras(tiles.flat().filter((item) => isInRegion(item) && matchesPlaceFilters(item))) : [];
 
   async function refreshExtras() {
     if (!mlMap || mlMap.isMoving()) return; // moveend starts the next run
     const run = ++extraRun;
     const region = state.region;
     const wantTiles = Boolean(state.styleReady && state.atlas !== "vegas" && !roundMap && mlMap.getZoom() >= EXTRA_MIN_ZOOM);
-    const future = wantsFuture();
-    if (!wantTiles && !future && !state.extras.length) return;
-    const tiles = future ? [await loadFutureExtras()] : wantTiles ? await extraTilesInView() : [];
+    const short = wantsShortList();
+    if (!wantTiles && !short && !state.extras.length) return;
+    const tiles = short ? [await loadShortList(state.placeGroup)] : wantTiles ? await extraTilesInView() : [];
     if (run !== extraRun || region !== state.region) return;
     const extras = extrasToShow(tiles);
     const old = state.extras;
     if (old.length === extras.length && extras.every((item, i) => item === old[i])) return;
     state.extras = extras;
-    if (future) return renderAll(); // the list has them too
+    if (short) return renderAll(); // the list has them too
     if (state.viewOnly) scheduleViewRefresh();
     if (!mapDrawsWholeRegion()) return; // ranked maps only change with the list
     const onMap = getMapLandmarks();
@@ -930,7 +934,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=26`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=27`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -1031,9 +1035,10 @@
 
   // The list covers the whole region, so extra places only join it while it follows the map. The map
   // itself always shows them, without a rank number when the list does not include them.
-  // The Historic / Attractions / Nature / Future buttons and the category pills
+  // The Historic / Attractions / Nature / New / Future buttons and the category pills
   function matchesPlaceFilters(item) {
-    if (state.placeGroup !== "all" && !(item.themes || []).includes(state.placeGroup)) return false;
+    if (state.placeGroup === "new" && !isNew(item)) return false;
+    if (!["all", "new"].includes(state.placeGroup) && !(item.themes || []).includes(state.placeGroup)) return false;
     if (state.filter === "all") return true;
     return state.filter === "ruins" ? item.status === "ruined" : item.category === state.filter;
   }
@@ -1066,7 +1071,7 @@
     };
     // While the map flies to a region there is no view yet, so list that region
     const flying = state.viewOnly && !state.viewIds && !wholeRegionForMap;
-    const base = (flying ? state.region.landmarks : state.viewOnly || wantsFuture() ? allPlaces() : state.landmarks).filter(matches);
+    const base = (flying ? state.region.landmarks : state.viewOnly || wantsShortList() ? allPlaces() : state.landmarks).filter(matches);
 
     // Rank by notability (Wikipedia sitelinks)
     const byRank = [...base].sort((a, b) => (b.notability || 0) - (a.notability || 0) || a.built - b.built);
@@ -1105,9 +1110,10 @@
     if (state.sortMode === "rank") {
       enriched.sort((a, b) => a._viewRank - b._viewRank);
     } else {
-      enriched.sort((a, b) => a.built - b.built || a.name.localeCompare(b.name));
+      const newest = wantsShortList() && state.placeGroup === "new"; // most are of the same two years, so the best known of each goes first
+      enriched.sort((a, b) => (newest ? b.built - a.built || a._viewRank - b._viewRank : a.built - b.built) || a.name.localeCompare(b.name));
     }
-    if (wholeRegionForMap && !state.viewOnly && !wantsFuture()) {
+    if (wholeRegionForMap && !state.viewOnly && !wantsShortList()) {
       state.extras.filter(matches).forEach((item) => {
         enriched.push({ ...item, _viewRank: byRank.length + 1000 - item.notability, _displayRank: null });
       });
@@ -3052,10 +3058,10 @@
   // Main landmarks rarely change while panning or zooming; cache their name zooms and GeoJSON features
   // so adding or clearing nearby extra places does not recompute 15,000+ world landmarks.
   function gpuFeaturesFor(visible) {
-    const key = [state.atlas, state.rankMode, state.theme, Boolean(roundMap), wantsFuture()].join("|");
+    const key = [state.atlas, state.rankMode, state.theme, Boolean(roundMap), wantsShortList() && state.placeGroup].join("|");
     const main = [];
     const extras = [];
-    for (const item of visible) (item.isExtra && !wantsFuture() ? extras : main).push(item);
+    for (const item of visible) (item.isExtra && !wantsShortList() ? extras : main).push(item);
     const toPoint = (item) => ({
       type: "Feature",
       geometry: { type: "Point", coordinates: onMap(item) },
@@ -3986,7 +3992,7 @@
   function fetchStoredPhotos(atlas, slug) {
     const key = `${atlas}/${slug}`;
     if (!photoFiles.has(key)) {
-      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=12`, { priority: "low" })
+      const file = fetch(`/api/atlas/${encodeURIComponent(atlas)}/photos/${encodeURIComponent(slug)}?v=13`, { priority: "low" })
         .then((res) => (res.ok ? res.json() : Promise.reject(new Error(`HTTP ${res.status}`))))
         .then((photos) => Object.entries(photos).forEach(([id, short]) => storePhoto(id, short)))
         .catch((e) => {
@@ -4242,7 +4248,7 @@
         <div id="detailPhotoCredit" class="detail-photo-credit hidden"></div>
       </div>
       ${today?.id === item.id ? `<div class="detail-day"><b>Today's landmark · ${escapeHtml(today.dateText)}</b>${escapeHtml(today.text || "")}</div>` : ""}
-      <div class="detail-era">${FUTURE_STATUS[item.status] && item.status !== "never-built" ? "Future" : escapeHtml(era ? era.name : item.era)}</div>
+      <div class="detail-era">${FUTURE_STATUS[item.status] && item.status !== "never-built" ? "Future" : state.atlas !== "vegas" && isNew(item) ? "Just opened" : escapeHtml(era ? era.name : item.era)}</div>
       <h2 class="detail-title">${escapeHtml(item.name)}${
         canSpeak
           ? `<button id="speakBtn" class="speak-btn"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" /><path d="M15 9.5a4 4 0 0 1 0 5M17.8 7a8 8 0 0 1 0 10" /></svg></button>`
@@ -5255,7 +5261,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=26`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=27`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -5319,7 +5325,7 @@
           if (state.atlas === atlas && state.region) updateBordersAndOverlays();
         });
       }
-      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=21`), isInitialLoad ? null : borders]);
+      [meta] = await Promise.all([fetchJson(`/api/atlas/${encodeURIComponent(atlas)}/meta?v=22`), isInitialLoad ? null : borders]);
     } catch (e) {
       if (seq !== navSeq) return;
       if (state.region && state.atlas !== "vegas") regionSelect.value = state.region.slug;
@@ -5743,7 +5749,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=25")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=26")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -5926,7 +5932,7 @@
     const key = `${atlas}/${region.slug}`;
     if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
     try {
-      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=5`;
+      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=6`;
       const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
       datedExtras.set(key, readExtras(file, atlas, meta));
     } catch (e) {
@@ -6269,7 +6275,7 @@
     document.getElementById("historyWorldBtn").classList.toggle("hidden", whole);
     pauseHistory(show.paused);
     mlMap.resize();
-    const soon = state.atlas === "vegas" ? [] : Promise.race([loadFutureExtras(), new Promise((done) => setTimeout(done, DATED_WAIT_MS, []))]);
+    const soon = state.atlas === "vegas" ? [] : Promise.race([loadShortList("future"), new Promise((done) => setTimeout(done, DATED_WAIT_MS, []))]);
     const [future] = await Promise.all([soon, loadDatedExtras(), state.styleReady || new Promise((done) => mlMap.once("style.load", done))]); // Antarctica has a map of its own
     if (historyRun !== show) return;
     const places = historyPlaces(future);

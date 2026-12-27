@@ -55,7 +55,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=72" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=73" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -118,6 +118,7 @@
           <button type="button" data-group="historic" role="radio" aria-checked="false">Historic</button>
           <button type="button" data-group="attraction" role="radio" aria-checked="false">Attractions</button>
           <button type="button" data-group="nature" role="radio" aria-checked="false">Nature</button>
+          <button type="button" data-group="new" role="radio" aria-checked="false" title="Opened this year or last year">New</button>
           <button type="button" data-group="future" role="radio" aria-checked="false" title="What is being built now, and when it should be ready">Future</button>
         </div>
         <div id="filterPills" class="filter-pills" role="tablist" aria-label="Filter category"></div>
@@ -392,6 +393,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=11"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=103"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=104"></script>
 </body>
 </html>

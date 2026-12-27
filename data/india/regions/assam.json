@@ -483,24 +483,6 @@
       "summary": "Navagraha Mandir, Guwahati — Hindu temple in Assam, India."
     },
     {
-      "id": "assam-subansiri-lower-dam",
-      "name": "Subansiri Lower Dam",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
-      "lat": 27.552361,
-      "lng": 94.259,
-      "condition": "Dam in Assam, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
-      "notability": 35,
-      "themes": [],
-      "location": "Assam, Northeast India",
-      "summary": "Subansiri Lower Dam — Dam in Assam, India."
-    },
-    {
       "id": "assam-kaziranga-national-park",
       "name": "Kaziranga National Park",
       "built": 1905,
@@ -990,6 +972,24 @@
       ],
       "location": "Assam, Northeast India",
       "summary": "Raimona National Park — National park in the state of Assam, India."
+    },
+    {
+      "id": "assam-subansiri-lower-dam",
+      "name": "Subansiri Lower Dam",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 27.552361,
+      "lng": 94.259,
+      "condition": "Dam in Assam, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Subansiri_Lower_Dam",
+      "notability": 35,
+      "themes": [],
+      "location": "Assam, Northeast India",
+      "summary": "Subansiri Lower Dam — Dam in Assam, India."
     },
     {
       "id": "assam-dhubri-phulbari-bridge",

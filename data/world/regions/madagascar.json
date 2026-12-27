@@ -63,6 +63,48 @@
   ],
   "landmarks": [
     {
+      "id": "madagascar-ambohimanga",
+      "name": "Ambohimanga",
+      "built": 1450,
+      "yearDisplay": "15th century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "medieval",
+      "lat": -18.759167,
+      "lng": 47.562778,
+      "location": "Madagascar, Africa",
+      "condition": "UNESCO World Heritage Site · Royal hill and fortified royal settlement in Madagascar",
+      "summary": "Ambohimanga — UNESCO World Heritage Site · Royal hill and fortified royal settlement in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambohimanga",
+      "notability": 98
+    },
+    {
+      "id": "madagascar-rova-of-antananarivo",
+      "name": "Rova of Antananarivo",
+      "built": 1625,
+      "yearDisplay": "1610–1625",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": -18.923611,
+      "lng": 47.532222,
+      "location": "Madagascar, Africa",
+      "condition": "Royal complex in Madagascar",
+      "summary": "Rova of Antananarivo — Royal complex in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rova_of_Antananarivo",
+      "notability": 53
+    },
+    {
       "id": "madagascar-aloalo",
       "name": "Aloalo",
       "built": 1850,
@@ -97,28 +139,6 @@
       "summary": "Ambatovy mine — Mine in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambatovy_mine",
       "notability": 29
-    },
-    {
-      "id": "madagascar-ambohimanga",
-      "name": "Ambohimanga",
-      "built": 1450,
-      "yearDisplay": "15th century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "medieval",
-      "lat": -18.759167,
-      "lng": 47.562778,
-      "location": "Madagascar, Africa",
-      "condition": "UNESCO World Heritage Site · Royal hill and fortified royal settlement in Madagascar",
-      "summary": "Ambohimanga — UNESCO World Heritage Site · Royal hill and fortified royal settlement in Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambohimanga",
-      "notability": 98
     },
     {
       "id": "madagascar-ampasindava-mine",
@@ -157,24 +177,6 @@
       "summary": "Andafiavaratra Palace — Museum of Antananarivo in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Andafiavaratra_Palace",
       "notability": 33
-    },
-    {
-      "id": "madagascar-andekaleka-dam",
-      "name": "Andekaleka Dam",
-      "built": 1982,
-      "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -18.7942,
-      "lng": 48.6193,
-      "location": "Madagascar, Africa",
-      "condition": "Dam in Andekaleka, Analamanga Region",
-      "summary": "Andekaleka Dam — Dam in Andekaleka, Analamanga Region, Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Andekaleka_Dam",
-      "notability": 21
     },
     {
       "id": "madagascar-antanimora-prison",
@@ -253,26 +255,6 @@
       "notability": 17
     },
     {
-      "id": "madagascar-botanical-and-zoological-garden-of-tsimbazaza",
-      "name": "Botanical and Zoological Garden of Tsimbazaza",
-      "built": 1990,
-      "yearDisplay": "1990",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -18.93,
-      "lng": 47.5261,
-      "location": "Madagascar, Africa",
-      "condition": "Zoological and botanical garden in the neighbourhood of Tsimbazaza in Antananarivo, Madagascar",
-      "summary": "Botanical and Zoological Garden of Tsimbazaza — Zoological and botanical garden in the neighbourhood of Tsimbazaza in Antananarivo, Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Botanical_and_Zoological_Garden_of_Tsimbazaza",
-      "notability": 29
-    },
-    {
       "id": "madagascar-canal-des-pangalanes",
       "name": "Canal des Pangalanes",
       "built": 1850,
@@ -309,26 +291,6 @@
       "notability": 21
     },
     {
-      "id": "madagascar-mahamasina-municipal-stadium",
-      "name": "Mahamasina Municipal Stadium",
-      "built": 1970,
-      "yearDisplay": "1970",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": -18.9197,
-      "lng": 47.5262,
-      "location": "Madagascar, Africa",
-      "condition": "Sports venue in Antananarivo, Madagascar",
-      "summary": "Mahamasina Municipal Stadium — Sports venue in Antananarivo, Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahamasina_Municipal_Stadium",
-      "notability": 35
-    },
-    {
       "id": "madagascar-mahazoarivo-palace",
       "name": "Mahazoarivo Palace",
       "built": 1850,
@@ -345,42 +307,6 @@
       "summary": "Mahazoarivo Palace — Official residence and office of the Prime Minister of Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahazoarivo_Palace",
       "notability": 18
-    },
-    {
-      "id": "madagascar-mandraka-dam",
-      "name": "Mandraka Dam",
-      "built": 1956,
-      "yearDisplay": "1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -18.9213,
-      "lng": 47.9295,
-      "location": "Madagascar, Africa",
-      "condition": "Dam in Mandraka, Analamanga Region",
-      "summary": "Mandraka Dam — Dam in Mandraka, Analamanga Region, Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandraka_Dam",
-      "notability": 24
-    },
-    {
-      "id": "madagascar-mantasoa-dam",
-      "name": "Mantasoa Dam",
-      "built": 1938,
-      "yearDisplay": "1938",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": -19.0179,
-      "lng": 47.8498,
-      "location": "Madagascar, Africa",
-      "condition": "Dam in Madagascar",
-      "summary": "Mantasoa Dam — Dam in Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mantasoa_Dam",
-      "notability": 16
     },
     {
       "id": "madagascar-mikea-national-park",
@@ -401,43 +327,6 @@
       "summary": "Mikea National Park — Park in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mikea_National_Park",
       "notability": 20
-    },
-    {
-      "id": "madagascar-molo-mine",
-      "name": "Molo mine",
-      "built": 2021,
-      "yearDisplay": "2021",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": -24.001889,
-      "lng": 45.130389,
-      "location": "Madagascar, Africa",
-      "condition": "Mine in Madagascar",
-      "summary": "Molo mine — Mine in Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Molo_mine",
-      "notability": 20
-    },
-    {
-      "id": "madagascar-our-lady-of-la-salette-cathedral",
-      "name": "Our Lady of La Salette Cathedral",
-      "aliases": "Our Lady of La Salette Cathedral, Antsirabe",
-      "built": 1908,
-      "yearDisplay": "1908",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": -19.87062,
-      "lng": 47.03498,
-      "location": "Madagascar, Africa",
-      "condition": "Church in Antsirabé, Madagascar",
-      "summary": "Our Lady of La Salette Cathedral — Church in Antsirabé, Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_La_Salette_Cathedral,_Antsirabe",
-      "notability": 25
     },
     {
       "id": "madagascar-peyrieras-reptile-reserve",
@@ -480,47 +369,6 @@
       "notability": 25
     },
     {
-      "id": "madagascar-rainforests-of-the-atsinanana",
-      "name": "Rainforests of the Atsinanana",
-      "built": 1950,
-      "yearDisplay": "Natural Icon",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "natural",
-      "themes": [
-        "attraction",
-        "nature"
-      ],
-      "era": "modern",
-      "lat": -14.459722,
-      "lng": 49.7025,
-      "location": "Madagascar, Africa",
-      "condition": "Madagascan World Heritage Sitie",
-      "summary": "Rainforests of the Atsinanana — Madagascan World Heritage Sitie in Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rainforests_of_the_Atsinanana",
-      "notability": 91
-    },
-    {
-      "id": "madagascar-rova-of-antananarivo",
-      "name": "Rova of Antananarivo",
-      "built": 1625,
-      "yearDisplay": "1610–1625",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": -18.923611,
-      "lng": 47.532222,
-      "location": "Madagascar, Africa",
-      "condition": "Royal complex in Madagascar",
-      "summary": "Rova of Antananarivo — Royal complex in Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rova_of_Antananarivo",
-      "notability": 53
-    },
-    {
       "id": "madagascar-soalala-mine",
       "name": "Soalala mine",
       "built": 1850,
@@ -556,61 +404,6 @@
       "condition": "Sports venue in Antananarivo, Madagascar",
       "summary": "Stade Olympique l'Emyrne — Sports venue in Antananarivo, Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Olympique_l'Emyrne",
-      "notability": 22
-    },
-    {
-      "id": "madagascar-town-hall-antananarivo",
-      "name": "Town hall Antananarivo",
-      "aliases": "Antananarivo City Hall",
-      "built": 1936,
-      "yearDisplay": "1936",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "industrial",
-      "lat": -18.905249,
-      "lng": 47.523763,
-      "location": "Madagascar, Africa",
-      "condition": "City hall in Antananarivo, Madagascar",
-      "summary": "Town hall Antananarivo — City hall in Antananarivo, Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antananarivo_City_Hall",
-      "notability": 19
-    },
-    {
-      "id": "madagascar-tsiazompaniry-dam",
-      "name": "Tsiazompaniry Dam",
-      "built": 1956,
-      "yearDisplay": "1956",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -19.2546,
-      "lng": 47.8457,
-      "location": "Madagascar, Africa",
-      "condition": "Dam in Madagascar",
-      "summary": "Tsiazompaniry Dam — Dam in Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsiazompaniry_Dam",
-      "notability": 21
-    },
-    {
-      "id": "madagascar-volobe-hydroelectric-power-station",
-      "name": "Volobe Hydroelectric Power Station",
-      "built": 2025,
-      "yearDisplay": "2025",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": -18.12389,
-      "lng": 49.17862,
-      "location": "Madagascar, Africa",
-      "condition": "Dam in Madagascar",
-      "summary": "Volobe Hydroelectric Power Station — Dam in Madagascar.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volobe_Hydroelectric_Power_Station",
       "notability": 22
     },
     {
@@ -673,6 +466,25 @@
       "summary": "Immaculate Conception Cathedral, Antananarivo — Religious building in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Antananarivo",
       "notability": 30
+    },
+    {
+      "id": "madagascar-our-lady-of-la-salette-cathedral",
+      "name": "Our Lady of La Salette Cathedral",
+      "aliases": "Our Lady of La Salette Cathedral, Antsirabe",
+      "built": 1908,
+      "yearDisplay": "1908",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": -19.87062,
+      "lng": 47.03498,
+      "location": "Madagascar, Africa",
+      "condition": "Church in Antsirabé, Madagascar",
+      "summary": "Our Lady of La Salette Cathedral — Church in Antsirabé, Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_La_Salette_Cathedral,_Antsirabe",
+      "notability": 25
     },
     {
       "id": "madagascar-lokobe-reserve",
@@ -752,6 +564,64 @@
       "summary": "Nosy Alañaña Light — Lighthouse in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nosy_Alañaña_Light",
       "notability": 31
+    },
+    {
+      "id": "madagascar-town-hall-antananarivo",
+      "name": "Town hall Antananarivo",
+      "aliases": "Antananarivo City Hall",
+      "built": 1936,
+      "yearDisplay": "1936",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": -18.905249,
+      "lng": 47.523763,
+      "location": "Madagascar, Africa",
+      "condition": "City hall in Antananarivo, Madagascar",
+      "summary": "Town hall Antananarivo — City hall in Antananarivo, Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Antananarivo_City_Hall",
+      "notability": 19
+    },
+    {
+      "id": "madagascar-mantasoa-dam",
+      "name": "Mantasoa Dam",
+      "built": 1938,
+      "yearDisplay": "1938",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": -19.0179,
+      "lng": 47.8498,
+      "location": "Madagascar, Africa",
+      "condition": "Dam in Madagascar",
+      "summary": "Mantasoa Dam — Dam in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mantasoa_Dam",
+      "notability": 16
+    },
+    {
+      "id": "madagascar-rainforests-of-the-atsinanana",
+      "name": "Rainforests of the Atsinanana",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "natural",
+      "themes": [
+        "attraction",
+        "nature"
+      ],
+      "era": "modern",
+      "lat": -14.459722,
+      "lng": 49.7025,
+      "location": "Madagascar, Africa",
+      "condition": "Madagascan World Heritage Sitie",
+      "summary": "Rainforests of the Atsinanana — Madagascan World Heritage Sitie in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rainforests_of_the_Atsinanana",
+      "notability": 91
     },
     {
       "id": "madagascar-amber-mountain-national-park",
@@ -1480,6 +1350,42 @@
       "notability": 61
     },
     {
+      "id": "madagascar-mandraka-dam",
+      "name": "Mandraka Dam",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -18.9213,
+      "lng": 47.9295,
+      "location": "Madagascar, Africa",
+      "condition": "Dam in Mandraka, Analamanga Region",
+      "summary": "Mandraka Dam — Dam in Mandraka, Analamanga Region, Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandraka_Dam",
+      "notability": 24
+    },
+    {
+      "id": "madagascar-tsiazompaniry-dam",
+      "name": "Tsiazompaniry Dam",
+      "built": 1956,
+      "yearDisplay": "1956",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -19.2546,
+      "lng": 47.8457,
+      "location": "Madagascar, Africa",
+      "condition": "Dam in Madagascar",
+      "summary": "Tsiazompaniry Dam — Dam in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tsiazompaniry_Dam",
+      "notability": 21
+    },
+    {
       "id": "madagascar-national-library-of-madagascar",
       "name": "National Library of Madagascar",
       "built": 1961,
@@ -1496,6 +1402,26 @@
       "summary": "National Library of Madagascar — National library in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Madagascar",
       "notability": 28
+    },
+    {
+      "id": "madagascar-mahamasina-municipal-stadium",
+      "name": "Mahamasina Municipal Stadium",
+      "built": 1970,
+      "yearDisplay": "1970",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -18.9197,
+      "lng": 47.5262,
+      "location": "Madagascar, Africa",
+      "condition": "Sports venue in Antananarivo, Madagascar",
+      "summary": "Mahamasina Municipal Stadium — Sports venue in Antananarivo, Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahamasina_Municipal_Stadium",
+      "notability": 35
     },
     {
       "id": "madagascar-university-of-madagascar-s-museum-of-art-and-archaeology",
@@ -1536,6 +1462,24 @@
       "notability": 35
     },
     {
+      "id": "madagascar-andekaleka-dam",
+      "name": "Andekaleka Dam",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": -18.7942,
+      "lng": 48.6193,
+      "location": "Madagascar, Africa",
+      "condition": "Dam in Andekaleka, Analamanga Region",
+      "summary": "Andekaleka Dam — Dam in Andekaleka, Analamanga Region, Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Andekaleka_Dam",
+      "notability": 21
+    },
+    {
       "id": "madagascar-andasibe-mantadia-national-park",
       "name": "Andasibe-Mantadia National Park",
       "built": 1989,
@@ -1554,6 +1498,26 @@
       "summary": "Andasibe-Mantadia National Park — National park in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Andasibe-Mantadia_National_Park",
       "notability": 48
+    },
+    {
+      "id": "madagascar-botanical-and-zoological-garden-of-tsimbazaza",
+      "name": "Botanical and Zoological Garden of Tsimbazaza",
+      "built": 1990,
+      "yearDisplay": "1990",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": -18.93,
+      "lng": 47.5261,
+      "location": "Madagascar, Africa",
+      "condition": "Zoological and botanical garden in the neighbourhood of Tsimbazaza in Antananarivo, Madagascar",
+      "summary": "Botanical and Zoological Garden of Tsimbazaza — Zoological and botanical garden in the neighbourhood of Tsimbazaza in Antananarivo, Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Botanical_and_Zoological_Garden_of_Tsimbazaza",
+      "notability": 29
     },
     {
       "id": "madagascar-ranomafana-national-park",
@@ -1799,6 +1763,44 @@
       "summary": "Marolambo National Park — National park in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marolambo_National_Park",
       "notability": 19
+    },
+    {
+      "id": "madagascar-molo-mine",
+      "name": "Molo mine",
+      "built": 2021,
+      "yearDisplay": "2021",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": -24.001889,
+      "lng": 45.130389,
+      "location": "Madagascar, Africa",
+      "condition": "Mine in Madagascar",
+      "summary": "Molo mine — Mine in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Molo_mine",
+      "notability": 20
+    },
+    {
+      "id": "madagascar-volobe-hydroelectric-power-station",
+      "name": "Volobe Hydroelectric Power Station",
+      "built": 2040,
+      "yearDisplay": "Planned",
+      "ruinedYear": null,
+      "status": "planned",
+      "category": "engineering",
+      "themes": [
+        "future"
+      ],
+      "era": "modern",
+      "lat": -18.12389,
+      "lng": 49.17862,
+      "location": "Madagascar, Africa",
+      "condition": "Dam in Madagascar",
+      "summary": "Volobe Hydroelectric Power Station — Dam in Madagascar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Volobe_Hydroelectric_Power_Station",
+      "notability": 22
     }
   ]
 }

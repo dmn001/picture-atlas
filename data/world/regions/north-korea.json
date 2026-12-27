@@ -63,6 +63,27 @@
   ],
   "landmarks": [
     {
+      "id": "north-korea-anhak-palace",
+      "name": "Anhak Palace",
+      "aliases": "Anhakkung",
+      "built": 427,
+      "yearDisplay": "427",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 39.0618,
+      "lng": 125.834,
+      "location": "North Korea, Asia",
+      "condition": "Former palace in Pyongyang, North Korea",
+      "summary": "Anhak Palace — Former palace in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anhakkung",
+      "notability": 30
+    },
+    {
       "id": "north-korea-potongmun",
       "name": "Potongmun",
       "built": 600,
@@ -125,6 +146,26 @@
       "notability": 35
     },
     {
+      "id": "north-korea-chongbang-fortress",
+      "name": "Chongbang Fortress",
+      "built": 1632,
+      "yearDisplay": "1632",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 38.57524,
+      "lng": 125.746115,
+      "location": "North Korea, Asia",
+      "condition": "Mountain fortress in Sariwŏn, North Korea",
+      "summary": "Chongbang Fortress — Mountain fortress in Sariwŏn, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chongbang_Fortress",
+      "notability": 34
+    },
+    {
       "id": "north-korea-taedongmun",
       "name": "Taedongmun",
       "built": 1635,
@@ -143,27 +184,6 @@
       "summary": "Taedongmun — Gate in Pyongyang, North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Taedongmun",
       "notability": 37
-    },
-    {
-      "id": "north-korea-anhak-palace",
-      "name": "Anhak Palace",
-      "aliases": "Anhakkung",
-      "built": 427,
-      "yearDisplay": "427",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 39.0618,
-      "lng": 125.834,
-      "location": "North Korea, Asia",
-      "condition": "Former palace in Pyongyang, North Korea",
-      "summary": "Anhak Palace — Former palace in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Anhakkung",
-      "notability": 30
     },
     {
       "id": "north-korea-ar-rahman-mosque",
@@ -187,25 +207,6 @@
       "notability": 41
     },
     {
-      "id": "north-korea-bridge-of-72-hours",
-      "name": "Bridge of 72 hours",
-      "aliases": "72-Hour Bridge",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 37.959444,
-      "lng": 126.670556,
-      "location": "North Korea, Asia",
-      "condition": "Bridge in Joint Security Area, North Korea",
-      "summary": "Bridge of 72 hours — Bridge in Joint Security Area, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/72-Hour_Bridge",
-      "notability": 35
-    },
-    {
       "id": "north-korea-bridge-of-no-return",
       "name": "Bridge of No Return",
       "built": 1850,
@@ -222,85 +223,6 @@
       "summary": "Bridge of No Return — Bridge in Joint Security Area, Korea, North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bridge_of_No_Return",
       "notability": 56
-    },
-    {
-      "id": "north-korea-bukchang-concentration-camp",
-      "name": "Bukchang concentration camp",
-      "aliases": "Pukchang concentration camp",
-      "built": 1950,
-      "yearDisplay": "1950s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 39.546164,
-      "lng": 126.063223,
-      "location": "North Korea, Asia",
-      "condition": "North Korean concentration camp",
-      "summary": "Bukchang concentration camp — North Korean concentration camp in North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pukchang_concentration_camp",
-      "notability": 39
-    },
-    {
-      "id": "north-korea-changbai-hyesan-international-bridge",
-      "name": "Changbai–Hyesan International Bridge",
-      "built": 1985,
-      "yearDisplay": "1985",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "modern",
-      "lat": 41.4069,
-      "lng": 128.175,
-      "location": "North Korea, Asia",
-      "condition": "China–North Korea bridge",
-      "summary": "Changbai–Hyesan International Bridge — China–North Korea bridge.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changbai–Hyesan_International_Bridge",
-      "notability": 29
-    },
-    {
-      "id": "north-korea-chilgol-church",
-      "name": "Chilgol Church",
-      "built": 1899,
-      "yearDisplay": "1899",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 39.0319,
-      "lng": 125.675,
-      "location": "North Korea, Asia",
-      "condition": "Church in Pyongyang, North Korea",
-      "summary": "Chilgol Church — Church in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chilgol_Church",
-      "notability": 42
-    },
-    {
-      "id": "north-korea-chongbang-fortress",
-      "name": "Chongbang Fortress",
-      "built": 1632,
-      "yearDisplay": "1632",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 38.57524,
-      "lng": 125.746115,
-      "location": "North Korea, Asia",
-      "condition": "Mountain fortress in Sariwŏn, North Korea",
-      "summary": "Chongbang Fortress — Mountain fortress in Sariwŏn, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chongbang_Fortress",
-      "notability": 34
     },
     {
       "id": "north-korea-chongjin-concentration-camp",
@@ -321,24 +243,6 @@
       "summary": "Chongjin concentration camp — A concentration camp in North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chongjin_concentration_camp",
       "notability": 39
-    },
-    {
-      "id": "north-korea-church-of-the-life-giving-trinity",
-      "name": "Church of the Life-Giving Trinity",
-      "built": 2003,
-      "yearDisplay": "2003",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 38.981836,
-      "lng": 125.745733,
-      "location": "North Korea, Asia",
-      "condition": "Russian Orthodox church in Pyongyang, North Korea",
-      "summary": "Church of the Life-Giving Trinity — Russian Orthodox church in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Life-Giving_Trinity_(Pyongyang)",
-      "notability": 42
     },
     {
       "id": "north-korea-goguryeo-tombs",
@@ -422,26 +326,6 @@
       "notability": 64
     },
     {
-      "id": "north-korea-hoeryong-concentration-camp",
-      "name": "Hoeryong concentration camp",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 42.537967,
-      "lng": 129.935517,
-      "location": "North Korea, Asia",
-      "condition": "Concentration camp in North Korea",
-      "summary": "Hoeryong concentration camp — Concentration camp in North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoeryong_concentration_camp",
-      "notability": 53
-    },
-    {
       "id": "north-korea-hwasong-concentration-camp",
       "name": "Hwasong concentration camp",
       "built": 1850,
@@ -460,24 +344,6 @@
       "summary": "Hwasong concentration camp — A concentration camp in North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hwasong_concentration_camp",
       "notability": 43
-    },
-    {
-      "id": "north-korea-ji-an-yalu-river-border-railway-bridge",
-      "name": "Ji'an Yalu River Border Railway Bridge",
-      "built": 1937,
-      "yearDisplay": "1937",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "industrial",
-      "lat": 41.155833,
-      "lng": 126.272222,
-      "location": "North Korea, Asia",
-      "condition": "Bridge crossing the China - North Korea border",
-      "summary": "Ji'an Yalu River Border Railway Bridge — Bridge crossing the China - North Korea border.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ji'an_Yalu_River_Border_Railway_Bridge",
-      "notability": 32
     },
     {
       "id": "north-korea-kaechon-concentration-camp",
@@ -501,26 +367,6 @@
       "notability": 39
     },
     {
-      "id": "north-korea-kaechon-internment-camp",
-      "name": "Kaechon internment camp",
-      "built": 1965,
-      "yearDisplay": "1965",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 39.571086,
-      "lng": 126.055466,
-      "location": "North Korea, Asia",
-      "condition": "Slave labor camp in North Korea",
-      "summary": "Kaechon internment camp — Slave labor camp in North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaechon_internment_camp",
-      "notability": 46
-    },
-    {
       "id": "north-korea-kangso-three-tombs",
       "name": "Kangso Three Tombs",
       "built": 1850,
@@ -538,26 +384,6 @@
       "condition": "Koguryo-era tombs in North Korea",
       "summary": "Kangso Three Tombs — Koguryo-era tombs in North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kangso_Three_Tombs",
-      "notability": 33
-    },
-    {
-      "id": "north-korea-korean-art-gallery",
-      "name": "Korean Art Gallery",
-      "built": 1948,
-      "yearDisplay": "1948",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.01861,
-      "lng": 125.75412,
-      "location": "North Korea, Asia",
-      "condition": "Art museum in Pyongyang, North Korea",
-      "summary": "Korean Art Gallery — Art museum in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Korean_Art_Gallery",
       "notability": 33
     },
     {
@@ -597,44 +423,6 @@
       "summary": "Mausoleum of Tangun — Ancient burial site in Kangdong, North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Tangun",
       "notability": 35
-    },
-    {
-      "id": "north-korea-memorial-museum-of-combat-feats-at-the-overseas-military-ope",
-      "name": "Memorial Museum of Combat Feats at the Overseas Military Operations",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 39.067955,
-      "lng": 125.802708,
-      "location": "North Korea, Asia",
-      "condition": "Museum and cemetery in Pyongyang",
-      "summary": "Memorial Museum of Combat Feats at the Overseas Military Operations — Museum and cemetery in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_Museum_of_Combat_Feats_at_the_Overseas_Military_Operations",
-      "notability": 34
-    },
-    {
-      "id": "north-korea-monument-to-the-victorious-fatherland-liberation-war",
-      "name": "Monument to the Victorious Fatherland Liberation War",
-      "built": 1993,
-      "yearDisplay": "1993",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 39.039503,
-      "lng": 125.739126,
-      "location": "North Korea, Asia",
-      "condition": "Monument in Pyongyang, North Korea",
-      "summary": "Monument to the Victorious Fatherland Liberation War — Monument in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_the_Victorious_Fatherland_Liberation_War",
-      "notability": 32
     },
     {
       "id": "north-korea-namdaemun",
@@ -697,121 +485,6 @@
       "notability": 81
     },
     {
-      "id": "north-korea-pongsu-church",
-      "name": "Pongsu Church",
-      "aliases": "Bongsu Church",
-      "built": 1988,
-      "yearDisplay": "1988",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [],
-      "era": "modern",
-      "lat": 39.045285,
-      "lng": 125.706361,
-      "location": "North Korea, Asia",
-      "condition": "Church building in Pyongyang, North Korea",
-      "summary": "Pongsu Church — Church building in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bongsu_Church",
-      "notability": 39
-    },
-    {
-      "id": "north-korea-pyongyang-department-store-no-1",
-      "name": "Pyongyang Department Store No. 1",
-      "built": 1980,
-      "yearDisplay": "1980s",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.022222,
-      "lng": 125.753611,
-      "location": "North Korea, Asia",
-      "condition": "Retail store in Pyongyang, North Korea",
-      "summary": "Pyongyang Department Store No. 1 — Retail store in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyongyang_Department_Store_No._1",
-      "notability": 42
-    },
-    {
-      "id": "north-korea-ryomyong-condominium",
-      "name": "Ryomyong Condominium",
-      "built": 2016,
-      "yearDisplay": "2016",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 39.06082,
-      "lng": 125.75846,
-      "location": "North Korea, Asia",
-      "condition": "Set of buildings in Pyongyang, North Korea",
-      "summary": "Ryomyong Condominium — Set of buildings in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryomyong_Condominium",
-      "notability": 32
-    },
-    {
-      "id": "north-korea-ryugyong-hotel",
-      "name": "Ryugyong Hotel",
-      "built": 1987,
-      "yearDisplay": "1987",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.036667,
-      "lng": 125.730833,
-      "location": "North Korea, Asia",
-      "condition": "Unfinished pyramid-shaped skyscraper in North Korea",
-      "summary": "Ryugyong Hotel — Unfinished pyramid-shaped skyscraper in North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryugyong_Hotel",
-      "notability": 100
-    },
-    {
-      "id": "north-korea-songdow-n-international-children-s-camp",
-      "name": "Songdowŏn International Children's Camp",
-      "built": 1960,
-      "yearDisplay": "1960",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.186344,
-      "lng": 127.405339,
-      "location": "North Korea, Asia",
-      "condition": "Summer camp school",
-      "summary": "Songdowŏn International Children's Camp — Summer camp school in North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Songdowon_International_Children's_Camp",
-      "notability": 45
-    },
-    {
-      "id": "north-korea-songhwa-street-main-tower",
-      "name": "Songhwa Street Main Tower",
-      "built": 2022,
-      "yearDisplay": "2022",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 38.9995,
-      "lng": 125.8007,
-      "location": "North Korea, Asia",
-      "condition": "Tower in Pyongyang, North Korea",
-      "summary": "Songhwa Street Main Tower — Tower in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Songhwa_Street_Main_Tower",
-      "notability": 31
-    },
-    {
       "id": "north-korea-taesong-fortress",
       "name": "Taesong Fortress",
       "built": 1850,
@@ -832,67 +505,6 @@
       "notability": 31
     },
     {
-      "id": "north-korea-three-revolution-exhibition",
-      "name": "Three Revolution Exhibition",
-      "aliases": "Three Revolutions Exhibition",
-      "built": 1946,
-      "yearDisplay": "1946",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 39.08009,
-      "lng": 125.75623,
-      "location": "North Korea, Asia",
-      "condition": "Museum in Pyongyang dedicated to the “ideological, technical, and cultural revolution” in North Korea",
-      "summary": "Three Revolution Exhibition — Museum in Pyongyang dedicated to the “ideological, technical, and cultural revolution” in North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Revolutions_Exhibition",
-      "notability": 33
-    },
-    {
-      "id": "north-korea-tomb-of-king-tongmyong",
-      "name": "Tomb of King Tongmyong",
-      "built": 1993,
-      "yearDisplay": "1993",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 38.895328,
-      "lng": 125.923036,
-      "location": "North Korea, Asia",
-      "condition": "Mausoleum in Pyongyang, North Korea",
-      "summary": "Tomb of King Tongmyong — Mausoleum in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_King_Tongmyong",
-      "notability": 51
-    },
-    {
-      "id": "north-korea-uss-pueblo",
-      "name": "USS Pueblo",
-      "built": 1945,
-      "yearDisplay": "1945",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 39.04056,
-      "lng": 125.73972,
-      "location": "North Korea, Asia",
-      "condition": "1944 Banner-class environmental research ship",
-      "summary": "USS Pueblo — 1944 Banner-class environmental research ship in North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Pueblo_(AGER-2)",
-      "notability": 69
-    },
-    {
       "id": "north-korea-yodok-concentration-camp",
       "name": "Yodok concentration camp",
       "built": 1850,
@@ -911,6 +523,26 @@
       "summary": "Yodok concentration camp — Political prison camp in North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yodok_concentration_camp",
       "notability": 57
+    },
+    {
+      "id": "north-korea-chilgol-church",
+      "name": "Chilgol Church",
+      "built": 1899,
+      "yearDisplay": "1899",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 39.0319,
+      "lng": 125.675,
+      "location": "North Korea, Asia",
+      "condition": "Church in Pyongyang, North Korea",
+      "summary": "Chilgol Church — Church in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chilgol_Church",
+      "notability": 42
     },
     {
       "id": "north-korea-taedong-bridge",
@@ -972,6 +604,24 @@
       "notability": 58
     },
     {
+      "id": "north-korea-ji-an-yalu-river-border-railway-bridge",
+      "name": "Ji'an Yalu River Border Railway Bridge",
+      "built": 1937,
+      "yearDisplay": "1937",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "industrial",
+      "lat": 41.155833,
+      "lng": 126.272222,
+      "location": "North Korea, Asia",
+      "condition": "Bridge crossing the China - North Korea border",
+      "summary": "Ji'an Yalu River Border Railway Bridge — Bridge crossing the China - North Korea border.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ji'an_Yalu_River_Border_Railway_Bridge",
+      "notability": 32
+    },
+    {
       "id": "north-korea-paektusan-secret-camp",
       "name": "Paektusan Secret Camp",
       "built": 1937,
@@ -1010,6 +660,26 @@
       "notability": 47
     },
     {
+      "id": "north-korea-uss-pueblo",
+      "name": "USS Pueblo",
+      "built": 1945,
+      "yearDisplay": "1945",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 39.04056,
+      "lng": 125.73972,
+      "location": "North Korea, Asia",
+      "condition": "1944 Banner-class environmental research ship",
+      "summary": "USS Pueblo — 1944 Banner-class environmental research ship in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/USS_Pueblo_(AGER-2)",
+      "notability": 69
+    },
+    {
       "id": "north-korea-korean-central-history-museum",
       "name": "Korean Central History Museum",
       "built": 1945,
@@ -1030,6 +700,47 @@
       "notability": 38
     },
     {
+      "id": "north-korea-three-revolution-exhibition",
+      "name": "Three Revolution Exhibition",
+      "aliases": "Three Revolutions Exhibition",
+      "built": 1946,
+      "yearDisplay": "1946",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.08009,
+      "lng": 125.75623,
+      "location": "North Korea, Asia",
+      "condition": "Museum in Pyongyang dedicated to the “ideological, technical, and cultural revolution” in North Korea",
+      "summary": "Three Revolution Exhibition — Museum in Pyongyang dedicated to the “ideological, technical, and cultural revolution” in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Three_Revolutions_Exhibition",
+      "notability": 33
+    },
+    {
+      "id": "north-korea-korean-art-gallery",
+      "name": "Korean Art Gallery",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.01861,
+      "lng": 125.75412,
+      "location": "North Korea, Asia",
+      "condition": "Art museum in Pyongyang, North Korea",
+      "summary": "Korean Art Gallery — Art museum in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Korean_Art_Gallery",
+      "notability": 33
+    },
+    {
       "id": "north-korea-central-court-north-korea",
       "name": "Central Court (North Korea)",
       "aliases": "Supreme Court (North Korea)",
@@ -1047,6 +758,27 @@
       "summary": "Central Court (North Korea) — Supreme court of North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Supreme_Court_(North_Korea)",
       "notability": 31
+    },
+    {
+      "id": "north-korea-bukchang-concentration-camp",
+      "name": "Bukchang concentration camp",
+      "aliases": "Pukchang concentration camp",
+      "built": 1950,
+      "yearDisplay": "1950s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 39.546164,
+      "lng": 126.063223,
+      "location": "North Korea, Asia",
+      "condition": "North Korean concentration camp",
+      "summary": "Bukchang concentration camp — North Korean concentration camp in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pukchang_concentration_camp",
+      "notability": 39
     },
     {
       "id": "north-korea-changjin-reservoir",
@@ -1252,23 +984,24 @@
       "notability": 48
     },
     {
-      "id": "north-korea-mansudae-assembly-hall",
-      "name": "Mansudae Assembly Hall",
-      "aliases": "Pyongyang Assembly Hall",
-      "built": 1984,
-      "yearDisplay": "1984",
+      "id": "north-korea-songdow-n-international-children-s-camp",
+      "name": "Songdowŏn International Children's Camp",
+      "built": 1960,
+      "yearDisplay": "1960",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "themes": [],
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
       "era": "modern",
-      "lat": 39.028536,
-      "lng": 125.749436,
+      "lat": 39.186344,
+      "lng": 127.405339,
       "location": "North Korea, Asia",
-      "condition": "Seat of the Supreme People's Assembly located in Pyongyang",
-      "summary": "Mansudae Assembly Hall — Seat of the Supreme People's Assembly located in Pyongyang, North Korea.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyongyang_Assembly_Hall",
-      "notability": 50
+      "condition": "Summer camp school",
+      "summary": "Songdowŏn International Children's Camp — Summer camp school in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Songdowon_International_Children's_Camp",
+      "notability": 45
     },
     {
       "id": "north-korea-pyongyang-grand-theatre",
@@ -1307,6 +1040,46 @@
       "summary": "Chollima Statue — Monument in Pyongyang, North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chollima_Statue",
       "notability": 50
+    },
+    {
+      "id": "north-korea-hoeryong-concentration-camp",
+      "name": "Hoeryong concentration camp",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 42.537967,
+      "lng": 129.935517,
+      "location": "North Korea, Asia",
+      "condition": "Concentration camp in North Korea",
+      "summary": "Hoeryong concentration camp — Concentration camp in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoeryong_concentration_camp",
+      "notability": 53
+    },
+    {
+      "id": "north-korea-kaechon-internment-camp",
+      "name": "Kaechon internment camp",
+      "built": 1965,
+      "yearDisplay": "1965",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 39.571086,
+      "lng": 126.055466,
+      "location": "North Korea, Asia",
+      "condition": "Slave labor camp in North Korea",
+      "summary": "Kaechon internment camp — Slave labor camp in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaechon_internment_camp",
+      "notability": 46
     },
     {
       "id": "north-korea-unbong-dam",
@@ -1402,6 +1175,25 @@
       "notability": 44
     },
     {
+      "id": "north-korea-bridge-of-72-hours",
+      "name": "Bridge of 72 hours",
+      "aliases": "72-Hour Bridge",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 37.959444,
+      "lng": 126.670556,
+      "location": "North Korea, Asia",
+      "condition": "Bridge in Joint Security Area, North Korea",
+      "summary": "Bridge of 72 hours — Bridge in Joint Security Area, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/72-Hour_Bridge",
+      "notability": 35
+    },
+    {
       "id": "north-korea-kumsusan-palace-of-the-sun",
       "name": "Kumsusan Palace of the Sun",
       "built": 1976,
@@ -1458,6 +1250,26 @@
       "summary": "International Friendship Exhibition — North Korean museum in North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/International_Friendship_Exhibition",
       "notability": 47
+    },
+    {
+      "id": "north-korea-pyongyang-department-store-no-1",
+      "name": "Pyongyang Department Store No. 1",
+      "built": 1980,
+      "yearDisplay": "1980s",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.022222,
+      "lng": 125.753611,
+      "location": "North Korea, Asia",
+      "condition": "Retail store in Pyongyang, North Korea",
+      "summary": "Pyongyang Department Store No. 1 — Retail store in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyongyang_Department_Store_No._1",
+      "notability": 42
     },
     {
       "id": "north-korea-pyongyang-maternity-hospital",
@@ -1575,6 +1387,25 @@
       "notability": 49
     },
     {
+      "id": "north-korea-mansudae-assembly-hall",
+      "name": "Mansudae Assembly Hall",
+      "aliases": "Pyongyang Assembly Hall",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 39.028536,
+      "lng": 125.749436,
+      "location": "North Korea, Asia",
+      "condition": "Seat of the Supreme People's Assembly located in Pyongyang",
+      "summary": "Mansudae Assembly Hall — Seat of the Supreme People's Assembly located in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyongyang_Assembly_Hall",
+      "notability": 50
+    },
+    {
       "id": "north-korea-hamhung-grand-theatre",
       "name": "Hamhung Grand Theatre",
       "built": 1984,
@@ -1613,6 +1444,24 @@
       "summary": "Kaeson Youth Park — Amusement park in Pyongyang, North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaeson_Youth_Park",
       "notability": 32
+    },
+    {
+      "id": "north-korea-changbai-hyesan-international-bridge",
+      "name": "Changbai–Hyesan International Bridge",
+      "built": 1985,
+      "yearDisplay": "1985",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 41.4069,
+      "lng": 128.175,
+      "location": "North Korea, Asia",
+      "condition": "China–North Korea bridge",
+      "summary": "Changbai–Hyesan International Bridge — China–North Korea bridge.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Changbai–Hyesan_International_Bridge",
+      "notability": 29
     },
     {
       "id": "north-korea-koryo-hotel",
@@ -1668,6 +1517,45 @@
       "summary": "Nampo Dam — Dam in North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nampo_Dam",
       "notability": 40
+    },
+    {
+      "id": "north-korea-ryugyong-hotel",
+      "name": "Ryugyong Hotel",
+      "built": 1987,
+      "yearDisplay": "1987",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.036667,
+      "lng": 125.730833,
+      "location": "North Korea, Asia",
+      "condition": "Unfinished pyramid-shaped skyscraper in North Korea",
+      "summary": "Ryugyong Hotel — Unfinished pyramid-shaped skyscraper in North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryugyong_Hotel",
+      "notability": 100
+    },
+    {
+      "id": "north-korea-pongsu-church",
+      "name": "Pongsu Church",
+      "aliases": "Bongsu Church",
+      "built": 1988,
+      "yearDisplay": "1988",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 39.045285,
+      "lng": 125.706361,
+      "location": "North Korea, Asia",
+      "condition": "Church building in Pyongyang, North Korea",
+      "summary": "Pongsu Church — Church building in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bongsu_Church",
+      "notability": 39
     },
     {
       "id": "north-korea-changchung-cathedral",
@@ -1820,6 +1708,44 @@
       "notability": 45
     },
     {
+      "id": "north-korea-monument-to-the-victorious-fatherland-liberation-war",
+      "name": "Monument to the Victorious Fatherland Liberation War",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 39.039503,
+      "lng": 125.739126,
+      "location": "North Korea, Asia",
+      "condition": "Monument in Pyongyang, North Korea",
+      "summary": "Monument to the Victorious Fatherland Liberation War — Monument in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monument_to_the_Victorious_Fatherland_Liberation_War",
+      "notability": 32
+    },
+    {
+      "id": "north-korea-tomb-of-king-tongmyong",
+      "name": "Tomb of King Tongmyong",
+      "built": 1993,
+      "yearDisplay": "1993",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "modern",
+      "lat": 38.895328,
+      "lng": 125.923036,
+      "location": "North Korea, Asia",
+      "condition": "Mausoleum in Pyongyang, North Korea",
+      "summary": "Tomb of King Tongmyong — Mausoleum in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_King_Tongmyong",
+      "notability": 51
+    },
+    {
       "id": "north-korea-monument-to-party-founding",
       "name": "Monument to Party Founding",
       "built": 1995,
@@ -1874,6 +1800,24 @@
       "summary": "Kimilsungia and Kimjongilia Exhibition Hall — Museum in Pyongyang, North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kimilsungia_and_Kimjongilia_Exhibition_Hall",
       "notability": 31
+    },
+    {
+      "id": "north-korea-church-of-the-life-giving-trinity",
+      "name": "Church of the Life-Giving Trinity",
+      "built": 2003,
+      "yearDisplay": "2003",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 38.981836,
+      "lng": 125.745733,
+      "location": "North Korea, Asia",
+      "condition": "Russian Orthodox church in Pyongyang, North Korea",
+      "summary": "Church of the Life-Giving Trinity — Russian Orthodox church in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Life-Giving_Trinity_(Pyongyang)",
+      "notability": 42
     },
     {
       "id": "north-korea-mansudae-apartments",
@@ -1951,22 +1895,22 @@
       "notability": 33
     },
     {
-      "id": "north-korea-new-yalu-river-bridge",
-      "name": "New Yalu River Bridge",
-      "built": 2015,
-      "yearDisplay": "2015",
+      "id": "north-korea-ryomyong-condominium",
+      "name": "Ryomyong Condominium",
+      "built": 2016,
+      "yearDisplay": "2016",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
+      "category": "modern",
       "themes": [],
       "era": "modern",
-      "lat": 40.035556,
-      "lng": 124.369444,
+      "lat": 39.06082,
+      "lng": 125.75846,
       "location": "North Korea, Asia",
-      "condition": "Bridge between North Korea and China",
-      "summary": "New Yalu River Bridge — Bridge between North Korea and China.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Yalu_River_Bridge",
-      "notability": 48
+      "condition": "Set of buildings in Pyongyang, North Korea",
+      "summary": "Ryomyong Condominium — Set of buildings in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ryomyong_Condominium",
+      "notability": 32
     },
     {
       "id": "north-korea-pyongyang-general-hospital",
@@ -1987,6 +1931,24 @@
       "notability": 33
     },
     {
+      "id": "north-korea-songhwa-street-main-tower",
+      "name": "Songhwa Street Main Tower",
+      "built": 2022,
+      "yearDisplay": "2022",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 38.9995,
+      "lng": 125.8007,
+      "location": "North Korea, Asia",
+      "condition": "Tower in Pyongyang, North Korea",
+      "summary": "Songhwa Street Main Tower — Tower in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Songhwa_Street_Main_Tower",
+      "notability": 31
+    },
+    {
       "id": "north-korea-wonsan-kalma-coastal-tourist-area",
       "name": "Wonsan Kalma Coastal Tourist Area",
       "built": 2025,
@@ -2005,6 +1967,44 @@
       "summary": "Wonsan Kalma Coastal Tourist Area — Tourist resort in North Korea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wonsan_Kalma_Coastal_Tourist_Area",
       "notability": 34
+    },
+    {
+      "id": "north-korea-memorial-museum-of-combat-feats-at-the-overseas-military-ope",
+      "name": "Memorial Museum of Combat Feats at the Overseas Military Operations",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 39.067955,
+      "lng": 125.802708,
+      "location": "North Korea, Asia",
+      "condition": "Museum and cemetery in Pyongyang",
+      "summary": "Memorial Museum of Combat Feats at the Overseas Military Operations — Museum and cemetery in Pyongyang, North Korea.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Memorial_Museum_of_Combat_Feats_at_the_Overseas_Military_Operations",
+      "notability": 34
+    },
+    {
+      "id": "north-korea-new-yalu-river-bridge",
+      "name": "New Yalu River Bridge",
+      "built": 2026,
+      "yearDisplay": "2026",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [],
+      "era": "modern",
+      "lat": 40.035556,
+      "lng": 124.369444,
+      "location": "North Korea, Asia",
+      "condition": "Bridge between North Korea and China",
+      "summary": "New Yalu River Bridge — Bridge between North Korea and China.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Yalu_River_Bridge",
+      "notability": 48
     }
   ]
 }
