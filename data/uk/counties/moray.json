@@ -285,15 +285,15 @@
     {
       "id": "moray-ballindalloch-castle",
       "name": "Ballindalloch Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.406685,
       "lng": -3.362314,
       "location": "Moray, Scotland",
@@ -429,15 +429,15 @@
     {
       "id": "moray-cullen-house",
       "name": "Cullen House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1600,
+      "yearDisplay": "1600",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.68397,
       "lng": -2.82915,
       "location": "Moray, Scotland",

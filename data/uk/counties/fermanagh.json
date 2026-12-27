@@ -403,8 +403,8 @@
     {
       "id": "fermanagh-shannon-erne-waterway",
       "name": "Shannon–Erne Waterway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1860,
+      "yearDisplay": "1860",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -482,8 +482,8 @@
     {
       "id": "fermanagh-ulster-canal",
       "name": "Ulster Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1842,
+      "yearDisplay": "1842",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

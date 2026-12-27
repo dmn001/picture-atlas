@@ -147,15 +147,15 @@
     {
       "id": "east-dunbartonshire-forth-and-clyde-canal",
       "name": "Forth and Clyde Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1790,
+      "yearDisplay": "1790",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.939615,
       "lng": -4.15111,
       "location": "East Dunbartonshire, Scotland",
@@ -187,8 +187,8 @@
     {
       "id": "east-dunbartonshire-lennox-castle",
       "name": "Lennox Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1841,
+      "yearDisplay": "1837–1841",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",

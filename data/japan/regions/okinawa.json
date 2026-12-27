@@ -103,8 +103,8 @@
     {
       "id": "okinawa-gusuku-sites-and-related-properties-of-the-kingdom-of-ryukyu",
       "name": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th–17th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -112,7 +112,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 26.2086,
       "lng": 127.683,
       "location": "Okinawa, Southern Japan",

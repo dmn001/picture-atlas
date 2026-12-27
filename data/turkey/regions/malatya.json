@@ -22,8 +22,8 @@
     {
       "id": "malatya-arslantepe",
       "name": "Arslantepe",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3500,
+      "yearDisplay": "4th millennium BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -31,7 +31,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 38.381944,
       "lng": 38.361111,
       "location": "Malatya, Eastern Anatolia",

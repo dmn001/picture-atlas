@@ -83,15 +83,15 @@
     {
       "id": "st-kitts-and-nevis-ch-teau-de-la-montagne",
       "name": "Château de la Montagne",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1640,
+      "yearDisplay": "1640s",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 17.333331,
       "lng": -62.733331,
       "location": "St. Kitts and Nevis, North America",

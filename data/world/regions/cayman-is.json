@@ -65,15 +65,15 @@
     {
       "id": "cayman-is-national-gallery-of-the-cayman-islands",
       "name": "National Gallery of the Cayman Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1996,
+      "yearDisplay": "1996",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 19.315689,
       "lng": -81.37872,
       "location": "Cayman Is., North America",
@@ -85,13 +85,13 @@
     {
       "id": "cayman-is-pedro-st-james-castle",
       "name": "Pedro St. James Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1780,
+      "yearDisplay": "1780",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 19.2671,
       "lng": -81.2918,
       "location": "Cayman Is., North America",
@@ -103,15 +103,15 @@
     {
       "id": "cayman-is-st-ignatius-church-george-town",
       "name": "St. Ignatius Church, George Town",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1959,
+      "yearDisplay": "1959",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 19.276566,
       "lng": -81.386623,
       "location": "Cayman Is., North America",
@@ -143,15 +143,15 @@
     {
       "id": "cayman-is-truman-bodden-sports-complex",
       "name": "Truman Bodden Sports Complex",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1995,
+      "yearDisplay": "1995",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 19.278611,
       "lng": -81.383056,
       "location": "Cayman Is., North America",

@@ -65,8 +65,8 @@
     {
       "id": "st-barth-lemy-church-of-our-lady-of-the-assumption-gustavia",
       "name": "Church of Our Lady of the Assumption, Gustavia",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1829,
+      "yearDisplay": "1829",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -105,15 +105,15 @@
     {
       "id": "st-barth-lemy-fort-karl",
       "name": "Fort Karl",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1789,
+      "yearDisplay": "1789",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 17.894087,
       "lng": -62.850279,
       "location": "St-Barthélemy, North America",
@@ -125,15 +125,15 @@
     {
       "id": "st-barth-lemy-fort-oscar",
       "name": "Fort Oscar",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1789,
+      "yearDisplay": "1789",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 17.897281,
       "lng": -62.853561,
       "location": "St-Barthélemy, North America",
@@ -145,15 +145,15 @@
     {
       "id": "st-barth-lemy-swedish-battery-of-fort-gustav-iii",
       "name": "Swedish battery of Fort Gustav III",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1787,
+      "yearDisplay": "1787",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 17.9013,
       "lng": -62.8522,
       "location": "St-Barthélemy, North America",

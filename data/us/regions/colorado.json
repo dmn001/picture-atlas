@@ -66,8 +66,8 @@
       "id": "colorado-cheesman-park",
       "name": "Cheesman Park",
       "aliases": "Cheesman Park, Denver",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1898,
+      "yearDisplay": "1898",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -87,15 +87,15 @@
     {
       "id": "colorado-cliff-palace",
       "name": "Cliff Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1200,
+      "yearDisplay": "1200",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "ancient",
       "lat": 37.166667,
       "lng": -108.472778,
       "location": "Colorado, West",
@@ -107,15 +107,15 @@
     {
       "id": "colorado-colorado-state-capitol",
       "name": "Colorado State Capitol",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1901,
+      "yearDisplay": "1901",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 39.739094,
       "lng": -104.984897,
       "location": "Colorado, West",
@@ -127,15 +127,15 @@
     {
       "id": "colorado-coors-field",
       "name": "Coors Field",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1995,
+      "yearDisplay": "1995",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 39.756111,
       "lng": -104.994167,
       "location": "Colorado, West",
@@ -147,8 +147,8 @@
     {
       "id": "colorado-durango-and-silverton-narrow-gauge-railroad",
       "name": "Durango and Silverton Narrow Gauge Railroad",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1882,
+      "yearDisplay": "1882",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -168,15 +168,15 @@
     {
       "id": "colorado-falcon-stadium",
       "name": "Falcon Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1962,
+      "yearDisplay": "1962",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 38.996944,
       "lng": -104.842222,
       "location": "Colorado, West",
@@ -188,15 +188,15 @@
     {
       "id": "colorado-folsom-field",
       "name": "Folsom Field",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1924,
+      "yearDisplay": "1924",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 40.009444,
       "lng": -105.266944,
       "location": "Colorado, West",
@@ -208,8 +208,8 @@
     {
       "id": "colorado-glen-eyrie",
       "name": "Glen Eyrie",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1871,
+      "yearDisplay": "1871",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -228,15 +228,15 @@
     {
       "id": "colorado-moffat-tunnel",
       "name": "Moffat Tunnel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1928,
+      "yearDisplay": "1928",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 39.9024,
       "lng": -105.646,
       "location": "Colorado, West",
@@ -248,8 +248,8 @@
     {
       "id": "colorado-molly-brown-house",
       "name": "Molly Brown House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1889,
+      "yearDisplay": "1889",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -269,15 +269,15 @@
     {
       "id": "colorado-pikes-peak-international-raceway",
       "name": "Pikes Peak International Raceway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1997,
+      "yearDisplay": "1997",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 38.591611,
       "lng": -104.676194,
       "location": "Colorado, West",
@@ -309,8 +309,8 @@
     {
       "id": "colorado-will-rogers-shrine-of-the-sun",
       "name": "Will Rogers Shrine of the Sun",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1937,
+      "yearDisplay": "1937",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -318,7 +318,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 38.772222,
       "lng": -104.862222,
       "location": "Colorado, West",

@@ -146,15 +146,15 @@
     {
       "id": "outer-hebrides-eilean-siar-barpa-langass",
       "name": "Barpa Langass",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3000,
+      "yearDisplay": "c. 3000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 57.57058,
       "lng": -7.291506,
       "location": "Outer Hebrides (Eilean Siar), Scotland",
@@ -188,15 +188,15 @@
       "id": "outer-hebrides-eilean-siar-calanais-stones",
       "name": "Calanais Stones",
       "aliases": "Callanish Stones",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2750,
+      "yearDisplay": "c. 2750 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.19756,
       "lng": -6.74513,
       "location": "Outer Hebrides (Eilean Siar), Scotland",
@@ -248,15 +248,15 @@
     {
       "id": "outer-hebrides-eilean-siar-callanish-iv",
       "name": "Callanish IV",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2750,
+      "yearDisplay": "c. 2750 BC",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.175589,
       "lng": -6.713603,
       "location": "Outer Hebrides (Eilean Siar), Scotland",
@@ -328,15 +328,15 @@
     {
       "id": "outer-hebrides-eilean-siar-clach-an-trushal",
       "name": "Clach an Trushal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3000,
+      "yearDisplay": "c. 3000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.393444,
       "lng": -6.492911,
       "location": "Outer Hebrides (Eilean Siar), Scotland",
@@ -348,15 +348,15 @@
     {
       "id": "outer-hebrides-eilean-siar-cladh-hallan",
       "name": "Cladh Hallan",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -1020,
+      "yearDisplay": "1080–1020 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 57.1712,
       "lng": -7.40759,
       "location": "Outer Hebrides (Eilean Siar), Scotland",
@@ -552,15 +552,15 @@
     {
       "id": "outer-hebrides-eilean-siar-ormacleit-castle",
       "name": "Ormacleit Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "18th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 57.2603,
       "lng": -7.40911,
       "location": "Outer Hebrides (Eilean Siar), Scotland",
@@ -632,15 +632,15 @@
     {
       "id": "outer-hebrides-eilean-siar-steinacleit",
       "name": "Steinacleit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2000,
+      "yearDisplay": "c. 2000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.397442,
       "lng": -6.457582,
       "location": "Outer Hebrides (Eilean Siar), Scotland",

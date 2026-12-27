@@ -43,8 +43,8 @@
     {
       "id": "hormozgan-hindu-temple",
       "name": "Hindu Temple",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1892,
+      "yearDisplay": "1892",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -84,8 +84,8 @@
     {
       "id": "hormozgan-dariush-grand-hotel",
       "name": "Dariush Grand Hotel",
-      "built": 1994,
-      "yearDisplay": "1994",
+      "built": 2002,
+      "yearDisplay": "2002",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

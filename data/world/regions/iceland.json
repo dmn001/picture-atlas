@@ -83,8 +83,8 @@
     {
       "id": "iceland-fr-kirkjan-reykjav-k",
       "name": "Fríkirkjan í Reykjavík",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1899,
+      "yearDisplay": "1899",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -103,15 +103,15 @@
     {
       "id": "iceland-icgv-inn",
       "name": "ICGV Óðinn",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1959,
+      "yearDisplay": "1959",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 64.15325,
       "lng": -21.947204,
       "location": "Iceland, Europe",
@@ -123,15 +123,15 @@
     {
       "id": "iceland-laugardalsv-llur",
       "name": "Laugardalsvöllur",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1959,
+      "yearDisplay": "1959",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 64.143556,
       "lng": -21.878972,
       "location": "Iceland, Europe",
@@ -143,8 +143,8 @@
     {
       "id": "iceland-thridrangaviti-lighthouse",
       "name": "Thridrangaviti Lighthouse",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1942,
+      "yearDisplay": "1942",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

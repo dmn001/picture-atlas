@@ -125,8 +125,8 @@
     {
       "id": "gwent-chepstow-castle",
       "name": "Chepstow Castle",
-      "built": 1067,
-      "yearDisplay": "1067",
+      "built": 1066,
+      "yearDisplay": "1066–1300",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -456,15 +456,15 @@
     {
       "id": "gwent-bigsweir-bridge",
       "name": "Bigsweir Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1827,
+      "yearDisplay": "1827",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.7427,
       "lng": -2.66952,
       "location": "Gwent, Wales",
@@ -778,15 +778,15 @@
     {
       "id": "gwent-monmouthshire-and-brecon-canal",
       "name": "Monmouthshire and Brecon Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1812,
+      "yearDisplay": "1812",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.8241,
       "lng": -3.09863,
       "location": "Gwent, Wales",
@@ -798,15 +798,15 @@
     {
       "id": "gwent-newport-castle",
       "name": "Newport Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.5907,
       "lng": -2.99507,
       "location": "Gwent, Wales",
@@ -818,15 +818,15 @@
     {
       "id": "gwent-pencoed-castle",
       "name": "Pencoed Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1560,
+      "yearDisplay": "1500–1560",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.6003,
       "lng": -2.85864,
       "location": "Gwent, Wales",
@@ -838,15 +838,15 @@
     {
       "id": "gwent-penhow-castle",
       "name": "Penhow Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.6137,
       "lng": -2.83373,
       "location": "Gwent, Wales",
@@ -898,15 +898,15 @@
     {
       "id": "gwent-ruperra-castle",
       "name": "Ruperra Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1626,
+      "yearDisplay": "1626",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.570241,
       "lng": -3.127111,
       "location": "Gwent, Wales",
@@ -998,15 +998,15 @@
     {
       "id": "gwent-usk-castle",
       "name": "Usk Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1120,
+      "yearDisplay": "1120",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.699442,
       "lng": -2.8988,
       "location": "Gwent, Wales",
@@ -1018,8 +1018,8 @@
     {
       "id": "gwent-westgate-hotel",
       "name": "Westgate Hotel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1884,
+      "yearDisplay": "1884",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

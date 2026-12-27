@@ -228,15 +228,15 @@
       "id": "south-ayrshire-alloway-kirk",
       "name": "Alloway Kirk",
       "aliases": "Alloway Auld Kirk",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.427875,
       "lng": -4.637585,
       "location": "South Ayrshire, Scotland",
@@ -390,15 +390,15 @@
     {
       "id": "south-ayrshire-blairquhan-castle",
       "name": "Blairquhan Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1824,
+      "yearDisplay": "1824",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.316,
       "lng": -4.57752,
       "location": "South Ayrshire, Scotland",
@@ -410,15 +410,15 @@
     {
       "id": "south-ayrshire-brig-o-doon",
       "name": "Brig o' Doon",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.425961,
       "lng": -4.636683,
       "location": "South Ayrshire, Scotland",
@@ -451,8 +451,8 @@
     {
       "id": "south-ayrshire-burns-cottage",
       "name": "Burns Cottage",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1757,
+      "yearDisplay": "1757",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -460,7 +460,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.4328,
       "lng": -4.63346,
       "location": "South Ayrshire, Scotland",
@@ -492,15 +492,15 @@
     {
       "id": "south-ayrshire-craigie-castle",
       "name": "Craigie Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.5529,
       "lng": -4.52456,
       "location": "South Ayrshire, Scotland",
@@ -532,15 +532,15 @@
     {
       "id": "south-ayrshire-culzean-castle",
       "name": "Culzean Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1792,
+      "yearDisplay": "1777–1792",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.354639,
       "lng": -4.789292,
       "location": "South Ayrshire, Scotland",
@@ -552,15 +552,15 @@
     {
       "id": "south-ayrshire-dalquharran-castle",
       "name": "Dalquharran Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1790,
+      "yearDisplay": "1790",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.283127,
       "lng": -4.724626,
       "location": "South Ayrshire, Scotland",
@@ -592,15 +592,15 @@
     {
       "id": "south-ayrshire-dunure-castle",
       "name": "Dunure Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.405028,
       "lng": -4.761833,
       "location": "South Ayrshire, Scotland",
@@ -673,15 +673,15 @@
     {
       "id": "south-ayrshire-greenan-castle",
       "name": "Greenan Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.4386,
       "lng": -4.67022,
       "location": "South Ayrshire, Scotland",
@@ -795,15 +795,15 @@
     {
       "id": "south-ayrshire-thomaston-castle",
       "name": "Thomaston Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.3483,
       "lng": -4.77737,
       "location": "South Ayrshire, Scotland",
@@ -836,8 +836,8 @@
     {
       "id": "south-ayrshire-troon-railway-station",
       "name": "Troon railway station",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1892,
+      "yearDisplay": "1892",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

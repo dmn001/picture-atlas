@@ -410,8 +410,8 @@
     {
       "id": "dyfed-aberystwyth-castle",
       "name": "Aberystwyth Castle",
-      "built": 1277,
-      "yearDisplay": "1277",
+      "built": 1289,
+      "yearDisplay": "1277–1289",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -511,15 +511,15 @@
     {
       "id": "dyfed-cardigan-castle",
       "name": "Cardigan Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.0815,
       "lng": -4.66053,
       "location": "Dyfed, Wales",
@@ -551,15 +551,15 @@
     {
       "id": "dyfed-carreg-coetan-arthur",
       "name": "Carreg Coetan Arthur",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3000,
+      "yearDisplay": "c. 3000 BC",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 52.018595,
       "lng": -4.828203,
       "location": "Dyfed, Wales",
@@ -651,15 +651,15 @@
     {
       "id": "dyfed-dryslwyn-castle",
       "name": "Dryslwyn Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1220,
+      "yearDisplay": "1220s",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.8631,
       "lng": -4.10133,
       "location": "Dyfed, Wales",
@@ -733,15 +733,15 @@
     {
       "id": "dyfed-laugharne-castle",
       "name": "Laugharne Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.7696,
       "lng": -4.46205,
       "location": "Dyfed, Wales",
@@ -794,15 +794,15 @@
       "id": "dyfed-nanteos",
       "name": "Nanteos",
       "aliases": "Nanteos Mansion",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1757,
+      "yearDisplay": "1757",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.3882,
       "lng": -4.0291,
       "location": "Dyfed, Wales",
@@ -834,15 +834,15 @@
     {
       "id": "dyfed-newcastle-emlyn-castle",
       "name": "Newcastle Emlyn Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1240,
+      "yearDisplay": "1240",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.0391,
       "lng": -4.46335,
       "location": "Dyfed, Wales",
@@ -854,15 +854,15 @@
     {
       "id": "dyfed-roch-castle",
       "name": "Roch Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1200,
+      "yearDisplay": "c. 1200",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.849112,
       "lng": -5.078897,
       "location": "Dyfed, Wales",
@@ -874,15 +874,15 @@
     {
       "id": "dyfed-skanda-vale",
       "name": "Skanda Vale",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1973,
+      "yearDisplay": "1973",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 51.965,
       "lng": -4.302,
       "location": "Dyfed, Wales",
@@ -894,15 +894,15 @@
     {
       "id": "dyfed-st-davids-bishop-s-palace",
       "name": "St Davids Bishop's Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 550,
+      "yearDisplay": "6th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.8823,
       "lng": -5.27023,
       "location": "Dyfed, Wales",
@@ -935,8 +935,8 @@
     {
       "id": "dyfed-stack-rock-fort",
       "name": "Stack Rock Fort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1852,
+      "yearDisplay": "1850–1852",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -1035,8 +1035,8 @@
     {
       "id": "dyfed-fort-hubberstone",
       "name": "Fort Hubberstone",
-      "built": 1860,
-      "yearDisplay": "1860",
+      "built": 1863,
+      "yearDisplay": "1860–1863",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",

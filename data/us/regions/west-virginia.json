@@ -65,8 +65,8 @@
     {
       "id": "west-virginia-chesapeake-and-ohio-canal",
       "name": "Chesapeake and Ohio Canal",
-      "built": 1828,
-      "yearDisplay": "1828",
+      "built": 1830,
+      "yearDisplay": "1830",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -145,8 +145,8 @@
     {
       "id": "west-virginia-b-o-railroad-potomac-river-crossing",
       "name": "B & O Railroad Potomac River Crossing",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1837,
+      "yearDisplay": "1837",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -185,8 +185,8 @@
     {
       "id": "west-virginia-blennerhassett-hotel",
       "name": "Blennerhassett Hotel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1889,
+      "yearDisplay": "1889",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -226,8 +226,8 @@
     {
       "id": "west-virginia-charleston-municipal-auditorium",
       "name": "Charleston Municipal Auditorium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1939,
+      "yearDisplay": "1939",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -235,7 +235,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 38.3528,
       "lng": -81.64,
       "location": "West Virginia, South",
@@ -306,15 +306,15 @@
     {
       "id": "west-virginia-grave-creek-mound",
       "name": "Grave Creek Mound",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -150,
+      "yearDisplay": "250–150 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "ancient",
       "lat": 39.916944,
       "lng": -80.744444,
       "location": "West Virginia, South",
@@ -326,8 +326,8 @@
     {
       "id": "west-virginia-jackson-s-mill",
       "name": "Jackson's Mill",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1837,
+      "yearDisplay": "1837",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -387,15 +387,15 @@
     {
       "id": "west-virginia-mountaineer-field-at-milan-puskar-stadium",
       "name": "Mountaineer Field at Milan Puskar Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1980,
+      "yearDisplay": "1980",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 39.650278,
       "lng": -79.954722,
       "location": "West Virginia, South",
@@ -487,15 +487,15 @@
     {
       "id": "west-virginia-west-virginia-state-capitol",
       "name": "West Virginia State Capitol",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1932,
+      "yearDisplay": "1932",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 38.3361,
       "lng": -81.6119,
       "location": "West Virginia, South",
@@ -527,15 +527,15 @@
     {
       "id": "west-virginia-the-greenbrier",
       "name": "The Greenbrier",
-      "built": 1858,
-      "yearDisplay": "1858",
+      "built": 1913,
+      "yearDisplay": "1858–1913",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 37.7854,
       "lng": -80.3083,
       "location": "West Virginia, South",

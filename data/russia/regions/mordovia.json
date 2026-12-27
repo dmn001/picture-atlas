@@ -42,15 +42,15 @@
     {
       "id": "mordovia-mordovia-arena",
       "name": "Mordovia Arena",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2018,
+      "yearDisplay": "2018",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 54.1828,
       "lng": 45.2014,
       "location": "Mordovia, Volga",

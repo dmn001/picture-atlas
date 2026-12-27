@@ -85,15 +85,15 @@
     {
       "id": "djibouti-handoga",
       "name": "Handoga",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3000,
+      "yearDisplay": "c. 3000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 11.090833,
       "lng": 42.248889,
       "location": "Djibouti, Africa",

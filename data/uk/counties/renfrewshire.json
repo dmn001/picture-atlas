@@ -188,15 +188,15 @@
     {
       "id": "renfrewshire-barr-castle",
       "name": "Barr Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.7884,
       "lng": -4.63817,
       "location": "Renfrewshire, Scotland",
@@ -288,8 +288,8 @@
     {
       "id": "renfrewshire-coats-observatory",
       "name": "Coats Observatory",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1883,
+      "yearDisplay": "1883",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -308,15 +308,15 @@
     {
       "id": "renfrewshire-erskine-bridge",
       "name": "Erskine Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1967,
+      "yearDisplay": "1967",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 55.9203,
       "lng": -4.46222,
       "location": "Renfrewshire, Scotland",
@@ -368,15 +368,15 @@
     {
       "id": "renfrewshire-johnstone-castle",
       "name": "Johnstone Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1560,
+      "yearDisplay": "1560",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.8279,
       "lng": -4.50756,
       "location": "Renfrewshire, Scotland",
@@ -627,15 +627,15 @@
     {
       "id": "renfrewshire-st-mirren-park",
       "name": "St. Mirren Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2009,
+      "yearDisplay": "2009",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 55.850556,
       "lng": -4.443889,
       "location": "Renfrewshire, Scotland",
@@ -647,15 +647,15 @@
     {
       "id": "renfrewshire-stanely-castle",
       "name": "Stanely Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.8234,
       "lng": -4.45402,
       "location": "Renfrewshire, Scotland",

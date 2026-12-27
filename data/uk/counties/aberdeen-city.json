@@ -325,15 +325,15 @@
     {
       "id": "aberdeen-city-bridge-of-dee",
       "name": "Bridge of Dee",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1527,
+      "yearDisplay": "1527",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.122889,
       "lng": -2.118878,
       "location": "Aberdeen City, Scotland",
@@ -546,8 +546,8 @@
       "id": "aberdeen-city-municipal-buildings-and-tolbooth-castle-street-aberdeen",
       "name": "Municipal Buildings And Tolbooth, Castle Street, Aberdeen",
       "aliases": "Aberdeen Town House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1874,
+      "yearDisplay": "1874",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -566,15 +566,15 @@
     {
       "id": "aberdeen-city-normandykes",
       "name": "Normandykes",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1,
+      "yearDisplay": "1–250",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 57.085276,
       "lng": -2.282442,
       "location": "Aberdeen City, Scotland",

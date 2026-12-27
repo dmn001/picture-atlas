@@ -165,8 +165,8 @@
     {
       "id": "la-rioja-monasteries-of-san-mill-n-de-la-cogolla",
       "name": "Monasteries of San Millán de la Cogolla",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 550,
+      "yearDisplay": "6th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -174,7 +174,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 42.325833,
       "lng": -2.86505,
       "location": "La Rioja, Northern Spain",

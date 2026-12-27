@@ -402,15 +402,15 @@
     {
       "id": "tyrone-stangmore-park",
       "name": "Stangmore Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1975,
+      "yearDisplay": "1975",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 54.4895,
       "lng": -6.746,
       "location": "Tyrone, Northern Ireland",

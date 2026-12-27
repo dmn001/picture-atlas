@@ -291,8 +291,8 @@
     {
       "id": "durham-elvet-bridge",
       "name": "Elvet Bridge",
-      "built": 1160,
-      "yearDisplay": "1160",
+      "built": 1250,
+      "yearDisplay": "1160–1250",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -517,15 +517,15 @@
     {
       "id": "durham-barnard-castle",
       "name": "Barnard Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1185,
+      "yearDisplay": "1185",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.543333,
       "lng": -1.926667,
       "location": "Durham, England",
@@ -578,15 +578,15 @@
       "id": "durham-binchester-roman-fort",
       "name": "Binchester Roman Fort",
       "aliases": "Vinovia",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 79,
+      "yearDisplay": "c. 79",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 54.6763,
       "lng": -1.67544,
       "location": "Durham, England",
@@ -658,15 +658,15 @@
     {
       "id": "durham-causey-arch",
       "name": "Causey Arch",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1727,
+      "yearDisplay": "1727",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 54.897389,
       "lng": -1.687806,
       "location": "Durham, England",
@@ -860,15 +860,15 @@
     {
       "id": "durham-longovicium",
       "name": "Longovicium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 150,
+      "yearDisplay": "c. 150",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 54.8141,
       "lng": -1.7531,
       "location": "Durham, England",
@@ -900,8 +900,8 @@
     {
       "id": "durham-rokeby-park",
       "name": "Rokeby Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1735,
+      "yearDisplay": "1735",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -909,7 +909,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 54.5221,
       "lng": -1.87483,
       "location": "Durham, England",
@@ -981,15 +981,15 @@
     {
       "id": "durham-windlestone-hall",
       "name": "Windlestone Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.6525,
       "lng": -1.59296,
       "location": "Durham, England",

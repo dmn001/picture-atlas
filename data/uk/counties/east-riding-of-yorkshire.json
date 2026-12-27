@@ -474,15 +474,15 @@
     {
       "id": "east-riding-of-yorkshire-boynton-hall",
       "name": "Boynton Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.0936,
       "lng": -0.261689,
       "location": "East Riding of Yorkshire, England",
@@ -494,8 +494,8 @@
     {
       "id": "east-riding-of-yorkshire-burton-agnes-hall",
       "name": "Burton Agnes Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1610,
+      "yearDisplay": "1601–1610",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -503,7 +503,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 54.0554,
       "lng": -0.3168,
       "location": "East Riding of Yorkshire, England",
@@ -515,15 +515,15 @@
     {
       "id": "east-riding-of-yorkshire-burton-agnes-manor-house",
       "name": "Burton Agnes Manor House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1170,
+      "yearDisplay": "1170",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.0534,
       "lng": -0.31737,
       "location": "East Riding of Yorkshire, England",
@@ -556,15 +556,15 @@
     {
       "id": "east-riding-of-yorkshire-cowick-hall",
       "name": "Cowick Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1690,
+      "yearDisplay": "1660–1690",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 53.6823,
       "lng": -1.00706,
       "location": "East Riding of Yorkshire, England",
@@ -658,8 +658,8 @@
     {
       "id": "east-riding-of-yorkshire-guildhall-kingston-upon-hull",
       "name": "Guildhall, Kingston upon Hull",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1914,
+      "yearDisplay": "1914",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -717,8 +717,8 @@
     {
       "id": "east-riding-of-yorkshire-hull-city-hall",
       "name": "Hull City Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1909,
+      "yearDisplay": "1909",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -838,15 +838,15 @@
     {
       "id": "east-riding-of-yorkshire-rudston-monolith",
       "name": "Rudston Monolith",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3500,
+      "yearDisplay": "c. 3500 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 54.0939,
       "lng": -0.322569,
       "location": "East Riding of Yorkshire, England",
@@ -898,15 +898,15 @@
     {
       "id": "east-riding-of-yorkshire-sewerby-hall-and-gardens",
       "name": "Sewerby Hall and Gardens",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1720,
+      "yearDisplay": "1714–1720",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 54.1034,
       "lng": -0.160978,
       "location": "East Riding of Yorkshire, England",
@@ -918,8 +918,8 @@
     {
       "id": "east-riding-of-yorkshire-sledmere-house",
       "name": "Sledmere House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1751,
+      "yearDisplay": "1751",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -927,7 +927,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 54.0696,
       "lng": -0.579092,
       "location": "East Riding of Yorkshire, England",
@@ -939,15 +939,15 @@
     {
       "id": "east-riding-of-yorkshire-stamford-bridge",
       "name": "Stamford Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1727,
+      "yearDisplay": "1727",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 53.9914,
       "lng": -0.916349,
       "location": "East Riding of Yorkshire, England",
@@ -1040,8 +1040,8 @@
     {
       "id": "east-riding-of-yorkshire-fort-paull",
       "name": "Fort Paull",
-      "built": 1861,
-      "yearDisplay": "1861",
+      "built": 1864,
+      "yearDisplay": "1861–1864",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",

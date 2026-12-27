@@ -149,15 +149,15 @@
       "id": "land-finstr-m-church",
       "name": "Finström Church",
       "aliases": "St Michael's Church, Finström",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1460,
+      "yearDisplay": "1445–1460",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 60.26351,
       "lng": 19.930665,
       "location": "Åland, Europe",

@@ -168,15 +168,15 @@
     {
       "id": "california-angel-stadium-of-anaheim",
       "name": "Angel Stadium of Anaheim",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1966,
+      "yearDisplay": "1966",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 33.800278,
       "lng": -117.882778,
       "location": "California, West",
@@ -188,8 +188,8 @@
     {
       "id": "california-angels-flight",
       "name": "Angels Flight",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1901,
+      "yearDisplay": "1901",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -197,7 +197,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.051339,
       "lng": -118.250211,
       "location": "California, West",
@@ -209,15 +209,15 @@
     {
       "id": "california-angelus-temple",
       "name": "Angelus Temple",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1923,
+      "yearDisplay": "1923",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.076331,
       "lng": -118.260831,
       "location": "California, West",
@@ -229,15 +229,15 @@
     {
       "id": "california-bmo-stadium",
       "name": "BMO Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2018,
+      "yearDisplay": "2018",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 34.013,
       "lng": -118.285,
       "location": "California, West",
@@ -269,8 +269,8 @@
     {
       "id": "california-california-memorial-stadium",
       "name": "California Memorial Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1923,
+      "yearDisplay": "1923",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -278,7 +278,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 37.871111,
       "lng": -122.250833,
       "location": "California, West",
@@ -290,8 +290,8 @@
     {
       "id": "california-coit-tower",
       "name": "Coit Tower",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1933,
+      "yearDisplay": "1933",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -299,7 +299,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 37.8025,
       "lng": -122.405833,
       "location": "California, West",
@@ -311,15 +311,15 @@
     {
       "id": "california-crypto-com-arena",
       "name": "Crypto.com Arena",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1999,
+      "yearDisplay": "1999",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 34.043056,
       "lng": -118.267222,
       "location": "California, West",
@@ -331,15 +331,15 @@
     {
       "id": "california-disneyland-resort",
       "name": "Disneyland Resort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1955,
+      "yearDisplay": "1955",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 33.811111,
       "lng": -117.918889,
       "location": "California, West",
@@ -351,15 +351,15 @@
     {
       "id": "california-googleplex",
       "name": "Googleplex",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2004,
+      "yearDisplay": "2004",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 37.422053,
       "lng": -122.084442,
       "location": "California, West",
@@ -371,15 +371,15 @@
     {
       "id": "california-grauman-s-egyptian-theatre",
       "name": "Grauman's Egyptian Theatre",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1922,
+      "yearDisplay": "1922",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.10099,
       "lng": -118.33658,
       "location": "California, West",
@@ -391,8 +391,8 @@
     {
       "id": "california-hotel-del-coronado",
       "name": "Hotel del Coronado",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1888,
+      "yearDisplay": "1888",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -411,8 +411,8 @@
     {
       "id": "california-kia-forum",
       "name": "Kia Forum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1967,
+      "yearDisplay": "1967",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -420,7 +420,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 33.95821,
       "lng": -118.342,
       "location": "California, West",
@@ -432,15 +432,15 @@
     {
       "id": "california-knott-s-berry-farm",
       "name": "Knott's Berry Farm",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1923,
+      "yearDisplay": "1923",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 33.844178,
       "lng": -118.000267,
       "location": "California, West",
@@ -490,15 +490,15 @@
     {
       "id": "california-los-angeles-aqueduct",
       "name": "Los Angeles Aqueduct",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1913,
+      "yearDisplay": "1913",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 36.975556,
       "lng": -118.210278,
       "location": "California, West",
@@ -510,8 +510,8 @@
     {
       "id": "california-los-angeles-memorial-coliseum",
       "name": "Los Angeles Memorial Coliseum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1923,
+      "yearDisplay": "1923",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -519,7 +519,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.014167,
       "lng": -118.287778,
       "location": "California, West",
@@ -531,15 +531,15 @@
     {
       "id": "california-oracle-park",
       "name": "Oracle Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2000,
+      "yearDisplay": "2000",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 37.778333,
       "lng": -122.389444,
       "location": "California, West",
@@ -569,15 +569,15 @@
     {
       "id": "california-peacock-theater",
       "name": "Peacock Theater",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2007,
+      "yearDisplay": "2007",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 34.044444,
       "lng": -118.2675,
       "location": "California, West",
@@ -589,15 +589,15 @@
     {
       "id": "california-petco-park",
       "name": "Petco Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2004,
+      "yearDisplay": "2004",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 32.707333,
       "lng": -117.156944,
       "location": "California, West",
@@ -609,15 +609,15 @@
     {
       "id": "california-playboy-mansion",
       "name": "Playboy Mansion",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1927,
+      "yearDisplay": "1927",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.076389,
       "lng": -118.429625,
       "location": "California, West",
@@ -629,8 +629,8 @@
     {
       "id": "california-rms-queen-mary",
       "name": "RMS Queen Mary",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1936,
+      "yearDisplay": "1936",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -638,7 +638,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 33.753056,
       "lng": -118.189722,
       "location": "California, West",
@@ -670,8 +670,8 @@
     {
       "id": "california-ss-jeremiah-o-brien",
       "name": "SS Jeremiah O'Brien",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1943,
+      "yearDisplay": "1943",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -679,7 +679,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 37.808667,
       "lng": -122.407111,
       "location": "California, West",
@@ -691,8 +691,8 @@
     {
       "id": "california-santa-monica-pier",
       "name": "Santa Monica Pier",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1909,
+      "yearDisplay": "1909",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -700,7 +700,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.008611,
       "lng": -118.498611,
       "location": "California, West",
@@ -712,13 +712,13 @@
     {
       "id": "california-sleeping-beauty-castle",
       "name": "Sleeping Beauty Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1955,
+      "yearDisplay": "1955",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 33.812796,
       "lng": -117.918971,
       "location": "California, West",
@@ -730,15 +730,15 @@
     {
       "id": "california-sofi-stadium",
       "name": "SoFi Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2020,
+      "yearDisplay": "2020",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 33.953,
       "lng": -118.339,
       "location": "California, West",
@@ -750,15 +750,15 @@
     {
       "id": "california-sonoma-raceway",
       "name": "Sonoma Raceway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1969,
+      "yearDisplay": "1969",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 38.160833,
       "lng": -122.455,
       "location": "California, West",
@@ -770,15 +770,15 @@
     {
       "id": "california-stahl-house",
       "name": "Stahl House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1960,
+      "yearDisplay": "1960",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 34.1005,
       "lng": -118.370194,
       "location": "California, West",
@@ -790,8 +790,8 @@
     {
       "id": "california-star-of-india",
       "name": "Star of India",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1863,
+      "yearDisplay": "1863",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -829,8 +829,8 @@
     {
       "id": "california-sutter-s-fort",
       "name": "Sutter's Fort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1839,
+      "yearDisplay": "1839",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -849,8 +849,8 @@
     {
       "id": "california-uss-hornet",
       "name": "USS Hornet",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1943,
+      "yearDisplay": "1943",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -858,7 +858,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 37.772778,
       "lng": -122.302778,
       "location": "California, West",
@@ -870,8 +870,8 @@
     {
       "id": "california-uss-pampanito",
       "name": "USS Pampanito",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1945,
+      "yearDisplay": "1944–1945",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -879,7 +879,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 37.81,
       "lng": -122.416389,
       "location": "California, West",
@@ -912,15 +912,15 @@
     {
       "id": "california-watts-towers",
       "name": "Watts Towers",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1954,
+      "yearDisplay": "1921–1954",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 33.938739,
       "lng": -118.241047,
       "location": "California, West",
@@ -932,15 +932,15 @@
     {
       "id": "california-weathertech-raceway-laguna-seca",
       "name": "WeatherTech Raceway Laguna Seca",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1957,
+      "yearDisplay": "1957",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 36.584722,
       "lng": -121.752778,
       "location": "California, West",
@@ -1456,8 +1456,8 @@
     {
       "id": "california-hearst-castle",
       "name": "Hearst Castle",
-      "built": 1919,
-      "yearDisplay": "1919",
+      "built": 1947,
+      "yearDisplay": "1919–1947",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1621,8 +1621,8 @@
     {
       "id": "california-chateau-marmont",
       "name": "Chateau Marmont",
-      "built": 1927,
-      "yearDisplay": "1927",
+      "built": 1929,
+      "yearDisplay": "1929",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -1740,8 +1740,8 @@
     {
       "id": "california-san-francisco-oakland-bay-bridge",
       "name": "San Francisco–Oakland Bay Bridge",
-      "built": 1933,
-      "yearDisplay": "1933",
+      "built": 1936,
+      "yearDisplay": "1936",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -2402,15 +2402,15 @@
     {
       "id": "california-dodger-stadium",
       "name": "Dodger Stadium",
-      "built": 1959,
-      "yearDisplay": "1959",
+      "built": 1962,
+      "yearDisplay": "1962",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 34.073611,
       "lng": -118.24,
       "location": "California, West",
@@ -2442,8 +2442,8 @@
     {
       "id": "california-oroville-dam",
       "name": "Oroville Dam",
-      "built": 1961,
-      "yearDisplay": "1961",
+      "built": 1968,
+      "yearDisplay": "1968",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -2694,8 +2694,8 @@
     {
       "id": "california-transamerica-pyramid",
       "name": "Transamerica Pyramid",
-      "built": 1969,
-      "yearDisplay": "1969",
+      "built": 1972,
+      "yearDisplay": "1972",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -2793,8 +2793,8 @@
       "id": "california-crystal-cathedral",
       "name": "Crystal Cathedral",
       "aliases": "Christ Cathedral (Garden Grove, California)",
-      "built": 1977,
-      "yearDisplay": "1977",
+      "built": 1980,
+      "yearDisplay": "1980",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -3226,8 +3226,8 @@
     {
       "id": "california-paypal-park",
       "name": "PayPal Park",
-      "built": 2012,
-      "yearDisplay": "2012",
+      "built": 2015,
+      "yearDisplay": "2015",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

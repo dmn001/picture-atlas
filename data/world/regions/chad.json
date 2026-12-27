@@ -127,15 +127,15 @@
     {
       "id": "chad-n-djamena-grand-mosque",
       "name": "N'Djamena Grand Mosque",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1978,
+      "yearDisplay": "1978",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 12.110417,
       "lng": 15.050833,
       "location": "Chad, Africa",
@@ -168,15 +168,15 @@
       "id": "chad-stade-olympique-mar-chal-idriss-d-by-itno",
       "name": "Stade Olympique Maréchal Idriss Déby Itno",
       "aliases": "Idriss Déby Itno Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2025,
+      "yearDisplay": "2025",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 12.0525,
       "lng": 15.157222,
       "location": "Chad, Africa",

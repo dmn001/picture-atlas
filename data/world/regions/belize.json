@@ -207,15 +207,15 @@
     {
       "id": "belize-ambergris-stadium",
       "name": "Ambergris Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2017,
+      "yearDisplay": "2017",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.904722,
       "lng": -87.978889,
       "location": "Belize, North America",
@@ -289,8 +289,8 @@
     {
       "id": "belize-cahal-pech",
       "name": "Cahal Pech",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -1200,
+      "yearDisplay": "1200 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -298,7 +298,7 @@
         "historic",
         "nature"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 17.155556,
       "lng": -89.061111,
       "location": "Belize, North America",
@@ -310,8 +310,8 @@
     {
       "id": "belize-caracol",
       "name": "Caracol",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -1200,
+      "yearDisplay": "1200 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -319,7 +319,7 @@
         "historic",
         "nature"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 16.763928,
       "lng": -89.117592,
       "location": "Belize, North America",
@@ -412,15 +412,15 @@
     {
       "id": "belize-ffb-stadium",
       "name": "FFB Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2014,
+      "yearDisplay": "2014",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.252138,
       "lng": -88.786343,
       "location": "Belize, North America",
@@ -450,13 +450,13 @@
     {
       "id": "belize-hawkesworth-bridge",
       "name": "Hawkesworth Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1949,
+      "yearDisplay": "1949",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.15685,
       "lng": -89.0683,
       "location": "Belize, North America",
@@ -527,8 +527,8 @@
     {
       "id": "belize-lamanai",
       "name": "Lamanai",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -1550,
+      "yearDisplay": "16th century BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -536,7 +536,7 @@
         "historic",
         "nature"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 17.764319,
       "lng": -88.652458,
       "location": "Belize, North America",
@@ -548,8 +548,8 @@
     {
       "id": "belize-lubaantun",
       "name": "Lubaantun",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 700,
+      "yearDisplay": "c. 700",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -557,7 +557,7 @@
         "historic",
         "nature"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 16.281111,
       "lng": -88.965,
       "location": "Belize, North America",
@@ -569,15 +569,15 @@
     {
       "id": "belize-mcc-grounds",
       "name": "MCC Grounds",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "1950",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.504444,
       "lng": -88.189167,
       "location": "Belize, North America",
@@ -670,15 +670,15 @@
     {
       "id": "belize-norman-broaster-stadium",
       "name": "Norman Broaster Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "1950",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.160278,
       "lng": -89.069722,
       "location": "Belize, North America",
@@ -730,15 +730,15 @@
     {
       "id": "belize-pacbitun",
       "name": "Pacbitun",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -900,
+      "yearDisplay": "c. 900 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 17.092,
       "lng": -88.995,
       "location": "Belize, North America",
@@ -750,15 +750,15 @@
     {
       "id": "belize-pusilha",
       "name": "Pusilha",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 570,
+      "yearDisplay": "570",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 16.11294,
       "lng": -89.19478,
       "location": "Belize, North America",
@@ -790,8 +790,8 @@
     {
       "id": "belize-swing-bridge",
       "name": "Swing Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1923,
+      "yearDisplay": "1923",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -1550,8 +1550,8 @@
     {
       "id": "belize-chalillo-dam",
       "name": "Chalillo Dam",
-      "built": 2002,
-      "yearDisplay": "2002",
+      "built": 2005,
+      "yearDisplay": "2005",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

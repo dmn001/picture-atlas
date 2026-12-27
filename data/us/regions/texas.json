@@ -86,15 +86,15 @@
     {
       "id": "texas-christopher-c-kraft-jr-mission-control-center",
       "name": "Christopher C. Kraft Jr. Mission Control Center",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1965,
+      "yearDisplay": "1965",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 29.558283,
       "lng": -95.088847,
       "location": "Texas, South",
@@ -124,15 +124,15 @@
     {
       "id": "texas-globe-life-field",
       "name": "Globe Life Field",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2020,
+      "yearDisplay": "2020",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 32.747361,
       "lng": -97.084167,
       "location": "Texas, South",
@@ -144,15 +144,15 @@
     {
       "id": "texas-kyle-field",
       "name": "Kyle Field",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1905,
+      "yearDisplay": "1905",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 30.60992,
       "lng": -96.34052,
       "location": "Texas, South",
@@ -164,13 +164,13 @@
     {
       "id": "texas-mcdonald-observatory",
       "name": "McDonald Observatory",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1933,
+      "yearDisplay": "1933",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 30.6714,
       "lng": -104.022,
       "location": "Texas, South",
@@ -223,15 +223,15 @@
     {
       "id": "texas-six-flags-over-texas",
       "name": "Six Flags Over Texas",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1961,
+      "yearDisplay": "1961",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 32.7551,
       "lng": -97.0702,
       "location": "Texas, South",
@@ -243,15 +243,15 @@
     {
       "id": "texas-texas-motor-speedway",
       "name": "Texas Motor Speedway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1996,
+      "yearDisplay": "1996",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 33.0363,
       "lng": -97.2816,
       "location": "Texas, South",
@@ -263,15 +263,15 @@
     {
       "id": "texas-texas-school-book-depository",
       "name": "Texas School Book Depository",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1901,
+      "yearDisplay": "1901",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 32.779722,
       "lng": -96.808333,
       "location": "Texas, South",
@@ -283,8 +283,8 @@
     {
       "id": "texas-texas-state-cemetery",
       "name": "Texas State Cemetery",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1851,
+      "yearDisplay": "1851",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -303,8 +303,8 @@
     {
       "id": "texas-uss-cavalla",
       "name": "USS Cavalla",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1944,
+      "yearDisplay": "1944",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -312,7 +312,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 29.334199,
       "lng": -94.778847,
       "location": "Texas, South",
@@ -324,8 +324,8 @@
     {
       "id": "texas-uss-lexington",
       "name": "USS Lexington",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1943,
+      "yearDisplay": "1943",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -333,7 +333,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 27.814284,
       "lng": -97.389814,
       "location": "Texas, South",
@@ -345,8 +345,8 @@
     {
       "id": "texas-uss-texas",
       "name": "USS Texas",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1914,
+      "yearDisplay": "1914",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -354,7 +354,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 29.755833,
       "lng": -95.089444,
       "location": "Texas, South",
@@ -838,8 +838,8 @@
     {
       "id": "texas-daikin-park",
       "name": "Daikin Park",
-      "built": 1997,
-      "yearDisplay": "1997",
+      "built": 2000,
+      "yearDisplay": "2000",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -979,8 +979,8 @@
     {
       "id": "texas-circuit-of-the-americas",
       "name": "Circuit of the Americas",
-      "built": 2010,
-      "yearDisplay": "2010",
+      "built": 2012,
+      "yearDisplay": "2012",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

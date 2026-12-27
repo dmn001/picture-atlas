@@ -266,15 +266,15 @@
       "id": "shetland-islands-fort-charlotte",
       "name": "Fort Charlotte",
       "aliases": "Fort Charlotte, Shetland",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1653,
+      "yearDisplay": "1652–1653",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 60.155358,
       "lng": -1.144358,
       "location": "Shetland Islands, Scotland",
@@ -326,15 +326,15 @@
     {
       "id": "shetland-islands-jarlshof",
       "name": "Jarlshof",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1650,
+      "yearDisplay": "17th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 59.869372,
       "lng": -1.29103,
       "location": "Shetland Islands, Scotland",
@@ -346,8 +346,8 @@
     {
       "id": "shetland-islands-lerwick-town-hall",
       "name": "Lerwick Town Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1883,
+      "yearDisplay": "1883",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

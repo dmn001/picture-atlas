@@ -43,15 +43,15 @@
     {
       "id": "volgograd-volga-don-canal",
       "name": "Volga–Don Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1952,
+      "yearDisplay": "1952",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 48.6665,
       "lng": 43.7876,
       "location": "Volgograd, Southern Russia",
@@ -63,15 +63,15 @@
     {
       "id": "volgograd-volgograd-arena",
       "name": "Volgograd Arena",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2018,
+      "yearDisplay": "2018",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 48.7346,
       "lng": 44.5481,
       "location": "Volgograd, Southern Russia",

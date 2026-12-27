@@ -205,15 +205,15 @@
     {
       "id": "midlothian-crichton-castle",
       "name": "Crichton Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.839573,
       "lng": -2.991417,
       "location": "Midlothian, Scotland",
@@ -305,15 +305,15 @@
     {
       "id": "midlothian-hawthornden-castle",
       "name": "Hawthornden Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th–17th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.861,
       "lng": -3.14198,
       "location": "Midlothian, Scotland",
@@ -325,15 +325,15 @@
     {
       "id": "midlothian-mavisbank-house",
       "name": "Mavisbank House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1727,
+      "yearDisplay": "1723–1727",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.873548,
       "lng": -3.137311,
       "location": "Midlothian, Scotland",
@@ -406,15 +406,15 @@
     {
       "id": "midlothian-oxenfoord-castle",
       "name": "Oxenfoord Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1782,
+      "yearDisplay": "1782",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.87947,
       "lng": -2.979443,
       "location": "Midlothian, Scotland",

@@ -85,15 +85,15 @@
     {
       "id": "nebraska-chi-health-center-omaha",
       "name": "CHI Health Center Omaha",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2003,
+      "yearDisplay": "2003",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 41.262667,
       "lng": -95.928206,
       "location": "Nebraska, Midwest",
@@ -105,8 +105,8 @@
     {
       "id": "nebraska-captain-meriwether-lewis",
       "name": "Captain Meriwether Lewis",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1932,
+      "yearDisplay": "1932",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -114,7 +114,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 40.394722,
       "lng": -95.650556,
       "location": "Nebraska, Midwest",
@@ -146,8 +146,8 @@
     {
       "id": "nebraska-dowse-sod-house",
       "name": "Dowse Sod House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1900,
+      "yearDisplay": "1900",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -166,8 +166,8 @@
     {
       "id": "nebraska-fort-kearny",
       "name": "Fort Kearny",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1848,
+      "yearDisplay": "1848",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -186,8 +186,8 @@
     {
       "id": "nebraska-fort-robinson",
       "name": "Fort Robinson",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1873,
+      "yearDisplay": "1873",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -284,15 +284,15 @@
     {
       "id": "nebraska-memorial-stadium",
       "name": "Memorial Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1923,
+      "yearDisplay": "1923",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 40.821023,
       "lng": -96.705499,
       "location": "Nebraska, Midwest",
@@ -344,15 +344,15 @@
     {
       "id": "nebraska-st-cecilia-cathedral",
       "name": "St. Cecilia Cathedral",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1905,
+      "yearDisplay": "1905",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 41.266389,
       "lng": -95.972222,
       "location": "Nebraska, Midwest",
@@ -405,15 +405,15 @@
     {
       "id": "nebraska-westroads-mall",
       "name": "Westroads Mall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1967,
+      "yearDisplay": "1967",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 41.266389,
       "lng": -96.068333,
       "location": "Nebraska, Midwest",
@@ -585,8 +585,8 @@
     {
       "id": "nebraska-cathedral-of-the-nativity-of-the-blessed-virgin-mary-grand-i",
       "name": "Cathedral of the Nativity of the Blessed Virgin Mary (Grand Island, Nebraska)",
-      "built": 1926,
-      "yearDisplay": "1926",
+      "built": 1928,
+      "yearDisplay": "1926–1928",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

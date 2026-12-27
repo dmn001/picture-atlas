@@ -86,15 +86,15 @@
       "id": "tonga-basilica-of-st-anthony-of-padua",
       "name": "Basilica of St. Anthony of Padua",
       "aliases": "Basilica of St. Anthony of Padua, Tonga",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1980,
+      "yearDisplay": "1980",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -21.136667,
       "lng": -175.201944,
       "location": "Tonga, Oceania",

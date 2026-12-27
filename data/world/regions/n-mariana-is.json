@@ -85,15 +85,15 @@
     {
       "id": "n-mariana-is-kristo-rai-church",
       "name": "Kristo Rai Church",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1978,
+      "yearDisplay": "1978",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 15.202958,
       "lng": 145.717724,
       "location": "N. Mariana Is., Oceania",
@@ -105,15 +105,15 @@
     {
       "id": "n-mariana-is-laulau-kattan-latte-site",
       "name": "Laulau Kattan Latte Site",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1670,
+      "yearDisplay": "1670",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 14.167222,
       "lng": 145.166667,
       "location": "N. Mariana Is., Oceania",
@@ -166,15 +166,15 @@
     {
       "id": "n-mariana-is-santa-remedios-church",
       "name": "Santa Remedios Church",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1984,
+      "yearDisplay": "1984",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 15.242104,
       "lng": 145.755175,
       "location": "N. Mariana Is., Oceania",

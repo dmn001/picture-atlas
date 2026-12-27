@@ -267,8 +267,8 @@
     {
       "id": "derbyshire-hardwick-hall",
       "name": "Hardwick Hall",
-      "built": 1590,
-      "yearDisplay": "1590",
+      "built": 1597,
+      "yearDisplay": "1590–1597",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -515,8 +515,8 @@
     {
       "id": "derbyshire-bolsover-castle",
       "name": "Bolsover Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -524,7 +524,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 53.2307,
       "lng": -1.29611,
       "location": "Derbyshire, England",
@@ -536,8 +536,8 @@
     {
       "id": "derbyshire-chatsworth-house",
       "name": "Chatsworth House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1708,
+      "yearDisplay": "1687–1708",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -545,7 +545,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 53.227778,
       "lng": -1.61,
       "location": "Derbyshire, England",
@@ -557,15 +557,15 @@
     {
       "id": "derbyshire-codnor-castle",
       "name": "Codnor Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 53.045417,
       "lng": -1.35475,
       "location": "Derbyshire, England",
@@ -597,8 +597,8 @@
     {
       "id": "derbyshire-derwent-valley-mills",
       "name": "Derwent Valley Mills",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1771,
+      "yearDisplay": "1771",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -606,7 +606,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 53.108,
       "lng": -1.556,
       "location": "Derbyshire, England",
@@ -659,15 +659,15 @@
     {
       "id": "derbyshire-foremarke-hall",
       "name": "Foremarke Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1761,
+      "yearDisplay": "1761",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.8355,
       "lng": -1.5078,
       "location": "Derbyshire, England",
@@ -679,8 +679,8 @@
     {
       "id": "derbyshire-haddon-hall",
       "name": "Haddon Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1050,
+      "yearDisplay": "11th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -688,7 +688,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 53.1939,
       "lng": -1.6498,
       "location": "Derbyshire, England",
@@ -700,15 +700,15 @@
     {
       "id": "derbyshire-heath-wood-barrow-cemetery",
       "name": "Heath Wood barrow cemetery",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 850,
+      "yearDisplay": "9th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 52.8294,
       "lng": -1.49393,
       "location": "Derbyshire, England",
@@ -720,8 +720,8 @@
     {
       "id": "derbyshire-heights-of-abraham",
       "name": "Heights of Abraham",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1984,
+      "yearDisplay": "1984",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -729,7 +729,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 53.1238,
       "lng": -1.56511,
       "location": "Derbyshire, England",
@@ -741,8 +741,8 @@
     {
       "id": "derbyshire-lombe-s-mill",
       "name": "Lombe's Mill",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1721,
+      "yearDisplay": "1721",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -750,7 +750,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.92582,
       "lng": -1.47569,
       "location": "Derbyshire, England",
@@ -762,15 +762,15 @@
     {
       "id": "derbyshire-melbourne-castle",
       "name": "Melbourne Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.8227,
       "lng": -1.42411,
       "location": "Derbyshire, England",
@@ -782,8 +782,8 @@
     {
       "id": "derbyshire-melbourne-hall",
       "name": "Melbourne Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1631,
+      "yearDisplay": "1629–1631",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -791,7 +791,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.8212,
       "lng": -1.42307,
       "location": "Derbyshire, England",
@@ -884,15 +884,15 @@
     {
       "id": "derbyshire-radbourne-hall",
       "name": "Radbourne Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1739,
+      "yearDisplay": "1739",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.9173,
       "lng": -1.5755,
       "location": "Derbyshire, England",
@@ -925,8 +925,8 @@
     {
       "id": "derbyshire-sudbury-hall",
       "name": "Sudbury Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1680,
+      "yearDisplay": "1680",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -934,7 +934,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.886338,
       "lng": -1.765233,
       "location": "Derbyshire, England",
@@ -966,15 +966,15 @@
     {
       "id": "derbyshire-the-american-adventure-theme-park",
       "name": "The American Adventure Theme Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1987,
+      "yearDisplay": "1987",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.9947,
       "lng": -1.335,
       "location": "Derbyshire, England",
@@ -1067,8 +1067,8 @@
     {
       "id": "derbyshire-woodhead-tunnel",
       "name": "Woodhead Tunnel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1845,
+      "yearDisplay": "1845",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

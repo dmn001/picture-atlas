@@ -795,7 +795,7 @@
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=21`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=22`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -895,7 +895,7 @@
     if (atlas === "vegas" || !meta || meta.atlas !== atlas) return Promise.resolve(null);
     loadStoredPhotos(atlas, meta.allSlug);
     if (!wholeAtlases.has(atlas)) {
-      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=21`)
+      const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(meta.allSlug)}?v=22`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
@@ -5104,7 +5104,7 @@
     await bordersOnTheWay.get(key);
   }
 
-  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=21`;
+  const regionUrl = (atlas, slug) => `/api/atlas/${encodeURIComponent(atlas)}/region/${encodeURIComponent(slug)}?v=22`;
 
   const areaText = (km2) => `${km2 < 10 ? km2 : Math.round(km2).toLocaleString("en")} km²`;
 
@@ -5592,7 +5592,7 @@
   function ensureGlobalSearchIndex() {
     if (globalSearchIndex) return Promise.resolve(globalSearchIndex);
     if (!globalSearchPromise) {
-      globalSearchPromise = fetchJson("/api/atlas/search-index?v=20")
+      globalSearchPromise = fetchJson("/api/atlas/search-index?v=21")
         .then((rows) => {
           globalSearchIndex = rows.map((row) => ({
             row,
@@ -5758,7 +5758,7 @@
   const historyLines = document.getElementById("historyLines");
   const HISTORY_LINE_MS = 2500; // a new photo keeps its line at least so long, also when the next one comes right after it
   const HISTORY_LEAD = 0.02; // the show starts this much of the timeline before the first place
-  const HISTORY_PHOTOS = 48; // at most, around the edge of the map: as many as fit, some 25 on a laptop
+  const HISTORY_PHOTOS = 50; // at most, around the edge of the map: as many as fit, some 25 on a laptop
 
   const historyLayer = (i) => `history-${i}`;
 
@@ -5775,7 +5775,7 @@
     const key = `${atlas}/${region.slug}`;
     if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
     try {
-      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=1`;
+      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=2`;
       const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
       datedExtras.set(key, readExtras(file, atlas, meta));
     } catch (e) {
@@ -5931,10 +5931,18 @@
     return (/\.jpe?g/i.test(photo) || Boolean(pngPhotos?.has(photo))) && !GRIM.test(`${item.name} ${item.condition}`);
   }
 
+  // The panel and the cards stay inside the photos
+  function sizeHistoryRing() {
+    const { width, height } = PhotoLayout.tileFor(mlMap.getContainer().clientWidth - 24);
+    appShell.style.setProperty("--ring-w", `${width + 24}px`);
+    appShell.style.setProperty("--ring-h", `${height + 24}px`);
+  }
+
   // The photos that will be around the map at the end, in the order of time, like the hours of a clock. All get their
   // spot now, so that none has to move, and each appears when its year comes. They are the best-known places of every
   // stretch of the timeline, and where that leaves room, the lesser places of the country from the best known down
   function frameHistory(show) {
+    sizeHistoryRing();
     const map = mlMap.getContainer().getBoundingClientRect();
     const boxOf = (el) => {
       const rect = el?.getBoundingClientRect();
@@ -5942,14 +5950,10 @@
     };
     const corner = boxOf(document.querySelector(".system-corner"));
     const area = { x1: 12, x2: map.width - 12, y1: corner ? 28 : 12, y2: map.height - 12 }; // below the clock
-    // The two parts of the T, or the one box of a small screen
-    const parts = [".history-top", ".history-base"].map((part) => boxOf(historyShow.querySelector(part))).filter(Boolean);
-    const panel = parts.length ? parts : [boxOf(historyShow.querySelector(".history-foot"))];
-    const taken = [...panel, corner, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
+    const panel = boxOf(historyShow.querySelector(".history-foot"));
+    const taken = [panel, corner, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
     const most = PhotoLayout.clock({ area, taken, max: HISTORY_PHOTOS }).length;
     const { width, height } = PhotoLayout.tileFor(area.x2 - area.x1);
-    appShell.style.setProperty("--ring-w", `${width + 24}px`); // the card stays inside the photos
-    appShell.style.setProperty("--ring-h", `${height + 24}px`);
     const stretches = Array.from({ length: most }, () => []);
     const lesser = [];
     const centerLng = mlMap.getCenter().lng;
@@ -5958,7 +5962,7 @@
       const { x, y } = mlMap.project(at);
       // Not a place that is itself under the photos or the panel
       if (x < area.x1 + width + 10 || x > area.x2 - width - 10 || y < area.y1 + height + 10 || y > area.y2 - height - 10) return;
-      if (panel.some((part) => boxesOverlap({ x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }, part))) return;
+      if (boxesOverlap({ x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }, panel)) return;
       const list = item.isExtra ? lesser : stretches[Math.min(most - 1, Math.floor((pos / 1000) * most))];
       list.push({ id: item.id, item, pos, at });
     });
@@ -6096,10 +6100,12 @@
     // In 3D the globe turns from the ancient Near East by way of Europe to the Americas
     show.turns = world && state.is3D && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cam = regionCamera(state.region);
-    const { offsetHeight, offsetTop } = historyShow.querySelector(".history-foot");
-    const foot = Math.max(offsetHeight + 34, mlMap.getContainer().clientHeight - offsetTop + 4);
     // One card in the corner while the globe turns, as places come and go there, and on small screens
     show.framed = !show.turns && mlMap.getContainer().clientWidth >= 700 && mlMap.getContainer().clientHeight >= 620;
+    if (show.framed) sizeHistoryRing();
+    appShell.classList.toggle("history-framed", show.framed);
+    const { offsetHeight, offsetTop } = historyShow.querySelector(".history-foot");
+    const foot = Math.max(offsetHeight + 34, mlMap.getContainer().clientHeight - offsetTop + 4);
     const view = show.framed && !roundMap ? { ...historyFrameCamera(places.filter(({ item }) => !item.isExtra), foot), pitch: 0, bearing: 0 } : { center: show.turns ? historyCenter(show.at) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } };
     // "tour": looking straight down does not switch 3D off
     if (replay && !replay.jump && !show.turns && !roundMap) mlMap.flyTo({ ...view, duration: 900 }, { tour: true });
@@ -6268,10 +6274,16 @@
     }, 180);
   }
 
+  // The button has a picture for each of the three things it does
+  function showPauseButton(does) {
+    historyPauseBtn.dataset.does = historyPauseBtn.title = does;
+    historyPauseBtn.setAttribute("aria-label", does);
+  }
+
   function pauseHistory(on) {
     if (!historyRun) return;
     historyRun.paused = on;
-    historyPauseBtn.textContent = !on ? "Pause" : historyRun.at === 1 ? "Play again" : "Continue";
+    showPauseButton(!on ? "Pause" : historyRun.at === 1 ? "Play again" : "Continue");
     updateAddress();
   }
 
@@ -6306,8 +6318,8 @@
     const { card } = clearHistory();
     if (card && !state.selectedId) countryCard = chosenCountry();
     historyShow.classList.add("hidden");
-    historyPauseBtn.textContent = "Pause";
-    appShell.classList.remove("history-on");
+    showPauseButton("Pause");
+    appShell.classList.remove("history-on", "history-framed");
     if (state.styleReady) {
       if (mlMap.getLayer("atlas-gpu-points")) mlMap.setLayoutProperty("atlas-gpu-points", "visibility", "visible");
       updateBordersAndOverlays();

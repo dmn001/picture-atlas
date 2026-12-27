@@ -107,8 +107,8 @@
     {
       "id": "florida-florida-state-capitol",
       "name": "Florida State Capitol",
-      "built": 1839,
-      "yearDisplay": "1839",
+      "built": 1845,
+      "yearDisplay": "1845",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -127,15 +127,15 @@
     {
       "id": "florida-amerant-bank-arena",
       "name": "Amerant Bank Arena",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1998,
+      "yearDisplay": "1998",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 26.158333,
       "lng": -80.325556,
       "location": "Florida, South",
@@ -147,8 +147,8 @@
     {
       "id": "florida-bok-tower-gardens",
       "name": "Bok Tower Gardens",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1928,
+      "yearDisplay": "1924–1928",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -156,7 +156,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 27.935333,
       "lng": -81.5775,
       "location": "Florida, South",
@@ -168,15 +168,15 @@
     {
       "id": "florida-cathedral-basilica-of-st-augustine",
       "name": "Cathedral Basilica of St. Augustine",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1797,
+      "yearDisplay": "1793–1797",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "colonial",
       "lat": 29.892778,
       "lng": -81.3125,
       "location": "Florida, South",
@@ -188,15 +188,15 @@
     {
       "id": "florida-espn-wide-world-of-sports-complex",
       "name": "ESPN Wide World of Sports Complex",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1997,
+      "yearDisplay": "1997",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 28.337083,
       "lng": -81.556,
       "location": "Florida, South",
@@ -209,15 +209,15 @@
       "id": "florida-everbank-field",
       "name": "EverBank Field",
       "aliases": "EverBank Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1995,
+      "yearDisplay": "1995",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 30.323889,
       "lng": -81.6375,
       "location": "Florida, South",
@@ -229,15 +229,15 @@
     {
       "id": "florida-inter-miami-cf-stadium",
       "name": "Inter Miami CF Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2020,
+      "yearDisplay": "2020",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 26.193056,
       "lng": -80.161111,
       "location": "Florida, South",
@@ -249,15 +249,15 @@
     {
       "id": "florida-inter-co-stadium",
       "name": "Inter&Co Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2017,
+      "yearDisplay": "2017",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 28.541065,
       "lng": -81.389035,
       "location": "Florida, South",
@@ -269,15 +269,15 @@
     {
       "id": "florida-magic-kingdom",
       "name": "Magic Kingdom",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1971,
+      "yearDisplay": "1971",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 28.418611,
       "lng": -81.581111,
       "location": "Florida, South",
@@ -289,8 +289,8 @@
     {
       "id": "florida-mar-a-lago",
       "name": "Mar-a-Lago",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1927,
+      "yearDisplay": "1924–1927",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -298,7 +298,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 26.677044,
       "lng": -80.037128,
       "location": "Florida, South",
@@ -350,15 +350,15 @@
     {
       "id": "florida-raymond-james-stadium",
       "name": "Raymond James Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1998,
+      "yearDisplay": "1998",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 27.975833,
       "lng": -82.503333,
       "location": "Florida, South",
@@ -370,15 +370,15 @@
     {
       "id": "florida-sebring-international-raceway",
       "name": "Sebring International Raceway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "1950",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 27.4547,
       "lng": -81.3483,
       "location": "Florida, South",
@@ -390,15 +390,15 @@
     {
       "id": "florida-tropicana-field",
       "name": "Tropicana Field",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1990,
+      "yearDisplay": "1990",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 27.768333,
       "lng": -82.653333,
       "location": "Florida, South",
@@ -411,15 +411,15 @@
       "id": "florida-universal-s-islands-of-adventure",
       "name": "Universal's Islands of Adventure",
       "aliases": "Universal Islands of Adventure",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1999,
+      "yearDisplay": "1999",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 28.471667,
       "lng": -81.471389,
       "location": "Florida, South",
@@ -452,8 +452,8 @@
     {
       "id": "florida-vizcaya-museum-and-gardens",
       "name": "Vizcaya Museum and Gardens",
-      "built": 1914,
-      "yearDisplay": "1914",
+      "built": 1923,
+      "yearDisplay": "1914–1923",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -675,8 +675,8 @@
     {
       "id": "florida-daytona-international-speedway",
       "name": "Daytona International Speedway",
-      "built": 1957,
-      "yearDisplay": "1957",
+      "built": 1959,
+      "yearDisplay": "1959",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

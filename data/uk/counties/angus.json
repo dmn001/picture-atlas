@@ -186,15 +186,15 @@
     {
       "id": "angus-edzell-castle",
       "name": "Edzell Castle",
-      "built": 1520,
-      "yearDisplay": "1520",
+      "built": 1610,
+      "yearDisplay": "1520–1610",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "georgian",
       "lat": 56.811828,
       "lng": -2.680019,
       "location": "Angus, Scotland",
@@ -329,8 +329,8 @@
     {
       "id": "angus-balintore-castle",
       "name": "Balintore Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1859,
+      "yearDisplay": "1859",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -369,15 +369,15 @@
     {
       "id": "angus-brechin-castle",
       "name": "Brechin Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.728946,
       "lng": -2.658877,
       "location": "Angus, Scotland",
@@ -430,15 +430,15 @@
     {
       "id": "angus-cortachy-castle",
       "name": "Cortachy Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.7233,
       "lng": -2.9853,
       "location": "Angus, Scotland",
@@ -571,15 +571,15 @@
       "id": "angus-fortar-castle",
       "name": "Fortar Castle",
       "aliases": "Forter Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1560,
+      "yearDisplay": "1560",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.7662,
       "lng": -3.33915,
       "location": "Angus, Scotland",
@@ -671,15 +671,15 @@
     {
       "id": "angus-kinnaird-castle-brechin",
       "name": "Kinnaird Castle, Brechin",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.7043,
       "lng": -2.59918,
       "location": "Angus, Scotland",

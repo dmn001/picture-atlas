@@ -42,8 +42,8 @@
     {
       "id": "queretaro-emperor-maximilian-memorial-chapel",
       "name": "Emperor Maximilian Memorial Chapel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1867,
+      "yearDisplay": "1867",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -62,8 +62,8 @@
     {
       "id": "queretaro-franciscan-missions-in-the-sierra-gorda-of-quer-taro",
       "name": "Franciscan Missions in the Sierra Gorda of Querétaro",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "1750",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -71,7 +71,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 21.203889,
       "lng": -99.463889,
       "location": "Querétaro, Central Mexico",

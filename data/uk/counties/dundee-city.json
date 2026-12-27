@@ -185,15 +185,15 @@
     {
       "id": "dundee-city-claypotts-castle",
       "name": "Claypotts Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1588,
+      "yearDisplay": "1569–1588",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.476389,
       "lng": -2.89,
       "location": "Dundee City, Scotland",
@@ -365,8 +365,8 @@
     {
       "id": "dundee-city-hms-unicorn",
       "name": "HMS Unicorn",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1824,
+      "yearDisplay": "1824",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -374,7 +374,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.4616,
       "lng": -2.95851,
       "location": "Dundee City, Scotland",
@@ -406,15 +406,15 @@
     {
       "id": "dundee-city-mills-observatory",
       "name": "Mills Observatory",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1935,
+      "yearDisplay": "1935",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 56.4649,
       "lng": -3.01256,
       "location": "Dundee City, Scotland",
@@ -426,8 +426,8 @@
     {
       "id": "dundee-city-rrs-discovery",
       "name": "RRS Discovery",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1901,
+      "yearDisplay": "1901",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -549,15 +549,15 @@
     {
       "id": "dundee-city-the-howff",
       "name": "The Howff",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1564,
+      "yearDisplay": "1564",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.461539,
       "lng": -2.972794,
       "location": "Dundee City, Scotland",

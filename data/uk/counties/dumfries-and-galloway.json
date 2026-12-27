@@ -306,15 +306,15 @@
     {
       "id": "dumfries-and-galloway-buittle-castle",
       "name": "Buittle Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.9352,
       "lng": -3.8445,
       "location": "Dumfries and Galloway, Scotland",
@@ -326,15 +326,15 @@
     {
       "id": "dumfries-and-galloway-cruggleton-castle",
       "name": "Cruggleton Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.7572,
       "lng": -4.35733,
       "location": "Dumfries and Galloway, Scotland",
@@ -346,15 +346,15 @@
     {
       "id": "dumfries-and-galloway-drumlanrig-castle",
       "name": "Drumlanrig Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1689,
+      "yearDisplay": "1679–1689",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.273651,
       "lng": -3.808705,
       "location": "Dumfries and Galloway, Scotland",
@@ -446,15 +446,15 @@
     {
       "id": "dumfries-and-galloway-galloway-house",
       "name": "Galloway House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1740,
+      "yearDisplay": "1740",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 54.7792,
       "lng": -4.36736,
       "location": "Dumfries and Galloway, Scotland",
@@ -567,15 +567,15 @@
     {
       "id": "dumfries-and-galloway-kinmount-house",
       "name": "Kinmount House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1820,
+      "yearDisplay": "1820",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.0054,
       "lng": -3.34574,
       "location": "Dumfries and Galloway, Scotland",
@@ -608,8 +608,8 @@
     {
       "id": "dumfries-and-galloway-logan-botanic-garden",
       "name": "Logan Botanic Garden",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1869,
+      "yearDisplay": "1869",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -710,15 +710,15 @@
     {
       "id": "dumfries-and-galloway-orchardton-tower",
       "name": "Orchardton Tower",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.87686,
       "lng": -3.8453,
       "location": "Dumfries and Galloway, Scotland",
@@ -750,15 +750,15 @@
     {
       "id": "dumfries-and-galloway-sanquhar-castle",
       "name": "Sanquhar Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.3622,
       "lng": -3.91833,
       "location": "Dumfries and Galloway, Scotland",

@@ -105,15 +105,15 @@
     {
       "id": "nauru-nauru-museum",
       "name": "Nauru Museum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2019,
+      "yearDisplay": "2019",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -0.545113,
       "lng": 166.914786,
       "location": "Nauru, Oceania",

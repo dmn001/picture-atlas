@@ -204,8 +204,8 @@
     {
       "id": "sierra-leone-sacred-heart-cathedral-freetown",
       "name": "Sacred Heart Cathedral, Freetown",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1887,
+      "yearDisplay": "1887",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -224,8 +224,8 @@
     {
       "id": "sierra-leone-st-george-s-cathedral-freetown",
       "name": "St. George's Cathedral, Freetown",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1828,
+      "yearDisplay": "1828",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -465,8 +465,8 @@
     {
       "id": "sierra-leone-bumbuna-dam",
       "name": "Bumbuna Dam",
-      "built": 1975,
-      "yearDisplay": "1975",
+      "built": 2009,
+      "yearDisplay": "1975–2009",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

@@ -85,15 +85,15 @@
     {
       "id": "dominica-fort-shirley",
       "name": "Fort Shirley",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1765,
+      "yearDisplay": "1765",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 15.5834,
       "lng": -61.4734,
       "location": "Dominica, North America",

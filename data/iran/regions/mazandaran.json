@@ -42,8 +42,8 @@
     {
       "id": "mazandaran-marble-palace-q15078644",
       "name": "Marble Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1937,
+      "yearDisplay": "1937",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -85,8 +85,8 @@
     {
       "id": "mazandaran-veresk-bridge",
       "name": "Veresk Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1935,
+      "yearDisplay": "1935",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -145,8 +145,8 @@
     {
       "id": "mazandaran-lar-dam",
       "name": "Lar Dam",
-      "built": 1974,
-      "yearDisplay": "1974",
+      "built": 1982,
+      "yearDisplay": "1982",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

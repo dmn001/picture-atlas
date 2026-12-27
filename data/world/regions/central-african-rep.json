@@ -65,15 +65,15 @@
     {
       "id": "central-african-rep-berengo-s-palace",
       "name": "Berengo's Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1977,
+      "yearDisplay": "1977",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 4.02404,
       "lng": 18.0713,
       "location": "Central African Rep., Africa",

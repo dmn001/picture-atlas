@@ -313,8 +313,8 @@
     {
       "id": "kent-allington-castle",
       "name": "Allington Castle",
-      "built": 1279,
-      "yearDisplay": "1279",
+      "built": 1299,
+      "yearDisplay": "1279–1299",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -396,8 +396,8 @@
     {
       "id": "kent-queenborough-castle",
       "name": "Queenborough Castle",
-      "built": 1361,
-      "yearDisplay": "1361",
+      "built": 1367,
+      "yearDisplay": "1361–1367",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -580,8 +580,8 @@
     {
       "id": "kent-chilham-castle",
       "name": "Chilham Castle",
-      "built": 1612,
-      "yearDisplay": "1612",
+      "built": 1616,
+      "yearDisplay": "1612–1616",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -701,15 +701,15 @@
     {
       "id": "kent-bourne-park-house",
       "name": "Bourne Park House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1704,
+      "yearDisplay": "1704",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.2357,
       "lng": 1.12323,
       "location": "Kent, England",
@@ -721,15 +721,15 @@
     {
       "id": "kent-brands-hatch",
       "name": "Brands Hatch",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "1950",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 51.356667,
       "lng": 0.2625,
       "location": "Kent, England",
@@ -761,8 +761,8 @@
     {
       "id": "kent-chartwell",
       "name": "Chartwell",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1924,
+      "yearDisplay": "1924",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -770,7 +770,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 51.2441,
       "lng": 0.08245,
       "location": "Kent, England",
@@ -802,15 +802,15 @@
     {
       "id": "kent-chevening",
       "name": "Chevening",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1617,
+      "yearDisplay": "1617",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.2987,
       "lng": 0.13165,
       "location": "Kent, England",
@@ -842,15 +842,15 @@
     {
       "id": "kent-eynsford-castle",
       "name": "Eynsford Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1087,
+      "yearDisplay": "1085–1087",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.3706,
       "lng": 0.213333,
       "location": "Kent, England",
@@ -882,15 +882,15 @@
     {
       "id": "kent-gads-hill-place",
       "name": "Gads Hill Place",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1780,
+      "yearDisplay": "1780",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.4112,
       "lng": 0.4579,
       "location": "Kent, England",
@@ -922,8 +922,8 @@
     {
       "id": "kent-hms-cavalier",
       "name": "HMS Cavalier",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1944,
+      "yearDisplay": "1944",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -931,7 +931,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 51.394982,
       "lng": 0.526637,
       "location": "Kent, England",
@@ -943,8 +943,8 @@
     {
       "id": "kent-ightham-mote",
       "name": "Ightham Mote",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1320,
+      "yearDisplay": "1320",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -952,7 +952,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.2583,
       "lng": 0.26855,
       "location": "Kent, England",
@@ -964,8 +964,8 @@
     {
       "id": "kent-knole-house",
       "name": "Knole House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1455,
+      "yearDisplay": "1455–1608",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -973,7 +973,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.266,
       "lng": 0.206,
       "location": "Kent, England",
@@ -985,15 +985,15 @@
     {
       "id": "kent-linton-park",
       "name": "Linton Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1730,
+      "yearDisplay": "1730",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.2217,
       "lng": 0.516051,
       "location": "Kent, England",
@@ -1005,8 +1005,8 @@
     {
       "id": "kent-lullingstone-castle",
       "name": "Lullingstone Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1580,
+      "yearDisplay": "1543–1580",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -1014,7 +1014,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.3579,
       "lng": 0.196217,
       "location": "Kent, England",
@@ -1047,8 +1047,8 @@
     {
       "id": "kent-nevill-ground",
       "name": "Nevill Ground",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1898,
+      "yearDisplay": "1898",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -1110,15 +1110,15 @@
       "id": "kent-richborough-roman-fort",
       "name": "Richborough Roman Fort",
       "aliases": "Richborough Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 50,
+      "yearDisplay": "1st century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.294,
       "lng": 1.332,
       "location": "Kent, England",
@@ -1172,15 +1172,15 @@
     {
       "id": "kent-somerhill-house",
       "name": "Somerhill House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1613,
+      "yearDisplay": "1613",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.1827,
       "lng": 0.300273,
       "location": "Kent, England",

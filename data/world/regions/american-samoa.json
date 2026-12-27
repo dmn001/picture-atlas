@@ -85,15 +85,15 @@
     {
       "id": "american-samoa-veterans-memorial-stadium",
       "name": "Veterans Memorial Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1997,
+      "yearDisplay": "1997",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -14.333611,
       "lng": -170.722222,
       "location": "American Samoa, Oceania",

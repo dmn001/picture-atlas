@@ -288,8 +288,8 @@
     {
       "id": "powys-dolforwyn-castle",
       "name": "Dolforwyn Castle",
-      "built": 1273,
-      "yearDisplay": "1273",
+      "built": 1277,
+      "yearDisplay": "1273–1277",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -370,15 +370,15 @@
     {
       "id": "powys-brecon-castle",
       "name": "Brecon Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1093,
+      "yearDisplay": "c. 1093",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.9486,
       "lng": -3.3938,
       "location": "Powys, Wales",
@@ -390,15 +390,15 @@
     {
       "id": "powys-bronllys-castle",
       "name": "Bronllys Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1110,
+      "yearDisplay": "c. 1110",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.0036,
       "lng": -3.24056,
       "location": "Powys, Wales",
@@ -471,15 +471,15 @@
     {
       "id": "powys-cefnllys-castle",
       "name": "Cefnllys Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1095,
+      "yearDisplay": "1093–1095",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.243762,
       "lng": -3.335241,
       "location": "Powys, Wales",
@@ -491,15 +491,15 @@
     {
       "id": "powys-centre-for-alternative-technology",
       "name": "Centre for Alternative Technology",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1973,
+      "yearDisplay": "1973",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.622461,
       "lng": -3.841542,
       "location": "Powys, Wales",
@@ -511,15 +511,15 @@
     {
       "id": "powys-colwyn-castle",
       "name": "Colwyn Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1093,
+      "yearDisplay": "1093",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.176749,
       "lng": -3.307435,
       "location": "Powys, Wales",
@@ -531,8 +531,8 @@
     {
       "id": "powys-craig-goch-dam",
       "name": "Craig Goch Dam",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1904,
+      "yearDisplay": "1904",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -551,15 +551,15 @@
     {
       "id": "powys-crickhowell-bridge",
       "name": "Crickhowell Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1706,
+      "yearDisplay": "1706",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.8565,
       "lng": -3.142,
       "location": "Powys, Wales",
@@ -692,15 +692,15 @@
     {
       "id": "powys-mathrafal",
       "name": "Mathrafal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 850,
+      "yearDisplay": "9th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 52.6878,
       "lng": -3.2865,
       "location": "Powys, Wales",
@@ -732,15 +732,15 @@
     {
       "id": "powys-offa-s-dyke",
       "name": "Offa's Dyke",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 784,
+      "yearDisplay": "784",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 52.344,
       "lng": -3.049,
       "location": "Powys, Wales",
@@ -772,15 +772,15 @@
     {
       "id": "powys-powis-castle",
       "name": "Powis Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.65,
       "lng": -3.160556,
       "location": "Powys, Wales",

@@ -510,15 +510,15 @@
     {
       "id": "bedfordshire-ailesbury-mausoleum",
       "name": "Ailesbury Mausoleum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1656,
+      "yearDisplay": "1656",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.030929,
       "lng": -0.458817,
       "location": "Bedfordshire, England",
@@ -653,15 +653,15 @@
     {
       "id": "bedfordshire-colworth-house",
       "name": "Colworth House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1715,
+      "yearDisplay": "1715",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.230556,
       "lng": -0.565,
       "location": "Bedfordshire, England",
@@ -673,15 +673,15 @@
     {
       "id": "bedfordshire-de-grey-mausoleum",
       "name": "De Grey Mausoleum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1614,
+      "yearDisplay": "c. 1614",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.0111,
       "lng": -0.45769,
       "location": "Bedfordshire, England",
@@ -834,15 +834,15 @@
     {
       "id": "bedfordshire-houghton-house",
       "name": "Houghton House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1621,
+      "yearDisplay": "1621",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.044,
       "lng": -0.48626,
       "location": "Bedfordshire, England",
@@ -875,15 +875,15 @@
     {
       "id": "bedfordshire-luton-hoo",
       "name": "Luton Hoo",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1774,
+      "yearDisplay": "1767–1774",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.85464,
       "lng": -0.3977,
       "location": "Bedfordshire, England",
@@ -895,15 +895,15 @@
     {
       "id": "bedfordshire-luton-town-hall",
       "name": "Luton Town Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1936,
+      "yearDisplay": "1936",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 51.8799,
       "lng": -0.4178,
       "location": "Bedfordshire, England",
@@ -975,15 +975,15 @@
     {
       "id": "bedfordshire-someries-castle",
       "name": "Someries Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1400,
+      "yearDisplay": "1400",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.86912,
       "lng": -0.37561,
       "location": "Bedfordshire, England",

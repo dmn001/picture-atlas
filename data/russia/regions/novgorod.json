@@ -22,8 +22,8 @@
     {
       "id": "novgorod-saint-sophia-cathedral",
       "name": "Saint Sophia Cathedral",
-      "built": 1001,
-      "yearDisplay": "1001",
+      "built": 1050,
+      "yearDisplay": "1001–1050",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -103,8 +103,8 @@
     {
       "id": "novgorod-saint-nicholas-cathedral-novgorod",
       "name": "Saint Nicholas Cathedral, Novgorod",
-      "built": 1113,
-      "yearDisplay": "1113",
+      "built": 1136,
+      "yearDisplay": "1136",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -205,8 +205,8 @@
     {
       "id": "novgorod-historic-monuments-of-novgorod-and-surroundings",
       "name": "Historic Monuments of Novgorod and Surroundings",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1050,
+      "yearDisplay": "11th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -214,7 +214,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 58.518333,
       "lng": 31.285556,
       "location": "Novgorod, Northwest Russia",

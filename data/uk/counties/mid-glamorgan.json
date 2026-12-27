@@ -349,15 +349,15 @@
     {
       "id": "mid-glamorgan-cyfarthfa-castle",
       "name": "Cyfarthfa Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1824,
+      "yearDisplay": "1824",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.7564,
       "lng": -3.38969,
       "location": "Mid Glamorgan, Wales",
@@ -427,15 +427,15 @@
     {
       "id": "mid-glamorgan-glamorganshire-canal",
       "name": "Glamorganshire Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1794,
+      "yearDisplay": "1794",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.75,
       "lng": -3.38333,
       "location": "Mid Glamorgan, Wales",
@@ -527,15 +527,15 @@
     {
       "id": "mid-glamorgan-llangynwyd-castle",
       "name": "Llangynwyd Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.58506,
       "lng": -3.658793,
       "location": "Mid Glamorgan, Wales",
@@ -688,15 +688,15 @@
       "id": "mid-glamorgan-pontypridd-bridge",
       "name": "Pontypridd Bridge",
       "aliases": "Old Bridge, Pontypridd",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1756,
+      "yearDisplay": "1756",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.605,
       "lng": -3.33825,
       "location": "Mid Glamorgan, Wales",
@@ -708,15 +708,15 @@
     {
       "id": "mid-glamorgan-sker-house",
       "name": "Sker House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1692,
+      "yearDisplay": "1692",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.5046,
       "lng": -3.73715,
       "location": "Mid Glamorgan, Wales",

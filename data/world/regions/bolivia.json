@@ -167,7 +167,7 @@
       "id": "bolivia-basilica-of-san-francisco-la-paz-bolivia",
       "name": "Basilica of San Francisco, La Paz, Bolivia",
       "built": 1743,
-      "yearDisplay": "1743",
+      "yearDisplay": "1743–1885",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -246,8 +246,8 @@
     {
       "id": "bolivia-el-fuerte-de-samaipata",
       "name": "El Fuerte de Samaipata",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 300,
+      "yearDisplay": "300",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -255,7 +255,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": -18.178356,
       "lng": -63.818989,
       "location": "Bolivia, South America",
@@ -267,15 +267,15 @@
     {
       "id": "bolivia-estadio-jes-s-berm-dez",
       "name": "Estadio Jesús Bermúdez",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1955,
+      "yearDisplay": "1955",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -17.946211,
       "lng": -67.111564,
       "location": "Bolivia, South America",
@@ -348,8 +348,8 @@
     {
       "id": "bolivia-jesuit-missions-of-chiquitos",
       "name": "Jesuit Missions of Chiquitos",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1760,
+      "yearDisplay": "1696–1760",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -357,7 +357,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": -16.2748,
       "lng": -62.5072,
       "location": "Bolivia, South America",
@@ -464,15 +464,15 @@
     {
       "id": "bolivia-st-ignatius-cathedral-san-ignacio-de-velasco",
       "name": "St. Ignatius Cathedral, San Ignacio de Velasco",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1761,
+      "yearDisplay": "1761",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": -16.37331,
       "lng": -60.96019,
       "location": "Bolivia, South America",
@@ -504,8 +504,8 @@
     {
       "id": "bolivia-tiwanaku",
       "name": "Tiwanaku",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 110,
+      "yearDisplay": "c. 110",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -513,7 +513,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": -16.554722,
       "lng": -68.673333,
       "location": "Bolivia, South America",

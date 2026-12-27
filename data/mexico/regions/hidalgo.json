@@ -22,8 +22,8 @@
     {
       "id": "hidalgo-aqueduct-of-padre-tembleque",
       "name": "Aqueduct of Padre Tembleque",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1570,
+      "yearDisplay": "1553–1570",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -31,7 +31,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 19.836389,
       "lng": -98.662222,
       "location": "Hidalgo, Central Mexico",

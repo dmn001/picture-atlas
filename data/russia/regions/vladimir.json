@@ -43,8 +43,8 @@
     {
       "id": "vladimir-dormition-cathedral-q775487",
       "name": "Dormition Cathedral",
-      "built": 1158,
-      "yearDisplay": "1158",
+      "built": 1189,
+      "yearDisplay": "1158–1189",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -125,8 +125,8 @@
     {
       "id": "vladimir-saint-george-cathedral",
       "name": "Saint George Cathedral",
-      "built": 1201,
-      "yearDisplay": "1201",
+      "built": 1234,
+      "yearDisplay": "1201–1234",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -267,8 +267,8 @@
     {
       "id": "vladimir-white-monuments-of-vladimir-and-suzdal",
       "name": "White Monuments of Vladimir and Suzdal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -276,7 +276,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 56.15,
       "lng": 40.4167,
       "location": "Vladimir, Central Russia",

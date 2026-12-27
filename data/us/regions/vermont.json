@@ -202,15 +202,15 @@
     {
       "id": "vermont-fort-crown-point",
       "name": "Fort Crown Point",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1759,
+      "yearDisplay": "1759",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "colonial",
       "lat": 44.029167,
       "lng": -73.431111,
       "location": "Vermont, Northeast",
@@ -262,15 +262,15 @@
     {
       "id": "vermont-hildene",
       "name": "Hildene",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1905,
+      "yearDisplay": "1905",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 43.1404,
       "lng": -73.0794,
       "location": "Vermont, Northeast",
@@ -360,8 +360,8 @@
     {
       "id": "vermont-round-church",
       "name": "Round Church",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1813,
+      "yearDisplay": "1812–1813",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -400,8 +400,8 @@
     {
       "id": "vermont-ticonderoga",
       "name": "Ticonderoga",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1906,
+      "yearDisplay": "1906",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -409,7 +409,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 44.375444,
       "lng": -73.232333,
       "location": "Vermont, Northeast",

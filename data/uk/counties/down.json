@@ -467,15 +467,15 @@
     {
       "id": "down-giant-s-ring",
       "name": "Giant's Ring",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2700,
+      "yearDisplay": "c. 2700 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 54.5403,
       "lng": -5.95,
       "location": "Down, Northern Ireland",
@@ -508,8 +508,8 @@
     {
       "id": "down-hms-caroline",
       "name": "HMS Caroline",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1914,
+      "yearDisplay": "1914",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -549,15 +549,15 @@
     {
       "id": "down-killyleagh-castle",
       "name": "Killyleagh Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1180,
+      "yearDisplay": "1180",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.4025,
       "lng": -5.6542,
       "location": "Down, Northern Ireland",
@@ -687,8 +687,8 @@
     {
       "id": "down-ss-nomadic",
       "name": "SS Nomadic",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1911,
+      "yearDisplay": "1911",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -749,15 +749,15 @@
     {
       "id": "down-the-o2-belfast",
       "name": "The O2 Belfast",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2000,
+      "yearDisplay": "2000",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 54.604167,
       "lng": -5.915,
       "location": "Down, Northern Ireland",

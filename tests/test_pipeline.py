@@ -18,7 +18,7 @@ from pipeline.curate import (
     themes_for,
     is_intact_building,
 )
-from pipeline.export_atlas import export_atlas, point_in_geom
+from pipeline.export_atlas import article_of, era_for_atlas, export_atlas, point_in_geom
 from pipeline.fill_coordinates import fill_coordinates, parse_coordinates
 from pipeline.ingest_wikidata import ingest_dump, init_db, set_ingest_status
 from pipeline.naming import other_names, place_name, place_text, summary, tidy_condition
@@ -437,6 +437,25 @@ class ServedExtrasTest(unittest.TestCase):
             self.assertFalse(main & {place["id"] for place in places})
         for missing in ("world/dated/atlantis", "world/dated/all-world", "world/dated/group-asia", "vegas/dated/strip", "mars/dated/x"):
             self.assertEqual(client.get(f"/api/atlas/{missing}").status_code, 404, missing)
+
+    def test_added_years_are_in_the_atlas(self) -> None:
+        fixes = json.loads(Path("data/year-fixes.json").read_text(encoding="utf-8"))
+        self.assertTrue(all(any(c.isdigit() for c in fix["text"]) and fix["year"] <= 2025 for fix in fixes.values()))
+        client, wrong, seen = app.test_client(), [], set()
+        for atlas in ("world", "uk", "china"):
+            slugs = [region["slug"] for group in client.get(f"/api/atlas/{atlas}/meta").get_json()["grouped"] for region in group["items"]]
+            for slug in slugs:
+                for place in client.get(f"/api/atlas/{atlas}/region/{slug}").get_json()["landmarks"]:
+                    article = article_of(place.get("wikipediaUrl"))
+                    if article in fixes and place["category"] != "natural":
+                        seen.add(article)
+                        old = fixes[article].get("was", {"text": "Historic"})["text"]
+                        if place["yearDisplay"] == old or place["era"] != era_for_atlas(atlas, place["built"]):
+                            wrong.append((atlas, slug, place["name"]))
+        self.assertEqual(wrong, [])
+        self.assertGreater(len(seen), 1000)
+        france = client.get("/api/atlas/world/region/france").get_json()["landmarks"]
+        self.assertEqual(next(place for place in france if place["name"] == "Eiffel Tower")["yearDisplay"], "1889")
 
     def test_every_landmark_era_has_a_filter(self) -> None:
         for atlas in ("world", "us", "uk", *SPLIT_ATLASES):

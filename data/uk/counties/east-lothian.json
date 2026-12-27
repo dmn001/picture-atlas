@@ -188,15 +188,15 @@
     {
       "id": "east-lothian-barnes-castle",
       "name": "Barnes Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.9796,
       "lng": -2.75699,
       "location": "East Lothian, Scotland",
@@ -390,15 +390,15 @@
     {
       "id": "east-lothian-hailes-castle",
       "name": "Hailes Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th–16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.972389,
       "lng": -2.684119,
       "location": "East Lothian, Scotland",
@@ -430,15 +430,15 @@
     {
       "id": "east-lothian-hopetoun-monument",
       "name": "Hopetoun Monument",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1824,
+      "yearDisplay": "1824",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.9782,
       "lng": -2.80164,
       "location": "East Lothian, Scotland",
@@ -590,15 +590,15 @@
     {
       "id": "east-lothian-pinkie-house",
       "name": "Pinkie House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.9425,
       "lng": -3.04415,
       "location": "East Lothian, Scotland",
@@ -994,15 +994,15 @@
     {
       "id": "east-lothian-yester-castle",
       "name": "Yester Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1267,
+      "yearDisplay": "1267",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.8906,
       "lng": -2.71053,
       "location": "East Lothian, Scotland",
@@ -1034,15 +1034,15 @@
     {
       "id": "east-lothian-yester-house",
       "name": "Yester House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1715,
+      "yearDisplay": "1715",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.895399,
       "lng": -2.731569,
       "location": "East Lothian, Scotland",

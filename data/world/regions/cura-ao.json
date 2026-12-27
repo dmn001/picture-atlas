@@ -146,15 +146,15 @@
     {
       "id": "cura-ao-fort-nassau",
       "name": "Fort Nassau",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1797,
+      "yearDisplay": "1797",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 12.11477,
       "lng": -68.92681,
       "location": "Curaçao, North America",
@@ -166,15 +166,15 @@
     {
       "id": "cura-ao-landhuis-bloemhof",
       "name": "Landhuis Bloemhof",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1735,
+      "yearDisplay": "1735",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 12.119642,
       "lng": -68.900956,
       "location": "Curaçao, North America",
@@ -186,15 +186,15 @@
     {
       "id": "cura-ao-omar-bin-al-khattab-mosque",
       "name": "Omar bin Al-Khattab Mosque",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1966,
+      "yearDisplay": "1966",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 12.1155,
       "lng": -68.949056,
       "location": "Curaçao, North America",
@@ -206,8 +206,8 @@
     {
       "id": "cura-ao-queen-emma-bridge",
       "name": "Queen Emma Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1888,
+      "yearDisplay": "1888",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -264,8 +264,8 @@
     {
       "id": "cura-ao-waterfort",
       "name": "Waterfort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1827,
+      "yearDisplay": "1827",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",

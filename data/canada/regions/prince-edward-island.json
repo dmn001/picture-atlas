@@ -22,8 +22,8 @@
     {
       "id": "prince-edward-island-green-gables",
       "name": "Green Gables",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1830,
+      "yearDisplay": "1830s",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -43,8 +43,8 @@
     {
       "id": "prince-edward-island-province-house",
       "name": "Province House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1847,
+      "yearDisplay": "1847",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

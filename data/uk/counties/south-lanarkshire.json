@@ -85,8 +85,8 @@
     {
       "id": "south-lanarkshire-hamilton-mausoleum",
       "name": "Hamilton Mausoleum",
-      "built": 1842,
-      "yearDisplay": "1842",
+      "built": 1858,
+      "yearDisplay": "1858",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -207,15 +207,15 @@
     {
       "id": "south-lanarkshire-bothwell-castle",
       "name": "Bothwell Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.809455,
       "lng": -4.095043,
       "location": "South Lanarkshire, Scotland",
@@ -227,15 +227,15 @@
     {
       "id": "south-lanarkshire-cadzow-castle",
       "name": "Cadzow Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "1500–1550",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.7606,
       "lng": -4.01774,
       "location": "South Lanarkshire, Scotland",
@@ -508,13 +508,13 @@
     {
       "id": "south-lanarkshire-hamilton-palace",
       "name": "Hamilton Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1701,
+      "yearDisplay": "1684–1701",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.78,
       "lng": -4.0315,
       "location": "South Lanarkshire, Scotland",
@@ -687,8 +687,8 @@
     {
       "id": "south-lanarkshire-new-lanark",
       "name": "New Lanark",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1786,
+      "yearDisplay": "1786",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -696,7 +696,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.663611,
       "lng": -3.781389,
       "location": "South Lanarkshire, Scotland",
@@ -810,15 +810,15 @@
     {
       "id": "south-lanarkshire-strathaven-castle",
       "name": "Strathaven Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "1350",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.6761,
       "lng": -4.06327,
       "location": "South Lanarkshire, Scotland",
@@ -850,15 +850,15 @@
     {
       "id": "south-lanarkshire-tower-of-hallbar",
       "name": "Tower of Hallbar",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.703679,
       "lng": -3.848576,
       "location": "South Lanarkshire, Scotland",

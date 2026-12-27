@@ -170,15 +170,15 @@
       "id": "san-marino-porta-san-francesco",
       "name": "Porta San Francesco",
       "aliases": "San Francesco Gate (San Marino)",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1500,
+      "yearDisplay": "1500s",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 43.935232,
       "lng": 12.446817,
       "location": "San Marino, Europe",

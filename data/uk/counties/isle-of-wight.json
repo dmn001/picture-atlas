@@ -386,8 +386,8 @@
     {
       "id": "isle-of-wight-osborne-house",
       "name": "Osborne House",
-      "built": 1845,
-      "yearDisplay": "1845",
+      "built": 1851,
+      "yearDisplay": "1851",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -447,15 +447,15 @@
     {
       "id": "isle-of-wight-appuldurcombe-house",
       "name": "Appuldurcombe House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1702,
+      "yearDisplay": "1702",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.6169,
       "lng": -1.23357,
       "location": "Isle of Wight, England",
@@ -487,8 +487,8 @@
     {
       "id": "isle-of-wight-blackgang-chine",
       "name": "Blackgang Chine",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1843,
+      "yearDisplay": "1843",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -527,15 +527,15 @@
     {
       "id": "isle-of-wight-brading-roman-villa",
       "name": "Brading Roman Villa",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 50,
+      "yearDisplay": "1st century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 50.6729,
       "lng": -1.15207,
       "location": "Isle of Wight, England",
@@ -668,15 +668,15 @@
     {
       "id": "isle-of-wight-newport-roman-villa",
       "name": "Newport Roman Villa",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 280,
+      "yearDisplay": "280",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 50.6944,
       "lng": -1.29176,
       "location": "Isle of Wight, England",
@@ -770,8 +770,8 @@
     {
       "id": "isle-of-wight-ryde-pier",
       "name": "Ryde Pier",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1814,
+      "yearDisplay": "1814",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -779,7 +779,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.736989,
       "lng": -1.160917,
       "location": "Isle of Wight, England",

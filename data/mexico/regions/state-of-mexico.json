@@ -104,15 +104,15 @@
     {
       "id": "state-of-mexico-nemesio-diez-stadium",
       "name": "Nemesio Diez Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1954,
+      "yearDisplay": "1954",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 19.287286,
       "lng": -99.666794,
       "location": "State of Mexico, Central Mexico",
@@ -124,15 +124,15 @@
     {
       "id": "state-of-mexico-pyramid-of-the-moon",
       "name": "Pyramid of the Moon",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 100,
+      "yearDisplay": "100–450",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 19.6996,
       "lng": -98.844,
       "location": "State of Mexico, Central Mexico",
@@ -144,8 +144,8 @@
     {
       "id": "state-of-mexico-pyramid-of-the-sun",
       "name": "Pyramid of the Sun",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 200,
+      "yearDisplay": "200",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -153,7 +153,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 19.6925,
       "lng": -98.8438,
       "location": "State of Mexico, Central Mexico",

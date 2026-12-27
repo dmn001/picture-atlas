@@ -387,15 +387,15 @@
     {
       "id": "stirling-mugdock-castle",
       "name": "Mugdock Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.9655,
       "lng": -4.32471,
       "location": "Stirling, Scotland",
@@ -408,15 +408,15 @@
       "id": "stirling-old-bridge",
       "name": "Old Bridge",
       "aliases": "Stirling Old Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1500,
+      "yearDisplay": "c. 1500",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.1286,
       "lng": -3.93679,
       "location": "Stirling, Scotland",
@@ -469,8 +469,8 @@
     {
       "id": "stirling-stirling-castle",
       "name": "Stirling Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -478,7 +478,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.123889,
       "lng": -3.947778,
       "location": "Stirling, Scotland",

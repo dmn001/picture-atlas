@@ -227,8 +227,8 @@
     {
       "id": "wiltshire-salisbury-cathedral",
       "name": "Salisbury Cathedral",
-      "built": 1220,
-      "yearDisplay": "1220",
+      "built": 1258,
+      "yearDisplay": "1220–1258",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -390,8 +390,8 @@
     {
       "id": "wiltshire-avebury",
       "name": "Avebury",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2500,
+      "yearDisplay": "3rd millennium BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -399,7 +399,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.428611,
       "lng": -1.854167,
       "location": "Wiltshire, England",
@@ -472,15 +472,15 @@
     {
       "id": "wiltshire-biddesden-house",
       "name": "Biddesden House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1712,
+      "yearDisplay": "1711–1712",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.259,
       "lng": -1.576,
       "location": "Wiltshire, England",
@@ -532,15 +532,15 @@
     {
       "id": "wiltshire-bowood-house",
       "name": "Bowood House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1725,
+      "yearDisplay": "1725",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.4286,
       "lng": -2.03762,
       "location": "Wiltshire, England",
@@ -552,15 +552,15 @@
     {
       "id": "wiltshire-castle-combe-circuit",
       "name": "Castle Combe Circuit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "1950",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 51.4897,
       "lng": -2.2125,
       "location": "Wiltshire, England",
@@ -572,15 +572,15 @@
     {
       "id": "wiltshire-clarendon-palace",
       "name": "Clarendon Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1130,
+      "yearDisplay": "1130",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.070833,
       "lng": -1.741667,
       "location": "Wiltshire, England",
@@ -613,8 +613,8 @@
     {
       "id": "wiltshire-clouds-house",
       "name": "Clouds House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1891,
+      "yearDisplay": "1891",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -633,8 +633,8 @@
     {
       "id": "wiltshire-corsham-court",
       "name": "Corsham Court",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1582,
+      "yearDisplay": "1582",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -642,7 +642,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.435,
       "lng": -2.18243,
       "location": "Wiltshire, England",
@@ -654,15 +654,15 @@
     {
       "id": "wiltshire-devizes-castle",
       "name": "Devizes Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1080,
+      "yearDisplay": "1080",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.3509,
       "lng": -1.99794,
       "location": "Wiltshire, England",
@@ -674,15 +674,15 @@
     {
       "id": "wiltshire-durrington-walls",
       "name": "Durrington Walls",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2350,
+      "yearDisplay": "24th century BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.1925,
       "lng": -1.7875,
       "location": "Wiltshire, England",
@@ -735,13 +735,13 @@
     {
       "id": "wiltshire-kennet-and-avon-canal",
       "name": "Kennet and Avon Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1723,
+      "yearDisplay": "1723",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.35829,
       "lng": -1.62529,
       "location": "Wiltshire, England",
@@ -753,15 +753,15 @@
     {
       "id": "wiltshire-lake-house",
       "name": "Lake House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1578,
+      "yearDisplay": "1578",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.1498,
       "lng": -1.80993,
       "location": "Wiltshire, England",
@@ -773,15 +773,15 @@
     {
       "id": "wiltshire-longleat",
       "name": "Longleat",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1580,
+      "yearDisplay": "1568–1580",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.18568,
       "lng": -2.27435,
       "location": "Wiltshire, England",
@@ -874,15 +874,15 @@
     {
       "id": "wiltshire-old-sarum",
       "name": "Old Sarum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -400,
+      "yearDisplay": "400 BC",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.093333,
       "lng": -1.804722,
       "location": "Wiltshire, England",
@@ -894,15 +894,15 @@
     {
       "id": "wiltshire-old-wardour-castle",
       "name": "Old Wardour Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.036325,
       "lng": -2.088899,
       "location": "Wiltshire, England",
@@ -914,15 +914,15 @@
     {
       "id": "wiltshire-ramsbury-manor",
       "name": "Ramsbury Manor",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1680,
+      "yearDisplay": "1680s",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.4373,
       "lng": -1.63173,
       "location": "Wiltshire, England",
@@ -955,15 +955,15 @@
       "id": "wiltshire-roman-villa-of-littlecote",
       "name": "Roman villa of Littlecote",
       "aliases": "Littlecote Roman Villa",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 50,
+      "yearDisplay": "1st century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.4329,
       "lng": -1.56841,
       "location": "Wiltshire, England",
@@ -975,15 +975,15 @@
     {
       "id": "wiltshire-sheldon-manor",
       "name": "Sheldon Manor",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.466,
       "lng": -2.16515,
       "location": "Wiltshire, England",
@@ -1057,15 +1057,15 @@
       "id": "wiltshire-the-old-bell-hotel-and-restaurant",
       "name": "The Old Bell Hotel and Restaurant",
       "aliases": "The Old Bell, Malmesbury",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1220,
+      "yearDisplay": "1220",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.58473,
       "lng": -2.09923,
       "location": "Wiltshire, England",
@@ -1118,15 +1118,15 @@
     {
       "id": "wiltshire-west-kennet-long-barrow",
       "name": "West Kennet Long Barrow",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3650,
+      "yearDisplay": "c. 3650 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.4086,
       "lng": -1.85104,
       "location": "Wiltshire, England",
@@ -1158,15 +1158,15 @@
     {
       "id": "wiltshire-wilton-house",
       "name": "Wilton House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 850,
+      "yearDisplay": "9th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.07802,
       "lng": -1.85959,
       "location": "Wiltshire, England",

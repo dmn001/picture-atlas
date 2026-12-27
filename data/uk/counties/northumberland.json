@@ -411,8 +411,8 @@
     {
       "id": "northumberland-bamburgh-castle",
       "name": "Bamburgh Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1050,
+      "yearDisplay": "11th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -420,7 +420,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.609361,
       "lng": -1.711003,
       "location": "Northumberland, England",
@@ -472,8 +472,8 @@
     {
       "id": "northumberland-belsay-hall",
       "name": "Belsay Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1817,
+      "yearDisplay": "1810–1817",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -481,7 +481,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.0997,
       "lng": -1.8645,
       "location": "Northumberland, England",
@@ -493,15 +493,15 @@
     {
       "id": "northumberland-berwick-bridge",
       "name": "Berwick Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1624,
+      "yearDisplay": "1624",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.7678,
       "lng": -2.00814,
       "location": "Northumberland, England",
@@ -513,15 +513,15 @@
     {
       "id": "northumberland-berwick-castle",
       "name": "Berwick Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1120,
+      "yearDisplay": "1120s",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.774167,
       "lng": -2.011944,
       "location": "Northumberland, England",
@@ -613,15 +613,15 @@
     {
       "id": "northumberland-bywell-castle",
       "name": "Bywell Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1430,
+      "yearDisplay": "1430",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.951,
       "lng": -1.925,
       "location": "Northumberland, England",
@@ -653,15 +653,15 @@
     {
       "id": "northumberland-capheaton-hall",
       "name": "Capheaton Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1668,
+      "yearDisplay": "1667–1668",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.119,
       "lng": -1.941,
       "location": "Northumberland, England",
@@ -816,15 +816,15 @@
     {
       "id": "northumberland-duddo-five-stones",
       "name": "Duddo Five Stones",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2000,
+      "yearDisplay": "c. 2000 BC",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 55.6868,
       "lng": -2.11198,
       "location": "Northumberland, England",
@@ -876,15 +876,15 @@
     {
       "id": "northumberland-etal-castle",
       "name": "Etal Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1341,
+      "yearDisplay": "1341",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.6473,
       "lng": -2.1205,
       "location": "Northumberland, England",
@@ -916,15 +916,15 @@
     {
       "id": "northumberland-haughton-castle",
       "name": "Haughton Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.0505,
       "lng": -2.12988,
       "location": "Northumberland, England",
@@ -936,15 +936,15 @@
     {
       "id": "northumberland-hesleyside-hall",
       "name": "Hesleyside Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1719,
+      "yearDisplay": "1719",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.1476,
       "lng": -2.28979,
       "location": "Northumberland, England",
@@ -956,15 +956,15 @@
     {
       "id": "northumberland-hexham-old-gaol",
       "name": "Hexham Old Gaol",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1332,
+      "yearDisplay": "1332",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.9713,
       "lng": -2.09998,
       "location": "Northumberland, England",
@@ -1016,15 +1016,15 @@
     {
       "id": "northumberland-mitford-castle",
       "name": "Mitford Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1050,
+      "yearDisplay": "11th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.1633,
       "lng": -1.73463,
       "location": "Northumberland, England",
@@ -1097,7 +1097,7 @@
       "id": "northumberland-royal-border-bridge",
       "name": "Royal Border Bridge",
       "built": 1850,
-      "yearDisplay": "Historic",
+      "yearDisplay": "1850",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -1156,8 +1156,8 @@
     {
       "id": "northumberland-wallington-hall",
       "name": "Wallington Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1688,
+      "yearDisplay": "1688",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1165,7 +1165,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.152,
       "lng": -1.957,
       "location": "Northumberland, England",
@@ -1177,8 +1177,8 @@
     {
       "id": "northumberland-warkworth-castle",
       "name": "Warkworth Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -1186,7 +1186,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.3452,
       "lng": -1.61178,
       "location": "Northumberland, England",
@@ -1198,15 +1198,15 @@
     {
       "id": "northumberland-whitley-castle",
       "name": "Whitley Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 150,
+      "yearDisplay": "2nd century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 54.8322,
       "lng": -2.47669,
       "location": "Northumberland, England",

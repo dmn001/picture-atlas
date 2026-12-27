@@ -574,6 +574,10 @@ DEFAULT_HERITAGE_BOOST = 4.0  # Any other P1435 heritage designation
 LOCATION_FIXES_FILE = Path(__file__).resolve().parent.parent / "data" / "location-fixes.json"
 COORDINATE_FIXES = {qid: tuple(fix["at"]) for qid, fix in json.loads(LOCATION_FIXES_FILE.read_text(encoding="utf-8")).items()}
 
+# Years that Wikidata does not have or that are the start of building, by the title of the article. See scripts/apply_year_fixes.py
+YEAR_FIXES_FILE = Path(__file__).resolve().parent.parent / "data" / "year-fixes.json"
+YEAR_FIXES = json.loads(YEAR_FIXES_FILE.read_text(encoding="utf-8"))
+
 # Default spatial deduplication radius in meters (~150m collapses castle + castle museum).
 DEFAULT_DEDUP_METERS = 150.0
 

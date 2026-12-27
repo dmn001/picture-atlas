@@ -22,8 +22,8 @@
     {
       "id": "baja-california-alamo-canal",
       "name": "Alamo Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1901,
+      "yearDisplay": "1901",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -40,8 +40,8 @@
     {
       "id": "baja-california-national-astronomical-observatory-of-san-pedro-m-rtir",
       "name": "National Astronomical Observatory of San Pedro Mártir",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1878,
+      "yearDisplay": "1878",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

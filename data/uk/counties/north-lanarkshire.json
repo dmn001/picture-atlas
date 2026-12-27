@@ -166,15 +166,15 @@
     {
       "id": "north-lanarkshire-cambusnethan-house",
       "name": "Cambusnethan House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1820,
+      "yearDisplay": "1820",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.755418,
       "lng": -3.944505,
       "location": "North Lanarkshire, Scotland",
@@ -266,15 +266,15 @@
     {
       "id": "north-lanarkshire-dalzell-house",
       "name": "Dalzell House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.7724,
       "lng": -3.97803,
       "location": "North Lanarkshire, Scotland",
@@ -306,15 +306,15 @@
     {
       "id": "north-lanarkshire-excelsior-stadium",
       "name": "Excelsior Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1998,
+      "yearDisplay": "1998",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 55.8597,
       "lng": -3.95975,
       "location": "North Lanarkshire, Scotland",
@@ -347,15 +347,15 @@
     {
       "id": "north-lanarkshire-m-d-s",
       "name": "M&D's",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1996,
+      "yearDisplay": "1996",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 55.8001,
       "lng": -4.03966,
       "location": "North Lanarkshire, Scotland",
@@ -367,13 +367,13 @@
     {
       "id": "north-lanarkshire-monkland-canal",
       "name": "Monkland Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1771,
+      "yearDisplay": "1771",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.841,
       "lng": -3.973,
       "location": "North Lanarkshire, Scotland",

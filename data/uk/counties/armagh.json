@@ -167,15 +167,15 @@
     {
       "id": "armagh-armagh-observatory",
       "name": "Armagh Observatory",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1789,
+      "yearDisplay": "1789",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 54.353,
       "lng": -6.64998,
       "location": "Armagh, Northern Ireland",
@@ -368,8 +368,8 @@
     {
       "id": "armagh-gosford-castle",
       "name": "Gosford Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1859,
+      "yearDisplay": "1859",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -446,8 +446,8 @@
     {
       "id": "armagh-mourneview-park",
       "name": "Mourneview Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1895,
+      "yearDisplay": "1895",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -486,15 +486,15 @@
     {
       "id": "armagh-navan-fort",
       "name": "Navan Fort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -750,
+      "yearDisplay": "8th century BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 54.345278,
       "lng": -6.718611,
       "location": "Armagh, Northern Ireland",
@@ -604,8 +604,8 @@
     {
       "id": "armagh-tandragee-castle",
       "name": "Tandragee Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1837,
+      "yearDisplay": "1837",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",

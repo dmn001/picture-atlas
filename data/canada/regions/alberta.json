@@ -22,8 +22,8 @@
     {
       "id": "alberta-banff-springs-hotel",
       "name": "Banff Springs Hotel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1888,
+      "yearDisplay": "1888",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -83,15 +83,15 @@
     {
       "id": "alberta-mcmahon-stadium",
       "name": "McMahon Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1960,
+      "yearDisplay": "1960",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 51.070328,
       "lng": -114.121389,
       "location": "Alberta, Western Canada",
@@ -103,15 +103,15 @@
     {
       "id": "alberta-scotiabank-saddledome",
       "name": "Scotiabank Saddledome",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1983,
+      "yearDisplay": "1983",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 51.0375,
       "lng": -114.051944,
       "location": "Alberta, Western Canada",

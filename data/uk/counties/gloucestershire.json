@@ -394,15 +394,15 @@
     {
       "id": "gloucestershire-badminton-house",
       "name": "Badminton House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "1660–1750",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.5455,
       "lng": -2.28045,
       "location": "Gloucestershire, England",
@@ -414,15 +414,15 @@
     {
       "id": "gloucestershire-barnsley-park",
       "name": "Barnsley Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1720,
+      "yearDisplay": "1720s",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.7511,
       "lng": -1.88488,
       "location": "Gloucestershire, England",
@@ -434,15 +434,15 @@
     {
       "id": "gloucestershire-barrington-park",
       "name": "Barrington Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1738,
+      "yearDisplay": "1738",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.8203,
       "lng": -1.70564,
       "location": "Gloucestershire, England",
@@ -454,15 +454,15 @@
     {
       "id": "gloucestershire-belas-knap",
       "name": "Belas Knap",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3000,
+      "yearDisplay": "c. 3000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.9274,
       "lng": -1.97089,
       "location": "Gloucestershire, England",
@@ -474,15 +474,15 @@
     {
       "id": "gloucestershire-bibury-court",
       "name": "Bibury Court",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1633,
+      "yearDisplay": "1633",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.757,
       "lng": -1.82943,
       "location": "Gloucestershire, England",
@@ -494,8 +494,8 @@
     {
       "id": "gloucestershire-chavenage-house",
       "name": "Chavenage House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -503,7 +503,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.6563,
       "lng": -2.1866,
       "location": "Gloucestershire, England",
@@ -515,15 +515,15 @@
     {
       "id": "gloucestershire-chedworth-roman-villa",
       "name": "Chedworth Roman Villa",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 120,
+      "yearDisplay": "c. 120",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.8198,
       "lng": -1.92464,
       "location": "Gloucestershire, England",
@@ -555,15 +555,15 @@
     {
       "id": "gloucestershire-clearwell-castle",
       "name": "Clearwell Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1728,
+      "yearDisplay": "1727–1728",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.7672,
       "lng": -2.62444,
       "location": "Gloucestershire, England",
@@ -595,15 +595,15 @@
     {
       "id": "gloucestershire-daylesford-house",
       "name": "Daylesford House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1793,
+      "yearDisplay": "1793",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.9361,
       "lng": -1.63145,
       "location": "Gloucestershire, England",
@@ -635,8 +635,8 @@
     {
       "id": "gloucestershire-dyrham-park",
       "name": "Dyrham Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1704,
+      "yearDisplay": "1692–1704",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -644,7 +644,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.4797,
       "lng": -2.3715,
       "location": "Gloucestershire, England",
@@ -676,15 +676,15 @@
     {
       "id": "gloucestershire-frampton-court",
       "name": "Frampton Court",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "18th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.7687,
       "lng": -2.3636,
       "location": "Gloucestershire, England",
@@ -696,15 +696,15 @@
     {
       "id": "gloucestershire-gatcombe-park",
       "name": "Gatcombe Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1774,
+      "yearDisplay": "1774",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.6933,
       "lng": -2.17361,
       "location": "Gloucestershire, England",
@@ -754,15 +754,15 @@
     {
       "id": "gloucestershire-highgrove-house",
       "name": "Highgrove House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1798,
+      "yearDisplay": "1796–1798",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.623056,
       "lng": -2.178611,
       "location": "Gloucestershire, England",
@@ -916,15 +916,15 @@
       "id": "gloucestershire-old-wye-bridge",
       "name": "Old Wye Bridge",
       "aliases": "Old Wye Bridge, Chepstow",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1816,
+      "yearDisplay": "1816",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.646306,
       "lng": -2.671944,
       "location": "Gloucestershire, England",
@@ -936,15 +936,15 @@
     {
       "id": "gloucestershire-pittville-pump-room",
       "name": "Pittville Pump Room",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1830,
+      "yearDisplay": "1830",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.912,
       "lng": -2.06735,
       "location": "Gloucestershire, England",
@@ -956,8 +956,8 @@
     {
       "id": "gloucestershire-snowshill-manor",
       "name": "Snowshill Manor",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -965,7 +965,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.0029,
       "lng": -1.86047,
       "location": "Gloucestershire, England",
@@ -998,15 +998,15 @@
     {
       "id": "gloucestershire-thornbury-castle",
       "name": "Thornbury Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.61418,
       "lng": -2.53027,
       "location": "Gloucestershire, England",
@@ -1039,8 +1039,8 @@
     {
       "id": "gloucestershire-tyndale-monument",
       "name": "Tyndale Monument",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1866,
+      "yearDisplay": "1866",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -1059,8 +1059,8 @@
     {
       "id": "gloucestershire-westonbirt-house",
       "name": "Westonbirt House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1870,
+      "yearDisplay": "1870",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1080,8 +1080,8 @@
     {
       "id": "gloucestershire-all-saints-church-cheltenham",
       "name": "All Saints' Church, Cheltenham",
-      "built": 1865,
-      "yearDisplay": "1865",
+      "built": 1868,
+      "yearDisplay": "1868",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

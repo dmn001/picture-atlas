@@ -64,15 +64,15 @@
       "id": "zanjan-soltaniyeh-dome",
       "name": "Soltaniyeh Dome",
       "aliases": "Dome of Soltaniyeh",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1313,
+      "yearDisplay": "c. 1313",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 36.433805,
       "lng": 48.795943,
       "location": "Zanjan, Western Iran",

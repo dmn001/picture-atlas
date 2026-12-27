@@ -85,15 +85,15 @@
     {
       "id": "comoros-stade-de-beaumer",
       "name": "Stade de Beaumer",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1985,
+      "yearDisplay": "1985",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -11.708417,
       "lng": 43.248056,
       "location": "Comoros, Africa",

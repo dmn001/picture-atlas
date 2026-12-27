@@ -855,12 +855,6 @@ html, body {
 .app-shell.history-on #zoomSiteBtn { display: none; }
 .history-show { position: absolute; inset: 0; z-index: 560; pointer-events: none; }
 .history-show.hidden { display: none; }
-/* The map credits go under the panel, where nothing else is, so that photos fit on both sides of it */
-@media (min-width: 901px) and (min-height: 501px) {
-  .app-shell.history-on .maplibregl-ctrl-bottom-right { right: auto; bottom: 0; left: 50%; transform: translateX(-50%); }
-  .app-shell.history-on .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib { box-sizing: border-box; max-width: var(--history-w); margin: 0 0 4px; padding: 2px 30px; text-align: center; line-height: 1.3; }
-  .app-shell.history-on { --history-w: 308px; }
-}
 .history-foot {
   position: absolute;
   left: 50%;
@@ -893,32 +887,20 @@ html, body {
 .history-chart #historyBar { fill: var(--accent); clip-path: inset(0 100% 0 0); }
 .history-scale { position: relative; width: 100%; height: 1.3em; margin: 4px 0 8px; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--text-muted); }
 .history-count { font-size: 0.82rem; font-variant-numeric: tabular-nums; color: var(--text-muted); }
-.history-buttons { display: flex; gap: 8px; margin-top: 11px; pointer-events: auto; }
-.history-buttons .action-btn { padding: 8px 16px; font-size: 0.82rem; box-shadow: none; }
 .history-foot { z-index: 3; }
-.history-close { pointer-events: auto; }
-.history-top, .history-base { display: contents; } /* one box on small screens */
-/* Else a wide T: the timeline above the bottom row of photos, and the buttons between them, narrow so that more fit */
-@media (min-width: 901px) and (min-height: 501px) {
-  .history-show .history-foot { bottom: 42px; width: 560px; padding: 0; border: 0; border-radius: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  .history-top, .history-base { position: relative; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; border: 1px solid var(--border); background: var(--bg-solid); }
-  .history-top { width: 100%; padding: 12px 20px; border-radius: 18px; }
-  .history-top .history-year { font-size: 3.7rem; }
-  .history-base { justify-content: center; width: var(--history-w); min-height: 90px; margin-top: -1px; padding: 2px 14px 12px; border-top: 0; border-radius: 0 0 18px 18px; }
-  /* The round inner corners of the T */
-  .history-base::before, .history-base::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    right: 100%;
-    width: 14px;
-    height: 14px;
-    background: radial-gradient(circle at 0 100%, transparent 13px, var(--border) 13.3px 13.8px, transparent 14.2px), radial-gradient(circle at 0 100%, transparent 13px, var(--bg-solid) 13.4px);
-  }
-  .history-base::after { right: auto; left: 100%; transform: scaleX(-1); }
-  .history-base .history-buttons { flex-direction: column; gap: 6px; width: 170px; margin: 0; }
-  .history-base .action-btn { padding-block: 7px; }
-}
+/* With photos all around the map, the panel is above their bottom row, and the map credits are between the two */
+.app-shell.history-framed .history-foot { bottom: calc(var(--ring-h) + 22px); width: min(560px, calc(100% - 2 * var(--ring-w))); padding: 12px 20px 14px; }
+.app-shell.history-framed .history-year { font-size: 3.7rem; }
+.app-shell.history-framed .maplibregl-ctrl-bottom-right { right: auto; bottom: calc(var(--ring-h) - 3px); left: 50%; transform: translateX(-50%); }
+.app-shell.history-framed .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib { margin: 0; white-space: nowrap; }
+.history-play { position: absolute; top: 12px; left: 12px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--accent); border-radius: 50%; background: var(--accent-soft); color: var(--accent); cursor: pointer; pointer-events: auto; }
+.history-play:hover { background: rgba(var(--accent-rgb), 0.28); }
+.history-play svg { display: none; width: 24px; height: 24px; }
+.history-play[data-does="Pause"] .pause, .history-play[data-does="Continue"] .play, .history-play[data-does="Play again"] .again { display: block; }
+.history-corner { position: absolute; top: 12px; right: 12px; display: flex; gap: 6px; pointer-events: auto; }
+.history-corner .close-btn { position: static; display: grid; place-items: center; padding: 0; }
+.history-corner .close-btn.hidden { display: none; }
+.history-corner svg { width: 17px; height: 17px; }
 /* The photos around the map, each from its own year on */
 .history-photo { position: absolute; z-index: 1; padding: 0; border: 0; background: none; font: inherit; cursor: pointer; opacity: 0; visibility: hidden; transform: scale(0.8); transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s; pointer-events: auto; }
 .history-photo.shown { opacity: 1; visibility: visible; transform: none; }
@@ -2284,6 +2266,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .history-place { top: 12px; right: 12px; width: 180px; }
   .history-place img { height: 104px; }
   .history-foot { bottom: 14px; }
+  .history-where { padding-inline: 52px; }
   .heart-btn, .favorite .heart-btn { width: 38px; }
   .map-trail button, .map-trail [aria-current] { min-height: 32px; display: inline-flex; align-items: center; }
   .north-btn { width: 38px; }

@@ -83,15 +83,15 @@
     {
       "id": "gilan-rudkhan-castle",
       "name": "Rudkhan Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1096,
+      "yearDisplay": "1096",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 37.064444,
       "lng": 49.239722,
       "location": "Gilan, Northern Iran",

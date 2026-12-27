@@ -105,8 +105,8 @@
     {
       "id": "north-carolina-css-neuse",
       "name": "CSS Neuse",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1865,
+      "yearDisplay": "1865",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -126,15 +126,15 @@
     {
       "id": "north-carolina-carowinds",
       "name": "Carowinds",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1973,
+      "yearDisplay": "1973",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 35.1043,
       "lng": -80.9397,
       "location": "North Carolina, South",
@@ -146,15 +146,15 @@
     {
       "id": "north-carolina-carter-finley-stadium",
       "name": "Carter–Finley Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1966,
+      "yearDisplay": "1966",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 35.800833,
       "lng": -78.719444,
       "location": "North Carolina, South",
@@ -186,15 +186,15 @@
     {
       "id": "north-carolina-chatuge-dam",
       "name": "Chatuge Dam",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1942,
+      "yearDisplay": "1942",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 35.0175,
       "lng": -83.7911,
       "location": "North Carolina, South",
@@ -247,15 +247,15 @@
       "id": "north-carolina-kenan-memorial-stadium",
       "name": "Kenan Memorial Stadium",
       "aliases": "Kenan Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1927,
+      "yearDisplay": "1927",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 35.906944,
       "lng": -79.047778,
       "location": "North Carolina, South",
@@ -267,8 +267,8 @@
     {
       "id": "north-carolina-occoneechee-speedway",
       "name": "Occoneechee Speedway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1947,
+      "yearDisplay": "1947",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -276,7 +276,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 36.0683,
       "lng": -79.085981,
       "location": "North Carolina, South",
@@ -288,8 +288,8 @@
     {
       "id": "north-carolina-pinehurst-resort",
       "name": "Pinehurst Resort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1895,
+      "yearDisplay": "1895",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -306,15 +306,15 @@
     {
       "id": "north-carolina-rockingham-speedway",
       "name": "Rockingham Speedway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1965,
+      "yearDisplay": "1965",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 34.974181,
       "lng": -79.610419,
       "location": "North Carolina, South",
@@ -326,15 +326,15 @@
     {
       "id": "north-carolina-south-of-the-border",
       "name": "South of the Border",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1949,
+      "yearDisplay": "1949",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.4978,
       "lng": -79.3097,
       "location": "North Carolina, South",
@@ -346,15 +346,15 @@
     {
       "id": "north-carolina-town-creek-indian-mound",
       "name": "Town Creek Indian Mound",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "1150",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "ancient",
       "lat": 35.1828,
       "lng": -79.9295,
       "location": "North Carolina, South",
@@ -366,15 +366,15 @@
     {
       "id": "north-carolina-wakemed-soccer-park",
       "name": "WakeMed Soccer Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2002,
+      "yearDisplay": "2002",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 35.7862,
       "lng": -78.7551,
       "location": "North Carolina, South",
@@ -488,8 +488,8 @@
     {
       "id": "north-carolina-cheoah-dam",
       "name": "Cheoah Dam",
-      "built": 1916,
-      "yearDisplay": "1916",
+      "built": 1919,
+      "yearDisplay": "1919",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -646,8 +646,8 @@
     {
       "id": "north-carolina-fontana-dam",
       "name": "Fontana Dam",
-      "built": 1942,
-      "yearDisplay": "1942",
+      "built": 1944,
+      "yearDisplay": "1944",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -967,8 +967,8 @@
     {
       "id": "north-carolina-dean-smith-center",
       "name": "Dean Smith Center",
-      "built": 1982,
-      "yearDisplay": "1982",
+      "built": 1986,
+      "yearDisplay": "1986",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

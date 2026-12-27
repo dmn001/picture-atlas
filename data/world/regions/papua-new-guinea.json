@@ -65,15 +65,15 @@
     {
       "id": "papua-new-guinea-hohola-mosque",
       "name": "Hohola Mosque",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2007,
+      "yearDisplay": "2007",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -9.4585,
       "lng": 147.17725,
       "location": "Papua New Guinea, Oceania",
@@ -1529,8 +1529,8 @@
     {
       "id": "papua-new-guinea-yonki-dam",
       "name": "Yonki Dam",
-      "built": 1973,
-      "yearDisplay": "1973",
+      "built": 1991,
+      "yearDisplay": "1991",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

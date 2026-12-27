@@ -248,8 +248,8 @@
     {
       "id": "dorset-portland-castle",
       "name": "Portland Castle",
-      "built": 1539,
-      "yearDisplay": "1539",
+      "built": 1541,
+      "yearDisplay": "1539–1541",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -269,8 +269,8 @@
     {
       "id": "dorset-brownsea-castle",
       "name": "Brownsea Castle",
-      "built": 1545,
-      "yearDisplay": "1545",
+      "built": 1547,
+      "yearDisplay": "1545–1547",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -371,15 +371,15 @@
     {
       "id": "dorset-bournemouth-international-centre",
       "name": "Bournemouth International Centre",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1984,
+      "yearDisplay": "1984",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 50.716667,
       "lng": -1.878056,
       "location": "Dorset, England",
@@ -411,8 +411,8 @@
     {
       "id": "dorset-cerne-abbas-giant",
       "name": "Cerne Abbas Giant",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1694,
+      "yearDisplay": "1694",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -420,7 +420,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.8137,
       "lng": -2.47474,
       "location": "Dorset, England",
@@ -432,8 +432,8 @@
     {
       "id": "dorset-charborough-house",
       "name": "Charborough House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1837,
+      "yearDisplay": "1837",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -452,15 +452,15 @@
     {
       "id": "dorset-chettle-house",
       "name": "Chettle House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1710,
+      "yearDisplay": "1710",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.9181,
       "lng": -2.07051,
       "location": "Dorset, England",
@@ -493,7 +493,7 @@
       "id": "dorset-clouds-hill",
       "name": "Clouds Hill",
       "built": 1850,
-      "yearDisplay": "Historic",
+      "yearDisplay": "19th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -614,8 +614,8 @@
     {
       "id": "dorset-highcliffe-castle",
       "name": "Highcliffe Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1830,
+      "yearDisplay": "1830",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -623,7 +623,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.738,
       "lng": -1.7141,
       "location": "Dorset, England",
@@ -635,15 +635,15 @@
     {
       "id": "dorset-king-s-statue",
       "name": "King's Statue",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1809,
+      "yearDisplay": "1809",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.6126,
       "lng": -2.4533,
       "location": "Dorset, England",
@@ -695,15 +695,15 @@
     {
       "id": "dorset-lapland-new-forest",
       "name": "Lapland New Forest",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2008,
+      "yearDisplay": "2008",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 50.809,
       "lng": -1.814,
       "location": "Dorset, England",
@@ -817,15 +817,15 @@
     {
       "id": "dorset-rufus-castle",
       "name": "Rufus Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.5385,
       "lng": -2.42949,
       "location": "Dorset, England",
@@ -837,15 +837,15 @@
     {
       "id": "dorset-sandsfoot-castle",
       "name": "Sandsfoot Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1542,
+      "yearDisplay": "1542",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.5954,
       "lng": -2.46099,
       "location": "Dorset, England",
@@ -979,8 +979,8 @@
     {
       "id": "dorset-swanage-railway",
       "name": "Swanage Railway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1885,
+      "yearDisplay": "1885",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -999,8 +999,8 @@
     {
       "id": "dorset-wolfeton-house",
       "name": "Wolfeton House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1480,
+      "yearDisplay": "1480s",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1008,7 +1008,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.728,
       "lng": -2.457,
       "location": "Dorset, England",

@@ -207,15 +207,15 @@
     {
       "id": "east-renfrewshire-polnoon-castle",
       "name": "Polnoon Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.7346,
       "lng": -4.2551,
       "location": "East Renfrewshire, Scotland",

@@ -124,8 +124,8 @@
     {
       "id": "karelia-solovetsky-islands",
       "name": "Solovetsky Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1436,
+      "yearDisplay": "1436",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -133,7 +133,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 65.024444,
       "lng": 35.710556,
       "location": "Karelia, Northwest Russia",
@@ -145,8 +145,8 @@
     {
       "id": "karelia-solovki-prison-camp",
       "name": "Solovki prison camp",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1920,
+      "yearDisplay": "1920",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -227,8 +227,8 @@
     {
       "id": "karelia-white-sea-baltic-canal",
       "name": "White Sea – Baltic Canal",
-      "built": 1931,
-      "yearDisplay": "1931",
+      "built": 1933,
+      "yearDisplay": "1933",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

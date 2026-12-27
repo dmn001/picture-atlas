@@ -63,8 +63,8 @@
     {
       "id": "corum-hattusa",
       "name": "Hattusa",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -1650,
+      "yearDisplay": "c. 1650 BC",
       "ruinedYear": -1200,
       "status": "ruined",
       "category": "ancient",
@@ -72,7 +72,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 40.019722,
       "lng": 34.615278,
       "location": "Çorum, Black Sea",

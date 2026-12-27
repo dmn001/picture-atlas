@@ -86,15 +86,15 @@
     {
       "id": "turks-and-caicos-is-tcifa-national-academy",
       "name": "TCIFA National Academy",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2004,
+      "yearDisplay": "2004",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 21.773,
       "lng": -72.212,
       "location": "Turks and Caicos Is., North America",

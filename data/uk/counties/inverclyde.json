@@ -106,15 +106,15 @@
     {
       "id": "inverclyde-ardgowan-house",
       "name": "Ardgowan House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1801,
+      "yearDisplay": "1801",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 55.9169,
       "lng": -4.8698,
       "location": "Inverclyde, Scotland",
@@ -146,15 +146,15 @@
     {
       "id": "inverclyde-duchal-castle",
       "name": "Duchal Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.880987,
       "lng": -4.664114,
       "location": "Inverclyde, Scotland",
@@ -307,15 +307,15 @@
       "id": "inverclyde-newark-castle",
       "name": "Newark Castle",
       "aliases": "Newark Castle, Port Glasgow",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1478,
+      "yearDisplay": "1478",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.934444,
       "lng": -4.6775,
       "location": "Inverclyde, Scotland",

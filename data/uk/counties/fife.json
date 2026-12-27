@@ -66,7 +66,7 @@
       "id": "fife-st-andrews-cathedral-saint-andrews",
       "name": "St Andrews Cathedral, Saint Andrews",
       "built": 1158,
-      "yearDisplay": "1158",
+      "yearDisplay": "1158–1318",
       "ruinedYear": 1560,
       "status": "ruined",
       "category": "estate",
@@ -106,7 +106,7 @@
       "id": "fife-aberdour-castle",
       "name": "Aberdour Castle",
       "built": 1200,
-      "yearDisplay": "1200",
+      "yearDisplay": "1200–1635",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -269,15 +269,15 @@
     {
       "id": "fife-balcarres-house",
       "name": "Balcarres House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1595,
+      "yearDisplay": "1595",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.229302,
       "lng": -2.849861,
       "location": "Fife, Scotland",
@@ -289,15 +289,15 @@
     {
       "id": "fife-balgonie-castle",
       "name": "Balgonie Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1360,
+      "yearDisplay": "1360s",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.193857,
       "lng": -3.109465,
       "location": "Fife, Scotland",
@@ -330,15 +330,15 @@
       "id": "fife-broomhall",
       "name": "Broomhall",
       "aliases": "Broomhall House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1702,
+      "yearDisplay": "1702",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.03713,
       "lng": -3.48323,
       "location": "Fife, Scotland",
@@ -371,15 +371,15 @@
     {
       "id": "fife-chapel-and-family-vaults-donibristle-house",
       "name": "Chapel and Family Vaults, Donibristle House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1720,
+      "yearDisplay": "1700–1720",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.030528,
       "lng": -3.352307,
       "location": "Fife, Scotland",
@@ -411,15 +411,15 @@
     {
       "id": "fife-crawford-priory",
       "name": "Crawford Priory",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1758,
+      "yearDisplay": "1758",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.2894,
       "lng": -3.05569,
       "location": "Fife, Scotland",
@@ -431,8 +431,8 @@
     {
       "id": "fife-culross-palace",
       "name": "Culross Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1611,
+      "yearDisplay": "1597–1611",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -440,7 +440,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.055732,
       "lng": -3.631067,
       "location": "Fife, Scotland",
@@ -492,15 +492,15 @@
     {
       "id": "fife-dunfermline-palace",
       "name": "Dunfermline Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.0695,
       "lng": -3.46461,
       "location": "Fife, Scotland",
@@ -674,15 +674,15 @@
     {
       "id": "fife-inchcolm-abbey",
       "name": "Inchcolm Abbey",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1147,
+      "yearDisplay": "1147",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.030011,
       "lng": -3.301707,
       "location": "Fife, Scotland",
@@ -694,15 +694,15 @@
     {
       "id": "fife-knockhill-racing-circuit",
       "name": "Knockhill Racing Circuit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1974,
+      "yearDisplay": "1974",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 56.128861,
       "lng": -3.503508,
       "location": "Fife, Scotland",
@@ -815,15 +815,15 @@
     {
       "id": "fife-myres-castle",
       "name": "Myres Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1530,
+      "yearDisplay": "1530",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.2852,
       "lng": -3.22648,
       "location": "Fife, Scotland",
@@ -956,15 +956,15 @@
     {
       "id": "fife-st-salvator-s-chapel",
       "name": "St Salvator's Chapel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.3414,
       "lng": -2.79429,
       "location": "Fife, Scotland",

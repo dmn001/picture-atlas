@@ -346,15 +346,15 @@
     {
       "id": "maine-bailey-island-bridge",
       "name": "Bailey Island Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1926,
+      "yearDisplay": "1926",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 43.749389,
       "lng": -69.9885,
       "location": "Maine, Northeast",
@@ -366,8 +366,8 @@
     {
       "id": "maine-bowdoin",
       "name": "Bowdoin",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1921,
+      "yearDisplay": "1921",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -375,7 +375,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 44.386667,
       "lng": -68.796667,
       "location": "Maine, Northeast",
@@ -426,15 +426,15 @@
     {
       "id": "maine-fort-halifax",
       "name": "Fort Halifax",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1755,
+      "yearDisplay": "1754–1755",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "colonial",
       "lat": 44.5397,
       "lng": -69.6299,
       "location": "Maine, Northeast",
@@ -486,15 +486,15 @@
     {
       "id": "maine-fort-william-and-mary",
       "name": "Fort William and Mary",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1650,
+      "yearDisplay": "17th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "colonial",
       "lat": 43.071319,
       "lng": -70.710206,
       "location": "Maine, Northeast",
@@ -526,8 +526,8 @@
     {
       "id": "maine-lewis-r-french",
       "name": "Lewis R. French",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1871,
+      "yearDisplay": "1871",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -547,8 +547,8 @@
     {
       "id": "maine-mount-hope-cemetery",
       "name": "Mount Hope Cemetery",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1834,
+      "yearDisplay": "1834",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -587,15 +587,15 @@
     {
       "id": "maine-norridgewock",
       "name": "Norridgewock",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1625,
+      "yearDisplay": "1625",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "colonial",
       "lat": 44.767,
       "lng": -69.8833,
       "location": "Maine, Northeast",
@@ -628,15 +628,15 @@
     {
       "id": "maine-portland-exposition-building",
       "name": "Portland Exposition Building",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1915,
+      "yearDisplay": "1915",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 43.6564,
       "lng": -70.2773,
       "location": "Maine, Northeast",
@@ -669,8 +669,8 @@
     {
       "id": "maine-stephen-taber",
       "name": "Stephen Taber",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1871,
+      "yearDisplay": "1871",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -690,15 +690,15 @@
     {
       "id": "maine-wadsworth-longfellow-house",
       "name": "Wadsworth-Longfellow House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1786,
+      "yearDisplay": "1785–1786",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "colonial",
       "lat": 43.6569,
       "lng": -70.2602,
       "location": "Maine, Northeast",

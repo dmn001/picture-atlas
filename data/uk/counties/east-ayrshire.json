@@ -571,15 +571,15 @@
     {
       "id": "east-ayrshire-loudoun-castle-theme-park",
       "name": "Loudoun Castle (theme park)",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1995,
+      "yearDisplay": "1995",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 55.61061,
       "lng": -4.37279,
       "location": "East Ayrshire, Scotland",
@@ -673,15 +673,15 @@
     {
       "id": "east-ayrshire-rowallan-castle",
       "name": "Rowallan Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.65,
       "lng": -4.488639,
       "location": "East Ayrshire, Scotland",

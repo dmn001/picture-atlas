@@ -124,8 +124,8 @@
     {
       "id": "newfoundland-and-labrador-cathedral-of-st-john-the-baptist",
       "name": "Cathedral of St. John the Baptist",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1885,
+      "yearDisplay": "1885",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -144,8 +144,8 @@
     {
       "id": "newfoundland-and-labrador-l-anse-aux-meadows",
       "name": "L'Anse aux Meadows",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1000,
+      "yearDisplay": "c. 1000",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -153,7 +153,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 51.595267,
       "lng": -55.531222,
       "location": "Newfoundland and Labrador, Atlantic Canada",

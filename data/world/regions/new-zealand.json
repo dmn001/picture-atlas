@@ -124,15 +124,15 @@
       "id": "new-zealand-bruce-mclaren-motorsport-park",
       "name": "Bruce McLaren Motorsport Park",
       "aliases": "Taupo International Motorsport Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2006,
+      "yearDisplay": "2006",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -38.665556,
       "lng": 176.144167,
       "location": "New Zealand, Oceania",
@@ -144,15 +144,15 @@
     {
       "id": "new-zealand-cardboard-cathedral",
       "name": "Cardboard Cathedral",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2013,
+      "yearDisplay": "2013",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -43.5324,
       "lng": 172.643,
       "location": "New Zealand, Oceania",
@@ -164,15 +164,15 @@
     {
       "id": "new-zealand-cardrona-bra-fence",
       "name": "Cardrona Bra Fence",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1999,
+      "yearDisplay": "1999",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -44.860432,
       "lng": 169.022169,
       "location": "New Zealand, Oceania",
@@ -184,8 +184,8 @@
     {
       "id": "new-zealand-christchurch-town-hall",
       "name": "Christchurch Town Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1972,
+      "yearDisplay": "1972",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -193,7 +193,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -43.527,
       "lng": 172.635,
       "location": "New Zealand, Oceania",
@@ -223,15 +223,15 @@
     {
       "id": "new-zealand-linwood-islamic-centre",
       "name": "Linwood Islamic Centre",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2018,
+      "yearDisplay": "2018",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -43.532389,
       "lng": 172.6725,
       "location": "New Zealand, Oceania",
@@ -304,15 +304,15 @@
     {
       "id": "new-zealand-spark-arena",
       "name": "Spark Arena",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2007,
+      "yearDisplay": "2007",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -36.8472,
       "lng": 174.777,
       "location": "New Zealand, Oceania",
@@ -1975,8 +1975,8 @@
     {
       "id": "new-zealand-wellington-regional-stadium",
       "name": "Wellington Regional Stadium",
-      "built": 1998,
-      "yearDisplay": "1998",
+      "built": 2000,
+      "yearDisplay": "1998–2000",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -1995,8 +1995,8 @@
     {
       "id": "new-zealand-waikato-stadium",
       "name": "Waikato Stadium",
-      "built": 2000,
-      "yearDisplay": "2000",
+      "built": 2002,
+      "yearDisplay": "2002",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -2035,8 +2035,8 @@
     {
       "id": "new-zealand-forsyth-barr-stadium",
       "name": "Forsyth Barr Stadium",
-      "built": 2009,
-      "yearDisplay": "2009",
+      "built": 2011,
+      "yearDisplay": "2009–2011",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

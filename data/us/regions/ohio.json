@@ -65,8 +65,8 @@
     {
       "id": "ohio-cincinnati-music-hall",
       "name": "Cincinnati Music Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1878,
+      "yearDisplay": "1878",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -167,15 +167,15 @@
     {
       "id": "ohio-leveque-tower",
       "name": "LeVeque Tower",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1927,
+      "yearDisplay": "1927",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 39.962375,
       "lng": -83.002087,
       "location": "Ohio, Midwest",
@@ -187,15 +187,15 @@
     {
       "id": "ohio-mid-ohio-sports-car-course",
       "name": "Mid-Ohio Sports Car Course",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1962,
+      "yearDisplay": "1962",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 40.6893,
       "lng": -82.6364,
       "location": "Ohio, Midwest",
@@ -207,15 +207,15 @@
     {
       "id": "ohio-newark-earthworks",
       "name": "Newark Earthworks",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -100,
+      "yearDisplay": "100 BC",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "ancient",
       "lat": 40.042167,
       "lng": -82.430111,
       "location": "Ohio, Midwest",
@@ -227,8 +227,8 @@
     {
       "id": "ohio-ohio-statehouse",
       "name": "Ohio Statehouse",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1861,
+      "yearDisplay": "1839–1861",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -247,15 +247,15 @@
     {
       "id": "ohio-perry-s-victory-and-international-peace-memorial",
       "name": "Perry's Victory and International Peace Memorial",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1936,
+      "yearDisplay": "1936",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 41.6542,
       "lng": -82.8114,
       "location": "Ohio, Midwest",
@@ -267,15 +267,15 @@
     {
       "id": "ohio-progressive-field",
       "name": "Progressive Field",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1994,
+      "yearDisplay": "1994",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 41.495833,
       "lng": -81.685278,
       "location": "Ohio, Midwest",
@@ -308,8 +308,8 @@
     {
       "id": "ohio-spring-grove-cemetery",
       "name": "Spring Grove Cemetery",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1845,
+      "yearDisplay": "1845",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -328,8 +328,8 @@
     {
       "id": "ohio-uss-cod",
       "name": "USS Cod",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1942,
+      "yearDisplay": "1942",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -337,7 +337,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 41.510083,
       "lng": -81.691583,
       "location": "Ohio, Midwest",
@@ -349,8 +349,8 @@
     {
       "id": "ohio-wright-cycle-company",
       "name": "Wright Cycle Company",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1895,
+      "yearDisplay": "1895",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -758,8 +758,8 @@
     {
       "id": "ohio-terminal-tower",
       "name": "Terminal Tower",
-      "built": 1928,
-      "yearDisplay": "1928",
+      "built": 1930,
+      "yearDisplay": "1930",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

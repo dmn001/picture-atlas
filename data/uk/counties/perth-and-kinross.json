@@ -326,15 +326,15 @@
     {
       "id": "perth-and-kinross-black-castle-of-moulin",
       "name": "Black Castle of Moulin",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1326,
+      "yearDisplay": "1326",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.71,
       "lng": -3.7214,
       "location": "Perth and Kinross, Scotland",
@@ -346,15 +346,15 @@
     {
       "id": "perth-and-kinross-carpow-roman-fort",
       "name": "Carpow Roman Fort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 210,
+      "yearDisplay": "210",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 56.345635,
       "lng": -3.283089,
       "location": "Perth and Kinross, Scotland",
@@ -387,15 +387,15 @@
       "id": "perth-and-kinross-castra-pinnata",
       "name": "Castra Pinnata",
       "aliases": "Inchtuthil",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 50,
+      "yearDisplay": "1st century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 56.541,
       "lng": -3.424,
       "location": "Perth and Kinross, Scotland",
@@ -488,15 +488,15 @@
     {
       "id": "perth-and-kinross-gleneagles-hotel",
       "name": "Gleneagles Hotel",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1924,
+      "yearDisplay": "1924",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 56.283064,
       "lng": -3.751377,
       "location": "Perth and Kinross, Scotland",
@@ -508,8 +508,8 @@
     {
       "id": "perth-and-kinross-hm-prison-perth",
       "name": "HM Prison Perth",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1840,
+      "yearDisplay": "1840",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -526,15 +526,15 @@
     {
       "id": "perth-and-kinross-huntingtower-castle",
       "name": "Huntingtower Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.4094,
       "lng": -3.4883,
       "location": "Perth and Kinross, Scotland",
@@ -546,8 +546,8 @@
     {
       "id": "perth-and-kinross-killiechassie-house",
       "name": "Killiechassie House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1865,
+      "yearDisplay": "1865",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -645,15 +645,15 @@
     {
       "id": "perth-and-kinross-methven-castle",
       "name": "Methven Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1664,
+      "yearDisplay": "1664",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.4168,
       "lng": -3.5549,
       "location": "Perth and Kinross, Scotland",
@@ -725,15 +725,15 @@
     {
       "id": "perth-and-kinross-scone-palace",
       "name": "Scone Palace",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1808,
+      "yearDisplay": "1808",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.422606,
       "lng": -3.438143,
       "location": "Perth and Kinross, Scotland",

@@ -206,15 +206,15 @@
     {
       "id": "falkirk-blackness-castle",
       "name": "Blackness Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1440,
+      "yearDisplay": "1440s",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.006111,
       "lng": -3.516111,
       "location": "Falkirk, Scotland",
@@ -226,8 +226,8 @@
     {
       "id": "falkirk-callendar-house",
       "name": "Callendar House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1877,
+      "yearDisplay": "1877",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -345,15 +345,15 @@
     {
       "id": "falkirk-kinneil-house",
       "name": "Kinneil House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1677,
+      "yearDisplay": "1677",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.0071,
       "lng": -3.6342,
       "location": "Falkirk, Scotland",

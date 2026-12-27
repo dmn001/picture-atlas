@@ -288,15 +288,15 @@
     {
       "id": "orkney-islands-barnhouse-settlement",
       "name": "Barnhouse Settlement",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3000,
+      "yearDisplay": "c. 3000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.995833,
       "lng": -3.206835,
       "location": "Orkney Islands, Scotland",
@@ -389,15 +389,15 @@
     {
       "id": "orkney-islands-cuween-hill-chambered-cairn",
       "name": "Cuween Hill Chambered Cairn",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3000,
+      "yearDisplay": "c. 3000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.9975,
       "lng": -3.108333,
       "location": "Orkney Islands, Scotland",
@@ -510,15 +510,15 @@
     {
       "id": "orkney-islands-links-of-noltland",
       "name": "Links of Noltland",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3300,
+      "yearDisplay": "c. 3300 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 59.3228,
       "lng": -3.0,
       "location": "Orkney Islands, Scotland",
@@ -571,15 +571,15 @@
     {
       "id": "orkney-islands-maes-howe",
       "name": "Maes Howe",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2800,
+      "yearDisplay": "c. 2800 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.9966,
       "lng": -3.1882,
       "location": "Orkney Islands, Scotland",
@@ -591,15 +591,15 @@
     {
       "id": "orkney-islands-midhowe-chambered-cairn",
       "name": "Midhowe Chambered Cairn",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3500,
+      "yearDisplay": "c. 3500 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 59.15655,
       "lng": -3.09916,
       "location": "Orkney Islands, Scotland",
@@ -730,8 +730,8 @@
     {
       "id": "orkney-islands-ring-of-brodgar",
       "name": "Ring of Brodgar",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2250,
+      "yearDisplay": "c. 2250 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -739,7 +739,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 59.001482,
       "lng": -3.229723,
       "location": "Orkney Islands, Scotland",
@@ -792,15 +792,15 @@
     {
       "id": "orkney-islands-skaill-house",
       "name": "Skaill House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1620,
+      "yearDisplay": "1620",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 59.0476,
       "lng": -3.33655,
       "location": "Orkney Islands, Scotland",
@@ -876,15 +876,15 @@
       "id": "orkney-islands-stones-of-stenness",
       "name": "Stones of Stenness",
       "aliases": "Standing Stones of Stenness",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3100,
+      "yearDisplay": "c. 3100 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.993889,
       "lng": -3.208056,
       "location": "Orkney Islands, Scotland",
@@ -936,15 +936,15 @@
     {
       "id": "orkney-islands-unstan-chambered-cairn",
       "name": "Unstan Chambered Cairn",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -3100,
+      "yearDisplay": "c. 3100 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 58.986667,
       "lng": -3.249444,
       "location": "Orkney Islands, Scotland",

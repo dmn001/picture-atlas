@@ -84,15 +84,15 @@
       "id": "ceuta-royal-walls",
       "name": "Royal Walls",
       "aliases": "Royal Walls of Ceuta",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "18th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 35.888611,
       "lng": -5.318889,
       "location": "Ceuta, Southern Spain",

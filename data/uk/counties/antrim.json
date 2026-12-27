@@ -247,15 +247,15 @@
     {
       "id": "antrim-carrickfergus-castle",
       "name": "Carrickfergus Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1177,
+      "yearDisplay": "1177",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 54.7133,
       "lng": -5.80645,
       "location": "Antrim, Northern Ireland",
@@ -267,15 +267,15 @@
     {
       "id": "antrim-clady-circuit",
       "name": "Clady Circuit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1922,
+      "yearDisplay": "1922",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 54.6642,
       "lng": -6.10639,
       "location": "Antrim, Northern Ireland",
@@ -308,15 +308,15 @@
     {
       "id": "antrim-dundrod-circuit",
       "name": "Dundrod Circuit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "1950",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 54.5808,
       "lng": -6.08472,
       "location": "Antrim, Northern Ireland",
@@ -328,15 +328,15 @@
     {
       "id": "antrim-dunluce-castle",
       "name": "Dunluce Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1200,
+      "yearDisplay": "1200",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.211389,
       "lng": -6.579167,
       "location": "Antrim, Northern Ireland",

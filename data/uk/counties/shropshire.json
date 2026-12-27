@@ -65,8 +65,8 @@
     {
       "id": "shropshire-ludlow-castle",
       "name": "Ludlow Castle",
-      "built": 1066,
-      "yearDisplay": "1066",
+      "built": 1085,
+      "yearDisplay": "1066–1085",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -186,8 +186,8 @@
     {
       "id": "shropshire-stokesay-castle",
       "name": "Stokesay Castle",
-      "built": 1285,
-      "yearDisplay": "1285",
+      "built": 1294,
+      "yearDisplay": "1285–1294",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -308,8 +308,8 @@
     {
       "id": "shropshire-the-iron-bridge",
       "name": "The Iron Bridge",
-      "built": 1779,
-      "yearDisplay": "1779",
+      "built": 1781,
+      "yearDisplay": "1781",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -431,8 +431,8 @@
     {
       "id": "shropshire-benthall-hall",
       "name": "Benthall Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1580,
+      "yearDisplay": "1580",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -440,7 +440,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.6206,
       "lng": -2.5067,
       "location": "Shropshire, England",
@@ -593,15 +593,15 @@
     {
       "id": "shropshire-kinlet-hall",
       "name": "Kinlet Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1727,
+      "yearDisplay": "1727",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.4278,
       "lng": -2.4303,
       "location": "Shropshire, England",
@@ -673,15 +673,15 @@
     {
       "id": "shropshire-montgomery-canal",
       "name": "Montgomery Canal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1821,
+      "yearDisplay": "1821",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.821,
       "lng": -3.0,
       "location": "Shropshire, England",
@@ -775,15 +775,15 @@
     {
       "id": "shropshire-old-oswestry",
       "name": "Old Oswestry",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -750,
+      "yearDisplay": "8th century BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 52.872,
       "lng": -3.0478,
       "location": "Shropshire, England",
@@ -795,15 +795,15 @@
     {
       "id": "shropshire-park-hall",
       "name": "Park Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1993,
+      "yearDisplay": "1993",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.8759,
       "lng": -3.02631,
       "location": "Shropshire, England",
@@ -855,15 +855,15 @@
     {
       "id": "shropshire-rowton-castle",
       "name": "Rowton Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1650,
+      "yearDisplay": "17th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.7087,
       "lng": -2.92068,
       "location": "Shropshire, England",
@@ -915,8 +915,8 @@
     {
       "id": "shropshire-stokesay-court",
       "name": "Stokesay Court",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1895,
+      "yearDisplay": "1889–1895",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

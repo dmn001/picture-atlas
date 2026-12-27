@@ -65,15 +65,15 @@
     {
       "id": "marshall-is-baet-ul-ahad-mosque",
       "name": "Baet-Ul-Ahad Mosque",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2012,
+      "yearDisplay": "2012",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 7.107833,
       "lng": 171.374167,
       "location": "Marshall Is., Oceania",
@@ -106,8 +106,8 @@
     {
       "id": "marshall-is-debrum-house",
       "name": "Debrum House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1888,
+      "yearDisplay": "1888",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

@@ -65,8 +65,8 @@
     {
       "id": "micronesia-catholic-belltower",
       "name": "Catholic Belltower",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1909,
+      "yearDisplay": "1909",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -85,8 +85,8 @@
     {
       "id": "micronesia-fauba-archaeological-site",
       "name": "Fauba Archaeological Site",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1810,
+      "yearDisplay": "1810",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -105,8 +105,8 @@
     {
       "id": "micronesia-immaculate-heart-of-mary-cathedral",
       "name": "Immaculate Heart of Mary Cathedral",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1915,
+      "yearDisplay": "1915",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -166,8 +166,8 @@
     {
       "id": "micronesia-nan-madol",
       "name": "Nan Madol",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1180,
+      "yearDisplay": "c. 1180",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -175,7 +175,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 6.841944,
       "lng": 158.332222,
       "location": "Micronesia, Oceania",

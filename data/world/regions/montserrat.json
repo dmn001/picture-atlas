@@ -105,15 +105,15 @@
     {
       "id": "montserrat-st-patrick-s-church-lookout",
       "name": "St. Patrick's Church, Lookout",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2009,
+      "yearDisplay": "2009",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 16.788622,
       "lng": -62.187988,
       "location": "Montserrat, North America",

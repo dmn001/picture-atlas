@@ -65,8 +65,8 @@
     {
       "id": "utah-bonneville-speedway",
       "name": "Bonneville Speedway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1911,
+      "yearDisplay": "1911",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -74,7 +74,7 @@
         "historic",
         "attraction"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 40.7625,
       "lng": -113.895556,
       "location": "Utah, West",
@@ -86,8 +86,8 @@
     {
       "id": "utah-cove-fort",
       "name": "Cove Fort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1867,
+      "yearDisplay": "1867",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -146,8 +146,8 @@
     {
       "id": "utah-fort-douglas",
       "name": "Fort Douglas",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1862,
+      "yearDisplay": "1862",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -166,15 +166,15 @@
     {
       "id": "utah-lavell-edwards-stadium",
       "name": "LaVell Edwards Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1964,
+      "yearDisplay": "1964",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 40.2575,
       "lng": -111.654444,
       "location": "Utah, West",
@@ -186,15 +186,15 @@
     {
       "id": "utah-maverik-center",
       "name": "Maverik Center",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1997,
+      "yearDisplay": "1997",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 40.702722,
       "lng": -111.950417,
       "location": "Utah, West",
@@ -246,8 +246,8 @@
     {
       "id": "utah-temple-square",
       "name": "Temple Square",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1853,
+      "yearDisplay": "1853",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -266,15 +266,15 @@
     {
       "id": "utah-utah-olympic-oval",
       "name": "Utah Olympic Oval",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2001,
+      "yearDisplay": "2001",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "frontier",
+      "era": "modern",
       "lat": 40.647778,
       "lng": -112.008889,
       "location": "Utah, West",
@@ -1004,8 +1004,8 @@
     {
       "id": "utah-america-first-field",
       "name": "America First Field",
-      "built": 2005,
-      "yearDisplay": "2005",
+      "built": 2008,
+      "yearDisplay": "2008",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",

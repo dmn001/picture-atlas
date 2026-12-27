@@ -369,15 +369,15 @@
     {
       "id": "north-ayrshire-glengarnock-castle",
       "name": "Glengarnock Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.7799,
       "lng": -4.69583,
       "location": "North Ayrshire, Scotland",
@@ -649,15 +649,15 @@
     {
       "id": "north-ayrshire-portencross-castle",
       "name": "Portencross Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 55.6994,
       "lng": -4.90495,
       "location": "North Ayrshire, Scotland",

@@ -86,8 +86,8 @@
     {
       "id": "falkland-is-bodie-creek-suspension-bridge",
       "name": "Bodie Creek Suspension Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1925,
+      "yearDisplay": "1925",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -104,8 +104,8 @@
     {
       "id": "falkland-is-christ-church-cathedral",
       "name": "Christ Church Cathedral",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1892,
+      "yearDisplay": "1892",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -124,8 +124,8 @@
     {
       "id": "falkland-is-st-mary-s-church-falkland-islands",
       "name": "St. Mary's Church, Falkland Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1899,
+      "yearDisplay": "1899",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

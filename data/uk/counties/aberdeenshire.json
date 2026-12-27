@@ -142,7 +142,7 @@
       "id": "aberdeenshire-dunnottar-castle",
       "name": "Dunnottar Castle",
       "built": 1400,
-      "yearDisplay": "1400",
+      "yearDisplay": "1400–1600",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
@@ -223,8 +223,8 @@
     {
       "id": "aberdeenshire-tolquhon-castle",
       "name": "Tolquhon Castle",
-      "built": 1584,
-      "yearDisplay": "1584",
+      "built": 1589,
+      "yearDisplay": "1584–1589",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -366,15 +366,15 @@
     {
       "id": "aberdeenshire-balbridie",
       "name": "Balbridie",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -4000,
+      "yearDisplay": "4000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 57.053536,
       "lng": -2.441476,
       "location": "Aberdeenshire, Scotland",
@@ -386,15 +386,15 @@
     {
       "id": "aberdeenshire-balquhain-castle",
       "name": "Balquhain Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.3022,
       "lng": -2.44709,
       "location": "Aberdeenshire, Scotland",
@@ -406,15 +406,15 @@
     {
       "id": "aberdeenshire-banff-castle",
       "name": "Banff Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.66652,
       "lng": -2.522505,
       "location": "Aberdeenshire, Scotland",
@@ -446,15 +446,15 @@
     {
       "id": "aberdeenshire-castle-forbes",
       "name": "Castle Forbes",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1815,
+      "yearDisplay": "1815",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 57.2613,
       "lng": -2.62913,
       "location": "Aberdeenshire, Scotland",
@@ -507,15 +507,15 @@
     {
       "id": "aberdeenshire-craigston-castle",
       "name": "Craigston Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1607,
+      "yearDisplay": "1607",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 57.5846,
       "lng": -2.3993,
       "location": "Aberdeenshire, Scotland",
@@ -527,15 +527,15 @@
     {
       "id": "aberdeenshire-drum-castle",
       "name": "Drum Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.095,
       "lng": -2.338,
       "location": "Aberdeenshire, Scotland",
@@ -547,15 +547,15 @@
     {
       "id": "aberdeenshire-drumtochty-castle",
       "name": "Drumtochty Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1812,
+      "yearDisplay": "1812",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 56.910772,
       "lng": -2.49454,
       "location": "Aberdeenshire, Scotland",
@@ -567,15 +567,15 @@
     {
       "id": "aberdeenshire-dundarg-castle",
       "name": "Dundarg Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.6733,
       "lng": -2.178,
       "location": "Aberdeenshire, Scotland",
@@ -608,15 +608,15 @@
     {
       "id": "aberdeenshire-eden-castle",
       "name": "Eden Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.618,
       "lng": -2.50733,
       "location": "Aberdeenshire, Scotland",
@@ -628,15 +628,15 @@
     {
       "id": "aberdeenshire-fetteresso-castle",
       "name": "Fetteresso Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1350,
+      "yearDisplay": "14th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 56.9604,
       "lng": -2.26035,
       "location": "Aberdeenshire, Scotland",
@@ -668,15 +668,15 @@
     {
       "id": "aberdeenshire-haddo-house",
       "name": "Haddo House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1732,
+      "yearDisplay": "1732",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 57.40297,
       "lng": -2.22041,
       "location": "Aberdeenshire, Scotland",
@@ -708,15 +708,15 @@
     {
       "id": "aberdeenshire-huntly-castle",
       "name": "Huntly Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1150,
+      "yearDisplay": "12th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.454881,
       "lng": -2.781169,
       "location": "Aberdeenshire, Scotland",
@@ -728,15 +728,15 @@
     {
       "id": "aberdeenshire-invercauld-castle",
       "name": "Invercauld Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.0156,
       "lng": -3.36191,
       "location": "Aberdeenshire, Scotland",
@@ -748,15 +748,15 @@
     {
       "id": "aberdeenshire-inverugie-castle",
       "name": "Inverugie Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th–17th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.5248,
       "lng": -1.83108,
       "location": "Aberdeenshire, Scotland",
@@ -768,15 +768,15 @@
     {
       "id": "aberdeenshire-kildrummy-castle",
       "name": "Kildrummy Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.234811,
       "lng": -2.904631,
       "location": "Aberdeenshire, Scotland",
@@ -808,15 +808,15 @@
     {
       "id": "aberdeenshire-leith-hall",
       "name": "Leith Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1650,
+      "yearDisplay": "1650",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 57.3563,
       "lng": -2.76475,
       "location": "Aberdeenshire, Scotland",
@@ -828,15 +828,15 @@
     {
       "id": "aberdeenshire-leslie-castle",
       "name": "Leslie Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1661,
+      "yearDisplay": "1661",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 57.3124,
       "lng": -2.66626,
       "location": "Aberdeenshire, Scotland",
@@ -848,15 +848,15 @@
     {
       "id": "aberdeenshire-lickleyhead-castle",
       "name": "Lickleyhead Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1600,
+      "yearDisplay": "c. 1600",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.302,
       "lng": -2.62027,
       "location": "Aberdeenshire, Scotland",
@@ -888,15 +888,15 @@
     {
       "id": "aberdeenshire-pitsligo-castle",
       "name": "Pitsligo Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1450,
+      "yearDisplay": "15th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.692289,
       "lng": -2.106861,
       "location": "Aberdeenshire, Scotland",
@@ -948,15 +948,15 @@
     {
       "id": "aberdeenshire-tomnaverie-stone-circle",
       "name": "Tomnaverie, stone circle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -2500,
+      "yearDisplay": "c. 2500 BC",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 57.119411,
       "lng": -2.849554,
       "location": "Aberdeenshire, Scotland",
@@ -968,15 +968,15 @@
     {
       "id": "aberdeenshire-towie-barclay-castle",
       "name": "Towie Barclay Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1593,
+      "yearDisplay": "1593",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 57.485,
       "lng": -2.428,
       "location": "Aberdeenshire, Scotland",

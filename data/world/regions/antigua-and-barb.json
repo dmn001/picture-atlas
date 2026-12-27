@@ -86,8 +86,8 @@
       "id": "antigua-and-barb-fort-james",
       "name": "Fort James",
       "aliases": "Fort James, Antigua and Barbuda",
-      "built": 1706,
-      "yearDisplay": "1706",
+      "built": 1739,
+      "yearDisplay": "1706–1739",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -187,15 +187,15 @@
     {
       "id": "antigua-and-barb-coolidge-cricket-ground",
       "name": "Coolidge Cricket Ground",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 2004,
+      "yearDisplay": "2004",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.141,
       "lng": -61.7948,
       "location": "Antigua and Barb., North America",
@@ -207,15 +207,15 @@
     {
       "id": "antigua-and-barb-fort-berkeley",
       "name": "Fort Berkeley",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1704,
+      "yearDisplay": "1704",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 17.004444,
       "lng": -61.763333,
       "location": "Antigua and Barb., North America",
@@ -247,8 +247,8 @@
     {
       "id": "antigua-and-barb-nelson-s-dockyard",
       "name": "Nelson's Dockyard",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "18th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -256,7 +256,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 17.008333,
       "lng": -61.764444,
       "location": "Antigua and Barb., North America",

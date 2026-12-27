@@ -211,8 +211,8 @@
     {
       "id": "mexico-national-palace",
       "name": "National Palace",
-      "built": 1522,
-      "yearDisplay": "1522",
+      "built": 1563,
+      "yearDisplay": "1522–1563",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -357,8 +357,8 @@
     {
       "id": "mexico-aqueduct-of-padre-tembleque",
       "name": "Aqueduct of Padre Tembleque",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1570,
+      "yearDisplay": "1553–1570",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -366,7 +366,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 19.836389,
       "lng": -98.662222,
       "location": "Mexico, North America",
@@ -398,8 +398,8 @@
     {
       "id": "mexico-calakmul",
       "name": "Calakmul",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -400,
+      "yearDisplay": "400–250 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -407,7 +407,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 18.105,
       "lng": -89.810556,
       "location": "Mexico, North America",
@@ -419,15 +419,15 @@
     {
       "id": "mexico-calakmul-biosphere-reserve",
       "name": "Calakmul Biosphere Reserve",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1989,
+      "yearDisplay": "1989",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 18.612,
       "lng": -89.548,
       "location": "Mexico, North America",
@@ -439,8 +439,8 @@
     {
       "id": "mexico-casas-grandes",
       "name": "Casas Grandes",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1130,
+      "yearDisplay": "1130",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -448,7 +448,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 30.37583,
       "lng": -107.95556,
       "location": "Mexico, North America",
@@ -500,15 +500,15 @@
     {
       "id": "mexico-cuicuilco",
       "name": "Cuicuilco",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -1000,
+      "yearDisplay": "1000 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 19.301667,
       "lng": -99.181667,
       "location": "Mexico, North America",
@@ -540,8 +540,8 @@
     {
       "id": "mexico-el-taj-n",
       "name": "El Tajín",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 600,
+      "yearDisplay": "600–1200",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -549,7 +549,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 20.448058,
       "lng": -97.378242,
       "location": "Mexico, North America",
@@ -561,8 +561,8 @@
     {
       "id": "mexico-franciscan-missions-in-the-sierra-gorda-of-quer-taro",
       "name": "Franciscan Missions in the Sierra Gorda of Querétaro",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "1750",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -570,7 +570,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 21.203889,
       "lng": -99.463889,
       "location": "Mexico, North America",
@@ -622,15 +622,15 @@
     {
       "id": "mexico-kabah",
       "name": "Kabah",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 650,
+      "yearDisplay": "7th century",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 20.248425,
       "lng": -89.647297,
       "location": "Mexico, North America",
@@ -642,15 +642,15 @@
     {
       "id": "mexico-la-venta",
       "name": "La Venta",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -1200,
+      "yearDisplay": "1200 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 18.105278,
       "lng": -94.031667,
       "location": "Mexico, North America",
@@ -662,8 +662,8 @@
     {
       "id": "mexico-maya-ruins-of-tulum",
       "name": "Maya Ruins of Tulum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1200,
+      "yearDisplay": "1200–1450",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -671,7 +671,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 20.214722,
       "lng": -87.428889,
       "location": "Mexico, North America",
@@ -723,8 +723,8 @@
     {
       "id": "mexico-monasteries-on-the-slopes-of-popocat-petl",
       "name": "Monasteries on the slopes of Popocatépetl",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -732,7 +732,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 18.93472,
       "lng": -98.89778,
       "location": "Mexico, North America",
@@ -744,8 +744,8 @@
     {
       "id": "mexico-monte-alb-n",
       "name": "Monte Albán",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -500,
+      "yearDisplay": "500 BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -753,7 +753,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 17.043889,
       "lng": -96.767778,
       "location": "Mexico, North America",
@@ -785,15 +785,15 @@
     {
       "id": "mexico-nemesio-diez-stadium",
       "name": "Nemesio Diez Stadium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1954,
+      "yearDisplay": "1954",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 19.287286,
       "lng": -99.666794,
       "location": "Mexico, North America",
@@ -823,15 +823,15 @@
     {
       "id": "mexico-pyramid-of-the-moon",
       "name": "Pyramid of the Moon",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 100,
+      "yearDisplay": "100–450",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 19.6996,
       "lng": -98.844,
       "location": "Mexico, North America",
@@ -843,8 +843,8 @@
     {
       "id": "mexico-pyramid-of-the-sun",
       "name": "Pyramid of the Sun",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 200,
+      "yearDisplay": "200",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -852,7 +852,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 19.6925,
       "lng": -98.8438,
       "location": "Mexico, North America",
@@ -926,8 +926,8 @@
     {
       "id": "mexico-senate-of-the-republic",
       "name": "Senate of the Republic",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1824,
+      "yearDisplay": "1824",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -946,8 +946,8 @@
     {
       "id": "mexico-sian-ka-an-biosphere-reserve",
       "name": "Sian Kaʼan Biosphere Reserve",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1986,
+      "yearDisplay": "1986",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -955,7 +955,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 19.383333,
       "lng": -87.791667,
       "location": "Mexico, North America",
@@ -968,8 +968,8 @@
       "id": "mexico-temple-of-kukulcan",
       "name": "Temple of Kukulcan",
       "aliases": "El Castillo, Chichen Itza",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 750,
+      "yearDisplay": "8th–12th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -977,7 +977,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 20.682889,
       "lng": -88.568611,
       "location": "Mexico, North America",
@@ -989,8 +989,8 @@
     {
       "id": "mexico-temple-of-the-inscriptions",
       "name": "Temple of the Inscriptions",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 650,
+      "yearDisplay": "7th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -998,7 +998,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 17.4836,
       "lng": -92.0468,
       "location": "Mexico, North America",
@@ -1051,8 +1051,8 @@
     {
       "id": "mexico-uxmal",
       "name": "Uxmal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 700,
+      "yearDisplay": "700",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -1060,7 +1060,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 20.359444,
       "lng": -89.771389,
       "location": "Mexico, North America",
@@ -1072,8 +1072,8 @@
     {
       "id": "mexico-xochicalco",
       "name": "Xochicalco",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 650,
+      "yearDisplay": "650–900",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -1081,7 +1081,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 18.804306,
       "lng": -99.296639,
       "location": "Mexico, North America",
@@ -1093,15 +1093,15 @@
     {
       "id": "mexico-yaxchilan",
       "name": "Yaxchilan",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 300,
+      "yearDisplay": "300–900",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "ancient",
       "lat": 16.9,
       "lng": -90.966667,
       "location": "Mexico, North America",
@@ -1903,8 +1903,8 @@
     {
       "id": "mexico-torre-ejecutiva-pemex",
       "name": "Torre Ejecutiva Pemex",
-      "built": 1982,
-      "yearDisplay": "1982",
+      "built": 1984,
+      "yearDisplay": "1984",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",

@@ -186,8 +186,8 @@
     {
       "id": "hampshire-odiham-castle",
       "name": "Odiham Castle",
-      "built": 1207,
-      "yearDisplay": "1207",
+      "built": 1214,
+      "yearDisplay": "1207–1214",
       "ruinedYear": null,
       "status": "ruined",
       "category": "castle",
@@ -289,8 +289,8 @@
     {
       "id": "hampshire-hurst-castle",
       "name": "Hurst Castle",
-      "built": 1541,
-      "yearDisplay": "1541",
+      "built": 1544,
+      "yearDisplay": "1541–1544",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -390,15 +390,15 @@
     {
       "id": "hampshire-bargate",
       "name": "Bargate",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1180,
+      "yearDisplay": "1180",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.9027,
       "lng": -1.40413,
       "location": "Hampshire, England",
@@ -410,8 +410,8 @@
     {
       "id": "hampshire-beaulieu-palace-house",
       "name": "Beaulieu Palace House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -419,7 +419,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.82,
       "lng": -1.45,
       "location": "Hampshire, England",
@@ -431,15 +431,15 @@
     {
       "id": "hampshire-bramshill-house",
       "name": "Bramshill House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1612,
+      "yearDisplay": "1612",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.3317,
       "lng": -0.911667,
       "location": "Hampshire, England",
@@ -451,15 +451,15 @@
     {
       "id": "hampshire-broadlands",
       "name": "Broadlands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1780,
+      "yearDisplay": "1780",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.980556,
       "lng": -1.496944,
       "location": "Hampshire, England",
@@ -471,15 +471,15 @@
     {
       "id": "hampshire-calleva-atrebatum",
       "name": "Calleva Atrebatum",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": -50,
+      "yearDisplay": "1st century BC",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 51.3573,
       "lng": -1.0829,
       "location": "Hampshire, England",
@@ -491,8 +491,8 @@
     {
       "id": "hampshire-cathedral-of-st-michael-and-st-george-aldershot",
       "name": "Cathedral of St Michael and St George, Aldershot",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1893,
+      "yearDisplay": "1893",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -551,8 +551,8 @@
     {
       "id": "hampshire-exbury-gardens",
       "name": "Exbury Gardens",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1919,
+      "yearDisplay": "1919",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -560,7 +560,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 50.7986,
       "lng": -1.4005,
       "location": "Hampshire, England",
@@ -572,15 +572,15 @@
     {
       "id": "hampshire-fort-blockhouse",
       "name": "Fort Blockhouse",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1431,
+      "yearDisplay": "1431",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.7897,
       "lng": -1.11338,
       "location": "Hampshire, England",
@@ -592,15 +592,15 @@
     {
       "id": "hampshire-fort-monckton",
       "name": "Fort Monckton",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1790,
+      "yearDisplay": "1779–1790",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.7768,
       "lng": -1.13578,
       "location": "Hampshire, England",
@@ -633,8 +633,8 @@
     {
       "id": "hampshire-hms-victory",
       "name": "HMS Victory",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1765,
+      "yearDisplay": "1765",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -642,7 +642,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.801756,
       "lng": -1.1096,
       "location": "Hampshire, England",
@@ -654,8 +654,8 @@
     {
       "id": "hampshire-hms-warrior",
       "name": "HMS Warrior",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1861,
+      "yearDisplay": "1861",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -675,15 +675,15 @@
     {
       "id": "hampshire-headley-grange",
       "name": "Headley Grange",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1795,
+      "yearDisplay": "1795",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 51.114,
       "lng": -0.8212,
       "location": "Hampshire, England",
@@ -695,8 +695,8 @@
     {
       "id": "hampshire-highclere-castle",
       "name": "Highclere Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1842,
+      "yearDisplay": "1842",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -716,15 +716,15 @@
     {
       "id": "hampshire-hinton-admiral",
       "name": "Hinton Admiral",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1720,
+      "yearDisplay": "1720",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 50.7526,
       "lng": -1.71423,
       "location": "Hampshire, England",
@@ -757,8 +757,8 @@
     {
       "id": "hampshire-mary-rose",
       "name": "Mary Rose",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1512,
+      "yearDisplay": "1512",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -766,7 +766,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.799722,
       "lng": -1.106667,
       "location": "Hampshire, England",
@@ -779,15 +779,15 @@
       "id": "hampshire-portsmouth-garrison-church",
       "name": "Portsmouth Garrison church",
       "aliases": "Domus Dei",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1212,
+      "yearDisplay": "1212",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 50.789,
       "lng": -1.10388,
       "location": "Hampshire, England",
@@ -839,8 +839,8 @@
     {
       "id": "hampshire-ss-shieldhall",
       "name": "SS Shieldhall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1955,
+      "yearDisplay": "1955",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -848,7 +848,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 50.90795,
       "lng": -1.441965,
       "location": "Hampshire, England",
@@ -962,8 +962,8 @@
     {
       "id": "hampshire-the-vyne",
       "name": "The Vyne",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1520,
+      "yearDisplay": "1500–1520",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -971,7 +971,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 51.3069,
       "lng": -1.08833,
       "location": "Hampshire, England",
@@ -983,15 +983,15 @@
     {
       "id": "hampshire-thruxton-circuit",
       "name": "Thruxton Circuit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "1950",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 51.210278,
       "lng": -1.600556,
       "location": "Hampshire, England",
@@ -1045,8 +1045,8 @@
     {
       "id": "hampshire-fort-southwick",
       "name": "Fort Southwick",
-      "built": 1861,
-      "yearDisplay": "1861",
+      "built": 1870,
+      "yearDisplay": "1861–1870",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",

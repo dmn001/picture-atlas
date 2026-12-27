@@ -82,8 +82,8 @@
     {
       "id": "morelos-monasteries-on-the-slopes-of-popocat-petl",
       "name": "Monasteries on the slopes of Popocatépetl",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -91,7 +91,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 18.93472,
       "lng": -98.89778,
       "location": "Morelos, Central Mexico",
@@ -103,8 +103,8 @@
     {
       "id": "morelos-xochicalco",
       "name": "Xochicalco",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 650,
+      "yearDisplay": "650–900",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -112,7 +112,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 18.804306,
       "lng": -99.296639,
       "location": "Morelos, Central Mexico",

@@ -373,8 +373,8 @@
     {
       "id": "west-midlands-belgrade-theatre-coventry",
       "name": "Belgrade Theatre, Coventry",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1958,
+      "yearDisplay": "1958",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -382,7 +382,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.409809,
       "lng": -1.514287,
       "location": "West Midlands, England",
@@ -394,8 +394,8 @@
     {
       "id": "west-midlands-birmingham-back-to-backs",
       "name": "Birmingham Back to Backs",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1840,
+      "yearDisplay": "1840",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -415,15 +415,15 @@
     {
       "id": "west-midlands-birmingham-central-mosque",
       "name": "Birmingham Central Mosque",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1975,
+      "yearDisplay": "1975",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.464778,
       "lng": -1.890611,
       "location": "West Midlands, England",
@@ -515,15 +515,15 @@
     {
       "id": "west-midlands-great-barr-hall",
       "name": "Great Barr Hall",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1750,
+      "yearDisplay": "18th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.556283,
       "lng": -1.920961,
       "location": "West Midlands, England",
@@ -535,15 +535,15 @@
     {
       "id": "west-midlands-hall-of-memory-birmingham",
       "name": "Hall of Memory, Birmingham",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1925,
+      "yearDisplay": "1925",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.47945,
       "lng": -1.907031,
       "location": "West Midlands, England",
@@ -555,15 +555,15 @@
     {
       "id": "west-midlands-holbeche-house",
       "name": "Holbeche House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1600,
+      "yearDisplay": "1600",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.5122,
       "lng": -2.17132,
       "location": "West Midlands, England",
@@ -595,15 +595,15 @@
     {
       "id": "west-midlands-mothers",
       "name": "Mothers",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1968,
+      "yearDisplay": "1968",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.5238,
       "lng": -1.83772,
       "location": "West Midlands, England",
@@ -615,13 +615,13 @@
     {
       "id": "west-midlands-national-exhibition-centre",
       "name": "National Exhibition Centre",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1976,
+      "yearDisplay": "1976",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.453333,
       "lng": -1.719444,
       "location": "West Midlands, England",
@@ -653,8 +653,8 @@
     {
       "id": "west-midlands-sarehole-mill",
       "name": "Sarehole Mill",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1771,
+      "yearDisplay": "1771",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -662,7 +662,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.4341,
       "lng": -1.85581,
       "location": "West Midlands, England",

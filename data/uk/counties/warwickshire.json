@@ -477,15 +477,15 @@
     {
       "id": "warwickshire-bodymoor-heath-training-ground",
       "name": "Bodymoor Heath Training Ground",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1970,
+      "yearDisplay": "1970s",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "attraction"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 52.5716,
       "lng": -1.7183,
       "location": "Warwickshire, England",
@@ -517,15 +517,15 @@
     {
       "id": "warwickshire-brinklow-castle",
       "name": "Brinklow Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1050,
+      "yearDisplay": "11th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.4114,
       "lng": -1.356,
       "location": "Warwickshire, England",
@@ -557,15 +557,15 @@
     {
       "id": "warwickshire-clopton-bridge",
       "name": "Clopton Bridge",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1484,
+      "yearDisplay": "c. 1484",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.1915,
       "lng": -1.70028,
       "location": "Warwickshire, England",
@@ -619,15 +619,15 @@
     {
       "id": "warwickshire-compton-wynyates",
       "name": "Compton Wynyates",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1481,
+      "yearDisplay": "1481",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.074,
       "lng": -1.51865,
       "location": "Warwickshire, England",
@@ -639,8 +639,8 @@
     {
       "id": "warwickshire-coughton-court",
       "name": "Coughton Court",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -648,7 +648,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.2435,
       "lng": -1.88,
       "location": "Warwickshire, England",
@@ -681,15 +681,15 @@
     {
       "id": "warwickshire-foxcote-house-and-archways",
       "name": "Foxcote House And Archways",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1740,
+      "yearDisplay": "1740",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.0745,
       "lng": -1.71057,
       "location": "Warwickshire, England",
@@ -721,15 +721,15 @@
     {
       "id": "warwickshire-hall-s-croft",
       "name": "Hall's Croft",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1613,
+      "yearDisplay": "1613",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "georgian",
       "lat": 52.1886,
       "lng": -1.70866,
       "location": "Warwickshire, England",
@@ -741,15 +741,15 @@
     {
       "id": "warwickshire-hartshill-castle",
       "name": "Hartshill Castle",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1125,
+      "yearDisplay": "1125",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.5458,
       "lng": -1.52155,
       "location": "Warwickshire, England",
@@ -781,15 +781,15 @@
     {
       "id": "warwickshire-lunt-roman-fort",
       "name": "Lunt Roman Fort",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 60,
+      "yearDisplay": "c. 60",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 52.3735,
       "lng": -1.49601,
       "location": "Warwickshire, England",
@@ -924,8 +924,8 @@
     {
       "id": "warwickshire-packwood-house",
       "name": "Packwood House",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -933,7 +933,7 @@
         "historic",
         "attraction"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.3475,
       "lng": -1.74639,
       "location": "Warwickshire, England",
@@ -1006,15 +1006,15 @@
     {
       "id": "warwickshire-shakespeare-s-new-place",
       "name": "Shakespeare's New Place",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1483,
+      "yearDisplay": "1483",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "medieval",
       "lat": 52.1911,
       "lng": -1.70739,
       "location": "Warwickshire, England",
@@ -1107,15 +1107,15 @@
     {
       "id": "warwickshire-tripontium",
       "name": "Tripontium",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 50,
+      "yearDisplay": "50",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
       "themes": [
         "historic"
       ],
-      "era": "victorian",
+      "era": "ancient",
       "lat": 52.4107,
       "lng": -1.21579,
       "location": "Warwickshire, England",

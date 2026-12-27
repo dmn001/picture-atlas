@@ -55,7 +55,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=69" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=70" />
 </head>
 <body>
   <div id="appShell" class="app-shell">
@@ -248,21 +248,21 @@
         <svg id="historyLines" class="frame-lines" aria-hidden="true"></svg>
         <button id="historyPlace" class="history-place" type="button"></button>
         <div class="history-foot">
-          <div class="history-top">
-            <button id="historyCloseBtn" class="close-btn history-close" type="button" aria-label="Close" title="Back to the map (Esc)">×</button>
-            <span id="historyWhere" class="history-where" role="status"></span>
-            <strong id="historyYear" class="history-year"></strong>
-            <span id="historyEra" class="history-era"></span>
-            <div id="historyTrack" class="history-chart" role="slider" tabindex="0" aria-label="Year" aria-valuemin="0" aria-valuemax="100" title="Drag to go through time"><svg id="historyChart" preserveAspectRatio="none" aria-hidden="true"></svg><svg id="historyBar" preserveAspectRatio="none" aria-hidden="true"></svg><span id="historyHead" class="history-head"></span></div>
-            <div id="historyScale" class="history-scale" aria-hidden="true"></div>
-            <span id="historyCount" class="history-count"></span>
+          <button id="historyPauseBtn" class="history-play" type="button" data-does="Pause" title="Pause" aria-label="Pause">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="pause" fill="currentColor"><rect x="6" y="5" width="4.2" height="14" rx="1.2" /><rect x="13.8" y="5" width="4.2" height="14" rx="1.2" /></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="play" fill="currentColor"><path d="M8 5.6a1 1 0 0 1 1.5-.9l10 6.4a1 1 0 0 1 0 1.8l-10 6.4A1 1 0 0 1 8 18.4z" /></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="again" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12a7.5 7.5 0 1 1-2.4-5.5" /><path d="M19.8 3.2v4.4h-4.4" /></svg>
+          </button>
+          <div class="history-corner">
+            <button id="historyWorldBtn" class="close-btn hidden" type="button" title="The history of the whole world" aria-label="The history of the whole world"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17M12 3.5c5 5 5 12 0 17M12 3.5c-5 5-5 12 0 17" /></svg></button>
+            <button id="historyCloseBtn" class="close-btn" type="button" aria-label="Close" title="Back to the map (Esc)">×</button>
           </div>
-          <div class="history-base">
-            <div class="history-buttons">
-              <button id="historyPauseBtn" class="action-btn" type="button">Pause</button>
-              <button id="historyWorldBtn" class="action-btn hidden" type="button" title="The history of the whole world">Whole world</button>
-            </div>
-          </div>
+          <span id="historyWhere" class="history-where" role="status"></span>
+          <strong id="historyYear" class="history-year"></strong>
+          <span id="historyEra" class="history-era"></span>
+          <div id="historyTrack" class="history-chart" role="slider" tabindex="0" aria-label="Year" aria-valuemin="0" aria-valuemax="100" title="Drag to go through time"><svg id="historyChart" preserveAspectRatio="none" aria-hidden="true"></svg><svg id="historyBar" preserveAspectRatio="none" aria-hidden="true"></svg><span id="historyHead" class="history-head"></span></div>
+          <div id="historyScale" class="history-scale" aria-hidden="true"></div>
+          <span id="historyCount" class="history-count"></span>
         </div>
       </section>
 
@@ -391,6 +391,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=11"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=96"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=98"></script>
 </body>
 </html>

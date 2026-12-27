@@ -126,15 +126,15 @@
     {
       "id": "bhutan-changangkha-lhakhang",
       "name": "Changangkha Lhakhang",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1250,
+      "yearDisplay": "13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 27.473297,
       "lng": 89.628267,
       "location": "Bhutan, Asia",
@@ -146,15 +146,15 @@
     {
       "id": "bhutan-chorten-kora",
       "name": "Chorten Kora",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1740,
+      "yearDisplay": "1740",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 27.605833,
       "lng": 91.49501,
       "location": "Bhutan, Asia",
@@ -247,15 +247,15 @@
     {
       "id": "bhutan-tashichho-dzong",
       "name": "Tashichho Dzong",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1216,
+      "yearDisplay": "1216",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "medieval",
       "lat": 27.489444,
       "lng": 89.635,
       "location": "Bhutan, Asia",
@@ -267,15 +267,15 @@
     {
       "id": "bhutan-wangdue-phodrang-dzong",
       "name": "Wangdue Phodrang Dzong",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1640,
+      "yearDisplay": "1640",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 27.475,
       "lng": 89.897222,
       "location": "Bhutan, Asia",
@@ -287,15 +287,15 @@
     {
       "id": "bhutan-yagang-lhakhang",
       "name": "Yagang Lhakhang",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1550,
+      "yearDisplay": "16th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 27.657993,
       "lng": 91.191228,
       "location": "Bhutan, Asia",
