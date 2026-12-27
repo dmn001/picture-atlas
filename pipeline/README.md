@@ -101,6 +101,7 @@ After exporting the world atlas, run these scripts:
 - `python scripts/build_sizes.py`. Adds the size of each country and region to the index files, which the scripts above write without it.
 - `python scripts/build_capitals.py`. Capital cities for the quiz, from Natural Earth (`ne_10m_populated_places_simple`, public domain) with a few corrections. Its header says how to run it.
 - `python scripts/build_countries.py --borders ne_10m_admin_0_countries_lakes.geojson`. Collects the facts for the cards of countries. Only needed for new countries, or once a year for the population.
+- `static/png-photos.json` lists the PNG files that are photos, chosen by eye. Play history leaves out all others, as many are maps, plans or logos. After a refresh of the photos new PNG files are simply not in it.
 - `python scripts/build_photos.py`. New places have no stored photo address yet; until then the app asks Wikipedia for each one.
 
 If a famous place is missing, look up its `p31_qids` in the `entities` table: its type is probably not in `P31_CATEGORY_MAP`. Railway stations, rivers, islands and neighbourhoods are left out on purpose. Types that also cover institutions (a university is a "building complex") belong in `BROAD_TYPE_MATCHES` as well.

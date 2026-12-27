@@ -7,6 +7,7 @@
   const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=4", document.currentScript.src);
+  const PNG_PHOTOS_URL = new URL("png-photos.json?v=1", document.currentScript.src);
   const HOVER_QUERY = window.matchMedia("(hover: hover)");
   const TOUCH_QUERY = window.matchMedia("(hover: none) and (pointer: coarse)"); // not by the name of the browser: an iPad says it is a Mac
   // Countries shown by state or province: their atlas and name. Keep in sync with src/index.ts
@@ -5879,7 +5880,22 @@
     return { center: at(middle(view.x), middle(view.y)), zoom: Math.min(own.zoom, zoomFor(view)), padding };
   }
 
-  const canShowInHistory = ({ item }) => /\.jpe?g/i.test(storedPhotos.get(item.id) || "") && !GRIM.test(`${item.name} ${item.condition}`);
+  // Many PNG files are maps, plans or logos. png-photos.json has those that are photos, looked at one by one
+  let pngPhotos = null;
+
+  async function loadPngPhotos() {
+    if (pngPhotos) return;
+    try {
+      pngPhotos = new Set((await fetchJson(PNG_PHOTOS_URL)).map((short) => PhotoAddress.expand(short)));
+    } catch (e) {
+      console.warn("List of PNG photos not loaded:", e); // the show goes on without them, and asks again next time
+    }
+  }
+
+  function canShowInHistory({ item }) {
+    const photo = storedPhotos.get(item.id) || "";
+    return (/\.jpe?g/i.test(photo) || Boolean(pngPhotos?.has(photo))) && !GRIM.test(`${item.name} ${item.condition}`);
+  }
 
   // The photos that will be around the map at the end, in the order of time, like the hours of a clock. All get their
   // spot now, so that none has to move, and each appears when its year comes. They are the best-known places of every
@@ -6078,7 +6094,7 @@
     }
 
     drawHistory(show.at);
-    await photoFile;
+    await Promise.all([photoFile, loadPngPhotos()]);
     if (historyRun !== show) return;
     if (replay && mlMap.isMoving()) await new Promise((done) => mlMap.once("moveend", done));
     if (historyRun !== show) return;
@@ -6164,7 +6180,8 @@
     while (show.counted && at < 1 && show.places[show.counted - 1].pos > pos) show.counted -= 1;
     while (show.counted < show.places.length && (at === 1 || show.places[show.counted].pos <= pos)) show.counted += 1;
     const count = show.places.length ? `${show.counted.toLocaleString("en")} of ${show.places.length.toLocaleString("en")}` : "no";
-    document.getElementById("historyCount").textContent = `${count} places with a known year`;
+    const withPhoto = show.framed && show.faces.length < show.places.length ? ` · ${show.faces.length} shown with a photo` : ""; // the others are only dots
+    document.getElementById("historyCount").textContent = `${count} places with a known year${withPhoto}`;
 
     let face = show.face;
     while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;

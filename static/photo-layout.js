@@ -357,8 +357,36 @@
     return spots;
   }
 
+  // Spots at the same distance from each other along the edge, seen as one loop that starts in the middle of the top.
+  // Null when there are too many to keep clear of each other around the corners
+  const LOOP_STEP = 4;
+
+  function evenly({ x1, y1, x2, y2 }, taken, { width, height }, count) {
+    const [w, h] = [x2 - x1 - width, y2 - y1 - height];
+    if (w <= 0 || h <= 0 || !count) return null;
+    const at = (way) => {
+      const corner = (way + w / 2) % (2 * (w + h)); // from the top left
+      const [x, y] =
+        corner < w ? [corner, 0] : corner < w + h ? [w, corner - w] : corner < 2 * w + h ? [2 * w + h - corner, h] : [0, 2 * (w + h) - corner];
+      const [left, top] = [Math.round(x1 + x), Math.round(y1 + y)];
+      return { x1: left, y1: top, x2: left + width, y2: top + height };
+    };
+    const free = [];
+    for (let way = 0; way < 2 * (w + h); way += LOOP_STEP) {
+      const box = at(way);
+      if (!taken.some((other) => overlap(box, other, TILE_GAP - 1))) free.push(box);
+    }
+    const apart = free.length / count;
+    for (const start of [0, 0.25, 0.5, 0.75]) {
+      const spots = Array.from({ length: count }, (_, i) => free[Math.floor((i + start) * apart)]);
+      if (spots.every((spot, i) => spot && spots.every((other, j) => j <= i || !overlap(spot, other, TILE_GAP - 1)))) return spots;
+    }
+    return null;
+  }
+
   /* Spots all around the edge in the order of a clock, from the middle of the top to the right, for photos in the order
-     of time. At most max, with even gaps along each side. What is in taken, like a panel, splits a side in two. */
+     of time. At most max: a few are spread evenly around the whole edge, and many have even gaps along each side, up to
+     both corners. What is in taken, like a panel, splits a side in two. */
   function clock({ area, taken = [], max = 24 }) {
     const { x1, y1, x2, y2 } = area;
     const TILE = tileFor(x2 - x1);
@@ -383,6 +411,8 @@
       ...free(x1, x2, TILE.width, { x1, x2, y1: bottom, y2 }, "x").map((part) => ({ ...part, at: (x) => [x, bottom] })),
       ...free(upper, lower, TILE.height, { x1, x2: x1 + TILE.width, y1: upper, y2: lower }, "y").map((part) => ({ ...part, at: (y) => [left, y] })),
     ];
+    const few = evenly({ x1, y1, x2, y2 }, taken, TILE, Math.min(max, sides.reduce((sum, { count }) => sum + count, 0)));
+    if (few) return few;
     // Takes photos away where they are closest together
     const gap = ({ from, to, size, count }) => (count > 1 ? (to - from - size * count) / (count - 1) : (to - from) / 2);
     for (let extra = sides.reduce((sum, { count }) => sum + count, 0) - max; extra > 0; extra--) {

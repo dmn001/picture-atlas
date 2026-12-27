@@ -588,6 +588,13 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertGreater(sum("anthem" in c for c in members), 180)
         self.assertEqual(max(members, key=lambda c: c["people"][0])["name"], "India")
 
+    def test_png_photos_are_stored_ones(self) -> None:
+        listed = app.test_client().get("/static/png-photos.json").get_json()
+        stored = set(json.loads((ROOT / "data" / "photos.json").read_text(encoding="utf-8"))["photos"].values())
+        self.assertEqual([photo for photo in listed if not photo.lower().endswith(".png")], [])
+        self.assertEqual(len(listed), len(set(listed)))
+        self.assertGreater(len(stored & set(listed)), 0.9 * len(listed), "look at the new PNG files, see pipeline/README.md")
+
     def test_las_vegas_has_stored_photos(self) -> None:
         client = app.test_client()
         photos = client.get("/api/atlas/vegas/photos/strip").get_json()
