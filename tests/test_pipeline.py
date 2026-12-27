@@ -473,7 +473,7 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertLess(len(pages.pages), 16_000)  # the free plan of the host takes 20,000 files
         client = app.test_client()
         page = client.get("/place/eiffel-tower").get_data(as_text=True)
-        for part in ("<h1>Eiffel Tower</h1>", 'property="og:image" content="https://', "CC BY-SA 4.0", "Photo: <a", "/#world/france?at=", "km away"):
+        for part in ("<h1>Eiffel Tower</h1>", 'property="og:image" content="https://', "CC BY-SA 4.0", "Photo: <a", "/#world/france?at=", " m away"):
             self.assertIn(part, page)
         self.assertNotIn("{{", page)
         self.assertEqual(client.get("/place/atlantis").status_code, 404)
@@ -482,6 +482,17 @@ class ServedExtrasTest(unittest.TestCase):
             self.assertNotIn("{{", page, title)
             if "<figure>" in page:
                 self.assertTrue(stored["license"], title)
+        self.assertIn("Built around the same time in France", page if "Eiffel" in page else client.get("/place/eiffel-tower").get_data(as_text=True))
+        self.assertNotIn("noindex", client.get("/place/eiffel-tower").get_data(as_text=True))
+        country = client.get("/country/united-states-of-america").get_data(as_text=True)
+        self.assertIn("<h1>Landmarks in the United States</h1>", country)
+        self.assertNotIn("{{", country)
+        self.assertEqual(client.get("/country/atlantis").status_code, 404)
+        self.assertIn('href="/country/egypt"', client.get("/countries").get_data(as_text=True))
+        sitemap = client.get("/sitemap.xml").get_data(as_text=True)
+        self.assertEqual(sitemap.count("<loc>https://pictureatlas.org/"), len(pages.pages) + len(pages.countries) + 2)
+        self.assertLess(sitemap.count("<loc>"), 50_000)  # the most that a search engine takes in one file
+        self.assertIn("https://pictureatlas.org/sitemap.xml", client.get("/robots.txt").get_data(as_text=True))
         listed = client.get("/place-pages.json").get_json()
         self.assertEqual(set(listed), {"also", "without", "other"})
         self.assertFalse(set(listed["also"]) & set(listed["without"]))

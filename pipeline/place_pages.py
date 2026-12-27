@@ -18,14 +18,19 @@ from functools import lru_cache
 from pathlib import Path
 
 from .export_atlas import FUTURE_TEXTS
+from .naming import _TAKES_THE, FULL_REGION_NAMES
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 PAGES_FILE = DATA_DIR / "place-pages.json"
 TEMPLATE = ROOT / "templates" / "place.html"
-SITE = "https://pictureatlas.pages.dev"  # the address that search engines and link previews get
+LIST_TEMPLATE = ROOT / "templates" / "places.html"  # of a country, and of all countries
+SITE = "https://pictureatlas.org"  # the address that search engines and link previews get
 PHOTO_WIDTHS = (960, 330)  # sizes that Wikimedia has ready
 NEAR = 6
+SAME_TIME = 6  # built around the same time in the country, within so many years:
+SAME_TIME_YEARS = 60
+COUNTRY_CARDS = 24  # with a photo on the page of a country. The others are names
 TILE_DEGREES = 5  # of the lesser places: keep in sync with app.js
 
 # Letters that are one of their own, and not a letter with a mark. Keep in sync with pageSlug in app.js
@@ -55,7 +60,7 @@ def load_places() -> dict[str, dict]:
     places, names = {}, {}
     for path in sorted((DATA_DIR / "world" / "regions").glob("*.json")):
         doc = json.loads(path.read_text(encoding="utf-8"))
-        names[doc["slug"]] = doc["name"]
+        names[doc["slug"]] = FULL_REGION_NAMES.get(doc["name"], doc["name"])
         for place in doc["landmarks"]:
             if title := title_of(place.get("wikipediaUrl")):
                 places.setdefault(title, {**place, "regionSlug": doc["slug"], "extra": False})
@@ -67,6 +72,11 @@ def load_places() -> dict[str, dict]:
     for place in places.values():
         place["country"] = names[place["regionSlug"]]
     return places
+
+
+def in_country(country: str) -> str:
+    """The name after "in": in the United States, in Egypt"""
+    return f"the {country}" if _TAKES_THE.match(country) else country
 
 
 def photo_file(short: str) -> str | None:
@@ -106,6 +116,14 @@ def kilometers(a: dict, b: dict) -> float:
     return 12742 * math.asin(math.sqrt(min(1, part)))
 
 
+def how_far(distance: float) -> str:
+    if distance < 0.025:
+        return "same spot"
+    if distance < 0.95:
+        return f"{round(distance * 100) * 10} m away"
+    return f"{distance:.1f} km away" if distance < 10 else f"{distance:,.0f} km away"
+
+
 def map_link(place: dict) -> str:
     """Into the map, with the card of the place open. The format is in static/links.js"""
     tile = ""
@@ -124,6 +142,12 @@ class PlacePages:
         self.pages = {title: page for title, page in stored.items() if title in self.places}
         self.by_slug = {page["slug"]: title for title, page in self.pages.items()}
         self.template = TEMPLATE.read_text(encoding="utf-8")
+        self.list_template = LIST_TEMPLATE.read_text(encoding="utf-8")
+        self.countries = defaultdict(list)  # the best known first
+        for title in sorted(self.pages, key=lambda title: (-self.places[title]["notability"], title)):
+            self.countries[self.places[title]["regionSlug"]].append(title)
+        index = json.loads((DATA_DIR / "world" / "regions_index.json").read_text(encoding="utf-8"))["regions"]
+        self.continents = {region["slug"]: region["nation"] for region in index}
         self.cells = defaultdict(list)
         for title in self.pages:
             self.cells[self.cell(self.places[title])].append(title)
@@ -152,6 +176,81 @@ class PlacePages:
             if len(around) >= NEAR * 2 or reach == 90:
                 return sorted((kilometers(place, self.places[other]), other) for other in around)[:NEAR]
         return []
+
+    def same_time(self, title: str, but: set[str]) -> list[str]:
+        """What was built in the country at around the same time, the nearest in years first"""
+        place = self.places[title]
+
+        def dated(one: dict) -> bool:
+            return one["category"] != "natural" and one["status"] not in FUTURE_TEXTS and bool(re.search(r"\d", one["yearDisplay"] or ""))
+
+        if not dated(place):
+            return []
+        others = [
+            (abs(self.places[other]["built"] - place["built"]), -self.places[other]["notability"], other)
+            for other in self.countries[place["regionSlug"]] if other != title and other not in but and dated(self.places[other])
+        ]
+        found = [other for gap, _, other in sorted(others)[:SAME_TIME] if gap <= SAME_TIME_YEARS]
+        return found if len(found) >= 3 else []
+
+    def card(self, title: str, note: str) -> str:
+        page, place = self.pages[title], self.places[title]
+        picture = photo_url(page, PHOTO_WIDTHS[1])
+        image = f'<img src="{html.escape(picture)}" alt="" loading="lazy" />' if picture else ""
+        return f'<li><a href="/place/{page["slug"]}">{image}<span><b>{html.escape(place["name"])}</b><small>{html.escape(note)}</small></span></a></li>'
+
+    def addresses(self) -> list[str]:
+        """Every page, for the list that search engines get"""
+        return ["/", "/countries", *(f"/country/{slug}" for slug in sorted(self.countries)), *(f"/place/{slug}" for slug in sorted(self.by_slug))]
+
+    def sitemap(self) -> str:
+        rows = "\n".join(f"<url><loc>{SITE}{address}</loc></url>" for address in self.addresses())
+        return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}\n</urlset>\n'
+
+    @staticmethod
+    def fill(template: str, values: dict) -> str:
+        return re.sub(r"\{\{ (\w+) \}\}", lambda found: values[found[1]], template)
+
+    def render_country(self, slug: str) -> str | None:
+        titles = self.countries.get(slug)
+        if not titles:
+            return None
+        e, country = html.escape, self.places[titles[0]]["country"]
+        cards = "\n        ".join(self.card(title, self.places[title]["yearDisplay"]) for title in titles[:COUNTRY_CARDS])
+        lists = f'<section>\n      <h2>The best known</h2>\n      <ul class="cards">\n        {cards}\n      </ul>\n    </section>'
+        if rest := titles[COUNTRY_CARDS:]:
+            names = "\n        ".join(
+                f'<li><a href="/place/{self.pages[title]["slug"]}">{e(self.places[title]["name"])}</a></li>' for title in sorted(rest, key=lambda title: self.places[title]["name"].lower())
+            )
+            lists += f'\n    <section>\n      <h2>More landmarks</h2>\n      <ul class="names">\n        {names}\n      </ul>\n    </section>'
+        first = [self.places[title]["name"] for title in titles[:3]]
+        known = " and ".join(filter(None, [", ".join(first[:-1]), first[-1]]))
+        where = in_country(country)
+        total = sum(place["regionSlug"] == slug for place in self.places.values())
+        image = next((url for title in titles if (url := photo_url(self.pages[title], PHOTO_WIDTHS[0]))), f"{SITE}/preview.jpg?v=2")
+        return self.fill(self.list_template, {
+            "title": e(f"Landmarks in {where}"),
+            "description": e(
+                f"The best-known landmarks in {where}, such as {known}, with photos. The map has {total:,} places there." if len(titles) > 3
+                else f"{known} in {where}, with photos and on the map."
+            ),
+            "address": f"{SITE}/country/{slug}", "image": e(image), "map": f"/#world/{slug}", "lists": lists,
+        })
+
+    def render_countries(self) -> str:
+        groups = defaultdict(list)
+        for slug, titles in self.countries.items():
+            groups[self.continents[slug]].append((self.places[titles[0]]["country"], slug, len(titles)))
+        lists = "\n    ".join(
+            f"<section>\n      <h2>{html.escape(name)}</h2>\n      <ul class=\"names\">\n        "
+            + "\n        ".join(f'<li><a href="/country/{slug}">{html.escape(country)}</a> <small>{number:,}</small></li>' for country, slug, number in sorted(countries))
+            + "\n      </ul>\n    </section>"
+            for name, countries in sorted(groups.items())
+        )
+        return self.fill(self.list_template, {
+            "title": "Landmarks by country", "description": f"The best-known landmarks of {len(self.countries)} countries and territories, with photos.",
+            "address": f"{SITE}/countries", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "lists": lists,
+        })
 
     def short_list(self) -> dict:
         """What the map needs to know which places have a page: most follow from the rule, these are the others"""
@@ -184,14 +283,17 @@ class PlacePages:
         if large:
             where = f"https://commons.wikimedia.org/wiki/File:{urllib.parse.quote(file.replace(' ', '_'))}"
             terms = f'<a href="{e(page["licenseUrl"])}" rel="license noopener">{e(page["license"])}</a>' if page.get("licenseUrl", "").startswith("http") else e(page["license"])
-            credit = f'Photo: <a href="{e(where)}" rel="noopener">{e(page.get("author") or "Wikimedia Commons")}</a>, {terms}'
-        cards = []
-        for distance, other in self.near(title):
-            its, there = self.pages[other], self.places[other]
-            picture = photo_url(its, PHOTO_WIDTHS[1])
-            far = f"{distance:.1f} km" if distance < 10 else f"{distance:,.0f} km"
-            image = f'<img src="{e(picture)}" alt="" loading="lazy" />' if picture else ""
-            cards.append(f'<li><a href="/place/{its["slug"]}">{image}<span><b>{e(there["name"])}</b><small>{e(there["yearDisplay"])} · {far} away</small></span></a></li>')
+            credit = f'Photo: <a href="{e(where)}" rel="noopener">{e(re.sub(r"(?<=[(]) | (?=[),;])", "", page.get("author") or "Wikimedia Commons"))}</a>, {terms}'
+        near = self.near(title)
+        cards = [
+            self.card(other, f"{self.places[other]['yearDisplay']} · {how_far(distance)}") for distance, other in near
+        ]
+        same = "\n        ".join(self.card(other, self.places[other]["yearDisplay"]) for other in self.same_time(title, {other for _, other in near}))
+        data = {
+            "@context": "https://schema.org", "@type": "Place", "name": name, "description": text, "url": f"{SITE}/place/{slug}", "sameAs": place["wikipediaUrl"],
+            "geo": {"@type": "GeoCoordinates", "latitude": place["lat"], "longitude": place["lng"]}, "address": {"@type": "PostalAddress", "addressCountry": country},
+            **({"image": large} if large else {}),
+        }
         what = place["condition"].rstrip(".")
         values = {
             "title": e(f"{name}, {country}" if country.lower() not in name.lower() else name),
@@ -208,8 +310,12 @@ class PlacePages:
             "photo": f'<figure><img src="{e(large)}" alt="{e(name)}" /><figcaption>{credit}</figcaption></figure>' if large else "",
             "map": e(map_link(place)),
             "near": "\n        ".join(cards),
+            "region": place["regionSlug"],
+            "where": e(in_country(country)),
+            "data": json.dumps(data, ensure_ascii=False).replace("<", "\\u003c"),
+            "sametime": f'<section>\n      <h2>Built around the same time in {e(in_country(country))}</h2>\n      <ul class="cards">\n        {same}\n      </ul>\n    </section>' if same else "",
         }
-        return re.sub(r"\{\{ (\w+) \}\}", lambda found: values[found[1]], self.template)
+        return self.fill(self.template, values)
 
 
 @lru_cache(maxsize=1)

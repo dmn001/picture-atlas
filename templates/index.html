@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#0a1017" />
   <title>Picture Atlas | 3D World Landmarks Map</title>
   <meta name="description" content="Explore 53,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
+  <link rel="canonical" href="https://pictureatlas.org/" />
   <link rel="icon" type="image/png" href="{{ url_for('static', filename='icon-64.png') }}?v=1" />
   <link rel="apple-touch-icon" href="{{ url_for('static', filename='icon-180.png') }}?v=1" />
   <!-- "Add to Home Screen" on a phone or tablet opens it without the bars of the browser -->
@@ -13,19 +14,20 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
   <meta name="apple-mobile-web-app-title" content="Picture Atlas" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Picture Atlas", "url": "https://pictureatlas.org/"}</script>
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Picture Atlas" />
   <meta property="og:title" content="Picture Atlas | 3D World Landmarks Map" />
   <meta property="og:description" content="Explore 53,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
-  <meta property="og:url" content="https://pictureatlas.pages.dev/" />
-  <meta property="og:image" content="https://pictureatlas.pages.dev/preview.jpg?v=2" />
+  <meta property="og:url" content="https://pictureatlas.org/" />
+  <meta property="og:image" content="https://pictureatlas.org/preview.jpg?v=2" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Picture Atlas: a globe full of landmarks, with photos of five of them joined to their places" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Picture Atlas | 3D World Landmarks Map" />
   <meta name="twitter:description" content="Explore 53,000 world landmarks on a free 3D globe and timeline with photos, quizzes, tours, and favorites. No account required." />
-  <meta name="twitter:image" content="https://pictureatlas.pages.dev/preview.jpg?v=2" />
+  <meta name="twitter:image" content="https://pictureatlas.org/preview.jpg?v=2" />
 
   <script>
     // Set the theme before first paint: saved choice, otherwise the system preference.
@@ -58,6 +60,7 @@
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=73" />
 </head>
 <body>
+  <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
   <div id="appShell" class="app-shell">
     <!-- Top-Level Atlas Mode Switcher -->
     <nav class="atlas-switcher" role="tablist" aria-label="Choose Atlas">

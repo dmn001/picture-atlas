@@ -35,13 +35,22 @@ h1 { margin: 4px 0 14px; font: 700 clamp(2.1rem, 4.4vw, 3.4rem)/1.12 "Playfair D
 
 h2 { margin: 0 0 16px; font: 700 1.6rem/1.2 "Playfair Display", Georgia, serif; }
 section { padding-block: 32px 48px; border-top: 1px solid var(--line); }
-ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 185px), 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; }
-li a { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card); color: inherit; text-decoration: none; }
-li a:hover { border-color: var(--accent); }
-li img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-li span { display: block; padding: 10px 13px 13px; }
-li b { display: block; font-size: 1rem; font-weight: 600; line-height: 1.35; }
-li small { font-size: 0.8125rem; color: var(--soft); }
+ul { margin: 0; padding: 0; list-style: none; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 185px), 1fr)); gap: 16px; }
+.cards a { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card); color: inherit; text-decoration: none; }
+.cards a:hover { border-color: var(--accent); }
+.cards img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.cards span { display: block; padding: 10px 13px 13px; }
+.cards b { display: block; font-size: 1rem; font-weight: 600; line-height: 1.35; }
+.cards small { font-size: 0.8125rem; color: var(--soft); }
+/* The pages of a country, and of all countries */
+.where a { color: inherit; text-decoration: none; }
+.where a:hover { text-decoration: underline; }
+.intro { max-width: 760px; padding-block: 20px 36px; }
+.intro p { margin: 0; }
+.names { columns: 260px; column-gap: 32px; }
+.names li { padding: 3px 0; break-inside: avoid; }
+.names small { color: var(--soft); }
 footer { padding-block: 24px 40px; border-top: 1px solid var(--line); font-size: 0.9375rem; color: var(--soft); }
 
 @media (max-width: 820px) {
@@ -49,5 +58,5 @@ footer { padding-block: 24px 40px; border-top: 1px solid var(--line); font-size:
   figure img { max-height: 62vh; border-radius: 12px; }
   header .open { display: none; } /* the one below the text is near enough */
   .about .open { display: block; text-align: center; }
-  ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 }

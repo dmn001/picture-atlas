@@ -1,13 +1,13 @@
 # Picture Atlas
 
-[![CI](https://github.com/dmn001/world-landmarks-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/dmn001/world-landmarks-atlas/actions/workflows/ci.yml)
+[![CI](https://github.com/dmn001/picture-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/dmn001/picture-atlas/actions/workflows/ci.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
 Explore 53,000 landmarks in 236 countries and territories, on a map full of photos. Free, open source, and without an account.
 
-**[Open the map: pictureatlas.pages.dev](https://pictureatlas.pages.dev)**
+**[Open the map: pictureatlas.org](https://pictureatlas.org)**
 
-[![Lower Manhattan side by side: Google Maps shows streets and businesses, Picture Atlas shows landmarks with their photos](docs/manhattan.jpg)](https://pictureatlas.pages.dev/#world/united-states-of-america?at=40.72285,-74.00473,13&map=topo&view=1)
+[![Lower Manhattan side by side: Google Maps shows streets and businesses, Picture Atlas shows landmarks with their photos](docs/manhattan.jpg)](https://pictureatlas.org/#world/united-states-of-america?at=40.72285,-74.00473,13&map=topo&view=1)
 
 <sub>The same part of New York on both maps. [Who took the photos](docs/manhattan-photos.md)</sub>
 

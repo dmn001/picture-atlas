@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>{{ title }} | Picture Atlas</title>
+  <meta name="description" content="{{ description }}" />
+  <link rel="canonical" href="{{ address }}" />
+  <link rel="icon" type="image/png" href="/icon-64.png?v=1" />
+  <link rel="apple-touch-icon" href="/icon-180.png?v=1" />
+  <meta name="theme-color" content="#0a1017" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f3f1ec" media="(prefers-color-scheme: light)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Picture Atlas" />
+  <meta property="og:title" content="{{ title }}" />
+  <meta property="og:description" content="{{ description }}" />
+  <meta property="og:url" content="{{ address }}" />
+  <meta property="og:image" content="{{ image }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/place.css?v=2" />
+</head>
+<body>
+  <header>
+    <a class="home" href="/"><img src="/icon-64.png?v=1" alt="" width="32" height="32" />Picture Atlas</a>
+    <a class="open" href="{{ map }}">Open on the map</a>
+  </header>
+  <main>
+    <div class="intro">
+      <h1>{{ title }}</h1>
+      <p>{{ description }}</p>
+    </div>
+    {{ lists }}
+  </main>
+  <footer>
+    <a href="/">Picture Atlas</a> is a free map of the landmarks of the world, full of photos. <a href="/countries">All countries</a>
+  </footer>
+</body>
+</html>

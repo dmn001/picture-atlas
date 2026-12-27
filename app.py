@@ -310,12 +310,28 @@ def place_page(slug):
     return Response(page, mimetype="text/html") if page else ("There is no page for this place", 404)
 
 
+@app.route("/country/<slug>")
+def country_page(slug):
+    page = place_pages().render_country(slug)
+    return Response(page, mimetype="text/html") if page else ("There is no page for this country", 404)
+
+
+@app.route("/countries")
+def countries_page():
+    return Response(place_pages().render_countries(), mimetype="text/html")
+
+
+@app.route("/sitemap.xml")
+def sitemap():
+    return Response(place_pages().sitemap(), mimetype="application/xml")
+
+
 @app.route("/place-pages.json")
 def place_page_list():
     return jsonify(place_pages().short_list())
 
 
-@app.route("/<any('place.css', 'icon-64.png', 'icon-180.png', 'preview.jpg'):name>")
+@app.route("/<any('place.css', 'icon-64.png', 'icon-180.png', 'preview.jpg', 'robots.txt', 'favicon.ico'):name>")
 def static_at_the_top(name):
     """The hosted version has the static files there, and the pages of landmarks ask for them so"""
     return app.send_static_file(name)
