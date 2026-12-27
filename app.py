@@ -427,6 +427,27 @@ def api_atlas_extras(atlas, key):
     return jsonify({"fields": fields, "places": tiles[key], "photos": [photo_of(row[link]) for row in tiles[key]]})
 
 
+def is_dated(place):
+    """Whether Play history can show a place. Keep in sync with build-worker-assets.mjs and historyPlaces in app.js"""
+    return place["category"] != "natural" and bool(re.search(r"[0-9]", place["yearDisplay"] or ""))
+
+
+@app.route("/api/atlas/<atlas>/dated/<slug>")
+def api_atlas_dated(atlas, slug):
+    """The extra places of a region, or of a whole country atlas, that have a year. Play history loads them at once"""
+    cfg = ATLAS_CONFIG.get(atlas)
+    if not cfg:
+        return jsonify({"error": "Unknown atlas"}), 404
+    whole = slug == cfg["allSlug"]
+    if atlas in ("world", "vegas") and whole or not whole and slug not in {r["slug"] for r in get_index_list(atlas)}:
+        return jsonify({"error": "Region not found"}), 404
+    fields, tiles = load_extra_tiles(atlas)
+    rows = [row for tile in tiles.values() for row in tile]
+    rows = [row for row in rows if is_dated(place := dict(zip(fields, row))) and (whole or place["regionSlug"] == slug)]
+    link = fields.index("wikipediaUrl") if fields else 0
+    return jsonify({"fields": fields, "places": rows, "photos": [photo_of(row[link]) for row in rows]})
+
+
 @app.route("/api/atlas/<atlas>/photos/<slug>")
 def api_atlas_photos(atlas, slug):
     """Photo addresses of the places in a region, apart from the places so that these load first"""

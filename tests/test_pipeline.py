@@ -424,6 +424,20 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertEqual(client.get("/api/atlas/world/extras/99_99").status_code, 404)
         self.assertEqual(client.get("/api/atlas/vegas/meta").get_json()["extraTiles"], [])
 
+    def test_history_gets_the_lesser_places_that_have_a_year(self) -> None:
+        client = app.test_client()
+        for atlas, slug in (("world", "china"), ("china", "all-china"), ("uk", "all-uk")):
+            doc = client.get(f"/api/atlas/{atlas}/dated/{slug}").get_json()
+            places = [dict(zip(doc["fields"], row)) for row in doc["places"]]
+            self.assertGreater(len(places), 100, atlas)
+            self.assertEqual(len(places), len(doc["photos"]))
+            self.assertTrue(all(any(c.isdigit() for c in place["yearDisplay"]) for place in places))
+            self.assertNotIn("natural", {place["category"] for place in places})
+            main = {lm["id"] for lm in client.get(f"/api/atlas/{atlas}/region/{slug}").get_json()["landmarks"]}
+            self.assertFalse(main & {place["id"] for place in places})
+        for missing in ("world/dated/atlantis", "world/dated/all-world", "world/dated/group-asia", "vegas/dated/strip", "mars/dated/x"):
+            self.assertEqual(client.get(f"/api/atlas/{missing}").status_code, 404, missing)
+
     def test_every_landmark_era_has_a_filter(self) -> None:
         for atlas in ("world", "us", "uk", *SPLIT_ATLASES):
             files = list(get_regions_dir(atlas).glob("*.json"))

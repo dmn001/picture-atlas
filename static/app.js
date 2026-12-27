@@ -774,31 +774,33 @@
     return `${x}_${y}`;
   }
 
+  function readExtras({ fields, places, photos = [] }, atlas, meta) {
+    const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
+    return places.map((row, at) => {
+      const item = Object.fromEntries(fields.map((f, i) => [f, row[i]]));
+      const region = regions.get(item.regionSlug) || { name: "", group: "" };
+      item.isExtra = true;
+      item.regionName = region.name;
+      item.groupName = region.group;
+      item.location = [region.name, region.group].filter(Boolean).join(", ");
+      item.summary = `${item.name} — ${item.condition}${item.condition.endsWith(".") ? "" : "."}`;
+      loadedExtras.set(`${atlas}/${item.id}`, item);
+      storePhoto(item.id, photos[at]);
+      return item;
+    });
+  }
+
   function loadExtraTile(key) {
     const { atlas, meta } = state;
     if (!meta || meta.atlas !== atlas || !(meta.extraTiles || []).includes(key)) return Promise.resolve([]);
     const cacheKey = `${atlas}/${key}`;
     if (!extraTiles.has(cacheKey)) {
-      const regions = new Map(meta.grouped.flatMap((g) => g.items.map((r) => [r.slug, { name: r.name, group: g.group }])));
       const promise = fetch(`/api/atlas/${encodeURIComponent(atlas)}/extras/${key}?v=21`)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json();
         })
-        .then(({ fields, places, photos = [] }) =>
-          places.map((row, at) => {
-            const item = Object.fromEntries(fields.map((f, i) => [f, row[i]]));
-            const region = regions.get(item.regionSlug) || { name: "", group: "" };
-            item.isExtra = true;
-            item.regionName = region.name;
-            item.groupName = region.group;
-            item.location = [region.name, region.group].filter(Boolean).join(", ");
-            item.summary = `${item.name} — ${item.condition}${item.condition.endsWith(".") ? "" : "."}`;
-            loadedExtras.set(`${atlas}/${item.id}`, item);
-            storePhoto(item.id, photos[at]);
-            return item;
-          })
-        )
+        .then((file) => readExtras(file, atlas, meta))
         .catch((e) => {
           extraTiles.delete(cacheKey); // try again on the next move
           console.warn("Extra places load error:", e);
@@ -5306,7 +5308,7 @@
     if (replay) startHistory(replay);
 
     // A link to one of the lesser places, which only load for the area on screen
-    if (isInitialLoad && link?.selectedId && link.placeTile && !state.selectedId) {
+    if (isInitialLoad && link?.selectedId && link.placeTile && !link.history && !state.selectedId) {
       await loadExtraTile(link.placeTile);
       if (seq === navSeq && !state.selectedId && findPlace(link.selectedId)) selectLandmark(link.selectedId);
     }
@@ -5763,8 +5765,27 @@
   // Where the globe is turned to: over all the time from the first to the last year
   const historyCenter = (at) => [70 - 160 * at, 26 + 8 * Math.sin(Math.PI * at)];
 
+  // The lesser places with a year, of one country or region: all of them at once, not by area as on the map. With them
+  // the ring is full in most countries. A continent and the world have enough without
+  const datedExtras = new Map(); // "atlas/region" -> places
+  const DATED_WAIT_MS = 5000;
+
+  async function loadDatedExtras() {
+    const { atlas, meta, region } = state;
+    const key = `${atlas}/${region.slug}`;
+    if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
+    try {
+      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=1`;
+      const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
+      datedExtras.set(key, readExtras(file, atlas, meta));
+    } catch (e) {
+      console.warn("Lesser places not loaded:", e); // the show has the best-known ones, and asks again next time
+    }
+  }
+
   function historyPlaces() {
     return (state.region?.landmarks || [])
+      .concat(datedExtras.get(`${state.atlas}/${state.region?.slug}`) || [])
       .filter((item) => item.category !== "natural" && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE))
       .map((item) => ({ item, pos: yearToPos(item.built) }))
       .sort((a, b) => a.pos - b.pos);
@@ -5912,7 +5933,7 @@
 
   // The photos that will be around the map at the end, in the order of time, like the hours of a clock. All get their
   // spot now, so that none has to move, and each appears when its year comes. They are the best-known places of every
-  // stretch of the timeline
+  // stretch of the timeline, and where that leaves room, the lesser places of the country from the best known down
   function frameHistory(show) {
     const map = mlMap.getContainer().getBoundingClientRect();
     const boxOf = (el) => {
@@ -5921,33 +5942,39 @@
     };
     const corner = boxOf(document.querySelector(".system-corner"));
     const area = { x1: 12, x2: map.width - 12, y1: corner ? 28 : 12, y2: map.height - 12 }; // below the clock
-    const panel = boxOf(historyShow.querySelector(".history-foot"));
-    const taken = [panel, corner, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
+    // The two parts of the T, or the one box of a small screen
+    const parts = [".history-top", ".history-base"].map((part) => boxOf(historyShow.querySelector(part))).filter(Boolean);
+    const panel = parts.length ? parts : [boxOf(historyShow.querySelector(".history-foot"))];
+    const taken = [...panel, corner, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
     const most = PhotoLayout.clock({ area, taken, max: HISTORY_PHOTOS }).length;
     const { width, height } = PhotoLayout.tileFor(area.x2 - area.x1);
     appShell.style.setProperty("--ring-w", `${width + 24}px`); // the card stays inside the photos
     appShell.style.setProperty("--ring-h", `${height + 24}px`);
     const stretches = Array.from({ length: most }, () => []);
+    const lesser = [];
     const centerLng = mlMap.getCenter().lng;
     show.places.filter(canShowInHistory).forEach(({ item, pos }) => {
       const at = nearestCopy(onMap(item), centerLng);
       const { x, y } = mlMap.project(at);
       // Not a place that is itself under the photos or the panel
       if (x < area.x1 + width + 10 || x > area.x2 - width - 10 || y < area.y1 + height + 10 || y > area.y2 - height - 10) return;
-      if (boxesOverlap({ x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }, panel)) return;
-      stretches[Math.min(most - 1, Math.floor((pos / 1000) * most))].push({ id: item.id, item, pos, at });
+      if (panel.some((part) => boxesOverlap({ x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }, part))) return;
+      const list = item.isExtra ? lesser : stretches[Math.min(most - 1, Math.floor((pos / 1000) * most))];
+      list.push({ id: item.id, item, pos, at });
     });
-    stretches.forEach((list) => list.sort((a, b) => b.item.notability - a.item.notability));
+    [...stretches, lesser].forEach((list) => list.sort((a, b) => b.item.notability - a.item.notability));
     const pictures = new Set(); // a city and its palace can have the same one
     const places = [];
+    const add = (place) => {
+      const picture = place && storedPhotos.get(place.id);
+      if (!place || places.length === most || pictures.has(picture)) return;
+      pictures.add(picture);
+      places.push(place);
+    };
     for (let round = 0; places.length < most && stretches.some((list) => list.length > round); round++) {
-      for (const place of stretches.map((list) => list[round])) {
-        const picture = place && storedPhotos.get(place.id);
-        if (!place || places.length === most || pictures.has(picture)) continue;
-        pictures.add(picture);
-        places.push(place);
-      }
+      stretches.map((list) => list[round]).forEach(add);
     }
+    lesser.forEach(add);
     places.sort((a, b) => a.pos - b.pos);
     const spots = PhotoLayout.clock({ area, taken, max: places.length });
     clearHistoryPhotos();
@@ -6031,7 +6058,6 @@
   // "replay": another region was picked during the show. It then starts again there, or, if it was paused, stays at that year
   async function startHistory(replay = null) {
     if (!mlMap || historyRun || !(state.styleReady || replay)) return;
-    const places = historyPlaces();
     if (quiz) stopQuiz();
     if (state.orbiting) setOrbiting(false);
     stopTour();
@@ -6044,35 +6070,37 @@
       countryCard = null;
       renderAll();
     }
-    const from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
-    const opened = replay?.place && places.find(({ item }) => item.id === replay.place); // its card was open
-    const show = { places, from, card, at: replay?.at || (opened ? opened.pos / 1000 : from), ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
+    const show = { places: [], from: 0, card, at: replay?.at || 0, ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
     historyRun = show;
     updateAddress();
     syncAnthem();
     appShell.classList.add("history-on");
     historyShow.classList.remove("hidden");
-    drawHistoryChart(places);
+    ["historyYear", "historyEra", "historyCount"].forEach((id) => (document.getElementById(id).textContent = "\u00a0")); // until the places are there
+    drawHistoryChart([]);
     const whole = state.region.slug === "all-world";
     document.getElementById("historyWhere").textContent = whole ? "The whole world" : state.region.name;
     document.getElementById("historyWorldBtn").classList.toggle("hidden", whole);
     pauseHistory(show.paused);
     mlMap.resize();
-    if (!state.styleReady) {
-      await new Promise((done) => mlMap.once("style.load", done)); // Antarctica has a map of its own
-      if (historyRun !== show) return;
-    }
+    await Promise.all([loadDatedExtras(), state.styleReady || new Promise((done) => mlMap.once("style.load", done))]); // Antarctica has a map of its own
+    if (historyRun !== show) return;
+    const places = historyPlaces();
+    const opened = replay?.place && places.find(({ item }) => item.id === replay.place); // its card was open
+    show.places = places;
+    show.from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
+    show.at ||= opened ? opened.pos / 1000 : show.from;
+    drawHistoryChart(places);
 
     const world = state.region.slug === "all-world";
     // In 3D the globe turns from the ancient Near East by way of Europe to the Americas
     show.turns = world && state.is3D && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const cam = regionCamera(state.region);
-    // The panel gets its text later on, and must have its full height now
-    ["historyYear", "historyEra", "historyCount"].forEach((id) => (document.getElementById(id).textContent ||= "\u00a0"));
-    const foot = historyShow.querySelector(".history-foot").offsetHeight + 34;
+    const { offsetHeight, offsetTop } = historyShow.querySelector(".history-foot");
+    const foot = Math.max(offsetHeight + 34, mlMap.getContainer().clientHeight - offsetTop + 4);
     // One card in the corner while the globe turns, as places come and go there, and on small screens
     show.framed = !show.turns && mlMap.getContainer().clientWidth >= 700 && mlMap.getContainer().clientHeight >= 620;
-    const view = show.framed && !roundMap ? { ...historyFrameCamera(places, foot), pitch: 0, bearing: 0 } : { center: show.turns ? historyCenter(show.at) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } };
+    const view = show.framed && !roundMap ? { ...historyFrameCamera(places.filter(({ item }) => !item.isExtra), foot), pitch: 0, bearing: 0 } : { center: show.turns ? historyCenter(show.at) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } };
     // "tour": looking straight down does not switch 3D off
     if (replay && !replay.jump && !show.turns && !roundMap) mlMap.flyTo({ ...view, duration: 900 }, { tour: true });
     else mlMap.jumpTo(view, { tour: true });
@@ -6148,7 +6176,7 @@
     show.frame = requestAnimationFrame(playHistory);
   }
 
-  // The lines of photos that have had their time go, but not that of the newest one
+  // The lines of photos that have had their time go. That of the newest one stays until the next, or the end of the show
   function fadeHistoryLines(passed) {
     const show = historyRun;
     show.clock += passed;
@@ -6163,7 +6191,7 @@
     show.faces.forEach(({ el, group, until }, i) => {
       if (!el) return;
       [el, group].forEach((part) => part.classList.toggle("shown", i <= show.face));
-      el.classList.toggle("latest", i === show.face || Boolean(until));
+      el.classList.toggle("latest", (i === show.face && !show.ended) || Boolean(until));
     });
     markHistoryCard();
   }
@@ -6205,17 +6233,18 @@
     let face = show.face;
     while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;
     while (face >= 0 && show.faces[face].pos > pos) face -= 1;
-    if (face !== show.face) {
-      if (show.framed) {
-        if (face - show.face > 4) jump = true; // begins in the middle, or the window changed size
-        show.faces.forEach((one, i) => {
-          if (jump || i > face) one.until = 0;
-          else if (i > show.face) one.until = show.clock + HISTORY_LINE_MS;
-        });
-        show.face = face;
-        markHistoryPhotos();
-        return;
-      }
+    const ended = at === 1;
+    if (show.framed && (face !== show.face || ended !== show.ended)) {
+      if (face - show.face > 4) jump = true; // begins in the middle, or the window changed size
+      show.faces.forEach((one, i) => {
+        if (jump || i > face) one.until = 0;
+        else if (i > show.face) one.until = show.clock + HISTORY_LINE_MS;
+      });
+      if (ended && !show.ended && face >= 0) show.faces[face].until = show.clock + HISTORY_LINE_MS;
+      show.face = face;
+      show.ended = ended;
+      markHistoryPhotos();
+    } else if (!show.framed && face !== show.face) {
       show.face = face;
       if (face >= 0) showHistoryFace(show.faces[face].item);
       else {
