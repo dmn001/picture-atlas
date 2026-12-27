@@ -749,12 +749,13 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertTrue(point_in_geom(7.4018, 43.7448, shapes["france"]), "La Turbie, above Monaco")
         better = json.loads(Path("data/small-outlines.geojson").read_text(encoding="utf-8"))["features"]
         points = lambda geometry: str(geometry["coordinates"]).count("[")  # noqa: E731
-        self.assertEqual(len(better), 40)
+        self.assertEqual(len(better), 45)
         rough = [f["properties"]["slug"] for f in better if abs(points(shapes[f["properties"]["slug"]]) - points(f["geometry"])) > 3]
         self.assertEqual(rough, [], "run scripts/build_small_outlines.py")
         for lng, lat, slug, what in (
             (1.7335, 42.5425, "andorra", "Pas de la Casa"), (103.9915, 1.3644, "singapore", "Changi Airport"),
             (6.0, 49.505, "luxembourg", "Esch-sur-Alzette"), (14.5189, 35.8997, "malta", "Fort St Elmo"),
+            (51.5531, 25.3691, "qatar", "The Pearl"), (-76.7936, 17.997, "jamaica", "Kingston"), (114.9407, 4.8895, "brunei", "Bandar Seri Begawan"),
         ):
             self.assertTrue(point_in_geom(lng, lat, shapes[slug]), what)
 

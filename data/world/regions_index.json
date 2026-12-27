@@ -246,7 +246,7 @@
       "nation": "Asia",
       "tagline": "Asia · 45 Notable Landmarks",
       "count": 45,
-      "area": 5740
+      "area": 5920
     },
     {
       "slug": "bulgaria",
@@ -542,7 +542,7 @@
       "nation": "South America",
       "tagline": "South America · 33 Notable Landmarks",
       "count": 33,
-      "area": 11600
+      "area": 12100
     },
     {
       "slug": "fiji",
@@ -814,7 +814,7 @@
       "nation": "North America",
       "tagline": "North America · 58 Notable Landmarks",
       "count": 58,
-      "area": 11100
+      "area": 11000
     },
     {
       "slug": "japan",
@@ -1358,7 +1358,7 @@
       "nation": "Asia",
       "tagline": "Asia · 84 Notable Landmarks",
       "count": 84,
-      "area": 11200
+      "area": 11700
     },
     {
       "slug": "romania",
@@ -1702,7 +1702,7 @@
       "nation": "North America",
       "tagline": "North America · 32 Notable Landmarks",
       "count": 32,
-      "area": 5140
+      "area": 5180
     },
     {
       "slug": "tunisia",

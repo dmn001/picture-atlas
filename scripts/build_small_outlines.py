@@ -10,7 +10,9 @@ This puts them into the borders of the world, and fits the countries around them
 it again after build_borders.py or build_country_atlas.py, then build_borders.py --only-light. It can be run twice.
 
     python scripts/build_small_outlines.py [--dry-run]
-    python scripts/build_small_outlines.py --from-zip global_lsib_polygons_detailed.zip    make data/small-outlines.geojson again (104 MB)
+    python scripts/build_small_outlines.py --from-zip global_lsib_polygons_detailed.zip --only qatar,jamaica
+                                    first make the outlines of these countries in data/small-outlines.geojson (the source is
+                                    104 MB). Without --only, all of them
 
 Needs shapely.
 """
@@ -32,17 +34,18 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 OUTLINES = DATA_DIR / "small-outlines.geojson"
 NAMES = {  # our slug: how its name starts in the file
     "andorra": "Andorra", "antigua-and-barb": "Antigua", "aruba": "Aruba", "bahrain": "Bahrain", "barbados": "Barbados",
-    "bermuda": "Bermuda", "cabo-verde": "Cabo Verde", "cayman-is": "Cayman", "comoros": "Comoros", "cook-is": "Cook",
-    "dominica": "Dominica$", "faeroe-is": "Fa.?roe", "grenada": "Grenada", "guam": "Guam", "hong-kong": "Hong Kong",
-    "isle-of-man": "Isle of Man", "jersey": "Jersey", "kiribati": "Kiribati", "liechtenstein": "Liechtenstein",
+    "bermuda": "Bermuda", "brunei": "Brunei", "cabo-verde": "Cabo Verde", "cayman-is": "Cayman", "comoros": "Comoros", "cook-is": "Cook",
+    "dominica": "Dominica$", "falkland-is": "Falkland", "faeroe-is": "Fa.?roe", "grenada": "Grenada", "guam": "Guam", "hong-kong": "Hong Kong",
+    "isle-of-man": "Isle of Man", "jamaica": "Jamaica", "jersey": "Jersey", "kiribati": "Kiribati", "liechtenstein": "Liechtenstein",
     "luxembourg": "Luxembourg", "malta": "Malta", "mauritius": "Mauritius", "micronesia": "Micronesia", "monaco": "Monaco",
-    "montserrat": "Montserrat", "niue": "Niue", "palau": "Palau", "s-o-tom-and-principe": "S.o Tom", "saint-lucia": "St Lucia",
+    "montserrat": "Montserrat", "niue": "Niue", "palau": "Palau", "qatar": "Qatar", "s-o-tom-and-principe": "S.o Tom", "saint-lucia": "St Lucia",
     "san-marino": "San Marino", "singapore": "Singapore", "sint-maarten": "Sint Maarten", "st-kitts-and-nevis": "St Kitts",
-    "st-martin": "St Martin", "st-vin-and-gren": "St Vincent", "tonga": "Tonga", "turks-and-caicos-is": "Turks",
+    "st-martin": "St Martin", "st-vin-and-gren": "St Vincent", "tonga": "Tonga", "trinidad-and-tobago": "Trinidad", "turks-and-caicos-is": "Turks",
     "u-s-virgin-is": "U.?S.? Virgin|Virgin Is.*US", "vatican": "Vatican", "wallis-and-futuna-is": "Wallis",
 }
 FINE = {"monaco", "san-marino", "vatican"}  # to a metre; the others to 11, like the rest of the borders
 SMOOTH_DEGREES = 0.00015  # some 15 metres
+SMOOTHER = {"falkland-is": 0.0018}  # some 200 metres: with all of its inlets the dashed line is a tangle
 SMALLEST_KM2 = 0.02  # rocks
 SAME_ISLAND_DEGREES = 0.03  # the old outline can be this far off, some 3 km
 CLOSE_DEGREES = 0.005
@@ -92,17 +95,24 @@ def missing_islands(old, new) -> list:
     ]
 
 
-def make_outlines(path: Path, world: dict) -> None:
+def make_outlines(path: Path, world: dict, only: set[str]) -> None:
     found = read_zip(path)
+    known = {}
+    if only and OUTLINES.exists():
+        known = {f["properties"]["slug"]: f for f in json.loads(OUTLINES.read_text(encoding="utf-8"))["features"]}
     lines = []
     for slug, start in NAMES.items():
+        if only and slug not in only:
+            if slug in known:
+                lines.append(json.dumps(known[slug], separators=(",", ":")))
+            continue
         name, = [n for n in found if re.match(start, n)]
         new = outline(found[name])
         if slug not in FINE:
             missing = missing_islands(world[slug], new)
             if missing:
                 print(f"{slug}: {len(missing)} islands stay as they were, {sum(part.area for part in missing) * KM2:.1f} km2")
-            new = set_precision(unary_union([new, *missing]).simplify(SMOOTH_DEGREES), 0.0001)
+            new = set_precision(unary_union([new, *missing]).simplify(SMOOTHER.get(slug, SMOOTH_DEGREES)), 0.0001)
             new = unary_union([part for part in polygons(new) if part.area * KM2 > SMALLEST_KM2])
         new = set_precision(new, 0.00001 if slug in FINE else 0.0001)
         lines.append(json.dumps({"type": "Feature", "properties": {"slug": slug, "name": name}, "geometry": mapping(new)}, separators=(",", ":")))
@@ -129,6 +139,7 @@ def fit(regions: dict, old, new) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--from-zip", type=Path)
+    parser.add_argument("--only", default="", help="countries, with commas between them")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
@@ -143,7 +154,7 @@ def main() -> None:
 
     world = load("world")
     if args.from_zip:
-        make_outlines(args.from_zip, world)
+        make_outlines(args.from_zip, world, {slug for slug in args.only.split(",") if slug})
     outlines = {f["properties"]["slug"]: shape(f["geometry"]) for f in json.loads(OUTLINES.read_text(encoding="utf-8"))["features"]}
     for slug, new in outlines.items():
         old = world[slug]
