@@ -919,9 +919,10 @@
   function loadCollections() {
     collectionsFile ??= fetchJson(COLLECTIONS_URL)
       .then((file) => {
-        collections = new Map(file.map((one) => [one.slug, { ...one, spots: new Map(one.places.map(([id, number = ""], at) => [id, [at, number]])) }]));
+        collections = new Map(file.map((one) => [one.slug, { ...one, ordered: one.places[0].length > 1, spots: new Map(one.places.map(([id, number = ""], at) => [id, [at, number]])) }]));
         if (!collectionSlug()) return;
         if (!activeCollection()) state.placeGroup = "all"; // it is not there any more
+        [...photoPins.keys()].forEach(removePhotoPin);
         renderFilterPills();
         renderAll();
         refreshExtras();
@@ -3479,7 +3480,7 @@
       });
     }
 
-    const max = spread ? mostPhotos(mapRect) : MAX_PHOTOS;
+    const max = inBorder() ? BORDER_PHOTOS : spread ? mostPhotos(mapRect) : MAX_PHOTOS;
     const placed = PhotoLayout.arrange(places, {
       width: mapRect.width,
       height: mapRect.height,
@@ -3509,9 +3510,17 @@
   const MAP_FROM = 0.85; // ...and from which they come back. Not the same, so that they do not go back and forth
   let photosAtEdge = false;
 
+  /* The photos of a collection are all around the map, like those of Play history. In one with an order, such as the tallest
+     skyscrapers, they go around like a clock, the first in the middle of the top: see framePhotos */
+  const BORDER_PHOTOS = 50; // at most: as many as fit
+  const BORDER_FROM = 8; // with fewer places in view the photos go onto the map, if all of them fit there...
+  const BORDER_UNTIL = 5; // ...and once at the edge they stay there until there are fewer than this
+  const inBorder = () => Boolean(activeCollection()) && !MOBILE_QUERY.matches;
+
   function wantsPhotosAtEdge(fitting, wanted, { width, height }) {
     if (state.photoSpots === "map" || tourActive || !wanted || width < 700 || height < 480) return false;
     if (state.photoSpots === "edge") return true;
+    if (inBorder()) return wanted >= (photosAtEdge ? BORDER_UNTIL : BORDER_FROM) || fitting < wanted;
     return wanted >= 8 && fitting / wanted < (photosAtEdge ? MAP_FROM : FRAME_BELOW);
   }
 
@@ -3522,18 +3531,29 @@
     };
     const credits = boxOf(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib");
     const dock = boxOf(".timeline-dock");
+    const area = {
+      x1: 8,
+      x2: mapRect.width - 8,
+      y1: (boxOf(".map-top-bar")?.y2 ?? 0) + 8,
+      y2: Math.min(credits?.y1 ?? mapRect.height, dock?.y1 ?? mapRect.height) - 6,
+    };
+    const taken = [...controls, boxOf(".map-trail"), credits].filter(Boolean);
+    const collection = inBorder() ? activeCollection() : null;
+    if (collection?.ordered) {
+      // The spots do not cover the dots of the places. No photo moves when a card opens: those on its side make way until it closes
+      const inOrder = places.slice().sort((a, b) => spotIn(a.item)[0] - spotIn(b.item)[0]).slice(0, BORDER_PHOTOS);
+      const dots = inOrder.map(({ x, y }) => ({ x1: x - 10, x2: x + 10, y1: y - 10, y2: y + 10 }));
+      const spots = PhotoLayout.clock({ area, taken: [...taken, ...dots], max: inOrder.length });
+      const card = boxOf(".detail-card")?.x1 ?? Infinity;
+      return new Map(inOrder.slice(0, spots.length).map(({ id }, i) => [id, spots[i]]).filter(([, box]) => box.x2 < card));
+    }
     return PhotoLayout.frame(
       places.map(({ id, x, y }) => ({ id, x, y, before: photoPins.get(id)?.box })),
       {
-        area: {
-          x1: 8,
-          x2: mapRect.width - 8,
-          y1: (boxOf(".map-top-bar")?.y2 ?? 0) + 8,
-          y2: Math.min(credits?.y1 ?? mapRect.height, dock?.y1 ?? mapRect.height) - 6,
-        },
-        taken: [...controls, boxOf(".map-trail"), credits].filter(Boolean),
+        area,
+        taken,
         card: boxOf(".detail-card")?.x1, // its height differs from place to place, so the photos leave all of that side free
-        max: Math.min(MAX_FRAME_PHOTOS, mostPhotos(mapRect)),
+        max: collection ? BORDER_PHOTOS : Math.min(MAX_FRAME_PHOTOS, mostPhotos(mapRect)),
       }
     );
   }
@@ -3632,7 +3652,7 @@
     el.innerHTML = `
       <div class="frame-photo-card">
         <img src="${escapeHtml(src)}" alt="" draggable="false" />
-        <span><b>${escapeHtml(item.name)}</b>${numberOf(item) ? `<em>${escapeHtml(numberOf(item))}</em>` : ""}</span>
+        ${activeCollection()?.ranked ? `<i class="photo-rank">${spotIn(item)[0] + 1}</i>` : ""}<span><b>${escapeHtml(item.name)}</b>${numberOf(item) ? `<em>${escapeHtml(numberOf(item))}</em>` : ""}</span>
       </div>`;
     const group = document.createElementNS(SVG, "g");
     group.style.setProperty("--pin-color", markerColor(item));
@@ -5074,6 +5094,7 @@
     const one = activeCollection();
     collectionsBtn.classList.toggle("is-active", Boolean(one));
     collectionChip.classList.toggle("hidden", !one);
+    appShell.classList.toggle("ordered-border", Boolean(one?.ordered));
     if (one) collectionChip.querySelector("b").textContent = one.name;
   }
 
@@ -5110,6 +5131,7 @@
     if (state.atlas !== "world" || state.region?.slug !== "all-world") {
       if (!(await goToPlace("world", "all-world", {}))) return;
     }
+    [...photoPins.keys()].forEach(removePhotoPin); // they are made again with, or without, a number
     Object.assign(state, { placeGroup: slug ? `c-${slug}` : "all", filter: "all", eraFilter: "all", sortMode: slug ? "rank" : state.sortMode, listLimit: 120 });
     renderFilterPills();
     syncToolbarFromState();

@@ -1024,7 +1024,7 @@ html, body {
 .collection-card b, .collection-card small { display: block; line-height: 1.3; }
 .collection-card small { margin-top: 1px; color: var(--text-muted); font-size: 0.75rem; }
 .collection-chip { position: absolute; top: calc(52px + var(--system-top, 0px)); left: 50%; z-index: 540; display: flex; align-items: center; gap: 4px; max-width: calc(100% - 130px); padding: 3px 4px 3px 15px; border: 1px solid var(--accent); border-radius: 999px; background: var(--bg-popup); box-shadow: var(--shadow); transform: translateX(-50%); }
-.collection-chip.hidden { display: none; }
+.collection-chip.hidden, .map-stage:has(.collection-chip:not(.hidden)) .today-card { display: none; }
 .collection-chip b { overflow: hidden; font-family: "Playfair Display", Georgia, serif; font-size: 1rem; text-overflow: ellipsis; white-space: nowrap; }
 .collection-chip button { width: 32px; height: 32px; flex: none; border: none; border-radius: 50%; background: none; color: var(--text-muted); font-size: 1.2rem; line-height: 1; cursor: pointer; }
 .collection-chip button:hover { background: var(--bg-hover); color: var(--text-main); }
@@ -1756,7 +1756,11 @@ body.resizing-dock {
   text-align: center;
 }
 .photo-pin.gliding .photo-pin-card { animation: none; }
-.frame-photo-card em { display: block; color: var(--accent); font-style: normal; font-weight: 700; }
+/* In the order of a collection the lines cross all over the map: they are only a hint until the mouse is on a photo or a dot */
+.ordered-border .frame-lines > g:not(.lit, .selected) line { opacity: 0.1; }
+.ordered-border .frame-lines > g:not(.lit, .selected) line.edge { opacity: 0; }
+.photo-rank { position: absolute; top: 5px; left: 5px; min-width: 22px; padding: 0 6px; border-radius: 999px; background: #f0b445; color: #14100a; font-size: 0.75rem; font-style: normal; font-weight: 700; line-height: 20px; text-align: center; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5); }
+.frame-photo-card em { display: block; color: #fbbf4d; font-style: normal; font-weight: 700; }
 .frame-photo-card b { display: -webkit-box; overflow: hidden; font-weight: 600; -webkit-box-orient: vertical; -webkit-line-clamp: 2; } /* the rest of a long name is in the title */
 .frame-photo:is(.lit, .selected) .frame-photo-card { box-shadow: 0 0 0 3px var(--accent), 0 4px 14px rgba(0, 0, 0, 0.5); }
 .frame-photo.lit .frame-photo-card { transform: scale(1.12); }
