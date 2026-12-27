@@ -172,9 +172,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 39.962375,
       "lng": -83.002087,
@@ -423,8 +421,8 @@
       "lat": 39.101639,
       "lng": -84.512444,
       "location": "Ohio, Midwest",
-      "condition": "Landmark in downtown Cincinnati, Ohio, United States",
-      "summary": "Tyler Davidson Fountain — Landmark in downtown Cincinnati, Ohio, United States.",
+      "condition": "Statue and fountain located in Cincinnati, Ohio",
+      "summary": "Tyler Davidson Fountain — Statue and fountain located in Cincinnati, Ohio.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tyler_Davidson_Fountain",
       "notability": 44
     },
@@ -525,8 +523,8 @@
       "lat": 41.51,
       "lng": -81.591389,
       "location": "Ohio, Midwest",
-      "condition": "Building",
-      "summary": "James A. Garfield Memorial — Building in Ohio.",
+      "condition": "Mausoleum in Cleveland, Ohio",
+      "summary": "James A. Garfield Memorial — Mausoleum in Cleveland, Ohio.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/James_A._Garfield_Memorial",
       "notability": 50
     },

@@ -261,8 +261,8 @@
       "lat": 55.858025,
       "lng": -4.290924,
       "location": "Glasgow City, Scotland",
-      "condition": "Building in Glasgow City, Scotland, UK",
-      "summary": "BBC Pacific Quay — Building in Glasgow City, Scotland, UK.",
+      "condition": "Headquarters of BBC Scotland",
+      "summary": "BBC Pacific Quay — Headquarters of BBC Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/BBC_Pacific_Quay",
       "notability": 35
     },
@@ -356,6 +356,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "medieval",
@@ -415,7 +416,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 55.8585,
       "lng": -4.25824,
@@ -434,7 +437,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -565,8 +567,8 @@
       "lat": 55.850379,
       "lng": -4.23264,
       "location": "Glasgow City, Scotland",
-      "condition": "Building in Glasgow, Scotland, UK",
-      "summary": "Templeton On The Green — Building in Glasgow, Scotland, UK.",
+      "condition": "Distinctive building near the People's Palace, in Glasgow, Scotland",
+      "summary": "Templeton On The Green — Distinctive building near the People's Palace, in Glasgow, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Templeton_On_The_Green",
       "notability": 36
     },
@@ -1050,8 +1052,8 @@
       "name": "Red Road Flats",
       "built": 1968,
       "yearDisplay": "1968",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2015,
+      "status": "gone",
       "category": "modern",
       "themes": [],
       "era": "modern",
@@ -1198,8 +1200,8 @@
       "lat": 55.8596,
       "lng": -4.25556,
       "location": "Glasgow City, Scotland",
-      "condition": "Building in Glasgow, Scotland, UK",
-      "summary": "The Lighthouse — Building in Glasgow, Scotland, UK.",
+      "condition": "Renamed, A-listed conversion of the former offices of the Glasgow Herald newspaper",
+      "summary": "The Lighthouse — Renamed, A-listed conversion of the former offices of the Glasgow Herald newspaper.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Lighthouse,_Glasgow",
       "notability": 36
     },

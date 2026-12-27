@@ -206,8 +206,8 @@
     {
       "id": "cyprus-kolossi-castle",
       "name": "Kolossi Castle",
-      "built": 1210,
-      "yearDisplay": "1210",
+      "built": 1454,
+      "yearDisplay": "1454",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -515,8 +515,8 @@
       "lat": 35.0895,
       "lng": 32.555,
       "location": "Cyprus, Asia",
-      "condition": "Notable landmark",
-      "summary": "Gialia Monastery — Notable landmark in Cyprus.",
+      "condition": "Ruined Georgian Orthodox monastery from the medieval period",
+      "summary": "Gialia Monastery — Ruined Georgian Orthodox monastery from the medieval period in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gialia_Monastery",
       "notability": 27
     },
@@ -529,9 +529,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 35.15242,
       "lng": 33.36717,
@@ -960,8 +958,8 @@
       "lat": 34.98555,
       "lng": 33.99769,
       "location": "Cyprus, Asia",
-      "condition": "Vhugala",
-      "summary": "Parko Paliatso — Vhugala in Cyprus.",
+      "condition": "Amusement park in Cyprus",
+      "summary": "Parko Paliatso — Amusement park in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parko_Paliatso",
       "notability": 22
     },
@@ -1316,8 +1314,8 @@
       "lat": 34.568,
       "lng": 32.934,
       "location": "Cyprus, Asia",
-      "condition": "Notable landmark",
-      "summary": "Cape Zevgari — Notable landmark in Cyprus.",
+      "condition": "Most southerly part of the island",
+      "summary": "Cape Zevgari — Most southerly part of the island in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Zevgari",
       "notability": 25
     },
@@ -1357,8 +1355,8 @@
       "lat": 34.716667,
       "lng": 33.270833,
       "location": "Cyprus, Asia",
-      "condition": "Place in Limassol District, Cyprus",
-      "summary": "Governor's Beach — Place in Limassol District, Cyprus.",
+      "condition": "Beach in Cyprus",
+      "summary": "Governor's Beach — Beach in Cyprus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Governor's_Beach,_Limassol",
       "notability": 24
     },

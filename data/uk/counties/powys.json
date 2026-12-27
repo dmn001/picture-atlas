@@ -834,8 +834,8 @@
       "name": "Sycharth Castle",
       "built": 1850,
       "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1403,
+      "status": "gone",
       "category": "ancient",
       "themes": [
         "historic"

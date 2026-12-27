@@ -412,8 +412,8 @@
       "lat": 55.75,
       "lng": 37.615833,
       "location": "Moscow, Central Russia",
-      "condition": "Palace in Moscow",
-      "summary": "Grand Kremlin Palace — Palace in Moscow.",
+      "condition": "Palace in Moscow, Russia",
+      "summary": "Grand Kremlin Palace — Palace in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Kremlin_Palace",
       "notability": 75
     },
@@ -468,12 +468,12 @@
       "era": "modern",
       "lat": 55.703056,
       "lng": 37.530278,
-      "condition": "Architectural structure in Moscow, Russia",
+      "condition": "Seven Stalin-era skyscrapers in Moscow, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Seven_Sisters_(Moscow)",
       "notability": 70,
       "themes": [],
       "location": "Moscow, Central Russia",
-      "summary": "Seven Sisters — Architectural structure in Moscow, Russia."
+      "summary": "Seven Sisters — Seven Stalin-era skyscrapers in Moscow, Russia."
     },
     {
       "id": "moscow-leningradsky-railway-station",
@@ -678,8 +678,8 @@
       "lat": 55.75378,
       "lng": 37.619308,
       "location": "Moscow, Central Russia",
-      "condition": "Cemetery in Moscow",
-      "summary": "Kremlin Wall Necropolis — Cemetery in Moscow.",
+      "condition": "Burial site in central Moscow",
+      "summary": "Kremlin Wall Necropolis — Burial site in central Moscow.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kremlin_Wall_Necropolis",
       "notability": 85
     },
@@ -756,14 +756,14 @@
       "era": "industrial",
       "lat": 55.57874,
       "lng": 37.45595,
-      "condition": "Place of mass executions during Stalinism near Moscow, Russia",
+      "condition": "Execution venue and burial ground in Moscow Oblast",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kommunarka_shooting_ground",
       "notability": 62,
       "themes": [
         "historic"
       ],
       "location": "Moscow, Central Russia",
-      "summary": "Kommunarka shooting ground — Place of mass executions during Stalinism near Moscow, Russia."
+      "summary": "Kommunarka shooting ground — Execution venue and burial ground in Moscow Oblast."
     },
     {
       "id": "moscow-lenin-s-mausoleum",
@@ -781,8 +781,8 @@
       "lat": 55.753611,
       "lng": 37.619722,
       "location": "Moscow, Central Russia",
-      "condition": "Architectural structure in Red Square, Moscow, Russia",
-      "summary": "Lenin's Mausoleum — Architectural structure in Red Square, Moscow, Russia.",
+      "condition": "Tomb in Moscow, Russia",
+      "summary": "Lenin's Mausoleum — Tomb in Moscow, Russia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lenin's_Mausoleum",
       "notability": 110
     },

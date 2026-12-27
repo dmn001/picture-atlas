@@ -113,14 +113,14 @@
       "era": "renaissance",
       "lat": 29.57046,
       "lng": 103.44057,
-      "condition": "Building in Baoguo Temple, Sichuan, China",
+      "condition": "Buddhist temple on Mount Emei in Sichuan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baoguo_Temple_(Mount_Emei)",
       "notability": 33,
       "themes": [
         "historic"
       ],
       "location": "Sichuan, Southwest China",
-      "summary": "Baoguo Temple — Building in Baoguo Temple, Sichuan, China."
+      "summary": "Baoguo Temple — Buddhist temple on Mount Emei in Sichuan, China."
     },
     {
       "id": "sichuan-dzogchen-monastery",
@@ -290,14 +290,14 @@
       "era": "industrial",
       "lat": 30.833667,
       "lng": 104.158075,
-      "condition": "Building in Chengdu, Sichuan, China",
+      "condition": "Buddhist temple in Chengdu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baoguang_Temple",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Sichuan, Southwest China",
-      "summary": "Baoguang Temple — Building in Chengdu, Sichuan, China."
+      "summary": "Baoguang Temple — Buddhist temple in Chengdu, Sichuan, China."
     },
     {
       "id": "sichuan-changlei-monastery",
@@ -330,12 +330,12 @@
       "era": "industrial",
       "lat": 30.60678,
       "lng": 104.1543,
-      "condition": "Building in Chengdu, Sichuan, China",
+      "condition": "Under construction supertall skyscraper in Chengdu, Sichuan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengdu_Greenland_Tower",
       "notability": 39,
       "themes": [],
       "location": "Sichuan, Southwest China",
-      "summary": "Chengdu Greenland Tower — Building in Chengdu, Sichuan, China."
+      "summary": "Chengdu Greenland Tower — Under construction supertall skyscraper in Chengdu, Sichuan, China."
     },
     {
       "id": "sichuan-chengdu-phoenix-hill-football-stadium",
@@ -528,7 +528,7 @@
       "era": "industrial",
       "lat": 30.648306,
       "lng": 104.047028,
-      "condition": "Building in Chengdu, Sichuan, China",
+      "condition": "Historical site in Chengdu",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wuhou_Shrine,_Chengdu",
       "notability": 41,
       "themes": [
@@ -537,7 +537,7 @@
       ],
       "aliases": "Wuhou Shrine, Chengdu",
       "location": "Sichuan, Southwest China",
-      "summary": "Temple of Marquis Wu, Chengdu — Building in Chengdu, Sichuan, China."
+      "summary": "Temple of Marquis Wu, Chengdu — Historical site in Chengdu, Sichuan."
     },
     {
       "id": "sichuan-tianfu-center",
@@ -607,14 +607,14 @@
       "era": "industrial",
       "lat": 29.54021,
       "lng": 103.76881,
-      "condition": "Building in Shizhong District, Sichuan, China",
+      "condition": "Buddhist temple in Sichuan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wuyou_Temple",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Sichuan, Southwest China",
-      "summary": "Wuyou Temple — Building in Shizhong District, Sichuan, China."
+      "summary": "Wuyou Temple — Buddhist temple in Sichuan, China."
     },
     {
       "id": "sichuan-xiangjiaba-dam",
@@ -663,14 +663,14 @@
       "era": "industrial",
       "lat": 30.657,
       "lng": 104.08141,
-      "condition": "Building in Chengdu, Sichuan, China",
+      "condition": "Buddhist temple in Chengdu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Daci_Temple",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Sichuan, Southwest China",
-      "summary": "Daci Temple — Building in Chengdu, Sichuan, China."
+      "summary": "Daci Temple — Buddhist temple in Chengdu, Sichuan, China."
     },
     {
       "id": "sichuan-immaculate-conception-cathedral",

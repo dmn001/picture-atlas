@@ -43,16 +43,16 @@
     {
       "id": "bengkulu-tropical-rainforest-heritage-of-sumatra",
       "name": "Tropical Rainforest Heritage of Sumatra",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -2.5,
       "lng": 101.5,
       "location": "Bengkulu, Sumatra",

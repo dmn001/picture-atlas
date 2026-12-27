@@ -232,8 +232,8 @@
       "status": "ruined",
       "category": "ancient",
       "era": "industrial",
-      "lat": 36.636111,
-      "lng": 30.557222,
+      "lat": 36.19333,
+      "lng": 30.40306,
       "condition": "Cape located at the south of Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Gelidonya",
       "notability": 35,
@@ -298,7 +298,9 @@
       "condition": "Tower in Antalya, Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hidirlik_Tower",
       "notability": 38,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Antalya, Mediterranean",
       "summary": "Hidirlik Tower — Tower in Antalya, Turkey."
     },
@@ -356,31 +358,31 @@
       "era": "industrial",
       "lat": 36.342806,
       "lng": 30.1705,
-      "condition": "Human settlement in Antalya, Turkey",
+      "condition": "Ancient Lycian city",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Limyra",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Antalya, Mediterranean",
-      "summary": "Limyra — Human settlement in Antalya, Turkey."
+      "summary": "Limyra — Ancient Lycian city in Antalya."
     },
     {
       "id": "antalya-mount-chimaera",
       "name": "Mount Chimaera",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 36.431389,
       "lng": 30.455833,
       "condition": "Place in ancient Lycia, Anatolia in Antalya, Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Chimaera",
       "notability": 41,
       "themes": [
-        "historic"
+        "nature"
       ],
       "location": "Antalya, Mediterranean",
       "summary": "Mount Chimaera — Place in ancient Lycia, Anatolia in Antalya, Turkey."
@@ -560,14 +562,14 @@
       "era": "industrial",
       "lat": 36.9925,
       "lng": 30.989722,
-      "condition": "Human settlement in Antalya, Turkey",
+      "condition": "Archaeological site in Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sillyon",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Antalya, Mediterranean",
-      "summary": "Sillyon — Human settlement in Antalya, Turkey."
+      "summary": "Sillyon — Archaeological site in Antalya, Turkey."
     },
     {
       "id": "antalya-syedra",

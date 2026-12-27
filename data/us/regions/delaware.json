@@ -278,8 +278,8 @@
       "lat": 39.749,
       "lng": -75.548,
       "location": "Delaware, South",
-      "condition": "Building in Delaware, United States",
-      "summary": "Corporation Trust Center — Building in Delaware, United States.",
+      "condition": "Split-level building at 1209 North Orange Street in Wilmington, Delaware, United States",
+      "summary": "Corporation Trust Center — Split-level building at 1209 North Orange Street in Wilmington, Delaware, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Corporation_Trust_Center",
       "notability": 44
     },
@@ -532,7 +532,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",

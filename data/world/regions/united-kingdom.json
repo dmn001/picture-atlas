@@ -340,15 +340,15 @@
       "id": "united-kingdom-st-margaret-s-church-westminster",
       "name": "St Margaret's Church, Westminster",
       "aliases": "St Margaret's, Westminster",
-      "built": 1050,
-      "yearDisplay": "1050",
+      "built": 1523,
+      "yearDisplay": "1523",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "renaissance",
       "lat": 51.499882,
       "lng": -0.126735,
       "location": "United Kingdom, Europe",
@@ -1054,8 +1054,8 @@
     {
       "id": "united-kingdom-balmoral-castle",
       "name": "Balmoral Castle",
-      "built": 1390,
-      "yearDisplay": "1390",
+      "built": 1856,
+      "yearDisplay": "1856",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -1063,7 +1063,7 @@
         "historic",
         "attraction"
       ],
-      "era": "medieval",
+      "era": "industrial",
       "lat": 57.0407,
       "lng": -3.23016,
       "location": "United Kingdom, Europe",
@@ -1203,8 +1203,8 @@
       "name": "Globe Theatre",
       "built": 1599,
       "yearDisplay": "1599",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1644,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "historic",
@@ -2006,6 +2006,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -2135,8 +2136,8 @@
       "lat": 51.5073,
       "lng": -0.12755,
       "location": "United Kingdom, Europe",
-      "condition": "Area of London, England",
-      "summary": "Charing Cross — Area of London, England.",
+      "condition": "Point from which distances from London are measured",
+      "summary": "Charing Cross — Point from which distances from London are measured in the United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Charing_Cross",
       "notability": 85
     },
@@ -2191,6 +2192,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -2280,8 +2282,8 @@
       "lat": 52.829167,
       "lng": -1.375,
       "location": "United Kingdom, Europe",
-      "condition": "Race track",
-      "summary": "Donington Park — Race track in the United Kingdom.",
+      "condition": "Motorsport circuit in England",
+      "summary": "Donington Park — Motorsport circuit in England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Donington_Park",
       "notability": 72
     },
@@ -2308,16 +2310,16 @@
     {
       "id": "united-kingdom-giant-s-causeway",
       "name": "Giant's Causeway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 55.240833,
       "lng": -6.511667,
       "location": "United Kingdom, Europe",
@@ -2545,7 +2547,6 @@
       "status": "standing",
       "category": "engineering",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -2560,16 +2561,16 @@
     {
       "id": "united-kingdom-jurassic-coast",
       "name": "Jurassic Coast",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 50.705556,
       "lng": -2.989889,
       "location": "United Kingdom, Europe",
@@ -2907,8 +2908,8 @@
       "lat": 51.513611,
       "lng": -0.087222,
       "location": "United Kingdom, Europe",
-      "condition": "Building in the City of London, England, UK",
-      "summary": "Royal Exchange — Building in the City of London, England, UK.",
+      "condition": "Commercial building in London (built 1571, rebuilt 1844)",
+      "summary": "Royal Exchange — Commercial building in London (built 1571, rebuilt 1844) in the United Kingdom.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
       "notability": 71
     },
@@ -2958,16 +2959,16 @@
       "id": "united-kingdom-st-kilda",
       "name": "St Kilda",
       "aliases": "St Kilda, Scotland",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 57.815,
       "lng": -8.5875,
       "location": "United Kingdom, Europe",
@@ -3557,8 +3558,8 @@
       "lat": 53.789064,
       "lng": -2.230225,
       "location": "United Kingdom, Europe",
-      "condition": "Stadium",
-      "summary": "Turf Moor — Stadium in the United Kingdom.",
+      "condition": "Football stadium in Burnley, Lancashire, England",
+      "summary": "Turf Moor — Football stadium in Burnley, Lancashire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Turf_Moor",
       "notability": 79
     },

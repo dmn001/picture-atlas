@@ -111,14 +111,14 @@
       "era": "medieval",
       "lat": 45.702387,
       "lng": 7.248182,
-      "condition": "Building in Aymavilles, Aosta Valley, Italy",
+      "condition": "Castle located in Aymavilles, Aosta Valley, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aymavilles_Castle",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Aosta Valley, Northwest Italy",
-      "summary": "Aymavilles Castle — Building in Aymavilles, Aosta Valley, Italy."
+      "summary": "Aymavilles Castle — Castle located in Aymavilles, Aosta Valley, Italy."
     },
     {
       "id": "aosta-valley-sarre-royal-castle",
@@ -299,14 +299,14 @@
       "era": "medieval",
       "lat": 45.70611,
       "lng": 7.225192,
-      "condition": "Building in Saint-Pierre, Aosta Valley, Italy",
+      "condition": "Castle in the town of Saint-Pierre in Northwestern Italy's Aosta Valley",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarriod_de_la_Tour_Castle",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Aosta Valley, Northwest Italy",
-      "summary": "Sarriod de la Tour Castle — Building in Saint-Pierre, Aosta Valley, Italy."
+      "summary": "Sarriod de la Tour Castle — Castle in the town of Saint-Pierre in Northwestern Italy's Aosta Valley."
     },
     {
       "id": "aosta-valley-savoy-castle",
@@ -340,14 +340,14 @@
       "era": "industrial",
       "lat": 45.741583,
       "lng": 7.628421,
-      "condition": "Building in Châtillon, Aosta Valley, Italy",
+      "condition": "Castle in Aosta Valley, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ussel_Castle",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Aosta Valley, Northwest Italy",
-      "summary": "Ussel Castle — Building in Châtillon, Aosta Valley, Italy."
+      "summary": "Ussel Castle — Castle in Aosta Valley, Italy."
     },
     {
       "id": "aosta-valley-verr-s-castle",

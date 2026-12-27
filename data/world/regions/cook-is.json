@@ -135,8 +135,8 @@
       "lat": -21.951,
       "lng": -157.929,
       "location": "Cook Is., Oceania",
-      "condition": "Island",
-      "summary": "Lake Tiriara — Island in the Cook Islands.",
+      "condition": "Lake in the Cook Islands",
+      "summary": "Lake Tiriara — Lake in the Cook Islands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tiriara",
       "notability": 22
     },
@@ -216,8 +216,8 @@
       "lat": -21.238903,
       "lng": -159.789056,
       "location": "Cook Is., Oceania",
-      "condition": "Mountain",
-      "summary": "Te Manga — Mountain in the Cook Islands.",
+      "condition": "Highest point of the Cook Islands",
+      "summary": "Te Manga — Highest point of the Cook Islands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Te_Manga",
       "notability": 38
     },

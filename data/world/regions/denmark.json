@@ -138,8 +138,8 @@
       "lat": 56.156861,
       "lng": 10.210583,
       "location": "Denmark, Europe",
-      "condition": "Cathedral",
-      "summary": "Aarhus Cathedral — Cathedral in Denmark.",
+      "condition": "Cathedral in Aarhus, Denmark",
+      "summary": "Aarhus Cathedral — Cathedral in Aarhus, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aarhus_Cathedral",
       "notability": 47
     },
@@ -179,8 +179,8 @@
       "lat": 55.677222,
       "lng": 12.58,
       "location": "Denmark, Europe",
-      "condition": "Building in Copenhagen, Denmark",
-      "summary": "Copenhagen Castle — Building in Copenhagen, Denmark.",
+      "condition": "Castle in Copenhagen, Denmark, demolished 1731",
+      "summary": "Copenhagen Castle — Castle in Copenhagen, Denmark, demolished 1731.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Copenhagen_Castle",
       "notability": 47
     },
@@ -220,8 +220,8 @@
       "lat": 55.176389,
       "lng": 10.489444,
       "location": "Denmark, Europe",
-      "condition": "Castle",
-      "summary": "Egeskov Castle — Castle in Denmark.",
+      "condition": "Castle in Funen, Denmark",
+      "summary": "Egeskov Castle — Castle in Funen, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Egeskov_Castle",
       "notability": 65
     },
@@ -367,8 +367,8 @@
       "lat": 55.67549,
       "lng": 12.58412,
       "location": "Denmark, Europe",
-      "condition": "Building in Copenhagen",
-      "summary": "Børsen — Building in Copenhagen, Denmark.",
+      "condition": "17th-century commodity bourse and later stock exchange in the centre of Copenhagen, Denmark",
+      "summary": "Børsen — 17th-century commodity bourse and later stock exchange in the centre of Copenhagen, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Børsen",
       "notability": 70
     },
@@ -582,8 +582,8 @@
     {
       "id": "denmark-royal-danish-theatre",
       "name": "Royal Danish Theatre",
-      "built": 1748,
-      "yearDisplay": "1748",
+      "built": 1874,
+      "yearDisplay": "1874",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -591,7 +591,7 @@
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
+      "era": "industrial",
       "lat": 55.67966,
       "lng": 12.586286,
       "location": "Denmark, Europe",
@@ -921,8 +921,8 @@
       "lat": 55.730688,
       "lng": 9.114958,
       "location": "Denmark, Europe",
-      "condition": "Building in Billund, Denmark",
-      "summary": "Lego House — Building in Billund, Denmark.",
+      "condition": "Lego experience centre in Billund, Denmark",
+      "summary": "Lego House — Lego experience centre in Billund, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lego_House_(Billund)",
       "notability": 40
     },
@@ -954,7 +954,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 55.67987,
       "lng": 12.59041,
@@ -1053,13 +1055,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 55.6938,
       "lng": 12.548,
       "location": "Denmark, Europe",
-      "condition": "Building in Copenhagen",
-      "summary": "Ungdomshuset — Building in Copenhagen, Denmark.",
+      "condition": "Former music venue in Copenhagen, Denmark",
+      "summary": "Ungdomshuset — Former music venue in Copenhagen, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ungdomshuset",
       "notability": 47
     },
@@ -1078,6 +1082,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kongens_Nytorv",
       "notability": 47,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Denmark, Europe",
@@ -1438,8 +1443,8 @@
       "lat": 56.15248,
       "lng": 10.20316,
       "location": "Denmark, Europe",
-      "condition": "City hall",
-      "summary": "Aarhus City Hall — City hall in Denmark.",
+      "condition": "City hall of Aarhus, Denmark",
+      "summary": "Aarhus City Hall — City hall of Aarhus, Denmark.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aarhus_City_Hall",
       "notability": 47
     },

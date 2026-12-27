@@ -112,9 +112,7 @@
       "condition": "Church in São Paulo, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orthodox_Metropolitan_Cathedral_of_São_Paulo",
       "notability": 34,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Orthodox Metropolitan Cathedral of São Paulo",
       "location": "São Paulo, Southeast Brazil",
       "summary": "Catedral Metropolitana Ortodoxa — Church in São Paulo, Brazil."
@@ -151,9 +149,7 @@
       "condition": "Mosque in São Paulo, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mesquita_Brasil",
       "notability": 35,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "São Paulo, Southeast Brazil",
       "summary": "Mesquita Brasil — Mosque in São Paulo, Brazil."
     },
@@ -477,14 +473,14 @@
       "era": "industrial",
       "lat": -23.547579,
       "lng": -46.637438,
-      "condition": "Building in São Paulo, Brazil",
+      "condition": "City hall of the city of São Paulo, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Matarazzo_Building",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "São Paulo, Southeast Brazil",
-      "summary": "Matarazzo Building — Building in São Paulo, Brazil."
+      "summary": "Matarazzo Building — City hall of the city of São Paulo, Brazil."
     },
     {
       "id": "sao-paulo-est-dio-do-pacaembu",
@@ -666,8 +662,8 @@
       "lat": -23.546611,
       "lng": -46.644361,
       "location": "São Paulo, Southeast Brazil",
-      "condition": "Skyscraper in São Paulo",
-      "summary": "Edifício Copan — Skyscraper in São Paulo.",
+      "condition": "Skyscraper in São Paulo, Brazil",
+      "summary": "Edifício Copan — Skyscraper in São Paulo, Brazil.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Edifício_Copan",
       "notability": 66
     },

@@ -175,7 +175,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/City_Theater_of_Tehran",
       "notability": 39,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Tehran, Northern Iran",
@@ -195,9 +194,7 @@
       "condition": "Hussainiya and mosque in Tehran, Iranian national heritage site in Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hosseiniyeh_Ershad",
       "notability": 36,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Hosseiniyeh Ershad",
       "location": "Tehran, Northern Iran",
       "summary": "Ershad Hussainiya — Hussainiya and mosque in Tehran, Iranian national heritage site in Iran."
@@ -419,9 +416,7 @@
       "condition": "Former royal residence in Niavaran Palace Complex, Tehran, Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Niavaran_Palace",
       "notability": 35,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Tehran, Northern Iran",
       "summary": "Niavaran Palace — Former royal residence in Niavaran Palace Complex, Tehran, Iran."
     },
@@ -469,8 +464,8 @@
       "name": "Rafi'-Nia synagogue",
       "built": 1958,
       "yearDisplay": "1958",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2026,
+      "status": "gone",
       "category": "estate",
       "era": "modern",
       "lat": 35.704332,
@@ -478,9 +473,7 @@
       "condition": "Destroyed synagogue in Tehran, Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rafi'-Nia_synagogue",
       "notability": 34,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Tehran, Northern Iran",
       "summary": "Rafi'-Nia synagogue — Destroyed synagogue in Tehran, Iran."
     },
@@ -603,9 +596,7 @@
       "condition": "Cathedral in Tehran, Iranian national heritage site in Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Sarkis_Cathedral,_Tehran",
       "notability": 46,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Saint Sarkis Cathedral, Tehran",
       "location": "Tehran, Northern Iran",
       "summary": "Saint Sarkis Cathedral — Cathedral in Tehran, Iranian national heritage site in Iran."
@@ -707,9 +698,7 @@
       "condition": "Synagogue in Tehran, Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yusef_Abad_Synagogue",
       "notability": 44,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Tehran, Northern Iran",
       "summary": "Yusef Abad Synagogue — Synagogue in Tehran, Iran."
     },

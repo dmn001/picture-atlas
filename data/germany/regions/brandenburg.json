@@ -416,7 +416,7 @@
       "built": 1930,
       "yearDisplay": "1930s",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "gone",
       "category": "modern",
       "era": "industrial",
       "lat": 53.0086,
@@ -424,9 +424,7 @@
       "condition": "Hermann Göring's country residence in Brandenburg, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carinhall",
       "notability": 60,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Brandenburg, Eastern Germany",
       "summary": "Carinhall — Hermann Göring's country residence in Brandenburg, Germany."
     },
@@ -638,14 +636,14 @@
       "era": "industrial",
       "lat": 52.380984,
       "lng": 13.020493,
-      "condition": "Building in Potsdam, Brandenburg, Germany",
+      "condition": "Historic house in Potsdam, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Carlshagen",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Brandenburg, Eastern Germany",
-      "summary": "Villa Carlshagen — Building in Potsdam, Brandenburg, Germany."
+      "summary": "Villa Carlshagen — Historic house in Potsdam, Brandenburg, Germany."
     },
     {
       "id": "brandenburg-youth-protection-camp-uckermark",
@@ -844,14 +842,14 @@
       "era": "industrial",
       "lat": 52.7065,
       "lng": 13.544,
-      "condition": "Architectural structure in Brandenburg, Germany",
+      "condition": "Training centre complex in Brandenburg, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/ADGB_Trade_Union_School",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Brandenburg, Eastern Germany",
-      "summary": "ADGB Trade Union School — Architectural structure in Brandenburg, Germany."
+      "summary": "ADGB Trade Union School — Training centre complex in Brandenburg, Germany."
     },
     {
       "id": "brandenburg-leag-energie-stadion",
@@ -905,14 +903,14 @@
       "era": "industrial",
       "lat": 52.774167,
       "lng": 13.526389,
-      "condition": "Building complex in Wandlitz, Brandenburg, Germany",
+      "condition": "Residential building located by Lake Bogensee, near the town of Wandlitz, Germany, some north of Berlin",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_Bogensee",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Brandenburg, Eastern Germany",
-      "summary": "Villa Bogensee — Building complex in Wandlitz, Brandenburg, Germany."
+      "summary": "Villa Bogensee — Residential building located by Lake Bogensee, near the town of Wandlitz, Germany, some north of Berlin."
     },
     {
       "id": "brandenburg-bogensee",

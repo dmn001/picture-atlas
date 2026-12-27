@@ -601,9 +601,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 42.6585,
       "lng": 21.1636,
@@ -743,9 +741,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 42.690556,
       "lng": 21.123611,

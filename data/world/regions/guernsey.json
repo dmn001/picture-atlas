@@ -421,8 +421,8 @@
       "lat": 49.43778,
       "lng": -2.3625,
       "location": "Guernsey, Europe",
-      "condition": "Building in Sark, Guernsey",
-      "summary": "La Seigneurie — Building in Sark, Guernsey.",
+      "condition": "Home of the Seigneur of Sark",
+      "summary": "La Seigneurie — Home of the Seigneur of Sark in Guernsey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Seigneurie",
       "notability": 35
     },
@@ -454,9 +454,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 49.442564,
       "lng": -2.587661,
@@ -475,6 +473,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",

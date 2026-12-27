@@ -513,13 +513,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 55.78,
       "lng": -4.0315,
       "location": "South Lanarkshire, Scotland",
-      "condition": "Building in South Lanarkshire, Scotland, UK",
-      "summary": "Hamilton Palace — Building in South Lanarkshire, Scotland, UK.",
+      "condition": "Grand house in South Lanarkshire, Scotland",
+      "summary": "Hamilton Palace — Grand house in South Lanarkshire, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hamilton_Palace",
       "notability": 41
     },

@@ -107,15 +107,15 @@
     {
       "id": "hungary-esztergom-basilica",
       "name": "Esztergom Basilica",
-      "built": 1001,
-      "yearDisplay": "1001",
+      "built": 1869,
+      "yearDisplay": "1822–1869",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "industrial",
       "lat": 47.798889,
       "lng": 18.736389,
       "location": "Hungary, Europe",
@@ -284,8 +284,8 @@
       "lat": 47.4978,
       "lng": 19.0382,
       "location": "Hungary, Europe",
-      "condition": "Building in Budapest and official residence of the President of Hungary",
-      "summary": "Sándor Palace — Building in Budapest and official residence of the President of Hungary.",
+      "condition": "Palace in Budapest, Hungary",
+      "summary": "Sándor Palace — Palace in Budapest, Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sándor_Palace",
       "notability": 59
     },
@@ -326,8 +326,8 @@
       "lat": 47.8994,
       "lng": 20.37326,
       "location": "Hungary, Europe",
-      "condition": "Church",
-      "summary": "Basilica in Eger — Church in Hungary.",
+      "condition": "Religious building affiliated with the Catholic Church",
+      "summary": "Basilica in Eger — Religious building affiliated with the Catholic Church in Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Eger",
       "notability": 40
     },
@@ -448,8 +448,8 @@
       "lat": 47.7448,
       "lng": 18.1989,
       "location": "Hungary, Europe",
-      "condition": "Roman fort",
-      "summary": "Castra Celemantia — Roman fort in Hungary.",
+      "condition": "Archaeological site in Slovakia",
+      "summary": "Castra Celemantia — Archaeological site in Slovakia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Celemantia",
       "notability": 39
     },
@@ -622,9 +622,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 47.499747,
       "lng": 19.047981,
@@ -671,8 +669,8 @@
       "lat": 47.996111,
       "lng": 19.591667,
       "location": "Hungary, Europe",
-      "condition": "UNESCO World Heritage Site · Place in Nógrád, Hungary",
-      "summary": "Hollókő — UNESCO World Heritage Site · Place in Nógrád, Hungary.",
+      "condition": "UNESCO World Heritage Site · Village in northern Hungary",
+      "summary": "Hollókő — UNESCO World Heritage Site · Village in northern Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hollókő",
       "notability": 104
     },
@@ -691,8 +689,8 @@
       "lat": 47.50085,
       "lng": 19.03143,
       "location": "Hungary, Europe",
-      "condition": "Museum",
-      "summary": "Hospital in the Rock Nuclear Bunker Museum — Museum in Hungary.",
+      "condition": "Museum in Budapest, Hungary",
+      "summary": "Hospital in the Rock Nuclear Bunker Museum — Museum in Budapest, Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hospital_in_the_Rock",
       "notability": 38
     },
@@ -723,9 +721,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 47.492139,
       "lng": 19.052219,
@@ -743,13 +739,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 47.4997,
       "lng": 18.96389,
       "location": "Hungary, Europe",
-      "condition": "Observatory",
-      "summary": "Konkoly Observatory — Observatory in Hungary.",
+      "condition": "Astronomical observatory in Budapest, Hungary",
+      "summary": "Konkoly Observatory — Astronomical observatory in Budapest, Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Konkoly_Observatory",
       "notability": 38
     },
@@ -903,8 +901,8 @@
       "lat": 46.913889,
       "lng": 17.889444,
       "location": "Hungary, Europe",
-      "condition": "Monastery",
-      "summary": "Tihany Abbey — Monastery in Hungary.",
+      "condition": "Benedictine monastery in Hungary",
+      "summary": "Tihany Abbey — Benedictine monastery in Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tihany_Abbey",
       "notability": 43
     },
@@ -923,8 +921,8 @@
       "lat": 47.515278,
       "lng": 19.081944,
       "location": "Hungary, Europe",
-      "condition": "Castle",
-      "summary": "Vajdahunyad Castle — Castle in Hungary.",
+      "condition": "Castle in Budapest City Park, Hungary",
+      "summary": "Vajdahunyad Castle — Castle in Budapest City Park, Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vajdahunyad_Castle",
       "notability": 63
     },
@@ -1048,8 +1046,8 @@
       "lat": 47.49792,
       "lng": 19.05889,
       "location": "Hungary, Europe",
-      "condition": "Synagogue",
-      "summary": "Rumbach Street synagogue — Synagogue in Hungary.",
+      "condition": "Neolog synagogue in Budapest, Hungary",
+      "summary": "Rumbach Street synagogue — Neolog synagogue in Budapest, Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rumbach_Street_Synagogue",
       "notability": 35
     },
@@ -1329,8 +1327,8 @@
       "lat": 46.24901,
       "lng": 20.14919,
       "location": "Hungary, Europe",
-      "condition": "Church",
-      "summary": "Votive Church of Szeged — Church in Hungary.",
+      "condition": "Twin-spired church in Szeged",
+      "summary": "Votive Church of Szeged — Twin-spired church in Szeged, Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Votive_Church,_Szeged",
       "notability": 42
     },
@@ -1449,7 +1447,7 @@
       "lat": 46.093247,
       "lng": 18.140344,
       "location": "Hungary, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Hungary",
       "summary": "Jakab-hegy — Mountain in Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakab-hegy",
       "notability": 35
@@ -1509,8 +1507,8 @@
       "lat": 47.6,
       "lng": 20.666667,
       "location": "Hungary, Europe",
-      "condition": "Reservoir",
-      "summary": "Lake Tisza — Reservoir in Hungary.",
+      "condition": "Artificial lake in Hungary",
+      "summary": "Lake Tisza — Artificial lake in Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tisza",
       "notability": 55
     },
@@ -1624,8 +1622,8 @@
       "lat": 47.468611,
       "lng": 19.0675,
       "location": "Hungary, Europe",
-      "condition": "Road bridge",
-      "summary": "Rákóczi Bridge — Road bridge in Hungary.",
+      "condition": "Bridge in Budapest",
+      "summary": "Rákóczi Bridge — Bridge in Budapest, Hungary.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rákóczi_Bridge",
       "notability": 43
     },

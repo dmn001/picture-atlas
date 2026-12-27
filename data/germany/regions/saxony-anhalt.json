@@ -62,8 +62,8 @@
     {
       "id": "saxony-anhalt-st-cyriakus",
       "name": "St. Cyriakus",
-      "built": 901,
-      "yearDisplay": "901",
+      "built": 1014,
+      "yearDisplay": "1014",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -397,7 +397,7 @@
       "era": "industrial",
       "lat": 51.8392,
       "lng": 12.2267,
-      "condition": "Building complex in Dessau, Saxony-Anhalt, Germany",
+      "condition": "Building-complex in Dessau-Roßlau",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bauhaus_Dessau",
       "notability": 55,
       "themes": [
@@ -405,7 +405,7 @@
         "attraction"
       ],
       "location": "Saxony-Anhalt, Eastern Germany",
-      "summary": "Bauhaus Dessau — Building complex in Dessau, Saxony-Anhalt, Germany."
+      "summary": "Bauhaus Dessau — Building-complex in Dessau-Roßlau, Saxony-Anhalt."
     },
     {
       "id": "saxony-anhalt-getec-arena",
@@ -436,13 +436,13 @@
       "era": "industrial",
       "lat": 52.1269,
       "lng": 11.6343,
-      "condition": "Architectural structure in Saxony-Anhalt, Germany",
+      "condition": "2005 German building by Friedensreich Hundertwasser",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Citadel_of_Magdeburg",
       "notability": 36,
       "themes": [],
       "aliases": "Green Citadel of Magdeburg",
       "location": "Saxony-Anhalt, Eastern Germany",
-      "summary": "Grüne Zitadelle — Architectural structure in Saxony-Anhalt, Germany."
+      "summary": "Grüne Zitadelle — 2005 German building by Friedensreich Hundertwasser in Saxony-Anhalt."
     },
     {
       "id": "saxony-anhalt-halberstadt-cathedral",
@@ -904,7 +904,7 @@
       "era": "modern",
       "lat": 51.15,
       "lng": 11.8126,
-      "condition": "Building in Naumburg, Saxony-Anhalt, Germany",
+      "condition": "Building dedicated to the life and work of the German philosopher Friedrich Nietzsche",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nietzsche-Haus,_Naumburg",
       "notability": 33,
       "themes": [
@@ -912,7 +912,7 @@
       ],
       "aliases": "Nietzsche-Haus, Naumburg",
       "location": "Saxony-Anhalt, Eastern Germany",
-      "summary": "Nietzsche-Haus — Building in Naumburg, Saxony-Anhalt, Germany."
+      "summary": "Nietzsche-Haus — Building dedicated to the life and work of the German philosopher Friedrich Nietzsche in Saxony-Anhalt."
     },
     {
       "id": "saxony-anhalt-ferropolis",

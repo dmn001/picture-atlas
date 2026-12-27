@@ -97,8 +97,8 @@
       "lat": 12.110292,
       "lng": -68.939408,
       "location": "Curaçao, North America",
-      "condition": "Building in Curacao in the Caribbean",
-      "summary": "Basilica of St. Anne, Willemstad — Building in Curacao in the Caribbean, Curaçao.",
+      "condition": "Religious building",
+      "summary": "Basilica of St. Anne, Willemstad — Religious building in Curaçao.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_St._Anne,_Willemstad",
       "notability": 28
     },
@@ -158,8 +158,8 @@
       "lat": 12.11477,
       "lng": -68.92681,
       "location": "Curaçao, North America",
-      "condition": "Mexico",
-      "summary": "Fort Nassau — Mexico in Curaçao.",
+      "condition": "Historic fort in Willemstad, Curaçao",
+      "summary": "Fort Nassau — Historic fort in Willemstad, Curaçao.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Nassau_(Curaçao)",
       "notability": 30
     },
@@ -191,9 +191,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 12.1155,
       "lng": -68.949056,
@@ -211,7 +209,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 12.106111,
       "lng": -68.935306,
@@ -436,8 +436,8 @@
       "lat": 12.17929,
       "lng": -68.94824,
       "location": "Curaçao, North America",
-      "condition": "Curaçao",
-      "summary": "Hato Caves — Curaçao.",
+      "condition": "Marine coral limestone caves on the island of Curaçao",
+      "summary": "Hato Caves — Marine coral limestone caves on the island of Curaçao.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hato_Caves",
       "notability": 32
     },

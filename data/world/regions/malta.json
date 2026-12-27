@@ -742,6 +742,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -782,9 +783,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 35.871759,
       "lng": 14.508275,
@@ -802,7 +801,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 35.873889,
       "lng": 14.506111,
@@ -870,8 +871,8 @@
       "lat": 35.836417,
       "lng": 14.528028,
       "location": "Malta, Europe",
-      "condition": "Cave",
-      "summary": "Għar Dalam — Cave in Malta.",
+      "condition": "Cave and archaeological site in Malta",
+      "summary": "Għar Dalam — Cave and archaeological site in Malta.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Għar_Dalam",
       "notability": 58
     },
@@ -983,7 +984,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 35.884722,
       "lng": 14.403444,
@@ -1349,8 +1352,8 @@
       "lat": 35.861531,
       "lng": 14.400614,
       "location": "Malta, Europe",
-      "condition": "Building in Buskett Gardens (Malta)",
-      "summary": "Verdala Palace — Building in Buskett Gardens (Malta).",
+      "condition": "Palace in the Buskett Gardens, limits of Siġġiewi, Malta",
+      "summary": "Verdala Palace — Palace in the Buskett Gardens, limits of Siġġiewi, Malta.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Verdala_Palace",
       "notability": 45
     },
@@ -1652,8 +1655,8 @@
       "lat": 35.930981,
       "lng": 14.461806,
       "location": "Malta, Europe",
-      "condition": "Notable landmark",
-      "summary": "Fort Madalena — Notable landmark in Malta.",
+      "condition": "Polygonal fort in Madliena, in the limits of Swieqi, Malta",
+      "summary": "Fort Madalena — Polygonal fort in Madliena, in the limits of Swieqi, Malta.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Madalena",
       "notability": 29
     },
@@ -1811,8 +1814,8 @@
       "lat": 36.062,
       "lng": 14.283,
       "location": "Malta, Europe",
-      "condition": "Bay",
-      "summary": "Ramla Bay — Bay in Malta.",
+      "condition": "Bay with a beach of reddish-coloured sand in Gozo, Malta",
+      "summary": "Ramla Bay — Bay with a beach of reddish-coloured sand in Gozo, Malta.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramla_Bay",
       "notability": 40
     },

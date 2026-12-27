@@ -90,9 +90,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -15.4188,
       "lng": 28.3037,
@@ -111,15 +109,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -15.41391,
       "lng": 28.3152,
       "location": "Zambia, Africa",
-      "condition": "Building in Zambia",
-      "summary": "Child Jesus Cathedral — Building in Zambia.",
+      "condition": "Religious building of the Catholic Church",
+      "summary": "Child Jesus Cathedral — Religious building of the Catholic Church in Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Child_Jesus_Cathedral,_Lusaka",
       "notability": 23
     },
@@ -235,8 +231,8 @@
       "lat": -10.2162,
       "lng": 31.193,
       "location": "Zambia, Africa",
-      "condition": "Building in Zambia",
-      "summary": "Kasama Cathedral — Building in Zambia.",
+      "condition": "Religious building belonging to the Catholic Church",
+      "summary": "Kasama Cathedral — Religious building belonging to the Catholic Church in Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._John_the_Apostle_Cathedral,_Kasama",
       "notability": 19
     },
@@ -268,7 +264,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": -12.3,
       "lng": 30.316667,
@@ -423,8 +421,8 @@
       "lat": -15.4167,
       "lng": 28.2833,
       "location": "Zambia, Africa",
-      "condition": "Building in Zambia",
-      "summary": "New Lusaka Stadium — Building in Zambia.",
+      "condition": "Planned multi-purpose stadium in Lusaka, Zambia",
+      "summary": "New Lusaka Stadium — Planned multi-purpose stadium in Lusaka, Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Lusaka_Stadium",
       "notability": 20
     },
@@ -443,8 +441,8 @@
       "lat": -12.847222,
       "lng": 28.211111,
       "location": "Zambia, Africa",
-      "condition": "Building in Zambia",
-      "summary": "Nkana Stadium — Building in Zambia.",
+      "condition": "Multi-use stadium in Kitwe, Zambia",
+      "summary": "Nkana Stadium — Multi-use stadium in Kitwe, Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nkana_Stadium",
       "notability": 23
     },
@@ -498,8 +496,8 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": -16.55,
-      "lng": 28.733333,
+      "lat": -16.16,
+      "lng": 28.80417,
       "location": "Zambia, Africa",
       "condition": "Archaeological site in Zambia",
       "summary": "Ingombe Ilede — Archaeological site in Zambia.",
@@ -541,8 +539,8 @@
       "lat": -17.8481,
       "lng": 25.8553,
       "location": "Zambia, Africa",
-      "condition": "Museum",
-      "summary": "Livingstone Museum — Museum in Zambia.",
+      "condition": "Largest and the oldest museum in Zambia",
+      "summary": "Livingstone Museum — Largest and the oldest museum in Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Livingstone_Museum",
       "notability": 29
     },
@@ -661,8 +659,8 @@
       "lat": -15.568056,
       "lng": 28.27,
       "location": "Zambia, Africa",
-      "condition": "Human settlement in Zambia",
-      "summary": "Chilanga — Human settlement in Zambia.",
+      "condition": "Township in Zambia",
+      "summary": "Chilanga — Township in Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chilanga,_Zambia",
       "notability": 27
     },
@@ -862,8 +860,8 @@
       "lat": -8.7,
       "lng": 29.7667,
       "location": "Zambia, Africa",
-      "condition": "Lake",
-      "summary": "Lake Mweru Wantipa — Lake in Zambia.",
+      "condition": "Lake and swamp system in northern Zambia",
+      "summary": "Lake Mweru Wantipa — Lake and swamp system in northern Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Mweru_Wantipa",
       "notability": 44
     },
@@ -1260,8 +1258,8 @@
       "lat": -15.371064,
       "lng": 28.269631,
       "location": "Zambia, Africa",
-      "condition": "Stadium",
-      "summary": "Independence Stadium — Stadium in Zambia.",
+      "condition": "Multi-purpose stadium in Lusaka, Zambia",
+      "summary": "Independence Stadium — Multi-purpose stadium in Lusaka, Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Stadium_(Zambia)",
       "notability": 33
     },
@@ -1279,8 +1277,8 @@
       "lat": -15.808333,
       "lng": 28.420833,
       "location": "Zambia, Africa",
-      "condition": "Dam",
-      "summary": "Kafue Gorge Dam — Dam in Zambia.",
+      "condition": "Zambian power station",
+      "summary": "Kafue Gorge Dam — Zambian power station in Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kafue_Gorge_Upper_Power_Station",
       "notability": 28
     },
@@ -1435,8 +1433,8 @@
       "lat": -17.472081,
       "lng": 24.249281,
       "location": "Zambia, Africa",
-      "condition": "Road bridge",
-      "summary": "Katima Mulilo Bridge — Road bridge in Zambia.",
+      "condition": "Road bridge, completed in 2004, 900 metres long and with 19 spans",
+      "summary": "Katima Mulilo Bridge — Road bridge, completed in 2004, 900 metres long and with 19 spans in Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Katima_Mulilo_Bridge",
       "notability": 31
     },
@@ -1476,8 +1474,8 @@
       "lat": -12.975,
       "lng": 28.611389,
       "location": "Zambia, Africa",
-      "condition": "Building in Zambia",
-      "summary": "Levy Mwanawasa Stadium — Building in Zambia.",
+      "condition": "Stadium in Ndola, Zambia",
+      "summary": "Levy Mwanawasa Stadium — Stadium in Ndola, Zambia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Levy_Mwanawasa_Stadium",
       "notability": 40
     },

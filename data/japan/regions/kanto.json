@@ -115,7 +115,9 @@
       "condition": "Hotel in Tokyo, Kanto, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Hotel,_Tokyo",
       "notability": 55,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "Imperial Hotel, Tokyo",
       "location": "Kanto, Central Japan",
       "summary": "Imperial Hotel — Hotel in Tokyo, Kanto, Japan."
@@ -187,16 +189,16 @@
       "id": "kanto-ogasawara-archipelago",
       "name": "Ogasawara Archipelago",
       "aliases": "Ogasawara Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 27.0,
       "lng": 142.16667,
       "location": "Kanto, Central Japan",
@@ -769,8 +771,8 @@
       "lat": 35.68951,
       "lng": 139.69171,
       "location": "Kanto, Central Japan",
-      "condition": "Building in Nishi-Shinjuku, Tokyo, Kanto, Japan",
-      "summary": "Tokyo Metropolitan Government Building — Building in Nishi-Shinjuku, Tokyo, Kanto, Japan.",
+      "condition": "Seat of the Tokyo Metropolitan Government",
+      "summary": "Tokyo Metropolitan Government Building — Seat of the Tokyo Metropolitan Government in Kanto.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_Metropolitan_Government_Building",
       "notability": 65
     },
@@ -1005,8 +1007,8 @@
       "lat": 35.691667,
       "lng": 139.696944,
       "location": "Kanto, Central Japan",
-      "condition": "Building in Tokyo, Kanto, Japan",
-      "summary": "Mode Gakuen Cocoon Tower — Building in Tokyo, Kanto, Japan.",
+      "condition": "Skyscraper located in Tokyo",
+      "summary": "Mode Gakuen Cocoon Tower — Skyscraper located in Tokyo, Kanto.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mode_Gakuen_Cocoon_Tower",
       "notability": 114
     },

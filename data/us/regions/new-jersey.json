@@ -232,7 +232,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 40.666944,
       "lng": -74.003056,
@@ -378,8 +380,8 @@
       "lat": 40.348739,
       "lng": -74.65935,
       "location": "New Jersey, Northeast",
-      "condition": "Building in Princeton, New Jersey, United States",
-      "summary": "Nassau Hall — Building in Princeton, New Jersey, United States.",
+      "condition": "Historic place in New Jersey, United States",
+      "summary": "Nassau Hall — Historic place in New Jersey, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nassau_Hall",
       "notability": 46
     },
@@ -884,8 +886,8 @@
       "lat": 40.811667,
       "lng": -74.0675,
       "location": "New Jersey, Northeast",
-      "condition": "Architectural structure",
-      "summary": "Meadowlands Arena — Architectural structure in New Jersey.",
+      "condition": "Arena in New Jersey, United States",
+      "summary": "Meadowlands Arena — Arena in New Jersey, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Meadowlands_Arena",
       "notability": 61
     },

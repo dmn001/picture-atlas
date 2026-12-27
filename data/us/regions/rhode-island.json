@@ -77,8 +77,8 @@
       "lat": 41.4894,
       "lng": -71.3119,
       "location": "Rhode Island, Northeast",
-      "condition": "Historic site in Rhode Island, United States",
-      "summary": "Touro Synagogue — Historic site in Rhode Island, United States.",
+      "condition": "Historic synagogue in Rhode Island, United States",
+      "summary": "Touro Synagogue — Historic synagogue in Rhode Island, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Touro_Synagogue",
       "notability": 46
     },
@@ -292,7 +292,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 41.4691,
       "lng": -71.3461,
@@ -456,6 +458,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "frontier",
@@ -496,7 +499,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 41.455222,
       "lng": -71.305444,
@@ -721,8 +726,8 @@
       "lat": 41.4738,
       "lng": -71.2989,
       "location": "Rhode Island, Northeast",
-      "condition": "Building in Rhode Island, United States",
-      "summary": "Ochre Court — Building in Rhode Island, United States.",
+      "condition": "Historic house in Rhode Island, United States",
+      "summary": "Ochre Court — Historic house in Rhode Island, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ochre_Court",
       "notability": 38
     },
@@ -923,8 +928,8 @@
       "lat": 41.467603,
       "lng": -71.30363,
       "location": "Rhode Island, Northeast",
-      "condition": "Building",
-      "summary": "Seaview Terrace — Building in Rhode Island.",
+      "condition": "Privately owned mansion in Newport, Rhode Island",
+      "summary": "Seaview Terrace — Privately owned mansion in Newport, Rhode Island.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Seaview_Terrace",
       "notability": 35
     },
@@ -942,8 +947,8 @@
       "lat": 41.824553,
       "lng": -71.410696,
       "location": "Rhode Island, Northeast",
-      "condition": "Building in the city of Providence, Rhode Island, United States",
-      "summary": "111 Westminster Street — Building in the city of Providence, Rhode Island, United States.",
+      "condition": "Skyscraper in Providence, Rhode Island",
+      "summary": "111 Westminster Street — Skyscraper in Providence, Rhode Island.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Industrial_National_Bank_Building",
       "notability": 40
     },

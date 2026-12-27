@@ -125,8 +125,8 @@
     {
       "id": "west-sussex-st-mary-de-haura-church-shoreham-by-sea",
       "name": "St Mary de Haura Church, Shoreham-by-Sea",
-      "built": 1001,
-      "yearDisplay": "1001",
+      "built": 1096,
+      "yearDisplay": "1096",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1093,8 +1093,8 @@
       "lat": 51.0053,
       "lng": -0.208791,
       "location": "West Sussex, England",
-      "condition": "Architectural structure in Bolney, Mid Sussex, England, UK",
-      "summary": "Wykehurst Place — Architectural structure in Bolney, Mid Sussex, West Sussex, England, UK.",
+      "condition": "Mansion in Bolney, West Sussex, England",
+      "summary": "Wykehurst Place — Mansion in Bolney, West Sussex, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wykehurst_Place",
       "notability": 37
     },

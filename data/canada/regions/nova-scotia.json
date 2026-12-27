@@ -326,19 +326,19 @@
     {
       "id": "nova-scotia-joggins-fossil-cliffs",
       "name": "Joggins Fossil Cliffs",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 45.691883,
       "lng": -64.443569,
       "condition": "UNESCO World Heritage Site · Site in Nova Scotia, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Joggins_Fossil_Cliffs",
       "notability": 56,
       "themes": [
-        "historic"
+        "nature"
       ],
       "location": "Nova Scotia, Atlantic Canada",
       "summary": "Joggins Fossil Cliffs — UNESCO World Heritage Site · Site in Nova Scotia, Canada."
@@ -374,14 +374,14 @@
       "era": "industrial",
       "lat": 44.64791,
       "lng": -63.573396,
-      "condition": "Building in Halifax, Nova Scotia, Canada",
+      "condition": "Nova Scotian legislative assembly building, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Province_House_(Nova_Scotia)",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Nova Scotia, Atlantic Canada",
-      "summary": "Province House — Building in Halifax, Nova Scotia, Canada."
+      "summary": "Province House — Nova Scotian legislative assembly building, Nova Scotia, Canada."
     },
     {
       "id": "nova-scotia-st-mary-s-basilica",

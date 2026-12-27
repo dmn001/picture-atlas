@@ -171,16 +171,16 @@
     {
       "id": "australia-heard-island-and-mcdonald-islands",
       "name": "Heard Island and McDonald Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -53.078333,
       "lng": 73.5075,
       "location": "Australia, Oceania",
@@ -192,16 +192,16 @@
     {
       "id": "australia-macquarie-island",
       "name": "Macquarie Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -54.63,
       "lng": 158.86,
       "location": "Australia, Oceania",
@@ -298,6 +298,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1939,14 +1940,14 @@
       "id": "australia-ningaloo-reef",
       "name": "Ningaloo Reef",
       "aliases": "Ningaloo Coast",
-      "built": 2005,
-      "yearDisplay": "2005",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
       "era": "modern",
       "lat": -22.739,

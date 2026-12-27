@@ -132,14 +132,14 @@
       "era": "medieval",
       "lat": 28.904761,
       "lng": 88.017821,
-      "condition": "Building in Sa'gya county, Shigatse, Tibet, China",
+      "condition": "Tibetan Monastery in Sa'gya, Tibet",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sakya_Monastery",
       "notability": 57,
       "themes": [
         "historic"
       ],
       "location": "Tibet, Southwest China",
-      "summary": "Sakya Monastery — Building in Sa'gya county, Shigatse, Tibet, China."
+      "summary": "Sakya Monastery — Tibetan Monastery in Sa'gya, Tibet."
     },
     {
       "id": "tibet-drigung-monastery",
@@ -252,7 +252,7 @@
       "era": "medieval",
       "lat": 29.26706,
       "lng": 88.870511,
-      "condition": "Building in Shigatse, Tibet, China",
+      "condition": "Tibetan Buddhist monastery in Shigatse, Tibet, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tashi_Lhunpo_Monastery",
       "notability": 60,
       "themes": [
@@ -260,7 +260,7 @@
         "attraction"
       ],
       "location": "Tibet, Southwest China",
-      "summary": "Tashilhunpo Monastery — Building in Shigatse, Tibet, China."
+      "summary": "Tashilhunpo Monastery — Tibetan Buddhist monastery in Shigatse, Tibet, China."
     },
     {
       "id": "tibet-mindroling-monastery",

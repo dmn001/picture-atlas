@@ -127,15 +127,15 @@
       "id": "derbyshire-church-of-st-peter-edensor",
       "name": "Church of St Peter, Edensor",
       "aliases": "St Peter's Church, Edensor",
-      "built": 1150,
-      "yearDisplay": "1150",
+      "built": 1867,
+      "yearDisplay": "1867",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "victorian",
       "lat": 53.2256,
       "lng": -1.62599,
       "location": "Derbyshire, England",
@@ -1072,7 +1072,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 53.4957,
       "lng": -1.82976,

@@ -173,6 +173,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cibodas_Botanical_Garden",
       "notability": 33,
       "themes": [
+        "historic",
         "attraction"
       ],
       "aliases": "Cibodas Botanical Garden",
@@ -190,12 +191,12 @@
       "era": "industrial",
       "lat": -6.92114,
       "lng": 107.60922,
-      "condition": "Building in Bandung, West Java, Indonesia",
+      "condition": "Art Deco building in Jalan Asia-Afrika, Bandung, Indonesia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Merdeka_Building",
       "notability": 35,
       "themes": [],
       "location": "West Java, Java",
-      "summary": "Merdeka Building — Building in Bandung, West Java, Indonesia."
+      "summary": "Merdeka Building — Art Deco building in Jalan Asia-Afrika, Bandung, West Java, Indonesia."
     },
     {
       "id": "west-java-savoy-homann-bidakara-hotel",

@@ -131,13 +131,13 @@
       "era": "modern",
       "lat": 38.9175,
       "lng": 121.624444,
-      "condition": "Building complex in Dalian, Liaoning, China",
+      "condition": "Skyscraper complex in Dalian, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eton_Place_Dalian",
       "notability": 37,
       "themes": [],
       "aliases": "Eton Place Dalian",
       "location": "Liaoning, Northeast China",
-      "summary": "Dalian Eton Center — Building complex in Dalian, Liaoning, China."
+      "summary": "Dalian Eton Center — Skyscraper complex in Dalian, Liaoning, China."
     },
     {
       "id": "liaoning-dalian-greenland-center",
@@ -150,12 +150,12 @@
       "era": "modern",
       "lat": 38.926559,
       "lng": 121.66687,
-      "condition": "Building in Dalian Greenland Center, Liaoning, China",
+      "condition": "Skyscraper in Dalian, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_Greenland_Center",
       "notability": 32,
       "themes": [],
       "location": "Liaoning, Northeast China",
-      "summary": "Dalian Greenland Center — Building in Dalian Greenland Center, Liaoning, China."
+      "summary": "Dalian Greenland Center — Skyscraper in Dalian, Liaoning, China."
     },
     {
       "id": "liaoning-dalian-suoyuwan-football-stadium",
@@ -569,7 +569,7 @@
       "era": "modern",
       "lat": 39.02,
       "lng": 121.564,
-      "condition": "Building in Dalian Sports Center, Liaoning, China",
+      "condition": "Sports venue in Dalian, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_Sports_Centre_Stadium",
       "notability": 33,
       "themes": [
@@ -577,7 +577,7 @@
       ],
       "aliases": "Dalian Sports Centre Stadium",
       "location": "Liaoning, Northeast China",
-      "summary": "Dalian Sports Center — Building in Dalian Sports Center, Liaoning, China."
+      "summary": "Dalian Sports Center — Sports venue in Dalian, Liaoning, China."
     },
     {
       "id": "liaoning-forum-66",
@@ -608,12 +608,12 @@
       "era": "modern",
       "lat": 38.919611,
       "lng": 121.633,
-      "condition": "Building in Liaoning, People's Republic of China",
+      "condition": "Supertall skyscraper in Dalian, Liaoning, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalian_International_Trade_Center",
       "notability": 33,
       "themes": [],
       "location": "Liaoning, Northeast China",
-      "summary": "Dalian International Trade Center — Building in Liaoning, People's Republic of China."
+      "summary": "Dalian International Trade Center — Supertall skyscraper in Dalian, Liaoning, China."
     }
   ]
 }

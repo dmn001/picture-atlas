@@ -156,6 +156,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jakarta_Art_Building",
       "notability": 31,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Jakarta, Java",
@@ -170,6 +171,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -233,7 +235,9 @@
       "condition": "A Chinese temple located in the China Town neighborhood of Glodok, Jakarta, Indonesia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kim_Tek_Ie_Temple",
       "notability": 32,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Jakarta, Java",
       "summary": "Kim Tek Ie Temple — A Chinese temple located in the China Town neighborhood of Glodok, Jakarta, Indonesia."
     },

@@ -140,8 +140,8 @@
       "lat": 37.266868,
       "lng": 67.290251,
       "location": "Uzbekistan, Asia",
-      "condition": "Building in Termiz District, Uzbekistan",
-      "summary": "Kirk-Kiz fortress — Building in Termiz District, Uzbekistan.",
+      "condition": "9th- and 10th-century Islamic academy",
+      "summary": "Kirk-Kiz fortress — 9th- and 10th-century Islamic academy in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qirqqiz_Fortress",
       "notability": 35
     },
@@ -528,8 +528,8 @@
       "lat": 38.775342,
       "lng": 65.528862,
       "location": "Uzbekistan, Asia",
-      "condition": "Building in Qashqadaryo Region, Uzbekistan",
-      "summary": "Abu Mu'in an-Nasafi Memorial Complex — Building in Qashqadaryo Region, Uzbekistan.",
+      "condition": "Cultural heritage object in Uzbekistan",
+      "summary": "Abu Mu'in an-Nasafi Memorial Complex — Cultural heritage object in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_al-Mu'in_al-Nasafi_Memorial_Complex",
       "notability": 31
     },
@@ -830,8 +830,8 @@
       "lat": 38.101111,
       "lng": 67.860556,
       "location": "Uzbekistan, Asia",
-      "condition": "Human settlement",
-      "summary": "Dalverzin Tepe — Human settlement in Uzbekistan.",
+      "condition": "Bactrian archaeological site",
+      "summary": "Dalverzin Tepe — Bactrian archaeological site in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dalverzin_Tepe",
       "notability": 36
     },
@@ -906,7 +906,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 41.337376,
       "lng": 69.239904,
@@ -1267,8 +1269,8 @@
       "lat": 41.3121,
       "lng": 69.2519,
       "location": "Uzbekistan, Asia",
-      "condition": "Building complex in Uzbekistan",
-      "summary": "Nest One — Building complex in Uzbekistan.",
+      "condition": "Mixed-use development complex in the very center of Tashkent, the capital of Uzbekistan",
+      "summary": "Nest One — Mixed-use development complex in the very center of Tashkent, the capital of Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nest_One",
       "notability": 34
     },
@@ -1329,8 +1331,8 @@
       "lat": 39.58706,
       "lng": 64.011673,
       "location": "Uzbekistan, Asia",
-      "condition": "Human settlement in Uzbekistan",
-      "summary": "Paikend — Human settlement in Uzbekistan.",
+      "condition": "Archaeological site in Uzbekistan",
+      "summary": "Paikend — Archaeological site in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paykend",
       "notability": 42
     },
@@ -1495,8 +1497,8 @@
       "lat": 41.928611,
       "lng": 60.820833,
       "location": "Uzbekistan, Asia",
-      "condition": "Settlement",
-      "summary": "Toprak-kala — Settlement in Uzbekistan.",
+      "condition": "Archaeological site in Uzbekistan",
+      "summary": "Toprak-kala — Archaeological site in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Toprak-Kala",
       "notability": 52
     },
@@ -1537,8 +1539,8 @@
       "lat": 41.196979,
       "lng": 69.158011,
       "location": "Uzbekistan, Asia",
-      "condition": "Building in Tashkent Region, Uzbekistan",
-      "summary": "Zangiata Mausoleum — Building in Tashkent Region, Uzbekistan.",
+      "condition": "Historical and architectural monument in the Zangiota district of Tashkent Region, Uzbekistan",
+      "summary": "Zangiata Mausoleum — Historical and architectural monument in the Zangiota district of Tashkent Region, Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zangiota_Complex",
       "notability": 30
     },
@@ -1682,8 +1684,8 @@
       "lat": 41.382055,
       "lng": 60.356158,
       "location": "Uzbekistan, Asia",
-      "condition": "Building in Khiva",
-      "summary": "Nurullabay's palace — Building in Khiva, Uzbekistan.",
+      "condition": "Architectural monument in Khiva, Uzbekistan",
+      "summary": "Nurullabay's palace — Architectural monument in Khiva, Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nurullabai_Palace",
       "notability": 37
     },
@@ -2026,8 +2028,8 @@
       "lat": 41.345569,
       "lng": 69.284603,
       "location": "Uzbekistan, Asia",
-      "condition": "Structure in Uzbekistan",
-      "summary": "Tashkent Tower — Structure in Uzbekistan.",
+      "condition": "Broadcast tower in Uzbekistan",
+      "summary": "Tashkent Tower — Broadcast tower in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tashkent_Tower",
       "notability": 61
     },
@@ -2067,8 +2069,8 @@
       "lat": 41.321654,
       "lng": 69.230561,
       "location": "Uzbekistan, Asia",
-      "condition": "Stadium JAR",
-      "summary": "JAR Stadium — Stadium JAR in Uzbekistan.",
+      "condition": "Football stadium in Tashkent, Uzbekistan",
+      "summary": "JAR Stadium — Football stadium in Tashkent, Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/JAR_Stadium",
       "notability": 34
     },
@@ -2107,8 +2109,8 @@
       "lat": 41.361111,
       "lng": 69.395,
       "location": "Uzbekistan, Asia",
-      "condition": "Stadium",
-      "summary": "Lokomotiv Stadium — Stadium in Uzbekistan.",
+      "condition": "Sports stadium in Uzbekistan",
+      "summary": "Lokomotiv Stadium — Sports stadium in Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lokomotiv_Stadium_(Tashkent)",
       "notability": 36
     }

@@ -321,6 +321,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ekhof-Theater",
       "notability": 39,
       "themes": [
+        "historic",
         "attraction"
       ],
       "aliases": "Ekhof-Theater",
@@ -358,7 +359,7 @@
       "era": "industrial",
       "lat": 50.9739,
       "lng": 11.3394,
-      "condition": "Architectural structure in Thuringia, Germany",
+      "condition": "Bauhaus house in Weimar, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Haus_am_Horn",
       "notability": 45,
       "themes": [
@@ -366,7 +367,7 @@
         "attraction"
       ],
       "location": "Thuringia, Eastern Germany",
-      "summary": "Haus am Horn — Architectural structure in Thuringia, Germany."
+      "summary": "Haus am Horn — Bauhaus house in Weimar, Thuringia, Germany."
     },
     {
       "id": "thuringia-heidecksburg",
@@ -725,7 +726,7 @@
       "era": "industrial",
       "lat": 50.9716,
       "lng": 11.3181,
-      "condition": "Building in Weimar, Thuringia, Germany",
+      "condition": "Archive in Weimar, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nietzsche_Archive",
       "notability": 34,
       "themes": [
@@ -733,7 +734,7 @@
         "attraction"
       ],
       "location": "Thuringia, Eastern Germany",
-      "summary": "Nietzsche Archive — Building in Weimar, Thuringia, Germany."
+      "summary": "Nietzsche Archive — Archive in Weimar, Thuringia, Germany."
     },
     {
       "id": "thuringia-bach-house",

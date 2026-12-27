@@ -132,14 +132,14 @@
       "era": "medieval",
       "lat": 44.409194,
       "lng": 8.928861,
-      "condition": "Building in Genoa, Liguria, Italy",
+      "condition": "Palace in Genoa, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_San_Giorgio",
       "notability": 39,
       "themes": [
         "historic"
       ],
       "location": "Liguria, Northwest Italy",
-      "summary": "Palazzo San Giorgio — Building in Genoa, Liguria, Italy."
+      "summary": "Palazzo San Giorgio — Palace in Genoa, Liguria, Italy."
     },
     {
       "id": "liguria-albenga-cathedral",
@@ -337,7 +337,7 @@
       "era": "renaissance",
       "lat": 44.407524,
       "lng": 8.933261,
-      "condition": "Building in Genoa, Liguria, Italy",
+      "condition": "Historical building in Genoa, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Doge's_Palace,_Genoa",
       "notability": 57,
       "themes": [
@@ -346,7 +346,7 @@
       ],
       "aliases": "Doge's Palace, Genoa",
       "location": "Liguria, Northwest Italy",
-      "summary": "Doge's Palace — Building in Genoa, Liguria, Italy."
+      "summary": "Doge's Palace — Historical building in Genoa, Liguria, Italy."
     },
     {
       "id": "liguria-opera-carlo-felice-genova",
@@ -811,7 +811,7 @@
       "era": "industrial",
       "lat": 44.41842,
       "lng": 8.92461,
-      "condition": "Building in Genoa, Liguria, Italy",
+      "condition": "Historic residence located in Genoa, in the north-western region of Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/D'Albertis_Castle",
       "notability": 36,
       "themes": [
@@ -820,7 +820,7 @@
       ],
       "aliases": "D'Albertis Castle",
       "location": "Liguria, Northwest Italy",
-      "summary": "Albertis Castle — Building in Genoa, Liguria, Italy."
+      "summary": "Albertis Castle — Historic residence located in Genoa, in the north-western region of Italy."
     },
     {
       "id": "liguria-villa-nobel",

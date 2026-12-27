@@ -85,8 +85,8 @@
     {
       "id": "mexico-city-mexico-city-metropolitan-cathedral",
       "name": "Mexico City Metropolitan Cathedral",
-      "built": 1570,
-      "yearDisplay": "1570",
+      "built": 1573,
+      "yearDisplay": "1573–1813",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -177,12 +177,12 @@
       "era": "industrial",
       "lat": 19.434219,
       "lng": -99.140206,
-      "condition": "Building in Mexico City, Mexico",
+      "condition": "18th-century Baroque palace in Mexico City",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_de_los_Azulejos",
       "notability": 39,
       "themes": [],
       "location": "Mexico City, Central Mexico",
-      "summary": "Casa de los Azulejos, Mexico City — Building in Mexico City, Mexico."
+      "summary": "Casa de los Azulejos, Mexico City — 18th-century Baroque palace in Mexico City."
     },
     {
       "id": "mexico-city-cuicuilco",
@@ -450,7 +450,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 19.420556,
       "lng": -99.181667,

@@ -395,8 +395,8 @@
       "lat": 48.141049,
       "lng": 11.578714,
       "location": "Germany, Europe",
-      "condition": "Building in Munich, Upper Bavaria, Germany",
-      "summary": "Munich Residence — Building in Munich, Upper Bavaria, Germany.",
+      "condition": "Palace in Munich, Germany",
+      "summary": "Munich Residence — Palace in Munich, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Munich_Residenz",
       "notability": 71
     },
@@ -1023,6 +1023,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "medieval",
@@ -1357,7 +1358,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 53.883333,
       "lng": 9.133333,
@@ -1411,16 +1414,16 @@
     {
       "id": "germany-messel-pit",
       "name": "Messel Pit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 49.9175,
       "lng": 8.756667,
       "location": "Germany, Europe",
@@ -1523,6 +1526,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1543,7 +1547,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1727,6 +1730,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",

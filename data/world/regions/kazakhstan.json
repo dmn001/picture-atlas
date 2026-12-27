@@ -77,8 +77,8 @@
       "lat": 42.83379,
       "lng": 71.21047,
       "location": "Kazakhstan, Asia",
-      "condition": "Mausoleum",
-      "summary": "Aisha Bibi — Mausoleum in Kazakhstan.",
+      "condition": "Tomb in Taraz, Kazakhstan",
+      "summary": "Aisha Bibi — Tomb in Taraz, Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aisha_Bibi",
       "notability": 46
     },
@@ -172,9 +172,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 51.0725,
       "lng": 71.4095,
@@ -308,16 +306,16 @@
     {
       "id": "kazakhstan-saryarka-steppe-and-lakes-of-northern-kazakhstan",
       "name": "Saryarka – Steppe and Lakes of Northern Kazakhstan",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 50.433333,
       "lng": 69.188889,
       "location": "Kazakhstan, Asia",
@@ -1103,7 +1101,7 @@
       "lat": 44.256389,
       "lng": 52.006111,
       "location": "Kazakhstan, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Kazakhstan",
       "summary": "Sherkala — Mountain in Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sherkala",
       "notability": 32
@@ -1345,8 +1343,8 @@
       "lat": 43.228889,
       "lng": 76.976111,
       "location": "Kazakhstan, Asia",
-      "condition": "Architectural structure",
-      "summary": "Almaty Tower — Architectural structure in Kazakhstan.",
+      "condition": "Tallest free-standing tubular steel structure in the world",
+      "summary": "Almaty Tower — Tallest free-standing tubular steel structure in the world in Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Almaty_Tower",
       "notability": 46
     },
@@ -1583,8 +1581,8 @@
       "lat": 43.2683,
       "lng": 76.952919,
       "location": "Kazakhstan, Asia",
-      "condition": "Architectural structure",
-      "summary": "Central Mosque (Almaty) — Architectural structure in Kazakhstan.",
+      "condition": "Largest mosque in Almaty, Kazakhstan",
+      "summary": "Central Mosque (Almaty) — Largest mosque in Almaty, Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Central_Mosque_Almaty",
       "notability": 41
     },
@@ -1641,8 +1639,8 @@
       "lat": 51.15581,
       "lng": 71.46526,
       "location": "Kazakhstan, Asia",
-      "condition": "Architectural structure",
-      "summary": "Kazakhstan Sports Palace — Architectural structure in Kazakhstan.",
+      "condition": "Sports venue in Kazakhstan",
+      "summary": "Kazakhstan Sports Palace — Sports venue in Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazakhstan_Sports_Palace",
       "notability": 36
     },
@@ -1697,8 +1695,8 @@
       "lat": 51.125833,
       "lng": 71.446389,
       "location": "Kazakhstan, Asia",
-      "condition": "Architectural structure",
-      "summary": "Ak Orda Presidential Palace — Architectural structure in Kazakhstan.",
+      "condition": "Official workplace of the president of Kazakhstan",
+      "summary": "Ak Orda Presidential Palace — Official workplace of the president of Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aqorda_Residence",
       "notability": 52
     },
@@ -1892,8 +1890,8 @@
       "lat": 51.132222,
       "lng": 71.403889,
       "location": "Kazakhstan, Asia",
-      "condition": "Building",
-      "summary": "Khan Shatyr Entertainment Center — Building in Kazakhstan.",
+      "condition": "Shopping centre",
+      "summary": "Khan Shatyr Entertainment Center — Shopping centre in Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khan_Shatyr_Entertainment_Center",
       "notability": 55
     },
@@ -2049,8 +2047,8 @@
       "lat": 51.122222,
       "lng": 71.427778,
       "location": "Kazakhstan, Asia",
-      "condition": "Building complex in Kazakhstan",
-      "summary": "Abu Dhabi Plaza — Building complex in Kazakhstan.",
+      "condition": "Mixed-use development complex in the very center of Astana, the capital of Kazakhstan",
+      "summary": "Abu Dhabi Plaza — Mixed-use development complex in the very center of Astana, the capital of Kazakhstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Dhabi_Plaza",
       "notability": 45
     }

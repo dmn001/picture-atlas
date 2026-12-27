@@ -131,9 +131,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 17.981167,
       "lng": 102.600583,
@@ -194,8 +192,8 @@
       "lat": 17.966944,
       "lng": 102.607222,
       "location": "Laos, Asia",
-      "condition": "Building in Laos",
-      "summary": "Lao National Museum — Building in Laos.",
+      "condition": "Museum in Vientiane, Laos",
+      "summary": "Lao National Museum — Museum in Vientiane, Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lao_National_Museum",
       "notability": 36
     },
@@ -331,9 +329,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 17.962037,
       "lng": 102.60988,
@@ -351,9 +347,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 17.96154,
       "lng": 102.6148,
@@ -399,8 +393,8 @@
       "lat": 17.966,
       "lng": 102.611,
       "location": "Laos, Asia",
-      "condition": "Place of worship in Laos",
-      "summary": "That Dam — Place of worship in Laos.",
+      "condition": "Stupa in Vientiane, Laos",
+      "summary": "That Dam — Stupa in Vientiane, Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/That_Dam",
       "notability": 31
     },
@@ -677,8 +671,8 @@
       "lat": 20.682257,
       "lng": 101.865234,
       "location": "Laos, Asia",
-      "condition": "Cave",
-      "summary": "Chom Ong — Cave in Laos.",
+      "condition": "Cave system in Laos",
+      "summary": "Chom Ong — Cave system in Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chom_Ong",
       "notability": 21
     },
@@ -738,8 +732,8 @@
       "lat": 19.749167,
       "lng": 101.991667,
       "location": "Laos, Asia",
-      "condition": "Laos falls",
-      "summary": "Kuang Si Falls — Laos falls.",
+      "condition": "Waterfall in Luang Prabang, Laos",
+      "summary": "Kuang Si Falls — Waterfall in Luang Prabang, Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kuang_Si_Falls",
       "notability": 57
     },
@@ -1035,8 +1029,8 @@
       "lat": 18.530833,
       "lng": 102.5475,
       "location": "Laos, Asia",
-      "condition": "Dam in Laos",
-      "summary": "Nam Ngum Dam — Dam in Laos.",
+      "condition": "Hydroelectric dam on the Nam Ngum River, a major tributary of the Mekong River in Laos",
+      "summary": "Nam Ngum Dam — Hydroelectric dam on the Nam Ngum River, a major tributary of the Mekong River in Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nam_Ngum_Dam",
       "notability": 36
     },
@@ -1188,8 +1182,8 @@
       "lat": 17.954722,
       "lng": 102.614167,
       "location": "Laos, Asia",
-      "condition": "Architectural structure",
-      "summary": "Don Chan Palace — Architectural structure in Laos.",
+      "condition": "Hotel in Vientiane, Laos",
+      "summary": "Don Chan Palace — Hotel in Vientiane, Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Don_Chan_Palace",
       "notability": 22
     },
@@ -1322,8 +1316,8 @@
       "lat": 19.254017,
       "lng": 101.813667,
       "location": "Laos, Asia",
-      "condition": "Dam",
-      "summary": "Xayaburi Dam — Dam in Laos.",
+      "condition": "Dam in Xayaburi, Laos",
+      "summary": "Xayaburi Dam — Dam in Xayaburi, Laos.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xayaburi_Dam",
       "notability": 35
     },

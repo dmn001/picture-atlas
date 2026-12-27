@@ -550,9 +550,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 46.8208,
       "lng": -100.783,

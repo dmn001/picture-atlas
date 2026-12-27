@@ -128,9 +128,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -12.1864,
       "lng": 96.8282,
@@ -175,8 +173,8 @@
       "lat": -10.483333,
       "lng": 105.580833,
       "location": "Indian Ocean Ter., Asia",
-      "condition": "Mountain",
-      "summary": "Murray Hill, Christmas Island — Mountain in the Australian Indian Ocean Territories.",
+      "condition": "Mountain in Christmas Island",
+      "summary": "Murray Hill, Christmas Island — Mountain in Christmas Island, the Australian Indian Ocean Territories.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Murray_Hill,_Christmas_Island",
       "notability": 37
     },

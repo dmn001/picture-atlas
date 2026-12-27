@@ -86,8 +86,8 @@
     {
       "id": "united-states-of-america-trinity-church",
       "name": "Trinity Church",
-      "built": 1698,
-      "yearDisplay": "1698",
+      "built": 1846,
+      "yearDisplay": "1846",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -95,7 +95,7 @@
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
+      "era": "industrial",
       "lat": 40.70801,
       "lng": -74.01221,
       "location": "United States of America, North America",
@@ -141,8 +141,8 @@
       "lat": 39.948889,
       "lng": -75.15,
       "location": "United States of America, North America",
-      "condition": "UNESCO World Heritage Site · Historic building in Philadelphia, Pennsylvania, USA",
-      "summary": "Independence Hall — UNESCO World Heritage Site · Historic building in Philadelphia, Pennsylvania, USA.",
+      "condition": "UNESCO World Heritage Site · Historic civic building in Philadelphia, Pennsylvania",
+      "summary": "Independence Hall — UNESCO World Heritage Site · Historic civic building in Philadelphia, Pennsylvania, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Hall",
       "notability": 112
     },
@@ -205,8 +205,8 @@
       "lat": 37.798056,
       "lng": -122.465833,
       "location": "United States of America, North America",
-      "condition": "Place in California listed on National Register of Historic Places",
-      "summary": "Presidio of San Francisco — Place in California listed on National Register of Historic Places, United States.",
+      "condition": "Historic site and park in California, United States",
+      "summary": "Presidio of San Francisco — Historic site and park in California, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco",
       "notability": 72
     },
@@ -572,7 +572,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -599,8 +598,8 @@
       "lat": 37.422053,
       "lng": -122.084442,
       "location": "United States of America, North America",
-      "condition": "Building complex in California, United States",
-      "summary": "Googleplex — Building complex in California, United States.",
+      "condition": "Google headquarters in Mountain View, CA",
+      "summary": "Googleplex — Google headquarters in Mountain View, CA, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Googleplex",
       "notability": 82
     },
@@ -649,15 +648,16 @@
     {
       "id": "united-states-of-america-la-brea-tar-pits",
       "name": "La Brea Tar Pits",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "natural",
       "themes": [
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 34.063056,
       "lng": -118.355833,
       "location": "United States of America, North America",
@@ -777,6 +777,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -837,7 +838,6 @@
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1236,8 +1236,8 @@
         "attraction"
       ],
       "era": "industrial",
-      "lat": 29.755833,
-      "lng": -95.089444,
+      "lat": 29.31472,
+      "lng": -94.79556,
       "location": "United States of America, North America",
       "condition": "1912 New York-class battleship",
       "summary": "USS Texas — 1912 New York-class battleship in the United States.",
@@ -1316,6 +1316,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -1336,7 +1337,6 @@
       "status": "standing",
       "category": "engineering",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1727,8 +1727,8 @@
       "name": "Home Insurance Building",
       "built": 1885,
       "yearDisplay": "1885",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1931,
+      "status": "gone",
       "category": "engineering",
       "themes": [
         "historic",
@@ -2327,8 +2327,8 @@
     {
       "id": "united-states-of-america-washington-national-cathedral",
       "name": "Washington National Cathedral",
-      "built": 1910,
-      "yearDisplay": "1910",
+      "built": 1990,
+      "yearDisplay": "1907–1990",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -2336,7 +2336,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 38.930611,
       "lng": -77.070556,
       "location": "United States of America, North America",
@@ -2830,8 +2830,8 @@
       "lat": 40.751431,
       "lng": -73.975719,
       "location": "United States of America, North America",
-      "condition": "Building in New York City",
-      "summary": "Chrysler Building — Building in New York City, United States.",
+      "condition": "Office skyscraper in Manhattan, New York",
+      "summary": "Chrysler Building — Office skyscraper in Manhattan, New York, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chrysler_Building",
       "notability": 132
     },
@@ -5935,8 +5935,8 @@
       "lat": 40.7133,
       "lng": -74.012,
       "location": "United States of America, North America",
-      "condition": "Building in Lower Manhattan, New York City",
-      "summary": "7 World Trade Center — Building in Lower Manhattan, New York City, United States.",
+      "condition": "Office building in Manhattan, New York",
+      "summary": "7 World Trade Center — Office building in Manhattan, New York, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/7_World_Trade_Center",
       "notability": 85
     },

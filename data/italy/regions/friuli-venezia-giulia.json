@@ -131,14 +131,14 @@
       "era": "medieval",
       "lat": 45.771781,
       "lng": 13.603923,
-      "condition": "Building in Duino-Aurisina, Friuli-Venezia Giulia, Italy",
+      "condition": "Fort in Duino, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Duino_Castle",
       "notability": 49,
       "themes": [
         "historic"
       ],
       "location": "Friuli-Venezia Giulia, Northeast Italy",
-      "summary": "Duino Castle — Building in Duino-Aurisina, Friuli-Venezia Giulia, Italy."
+      "summary": "Duino Castle — Fort in Duino, Friuli-Venezia Giulia, Italy."
     },
     {
       "id": "friuli-venezia-giulia-kleines-berlin",
@@ -193,14 +193,14 @@
       "era": "medieval",
       "lat": 46.093577,
       "lng": 13.433298,
-      "condition": "Building in Cividale del Friuli, Friuli-Venezia Giulia, Italy",
+      "condition": "Most important and best preserved example of Lombard architecture",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oratorio_di_Santa_Maria_in_Valle",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Friuli-Venezia Giulia, Northeast Italy",
-      "summary": "Oratorio di Santa Maria in Valle — Building in Cividale del Friuli, Friuli-Venezia Giulia, Italy."
+      "summary": "Oratorio di Santa Maria in Valle — Most important and best preserved example of Lombard architecture in Friuli-Venezia Giulia."
     },
     {
       "id": "friuli-venezia-giulia-risiera-di-san-sabba",
@@ -237,6 +237,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teatro_Lirico_Giuseppe_Verdi",
       "notability": 37,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Friuli-Venezia Giulia, Northeast Italy",
@@ -415,12 +416,12 @@
       "era": "industrial",
       "lat": 45.652694,
       "lng": 13.780656,
-      "condition": "Architectural structure in Friuli-Venezia Giulia, Italy",
+      "condition": "Historic café in Trieste, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Caffè_San_Marco",
       "notability": 30,
       "themes": [],
       "location": "Friuli-Venezia Giulia, Northeast Italy",
-      "summary": "Caffè San Marco — Architectural structure in Friuli-Venezia Giulia, Italy."
+      "summary": "Caffè San Marco — Historic café in Trieste, Friuli-Venezia Giulia, Italy."
     },
     {
       "id": "friuli-venezia-giulia-vittoria-light",
@@ -532,14 +533,14 @@
       "era": "modern",
       "lat": 45.590961,
       "lng": 13.710172,
-      "condition": "Place in Slovenian Littoral, Slovenia, Friuli-Venezia Giulia",
+      "condition": "Cape in the northern Adriatic Sea on the border between Slovenia and Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Debeli_Rtič",
       "notability": 30,
       "themes": [
         "nature"
       ],
       "location": "Friuli-Venezia Giulia, Northeast Italy",
-      "summary": "Debeli Rtič — Place in Slovenian Littoral, Slovenia, Friuli-Venezia Giulia."
+      "summary": "Debeli Rtič — Cape in the northern Adriatic Sea on the border between Slovenia and Italy."
     },
     {
       "id": "friuli-venezia-giulia-j-f-di-montasio",

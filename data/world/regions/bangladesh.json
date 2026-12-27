@@ -258,8 +258,8 @@
       "lat": 23.80274,
       "lng": 90.41145,
       "location": "Bangladesh, Asia",
-      "condition": "Building in Dhaka, Bangladesh",
-      "summary": "196, Gulshan Avenue — Building in Dhaka, Bangladesh.",
+      "condition": "Residence of the prime minister of Bangladesh",
+      "summary": "196, Gulshan Avenue — Residence of the prime minister of Bangladesh.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/196,_Gulshan_Avenue",
       "notability": 30
     },
@@ -272,9 +272,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 23.881139,
       "lng": 90.414576,
@@ -292,9 +290,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 23.7233,
       "lng": 90.41825,
@@ -595,8 +591,8 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": 24.5609,
-      "lng": 89.201,
+      "lat": 24.9363,
+      "lng": 89.3364,
       "location": "Bangladesh, Asia",
       "condition": "Archeological site in Bogra",
       "summary": "Gokul Medh — Archeological site in Bogra, Bangladesh.",
@@ -770,9 +766,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 23.73506,
       "lng": 90.39478,
@@ -790,9 +784,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 23.766676,
       "lng": 90.378152,
@@ -1276,8 +1268,8 @@
       "lat": 23.7291,
       "lng": 90.3942,
       "location": "Bangladesh, Asia",
-      "condition": "Building in Dhaka, Bangladesh",
-      "summary": "Jagannath Hall — Building in Dhaka, Bangladesh.",
+      "condition": "Residence hall for students from religious minorities, including Hindus, Buddhists",
+      "summary": "Jagannath Hall — Residence hall for students from religious minorities, including Hindus, Buddhists in Bangladesh.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jagannath_Hall",
       "notability": 30
     },
@@ -1588,8 +1580,8 @@
       "category": "modern",
       "themes": [],
       "era": "modern",
-      "lat": 23.4343,
-      "lng": 90.2431,
+      "lat": 23.7288,
+      "lng": 90.4086,
       "location": "Bangladesh, Asia",
       "condition": "Administrative headquarters of the Government of Bangladesh",
       "summary": "Bangladesh Secretariat — Administrative headquarters of the Government of Bangladesh.",

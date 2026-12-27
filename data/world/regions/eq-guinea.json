@@ -70,15 +70,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 1.622241,
       "lng": 11.298896,
       "location": "Eq. Guinea, Africa",
-      "condition": "Building in Africa",
-      "summary": "Basilica of the Immaculate Conception, Mongomo — Building in Africa, Equatorial Guinea.",
+      "condition": "Church in Mongomo, Equatorial Guinea",
+      "summary": "Basilica of the Immaculate Conception, Mongomo — Church in Mongomo, Equatorial Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_the_Immaculate_Conception,_Mongomo",
       "notability": 28
     },
@@ -178,8 +176,8 @@
       "lat": 3.725,
       "lng": 8.769167,
       "location": "Eq. Guinea, Africa",
-      "condition": "Building in Africa",
-      "summary": "Malabo Stadium — Building in Africa, Equatorial Guinea.",
+      "condition": "Stadium in Malabo, Equatorial Guinea",
+      "summary": "Malabo Stadium — Stadium in Malabo, Equatorial Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Malabo_Stadium",
       "notability": 46
     },
@@ -192,9 +190,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 3.75698,
       "lng": 8.78276,
@@ -212,15 +208,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 1.86692,
       "lng": 9.76956,
       "location": "Eq. Guinea, Africa",
-      "condition": "Building in Equatorial Guinea",
-      "summary": "St. James and Our Lady of the Pillar Cathedral, Bata — Building in Equatorial Guinea.",
+      "condition": "Religious building",
+      "summary": "St. James and Our Lady of the Pillar Cathedral, Bata — Religious building in Equatorial Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._James_and_Our_Lady_of_the_Pillar_Cathedral,_Bata",
       "notability": 19
     },
@@ -250,9 +244,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 2.15957,
       "lng": 11.33399,
@@ -315,8 +307,8 @@
       "lat": 3.583333,
       "lng": 8.766667,
       "location": "Eq. Guinea, Africa",
-      "condition": "Mountain",
-      "summary": "Pico Basilé — Mountain in Equatorial Guinea.",
+      "condition": "Tallest mountain of Equatorial Guinea",
+      "summary": "Pico Basilé — Tallest mountain of Equatorial Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_Basilé",
       "notability": 56
     },

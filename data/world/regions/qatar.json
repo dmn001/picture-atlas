@@ -70,9 +70,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 25.288984,
       "lng": 51.535628,
@@ -97,8 +95,8 @@
       "lat": 25.652222,
       "lng": 51.487778,
       "location": "Qatar, Asia",
-      "condition": "Stadium",
-      "summary": "Al Bayt Stadium — Stadium in Qatar.",
+      "condition": "Football stadium in Al Khor, Qatar",
+      "summary": "Al Bayt Stadium — Football stadium in Al Khor, Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al_Bayt_Stadium",
       "notability": 80
     },
@@ -275,8 +273,8 @@
       "lat": 26.14,
       "lng": 51.22,
       "location": "Qatar, Asia",
-      "condition": "Stadium",
-      "summary": "Al-Shamal Stadium — Stadium in Qatar.",
+      "condition": "Proposed football stadium in Ash-Shamal, Qatar",
+      "summary": "Al-Shamal Stadium — Proposed football stadium in Ash-Shamal, Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Shamal_Stadium",
       "notability": 30
     },
@@ -463,9 +461,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 25.3171,
       "lng": 51.4469,
@@ -543,9 +539,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 25.35919,
       "lng": 51.52481,
@@ -795,7 +789,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 25.287384,
       "lng": 51.533206,
@@ -860,8 +856,8 @@
       "lat": 25.42,
       "lng": 51.4,
       "location": "Qatar, Asia",
-      "condition": "Stadium",
-      "summary": "Umm Salal Stadium — Stadium in Qatar.",
+      "condition": "Proposed Qatari football stadium",
+      "summary": "Umm Salal Stadium — Proposed Qatari football stadium in Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Umm_Salal_Stadium",
       "notability": 27
     },
@@ -981,7 +977,7 @@
       "lat": 24.946111,
       "lng": 51.184444,
       "location": "Qatar, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Qatar",
       "summary": "Qurayn Abu al Bawl — Mountain in Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qurayn_Abu_al_Bawl",
       "notability": 39
@@ -1001,8 +997,8 @@
       "lat": 26.183611,
       "lng": 51.215556,
       "location": "Qatar, Asia",
-      "condition": "Point",
-      "summary": "Ras Rakan — Point in Qatar.",
+      "condition": "Northernmost point of Qatar",
+      "summary": "Ras Rakan — Northernmost point of Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ras_Rakan",
       "notability": 30
     },
@@ -1020,8 +1016,8 @@
       "lat": 25.2908,
       "lng": 51.5273,
       "location": "Qatar, Asia",
-      "condition": "Building in Doha, Qatar",
-      "summary": "Amiri Diwan of the State of Qatar — Building in Doha, Qatar.",
+      "condition": "Ruler's Court of the State of Qatar",
+      "summary": "Amiri Diwan of the State of Qatar — Ruler's Court of the State of Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amiri_Diwan_of_Qatar",
       "notability": 37
     },
@@ -1219,8 +1215,8 @@
       "lat": 25.266667,
       "lng": 51.443611,
       "location": "Qatar, Asia",
-      "condition": "Arena",
-      "summary": "Aspire Dome — Arena in Qatar.",
+      "condition": "Indoor multi-purpose arena in Al Rayyan, Qatar",
+      "summary": "Aspire Dome — Indoor multi-purpose arena in Al Rayyan, Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aspire_Dome",
       "notability": 42
     },
@@ -1645,8 +1641,8 @@
       "lat": 25.310595,
       "lng": 51.424274,
       "location": "Qatar, Asia",
-      "condition": "Stadium",
-      "summary": "Education City Stadium — Stadium in Qatar.",
+      "condition": "Association football stadium in Al Rayyan, Qatar",
+      "summary": "Education City Stadium — Association football stadium in Al Rayyan, Qatar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Education_City_Stadium",
       "notability": 78
     },

@@ -30,14 +30,14 @@
       "era": "industrial",
       "lat": 30.53694,
       "lng": 114.35638,
-      "condition": "Building in Hubei ProvinceWuhan City, China",
+      "condition": "Representatives of modern university architecture in China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Early_buildings_of_Wuhan_University",
       "notability": 33,
       "themes": [
         "historic"
       ],
       "location": "Hubei, South Central China",
-      "summary": "Early buildings of Wuhan University — Building in Hubei ProvinceWuhan City, China."
+      "summary": "Early buildings of Wuhan University — Representatives of modern university architecture in Hubei, China."
     },
     {
       "id": "hubei-guiyuan-temple",
@@ -189,7 +189,7 @@
       "era": "industrial",
       "lat": 32.426667,
       "lng": 111.0225,
-      "condition": "Building in Hubei, China",
+      "condition": "Taoist temple in Hubei, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Purple_Cloud_Temple",
       "notability": 39,
       "themes": [
@@ -197,7 +197,7 @@
       ],
       "aliases": "Purple Cloud Temple",
       "location": "Hubei, South Central China",
-      "summary": "Zixiao Palace — Building in Hubei, China."
+      "summary": "Zixiao Palace — Taoist temple in Hubei, China."
     },
     {
       "id": "hubei-east-lake",
@@ -328,7 +328,7 @@
       "era": "modern",
       "lat": 30.546944,
       "lng": 114.296944,
-      "condition": "Building in Wuhan, Hubei, China",
+      "condition": "Traditional Chinese tower located in Wuhan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower",
       "notability": 59,
       "themes": [
@@ -336,7 +336,7 @@
       ],
       "aliases": "Yellow Crane Tower",
       "location": "Hubei, South Central China",
-      "summary": "Tower of the Yellow Crane — Building in Wuhan, Hubei, China."
+      "summary": "Tower of the Yellow Crane — Traditional Chinese tower located in Wuhan, Hubei."
     },
     {
       "id": "hubei-three-gorges-dam",
@@ -367,12 +367,12 @@
       "era": "modern",
       "lat": 30.582639,
       "lng": 114.263194,
-      "condition": "Architectural structure in Hubei, China",
+      "condition": "Skyscraper in Wuhan, Hubei, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wuhan_World_Trade_Tower",
       "notability": 34,
       "themes": [],
       "location": "Hubei, South Central China",
-      "summary": "Wuhan World Trade Tower — Architectural structure in Hubei, China."
+      "summary": "Wuhan World Trade Tower — Skyscraper in Wuhan, Hubei, China."
     },
     {
       "id": "hubei-wuhan-sports-center",
@@ -459,12 +459,12 @@
       "era": "modern",
       "lat": 30.585942,
       "lng": 114.317475,
-      "condition": "Building in Wuhan Greenland Center, Hubei, China",
+      "condition": "Supertall skyscraper in Wuhan, Hubei, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wuhan_Greenland_Center",
       "notability": 56,
       "themes": [],
       "location": "Hubei, South Central China",
-      "summary": "Wuhan Greenland Center — Building in Wuhan Greenland Center, Hubei, China."
+      "summary": "Wuhan Greenland Center — Supertall skyscraper in Wuhan, Hubei, China."
     },
     {
       "id": "hubei-statue-of-guan-yu-jingzhou",
@@ -495,12 +495,12 @@
       "era": "modern",
       "lat": 30.59665,
       "lng": 114.23967,
-      "condition": "Building in Hubei, China",
+      "condition": "Supertall skyscraper in Wuhan, Hubei, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wuhan_Center",
       "notability": 49,
       "themes": [],
       "location": "Hubei, South Central China",
-      "summary": "Wuhan Center — Building in Hubei, China."
+      "summary": "Wuhan Center — Supertall skyscraper in Wuhan, Hubei, China."
     },
     {
       "id": "hubei-yangsigang-yangtze-river-bridge",

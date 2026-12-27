@@ -407,6 +407,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "medieval",
@@ -475,7 +476,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Deutsche_Oper_Berlin",
       "notability": 60,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Berlin, Eastern Germany",
@@ -516,7 +516,9 @@
       "condition": "Street in Berlin, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurfürstendamm",
       "notability": 65,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Berlin, Eastern Germany",
       "summary": "Kurfürstendamm — Street in Berlin, Germany."
     },
@@ -570,6 +572,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -590,6 +593,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -1051,14 +1055,14 @@
       "era": "modern",
       "lat": 52.505556,
       "lng": 13.443333,
-      "condition": "Venue in Berlin, Germany",
+      "condition": "Multipurpose indoor arena in Berlin, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uber_Arena",
       "notability": 66,
       "themes": [
         "attraction"
       ],
       "location": "Berlin, Eastern Germany",
-      "summary": "Uber Arena — Venue in Berlin, Germany."
+      "summary": "Uber Arena — Multipurpose indoor arena in Berlin, Germany."
     }
   ]
 }

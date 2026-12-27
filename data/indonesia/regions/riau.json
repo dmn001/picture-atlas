@@ -2,7 +2,7 @@
   "slug": "riau",
   "name": "Riau",
   "nation": "Sumatra",
-  "tagline": "Sumatra · 5 Notable Landmarks",
+  "tagline": "Sumatra · 4 Notable Landmarks",
   "bbox": [
     100.0657,
     -1.0849,
@@ -57,25 +57,6 @@
       ],
       "location": "Riau, Sumatra",
       "summary": "Siak Sri Indrapura palace — Sultanate palace in Riau, Indonesia."
-    },
-    {
-      "id": "riau-bukit-serene-palace",
-      "name": "Bukit Serene Palace",
-      "built": 1939,
-      "yearDisplay": "1939",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 1.48,
-      "lng": 101.726111,
-      "condition": "Palace in Johor Bahru, Johor, Malaysia, Riau",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Istana_Bukit_Serene",
-      "notability": 33,
-      "themes": [],
-      "aliases": "Istana Bukit Serene",
-      "location": "Riau, Sumatra",
-      "summary": "Bukit Serene Palace — Palace in Johor Bahru, Johor, Malaysia, Riau."
     },
     {
       "id": "riau-bukit-tigapuluh-national-park",

@@ -40,16 +40,16 @@
     {
       "id": "guizhou-china-danxia",
       "name": "China Danxia",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 28.4219,
       "lng": 106.043,
       "location": "Guizhou, Southwest China",
@@ -161,28 +161,28 @@
       "era": "industrial",
       "lat": 27.043611,
       "lng": 106.7375,
-      "condition": "Site of former Kuomintang concentration camp, 1938-1946 in Guizhou, China",
+      "condition": "Kuomintang concentration camp in Guizhou, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xifeng_concentration_camp",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "Guizhou, Southwest China",
-      "summary": "Site of Xifeng Concentration Camp — Site of former Kuomintang concentration camp, 1938-1946 in Guizhou, China."
+      "summary": "Site of Xifeng Concentration Camp — Kuomintang concentration camp in Guizhou, China."
     },
     {
       "id": "guizhou-south-china-karst",
       "name": "South China Karst",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 25.220833,
       "lng": 107.975,
       "location": "Guizhou, Southwest China",

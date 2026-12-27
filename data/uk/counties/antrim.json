@@ -368,16 +368,16 @@
     {
       "id": "antrim-giant-s-causeway",
       "name": "Giant's Causeway",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 55.240833,
       "lng": -6.511667,
       "location": "Antrim, Northern Ireland",

@@ -95,8 +95,8 @@
       "lat": 22.2618,
       "lng": 114.13,
       "location": "Hong Kong, Asia",
-      "condition": "Building",
-      "summary": "Cyberport — Building in Hong Kong.",
+      "condition": "Business park on Hong Kong Island",
+      "summary": "Cyberport — Business park on Hong Kong Island.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cyberport",
       "notability": 37
     },
@@ -128,9 +128,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 22.282,
       "lng": 114.16128,
@@ -167,6 +165,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -404,6 +403,7 @@
       "status": "standing",
       "category": "engineering",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -468,7 +468,7 @@
       "lat": 22.311292,
       "lng": 114.263417,
       "location": "Hong Kong, Asia",
-      "condition": "Stadium",
+      "condition": "Stadium in Hong Kong",
       "summary": "Tseung Kwan O Sports Ground — Stadium in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tseung_Kwan_O_Sports_Ground",
       "notability": 35
@@ -1161,8 +1161,8 @@
       "lat": 22.283056,
       "lng": 114.158889,
       "location": "Hong Kong, Asia",
-      "condition": "Building in Hong Kong, China",
-      "summary": "Jardine House — Building in Hong Kong, China.",
+      "condition": "Office tower in Hong Kong",
+      "summary": "Jardine House — Office tower in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jardine_House",
       "notability": 47
     },
@@ -1219,8 +1219,8 @@
       "lat": 22.2745,
       "lng": 114.172,
       "location": "Hong Kong, Asia",
-      "condition": "Building in Wan Chai, Hong Kong",
-      "summary": "Hopewell Centre — Building in Wan Chai, Hong Kong.",
+      "condition": "64-storey skyscraper at 183 Queen's Road East, in Wan Chai, Hong Kong Island in Hong Kong",
+      "summary": "Hopewell Centre — 64-storey skyscraper at 183 Queen's Road East, in Wan Chai, Hong Kong Island in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hopewell_Centre_(Hong_Kong)",
       "notability": 43
     },
@@ -1412,8 +1412,8 @@
       "lat": 22.2742,
       "lng": 114.152,
       "location": "Hong Kong, Asia",
-      "condition": "Building in Hong Kong, China",
-      "summary": "Tregunter Towers — Building in Hong Kong, China.",
+      "condition": "Complex of three residential buildings located in The Peak on Hong Kong Island, Hong Kong",
+      "summary": "Tregunter Towers — Complex of three residential buildings located in The Peak on Hong Kong Island, Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tregunter_Towers",
       "notability": 37
     },
@@ -1694,8 +1694,8 @@
       "lat": 22.321389,
       "lng": 113.943889,
       "location": "Hong Kong, Asia",
-      "condition": "Building in AsiaWorld-Expo, Hong Kong",
-      "summary": "AsiaWorld-Arena — Building in AsiaWorld-Expo, Hong Kong.",
+      "condition": "Largest indoor seated performance venue in Hong Kong",
+      "summary": "AsiaWorld-Arena — Largest indoor seated performance venue in Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/AsiaWorld–Arena",
       "notability": 45
     },
@@ -1712,8 +1712,8 @@
       "lat": 22.2787,
       "lng": 114.168,
       "location": "Hong Kong, Asia",
-      "condition": "Building in Hong Kong Police Headquarters, China",
-      "summary": "Hong Kong Police Headquarters — Building in Hong Kong Police Headquarters, China.",
+      "condition": "Headquarters of the Hong Kong Police Force",
+      "summary": "Hong Kong Police Headquarters — Headquarters of the Hong Kong Police Force.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hong_Kong_Police_Headquarters",
       "notability": 40
     },
@@ -1825,8 +1825,8 @@
       "lat": 22.368611,
       "lng": 114.113056,
       "location": "Hong Kong, Asia",
-      "condition": "Skyscraper",
-      "summary": "Nina Tower — Skyscraper in Hong Kong.",
+      "condition": "Skyscrapers in Tsuen Wan, Hong Kong",
+      "summary": "Nina Tower — Skyscrapers in Tsuen Wan, Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nina_Tower",
       "notability": 59
     },
@@ -1879,8 +1879,8 @@
       "lat": 22.2975,
       "lng": 114.173889,
       "location": "Hong Kong, Asia",
-      "condition": "Building in Tsim Sha Tsui, Hong Kong",
-      "summary": "The Masterpiece — Building in Tsim Sha Tsui, Hong Kong.",
+      "condition": "64-floor, 261 metre tall luxury apartment in Tsim Sha Tsui, Kowloon Peninsula, Hong Kong",
+      "summary": "The Masterpiece — 64-floor, 261 metre tall luxury apartment in Tsim Sha Tsui, Kowloon Peninsula, Hong Kong.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Masterpiece_(Hong_Kong)",
       "notability": 41
     },

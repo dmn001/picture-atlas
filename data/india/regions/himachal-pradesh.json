@@ -129,14 +129,14 @@
       "era": "industrial",
       "lat": 31.1043,
       "lng": 77.17605,
-      "condition": "Building in Himachal Pradesh, India",
+      "condition": "Anglican church in Shimla, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Himachal Pradesh, North India",
-      "summary": "Christ Church (Shimla) — Building in Himachal Pradesh, India."
+      "summary": "Christ Church (Shimla) — Anglican church in Shimla, Himachal Pradesh, India."
     },
     {
       "id": "himachal-pradesh-hidimba-devi-temple-dhungri-manali",
@@ -424,9 +424,7 @@
       "condition": "Hindu temple in Shimla, Himachal Pradesh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sankat_Mochan_Temple,_Shimla",
       "notability": 35,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Himachal Pradesh, North India",
       "summary": "Sankat Mochan Temple, Shimla — Hindu temple in Shimla, Himachal Pradesh, India."
     },

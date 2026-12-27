@@ -130,8 +130,8 @@
       "id": "tyne-and-wear-newcastle-upon-tyne-castle",
       "name": "Newcastle upon Tyne Castle",
       "aliases": "The Castle, Newcastle",
-      "built": 1080,
-      "yearDisplay": "1080",
+      "built": 1177,
+      "yearDisplay": "1177",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -643,9 +643,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "victorian",
       "lat": 54.9632,
       "lng": -1.6162,

@@ -72,7 +72,7 @@
       "era": "medieval",
       "lat": 40.800248,
       "lng": 16.923105,
-      "condition": "Building in Gioia del Colle, Apulia, Italy",
+      "condition": "Normans' castle located in the historic center of Gioia del Colle",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castello_Normanno-Svevo_(Gioia_del_Colle)",
       "notability": 33,
       "themes": [
@@ -81,7 +81,7 @@
       ],
       "aliases": "Castello Normanno-Svevo (Gioia del Colle)",
       "location": "Apulia, Southern Italy",
-      "summary": "Norman Castle of Gioia del Colle — Building in Gioia del Colle, Apulia, Italy."
+      "summary": "Norman Castle of Gioia del Colle — Normans' castle located in the historic center of Gioia del Colle in Apulia."
     },
     {
       "id": "apulia-basilica-of-saint-nicholas",
@@ -195,14 +195,14 @@
       "era": "medieval",
       "lat": 41.509413,
       "lng": 15.321508,
-      "condition": "Building in Lucera, Apulia, Italy",
+      "condition": "Castle located in the municipality of Lucera, in the province of Foggia, southern Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lucera_Castle",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Apulia, Southern Italy",
-      "summary": "Lucera Castle — Building in Lucera, Apulia, Italy."
+      "summary": "Lucera Castle — Castle located in the municipality of Lucera, in the province of Foggia, southern Italy."
     },
     {
       "id": "apulia-castel-del-monte",
@@ -258,14 +258,14 @@
       "era": "medieval",
       "lat": 40.73416,
       "lng": 17.578798,
-      "condition": "Building in Ostuni, Apulia, Italy",
+      "condition": "Roman Catholic cathedral in Ostuni, province of Brindisi, region of Apulia, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ostuni_Cathedral",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Apulia, Southern Italy",
-      "summary": "Ostuni Cathedral — Building in Ostuni, Apulia, Italy."
+      "summary": "Ostuni Cathedral — Roman Catholic cathedral in Ostuni, province of Brindisi, region of Apulia, Italy."
     },
     {
       "id": "apulia-otranto-cathedral",
@@ -318,14 +318,14 @@
       "era": "renaissance",
       "lat": 40.352389,
       "lng": 18.174625,
-      "condition": "Building in Lecce, Apulia, Italy",
+      "condition": "Castle in Lecce, Apulia, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Charles_V",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Apulia, Southern Italy",
-      "summary": "Castle of Charles V — Building in Lecce, Apulia, Italy."
+      "summary": "Castle of Charles V — Castle in Lecce, Apulia, Italy."
     },
     {
       "id": "apulia-basilica-di-santa-croce",
@@ -439,7 +439,7 @@
       "era": "industrial",
       "lat": 41.7075,
       "lng": 15.9526,
-      "condition": "Building in Monte Sant'Angelo, Apulia, Italy",
+      "condition": "Castle in the Apulian city of Monte Sant'Angelo, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Sant'Angelo_Castle",
       "notability": 30,
       "themes": [
@@ -447,7 +447,7 @@
       ],
       "aliases": "Monte Sant'Angelo Castle",
       "location": "Apulia, Southern Italy",
-      "summary": "Castello di Monte Sant'Angelo — Building in Monte Sant'Angelo, Apulia, Italy."
+      "summary": "Castello di Monte Sant'Angelo — Castle in the Apulian city of Monte Sant'Angelo, Apulia, Italy."
     },
     {
       "id": "apulia-castle-of-barletta",
@@ -623,14 +623,14 @@
       "era": "medieval",
       "lat": 41.279772,
       "lng": 16.417758,
-      "condition": "Building in Trani, Apulia, Italy",
+      "condition": "Synagogue in Trani, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Scolanova_Synagogue",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "Apulia, Southern Italy",
-      "summary": "Scolanova Synagogue — Building in Trani, Apulia, Italy."
+      "summary": "Scolanova Synagogue — Synagogue in Trani, Apulia, Italy."
     },
     {
       "id": "apulia-taranto-cathedral",
@@ -866,14 +866,14 @@
       "era": "modern",
       "lat": 40.452778,
       "lng": 17.27,
-      "condition": "Building in Taranto, Apulia, Italy",
+      "condition": "Multi-use stadium in Taranto, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_Erasmo_Iacovone",
       "notability": 38,
       "themes": [
         "attraction"
       ],
       "location": "Apulia, Southern Italy",
-      "summary": "Stadio Erasmo Iacovone — Building in Taranto, Apulia, Italy."
+      "summary": "Stadio Erasmo Iacovone — Multi-use stadium in Taranto, Apulia, Italy."
     },
     {
       "id": "apulia-stadio-via-del-mare",

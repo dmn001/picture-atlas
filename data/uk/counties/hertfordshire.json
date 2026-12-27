@@ -464,8 +464,8 @@
       "lat": 51.7119,
       "lng": -0.300722,
       "location": "Hertfordshire, England",
-      "condition": "Building in London Colney, Hertfordshire, England, UK",
-      "summary": "All Saints Pastoral Centre — Building in London Colney, Hertfordshire, England, UK.",
+      "condition": "Conference and retreat centre, St Albans, England",
+      "summary": "All Saints Pastoral Centre — Conference and retreat centre, St Albans, Hertfordshire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/All_Saints_Pastoral_Centre",
       "notability": 32
     },
@@ -606,8 +606,8 @@
       "lat": 51.7513,
       "lng": -0.340514,
       "location": "Hertfordshire, England",
-      "condition": "Listed building in St Albans, Hertfordshire, England, UK",
-      "summary": "Clock Tower — Listed building in St Albans, Hertfordshire, England, UK.",
+      "condition": "Clock Tower in St Albans, Hertfordshire, England",
+      "summary": "Clock Tower — Clock Tower in St Albans, Hertfordshire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Clock_Tower,_St_Albans",
       "notability": 35
     },
@@ -760,7 +760,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.7451,
       "lng": -0.0138,

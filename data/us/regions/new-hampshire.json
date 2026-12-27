@@ -512,7 +512,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 43.06,
       "lng": -70.7261,

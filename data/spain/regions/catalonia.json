@@ -93,7 +93,7 @@
       "era": "medieval",
       "lat": 41.382222,
       "lng": 2.173889,
-      "condition": "Cultural property in Barcelona, Catalonia, Spain",
+      "condition": "Gothic church in Barcelona, Catalonia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_del_Pi,_Barcelona",
       "notability": 53,
       "themes": [
@@ -101,7 +101,7 @@
       ],
       "aliases": "Santa Maria del Pi, Barcelona",
       "location": "Catalonia, Eastern Spain",
-      "summary": "Basilica of Our Lady of the Pine Tree — Cultural property in Barcelona, Catalonia, Spain."
+      "summary": "Basilica of Our Lady of the Pine Tree — Gothic church in Barcelona, Catalonia, Spain."
     },
     {
       "id": "catalonia-basilica-of-our-lady-of-the-sea",
@@ -135,14 +135,14 @@
       "era": "renaissance",
       "lat": 41.36342,
       "lng": 2.16617,
-      "condition": "Cultural property in Barcelona, Spain (European Union)",
+      "condition": "Military fortress in Barcelona, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Montjuïc_Castle",
       "notability": 57,
       "themes": [
         "historic"
       ],
       "location": "Catalonia, Eastern Spain",
-      "summary": "Montjuïc Castle — Cultural property in Barcelona, Spain (European Union)."
+      "summary": "Montjuïc Castle — Military fortress in Barcelona, Catalonia, Spain."
     },
     {
       "id": "catalonia-archaeological-ensemble-of-t-rraco",
@@ -323,9 +323,7 @@
       "condition": "Church in Barcelona, Spain (European Union)",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_Expiatori_del_Sagrat_Cor",
       "notability": 54,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Temple Expiatori del Sagrat Cor",
       "location": "Catalonia, Eastern Spain",
       "summary": "National Expiatory Basilica of the Sacred Heart of Jesus — Church in Barcelona, Spain (European Union)."
@@ -359,7 +357,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -380,7 +377,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -570,14 +566,14 @@
       "era": "industrial",
       "lat": 41.390833,
       "lng": 2.173056,
-      "condition": "Architectural structure in Catalonia, Spain",
+      "condition": "1900 building in Barcelona by Antoni Gaudí",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Calvet",
       "notability": 55,
       "themes": [
         "historic"
       ],
       "location": "Catalonia, Eastern Spain",
-      "summary": "Casa Calvet — Architectural structure in Catalonia, Spain."
+      "summary": "Casa Calvet — 1900 building in Barcelona by Antoni Gaudí in Catalonia."
     },
     {
       "id": "catalonia-arc-de-triomf",
@@ -610,14 +606,14 @@
       "era": "industrial",
       "lat": 41.363797,
       "lng": 2.027847,
-      "condition": "Cultural property in Santa Coloma de Cervelló, Catalonia, Spain",
+      "condition": "Unfinished work by Antoni Gaudí",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Colònia_Güell",
       "notability": 58,
       "themes": [
         "historic"
       ],
       "location": "Catalonia, Eastern Spain",
-      "summary": "Church of Colònia Güell — Cultural property in Santa Coloma de Cervelló, Catalonia, Spain."
+      "summary": "Church of Colònia Güell — Unfinished work by Antoni Gaudí in Catalonia."
     },
     {
       "id": "catalonia-llu-s-companys-olympic-stadium",

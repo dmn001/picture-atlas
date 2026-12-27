@@ -30,7 +30,7 @@
       "era": "ancient",
       "lat": 37.5995,
       "lng": -0.9841,
-      "condition": "Cultural property in Cartagena, Murcia, Spain",
+      "condition": "Ancient Roman theater in Cartagena, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_Theatre_(Cartagena)",
       "notability": 51,
       "themes": [
@@ -38,7 +38,7 @@
       ],
       "aliases": "Roman Theatre (Cartagena)",
       "location": "Murcia, Eastern Spain",
-      "summary": "Roman Theatre of Cartagena — Cultural property in Cartagena, Murcia, Spain."
+      "summary": "Roman Theatre of Cartagena — Ancient Roman theater in Cartagena, Murcia, Spain."
     },
     {
       "id": "murcia-murcia-s-cathedral",
@@ -51,7 +51,7 @@
       "era": "medieval",
       "lat": 37.98404,
       "lng": -1.12865,
-      "condition": "Cultural property in Murcia, Spain",
+      "condition": "Catholic church in Murcia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Murcia_Cathedral",
       "notability": 60,
       "themes": [
@@ -59,7 +59,7 @@
       ],
       "aliases": "Murcia Cathedral",
       "location": "Murcia, Eastern Spain",
-      "summary": "Murcia's Cathedral — Cultural property in Murcia, Spain."
+      "summary": "Murcia's Cathedral — Catholic church in Murcia, Spain."
     },
     {
       "id": "murcia-monasterio-de-santa-clara-la-real",
@@ -72,7 +72,7 @@
       "era": "medieval",
       "lat": 37.988056,
       "lng": -1.130278,
-      "condition": "Cultural property in Murcia, Spain",
+      "condition": "Monastery of the Poor Clares located in Murcia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Monastery_of_Saint_Clare",
       "notability": 32,
       "themes": [
@@ -81,7 +81,7 @@
       ],
       "aliases": "Royal Monastery of Saint Clare",
       "location": "Murcia, Eastern Spain",
-      "summary": "Monasterio de Santa Clara la Real — Cultural property in Murcia, Spain."
+      "summary": "Monasterio de Santa Clara la Real — Monastery of the Poor Clares located in Murcia, Spain."
     },
     {
       "id": "murcia-basilica-of-the-most-holy-true-cross",

@@ -71,14 +71,14 @@
       "era": "industrial",
       "lat": -19.85417,
       "lng": -43.97569,
-      "condition": "UNESCO World Heritage Site · Building in Pampulha, Belo Horizonte, Minas Gerais, Brazil",
+      "condition": "UNESCO World Heritage Site · Recreational club located on the shore of the Lake Pampulha in Belo Horizonte",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Iate_Tênis_Clube",
       "notability": 43,
       "themes": [
         "historic"
       ],
       "location": "Minas Gerais, Southeast Brazil",
-      "summary": "Iate Tênis Clube — UNESCO World Heritage Site · Building in Pampulha, Belo Horizonte, Minas Gerais, Brazil."
+      "summary": "Iate Tênis Clube — UNESCO World Heritage Site · Recreational club located on the shore of the Lake Pampulha in Belo Horizonte, Minas Gerais."
     },
     {
       "id": "minas-gerais-lagoinha-church",
@@ -94,9 +94,7 @@
       "condition": "Church in Minas Gerais, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lagoinha_Church",
       "notability": 32,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Minas Gerais, Southeast Brazil",
       "summary": "Lagoinha Church — Church in Minas Gerais, Brazil."
     },
@@ -111,14 +109,14 @@
       "era": "modern",
       "lat": -19.932728,
       "lng": -43.937408,
-      "condition": "Building in Minas Gerais, Brazil",
+      "condition": "Residential building designed by Oscar Niemeyer in Belo Horizonte, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Niemeyer_Building",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Minas Gerais, Southeast Brazil",
-      "summary": "Niemeyer building — Building in Minas Gerais, Brazil."
+      "summary": "Niemeyer building — Residential building designed by Oscar Niemeyer in Belo Horizonte, Minas Gerais, Brazil."
     },
     {
       "id": "minas-gerais-pra-a-rui-barbosa",

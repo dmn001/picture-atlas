@@ -30,7 +30,7 @@
       "era": "modern",
       "lat": 30.706,
       "lng": 76.801,
-      "condition": "Building in Chandigarh, India",
+      "condition": "Shopping mall in Chandigarh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nexus_Elante_Mall",
       "notability": 33,
       "themes": [
@@ -38,7 +38,7 @@
       ],
       "aliases": "Nexus Elante Mall",
       "location": "Chandigarh, North India",
-      "summary": "Elante Mall — Building in Chandigarh, India."
+      "summary": "Elante Mall — Shopping mall in Chandigarh, India."
     },
     {
       "id": "chandigarh-palace-of-assembly",
@@ -51,12 +51,12 @@
       "era": "modern",
       "lat": 30.761111,
       "lng": 76.803056,
-      "condition": "Building in Chandigarh, India",
+      "condition": "Building by Le Corbusier in Chandigarh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_Assembly",
       "notability": 39,
       "themes": [],
       "location": "Chandigarh, North India",
-      "summary": "Palace of Assembly — Building in Chandigarh, India."
+      "summary": "Palace of Assembly — Building by Le Corbusier in Chandigarh, India."
     },
     {
       "id": "chandigarh-government-museum-and-art-gallery-chandigarh",

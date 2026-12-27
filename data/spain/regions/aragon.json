@@ -91,14 +91,14 @@
       "era": "medieval",
       "lat": 42.522694,
       "lng": -0.674278,
-      "condition": "Cultural property in Santa Cruz de la Serós, Aragon, Spain",
+      "condition": "Benedictine nunnery in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_María_de_Santa_Cruz_de_la_Serós",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Aragon, Eastern Spain",
-      "summary": "Santa María de Santa Cruz de la Serós — Cultural property in Santa Cruz de la Serós, Aragon, Spain."
+      "summary": "Santa María de Santa Cruz de la Serós — Benedictine nunnery in Aragon, Spain."
     },
     {
       "id": "aragon-loarre-castle",
@@ -152,7 +152,7 @@
       "era": "medieval",
       "lat": 42.570722,
       "lng": -0.549194,
-      "condition": "Cultural property in Jaca, Aragon, Spain",
+      "condition": "Catholic cathedral located in Jaca, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaca_Cathedral",
       "notability": 52,
       "themes": [
@@ -160,7 +160,7 @@
       ],
       "aliases": "Jaca Cathedral",
       "location": "Aragon, Eastern Spain",
-      "summary": "Cathedral of Jaca — Cultural property in Jaca, Aragon, Spain."
+      "summary": "Cathedral of Jaca — Catholic cathedral located in Jaca, Aragon, Spain."
     },
     {
       "id": "aragon-tarazona-cathedral",
@@ -220,8 +220,8 @@
       "lat": 40.3439,
       "lng": -1.10722,
       "location": "Aragon, Eastern Spain",
-      "condition": "UNESCO World Heritage Site · Cathedral in Aragon",
-      "summary": "Teruel Cathedral — UNESCO World Heritage Site · Cathedral in Aragon.",
+      "condition": "UNESCO World Heritage Site · Roman Catholic church in Teruel, Aragon, Spain",
+      "summary": "Teruel Cathedral — UNESCO World Heritage Site · Roman Catholic church in Teruel, Aragon, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teruel_Cathedral",
       "notability": 73
     },
@@ -249,12 +249,12 @@
     {
       "id": "aragon-albarrac-n-cathedral",
       "name": "Albarracín Cathedral",
-      "built": 1200,
-      "yearDisplay": "1200",
+      "built": 1598,
+      "yearDisplay": "1598",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "era": "medieval",
+      "era": "renaissance",
       "lat": 40.406738,
       "lng": -1.444345,
       "condition": "Roman Catholic church in Albarracín, Aragon, Spain",
@@ -298,7 +298,7 @@
       "era": "medieval",
       "lat": 42.140444,
       "lng": -0.408083,
-      "condition": "Cultural property in Huesca, Aragon, Spain",
+      "condition": "Roman Catholic cathedral in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Huesca_Cathedral",
       "notability": 46,
       "themes": [
@@ -306,7 +306,7 @@
       ],
       "aliases": "Huesca Cathedral",
       "location": "Aragon, Eastern Spain",
-      "summary": "Holy Cathedral Church of the Transfiguration of the Lord — Cultural property in Huesca, Aragon, Spain."
+      "summary": "Holy Cathedral Church of the Transfiguration of the Lord — Roman Catholic cathedral in Aragon, Spain."
     },
     {
       "id": "aragon-leaning-tower-of-zaragoza",
@@ -339,14 +339,14 @@
       "era": "renaissance",
       "lat": 42.036,
       "lng": 0.1224,
-      "condition": "Cultural property in Barbastro, Aragon, Spain",
+      "condition": "Catholic Cathedral in Barbastro, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbastro_Cathedral",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Aragon, Eastern Spain",
-      "summary": "Barbastro Cathedral — Cultural property in Barbastro, Aragon, Spain."
+      "summary": "Barbastro Cathedral — Catholic Cathedral in Barbastro, Aragon, Spain."
     },
     {
       "id": "aragon-charterhouse-of-aula-dei",
@@ -401,7 +401,7 @@
       "era": "renaissance",
       "lat": 41.342389,
       "lng": -0.95875,
-      "condition": "Cultural property in Fuendetodos, Aragon, Spain",
+      "condition": "Historic house museum in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_natal_de_Goya",
       "notability": 31,
       "themes": [
@@ -410,7 +410,7 @@
       ],
       "aliases": "Casa natal de Goya",
       "location": "Aragon, Eastern Spain",
-      "summary": "birth house of Goya — Cultural property in Fuendetodos, Aragon, Spain."
+      "summary": "birth house of Goya — Historic house museum in Aragon, Spain."
     },
     {
       "id": "aragon-saragossa-museum",
@@ -423,7 +423,7 @@
       "era": "industrial",
       "lat": 41.6482,
       "lng": -0.8786,
-      "condition": "Cultural property in Zaragoza, Aragon, Spain",
+      "condition": "National museum in the Plaza de los Sitios in the city of Zaragoza in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zaragoza_Museum",
       "notability": 32,
       "themes": [
@@ -432,7 +432,7 @@
       ],
       "aliases": "Zaragoza Museum",
       "location": "Aragon, Eastern Spain",
-      "summary": "Saragossa Museum — Cultural property in Zaragoza, Aragon, Spain."
+      "summary": "Saragossa Museum — National museum in the Plaza de los Sitios in the city of Zaragoza in Aragon, Spain."
     },
     {
       "id": "aragon-aljafer-a",
@@ -450,8 +450,8 @@
       "lat": 41.65649,
       "lng": -0.89708,
       "location": "Aragon, Eastern Spain",
-      "condition": "UNESCO World Heritage Site · Cultural property in Zaragoza, Aragon, Spain",
-      "summary": "Aljafería — UNESCO World Heritage Site · Cultural property in Zaragoza, Aragon, Spain.",
+      "condition": "UNESCO World Heritage Site · Fortified palace in Zaragoza, Spain",
+      "summary": "Aljafería — UNESCO World Heritage Site · Fortified palace in Zaragoza, Aragon, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aljafería",
       "notability": 91
     },
@@ -566,14 +566,14 @@
       "era": "industrial",
       "lat": 41.373673,
       "lng": -0.432675,
-      "condition": "Human settlement in Velilla de Ebro, Zaragoza Province, Aragon, Spain",
+      "condition": "Important pre-Roman and Roman city located near the modern town of Velilla de Ebro, Aragon, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Celsa_(Roman_city)",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Aragon, Eastern Spain",
-      "summary": "Celsa — Human settlement in Velilla de Ebro, Zaragoza Province, Aragon, Spain."
+      "summary": "Celsa — Important pre-Roman and Roman city located near the modern town of Velilla de Ebro, Aragon, Spain."
     },
     {
       "id": "aragon-collegiate-church-of-santa-mar-a",
@@ -689,7 +689,7 @@
       "era": "medieval",
       "lat": 40.342556,
       "lng": -1.106333,
-      "condition": "UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain",
+      "condition": "UNESCO World Heritage Site · 14th-century church and 13th century bell tower in Teruel",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Pedro,_Teruel",
       "notability": 49,
       "themes": [
@@ -697,7 +697,7 @@
       ],
       "aliases": "San Pedro, Teruel",
       "location": "Aragon, Eastern Spain",
-      "summary": "San Pedro Church — UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain."
+      "summary": "San Pedro Church — UNESCO World Heritage Site · 14th-century church and 13th century bell tower in Teruel, Aragon."
     },
     {
       "id": "aragon-torre-de-san-mart-n",
@@ -710,14 +710,14 @@
       "era": "industrial",
       "lat": 40.3443,
       "lng": -1.10933,
-      "condition": "UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain",
+      "condition": "UNESCO World Heritage Site · Mediveal Structure from the Early 14th Century in Aragon, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_de_San_Martín",
       "notability": 55,
       "themes": [
         "historic"
       ],
       "location": "Aragon, Eastern Spain",
-      "summary": "Torre de San Martín — UNESCO World Heritage Site · Cultural property in Teruel, Aragon, Spain."
+      "summary": "Torre de San Martín — UNESCO World Heritage Site · Mediveal Structure from the Early 14th Century in Aragon, Spain."
     },
     {
       "id": "aragon-basilica-of-saint-engratia",

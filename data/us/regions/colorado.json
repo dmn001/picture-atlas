@@ -79,8 +79,8 @@
       "lat": 39.732778,
       "lng": -104.965833,
       "location": "Colorado, West",
-      "condition": "Human settlement in Denver, Colorado, United States of America",
-      "summary": "Cheesman Park — Human settlement in Denver, Colorado, United States of America.",
+      "condition": "Urban park in Colorado, US",
+      "summary": "Cheesman Park — Urban park in Colorado, US.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheesman_Park,_Denver",
       "notability": 40
     },
@@ -99,8 +99,8 @@
       "lat": 37.166667,
       "lng": -108.472778,
       "location": "Colorado, West",
-      "condition": "Human settlement in Mesa Verde National Park, Colorado, United States of America",
-      "summary": "Cliff Palace — Human settlement in Mesa Verde National Park, Colorado, United States of America.",
+      "condition": "Cliff dwelling in Colorado, United States",
+      "summary": "Cliff Palace — Cliff dwelling in Colorado, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cliff_Palace",
       "notability": 50
     },
@@ -233,9 +233,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 39.9024,
       "lng": -105.646,

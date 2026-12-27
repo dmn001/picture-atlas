@@ -216,8 +216,8 @@
       "lat": -15.143792,
       "lng": 167.120381,
       "location": "Vanuatu, Oceania",
-      "condition": "Beach",
-      "summary": "Champagne Beach — Beach in Vanuatu.",
+      "condition": "Beach on the island of Espiritu Santo in Vanuatu",
+      "summary": "Champagne Beach — Beach on the island of Espiritu Santo in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Champagne_Beach_(Vanuatu)",
       "notability": 26
     },
@@ -256,8 +256,8 @@
       "lat": -14.283333,
       "lng": 167.533333,
       "location": "Vanuatu, Oceania",
-      "condition": "Lake",
-      "summary": "Lake Letas — Lake in Vanuatu.",
+      "condition": "Largest lake in Vanuatu",
+      "summary": "Lake Letas — Largest lake in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Letas",
       "notability": 36
     },
@@ -277,8 +277,8 @@
       "lat": -15.406944,
       "lng": 167.846111,
       "location": "Vanuatu, Oceania",
-      "condition": "Mountain",
-      "summary": "Lombenben — Mountain in Vanuatu.",
+      "condition": "Volcano in Vanuatu",
+      "summary": "Lombenben — Volcano in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manaro_Voui",
       "notability": 35
     },
@@ -317,7 +317,7 @@
       "lat": -14.463936,
       "lng": 168.038292,
       "location": "Vanuatu, Oceania",
-      "condition": "Island",
+      "condition": "Island in Vanuatu",
       "summary": "Merelava — Island in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Merelava",
       "notability": 35
@@ -357,8 +357,8 @@
       "lat": -15.35,
       "lng": 166.75,
       "location": "Vanuatu, Oceania",
-      "condition": "Mountain",
-      "summary": "Mount Tabwemasana — Mountain in Vanuatu.",
+      "condition": "Highest peak in Vanuatu",
+      "summary": "Mount Tabwemasana — Highest peak in Vanuatu.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Tabwemasana",
       "notability": 55
     },

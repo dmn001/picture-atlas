@@ -853,8 +853,8 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": 35.85,
-      "lng": 38.716667,
+      "lat": 35.33333,
+      "lng": 40.15,
       "location": "Syria, Asia",
       "condition": "Armenian genocide concentration camps",
       "summary": "Deir ez-Zor Camps — Armenian genocide concentration camps in Syria.",
@@ -1123,8 +1123,8 @@
       "lat": 34.021728,
       "lng": 36.842344,
       "location": "Syria, Asia",
-      "condition": "Monastery",
-      "summary": "Monastery of Saint Moses the Abyssinian — Monastery in Syria.",
+      "condition": "Former Syriac Orthodox and current Syriac Catholic monastery in Syria",
+      "summary": "Monastery of Saint Moses the Abyssinian — Former Syriac Orthodox and current Syriac Catholic monastery in Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Moses_the_Abyssinian",
       "notability": 40
     },
@@ -1380,9 +1380,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 33.513333,
       "lng": 36.307222,
@@ -2094,8 +2092,8 @@
       "lat": 33.52286,
       "lng": 36.32004,
       "location": "Syria, Asia",
-      "condition": "Stadium",
-      "summary": "Abbasiyyin Stadium — Stadium in Syria.",
+      "condition": "Stadium in Damascus, Syria",
+      "summary": "Abbasiyyin Stadium — Stadium in Damascus, Syria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abbasiyyin_Stadium",
       "notability": 38
     },

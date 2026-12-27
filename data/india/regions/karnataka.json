@@ -296,14 +296,14 @@
       "era": "industrial",
       "lat": 17.181769,
       "lng": 76.534286,
-      "condition": "Human settlement in Karnataka, India",
+      "condition": "Village in Karnataka, India, in the Afzalpur taluk of Kalaburagi district in Karnataka",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganagapura",
       "notability": 45,
       "themes": [
         "historic"
       ],
       "location": "Karnataka, South India",
-      "summary": "Ganagapura, Kalaburagi — Human settlement in Karnataka, India."
+      "summary": "Ganagapura, Kalaburagi — Village in Karnataka, India, in the Afzalpur taluk of Kalaburagi district in Karnataka."
     },
     {
       "id": "karnataka-hampi",
@@ -401,6 +401,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lal_Bagh",
       "notability": 52,
       "themes": [
+        "historic",
         "attraction"
       ],
       "aliases": "Lal Bagh",
@@ -418,14 +419,12 @@
       "era": "industrial",
       "lat": 12.298,
       "lng": 76.693,
-      "condition": "Building in Karnataka, India",
+      "condition": "Royal residence and luxury hotel in Mysore, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lalitha_Mahal",
       "notability": 45,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Karnataka, South India",
-      "summary": "Lalitha Mahal — Building in Karnataka, India."
+      "summary": "Lalitha Mahal — Royal residence and luxury hotel in Mysore, Karnataka, India."
     },
     {
       "id": "karnataka-mahabaleshwar-temple",
@@ -521,14 +520,14 @@
       "era": "renaissance",
       "lat": 12.959494,
       "lng": 77.573572,
-      "condition": "Building in Karnataka, India",
+      "condition": "Example of Indo-Islamic architecture",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tipu_Sultan's_Summer_Palace",
       "notability": 45,
       "themes": [
         "historic"
       ],
       "location": "Karnataka, South India",
-      "summary": "Tipu Sultan's Summer Palace — Building in Karnataka, India."
+      "summary": "Tipu Sultan's Summer Palace — Example of Indo-Islamic architecture in Karnataka."
     },
     {
       "id": "karnataka-tungabhadra-dam",
@@ -1001,14 +1000,14 @@
       "era": "modern",
       "lat": 12.969556,
       "lng": 77.593469,
-      "condition": "Building in Karnataka, India",
+      "condition": "Sports stadium in Bengaluru, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sree_Kanteerava_Stadium",
       "notability": 47,
       "themes": [
         "attraction"
       ],
       "location": "Karnataka, South India",
-      "summary": "Sree Kanteerava Stadium — Building in Karnataka, India."
+      "summary": "Sree Kanteerava Stadium — Sports stadium in Bengaluru, Karnataka, India."
     },
     {
       "id": "karnataka-almatti-dam",

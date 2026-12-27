@@ -118,8 +118,8 @@
       "lat": 34.980556,
       "lng": 135.747778,
       "location": "Kansai, Central Japan",
-      "condition": "Building in Kyoto Prefecture, Kansai, Japan",
-      "summary": "Tō-ji Temple — Building in Kyoto Prefecture, Kansai, Japan.",
+      "condition": "Shingon Buddhist temple in Kyoto, Japan",
+      "summary": "Tō-ji Temple — Shingon Buddhist temple in Kyoto, Kansai, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tō-ji",
       "notability": 72
     },
@@ -400,14 +400,14 @@
       "era": "medieval",
       "lat": 35.011111,
       "lng": 135.794167,
-      "condition": "Building in Kyoto Prefecture, Kansai, Japan",
+      "condition": "Zen Buddhist Temple in Kyoto, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanzen-ji",
       "notability": 61,
       "themes": [
         "historic"
       ],
       "location": "Kansai, Central Japan",
-      "summary": "Nanzen-ji Temple — Building in Kyoto Prefecture, Kansai, Japan."
+      "summary": "Nanzen-ji Temple — Zen Buddhist Temple in Kyoto, Kansai, Japan."
     },
     {
       "id": "kansai-daitoku-ji-temple",
@@ -611,8 +611,8 @@
       "lat": 35.276389,
       "lng": 136.251667,
       "location": "Kansai, Central Japan",
-      "condition": "Castle in Kansai",
-      "summary": "Hikone Castle — Castle in Kansai.",
+      "condition": "Japanese Edo-period castle",
+      "summary": "Hikone Castle — Japanese Edo-period castle in Kansai.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikone_Castle",
       "notability": 68
     },
@@ -838,8 +838,8 @@
       "lat": 35.009583,
       "lng": 135.666389,
       "location": "Kansai, Central Japan",
-      "condition": "Human settlement in Kansai, Japan",
-      "summary": "Arashiyama — Human settlement in Kansai, Japan.",
+      "condition": "District of Kyoto, Japan",
+      "summary": "Arashiyama — District of Kyoto, Kansai, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arashiyama",
       "notability": 74
     },

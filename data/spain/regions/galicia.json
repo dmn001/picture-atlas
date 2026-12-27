@@ -63,8 +63,8 @@
     {
       "id": "galicia-santiago-de-compostela-cathedral",
       "name": "Santiago de Compostela Cathedral",
-      "built": 801,
-      "yearDisplay": "801",
+      "built": 1075,
+      "yearDisplay": "1075–1211",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -92,7 +92,7 @@
       "era": "medieval",
       "lat": 42.881944,
       "lng": -8.544444,
-      "condition": "Building in A Coruña Province, Galicia, Spain",
+      "condition": "Monastery in Santiago de Compostela, Galicia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_San_Martiño_Pinario",
       "notability": 34,
       "themes": [
@@ -100,7 +100,7 @@
       ],
       "aliases": "Monastery of San Martiño Pinario",
       "location": "Galicia, Northern Spain",
-      "summary": "San Martiño Pinario monastery — Building in A Coruña Province, Galicia, Spain."
+      "summary": "San Martiño Pinario monastery — Monastery in Santiago de Compostela, Galicia, Spain."
     },
     {
       "id": "galicia-catedral-de-santa-mar-a-de-tuy",
@@ -134,14 +134,14 @@
       "era": "medieval",
       "lat": 43.0092,
       "lng": -7.5583,
-      "condition": "UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain",
+      "condition": "UNESCO World Heritage Site · Roman Catholic church and basilica in Lugo, Galicia, north-western Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lugo_Cathedral",
       "notability": 68,
       "themes": [
         "historic"
       ],
       "location": "Galicia, Northern Spain",
-      "summary": "Lugo Cathedral — UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain."
+      "summary": "Lugo Cathedral — UNESCO World Heritage Site · Roman Catholic church and basilica in Lugo, Galicia, north-western Spain."
     },
     {
       "id": "galicia-ourense-cathedral",
@@ -174,7 +174,7 @@
       "era": "medieval",
       "lat": 43.4281,
       "lng": -7.36278,
-      "condition": "Cultural property in Mondoñedo, Galicia, Spain",
+      "condition": "Cathedral in Mondoñedo, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mondoñedo_Cathedral",
       "notability": 38,
       "themes": [
@@ -182,7 +182,7 @@
       ],
       "aliases": "Mondoñedo Cathedral",
       "location": "Galicia, Northern Spain",
-      "summary": "Catedral de Mondoñedo — Cultural property in Mondoñedo, Galicia, Spain."
+      "summary": "Catedral de Mondoñedo — Cathedral in Mondoñedo, Galicia, Spain."
     },
     {
       "id": "galicia-basilica-of-santa-mar-a-la-mayor",
@@ -257,14 +257,14 @@
       "era": "renaissance",
       "lat": 43.4797,
       "lng": -8.2371,
-      "condition": "Cultural property in Ferrol, Galicia, Spain",
+      "condition": "Military base and arsenal of the Spanish Navy in Ferrol, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferrol_Naval_Base",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Galicia, Northern Spain",
-      "summary": "Ferrol Naval Base — Cultural property in Ferrol, Galicia, Spain."
+      "summary": "Ferrol Naval Base — Military base and arsenal of the Spanish Navy in Ferrol, Galicia, Spain."
     },
     {
       "id": "galicia-church-of-the-pilgrim-virgin",
@@ -379,7 +379,7 @@
       "era": "industrial",
       "lat": 43.561667,
       "lng": -7.303333,
-      "condition": "Cultural property in Foz, Galicia, Spain",
+      "condition": "Church in the municipality of Foz in Galicia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_San_Martiño_de_Mondoñedo",
       "notability": 49,
       "themes": [
@@ -387,7 +387,7 @@
       ],
       "aliases": "Basilica of San Martiño de Mondoñedo",
       "location": "Galicia, Northern Spain",
-      "summary": "Basilica of Saint Martin de Mondoñedo — Cultural property in Foz, Galicia, Spain."
+      "summary": "Basilica of Saint Martin de Mondoñedo — Church in the municipality of Foz in Galicia."
     },
     {
       "id": "galicia-way-of-saint-james",
@@ -443,7 +443,7 @@
       "era": "medieval",
       "lat": 43.391422,
       "lng": -8.135867,
-      "condition": "Cultural property in Puentedeume, Galicia, Spain",
+      "condition": "Medieval fortification in Galicia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Andrade",
       "notability": 34,
       "themes": [
@@ -451,7 +451,7 @@
       ],
       "aliases": "Castle of Andrade",
       "location": "Galicia, Northern Spain",
-      "summary": "Castle of Nogueirosa — Cultural property in Puentedeume, Galicia, Spain."
+      "summary": "Castle of Nogueirosa — Medieval fortification in Galicia, Spain."
     },
     {
       "id": "galicia-castle-of-soutomaior",
@@ -464,14 +464,14 @@
       "era": "medieval",
       "lat": 42.329347,
       "lng": -8.568111,
-      "condition": "Cultural property in Soutomaior (Spain)",
+      "condition": "Medieval castle in Galicia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Soutomaior",
       "notability": 33,
       "themes": [
         "historic"
       ],
       "location": "Galicia, Northern Spain",
-      "summary": "Castle of Soutomaior — Cultural property in Soutomaior (Spain)."
+      "summary": "Castle of Soutomaior — Medieval castle in Galicia, Spain."
     },
     {
       "id": "galicia-castro-de-elvi-a",
@@ -484,14 +484,14 @@
       "era": "industrial",
       "lat": 43.329444,
       "lng": -8.415278,
-      "condition": "Cultural property in La Coruña, Galicia, Spain",
+      "condition": "Iron Age hill fort located south of the city of A Coruña, Galicia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castro_de_Elviña",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Galicia, Northern Spain",
-      "summary": "Castro de Elviña — Cultural property in La Coruña, Galicia, Spain."
+      "summary": "Castro de Elviña — Iron Age hill fort located south of the city of A Coruña, Galicia, Spain."
     },
     {
       "id": "galicia-castro-of-santa-trega",
@@ -545,7 +545,7 @@
       "era": "industrial",
       "lat": 42.731944,
       "lng": -7.326111,
-      "condition": "Cultural property in Samos, Galicia, Spain",
+      "condition": "Monastery in Samos, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_San_Xulián_de_Samos",
       "notability": 39,
       "themes": [
@@ -553,7 +553,7 @@
       ],
       "aliases": "Monastery of San Xulián de Samos",
       "location": "Galicia, Northern Spain",
-      "summary": "Monasterio de San Julián de Samos — Cultural property in Samos, Galicia, Spain."
+      "summary": "Monasterio de San Julián de Samos — Monastery in Samos, Galicia, Spain."
     },
     {
       "id": "galicia-monastery-of-carboeiro",
@@ -566,14 +566,14 @@
       "era": "medieval",
       "lat": 42.755025,
       "lng": -8.246761,
-      "condition": "Cultural property in Silleda, Galicia, Spain",
+      "condition": "Monastery in Silleda, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Carboeiro",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Galicia, Northern Spain",
-      "summary": "Monastery of Carboeiro — Cultural property in Silleda, Galicia, Spain."
+      "summary": "Monastery of Carboeiro — Monastery in Silleda, Galicia, Spain."
     },
     {
       "id": "galicia-plaza-del-obradoiro",
@@ -607,14 +607,14 @@
       "era": "medieval",
       "lat": 42.345452,
       "lng": -7.868764,
-      "condition": "Cultural property in Ourense, Galicia, Spain",
+      "condition": "Medieval footbridge built on Roman foundations in Ourense, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_Vella",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Galicia, Northern Spain",
-      "summary": "Ponte Vella — Cultural property in Ourense, Galicia, Spain."
+      "summary": "Ponte Vella — Medieval footbridge built on Roman foundations in Ourense, Galicia, Spain."
     },
     {
       "id": "galicia-roman-walls-of-lugo",
@@ -632,8 +632,8 @@
       "lat": 43.014194,
       "lng": -7.559889,
       "location": "Galicia, Northern Spain",
-      "condition": "UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain",
-      "summary": "Roman walls of Lugo — UNESCO World Heritage Site · Cultural property in Lugo, Galicia, Spain.",
+      "condition": "UNESCO World Heritage Site · Defensive fortification in Lugo, Spain",
+      "summary": "Roman walls of Lugo — UNESCO World Heritage Site · Defensive fortification in Lugo, Galicia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_walls_of_Lugo",
       "notability": 87
     },
@@ -669,14 +669,14 @@
       "era": "industrial",
       "lat": 43.3575,
       "lng": -8.296111,
-      "condition": "Cultural property in Sada, Galicia, Spain",
+      "condition": "Pazo (manor house) in Sada, Galicia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pazo_de_Meirás",
       "notability": 44,
       "themes": [
         "historic"
       ],
       "location": "Galicia, Northern Spain",
-      "summary": "Pazo de Meirás — Cultural property in Sada, Galicia, Spain."
+      "summary": "Pazo de Meirás — Pazo (manor house) in Sada, Galicia, Spain."
     },
     {
       "id": "galicia-estadio-municipal-de-abanca-riazor",

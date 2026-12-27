@@ -51,14 +51,14 @@
       "era": "medieval",
       "lat": 8.731826,
       "lng": 76.709869,
-      "condition": "Building in Kerala, India",
+      "condition": "Hindu temple in Varkala, Kerala",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Janardanaswamy_Temple",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Kerala, South India",
-      "summary": "Janardanaswamy Temple — Building in Kerala, India."
+      "summary": "Janardanaswamy Temple — Hindu temple in Varkala, Kerala."
     },
     {
       "id": "kerala-pallipuram-fort",
@@ -214,14 +214,14 @@
       "era": "renaissance",
       "lat": 8.662675,
       "lng": 76.764486,
-      "condition": "Building in Kerala, India",
+      "condition": "East India Company's first permanent post on the Malabar Coast",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Anchuthengu_Fort",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Kerala, South India",
-      "summary": "Anchuthengu Fort — Building in Kerala, India."
+      "summary": "Anchuthengu Fort — East India Company's first permanent post on the Malabar Coast."
     },
     {
       "id": "kerala-bekal-fort",
@@ -592,16 +592,16 @@
     {
       "id": "kerala-western-ghats",
       "name": "Western Ghats",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 10.169722,
       "lng": 77.061111,
       "location": "Kerala, South India",

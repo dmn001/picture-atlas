@@ -928,9 +928,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 57.7098,
       "lng": 11.9393,
@@ -963,16 +961,16 @@
     {
       "id": "sweden-laponia",
       "name": "Laponia",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 67.33333,
       "lng": 17.58333,
       "location": "Sweden, Europe",
@@ -1281,8 +1279,8 @@
       "lat": 59.328889,
       "lng": 18.067222,
       "location": "Sweden, Europe",
-      "condition": "Building in central Stockholm",
-      "summary": "Sager House — Building in central Stockholm in Sweden.",
+      "condition": "Official residence of the prime minister of Sweden",
+      "summary": "Sager House — Official residence of the prime minister of Sweden.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sager_House",
       "notability": 50
     },
@@ -1521,8 +1519,8 @@
       "lat": 59.3275,
       "lng": 18.054722,
       "location": "Sweden, Europe",
-      "condition": "Building of the Municipal Council for the City of Stockholm with the luxury restaurant Stadshuskällaren inside, wherein is the venue of the Nobel Prize banquet",
-      "summary": "Stockholm City Hall — Building of the Municipal Council for the City of Stockholm with the luxury restaurant Stadshuskällaren inside, wherein is the venue of the Nobel Prize banquet in Sweden.",
+      "condition": "Seat of Stockholm city government",
+      "summary": "Stockholm City Hall — Seat of Stockholm city government in Sweden.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
       "notability": 69
     },

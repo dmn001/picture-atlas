@@ -159,8 +159,8 @@
       "lat": 51.057222,
       "lng": 3.720556,
       "location": "Belgium, Europe",
-      "condition": "Museum",
-      "summary": "Gravensteen — Museum in Belgium.",
+      "condition": "Medieval castle in Ghent, Belgium",
+      "summary": "Gravensteen — Medieval castle in Ghent, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gravensteen",
       "notability": 61
     },
@@ -584,15 +584,15 @@
     {
       "id": "belgium-royal-palace-of-brussels",
       "name": "Royal Palace of Brussels",
-      "built": 1826,
-      "yearDisplay": "1826",
+      "built": 1783,
+      "yearDisplay": "1783–1934",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "industrial",
+      "era": "renaissance",
       "lat": 50.841667,
       "lng": 4.362222,
       "location": "Belgium, Europe",
@@ -690,7 +690,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -828,7 +827,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 51.1466,
       "lng": 3.782389,
@@ -890,7 +891,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1039,8 +1039,8 @@
       "lat": 50.621111,
       "lng": 4.326944,
       "location": "Belgium, Europe",
-      "condition": "Race track",
-      "summary": "Nivelles-Baulers — Race track in Belgium.",
+      "condition": "Belgian race track",
+      "summary": "Nivelles-Baulers — Belgian race track in Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nivelles-Baulers",
       "notability": 50
     },
@@ -1174,9 +1174,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 50.878611,
       "lng": 4.355833,
@@ -1833,8 +1831,8 @@
       "lat": 50.414609,
       "lng": 4.453787,
       "location": "Belgium, Europe",
-      "condition": "Stadium",
-      "summary": "Stade du Pays de Charleroi — Stadium in Belgium.",
+      "condition": "Football stadium in Charleroi, Belgium",
+      "summary": "Stade du Pays de Charleroi — Football stadium in Charleroi, Belgium.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_du_Pays_de_Charleroi",
       "notability": 53
     },

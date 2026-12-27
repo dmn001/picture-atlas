@@ -33,9 +33,7 @@
       "condition": "Mosque in Qom, Iranian national heritage site in Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Azam_Mosque_of_Qom",
       "notability": 30,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Qom, Northern Iran",
       "summary": "Azam Mosque of Qom — Mosque in Qom, Iranian national heritage site in Iran."
     },
@@ -110,13 +108,15 @@
       "era": "medieval",
       "lat": 34.47,
       "lng": 51.012778,
-      "condition": "Dam in Qom, Iran",
+      "condition": "Historic dam in Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kebar_Dam",
       "notability": 32,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "Kebar Dam",
       "location": "Qom, Northern Iran",
-      "summary": "Kobar Dam — Dam in Qom, Iran."
+      "summary": "Kobar Dam — Historic dam in Qom, Iran."
     },
     {
       "id": "qom-persian-caravanserai",

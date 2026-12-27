@@ -116,7 +116,9 @@
       "condition": "Bridge in Diyarbakır, southeastern Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dicle_Bridge",
       "notability": 35,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Diyarbakır, Southeastern Anatolia",
       "summary": "Dicle Bridge — Bridge in Diyarbakır, southeastern Turkey."
     },

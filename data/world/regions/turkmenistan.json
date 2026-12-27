@@ -326,9 +326,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 41.840278,
       "lng": 59.910833,
@@ -393,8 +391,8 @@
       "lat": 37.928889,
       "lng": 58.378889,
       "location": "Turkmenistan, Asia",
-      "condition": "Building in Ashgabat, Turkmenistan",
-      "summary": "Exhibition Hall of the Ministry of Culture — Building in Ashgabat, Turkmenistan.",
+      "condition": "Government exhibition venue in Ashgabat, Turkmenistan",
+      "summary": "Exhibition Hall of the Ministry of Culture — Government exhibition venue in Ashgabat, Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Exhibition_Hall_of_the_Ministry_of_Culture",
       "notability": 18
     },
@@ -532,8 +530,8 @@
       "lat": 38.254444,
       "lng": 57.819167,
       "location": "Turkmenistan, Asia",
-      "condition": "Canal",
-      "summary": "Karakum Canal — Canal in Turkmenistan.",
+      "condition": "Largest irrigation and water supply canals in the world",
+      "summary": "Karakum Canal — Largest irrigation and water supply canals in the world in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Karakum_Canal",
       "notability": 71
     },
@@ -652,9 +650,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 37.597319,
       "lng": 61.854381,
@@ -672,9 +668,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 37.959701,
       "lng": 58.344036,
@@ -1203,8 +1197,8 @@
       "lat": 42.0,
       "lng": 57.5,
       "location": "Turkmenistan, Asia",
-      "condition": "Place in Turkmenistan",
-      "summary": "Sarygamyş Sanctuary — Place in Turkmenistan.",
+      "condition": "Protected area in Turkmenistan",
+      "summary": "Sarygamyş Sanctuary — Protected area in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarygamyş_Sanctuary",
       "notability": 10
     },
@@ -1557,8 +1551,8 @@
       "lat": 37.877595,
       "lng": 58.382182,
       "location": "Turkmenistan, Asia",
-      "condition": "Building in Ashgabat, Turkmenistan",
-      "summary": "Turkmenistan Cultural Centre — Building in Ashgabat, Turkmenistan.",
+      "condition": "Multipurpose performance facility in the Ashgabat, Turkmenistan",
+      "summary": "Turkmenistan Cultural Centre — Multipurpose performance facility in the Ashgabat, Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Turkmenistan_Cultural_Centre",
       "notability": 19
     },
@@ -1851,8 +1845,8 @@
       "lat": 37.9325,
       "lng": 58.3778,
       "location": "Turkmenistan, Asia",
-      "condition": "Building in Ashgabat, Turkmenistan",
-      "summary": "Ruhyýet Palace — Building in Ashgabat, Turkmenistan.",
+      "condition": "Palace in the capital city of Ashgabat in Turkmenistan",
+      "summary": "Ruhyýet Palace — Palace in the capital city of Ashgabat in Turkmenistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruhyýet_Palace",
       "notability": 34
     },

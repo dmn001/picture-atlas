@@ -625,8 +625,8 @@
       "lat": 42.3304,
       "lng": -83.0475,
       "location": "Michigan, Midwest",
-      "condition": "Building in Detroit, Michigan (1928)",
-      "summary": "Penobscot Building — Building in Detroit, Michigan (1928).",
+      "condition": "Skyscraper in Detroit",
+      "summary": "Penobscot Building — Skyscraper in Detroit, Michigan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Penobscot_Building",
       "notability": 41
     },
@@ -931,8 +931,8 @@
       "name": "The Palace of Auburn Hills",
       "built": 1988,
       "yearDisplay": "1988",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2020,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -941,8 +941,8 @@
       "lat": 42.696944,
       "lng": -83.245556,
       "location": "Michigan, Midwest",
-      "condition": "Architectural structure",
-      "summary": "The Palace of Auburn Hills — Architectural structure in Michigan.",
+      "condition": "Former multi-purpose arena in Auburn Hills, Michigan, US",
+      "summary": "The Palace of Auburn Hills — Former multi-purpose arena in Auburn Hills, Michigan, US.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Palace_of_Auburn_Hills",
       "notability": 64
     },

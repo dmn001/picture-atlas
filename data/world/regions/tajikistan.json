@@ -354,11 +354,11 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 38.506237,
-      "lng": 68.685493,
+      "lat": 39.4952,
+      "lng": 67.5963,
       "location": "Tajikistan, Asia",
-      "condition": "Museum",
-      "summary": "Rudaki Republican Museum of Regional History, Panjakent — Museum in Tajikistan.",
+      "condition": "Museum named after Rudaki, a poet, singer",
+      "summary": "Rudaki Republican Museum of Regional History, Panjakent — Museum named after Rudaki, a poet, singer in Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rudaki_Republican_Museum_of_Regional_History,_Panjakent",
       "notability": 22
     },
@@ -493,9 +493,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 38.58777,
       "lng": 68.784041,
@@ -616,8 +614,8 @@
       "lat": 38.576972,
       "lng": 68.749778,
       "location": "Tajikistan, Asia",
-      "condition": "Notable landmark",
-      "summary": "Mayakovsky Theatre — Notable landmark in Tajikistan.",
+      "condition": "Historic theatre in Dushanbe, the capital of Tajikistan",
+      "summary": "Mayakovsky Theatre — Historic theatre in Dushanbe, the capital of Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayakovsky_Theatre_(Dushanbe)",
       "notability": 16
     },
@@ -675,8 +673,8 @@
       "lat": 38.566389,
       "lng": 68.816667,
       "location": "Tajikistan, Asia",
-      "condition": "Notable landmark",
-      "summary": "St. Nicholas Cathedral — Notable landmark in Tajikistan.",
+      "condition": "Russian Orthodox church in Dushanbe, Tajikistan",
+      "summary": "St. Nicholas Cathedral — Russian Orthodox church in Dushanbe, Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Nicholas_Cathedral_(Dushanbe)",
       "notability": 27
     },
@@ -1476,8 +1474,8 @@
       "lat": 38.579,
       "lng": 68.7845,
       "location": "Tajikistan, Asia",
-      "condition": "Building in Dushanbe, Tajikistan",
-      "summary": "Hotel Tajikistan — Building in Dushanbe, Tajikistan.",
+      "condition": "Hotel located at 22 Shotemur Ulitsa, 734001, Dushanbe, Tajikistan",
+      "summary": "Hotel Tajikistan — Hotel located at 22 Shotemur Ulitsa, 734001, Dushanbe, Tajikistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Tajikistan",
       "notability": 19
     },
@@ -1591,8 +1589,8 @@
       "lat": 38.5768,
       "lng": 68.7898,
       "location": "Tajikistan, Asia",
-      "condition": "Notable landmark",
-      "summary": "Gurminj Museum of Musical Instruments — Notable landmark in Tajikistan.",
+      "condition": "Museum located in the center of Dushanbe, Tajikistan, behind the Office of the Mayor on Bokhtar Street",
+      "summary": "Gurminj Museum of Musical Instruments — Museum located in the center of Dushanbe, Tajikistan, behind the Office of the Mayor on Bokhtar Street.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gurminj_Museum_of_Musical_Instruments",
       "notability": 20
     },

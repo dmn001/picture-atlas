@@ -98,8 +98,8 @@
       "lat": 16.445833,
       "lng": -90.295833,
       "location": "Guatemala, North America",
-      "condition": "Human settlement",
-      "summary": "Dos Pilas — Human settlement in Guatemala.",
+      "condition": "Maya settlement site in Petén, Guatemala",
+      "summary": "Dos Pilas — Maya settlement site in Petén, Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dos_Pilas",
       "notability": 49
     },
@@ -339,8 +339,8 @@
       "lat": 17.3675,
       "lng": -89.259167,
       "location": "Guatemala, North America",
-      "condition": "Human settlement",
-      "summary": "Cival — Human settlement in Guatemala.",
+      "condition": "Archaeological site in Petén, Guatemala",
+      "summary": "Cival — Archaeological site in Petén, Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cival",
       "notability": 31
     },
@@ -643,8 +643,8 @@
       "lat": 14.7358,
       "lng": -90.9962,
       "location": "Guatemala, North America",
-      "condition": "Human settlement",
-      "summary": "Iximche — Human settlement in Guatemala.",
+      "condition": "Pre-Columbian Mesoamerican site in the highlands of Guatemala",
+      "summary": "Iximche — Pre-Columbian Mesoamerican site in the highlands of Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Iximche",
       "notability": 52
     },
@@ -764,8 +764,8 @@
       "lat": 14.871667,
       "lng": -90.664167,
       "location": "Guatemala, North America",
-      "condition": "Human settlement",
-      "summary": "Mixco Viejo — Human settlement in Guatemala.",
+      "condition": "Archaeological site in Guatemala",
+      "summary": "Mixco Viejo — Archaeological site in Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mixco_Viejo",
       "notability": 44
     },
@@ -798,7 +798,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "ancient",
       "lat": 17.220047,
       "lng": -89.627933,
@@ -903,8 +905,8 @@
       "lat": 16.929722,
       "lng": -89.891667,
       "location": "Guatemala, North America",
-      "condition": "Maya-state",
-      "summary": "Nojpetén — Maya-state in Guatemala.",
+      "condition": "Capital city of the Mayan kingdom of Petén Itzá; now Flores, Guatemala",
+      "summary": "Nojpetén — Capital city of the Mayan kingdom of Petén Itzá; now Flores, Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nojpetén",
       "notability": 52
     },
@@ -1105,8 +1107,8 @@
       "lat": 17.065975,
       "lng": -89.419617,
       "location": "Guatemala, North America",
-      "condition": "Island",
-      "summary": "Topoxte — Island in Guatemala.",
+      "condition": "Archaeological site in Guatemala",
+      "summary": "Topoxte — Archaeological site in Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Topoxte",
       "notability": 36
     },
@@ -1324,8 +1326,8 @@
       "lat": 14.500833,
       "lng": -90.875833,
       "location": "Guatemala, North America",
-      "condition": "Mountain",
-      "summary": "Acatenango — Mountain in Guatemala.",
+      "condition": "Stratovolcano in Guatemala",
+      "summary": "Acatenango — Stratovolcano in Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Acatenango",
       "notability": 67
     },
@@ -1746,8 +1748,8 @@
       "lat": 14.583333,
       "lng": -91.186111,
       "location": "Guatemala, North America",
-      "condition": "Mountain",
-      "summary": "Volcán Atitlán — Mountain in Guatemala.",
+      "condition": "Active volcano in Guatemala",
+      "summary": "Volcán Atitlán — Active volcano in Guatemala.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Volcán_Atitlán",
       "notability": 54
     },

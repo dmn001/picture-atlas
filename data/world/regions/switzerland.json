@@ -424,8 +424,8 @@
       "lat": 46.95,
       "lng": 7.410833,
       "location": "Switzerland, Europe",
-      "condition": "Race track",
-      "summary": "Circuit Bremgarten — Race track in Switzerland.",
+      "condition": "Swiss race track",
+      "summary": "Circuit Bremgarten — Swiss race track in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuit_Bremgarten",
       "notability": 57
     },
@@ -450,16 +450,16 @@
     {
       "id": "switzerland-glarus-thrust",
       "name": "Glarus thrust",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 46.91667,
       "lng": 9.25,
       "location": "Switzerland, Europe",
@@ -770,8 +770,8 @@
       "lat": 47.486111,
       "lng": 7.620278,
       "location": "Switzerland, Europe",
-      "condition": "Buildings in Dornach in the canton of Solothurn, Switzerland",
-      "summary": "Goetheanum — Buildings in Dornach in the canton of Solothurn, Switzerland.",
+      "condition": "World center for the anthroposophical movement",
+      "summary": "Goetheanum — World center for the anthroposophical movement in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Goetheanum",
       "notability": 64
     },
@@ -788,8 +788,8 @@
       "lat": 46.5475,
       "lng": 7.985,
       "location": "Switzerland, Europe",
-      "condition": "Observatory",
-      "summary": "Sphinx Observatory — Observatory in Switzerland.",
+      "condition": "Astronomical observatory in Switzerland",
+      "summary": "Sphinx Observatory — Astronomical observatory in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sphinx_Observatory",
       "notability": 56
     },
@@ -1069,7 +1069,7 @@
       "lat": 45.983333,
       "lng": 7.783611,
       "location": "Switzerland, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Switzerland",
       "summary": "Gornergrat — Mountain in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gornergrat",
       "notability": 54
@@ -1109,8 +1109,8 @@
       "lat": 45.938333,
       "lng": 7.729722,
       "location": "Switzerland, Europe",
-      "condition": "Mountain",
-      "summary": "Klein Matterhorn — Mountain in Switzerland.",
+      "condition": "Peak of the Pennine Alps",
+      "summary": "Klein Matterhorn — Peak of the Pennine Alps in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Klein_Matterhorn",
       "notability": 56
     },
@@ -1671,8 +1671,8 @@
       "lat": 46.557222,
       "lng": 7.835278,
       "location": "Switzerland, Europe",
-      "condition": "Mountain",
-      "summary": "Schilthorn — Mountain in Switzerland.",
+      "condition": "Mountain summit in Switzerland",
+      "summary": "Schilthorn — Mountain summit in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Schilthorn",
       "notability": 57
     },
@@ -1912,7 +1912,7 @@
       "lat": 47.365,
       "lng": 8.546944,
       "location": "Switzerland, Europe",
-      "condition": "Opera house",
+      "condition": "Opera house in Switzerland",
       "summary": "Zürich Opera House — Opera house in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zurich_Opera_House",
       "notability": 59

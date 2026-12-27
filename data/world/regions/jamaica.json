@@ -2,7 +2,7 @@
   "slug": "jamaica",
   "name": "Jamaica",
   "nation": "North America",
-  "tagline": "North America · 59 Notable Landmarks",
+  "tagline": "North America · 58 Notable Landmarks",
   "description": "Explore 1 iconic landmarks in Jamaica (North America) in 3D.",
   "bbox": [
     -78.3395,
@@ -62,6 +62,47 @@
     }
   ],
   "landmarks": [
+    {
+      "id": "jamaica-port-royal",
+      "name": "Port Royal",
+      "built": 1494,
+      "yearDisplay": "1494",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 17.9375,
+      "lng": -76.841389,
+      "location": "Jamaica, North America",
+      "condition": "UNESCO World Heritage Site · Settlement in Jamaica",
+      "summary": "Port Royal — UNESCO World Heritage Site · Settlement in Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Port_Royal",
+      "notability": 110
+    },
+    {
+      "id": "jamaica-sevilla-la-nueva",
+      "name": "Sevilla la Nueva",
+      "built": 1509,
+      "yearDisplay": "1509",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 18.438,
+      "lng": -77.214,
+      "location": "Jamaica, North America",
+      "condition": "The first Spanish settlement in Jamaica and the third capital established by Spain in the Americas",
+      "summary": "Sevilla la Nueva — The first Spanish settlement in Jamaica and the third capital established by Spain in the Americas.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sevilla_la_Nueva_(Jamaica)",
+      "notability": 30
+    },
     {
       "id": "jamaica-fort-george-jamaica",
       "name": "Fort George, Jamaica",
@@ -163,27 +204,6 @@
       "notability": 25
     },
     {
-      "id": "jamaica-catherine-hall-sports-complex",
-      "name": "Catherine Hall Sports Complex",
-      "aliases": "Montego Bay Sports Complex",
-      "built": 2010,
-      "yearDisplay": "2010",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 18.457933,
-      "lng": -77.921392,
-      "location": "Jamaica, North America",
-      "condition": "Sports stadium Montego Bay, Jamaica",
-      "summary": "Catherine Hall Sports Complex — Sports stadium Montego Bay, Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montego_Bay_Sports_Complex",
-      "notability": 29
-    },
-    {
       "id": "jamaica-caymanas-park",
       "name": "Caymanas Park",
       "built": 1850,
@@ -242,44 +262,6 @@
       "summary": "Ferdi Neita Sports Complex — Multi-use stadium in Portmore, Jamaica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferdi_Neita_Sports_Complex",
       "notability": 24
-    },
-    {
-      "id": "jamaica-hedonism-resorts",
-      "name": "Hedonism Resorts",
-      "built": 1976,
-      "yearDisplay": "1976",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [],
-      "era": "modern",
-      "lat": 18.337957,
-      "lng": -78.340856,
-      "location": "Jamaica, North America",
-      "condition": "Adults-only resort chain; now only one resort, Hedonism II",
-      "summary": "Hedonism Resorts — Adults-only resort chain; now only one resort, Hedonism II in Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hedonism_Resorts",
-      "notability": 39
-    },
-    {
-      "id": "jamaica-holy-trinity-cathedral",
-      "name": "Holy Trinity Cathedral",
-      "built": 1911,
-      "yearDisplay": "1911",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 17.9754,
-      "lng": -76.784822,
-      "location": "Jamaica, North America",
-      "condition": "Church in Kingston, Jamaica",
-      "summary": "Holy Trinity Cathedral — Church in Kingston, Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral_(Kingston)",
-      "notability": 26
     },
     {
       "id": "jamaica-hope-botanical-gardens",
@@ -342,27 +324,6 @@
       "notability": 63
     },
     {
-      "id": "jamaica-kali-masjid",
-      "name": "Kali Masjid",
-      "aliases": "Kali Masjid, Bidar",
-      "built": 1550,
-      "yearDisplay": "16th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 17.909913,
-      "lng": -77.51212,
-      "location": "Jamaica, North America",
-      "condition": "Mosque in Bidar, India",
-      "summary": "Kali Masjid — Mosque in Bidar, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kali_Masjid,_Bidar",
-      "notability": 21
-    },
-    {
       "id": "jamaica-long-mile-cave",
       "name": "Long Mile Cave",
       "built": 1850,
@@ -384,67 +345,6 @@
       "notability": 20
     },
     {
-      "id": "jamaica-mahdi-mosque",
-      "name": "Mahdi Mosque",
-      "aliases": "Mahdi Mosque, Jamaica",
-      "built": 2011,
-      "yearDisplay": "2011",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 17.945972,
-      "lng": -77.076667,
-      "location": "Jamaica, North America",
-      "condition": "Mosque in Old Harbour, Saint Catherine, Jamaica",
-      "summary": "Mahdi Mosque — Mosque in Old Harbour, Saint Catherine, Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahdi_Mosque,_Jamaica",
-      "notability": 21
-    },
-    {
-      "id": "jamaica-most-blessed-sacrament-cathedral-montego-bay",
-      "name": "Most Blessed Sacrament Cathedral, Montego Bay",
-      "built": 1967,
-      "yearDisplay": "1967",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "modern",
-      "lat": 18.47817,
-      "lng": -77.92611,
-      "location": "Jamaica, North America",
-      "condition": "Church in Montego Bay, Jamaica",
-      "summary": "Most Blessed Sacrament Cathedral, Montego Bay — Church in Montego Bay, Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Most_Blessed_Sacrament_Cathedral,_Montego_Bay",
-      "notability": 17
-    },
-    {
-      "id": "jamaica-national-heroes-park",
-      "name": "National Heroes Park",
-      "built": 1962,
-      "yearDisplay": "1962",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 17.98255,
-      "lng": -76.788726,
-      "location": "Jamaica, North America",
-      "condition": "Park in Kingston, Jamaica",
-      "summary": "National Heroes Park — Park in Kingston, Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Heroes_Park",
-      "notability": 31
-    },
-    {
       "id": "jamaica-pedro-cays-lighthouse",
       "name": "Pedro Cays Lighthouse",
       "built": 1850,
@@ -461,87 +361,6 @@
       "summary": "Pedro Cays Lighthouse — Lighthouse in Jamaica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pedro_Cays_Lighthouse",
       "notability": 20
-    },
-    {
-      "id": "jamaica-port-royal",
-      "name": "Port Royal",
-      "built": 1494,
-      "yearDisplay": "1494",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 17.9375,
-      "lng": -76.841389,
-      "location": "Jamaica, North America",
-      "condition": "UNESCO World Heritage Site · Settlement in Jamaica",
-      "summary": "Port Royal — UNESCO World Heritage Site · Settlement in Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Port_Royal",
-      "notability": 110
-    },
-    {
-      "id": "jamaica-sevilla-la-nueva",
-      "name": "Sevilla la Nueva",
-      "built": 1509,
-      "yearDisplay": "1509",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 18.438,
-      "lng": -77.214,
-      "location": "Jamaica, North America",
-      "condition": "The first Spanish settlement in Jamaica and the third capital established by Spain in the Americas",
-      "summary": "Sevilla la Nueva — The first Spanish settlement in Jamaica and the third capital established by Spain in the Americas.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sevilla_la_Nueva_(Jamaica)",
-      "notability": 30
-    },
-    {
-      "id": "jamaica-shaare-shalom-synagogue",
-      "name": "Shaare Shalom Synagogue",
-      "built": 1885,
-      "yearDisplay": "1885",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "industrial",
-      "lat": 17.9751,
-      "lng": -76.7901,
-      "location": "Jamaica, North America",
-      "condition": "Historic synagogue in Kingston, Jamaica",
-      "summary": "Shaare Shalom Synagogue — Historic synagogue in Kingston, Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sha'are_Shalom_Synagogue",
-      "notability": 27
-    },
-    {
-      "id": "jamaica-trelawny-stadium",
-      "name": "Trelawny Stadium",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 18.472852,
-      "lng": -77.631283,
-      "location": "Jamaica, North America",
-      "condition": "Cricket stadium",
-      "summary": "Trelawny Stadium — Cricket stadium in Jamaica.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trelawny_Stadium",
-      "notability": 27
     },
     {
       "id": "jamaica-white-witch-of-rose-hall",
@@ -585,6 +404,26 @@
       "notability": 23
     },
     {
+      "id": "jamaica-shaare-shalom-synagogue",
+      "name": "Shaare Shalom Synagogue",
+      "built": 1885,
+      "yearDisplay": "1885",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "industrial",
+      "lat": 17.9751,
+      "lng": -76.7901,
+      "location": "Jamaica, North America",
+      "condition": "Historic synagogue in Kingston, Jamaica",
+      "summary": "Shaare Shalom Synagogue — Historic synagogue in Kingston, Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sha'are_Shalom_Synagogue",
+      "notability": 27
+    },
+    {
       "id": "jamaica-negril-lighthouse",
       "name": "Negril Lighthouse",
       "built": 1894,
@@ -622,6 +461,24 @@
       "summary": "King's House — Official residence of the Governor-General of Jamaica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King's_House,_Jamaica",
       "notability": 31
+    },
+    {
+      "id": "jamaica-holy-trinity-cathedral",
+      "name": "Holy Trinity Cathedral",
+      "built": 1911,
+      "yearDisplay": "1911",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "industrial",
+      "lat": 17.9754,
+      "lng": -76.784822,
+      "location": "Jamaica, North America",
+      "condition": "Church in Kingston, Jamaica",
+      "summary": "Holy Trinity Cathedral — Church in Kingston, Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral_(Kingston)",
+      "notability": 26
     },
     {
       "id": "jamaica-galina-lighthouse",
@@ -1143,6 +1000,26 @@
       "notability": 35
     },
     {
+      "id": "jamaica-national-heroes-park",
+      "name": "National Heroes Park",
+      "built": 1962,
+      "yearDisplay": "1962",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 17.98255,
+      "lng": -76.788726,
+      "location": "Jamaica, North America",
+      "condition": "Park in Kingston, Jamaica",
+      "summary": "National Heroes Park — Park in Kingston, Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Heroes_Park",
+      "notability": 31
+    },
+    {
       "id": "jamaica-independence-park",
       "name": "Independence Park",
       "built": 1962,
@@ -1163,6 +1040,24 @@
       "notability": 52
     },
     {
+      "id": "jamaica-most-blessed-sacrament-cathedral-montego-bay",
+      "name": "Most Blessed Sacrament Cathedral, Montego Bay",
+      "built": 1967,
+      "yearDisplay": "1967",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 18.47817,
+      "lng": -77.92611,
+      "location": "Jamaica, North America",
+      "condition": "Church in Montego Bay, Jamaica",
+      "summary": "Most Blessed Sacrament Cathedral, Montego Bay — Church in Montego Bay, Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Most_Blessed_Sacrament_Cathedral,_Montego_Bay",
+      "notability": 17
+    },
+    {
       "id": "jamaica-national-gallery-of-jamaica",
       "name": "National Gallery of Jamaica",
       "built": 1972,
@@ -1181,6 +1076,24 @@
       "summary": "National Gallery of Jamaica — Public art museum in Montego Bay, Jamaica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Gallery_of_Jamaica",
       "notability": 27
+    },
+    {
+      "id": "jamaica-hedonism-resorts",
+      "name": "Hedonism Resorts",
+      "built": 1976,
+      "yearDisplay": "1976",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [],
+      "era": "modern",
+      "lat": 18.337957,
+      "lng": -78.340856,
+      "location": "Jamaica, North America",
+      "condition": "Adults-only resort chain; now only one resort, Hedonism II",
+      "summary": "Hedonism Resorts — Adults-only resort chain; now only one resort, Hedonism II in Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hedonism_Resorts",
+      "notability": 39
     },
     {
       "id": "jamaica-national-library-of-jamaica",
@@ -1235,10 +1148,70 @@
       "lat": 18.0775,
       "lng": -76.571111,
       "location": "Jamaica, North America",
-      "condition": "Notable landmark",
-      "summary": "Blue and John Crow Mountains National Park — Notable landmark in Jamaica.",
+      "condition": "National park in Jamaica",
+      "summary": "Blue and John Crow Mountains National Park — National park in Jamaica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_and_John_Crow_Mountains_National_Park",
       "notability": 43
+    },
+    {
+      "id": "jamaica-trelawny-stadium",
+      "name": "Trelawny Stadium",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 18.472852,
+      "lng": -77.631283,
+      "location": "Jamaica, North America",
+      "condition": "Cricket stadium",
+      "summary": "Trelawny Stadium — Cricket stadium in Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Trelawny_Stadium",
+      "notability": 27
+    },
+    {
+      "id": "jamaica-catherine-hall-sports-complex",
+      "name": "Catherine Hall Sports Complex",
+      "aliases": "Montego Bay Sports Complex",
+      "built": 2010,
+      "yearDisplay": "2010",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 18.457933,
+      "lng": -77.921392,
+      "location": "Jamaica, North America",
+      "condition": "Sports stadium Montego Bay, Jamaica",
+      "summary": "Catherine Hall Sports Complex — Sports stadium Montego Bay, Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Montego_Bay_Sports_Complex",
+      "notability": 29
+    },
+    {
+      "id": "jamaica-mahdi-mosque",
+      "name": "Mahdi Mosque",
+      "aliases": "Mahdi Mosque, Jamaica",
+      "built": 2011,
+      "yearDisplay": "2011",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [],
+      "era": "modern",
+      "lat": 17.945972,
+      "lng": -77.076667,
+      "location": "Jamaica, North America",
+      "condition": "Mosque in Old Harbour, Saint Catherine, Jamaica",
+      "summary": "Mahdi Mosque — Mosque in Old Harbour, Saint Catherine, Jamaica.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahdi_Mosque,_Jamaica",
+      "notability": 21
     }
   ]
 }

@@ -686,13 +686,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 42.705,
       "lng": 23.323889,
       "location": "Bulgaria, Europe",
-      "condition": "Bridge",
-      "summary": "Lions' Bridge — Bridge in Bulgaria.",
+      "condition": "Bridge over the Vladaya River in the centre of Sofia, the capital of Bulgaria",
+      "summary": "Lions' Bridge — Bridge over the Vladaya River in the centre of Sofia, the capital of Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lions'_Bridge,_Sofia",
       "notability": 37
     },
@@ -854,8 +856,8 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": 42.0,
-      "lng": 25.0,
+      "lat": 42.69778,
+      "lng": 23.32306,
       "location": "Bulgaria, Europe",
       "condition": "Ancient city of Bulgaria",
       "summary": "Serdica — Ancient city of Bulgaria.",
@@ -1074,7 +1076,6 @@
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1136,9 +1137,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 43.8875,
       "lng": 26.007222,
@@ -1462,8 +1461,8 @@
       "lat": 42.368,
       "lng": 27.708,
       "location": "Bulgaria, Europe",
-      "condition": "Geographical object",
-      "summary": "Bulgarian Coastline of the Black Sea — Geographical object in Bulgaria.",
+      "condition": "Main hubs servicing the region",
+      "summary": "Bulgarian Coastline of the Black Sea — Main hubs servicing the region in Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bulgarian_Black_Sea_Coast",
       "notability": 56
     },
@@ -1644,7 +1643,7 @@
       "lat": 43.190278,
       "lng": 27.825,
       "location": "Bulgaria, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Bulgaria",
       "summary": "Lake Varna — Lake in Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Varna",
       "notability": 44
@@ -2048,8 +2047,8 @@
       "lat": 42.697928,
       "lng": 23.321447,
       "location": "Bulgaria, Europe",
-      "condition": "Historic site in Sofia, Bulgaria",
-      "summary": "Statue of Sveta Sofia — Historic site in Sofia, Bulgaria.",
+      "condition": "Monumental sculpture in Sofia, Bulgaria",
+      "summary": "Statue of Sveta Sofia — Monumental sculpture in Sofia, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Statue_of_Sofia",
       "notability": 36
     },
@@ -2066,8 +2065,8 @@
       "lat": 42.698611,
       "lng": 23.319722,
       "location": "Bulgaria, Europe",
-      "condition": "Cathedral",
-      "summary": "Cathedral of St Joseph, Sofia — Cathedral in Bulgaria.",
+      "condition": "Catholic cathedral in Sofia, Bulgaria",
+      "summary": "Cathedral of St Joseph, Sofia — Catholic cathedral in Sofia, Bulgaria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_St_Joseph,_Sofia",
       "notability": 39
     },

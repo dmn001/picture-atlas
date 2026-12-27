@@ -522,7 +522,9 @@
       "condition": "Canal connecting Loire and Saône in Bourgogne-Franche-Comté, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_du_Centre_(France)",
       "notability": 36,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Bourgogne-Franche-Comté, Eastern France",
       "summary": "Canal du Centre — Canal connecting Loire and Saône in Bourgogne-Franche-Comté, France."
     },
@@ -741,7 +743,9 @@
       "condition": "Canal in Bourgogne-Franche-Comté, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rhône–Rhine_Canal",
       "notability": 41,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Bourgogne-Franche-Comté, Eastern France",
       "summary": "Rhone–Rhine Canal — Canal in Bourgogne-Franche-Comté, France."
     },

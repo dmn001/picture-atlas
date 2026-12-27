@@ -191,9 +191,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 35.0175,
       "lng": -83.7911,
@@ -293,7 +291,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 35.1895,
       "lng": -79.4678,
@@ -998,8 +998,8 @@
       "lat": 35.2278,
       "lng": -80.843,
       "location": "North Carolina, South",
-      "condition": "Architectural structure",
-      "summary": "Bank of America Financial Center — Architectural structure in North Carolina.",
+      "condition": "Headquarters of Bank of America and skyscraper in Uptown Charlotte, North Carolina",
+      "summary": "Bank of America Financial Center — Headquarters of Bank of America and skyscraper in Uptown Charlotte, North Carolina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_of_America_Corporate_Center",
       "notability": 55
     },
@@ -1054,8 +1054,8 @@
       "lat": 35.221599,
       "lng": -80.843277,
       "location": "North Carolina, South",
-      "condition": "Building",
-      "summary": "NASCAR Hall of Fame — Building in North Carolina.",
+      "condition": "Museum in Charlotte, North Carolina, United States",
+      "summary": "NASCAR Hall of Fame — Museum in Charlotte, North Carolina, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/NASCAR_Hall_of_Fame",
       "notability": 43
     }

@@ -724,8 +724,8 @@
       "lat": 51.4763,
       "lng": -0.598,
       "location": "Berkshire, England",
-      "condition": "Building in Windsor and Maidenhead, Berkshire, England, UK",
-      "summary": "Frogmore Cottage — Building in Windsor and Maidenhead, Berkshire, England, UK.",
+      "condition": "Historic Grade II listed home on the Frogmore estate",
+      "summary": "Frogmore Cottage — Historic Grade II listed home on the Frogmore estate in Berkshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Frogmore_Cottage",
       "notability": 52
     },
@@ -898,8 +898,8 @@
       "name": "Sunninghill Park",
       "built": 1850,
       "yearDisplay": "19th century",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2016,
+      "status": "gone",
       "category": "estate",
       "themes": [
         "historic"
@@ -1003,7 +1003,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "victorian",
@@ -1064,7 +1063,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",

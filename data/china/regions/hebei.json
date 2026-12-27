@@ -72,14 +72,14 @@
       "era": "medieval",
       "lat": 38.622,
       "lng": 114.69115,
-      "condition": "Building in Hebei, China",
+      "condition": "Former Taoist temple in Hebei, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beiyue_Temple",
       "notability": 39,
       "themes": [
         "historic"
       ],
       "location": "Hebei, North China",
-      "summary": "Beiyue Temple — Building in Hebei, China."
+      "summary": "Beiyue Temple — Former Taoist temple in Hebei, China."
     },
     {
       "id": "hebei-shanhai-pass",
@@ -113,14 +113,14 @@
       "era": "renaissance",
       "lat": 41.014444,
       "lng": 117.946111,
-      "condition": "Building in Chengde, Hebei, China",
+      "condition": "Buddhist temple in Chengde, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puning_Temple_(Hebei)",
       "notability": 45,
       "themes": [
         "historic"
       ],
       "location": "Hebei, North China",
-      "summary": "Puning Temple — Building in Chengde, Hebei, China."
+      "summary": "Puning Temple — Buddhist temple in Chengde, Hebei, China."
     },
     {
       "id": "hebei-putuo-zongcheng-temple",
@@ -153,14 +153,14 @@
       "era": "renaissance",
       "lat": 41.008889,
       "lng": 117.935556,
-      "condition": "Building in Hebei, People's Republic of China",
+      "condition": "Buddhist temple in Chengde, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xumi_Fushou_Temple",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Hebei, North China",
-      "summary": "Xumi Fushou Temple — Building in Hebei, People's Republic of China."
+      "summary": "Xumi Fushou Temple — Buddhist temple in Chengde, Hebei, China."
     },
     {
       "id": "hebei-beifudi",
@@ -336,7 +336,7 @@
       "era": "renaissance",
       "lat": 40.678766,
       "lng": 117.25084,
-      "condition": "Building in Luanping County, Hebei, China",
+      "condition": "Section of the Great Wall of China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinshanling",
       "notability": 51,
       "themes": [
@@ -344,7 +344,7 @@
         "attraction"
       ],
       "location": "Hebei, North China",
-      "summary": "Jinshanling — Building in Luanping County, Hebei, China."
+      "summary": "Jinshanling — Section of the Great Wall of China."
     },
     {
       "id": "hebei-liaodi-pagoda",
@@ -536,14 +536,14 @@
       "era": "medieval",
       "lat": 38.1394,
       "lng": 114.565,
-      "condition": "Building in Xumi Pagoda, Hebei, China",
+      "condition": "Pagoda near Zhengding, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xumi_Pagoda",
       "notability": 33,
       "themes": [
         "historic"
       ],
       "location": "Hebei, North China",
-      "summary": "Xumi Pagoda — Building in Xumi Pagoda, Hebei, China."
+      "summary": "Xumi Pagoda — Pagoda near Zhengding, Hebei, China."
     },
     {
       "id": "hebei-ye",

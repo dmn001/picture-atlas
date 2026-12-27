@@ -98,8 +98,8 @@
       "lat": -20.416667,
       "lng": 57.416667,
       "location": "Mauritius, Africa",
-      "condition": "Delet",
-      "summary": "Black River Gorges National Park — Delet in Mauritius.",
+      "condition": "National park in Mauritius",
+      "summary": "Black River Gorges National Park — National park in Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_River_Gorges_National_Park",
       "notability": 47
     },
@@ -158,8 +158,8 @@
       "lat": -20.318119,
       "lng": 57.511532,
       "location": "Mauritius, Africa",
-      "condition": "Mountain",
-      "summary": "Trou aux Cerfs — Mountain in Mauritius.",
+      "condition": "Volcano in Curepipe, Mauritius",
+      "summary": "Trou aux Cerfs — Volcano in Curepipe, Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trou_aux_Cerfs",
       "notability": 43
     },
@@ -199,8 +199,8 @@
       "lat": -20.192271,
       "lng": 57.555172,
       "location": "Mauritius, Africa",
-      "condition": "Mountain",
-      "summary": "Pieter Both — Mountain in Mauritius.",
+      "condition": "Second highest mountain of Mauritius",
+      "summary": "Pieter Both — Second highest mountain of Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pieter_Both_(mountain)",
       "notability": 38
     },
@@ -259,8 +259,8 @@
       "lat": -20.366667,
       "lng": 57.5,
       "location": "Mauritius, Africa",
-      "condition": "Lake",
-      "summary": "Mare aux Vacoas — Lake in Mauritius.",
+      "condition": "Largest reservoir in Mauritius",
+      "summary": "Mare aux Vacoas — Largest reservoir in Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mare_aux_Vacoas",
       "notability": 31
     },
@@ -277,8 +277,8 @@
       "lat": -20.161841,
       "lng": 57.503752,
       "location": "Mauritius, Africa",
-      "condition": "Building in Mauritius",
-      "summary": "Bank of Mauritius Tower — Building in Mauritius.",
+      "condition": "Skyscraper in Port Louis, Mauritius",
+      "summary": "Bank of Mauritius Tower — Skyscraper in Port Louis, Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_of_Mauritius_Tower",
       "notability": 29
     },
@@ -319,8 +319,8 @@
       "lat": -20.321267,
       "lng": 57.52965,
       "location": "Mauritius, Africa",
-      "condition": "Building in Mauritius",
-      "summary": "Stade George V — Building in Mauritius.",
+      "condition": "Stadium in Curepipe, Mauritius",
+      "summary": "Stade George V — Stadium in Curepipe, Mauritius.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/George_V_Stadium",
       "notability": 28
     },
@@ -432,7 +432,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": -20.229,
       "lng": 57.487,

@@ -172,12 +172,12 @@
       "era": "modern",
       "lat": 31.802222,
       "lng": 50.095,
-      "condition": "Dam in Khuzestan, Iran",
+      "condition": "Hydroelectric dam on the Karun river located in the province of Khuzestan, Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Karun-3_Dam",
       "notability": 42,
       "themes": [],
       "location": "Khuzestan, Southern Iran",
-      "summary": "Karun-3 Dam — Dam in Khuzestan, Iran."
+      "summary": "Karun-3 Dam — Hydroelectric dam on the Karun river located in the province of Khuzestan, Iran."
     },
     {
       "id": "khuzestan-palace-of-darius-in-susa",
@@ -210,12 +210,12 @@
       "era": "modern",
       "lat": 32.052085,
       "lng": 49.606947,
-      "condition": "Dam in Khuzestan, Iran",
+      "condition": "Large arch dam providing hydroelectricity from the Karun River",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shahid_Abbaspour_Dam",
       "notability": 30,
       "themes": [],
       "location": "Khuzestan, Southern Iran",
-      "summary": "Shahid Abbaspour Dam — Dam in Khuzestan, Iran."
+      "summary": "Shahid Abbaspour Dam — Large arch dam providing hydroelectricity from the Karun River in Khuzestan."
     },
     {
       "id": "khuzestan-shush-castle",
@@ -332,12 +332,12 @@
       "era": "modern",
       "lat": 32.605,
       "lng": 48.463333,
-      "condition": "Dam in Khuzestan, Iran",
+      "condition": "Dam in Khuzestan (andimeshk ), Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dez_Dam",
       "notability": 42,
       "themes": [],
       "location": "Khuzestan, Southern Iran",
-      "summary": "Dez Dam — Dam in Khuzestan, Iran."
+      "summary": "Dez Dam — Dam in Khuzestan (andimeshk ), Iran."
     },
     {
       "id": "khuzestan-karkheh-dam",
@@ -368,12 +368,12 @@
       "era": "modern",
       "lat": 32.0275,
       "lng": 49.400833,
-      "condition": "Dam in Khuzestan, Iran",
+      "condition": "Dam in Iran on the Karun river",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Masjed_Soleyman_Dam",
       "notability": 32,
       "themes": [],
       "location": "Khuzestan, Southern Iran",
-      "summary": "Masjed Soleyman Dam — Dam in Khuzestan, Iran."
+      "summary": "Masjed Soleyman Dam — Dam in Iran on the Karun river."
     },
     {
       "id": "khuzestan-ghadir-stadium",

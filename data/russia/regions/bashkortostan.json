@@ -33,9 +33,7 @@
       "condition": "Mosque in Ufa, Bashkortostan, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lala_Tulpan",
       "notability": 47,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Bashkortostan, Volga",
       "summary": "Lala Tulpan — Mosque in Ufa, Bashkortostan, Russia."
     },
@@ -74,7 +72,9 @@
       "condition": "Bridge in Bashkortostan, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ufa_Rail_Bridge",
       "notability": 30,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Bashkortostan, Volga",
       "summary": "Ufa Rail Bridge — Bridge in Bashkortostan, Russia."
     },
@@ -417,14 +417,14 @@
       "era": "modern",
       "lat": 54.739167,
       "lng": 55.957222,
-      "condition": "Architectural structure in Bashkortostan, Russia",
+      "condition": "Multi-purpose arena in Ufa, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ufa_Arena",
       "notability": 51,
       "themes": [
         "attraction"
       ],
       "location": "Bashkortostan, Volga",
-      "summary": "Ufa Arena — Architectural structure in Bashkortostan, Russia."
+      "summary": "Ufa Arena — Multi-purpose arena in Ufa, Bashkortostan, Russia."
     }
   ]
 }

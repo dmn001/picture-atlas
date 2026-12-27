@@ -117,8 +117,8 @@
       "lat": 49.771111,
       "lng": 6.106944,
       "location": "Luxembourg, Europe",
-      "condition": "Notable landmark",
-      "summary": "Pettingen Castle — Notable landmark in Luxembourg.",
+      "condition": "Best preserved fortified castles in the country",
+      "summary": "Pettingen Castle — Best preserved fortified castles in the country in Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pettingen_Castle",
       "notability": 26
     },
@@ -157,7 +157,7 @@
       "lat": 49.785547,
       "lng": 6.216811,
       "location": "Luxembourg, Europe",
-      "condition": "Castle",
+      "condition": "Castle in Luxembourg",
       "summary": "Larochette Castle — Castle in Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Larochette_Castle",
       "notability": 27
@@ -177,8 +177,8 @@
       "lat": 49.768192,
       "lng": 5.980172,
       "location": "Luxembourg, Europe",
-      "condition": "Castle",
-      "summary": "Useldange Castle — Castle in Luxembourg.",
+      "condition": "Medieval castle in Luxembourg",
+      "summary": "Useldange Castle — Medieval castle in Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Useldange_Castle",
       "notability": 28
     },
@@ -786,8 +786,8 @@
       "lat": 50.020744,
       "lng": 6.104728,
       "location": "Luxembourg, Europe",
-      "condition": "Architectural structure",
-      "summary": "FM- and TV-mast Hosingen — Architectural structure in Luxembourg.",
+      "condition": "High guyed radio mast outside the town of Hosingen, Luxembourg used for FM and TV broadcasting",
+      "summary": "FM- and TV-mast Hosingen — High guyed radio mast outside the town of Hosingen, Luxembourg used for FM and TV broadcasting.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/FM-_and_TV-mast_Hosingen",
       "notability": 26
     },
@@ -824,8 +824,8 @@
       "lat": 49.712083,
       "lng": 6.051528,
       "location": "Luxembourg, Europe",
-      "condition": "Castle",
-      "summary": "Hollenfels Castle — Castle in Luxembourg.",
+      "condition": "Castles located close to the River Eisch in the Valley of the Seven Castles in central Luxembourg",
+      "summary": "Hollenfels Castle — Castles located close to the River Eisch in the Valley of the Seven Castles in central Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hollenfels_Castle",
       "notability": 27
     },
@@ -900,8 +900,8 @@
       "lat": 49.669444,
       "lng": 5.950222,
       "location": "Luxembourg, Europe",
-      "condition": "Château",
-      "summary": "Koerich Castle — Château in Luxembourg.",
+      "condition": "Ruined castle in Koerich, Luxembourg",
+      "summary": "Koerich Castle — Ruined castle in Koerich, Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Koerich_Castle",
       "notability": 30
     },
@@ -918,8 +918,8 @@
       "lat": 50.041943,
       "lng": 6.08229,
       "location": "Luxembourg, Europe",
-      "condition": "Architectural structure",
-      "summary": "Marnach transmitter — Architectural structure in Luxembourg.",
+      "condition": "Broadcasting facility of RTL near Marnach in the commune of Clervaux, in northern Luxembourg",
+      "summary": "Marnach transmitter — Broadcasting facility of RTL near Marnach in the commune of Clervaux, in northern Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marnach_transmitter",
       "notability": 30
     },
@@ -1010,7 +1010,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 49.605878,
       "lng": 6.133292,
@@ -1136,8 +1138,8 @@
       "lat": 49.700433,
       "lng": 5.963525,
       "location": "Luxembourg, Europe",
-      "condition": "Notable landmark",
-      "summary": "Septfontaines Castle — Notable landmark in Luxembourg.",
+      "condition": "Castles belonging to the Valley of the Seven Castles",
+      "summary": "Septfontaines Castle — Castles belonging to the Valley of the Seven Castles in Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Septfontaines_Castle",
       "notability": 30
     },
@@ -1154,8 +1156,8 @@
       "lat": 49.607313,
       "lng": 6.128519,
       "location": "Luxembourg, Europe",
-      "condition": "Building in Luxembourg City",
-      "summary": "Spuerkeess Building — Building in Luxembourg City.",
+      "condition": "Historic building located in Luxembourg City, Luxembourg",
+      "summary": "Spuerkeess Building — Historic building located in Luxembourg City, Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spuerkeess_Building",
       "notability": 27
     },
@@ -1167,9 +1169,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 49.620611,
       "lng": 6.121,
@@ -1748,8 +1748,8 @@
       "lat": 49.911667,
       "lng": 5.922778,
       "location": "Luxembourg, Europe",
-      "condition": "Architectural structure",
-      "summary": "Esch-sur-Sûre Dam — Architectural structure in Luxembourg.",
+      "condition": "Dam in Esch-sur-Sûre, Wiltz, Luxembourg",
+      "summary": "Esch-sur-Sûre Dam — Dam in Esch-sur-Sûre, Wiltz, Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Esch-sur-Sûre_Dam",
       "notability": 23
     },
@@ -1888,8 +1888,8 @@
       "lat": 49.50752,
       "lng": 6.28271,
       "location": "Luxembourg, Europe",
-      "condition": "Notable landmark",
-      "summary": "Casino 2000 — Notable landmark in Luxembourg.",
+      "condition": "Gaming casino and entertainment complex located in Mondorf-les-Bains in southern Luxembourg",
+      "summary": "Casino 2000 — Gaming casino and entertainment complex located in Mondorf-les-Bains in southern Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casino_2000",
       "notability": 23
     },
@@ -1926,8 +1926,8 @@
       "lat": 49.60917,
       "lng": 6.24212,
       "location": "Luxembourg, Europe",
-      "condition": "Architectural structure",
-      "summary": "Schrassig Prison — Architectural structure in Luxembourg.",
+      "condition": "Prison in Luxembourg",
+      "summary": "Schrassig Prison — Prison in Luxembourg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Schrassig_Prison",
       "notability": 24
     },

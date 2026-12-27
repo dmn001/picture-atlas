@@ -215,14 +215,14 @@
       "era": "renaissance",
       "lat": 39.951389,
       "lng": 116.409722,
-      "condition": "Building in Dongcheng District, Beijing, China",
+      "condition": "Second largest of the five Temples of Beijing behind only the Temple of Heaven",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Earth",
       "notability": 51,
       "themes": [
         "historic"
       ],
       "location": "Beijing, North China",
-      "summary": "Temple of Earth — Building in Dongcheng District, Beijing, China."
+      "summary": "Temple of Earth — Second largest of the five Temples of Beijing behind only the Temple of Heaven."
     },
     {
       "id": "beijing-yonghe-temple",
@@ -359,14 +359,14 @@
       "era": "medieval",
       "lat": 39.883333,
       "lng": 116.363611,
-      "condition": "Building in Xicheng District, Beijing, China",
+      "condition": "Buddhist temple in Beijing, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fayuan_Temple",
       "notability": 47,
       "themes": [
         "historic"
       ],
       "location": "Beijing, North China",
-      "summary": "Fayuan Temple — Building in Xicheng District, Beijing, China."
+      "summary": "Fayuan Temple — Buddhist temple in Beijing, China."
     },
     {
       "id": "beijing-gulou-and-zhonglou",
@@ -440,9 +440,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 39.901025,
       "lng": 116.391581,
@@ -526,7 +524,7 @@
       "era": "renaissance",
       "lat": 39.936636,
       "lng": 116.379862,
-      "condition": "Building in Beijing, China",
+      "condition": "Historic residence and museum in Beijing, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_Gong's_Mansion",
       "notability": 51,
       "themes": [
@@ -534,7 +532,7 @@
         "attraction"
       ],
       "location": "Beijing, North China",
-      "summary": "Prince Gong's Mansion — Building in Beijing, China."
+      "summary": "Prince Gong's Mansion — Historic residence and museum in Beijing, China."
     },
     {
       "id": "beijing-summer-palace",
@@ -1016,8 +1014,8 @@
       "lat": 39.913842,
       "lng": 116.457981,
       "location": "Beijing, North China",
-      "condition": "Skyscraper in Beijing",
-      "summary": "CCTV Headquarters — Skyscraper in Beijing.",
+      "condition": "Skyscraper in the central business district of Beijing, China",
+      "summary": "CCTV Headquarters — Skyscraper in the central business district of Beijing, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/CCTV_Headquarters",
       "notability": 74
     },

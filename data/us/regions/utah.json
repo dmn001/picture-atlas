@@ -71,7 +71,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -457,8 +456,8 @@
       "lat": 40.769722,
       "lng": -111.890556,
       "location": "Utah, West",
-      "condition": "Historic building in Salt Lake City, Utah, United States",
-      "summary": "Joseph Smith Memorial Building — Historic building in Salt Lake City, Utah, United States.",
+      "condition": "Social center located on the corner of Main Street and South Temple in Salt Lake City",
+      "summary": "Joseph Smith Memorial Building — Social center located on the corner of Main Street and South Temple in Salt Lake City, Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_Smith_Memorial_Building",
       "notability": 39
     },
@@ -996,8 +995,8 @@
       "lat": 40.7725,
       "lng": -111.8925,
       "location": "Utah, West",
-      "condition": "Building in Salt Lake City, Utah, United States",
-      "summary": "LDS Conference Center — Building in Salt Lake City, Utah, United States.",
+      "condition": "LDS General Conference Meetingplace",
+      "summary": "LDS Conference Center — LDS General Conference Meetingplace in Utah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/LDS_Conference_Center",
       "notability": 43
     },

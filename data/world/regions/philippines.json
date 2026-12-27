@@ -277,9 +277,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 14.531111,
       "lng": 120.995,
@@ -500,7 +498,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -576,16 +573,16 @@
     {
       "id": "philippines-tubbataha-reef",
       "name": "Tubbataha Reef",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 8.953333,
       "lng": 119.8675,
       "location": "Philippines, Asia",
@@ -784,8 +781,8 @@
       "lat": 14.563403,
       "lng": 120.992,
       "location": "Philippines, Asia",
-      "condition": "Stadium",
-      "summary": "Rizal Memorial Stadium — Stadium in the Philippines.",
+      "condition": "Track and football stadium in Manila, Philippines",
+      "summary": "Rizal Memorial Stadium — Track and football stadium in Manila, Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rizal_Memorial_Stadium",
       "notability": 54
     },
@@ -883,8 +880,8 @@
       "lat": 19.523333,
       "lng": 121.94,
       "location": "Philippines, Asia",
-      "condition": "Mountain",
-      "summary": "Babuyan Claro — Mountain in the Philippines.",
+      "condition": "Volcano in the Philippines",
+      "summary": "Babuyan Claro — Volcano in the Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Babuyan_Claro_Volcano",
       "notability": 39
     },
@@ -1163,8 +1160,8 @@
       "lat": 8.115278,
       "lng": 124.920833,
       "location": "Philippines, Asia",
-      "condition": "Mountain",
-      "summary": "Mount Dulang-dulang — Mountain in the Philippines.",
+      "condition": "Highest peak of the Kitanglad Mountain Range",
+      "summary": "Mount Dulang-dulang — Highest peak of the Kitanglad Mountain Range in the Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Dulang-dulang",
       "notability": 41
     },
@@ -1323,8 +1320,8 @@
       "lat": 8.142778,
       "lng": 124.9125,
       "location": "Philippines, Asia",
-      "condition": "Mountain",
-      "summary": "Mount Kitanglad — Mountain in the Philippines.",
+      "condition": "Inactive volcano in Bukidnon, Philippines",
+      "summary": "Mount Kitanglad — Inactive volcano in Bukidnon, Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kitanglad",
       "notability": 42
     },
@@ -1363,8 +1360,8 @@
       "lat": 8.2175,
       "lng": 123.636667,
       "location": "Philippines, Asia",
-      "condition": "Mountain",
-      "summary": "Mount Malindang — Mountain in the Philippines.",
+      "condition": "Volcano in Misamis Occidental, Philippines",
+      "summary": "Mount Malindang — Volcano in Misamis Occidental, Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Malindang",
       "notability": 42
     },
@@ -1383,8 +1380,8 @@
       "lat": 14.50595,
       "lng": 120.5,
       "location": "Philippines, Asia",
-      "condition": "Mountain",
-      "summary": "Mount Mariveles — Mountain in the Philippines.",
+      "condition": "Stratovolcano in Bataan, Philippines",
+      "summary": "Mount Mariveles — Stratovolcano in Bataan, Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mariveles",
       "notability": 38
     },
@@ -1774,8 +1771,8 @@
       "lat": 14.55515,
       "lng": 120.979852,
       "location": "Philippines, Asia",
-      "condition": "Building in Manila, the Philippines",
-      "summary": "Coconut Palace — Building in Manila, the Philippines.",
+      "condition": "Government building in Manila, Philippines",
+      "summary": "Coconut Palace — Government building in Manila, Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Coconut_Palace",
       "notability": 46
     },
@@ -2026,8 +2023,8 @@
       "lat": 14.565139,
       "lng": 121.028328,
       "location": "Philippines, Asia",
-      "condition": "Building in Manila, The Philippines",
-      "summary": "Trump Tower Manila — Building in Manila, The Philippines.",
+      "condition": "Residential building located in Makati, Metro Manila, Philippines",
+      "summary": "Trump Tower Manila — Residential building located in Makati, Metro Manila, Philippines.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trump_Tower_Manila",
       "notability": 41
     },

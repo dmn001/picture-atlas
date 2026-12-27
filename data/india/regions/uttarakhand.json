@@ -93,7 +93,9 @@
       "condition": "Canal system in Uttarakhand, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ganges_Canal",
       "notability": 46,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Uttarakhand, North India",
       "summary": "Ganges Canal — Canal system in Uttarakhand, India."
     },
@@ -325,14 +327,14 @@
       "era": "medieval",
       "lat": 30.652361,
       "lng": 78.982361,
-      "condition": "Building in Uttarakhand, India",
+      "condition": "Hindu Temple in Uttarakhand, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Triyuginarayan_Temple",
       "notability": 54,
       "themes": [
         "historic"
       ],
       "location": "Uttarakhand, North India",
-      "summary": "Triyuginarayan Temple — Building in Uttarakhand, India."
+      "summary": "Triyuginarayan Temple — Hindu Temple in Uttarakhand, India."
     },
     {
       "id": "uttarakhand-yamunotri-temple",

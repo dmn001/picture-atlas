@@ -111,9 +111,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 13.444917,
       "lng": 144.808083,
@@ -151,7 +149,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 13.422222,
       "lng": 144.676111,
@@ -169,9 +169,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 13.458611,
       "lng": 144.728611,
@@ -437,8 +435,8 @@
       "lat": 13.63272,
       "lng": 144.84362,
       "location": "Guam, Oceania",
-      "condition": "Notable landmark",
-      "summary": "Uruno Beach — Notable landmark in Guam.",
+      "condition": "Private beach in the north of Guam",
+      "summary": "Uruno Beach — Private beach in the north of Guam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uruno_Beach",
       "notability": 23
     },
@@ -557,8 +555,8 @@
       "lat": 13.314444,
       "lng": 144.654444,
       "location": "Guam, Oceania",
-      "condition": "Historic site in Guam",
-      "summary": "Cetti Bay — Historic site in Guam.",
+      "condition": "Oceanic bay and historic site near Umatac, Guam",
+      "summary": "Cetti Bay — Oceanic bay and historic site near Umatac, Guam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cetti_Bay",
       "notability": 25
     },
@@ -637,8 +635,8 @@
       "lat": 13.27622,
       "lng": 144.75324,
       "location": "Guam, Oceania",
-      "condition": "Notable landmark",
-      "summary": "Gadao's Cave — Notable landmark in Guam.",
+      "condition": "Rock art site on the United States island of Guam",
+      "summary": "Gadao's Cave — Rock art site on the United States island of Guam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gadao's_Cave",
       "notability": 24
     },

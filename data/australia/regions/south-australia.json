@@ -177,6 +177,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/City_of_Adelaide_(1864)",
       "notability": 35,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "South Australia, Central and West Australia",
@@ -277,6 +278,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Square,_Adelaide",
       "notability": 33,
       "themes": [
+        "historic",
         "attraction"
       ],
       "aliases": "Victoria Square, Adelaide",
@@ -432,8 +434,8 @@
     {
       "id": "south-australia-parliament-house-of-south-australia",
       "name": "Parliament House of South Australia",
-      "built": 1874,
-      "yearDisplay": "1874",
+      "built": 1939,
+      "yearDisplay": "1874–1939",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",

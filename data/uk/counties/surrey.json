@@ -353,7 +353,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.30277,
       "lng": -0.65669,
@@ -656,7 +658,7 @@
       "built": 1538,
       "yearDisplay": "1538",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "gone",
       "category": "estate",
       "themes": [
         "historic"
@@ -1247,8 +1249,8 @@
       "lat": 51.3686,
       "lng": -0.644602,
       "location": "Surrey, England",
-      "condition": "Building in Surrey, England",
-      "summary": "Updown Court — Building in Surrey, England.",
+      "condition": "Californian style residence situated in the village of Windlesham in Surrey, England",
+      "summary": "Updown Court — Californian style residence situated in the village of Windlesham in Surrey, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Updown_Court",
       "notability": 34
     },

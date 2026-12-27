@@ -187,9 +187,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 48.796758,
       "lng": -113.657802,

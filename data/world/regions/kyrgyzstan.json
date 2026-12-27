@@ -78,8 +78,8 @@
       "lat": 42.746476,
       "lng": 75.250382,
       "location": "Kyrgyzstan, Asia",
-      "condition": "UNESCO World Heritage Site · Minaret",
-      "summary": "Burana Tower — UNESCO World Heritage Site · Minaret in Kyrgyzstan.",
+      "condition": "UNESCO World Heritage Site · Large minaret in the Chüy Valley in northern Kyrgyzstan",
+      "summary": "Burana Tower — UNESCO World Heritage Site · Large minaret in the Chüy Valley in northern Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Burana_Tower",
       "notability": 93
     },
@@ -130,9 +130,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 42.883566,
       "lng": 74.619954,
@@ -273,8 +271,8 @@
       "lat": 41.123,
       "lng": 75.7004,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Notable landmark",
-      "summary": "Koshoy Korgon — Notable landmark in Kyrgyzstan.",
+      "condition": "Ruined fortress of uncertain date located in At-Bashy District, Kyrgyzstan",
+      "summary": "Koshoy Korgon — Ruined fortress of uncertain date located in At-Bashy District, Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Koshoy_Korgon",
       "notability": 23
     },
@@ -431,8 +429,8 @@
       "lat": 39.983,
       "lng": 71.8,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Building in Khorezm region, Uzbekistan",
-      "summary": "Shohimardon Complex — Building in Khorezm region, Uzbekistan.",
+      "condition": "Architectural monument in Khiva city of Khorazm Region of Uzbekistan",
+      "summary": "Shohimardon Complex — Architectural monument in Khiva city of Khorazm Region of Uzbekistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shohimardon_Complex",
       "notability": 20
     },
@@ -444,9 +442,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 42.90247,
       "lng": 74.58081,
@@ -471,8 +467,8 @@
       "lat": 42.8852,
       "lng": 74.8681,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Notable landmark",
-      "summary": "Stadion Sportkompleks Abdysh-Ata — Notable landmark in Kyrgyzstan.",
+      "condition": "Multi-purpose stadium in Kant, Kyrgyzstan",
+      "summary": "Stadion Sportkompleks Abdysh-Ata — Multi-purpose stadium in Kant, Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadion_Sportkompleks_Abdysh-Ata",
       "notability": 21
     },
@@ -563,13 +559,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 40.766667,
       "lng": 73.3,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Historic site in Uzgen",
-      "summary": "Uzgen Minaret — Historic site in Uzgen, Kyrgyzstan.",
+      "condition": "11th-century minaret tower located in Uzgen, Kyrgyzstan",
+      "summary": "Uzgen Minaret — 11th-century minaret tower located in Uzgen, Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uzgen_Minaret",
       "notability": 35
     },
@@ -848,8 +846,8 @@
       "lat": 42.15242,
       "lng": 78.398515,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Mountain",
-      "summary": "Boris Yeltsin Peak — Mountain in Kyrgyzstan.",
+      "condition": "Mountain in northeastern Kyrgyzstan",
+      "summary": "Boris Yeltsin Peak — Mountain in northeastern Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Boris_Yeltsin_Peak",
       "notability": 30
     },
@@ -1678,8 +1676,8 @@
       "lat": 41.656972,
       "lng": 72.63625,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Dam",
-      "summary": "Toktogul Dam — Dam in Kyrgyzstan.",
+      "condition": "Dam in Toktogul, Kyrgyzstan",
+      "summary": "Toktogul Dam — Dam in Toktogul, Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Toktogul_Dam",
       "notability": 36
     },
@@ -1718,8 +1716,8 @@
       "lat": 40.162778,
       "lng": 72.363056,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Notable landmark",
-      "summary": "Abshir Ata Waterfall — Notable landmark in Kyrgyzstan.",
+      "condition": "Geological reserve in Nookat District of Osh Region of Kyrgyzstan",
+      "summary": "Abshir Ata Waterfall — Geological reserve in Nookat District of Osh Region of Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abshir-Ata_Waterfall",
       "notability": 21
     },
@@ -1738,8 +1736,8 @@
       "lat": 42.002,
       "lng": 77.577,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Notable landmark",
-      "summary": "Barskoon waterfall — Notable landmark in Kyrgyzstan.",
+      "condition": "Geological protected area located in Jeti-Ögüz District of Issyk-Kul Region of Kyrgyzstan",
+      "summary": "Barskoon waterfall — Geological protected area located in Jeti-Ögüz District of Issyk-Kul Region of Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barskoon_Waterfall",
       "notability": 22
     },
@@ -1878,8 +1876,8 @@
       "lat": 42.791944,
       "lng": 74.581111,
       "location": "Kyrgyzstan, Asia",
-      "condition": "Building in Bishkek, Kyrgyzstan",
-      "summary": "Ala Archa State Residence — Building in Bishkek, Kyrgyzstan.",
+      "condition": "Official presidential residence in Bishkek, Kyrgyzstan",
+      "summary": "Ala Archa State Residence — Official presidential residence in Bishkek, Kyrgyzstan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ala_Archa_State_Residence",
       "notability": 28
     },

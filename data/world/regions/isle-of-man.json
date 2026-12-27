@@ -171,7 +171,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 54.16138,
       "lng": -4.505695,
@@ -254,8 +256,8 @@
       "lat": 54.1144,
       "lng": -4.59528,
       "location": "Isle of Man, Europe",
-      "condition": "Historic site in road, Isle of Man",
-      "summary": "Fairy Bridge — Historic site in road, Isle of Man.",
+      "condition": "Small bridge over the Santon Burn in the Isle of Man",
+      "summary": "Fairy Bridge — Small bridge over the Santon Burn in the Isle of Man.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fairy_Bridge_(Isle_of_Man)",
       "notability": 29
     },
@@ -309,7 +311,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 54.295278,
       "lng": -4.405833,
@@ -368,6 +372,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -454,8 +459,8 @@
       "lat": 54.321389,
       "lng": -4.386111,
       "location": "Isle of Man, Europe",
-      "condition": "Isle of Man",
-      "summary": "Parliament Square, Ramsey — Isle of Man.",
+      "condition": "Eastern edge of the Sandygate Loop",
+      "summary": "Parliament Square, Ramsey — Eastern edge of the Sandygate Loop in the Isle of Man.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parliament_Square,_Ramsey",
       "notability": 23
     },
@@ -1052,8 +1057,8 @@
       "lat": 54.3559,
       "lng": -4.5288,
       "location": "Isle of Man, Europe",
-      "condition": "Building in Jurby, Michael, England, UK",
-      "summary": "Isle of Man Prison — Building in Jurby, Michael, England, UK.",
+      "condition": "Prison in Jurby, Isle of Man",
+      "summary": "Isle of Man Prison — Prison in Jurby, Isle of Man.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Isle_of_Man_Prison",
       "notability": 29
     }

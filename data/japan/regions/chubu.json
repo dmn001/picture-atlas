@@ -295,9 +295,7 @@
       "condition": "Shinto shrine in Aichi Prefecture, Chubu, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Atsuta_Shrine",
       "notability": 56,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Atsuta Shrine",
       "location": "Chubu, Central Japan",
       "summary": "Atsuta Jingū — Shinto shrine in Aichi Prefecture, Chubu, Japan."
@@ -957,14 +955,14 @@
       "era": "modern",
       "lat": 37.8825,
       "lng": 139.059167,
-      "condition": "Building in Chuo-ku, Niigata Prefecture, Chubu, Japan",
+      "condition": "Multi-purpose stadium in Niigata, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Denka_Big_Swan_Stadium",
       "notability": 56,
       "themes": [
         "attraction"
       ],
       "location": "Chubu, Central Japan",
-      "summary": "Denka Big Swan Stadium — Building in Chuo-ku, Niigata Prefecture, Chubu, Japan."
+      "summary": "Denka Big Swan Stadium — Multi-purpose stadium in Niigata, Chubu, Japan."
     },
     {
       "id": "chubu-shizuoka-stadium",
@@ -997,12 +995,12 @@
       "era": "modern",
       "lat": 35.168056,
       "lng": 136.885833,
-      "condition": "Building in Nagoya, Aichi Prefecture, Chubu, Japan",
+      "condition": "Educational facility in Nakamura-ku, Nagoya, Aichi, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mode_Gakuen_Spiral_Towers",
       "notability": 44,
       "themes": [],
       "location": "Chubu, Central Japan",
-      "summary": "Mode Gakuen Spiral Towers — Building in Nagoya, Aichi Prefecture, Chubu, Japan."
+      "summary": "Mode Gakuen Spiral Towers — Educational facility in Nakamura-ku, Nagoya, Aichi, Chubu, Japan."
     },
     {
       "id": "chubu-ghibli-park",

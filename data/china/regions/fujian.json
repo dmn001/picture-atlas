@@ -233,14 +233,14 @@
       "era": "medieval",
       "lat": 24.91717,
       "lng": 118.581,
-      "condition": "Building in Fujian, China",
+      "condition": "Buddhist temple in Quanzhou, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Quanzhou)",
       "notability": 48,
       "themes": [
         "historic"
       ],
       "location": "Fujian, East China",
-      "summary": "Kaiyuan Temple (Quanzhou) — Building in Fujian, China."
+      "summary": "Kaiyuan Temple (Quanzhou) — Buddhist temple in Quanzhou, Fujian, China."
     },
     {
       "id": "fujian-luoyang-bridge",
@@ -333,14 +333,14 @@
       "era": "industrial",
       "lat": 24.4431,
       "lng": 118.09161,
-      "condition": "Building in Fujian, China",
+      "condition": "Buddhist temple in Fujian, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/South_Putuo_Temple",
       "notability": 39,
       "themes": [
         "historic"
       ],
       "location": "Fujian, East China",
-      "summary": "South Putuo Temple — Building in Fujian, China."
+      "summary": "South Putuo Temple — Buddhist temple in Fujian, China."
     },
     {
       "id": "fujian-tianluokeng-tulou-cluster",
@@ -353,14 +353,14 @@
       "era": "industrial",
       "lat": 24.5872,
       "lng": 117.055,
-      "condition": "Buildings in Shangbanliao, Shuyang, Nanjing, Zhangzhou, Fujian, China",
+      "condition": "Better known groups of Fujian tulou",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianluokeng_Tulou_cluster",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Fujian, East China",
-      "summary": "Tianluokeng Tulou Cluster — Buildings in Shangbanliao, Shuyang, Nanjing, Zhangzhou, Fujian, China."
+      "summary": "Tianluokeng Tulou Cluster — Better known groups of Fujian tulou."
     },
     {
       "id": "fujian-xiamen-egret-stadium",
@@ -515,13 +515,13 @@
       "era": "modern",
       "lat": 24.467512,
       "lng": 118.070599,
-      "condition": "Building in Xiamen, Fujian, China",
+      "condition": "Skyscraper in Xiamen, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiamen_International_Center",
       "notability": 31,
       "themes": [],
       "aliases": "Xiamen International Center",
       "location": "Fujian, East China",
-      "summary": "Xiamen International Centre — Building in Xiamen, Fujian, China."
+      "summary": "Xiamen International Centre — Skyscraper in Xiamen, Fujian, China."
     }
   ]
 }

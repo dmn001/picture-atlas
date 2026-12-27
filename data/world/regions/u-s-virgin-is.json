@@ -216,8 +216,8 @@
       "lat": 18.352322,
       "lng": -64.956786,
       "location": "U.S. Virgin Is., North America",
-      "condition": "Notable landmark",
-      "summary": "Etelman Observatory — Notable landmark in the U.S. Virgin Islands.",
+      "condition": "Astronomical and geophysical observatory located on the St Thomas island, United States Virgin Islands",
+      "summary": "Etelman Observatory — Astronomical and geophysical observatory located on the St Thomas island, United States Virgin Islands in the U.S. Virgin Islands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Etelman_Observatory",
       "notability": 15
     },
@@ -236,8 +236,8 @@
       "lat": 18.340833,
       "lng": -64.929722,
       "location": "U.S. Virgin Is., North America",
-      "condition": "Notable landmark",
-      "summary": "Fort Christian — Notable landmark in the U.S. Virgin Islands.",
+      "condition": "Dano-Norwegian-built fort in Charlotte Amalie, Saint Thomas, U",
+      "summary": "Fort Christian — Dano-Norwegian-built fort in Charlotte Amalie, Saint Thomas, U, U.S. Virgin Islands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Christian",
       "notability": 47
     },
@@ -351,9 +351,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 18.338056,
       "lng": -64.91725,
@@ -574,8 +572,8 @@
       "lat": 18.349024,
       "lng": -64.865049,
       "location": "U.S. Virgin Is., North America",
-      "condition": "Park",
-      "summary": "Coral World Ocean Park — Park in the U.S. Virgin Islands.",
+      "condition": "Marine park in Saint Thomas, U.S. Virgin Islands",
+      "summary": "Coral World Ocean Park — Marine park in Saint Thomas, U.S. Virgin Islands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Coral_World_Ocean_Park",
       "notability": 26
     },

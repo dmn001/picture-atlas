@@ -118,8 +118,8 @@
       "lat": 37.798056,
       "lng": -122.465833,
       "location": "California, West",
-      "condition": "Place in California listed on National Register of Historic Places",
-      "summary": "Presidio of San Francisco — Place in California listed on National Register of Historic Places.",
+      "condition": "Historic site and park in California, United States",
+      "summary": "Presidio of San Francisco — Historic site and park in California, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidio_of_San_Francisco",
       "notability": 72
     },
@@ -194,7 +194,6 @@
       "status": "standing",
       "category": "engineering",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -363,8 +362,8 @@
       "lat": 37.422053,
       "lng": -122.084442,
       "location": "California, West",
-      "condition": "Building complex in California, United States",
-      "summary": "Googleplex — Building complex in California, United States.",
+      "condition": "Google headquarters in Mountain View, CA",
+      "summary": "Googleplex — Google headquarters in Mountain View, CA, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Googleplex",
       "notability": 82
     },
@@ -452,15 +451,16 @@
     {
       "id": "california-la-brea-tar-pits",
       "name": "La Brea Tar Pits",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "natural",
       "themes": [
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 34.063056,
       "lng": -118.355833,
       "location": "California, West",
@@ -614,9 +614,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 34.076389,
       "lng": -118.429625,
@@ -697,7 +695,6 @@
       "status": "standing",
       "category": "engineering",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1210,8 +1207,8 @@
       "lat": 34.050526,
       "lng": -118.247834,
       "location": "California, West",
-      "condition": "Building",
-      "summary": "Bradbury Building — Building in California.",
+      "condition": "Office building in Los Angeles, California",
+      "summary": "Bradbury Building — Office building in Los Angeles, California.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bradbury_Building",
       "notability": 62
     },
@@ -2434,8 +2431,8 @@
       "lat": 37.9975,
       "lng": -122.530278,
       "location": "California, West",
-      "condition": "Building in California, designed by F.L.Wright",
-      "summary": "Marin County Civic Center — Building in California, designed by F.L.Wright.",
+      "condition": "Governmental complex in San Rafael, the county seat of Marin County, California, United States",
+      "summary": "Marin County Civic Center — Governmental complex in San Rafael, the county seat of Marin County, California, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marin_County_Civic_Center",
       "notability": 52
     },
@@ -2608,8 +2605,8 @@
       "lat": 37.750278,
       "lng": -122.203056,
       "location": "California, West",
-      "condition": "Architectural structure in Oakland, California, USA",
-      "summary": "Oakland Arena — Architectural structure in Oakland, California, USA.",
+      "condition": "Indoor arena in California, US",
+      "summary": "Oakland Arena — Indoor arena in California, US.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oakland_Arena",
       "notability": 66
     },
@@ -2892,8 +2889,8 @@
       "name": "ARCO Arena",
       "built": 1988,
       "yearDisplay": "1988",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2022,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"

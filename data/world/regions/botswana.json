@@ -197,16 +197,15 @@
     {
       "id": "botswana-kubu-island",
       "name": "Kubu Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
         "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -20.893,
       "lng": 25.819,
       "location": "Botswana, Africa",
@@ -259,9 +258,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -25.233722,
       "lng": 25.664667,
@@ -340,8 +337,8 @@
       "lat": -23.609295,
       "lng": 26.774952,
       "location": "Botswana, Africa",
-      "condition": "Building in Botswana",
-      "summary": "Mmamabula — Building in Botswana.",
+      "condition": "Infrastructure project in Botswana",
+      "summary": "Mmamabula — Infrastructure project in Botswana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mmamabula",
       "notability": 24
     },
@@ -480,16 +477,16 @@
     {
       "id": "botswana-okavango-delta",
       "name": "Okavango Delta",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -19.4,
       "lng": 22.9,
       "location": "Botswana, Africa",
@@ -506,15 +503,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -21.1684,
       "lng": 27.5051,
       "location": "Botswana, Africa",
-      "condition": "Building in Africa",
-      "summary": "Our Lady of the Desert Cathedral, Francistown — Building in Africa, Botswana.",
+      "condition": "Religious building belonging to the Catholic Church",
+      "summary": "Our Lady of the Desert Cathedral, Francistown — Religious building belonging to the Catholic Church in Botswana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Desert_Cathedral,_Francistown",
       "notability": 17
     },
@@ -852,8 +847,8 @@
       "lat": -24.6568,
       "lng": 25.932892,
       "location": "Botswana, Africa",
-      "condition": "Stadium",
-      "summary": "Botswana National Stadium — Stadium in Botswana.",
+      "condition": "Multi-purpose stadium in Gaborone, Botswana",
+      "summary": "Botswana National Stadium — Multi-purpose stadium in Gaborone, Botswana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Botswana_National_Stadium",
       "notability": 39
     },
@@ -1087,8 +1082,8 @@
       "lat": -21.151496,
       "lng": 27.478742,
       "location": "Botswana, Africa",
-      "condition": "Stadium",
-      "summary": "Obed Itani Chilume Stadium — Stadium in Botswana.",
+      "condition": "Sports venue in Francistown, Botswana",
+      "summary": "Obed Itani Chilume Stadium — Sports venue in Francistown, Botswana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Obed_Itani_Chilume_Stadium",
       "notability": 33
     }

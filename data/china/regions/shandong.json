@@ -50,14 +50,14 @@
       "era": "ancient",
       "lat": 36.364722,
       "lng": 116.979722,
-      "condition": "Building in Lingyan Temple, Shandong, China",
+      "condition": "Buddhist temple in Jinan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Shandong, East China",
-      "summary": "Lingyan Temple — Building in Lingyan Temple, Shandong, China."
+      "summary": "Lingyan Temple — Buddhist temple in Jinan, Shandong, China."
     },
     {
       "id": "shandong-four-gates-pagoda",
@@ -213,14 +213,14 @@
       "era": "industrial",
       "lat": 35.970072,
       "lng": 120.076103,
-      "condition": "Building in Great Wall of Qi, Shandong, China",
+      "condition": "Oldest existing Great Wall in China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Wall_of_Qi",
       "notability": 45,
       "themes": [
         "historic"
       ],
       "location": "Shandong, East China",
-      "summary": "Great Wall of Qi — Building in Great Wall of Qi, Shandong, China."
+      "summary": "Great Wall of Qi — Oldest existing Great Wall in Shandong, China."
     },
     {
       "id": "shandong-greenland-shandong-international-financial-center",
@@ -233,13 +233,13 @@
       "era": "modern",
       "lat": 36.669611,
       "lng": 117.097861,
-      "condition": "Building in Shandong IFC, China",
+      "condition": "Under-construction skyscraper in Jinan, Shandong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shandong_IFC",
       "notability": 33,
       "themes": [],
       "aliases": "Shandong IFC",
       "location": "Shandong, East China",
-      "summary": "Greenland Shandong International Financial Center — Building in Shandong IFC, China."
+      "summary": "Greenland Shandong International Financial Center — Under-construction skyscraper in Jinan, Shandong, China."
     },
     {
       "id": "shandong-jinan-great-southern-mosque",
@@ -252,14 +252,14 @@
       "era": "medieval",
       "lat": 36.658483,
       "lng": 117.003669,
-      "condition": "Building in Jinan Great Southern Mosque, Shandong, China",
+      "condition": "Mosque in Jinan, Shandong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jinan_Great_Southern_Mosque",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Shandong, East China",
-      "summary": "Jinan Great Southern Mosque — Building in Jinan Great Southern Mosque, Shandong, China."
+      "summary": "Jinan Great Southern Mosque — Mosque in Jinan, Shandong, China."
     },
     {
       "id": "shandong-kong-family-mansion",
@@ -408,12 +408,12 @@
     {
       "id": "shandong-thousand-buddha-mountain",
       "name": "Thousand Buddha Mountain",
-      "built": 1959,
-      "yearDisplay": "1959",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "era": "modern",
+      "era": "industrial",
       "lat": 36.645278,
       "lng": 117.026944,
       "condition": "Hill in Shandong, China",
@@ -437,14 +437,14 @@
       "era": "industrial",
       "lat": 36.45418,
       "lng": 117.127236,
-      "condition": "Notable landmark in Shandong, China",
+      "condition": "Historical site of mostly Tang dynasty rock carvings in central Shandong Province, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thousand-Buddha_Cliff",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Shandong, East China",
-      "summary": "Thousand-Buddha Cliff — Notable landmark in Shandong, China."
+      "summary": "Thousand-Buddha Cliff — Historical site of mostly Tang dynasty rock carvings in central Shandong Province, China."
     },
     {
       "id": "shandong-weixian-internment-camp",
@@ -639,14 +639,14 @@
       "era": "modern",
       "lat": 36.646667,
       "lng": 117.005833,
-      "condition": "Building in Shandong, China",
+      "condition": "Multi-purpose stadium in Shandong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shandong_Provincial_Stadium",
       "notability": 30,
       "themes": [
         "attraction"
       ],
       "location": "Shandong, East China",
-      "summary": "Shandong Provincial Stadium — Building in Shandong, China."
+      "summary": "Shandong Provincial Stadium — Multi-purpose stadium in Shandong, China."
     },
     {
       "id": "shandong-jinan-olympic-sports-center-stadium",
@@ -697,12 +697,12 @@
       "era": "modern",
       "lat": 36.66275,
       "lng": 117.001667,
-      "condition": "Building in Jinan, Shandong, China",
+      "condition": "Supertall skyscraper in Jinan, Shandong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Greenland_Puli_Center",
       "notability": 33,
       "themes": [],
       "location": "Shandong, East China",
-      "summary": "Greenland Puli Center — Building in Jinan, Shandong, China."
+      "summary": "Greenland Puli Center — Supertall skyscraper in Jinan, Shandong, China."
     }
   ]
 }

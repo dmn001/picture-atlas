@@ -155,8 +155,8 @@
       "lat": 10.533333,
       "lng": -61.233333,
       "location": "Trinidad and Tobago, North America",
-      "condition": "Notable landmark",
-      "summary": "Caroni-Arena Dam — Notable landmark in Trinidad and Tobago.",
+      "condition": "Largest dam in Trinidad and Tobago",
+      "summary": "Caroni-Arena Dam — Largest dam in Trinidad and Tobago.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Caroni–Arena_Dam",
       "notability": 20
     },
@@ -208,9 +208,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 10.651667,
       "lng": -61.413472,
@@ -248,9 +246,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 10.6628,
       "lng": -61.3964,
@@ -310,6 +306,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -356,8 +353,8 @@
       "lat": 10.599197,
       "lng": -61.130742,
       "location": "Trinidad and Tobago, North America",
-      "condition": "Notable landmark",
-      "summary": "Sangre Grande Regional Complex — Notable landmark in Trinidad and Tobago.",
+      "condition": "Multi-use stadium in Sangre Grande, Trinidad and Tobago",
+      "summary": "Sangre Grande Regional Complex — Multi-use stadium in Sangre Grande, Trinidad and Tobago.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sangre_Grande_Regional_Complex",
       "notability": 17
     },
@@ -389,9 +386,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 10.481694,
       "lng": -61.475528,
@@ -497,7 +492,7 @@
       "lat": 10.716667,
       "lng": -61.25,
       "location": "Trinidad and Tobago, North America",
-      "condition": "Mountain",
+      "condition": "Mountain in Trinidad and Tobago",
       "summary": "El Cerro del Aripo — Mountain in Trinidad and Tobago.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Cerro_del_Aripo",
       "notability": 42
@@ -597,7 +592,7 @@
       "lat": 10.424722,
       "lng": -61.417222,
       "location": "Trinidad and Tobago, North America",
-      "condition": "Stadium",
+      "condition": "Stadium in Trinidad and Tobago",
       "summary": "Ato Boldon Stadium — Stadium in Trinidad and Tobago.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ato_Boldon_Stadium",
       "notability": 34

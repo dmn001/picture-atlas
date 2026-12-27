@@ -186,8 +186,8 @@
     {
       "id": "emilia-romagna-modena-cathedral",
       "name": "Modena Cathedral",
-      "built": 1050,
-      "yearDisplay": "1050",
+      "built": 1099,
+      "yearDisplay": "1099–1319",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -393,8 +393,8 @@
     {
       "id": "emilia-romagna-tempio-malatestiano",
       "name": "Tempio Malatestiano",
-      "built": 1401,
-      "yearDisplay": "1401",
+      "built": 1468,
+      "yearDisplay": "1468",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -633,8 +633,8 @@
       "lat": 44.425046,
       "lng": 12.209169,
       "location": "Emilia-Romagna, Northeast Italy",
-      "condition": "Mausoleum in Emilia-Romagna",
-      "summary": "Mausoleum of Theodoric — Mausoleum in Emilia-Romagna.",
+      "condition": "Ancient monument in Ravenna, Italy",
+      "summary": "Mausoleum of Theodoric — Ancient monument in Ravenna, Emilia-Romagna, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Theodoric",
       "notability": 75
     },
@@ -671,14 +671,14 @@
       "era": "industrial",
       "lat": 44.22345,
       "lng": 11.058971,
-      "condition": "Building in Grizzana Morandi, Emilia-Romagna, Italy",
+      "condition": "Fortress in Bologna, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rocchetta_Mattei",
       "notability": 42,
       "themes": [
         "historic"
       ],
       "location": "Emilia-Romagna, Northeast Italy",
-      "summary": "Rocchetta Mattei — Building in Grizzana Morandi, Emilia-Romagna, Italy."
+      "summary": "Rocchetta Mattei — Fortress in Bologna, Emilia-Romagna, Italy."
     },
     {
       "id": "emilia-romagna-teatro-farnese",
@@ -874,7 +874,7 @@
       "era": "industrial",
       "lat": 44.828333,
       "lng": 10.902778,
-      "condition": "Human settlement in Emilia-Romagna, Italy",
+      "condition": "WWII concentration camp in Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fossoli_camp",
       "notability": 43,
       "themes": [
@@ -882,7 +882,7 @@
       ],
       "aliases": "Fossoli camp",
       "location": "Emilia-Romagna, Northeast Italy",
-      "summary": "Fossoli concentration camp — Human settlement in Emilia-Romagna, Italy."
+      "summary": "Fossoli concentration camp — WWII concentration camp in Emilia-Romagna, Italy."
     },
     {
       "id": "emilia-romagna-imola-circuit",

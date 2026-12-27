@@ -134,8 +134,8 @@
       "lat": 6.808167,
       "lng": -58.149872,
       "location": "Guyana, South America",
-      "condition": "Building",
-      "summary": "Bourda — Building in Guyana.",
+      "condition": "Cricket ground in Georgetown, Guyana",
+      "summary": "Bourda — Cricket ground in Georgetown, Guyana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bourda",
       "notability": 33
     },
@@ -148,9 +148,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 6.807456,
       "lng": -58.16204,
@@ -324,7 +322,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 6.81778,
       "lng": -58.1628,
@@ -368,8 +368,8 @@
       "lat": 6.80604,
       "lng": -58.14992,
       "location": "Guyana, South America",
-      "condition": "Building in Guyana",
-      "summary": "Castellani House, Guyana — Building in Guyana.",
+      "condition": "Large nineteenth-century building in Georgetown, Guyana",
+      "summary": "Castellani House, Guyana — Large nineteenth-century building in Georgetown, Guyana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castellani_House,_Guyana",
       "notability": 25
     },
@@ -748,8 +748,8 @@
       "lat": 5.21889,
       "lng": -60.705,
       "location": "Guyana, South America",
-      "condition": "Mountain",
-      "summary": "Wei-Assipu-tepui — Mountain in Guyana.",
+      "condition": "Minor tepui in South America",
+      "summary": "Wei-Assipu-tepui — Minor tepui in South America, Guyana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wei-Assipu-tepui",
       "notability": 24
     },
@@ -768,8 +768,8 @@
       "lat": 6.80605,
       "lng": -58.146311,
       "location": "Guyana, South America",
-      "condition": "Zoo",
-      "summary": "Guyana Zoo — Zoo in Guyana.",
+      "condition": "Zoo located in Georgetown, the capital of Guyana",
+      "summary": "Guyana Zoo — Zoo located in Georgetown, the capital of Guyana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guyana_Zoo",
       "notability": 28
     }

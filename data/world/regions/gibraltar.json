@@ -65,15 +65,16 @@
     {
       "id": "gibraltar-rock-of-gibraltar",
       "name": "Rock of Gibraltar",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "natural",
       "themes": [
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 36.125833,
       "lng": -5.343056,
       "location": "Gibraltar, Europe",

@@ -363,19 +363,20 @@
     {
       "id": "bali-ubud-monkey-forest",
       "name": "Ubud Monkey Forest",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": -8.518822,
       "lng": 115.258383,
       "condition": "Bali, Indonesia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ubud_Monkey_Forest",
       "notability": 44,
       "themes": [
-        "attraction"
+        "attraction",
+        "nature"
       ],
       "location": "Bali, Bali and Nusa Tenggara",
       "summary": "Ubud Monkey Forest — Bali, Indonesia."
@@ -391,14 +392,14 @@
       "era": "industrial",
       "lat": -8.5068,
       "lng": 115.2626,
-      "condition": "Building complex in Bali, Indonesia",
+      "condition": "Historical building complex situated in Ubud, Gianyar Regency of Bali, Indonesia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ubud_Palace",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Bali, Bali and Nusa Tenggara",
-      "summary": "Ubud Palace — Building complex in Bali, Indonesia."
+      "summary": "Ubud Palace — Historical building complex situated in Ubud, Gianyar Regency of Bali, Indonesia."
     },
     {
       "id": "bali-bali-museum",

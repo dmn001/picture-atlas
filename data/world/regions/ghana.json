@@ -735,8 +735,8 @@
       "lat": 5.744639,
       "lng": 0.183333,
       "location": "Ghana, Africa",
-      "condition": "Building in Ghana",
-      "summary": "Fort Fredensborg — Building in Ghana.",
+      "condition": "Ghanaian fort",
+      "summary": "Fort Fredensborg — Ghanaian fort in Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Fredensborg",
       "notability": 37
     },
@@ -983,7 +983,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 6.148056,
       "lng": -1.691667,
@@ -1019,15 +1021,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 6.695337,
       "lng": -1.618027,
       "location": "Ghana, Africa",
-      "condition": "Building in Africa",
-      "summary": "St Peter's Cathedral Basilica, Kumasi — Building in Africa, Ghana.",
+      "condition": "Roman Catholic cathedral and basilica in Kumasi, Ghana",
+      "summary": "St Peter's Cathedral Basilica, Kumasi — Roman Catholic cathedral and basilica in Kumasi, Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Peter's_Cathedral_Basilica,_Kumasi",
       "notability": 24
     },
@@ -1064,8 +1064,8 @@
       "lat": 5.548056,
       "lng": -0.203056,
       "location": "Ghana, Africa",
-      "condition": "Building in Africa",
-      "summary": "Theodosia Okoh Hockey Stadium — Building in Africa, Ghana.",
+      "condition": "Field hockey stadium in Accra, Ghana",
+      "summary": "Theodosia Okoh Hockey Stadium — Field hockey stadium in Accra, Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Theodosia_Okoh_Hockey_Stadium",
       "notability": 25
     },
@@ -1145,8 +1145,8 @@
       "lat": 5.541298,
       "lng": -0.206018,
       "location": "Ghana, Africa",
-      "condition": "Building in Ghana",
-      "summary": "Holy Trinity Cathedral — Building in Ghana.",
+      "condition": "Anglican Church in Accra",
+      "summary": "Holy Trinity Cathedral — Anglican Church in Accra, Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral_(Accra)",
       "notability": 30
     },
@@ -1166,8 +1166,8 @@
       "lat": 10.88427,
       "lng": -1.077864,
       "location": "Ghana, Africa",
-      "condition": "Building in Ghana",
-      "summary": "Cathedral Basilica of Our Lady of Seven Sorrows — Building in Ghana.",
+      "condition": "Church building in Navrongo, Ghana",
+      "summary": "Cathedral Basilica of Our Lady of Seven Sorrows — Church building in Navrongo, Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_Seven_Sorrows,_Navrongo",
       "notability": 30
     },
@@ -1488,8 +1488,8 @@
       "lat": 5.56249,
       "lng": -0.206806,
       "location": "Ghana, Africa",
-      "condition": "Building in Ghana",
-      "summary": "Holy Spirit Cathedral (Accra) — Building in Ghana.",
+      "condition": "Roman Catholic Church in Accra",
+      "summary": "Holy Spirit Cathedral (Accra) — Roman Catholic Church in Accra, Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Spirit_Cathedral_(Accra)",
       "notability": 25
     },
@@ -1825,8 +1825,8 @@
       "lat": 6.208611,
       "lng": -1.677222,
       "location": "Ghana, Africa",
-      "condition": "Building in Ghana",
-      "summary": "Len Clay Stadium — Building in Ghana.",
+      "condition": "Sports Stadium",
+      "summary": "Len Clay Stadium — Sports Stadium in Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Len_Clay_Stadium",
       "notability": 24
     },
@@ -1864,8 +1864,8 @@
       "lat": 5.54444,
       "lng": -0.202778,
       "location": "Ghana, Africa",
-      "condition": "Location of Kwame Nkrumah's tomb",
-      "summary": "Kwame Nkrumah Mausoleum — Location of Kwame Nkrumah's tomb in Ghana.",
+      "condition": "Building, park and museum in Ghana",
+      "summary": "Kwame Nkrumah Mausoleum — Building, park and museum in Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kwame_Nkrumah_Memorial_Park",
       "notability": 43
     },
@@ -2004,8 +2004,8 @@
       "lat": 4.976898,
       "lng": -1.681799,
       "location": "Ghana, Africa",
-      "condition": "Building in Ghana",
-      "summary": "Sekondi-Takoradi Stadium — Building in Ghana.",
+      "condition": "Sports venue in Sekondi-Takoradi, Ghana",
+      "summary": "Sekondi-Takoradi Stadium — Sports venue in Sekondi-Takoradi, Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sekondi-Takoradi_Stadium",
       "notability": 48
     },
@@ -2060,8 +2060,8 @@
       "lat": 5.111389,
       "lng": -1.257778,
       "location": "Ghana, Africa",
-      "condition": "Building in Ghana",
-      "summary": "Cape Coast Sports Stadium — Building in Ghana.",
+      "condition": "Sports venue in Cape Coast, Ghana",
+      "summary": "Cape Coast Sports Stadium — Sports venue in Cape Coast, Ghana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Coast_Sports_Stadium",
       "notability": 30
     },

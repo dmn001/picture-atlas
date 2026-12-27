@@ -85,15 +85,15 @@
     {
       "id": "greater-manchester-st-mary-s-church-stockport",
       "name": "St Mary's Church, Stockport",
-      "built": 1350,
-      "yearDisplay": "1350",
+      "built": 1817,
+      "yearDisplay": "1817",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "georgian",
       "lat": 53.411234,
       "lng": -2.155514,
       "location": "Greater Manchester, England",
@@ -232,7 +232,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 53.496111,
       "lng": -2.27,
@@ -251,7 +253,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 53.477778,
       "lng": -2.235625,
@@ -370,8 +374,8 @@
       "aliases": "North Road, Manchester",
       "built": 1850,
       "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1893,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -394,7 +398,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -757,8 +760,8 @@
       "name": "Burnden Park",
       "built": 1895,
       "yearDisplay": "1895",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1999,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "historic",

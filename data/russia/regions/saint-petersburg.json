@@ -304,7 +304,7 @@
       "era": "renaissance",
       "lat": 59.945176,
       "lng": 30.326799,
-      "condition": "Building in Saint Petersburg, Russia",
+      "condition": "First Neoclassical palaces in Saint Petersburg, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marble_Palace",
       "notability": 60,
       "themes": [
@@ -312,7 +312,7 @@
         "attraction"
       ],
       "location": "Saint Petersburg, Northwest Russia",
-      "summary": "Marble Palace — Building in Saint Petersburg, Russia."
+      "summary": "Marble Palace — First Neoclassical palaces in Saint Petersburg, Russia."
     },
     {
       "id": "saint-petersburg-yusupov-palace-on-moika",
@@ -359,8 +359,8 @@
     {
       "id": "saint-petersburg-mariinsky-theatre",
       "name": "Mariinsky Theatre",
-      "built": 1783,
-      "yearDisplay": "1783",
+      "built": 1860,
+      "yearDisplay": "1860",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -368,7 +368,7 @@
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
+      "era": "industrial",
       "lat": 59.925556,
       "lng": 30.296111,
       "location": "Saint Petersburg, Northwest Russia",
@@ -615,7 +615,7 @@
       "era": "industrial",
       "lat": 59.937458,
       "lng": 30.30855,
-      "condition": "Building in Saint Petersburg, Russia",
+      "condition": "Headquarters of the Russian Navy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Admiralty,_Saint_Petersburg",
       "notability": 61,
       "themes": [
@@ -623,7 +623,7 @@
       ],
       "aliases": "Admiralty, Saint Petersburg",
       "location": "Saint Petersburg, Northwest Russia",
-      "summary": "Admiralty building in Saint Petersburg — Building in Saint Petersburg, Russia."
+      "summary": "Admiralty building in Saint Petersburg — Headquarters of the Russian Navy in Saint Petersburg."
     },
     {
       "id": "saint-petersburg-aurora",
@@ -722,9 +722,7 @@
       "condition": "Bridge in Saint Petersburg, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_Bridge",
       "notability": 58,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Saint Petersburg, Northwest Russia",
       "summary": "Palace Bridge — Bridge in Saint Petersburg, Russia."
     },

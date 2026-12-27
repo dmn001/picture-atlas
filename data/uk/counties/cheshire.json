@@ -494,7 +494,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 53.375375,
       "lng": -2.416874,
@@ -816,7 +818,6 @@
       "status": "standing",
       "category": "engineering",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -878,7 +879,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 53.378438,
       "lng": -2.559632,
@@ -935,6 +938,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",
@@ -1014,7 +1018,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 53.283333,
       "lng": -2.883333,
@@ -1074,7 +1080,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 53.297,
       "lng": -2.62,

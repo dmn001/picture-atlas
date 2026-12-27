@@ -98,8 +98,8 @@
       "lat": 15.921094,
       "lng": -85.952594,
       "location": "Honduras, North America",
-      "condition": "Notable landmark",
-      "summary": "Santa Bárbara fortress — Notable landmark in Honduras.",
+      "condition": "Oldest European building",
+      "summary": "Santa Bárbara fortress — Oldest European building in Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Bárbara_fortress",
       "notability": 20
     },
@@ -173,7 +173,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 14.838532,
       "lng": -89.146928,
@@ -376,8 +378,8 @@
       "lat": 14.842502,
       "lng": -85.886591,
       "location": "Honduras, North America",
-      "condition": "Notable landmark",
-      "summary": "Estadio Rubén Guifarro — Notable landmark in Honduras.",
+      "condition": "Multi-purpose stadium in Catacamas, Honduras",
+      "summary": "Estadio Rubén Guifarro — Multi-purpose stadium in Catacamas, Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Rubén_Guifarro",
       "notability": 15
     },
@@ -855,8 +857,8 @@
       "lat": 13.265556,
       "lng": -87.637778,
       "location": "Honduras, North America",
-      "condition": "Mountain",
-      "summary": "Tiger Island — Mountain in Honduras.",
+      "condition": "Volcanic island in the Gulf of Fonseca",
+      "summary": "Tiger Island — Volcanic island in the Gulf of Fonseca, Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiger_Island",
       "notability": 46
     },
@@ -895,8 +897,8 @@
       "lat": 14.780751,
       "lng": -88.782272,
       "location": "Honduras, North America",
-      "condition": "Stadium",
-      "summary": "Estadio Sergio Antonio Reyes — Stadium in Honduras.",
+      "condition": "Multi-purpose stadium in Santa Rosa de Copán, Honduras",
+      "summary": "Estadio Sergio Antonio Reyes — Multi-purpose stadium in Santa Rosa de Copán, Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Sergio_Antonio_Reyes",
       "notability": 15
     },
@@ -1212,8 +1214,8 @@
       "lat": 14.088708,
       "lng": -87.187803,
       "location": "Honduras, North America",
-      "condition": "Notable landmark",
-      "summary": "Presidential Palace of Honduras — Notable landmark in Honduras.",
+      "condition": "Official residence of the president of the Republic of Honduras",
+      "summary": "Presidential Palace of Honduras — Official residence of the president of the Republic of Honduras.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace_of_Honduras",
       "notability": 24
     },

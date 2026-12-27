@@ -256,14 +256,14 @@
       "era": "industrial",
       "lat": 47.409573,
       "lng": 40.101667,
-      "condition": "Building in Novocherkassk, Russia, former seat of the chief of Don Cossacks",
+      "condition": "Architectural monument in the city of Novocherkassk, Rostov Oblast, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ataman_Palace",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "Rostov, Southern Russia",
-      "summary": "Ataman Palace — Building in Novocherkassk, Russia, former seat of the chief of Don Cossacks."
+      "summary": "Ataman Palace — Architectural monument in the city of Novocherkassk, Rostov Oblast, Russia."
     },
     {
       "id": "rostov-soldier-synagogue",
@@ -336,7 +336,7 @@
       "era": "industrial",
       "lat": 47.221547,
       "lng": 39.712586,
-      "condition": "Building in Rostov, Russia",
+      "condition": "Edifice in the Leninsky District of Rostov-on-Don, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_City_Hall",
       "notability": 40,
       "themes": [
@@ -344,7 +344,7 @@
       ],
       "aliases": "Rostov City Hall",
       "location": "Rostov, Southern Russia",
-      "summary": "The building of the City Duma (Rostov-on-Don) — Building in Rostov, Russia."
+      "summary": "The building of the City Duma (Rostov-on-Don) — Edifice in the Leninsky District of Rostov-on-Don, Russia."
     },
     {
       "id": "rostov-novocherkassk-cathedral",
@@ -498,14 +498,14 @@
       "era": "modern",
       "lat": 47.221111,
       "lng": 39.720833,
-      "condition": "Architectural structure in Rostov-on-Don, Russia",
+      "condition": "Administrative building in the centre of Rostov-on-Don",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_Soviets_(Rostov-on-Don)",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "Rostov, Southern Russia",
-      "summary": "House of Soviets — Architectural structure in Rostov-on-Don, Russia."
+      "summary": "House of Soviets — Administrative building in the centre of Rostov-on-Don."
     },
     {
       "id": "rostov-chekhov-monument",

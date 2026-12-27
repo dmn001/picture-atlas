@@ -95,8 +95,8 @@
       "lat": 6.99366,
       "lng": -9.46784,
       "location": "Liberia, Africa",
-      "condition": "Building in Liberia",
-      "summary": "Holy Spirit Cathedral, Gbarnga — Building in Liberia.",
+      "condition": "Religious building",
+      "summary": "Holy Spirit Cathedral, Gbarnga — Religious building in Liberia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Spirit_Cathedral,_Gbarnga",
       "notability": 17
     },
@@ -133,8 +133,8 @@
       "lat": 6.31945,
       "lng": -10.81028,
       "location": "Liberia, Africa",
-      "condition": "Building in Liberia",
-      "summary": "Sacred Heart Cathedral, Monrovia — Building in Liberia.",
+      "condition": "Religious building belonging to the Catholic Church",
+      "summary": "Sacred Heart Cathedral, Monrovia — Religious building belonging to the Catholic Church in Liberia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Monrovia",
       "notability": 20
     },
@@ -351,8 +351,8 @@
       "lat": 6.320278,
       "lng": -10.813611,
       "location": "Liberia, Africa",
-      "condition": "Architectural structure",
-      "summary": "Ducor Hotel — Architectural structure in Liberia.",
+      "condition": "Abandoned hotel in Monrovia, Liberia",
+      "summary": "Ducor Hotel — Abandoned hotel in Monrovia, Liberia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ducor_Hotel",
       "notability": 31
     },
@@ -369,8 +369,8 @@
       "lat": 6.510278,
       "lng": -10.651111,
       "location": "Liberia, Africa",
-      "condition": "Building in Liberia",
-      "summary": "Mount Coffee Hydropower Project — Building in Liberia.",
+      "condition": "Dam in Montserrado County, Liberia",
+      "summary": "Mount Coffee Hydropower Project — Dam in Montserrado County, Liberia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Coffee_Hydropower_Project",
       "notability": 30
     },
@@ -468,8 +468,8 @@
       "lat": 6.257017,
       "lng": -10.702067,
       "location": "Liberia, Africa",
-      "condition": "Building in Liberia",
-      "summary": "Samuel Kanyon Doe Sports Complex — Building in Liberia.",
+      "condition": "Multi-purpose stadium",
+      "summary": "Samuel Kanyon Doe Sports Complex — Multi-purpose stadium in Liberia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Samuel_Kanyon_Doe_Sports_Complex",
       "notability": 39
     }

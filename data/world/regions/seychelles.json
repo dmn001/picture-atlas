@@ -97,8 +97,8 @@
       "lat": -4.643833,
       "lng": 55.4389,
       "location": "Seychelles, Africa",
-      "condition": "Mountain",
-      "summary": "Morne Seychellois — Mountain in the Seychelles.",
+      "condition": "Highest peak in Seychelles",
+      "summary": "Morne Seychellois — Highest peak in Seychelles.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Morne_Seychellois",
       "notability": 42
     },
@@ -157,8 +157,8 @@
       "lat": -4.61977,
       "lng": 55.4516,
       "location": "Seychelles, Africa",
-      "condition": "Building in Seychelles",
-      "summary": "Immaculate Conception Cathedral, Seychelles — Building in Seychelles.",
+      "condition": "Catholic cathedral in Seychelles",
+      "summary": "Immaculate Conception Cathedral, Seychelles — Catholic cathedral in Seychelles.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Seychelles",
       "notability": 30
     },
@@ -198,8 +198,8 @@
       "lat": -4.62444,
       "lng": 55.4541,
       "location": "Seychelles, Africa",
-      "condition": "Building in Seychelles",
-      "summary": "People's Stadium, Seychelles — Building in Seychelles.",
+      "condition": "Multi-use stadium in Victoria, Seychelles",
+      "summary": "People's Stadium, Seychelles — Multi-use stadium in Victoria, Seychelles.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/People's_Stadium,_Seychelles",
       "notability": 25
     },
@@ -257,8 +257,8 @@
       "lat": -4.75309,
       "lng": 55.48155,
       "location": "Seychelles, Africa",
-      "condition": "Building in Baie Lazare, Seychelles",
-      "summary": "St. Francis of Assisi Church — Building in Baie Lazare, Seychelles.",
+      "condition": "Parish of the Roman Catholic Church located in Baie Lazare, on the island of Mahé in the Seychelles",
+      "summary": "St. Francis of Assisi Church — Parish of the Roman Catholic Church located in Baie Lazare, on the island of Mahé in the Seychelles.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Francis_of_Assisi_Church,_Baie_Lazare",
       "notability": 22
     },

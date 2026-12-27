@@ -70,9 +70,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 4.918485,
       "lng": 114.935908,
@@ -146,9 +144,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 4.613103,
       "lng": 114.335234,
@@ -184,9 +180,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 4.89209,
       "lng": 114.937138,
@@ -222,9 +216,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 4.897944,
       "lng": 114.921778,
@@ -279,9 +271,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 4.851556,
       "lng": 114.823278,
@@ -373,9 +363,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 4.582687,
       "lng": 114.193938,
@@ -638,8 +626,8 @@
       "lat": 4.889578,
       "lng": 114.939136,
       "location": "Brunei, Asia",
-      "condition": "Architectural structure",
-      "summary": "Omar Ali Saifuddien Mosque — Architectural structure in Brunei.",
+      "condition": "National mosque of Brunei",
+      "summary": "Omar Ali Saifuddien Mosque — National mosque of Brunei.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Omar_Ali_Saifuddien_Mosque",
       "notability": 70
     },

@@ -111,14 +111,14 @@
       "era": "medieval",
       "lat": 39.255737,
       "lng": 16.701308,
-      "condition": "Building in San Giovanni in Fiore, Calabria, Italy",
+      "condition": "Abbey located in the Province of Cosenza, in the Calabria region of southwestern Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Giovanni_in_Fiore_Abbey",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Calabria, Southern Italy",
-      "summary": "San Giovanni in Fiore Abbey — Building in San Giovanni in Fiore, Calabria, Italy."
+      "summary": "San Giovanni in Fiore Abbey — Abbey located in the Province of Cosenza, in the Calabria region of southwestern Italy."
     },
     {
       "id": "calabria-st-nicholas-of-myra-cathedral-lungro",
@@ -315,14 +315,14 @@
       "era": "modern",
       "lat": 38.143577,
       "lng": 15.656569,
-      "condition": "Building in Reggio Calabria, Italy",
+      "condition": "Sports arena in Reggio Calabria, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/PalaCalafiore",
       "notability": 32,
       "themes": [
         "attraction"
       ],
       "location": "Calabria, Southern Italy",
-      "summary": "PalaCalafiore — Building in Reggio Calabria, Italy."
+      "summary": "PalaCalafiore — Sports arena in Reggio Calabria, Italy."
     },
     {
       "id": "calabria-romito-cave",
@@ -399,14 +399,14 @@
       "era": "industrial",
       "lat": 38.807034,
       "lng": 16.59334,
-      "condition": "Human settlement in Borgia, Calabria, Province of Catanzaro, Calabria, Italy",
+      "condition": "Ancient city in Calabria, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Scylletium",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Calabria, Southern Italy",
-      "summary": "Scylletium — Human settlement in Borgia, Calabria, Province of Catanzaro, Calabria, Italy."
+      "summary": "Scylletium — Ancient city in Calabria, Italy."
     },
     {
       "id": "calabria-tauriana",
@@ -500,7 +500,7 @@
       "era": "industrial",
       "lat": 39.31,
       "lng": 16.2308,
-      "condition": "Building in Cosenza, Calabria, Italy",
+      "condition": "Multi-purpose stadium in Cosenza, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadio_San_Vito-Gigi_Marulla",
       "notability": 35,
       "themes": [
@@ -508,7 +508,7 @@
       ],
       "aliases": "Stadio San Vito-Gigi Marulla",
       "location": "Calabria, Southern Italy",
-      "summary": "Stadio San Vito — Building in Cosenza, Calabria, Italy."
+      "summary": "Stadio San Vito — Multi-purpose stadium in Cosenza, Calabria, Italy."
     },
     {
       "id": "calabria-reggio-calabria-cathedral",

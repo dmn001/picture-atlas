@@ -275,15 +275,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 14.715694,
       "lng": -17.4905,
       "location": "Senegal, Africa",
-      "condition": "Building in Senegal",
-      "summary": "Mosquée de la Divinité — Building in Senegal.",
+      "condition": "Mosque in Ouakam, Dakar, Senegal",
+      "summary": "Mosquée de la Divinité — Mosque in Ouakam, Dakar, Senegal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_of_Divinity",
       "notability": 29
     },
@@ -357,9 +355,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 14.6639,
       "lng": -17.4328,
@@ -392,16 +388,16 @@
     {
       "id": "senegal-saloum-delta",
       "name": "Saloum Delta",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 13.835278,
       "lng": -16.498611,
       "location": "Senegal, Africa",
@@ -445,8 +441,8 @@
       "lat": 14.7549,
       "lng": -17.3929,
       "location": "Senegal, Africa",
-      "condition": "Building in Senegal",
-      "summary": "Stade Al Djigo — Building in Senegal.",
+      "condition": "Sports venue in Pikine, Senegal",
+      "summary": "Stade Al Djigo — Sports venue in Pikine, Senegal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Al_Djigo",
       "notability": 19
     },
@@ -485,8 +481,8 @@
       "lat": 14.6795,
       "lng": -17.4469,
       "location": "Senegal, Africa",
-      "condition": "Building in Senegal",
-      "summary": "Stade Iba Mar Diop — Building in Senegal.",
+      "condition": "Sports stadium in Senegal, Africa",
+      "summary": "Stade Iba Mar Diop — Sports stadium in Senegal, Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Iba_Mar_Diop",
       "notability": 34
     },
@@ -525,8 +521,8 @@
       "lat": 14.7697,
       "lng": -16.9442,
       "location": "Senegal, Africa",
-      "condition": "Building in Senegal",
-      "summary": "Stade Lat-Dior — Building in Senegal.",
+      "condition": "Multi-sports stadium in Thiès, Senegal",
+      "summary": "Stade Lat-Dior — Multi-sports stadium in Thiès, Senegal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Lat-Dior",
       "notability": 30
     },
@@ -566,8 +562,8 @@
       "lat": 14.6458,
       "lng": -16.2296,
       "location": "Senegal, Africa",
-      "condition": "Building in Senegal",
-      "summary": "Stade Municipal de Djourbel — Building in Senegal.",
+      "condition": "Sports venue in Diourbel, Senegal",
+      "summary": "Stade Municipal de Djourbel — Sports venue in Diourbel, Senegal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Ely_Manel_Fall",
       "notability": 16
     },

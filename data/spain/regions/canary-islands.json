@@ -83,8 +83,8 @@
     {
       "id": "canary-islands-cathedral-of-la-laguna",
       "name": "Cathedral of La Laguna",
-      "built": 1515,
-      "yearDisplay": "1515",
+      "built": 1915,
+      "yearDisplay": "1915",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -92,12 +92,12 @@
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
+      "era": "industrial",
       "lat": 28.488889,
       "lng": -16.316111,
       "location": "Canary Islands, Spanish Islands",
-      "condition": "Cultural property in San Cristóbal de La Laguna, Canary Islands, Spain",
-      "summary": "Cathedral of La Laguna — Cultural property in San Cristóbal de La Laguna, Canary Islands, Spain.",
+      "condition": "Catholic church in Tenerife, Spain",
+      "summary": "Cathedral of La Laguna — Catholic church in Tenerife, Canary Islands, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_La_Laguna",
       "notability": 72
     },
@@ -133,7 +133,7 @@
       "era": "renaissance",
       "lat": 28.455556,
       "lng": -16.2525,
-      "condition": "Cultural property in Santa Cruz de Tenerife, Canary Islands, Spain",
+      "condition": "Fort on the island of Tenerife in the Canary Islands of Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_St_John_the_Baptist",
       "notability": 44,
       "themes": [
@@ -141,7 +141,7 @@
       ],
       "aliases": "Castle of St John the Baptist",
       "location": "Canary Islands, Spanish Islands",
-      "summary": "Castillo de San Juan Bautista — Cultural property in Santa Cruz de Tenerife, Canary Islands, Spain."
+      "summary": "Castillo de San Juan Bautista — Fort on the island of Tenerife in the Canary Islands of Spain."
     },
     {
       "id": "canary-islands-castillo-de-san-jos",
@@ -154,7 +154,7 @@
       "era": "renaissance",
       "lat": 28.970942,
       "lng": -13.533244,
-      "condition": "Cultural property in Arrecife, Canary Islands, Spain",
+      "condition": "Historic fortress and art museum in Arrecife on the Canary Island of Lanzarote",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castillo_de_San_José",
       "notability": 38,
       "themes": [
@@ -162,7 +162,7 @@
         "attraction"
       ],
       "location": "Canary Islands, Spanish Islands",
-      "summary": "Castillo de San José — Cultural property in Arrecife, Canary Islands, Spain."
+      "summary": "Castillo de San José — Historic fortress and art museum in Arrecife on the Canary Island of Lanzarote, Canary Islands."
     },
     {
       "id": "canary-islands-barranco-de-guayadeque",
@@ -221,7 +221,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_de_la_Naturaleza_y_Arqueología",
       "notability": 44,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Canary Islands, Spanish Islands",
@@ -238,7 +237,7 @@
       "era": "industrial",
       "lat": 28.144145,
       "lng": -15.655185,
-      "condition": "Cultural property in Gáldar, Canary Islands, Spain",
+      "condition": "Archaeological museum",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Painted_Cave,_Galdar",
       "notability": 41,
       "themes": [
@@ -246,7 +245,7 @@
         "attraction"
       ],
       "location": "Canary Islands, Spanish Islands",
-      "summary": "Painted Cave, Galdar — Cultural property in Gáldar, Canary Islands, Spain."
+      "summary": "Painted Cave, Galdar — Archaeological museum in the Canary Islands."
     },
     {
       "id": "canary-islands-pyramids-of-g-mar",
@@ -478,14 +477,14 @@
       "era": "modern",
       "lat": 28.045677,
       "lng": -16.537191,
-      "condition": "Human settlement in Tenerife, Canary Islands, Spain",
+      "condition": "Town in Tenerife, Canary Islands",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Médano",
       "notability": 45,
       "themes": [
         "attraction"
       ],
       "location": "Canary Islands, Spanish Islands",
-      "summary": "El Médano — Human settlement in Tenerife, Canary Islands, Spain."
+      "summary": "El Médano — Town in Tenerife, Canary Islands."
     },
     {
       "id": "canary-islands-jameos-del-agua",
@@ -498,14 +497,14 @@
       "era": "modern",
       "lat": 29.15694,
       "lng": -13.432052,
-      "condition": "Architectural structure in the Canary Islands, Spain",
+      "condition": "Series of lava caves in Lanzarote, Canary Islands, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jameos_del_Agua",
       "notability": 38,
       "themes": [
         "nature"
       ],
       "location": "Canary Islands, Spanish Islands",
-      "summary": "Jameos del Agua — Architectural structure in the Canary Islands, Spain."
+      "summary": "Jameos del Agua — Series of lava caves in Lanzarote, Canary Islands, Spain."
     },
     {
       "id": "canary-islands-jand-a",
@@ -618,14 +617,14 @@
       "era": "modern",
       "lat": 28.863806,
       "lng": -13.828483,
-      "condition": "Human settlement in Yaiza, Las Palmas, Lanzarote, Las Palmas Province, Canary Islands, Spain",
+      "condition": "Southernmost town of the Spanish island of Lanzarote",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Playa_Blanca",
       "notability": 50,
       "themes": [
         "attraction"
       ],
       "location": "Canary Islands, Spanish Islands",
-      "summary": "Playa Blanca — Human settlement in Yaiza, Las Palmas, Lanzarote, Las Palmas Province, Canary Islands, Spain."
+      "summary": "Playa Blanca — Southernmost town of the Spanish island of Lanzarote in the Canary Islands."
     },
     {
       "id": "canary-islands-playa-de-las-canteras",
@@ -998,12 +997,12 @@
       "era": "modern",
       "lat": 28.456111,
       "lng": -16.255556,
-      "condition": "Architectural structure in the Canary Islands, Spain",
+      "condition": "Residential complex in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Torres_de_Santa_Cruz",
       "notability": 47,
       "themes": [],
       "location": "Canary Islands, Spanish Islands",
-      "summary": "Torres de Santa Cruz — Architectural structure in the Canary Islands, Spain."
+      "summary": "Torres de Santa Cruz — Residential complex in the Canary Islands, Spain."
     },
     {
       "id": "canary-islands-gran-canaria-arena",

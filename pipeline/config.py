@@ -578,6 +578,10 @@ COORDINATE_FIXES = {qid: tuple(fix["at"]) for qid, fix in json.loads(LOCATION_FI
 YEAR_FIXES_FILE = Path(__file__).resolve().parent.parent / "data" / "year-fixes.json"
 YEAR_FIXES = json.loads(YEAR_FIXES_FILE.read_text(encoding="utf-8"))
 
+# Better descriptions and types, by the title of the article. See scripts/apply_place_fixes.py
+PLACE_FIXES_FILE = Path(__file__).resolve().parent.parent / "data" / "place-fixes.json"
+PLACE_FIXES = json.loads(PLACE_FIXES_FILE.read_text(encoding="utf-8"))
+
 # Default spatial deduplication radius in meters (~150m collapses castle + castle museum).
 DEFAULT_DEDUP_METERS = 150.0
 

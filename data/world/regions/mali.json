@@ -156,8 +156,8 @@
       "lat": 12.632476,
       "lng": -7.998379,
       "location": "Mali, Africa",
-      "condition": "Skyscraper",
-      "summary": "BCEAO Tower — Skyscraper in Mali.",
+      "condition": "High-rise building in Bamako, Mali",
+      "summary": "BCEAO Tower — High-rise building in Bamako, Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/BCEAO_Tower_(Bamako)",
       "notability": 34
     },
@@ -170,9 +170,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 12.646944,
       "lng": -7.993056,
@@ -197,8 +195,8 @@
       "lat": 13.89,
       "lng": -4.540278,
       "location": "Mali, Africa",
-      "condition": "Historic site in Djené Cercle, Mali",
-      "summary": "Djenné-Djenno — Historic site in Djené Cercle, Mali.",
+      "condition": "UNESCO World Heritage Site located in the Niger River Valley in the country of Mali",
+      "summary": "Djenné-Djenno — UNESCO World Heritage Site located in the Niger River Valley in the country of Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Djenné-Djenno",
       "notability": 50
     },
@@ -344,15 +342,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 14.50274,
       "lng": -4.19615,
       "location": "Mali, Africa",
-      "condition": "Building in Africa",
-      "summary": "St. Joseph Cathedral, Mopti — Building in Africa, Mali.",
+      "condition": "Religious building belonging to the Catholic Church",
+      "summary": "St. Joseph Cathedral, Mopti — Religious building belonging to the Catholic Church in Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Joseph_Cathedral,_Mopti",
       "notability": 13
     },
@@ -372,8 +368,8 @@
       "lat": 14.435241,
       "lng": -11.439925,
       "location": "Mali, Africa",
-      "condition": "Building in Africa",
-      "summary": "Stade Abdoulaye Nakoro Cissoko — Building in Africa, Mali.",
+      "condition": "Sports venue in Kayes, Mali",
+      "summary": "Stade Abdoulaye Nakoro Cissoko — Sports venue in Kayes, Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Abdoulaye_Makoro_Cissoko",
       "notability": 22
     },
@@ -393,8 +389,8 @@
       "lat": 13.4208,
       "lng": -6.29167,
       "location": "Mali, Africa",
-      "condition": "Building in Mali",
-      "summary": "Stade Amari Daou — Building in Mali.",
+      "condition": "Stadium in Ségou, Mali",
+      "summary": "Stade Amari Daou — Stadium in Ségou, Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Amary_Daou",
       "notability": 25
     },
@@ -413,8 +409,8 @@
       "lat": 11.3136,
       "lng": -5.69944,
       "location": "Mali, Africa",
-      "condition": "Building in Mali",
-      "summary": "Stade Babemba Traoré — Building in Mali.",
+      "condition": "Sports venue in Sikasso, Mali",
+      "summary": "Stade Babemba Traoré — Sports venue in Sikasso, Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Babemba_Traoré",
       "notability": 25
     },
@@ -596,8 +592,8 @@
       "lat": 12.65445,
       "lng": -7.99886,
       "location": "Mali, Africa",
-      "condition": "Building in Mali",
-      "summary": "Ouezzin-Coulibaly Stadium — Building in Mali.",
+      "condition": "Football stadium in Bamako, Mali",
+      "summary": "Ouezzin-Coulibaly Stadium — Football stadium in Bamako, Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ouezzin-Coulibaly_Stadium",
       "notability": 16
     },
@@ -716,7 +712,7 @@
       "lat": 15.344444,
       "lng": -4.195833,
       "location": "Mali, Africa",
-      "condition": "Lake",
+      "condition": "Lake in Mali",
       "summary": "Lake Débo — Lake in Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Débo",
       "notability": 47
@@ -756,8 +752,8 @@
       "lat": 15.822778,
       "lng": -1.297222,
       "location": "Mali, Africa",
-      "condition": "Lake",
-      "summary": "Lake Gossi — Lake in Mali.",
+      "condition": "Body of water near Gossi in the Cercle of Gourma-Rharous in the Tombouctou Region of Mali",
+      "summary": "Lake Gossi — Body of water near Gossi in the Cercle of Gourma-Rharous in the Tombouctou Region of Mali.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Gossi",
       "notability": 17
     },

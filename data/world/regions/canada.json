@@ -167,16 +167,16 @@
     {
       "id": "canada-burgess-shale",
       "name": "Burgess Shale",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 51.4333,
       "lng": -116.467,
       "location": "Canada, North America",
@@ -326,24 +326,24 @@
       "lat": 45.424722,
       "lng": -75.699444,
       "location": "Canada, North America",
-      "condition": "Site of the Canadian Parliament buildings, in Ottawa, Ontario, Canada",
-      "summary": "Parliament Hill — Site of the Canadian Parliament buildings, in Ottawa, Ontario, Canada.",
+      "condition": "Home of the Canadian Parliament in Ottawa",
+      "summary": "Parliament Hill — Home of the Canadian Parliament in Ottawa, Canada.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parliament_Hill",
       "notability": 59
     },
     {
       "id": "canada-pimachiowin-aki",
       "name": "Pimachiowin Aki",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 51.0,
       "lng": -95.0,
       "location": "Canada, North America",
@@ -441,7 +441,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 43.155556,
       "lng": -79.19375,

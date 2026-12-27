@@ -108,8 +108,8 @@
       "id": "cuba-san-l-zaro-tower",
       "name": "San Lázaro Tower",
       "aliases": "Torreón de San Lázaro",
-      "built": 1665,
-      "yearDisplay": "1665",
+      "built": 1781,
+      "yearDisplay": "1781",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -295,7 +295,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 23.10438,
       "lng": -82.41562,
@@ -417,9 +419,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 22.946072,
       "lng": -82.391069,
@@ -713,9 +713,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 23.134944,
       "lng": -82.347186,
@@ -754,7 +752,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 23.1321,
       "lng": -82.361,
@@ -814,6 +814,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -914,7 +915,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 20.035895,
       "lng": -75.840726,
@@ -967,21 +970,21 @@
     {
       "id": "cuba-vi-ales-valley",
       "name": "Viñales Valley",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 22.616667,
       "lng": -83.716667,
       "location": "Cuba, North America",
-      "condition": "UNESCO World Heritage Site · Valley",
-      "summary": "Viñales Valley — UNESCO World Heritage Site · Valley in Cuba.",
+      "condition": "UNESCO World Heritage Site · Karstic depression in Cuba",
+      "summary": "Viñales Valley — UNESCO World Heritage Site · Karstic depression in Cuba.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Viñales_Valley",
       "notability": 94
     },
@@ -1209,8 +1212,8 @@
       "lat": 23.140833,
       "lng": -82.356944,
       "location": "Cuba, North America",
-      "condition": "Yacht",
-      "summary": "Granma — Yacht in Cuba.",
+      "condition": "Invasion of Cuba done by a single yacht in the Cuban revolution",
+      "summary": "Granma — Invasion of Cuba done by a single yacht in the Cuban revolution.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Landing_of_the_Granma",
       "notability": 72
     },
@@ -1310,7 +1313,7 @@
       "lat": 20.352222,
       "lng": -74.573889,
       "location": "Cuba, North America",
-      "condition": "Mountain",
+      "condition": "Mountain in Cuba",
       "summary": "El Yunque, Cuba — Mountain in Cuba.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Yunque_(Cuba)",
       "notability": 30
@@ -1678,8 +1681,8 @@
       "lat": 23.120667,
       "lng": -82.387333,
       "location": "Cuba, North America",
-      "condition": "Building in Havana, Cuba",
-      "summary": "Palace of the Revolution — Building in Havana, Cuba.",
+      "condition": "House of the Cuban government",
+      "summary": "Palace of the Revolution — House of the Cuban government in Cuba.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Revolution",
       "notability": 43
     },
@@ -1733,8 +1736,8 @@
       "lat": 23.122078,
       "lng": -82.386444,
       "location": "Cuba, North America",
-      "condition": "Building in Havana, Cuba",
-      "summary": "José Martí Memorial — Building in Havana, Cuba.",
+      "condition": "Memorial to José Martí, a national hero of Cuba",
+      "summary": "José Martí Memorial — Memorial to José Martí, a national hero of Cuba.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/José_Martí_Memorial",
       "notability": 38
     },
@@ -1870,8 +1873,8 @@
       "lat": 23.125522,
       "lng": -82.388192,
       "location": "Cuba, North America",
-      "condition": "Notable landmark",
-      "summary": "National Theater of Cuba — Notable landmark in Cuba.",
+      "condition": "Theatre building in Havana, Cuba, on Plaza de la Revolución",
+      "summary": "National Theater of Cuba — Theatre building in Havana, Cuba, on Plaza de la Revolución.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Theatre_of_Cuba",
       "notability": 28
     },
@@ -1971,8 +1974,8 @@
       "lat": 23.131944,
       "lng": -82.400278,
       "location": "Cuba, North America",
-      "condition": "Urban park",
-      "summary": "John Lennon Park — Urban park in Cuba.",
+      "condition": "Public square in Havana, Cuba",
+      "summary": "John Lennon Park — Public square in Havana, Cuba.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Lennon_Park",
       "notability": 38
     },

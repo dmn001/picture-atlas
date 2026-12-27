@@ -626,16 +626,16 @@
     {
       "id": "argentina-vald-s-peninsula",
       "name": "Valdés Peninsula",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -42.5,
       "lng": -63.933333,
       "location": "Argentina, South America",
@@ -693,9 +693,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -34.922883,
       "lng": -57.956317,
@@ -1448,7 +1446,7 @@
       "lat": -33.717129,
       "lng": -69.864514,
       "location": "Argentina, South America",
-      "condition": "Mountain",
+      "condition": "Mountain in Argentina",
       "summary": "Marmolejo — Mountain in Argentina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marmolejo",
       "notability": 45
@@ -1688,8 +1686,8 @@
       "lat": -49.292778,
       "lng": -73.098333,
       "location": "Argentina, South America",
-      "condition": "Mountain",
-      "summary": "Torre Egger — Mountain in Argentina.",
+      "condition": "Mountain in Argentina and Chile",
+      "summary": "Torre Egger — Mountain in Argentina and Chile.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Torre_Egger",
       "notability": 45
     },

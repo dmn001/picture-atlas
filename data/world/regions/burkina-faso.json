@@ -171,9 +171,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 12.366311,
       "lng": -1.522877,
@@ -314,8 +312,8 @@
       "lat": 12.2481,
       "lng": -2.36667,
       "location": "Burkina Faso, Africa",
-      "condition": "Building in Burkina Faso",
-      "summary": "Stade Balibiè — Building in Burkina Faso.",
+      "condition": "Multi-use stadium in Koudougou, Burkina Faso",
+      "summary": "Stade Balibiè — Multi-use stadium in Koudougou, Burkina Faso.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Balibiè",
       "notability": 15
     },
@@ -334,8 +332,8 @@
       "lat": 10.651944,
       "lng": -4.745833,
       "location": "Burkina Faso, Africa",
-      "condition": "Building in Burkina Faso",
-      "summary": "Stade Banfora — Building in Burkina Faso.",
+      "condition": "Multi-use stadium in Banfora, Burkina Faso",
+      "summary": "Stade Banfora — Multi-use stadium in Banfora, Burkina Faso.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Banfora",
       "notability": 16
     },
@@ -374,7 +372,7 @@
       "lat": 11.181944,
       "lng": -4.296944,
       "location": "Burkina Faso, Africa",
-      "condition": "Stadium",
+      "condition": "Stadium in Burkina Faso",
       "summary": "Stade Wobi Bobo-Dioulasso — Stadium in Burkina Faso.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Wobi_Bobo-Dioulasso",
       "notability": 21
@@ -631,8 +629,8 @@
       "lat": 10.841944,
       "lng": -3.145833,
       "location": "Burkina Faso, Africa",
-      "condition": "Notable landmark",
-      "summary": "Bontioli Reserve — Notable landmark in Burkina Faso.",
+      "condition": "Country's wildlife sanctuaries with high biodiversity",
+      "summary": "Bontioli Reserve — Country's wildlife sanctuaries with high biodiversity in Burkina Faso.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bontioli_Reserve",
       "notability": 15
     },
@@ -732,8 +730,8 @@
       "lat": 11.138889,
       "lng": 0.634444,
       "location": "Burkina Faso, Africa",
-      "condition": "Lake",
-      "summary": "Lake Kompienga — Lake in Burkina Faso.",
+      "condition": "Reservoir lake in Kompienga Province in southeastern Burkina Faso",
+      "summary": "Lake Kompienga — Reservoir lake in Kompienga Province in southeastern Burkina Faso.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kompienga",
       "notability": 26
     },

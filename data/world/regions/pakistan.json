@@ -580,7 +580,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 32.723611,
       "lng": 72.951667,
@@ -598,7 +600,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 32.653056,
       "lng": 73.01,
@@ -662,8 +666,8 @@
         "attraction"
       ],
       "era": "ancient",
-      "lat": 29.2125,
-      "lng": 67.670833,
+      "lat": 29.38333,
+      "lng": 67.61667,
       "location": "Pakistan, Asia",
       "condition": "Neolithic archaeological site in Balochistan, Pakistan",
       "summary": "Mehrgarh — Neolithic archaeological site in Balochistan, Pakistan.",
@@ -841,13 +845,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 31.6209,
       "lng": 74.2947,
       "location": "Pakistan, Asia",
-      "condition": "Monument",
-      "summary": "Tomb of Nur Jahan — Monument in Pakistan.",
+      "condition": "Mausoleum in Lahore, Pakistan",
+      "summary": "Tomb of Nur Jahan — Mausoleum in Lahore, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Nur_Jahan",
       "notability": 48
     },
@@ -1147,7 +1153,7 @@
       "lat": 35.759167,
       "lng": 76.615833,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Pakistan",
       "summary": "Gasherbrum IV — Mountain in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gasherbrum_IV",
       "notability": 71
@@ -1167,8 +1173,8 @@
       "lat": 35.841389,
       "lng": 74.897778,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
-      "summary": "Haramosh Peak — Mountain in Pakistan.",
+      "condition": "Mountain in the Karakoram range in Pakistan",
+      "summary": "Haramosh Peak — Mountain in the Karakoram range in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Haramosh_Peak",
       "notability": 46
     },
@@ -1207,7 +1213,7 @@
       "lat": 35.418333,
       "lng": 76.551667,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Pakistan",
       "summary": "K6 — Mountain in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/K6_(mountain)",
       "notability": 45
@@ -1227,7 +1233,7 @@
       "lat": 36.205,
       "lng": 75.418333,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Pakistan",
       "summary": "Kanjut Sar — Mountain in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kanjut_Sar",
       "notability": 51
@@ -1328,8 +1334,8 @@
       "lat": 36.348056,
       "lng": 75.023056,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
-      "summary": "Lupghar Sar — Mountain in Pakistan.",
+      "condition": "Mountain in Karakoram, Pakistan",
+      "summary": "Lupghar Sar — Mountain in Karakoram, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lupghar_Sar",
       "notability": 44
     },
@@ -1388,8 +1394,8 @@
       "lat": 35.828333,
       "lng": 76.360833,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
-      "summary": "Muztagh Tower — Mountain in Pakistan.",
+      "condition": "Mountain in Pakistan and China",
+      "summary": "Muztagh Tower — Mountain in Pakistan and China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Muztagh_Tower",
       "notability": 59
     },
@@ -1468,7 +1474,7 @@
       "lat": 36.487778,
       "lng": 74.587778,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Pakistan",
       "summary": "Passu Sar — Mountain in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Passu_Sar",
       "notability": 43
@@ -1568,8 +1574,8 @@
       "lat": 35.663611,
       "lng": 76.761389,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
-      "summary": "Sia Kangri — Mountain in Pakistan.",
+      "condition": "Mountain in Karakoram Range",
+      "summary": "Sia Kangri — Mountain in Karakoram Range, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sia_Kangri",
       "notability": 49
     },
@@ -1608,8 +1614,8 @@
       "lat": 36.057319,
       "lng": 74.957983,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
-      "summary": "Spantik — Mountain in Pakistan.",
+      "condition": "Mountain in Gilgit-Baltistan",
+      "summary": "Spantik — Mountain in Gilgit-Baltistan, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spantik",
       "notability": 47
     },
@@ -1688,7 +1694,7 @@
       "lat": 36.2875,
       "lng": 75.086111,
       "location": "Pakistan, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Pakistan",
       "summary": "Trivor — Mountain in Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trivor",
       "notability": 45
@@ -1804,8 +1810,8 @@
       "lat": 31.5925,
       "lng": 74.30944,
       "location": "Pakistan, Asia",
-      "condition": "Architectural structure",
-      "summary": "Minar-e-Pakistan — Architectural structure in Pakistan.",
+      "condition": "Monument in Lahore, Pakistan",
+      "summary": "Minar-e-Pakistan — Monument in Lahore, Pakistan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Minar-e-Pakistan",
       "notability": 65
     },

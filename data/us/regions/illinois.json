@@ -153,9 +153,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 38.7606,
       "lng": -90.1764,
@@ -335,9 +333,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 41.887222,
       "lng": -87.617222,
@@ -356,7 +352,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -398,9 +393,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 41.888389,
       "lng": -87.796806,
@@ -578,8 +571,8 @@
       "name": "Home Insurance Building",
       "built": 1885,
       "yearDisplay": "1885",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1931,
+      "status": "gone",
       "category": "engineering",
       "themes": [
         "historic",
@@ -953,8 +946,8 @@
       "lat": 41.880681,
       "lng": -87.634184,
       "location": "Illinois, Midwest",
-      "condition": "Architectural structure",
-      "summary": "Franklin Center (Chicago) — Architectural structure in Illinois.",
+      "condition": "Office skyscraper in Chicago, Illinois",
+      "summary": "Franklin Center (Chicago) — Office skyscraper in Chicago, Illinois.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Franklin_Center_(Chicago)",
       "notability": 61
     },

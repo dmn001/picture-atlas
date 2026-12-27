@@ -751,7 +751,7 @@
       "lat": 28.53806,
       "lng": 84.135,
       "location": "Nepal, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Nepal",
       "summary": "Annapurna II — Mountain in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Annapurna_II",
       "notability": 58
@@ -911,7 +911,7 @@
       "lat": 27.775833,
       "lng": 86.98,
       "location": "Nepal, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Nepal",
       "summary": "Chamlang — Mountain in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chamlang",
       "notability": 49
@@ -931,8 +931,8 @@
       "lat": 27.92,
       "lng": 86.766111,
       "location": "Nepal, Asia",
-      "condition": "Mountain",
-      "summary": "Cholatse — Mountain in Nepal.",
+      "condition": "Mountain in Khumbu, Nepal",
+      "summary": "Cholatse — Mountain in Khumbu, Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cholatse",
       "notability": 37
     },
@@ -951,7 +951,7 @@
       "lat": 28.19008,
       "lng": 83.95924,
       "location": "Nepal, Asia",
-      "condition": "Waterfall",
+      "condition": "Waterfall in Nepal",
       "summary": "Davis Falls — Waterfall in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Davis_Falls",
       "notability": 40
@@ -991,7 +991,7 @@
       "lat": 28.604722,
       "lng": 83.964167,
       "location": "Nepal, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Nepal",
       "summary": "Gangapurna — Mountain in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gangapurna",
       "notability": 43
@@ -1072,7 +1072,7 @@
       "lat": 28.436111,
       "lng": 84.639444,
       "location": "Nepal, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Nepal",
       "summary": "Himalchuli — Mountain in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Himalchuli",
       "notability": 62
@@ -1194,7 +1194,7 @@
       "lat": 27.7833,
       "lng": 86.8167,
       "location": "Nepal, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Nepal",
       "summary": "Kangtega — Mountain in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kangtega",
       "notability": 45
@@ -1295,7 +1295,7 @@
       "lat": 28.495,
       "lng": 83.949167,
       "location": "Nepal, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Nepal",
       "summary": "Machhapuchhre — Mountain in Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Machapuchare",
       "notability": 78
@@ -1695,8 +1695,8 @@
       "lat": 28.683333,
       "lng": 83.856667,
       "location": "Nepal, Asia",
-      "condition": "Lake",
-      "summary": "Tilicho Lake — Lake in Nepal.",
+      "condition": "Glacial lake in the Manang district of Nepal",
+      "summary": "Tilicho Lake — Glacial lake in the Manang district of Nepal.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tilicho_Lake",
       "notability": 57
     },

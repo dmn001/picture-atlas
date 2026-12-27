@@ -90,7 +90,7 @@
       "era": "industrial",
       "lat": 39.14671,
       "lng": 117.18887,
-      "condition": "Architectural structure in Tianjin, China",
+      "condition": "Catholic church in China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Victory_Church,_Tianjin",
       "notability": 31,
       "themes": [
@@ -98,7 +98,7 @@
       ],
       "aliases": "Our Lady of Victory Church, Tianjin",
       "location": "Tianjin, North China",
-      "summary": "Wang Hai Lou Catholic Church — Architectural structure in Tianjin, China."
+      "summary": "Wang Hai Lou Catholic Church — Catholic church in Tianjin, China."
     },
     {
       "id": "tianjin-zhang-garden",
@@ -304,13 +304,13 @@
       "era": "modern",
       "lat": 39.021381,
       "lng": 117.698461,
-      "condition": "Building in Tianjin, People's Republic of China",
+      "condition": "Supertall skyscraper in Tianjin, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianjin_CTF_Finance_Centre",
       "notability": 51,
       "themes": [],
       "aliases": "Tianjin CTF Finance Centre",
       "location": "Tianjin, North China",
-      "summary": "Tianjin Chow Tai Fook Binhai Center — Building in Tianjin, People's Republic of China."
+      "summary": "Tianjin Chow Tai Fook Binhai Center — Supertall skyscraper in Tianjin, China."
     },
     {
       "id": "tianjin-goldin-finance-117",

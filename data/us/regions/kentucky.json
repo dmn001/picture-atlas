@@ -156,8 +156,8 @@
       "lat": 38.2549,
       "lng": -85.7572,
       "location": "Kentucky, South",
-      "condition": "Building in Kentucky, United States",
-      "summary": "AEGON Center — Building in Kentucky, United States.",
+      "condition": "Skyscraper in Downtown Louisville, Kentucky",
+      "summary": "AEGON Center — Skyscraper in Downtown Louisville, Kentucky.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/400_West_Market",
       "notability": 37
     },
@@ -256,8 +256,8 @@
       "lat": 38.187222,
       "lng": -84.873611,
       "location": "Kentucky, South",
-      "condition": "Building in Kentucky, United States",
-      "summary": "Kentucky Governor's Mansion — Building in Kentucky, United States.",
+      "condition": "Historic house in Kentucky, United States",
+      "summary": "Kentucky Governor's Mansion — Historic house in Kentucky, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kentucky_Governor's_Mansion",
       "notability": 40
     },
@@ -369,7 +369,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 39.100833,
       "lng": -84.496944,

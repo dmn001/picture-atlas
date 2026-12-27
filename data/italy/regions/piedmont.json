@@ -670,14 +670,14 @@
       "era": "industrial",
       "lat": 45.048611,
       "lng": 7.682222,
-      "condition": "Architectural structure in Piedmont, Italy",
+      "condition": "Exhibition hall in Turin, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Torino_Esposizioni",
       "notability": 43,
       "themes": [
         "historic"
       ],
       "location": "Piedmont, Northwest Italy",
-      "summary": "Torino Esposizioni — Architectural structure in Piedmont, Italy."
+      "summary": "Torino Esposizioni — Exhibition hall in Turin, Piedmont, Italy."
     },
     {
       "id": "piedmont-colletto-fava",
@@ -1016,14 +1016,14 @@
       "era": "modern",
       "lat": 45.0275,
       "lng": 7.660833,
-      "condition": "Building in Turin, Piedmont, Italy",
+      "condition": "Sports venue in Turin, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oval_Lingotto",
       "notability": 41,
       "themes": [
         "attraction"
       ],
       "location": "Piedmont, Northwest Italy",
-      "summary": "Oval Lingotto — Building in Turin, Piedmont, Italy."
+      "summary": "Oval Lingotto — Sports venue in Turin, Piedmont, Italy."
     },
     {
       "id": "piedmont-juventus-stadium",

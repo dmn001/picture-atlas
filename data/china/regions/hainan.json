@@ -48,14 +48,12 @@
       "era": "modern",
       "lat": 18.304336,
       "lng": 109.206161,
-      "condition": "Building in Sanya, Hainan, China",
+      "condition": "Buddhist temple located in Sanya, Hainan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Sanya)",
       "notability": 30,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Hainan, South Central China",
-      "summary": "Nanshan Temple — Building in Sanya, Hainan, China."
+      "summary": "Nanshan Temple — Buddhist temple located in Sanya, Hainan."
     },
     {
       "id": "hainan-sanya-street-circuit",
@@ -88,7 +86,7 @@
       "era": "industrial",
       "lat": 20.01,
       "lng": 110.355278,
-      "condition": "Buildings in Haikou, Hainan, China",
+      "condition": "Chinese Temple",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_the_Five_Lords",
       "notability": 33,
       "themes": [
@@ -96,7 +94,7 @@
       ],
       "aliases": "Temple of the Five Lords",
       "location": "Hainan, South Central China",
-      "summary": "Temple of Five Lords — Buildings in Haikou, Hainan, China."
+      "summary": "Temple of Five Lords — Chinese Temple in Hainan."
     },
     {
       "id": "hainan-tianya-haijiao",

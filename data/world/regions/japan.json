@@ -224,8 +224,8 @@
       "lat": 34.980556,
       "lng": 135.747778,
       "location": "Japan, Asia",
-      "condition": "Building in Kyoto Prefecture, Japan",
-      "summary": "Tō-ji Temple — Building in Kyoto Prefecture, Japan.",
+      "condition": "Shingon Buddhist temple in Kyoto, Japan",
+      "summary": "Tō-ji Temple — Shingon Buddhist temple in Kyoto, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tō-ji",
       "notability": 72
     },
@@ -702,8 +702,8 @@
       "lat": 34.40275,
       "lng": 132.459028,
       "location": "Japan, Asia",
-      "condition": "Castle",
-      "summary": "Hiroshima Castle — Castle in Japan.",
+      "condition": "Fortress in Japan",
+      "summary": "Hiroshima Castle — Fortress in Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hiroshima_Castle",
       "notability": 72
     },
@@ -723,8 +723,8 @@
       "lat": 32.806064,
       "lng": 130.705972,
       "location": "Japan, Asia",
-      "condition": "Castle",
-      "summary": "Kumamoto Castle — Castle in Japan.",
+      "condition": "Castle in Kumamoto, Japan",
+      "summary": "Kumamoto Castle — Castle in Kumamoto, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kumamoto_Castle",
       "notability": 78
     },
@@ -764,8 +764,8 @@
       "lat": 35.276389,
       "lng": 136.251667,
       "location": "Japan, Asia",
-      "condition": "Castle",
-      "summary": "Hikone Castle — Castle in Japan.",
+      "condition": "Japanese Edo-period castle",
+      "summary": "Hikone Castle — Japanese Edo-period castle in Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hikone_Castle",
       "notability": 68
     },
@@ -983,16 +983,16 @@
       "id": "japan-ogasawara-archipelago",
       "name": "Ogasawara Archipelago",
       "aliases": "Ogasawara Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 27.0,
       "lng": 142.16667,
       "location": "Japan, Asia",
@@ -1066,16 +1066,16 @@
     {
       "id": "japan-shirakami-sanchi",
       "name": "Shirakami-Sanchi",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 40.47,
       "lng": 140.13,
       "location": "Japan, Asia",
@@ -1087,16 +1087,16 @@
     {
       "id": "japan-shiretoko-peninsula",
       "name": "Shiretoko Peninsula",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 44.05,
       "lng": 145.1,
       "location": "Japan, Asia",
@@ -1150,16 +1150,16 @@
     {
       "id": "japan-yakushima",
       "name": "Yakushima",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 30.358611,
       "lng": 130.528611,
       "location": "Japan, Asia",
@@ -1409,8 +1409,8 @@
       "lat": 35.009583,
       "lng": 135.666389,
       "location": "Japan, Asia",
-      "condition": "Human settlement in Japan",
-      "summary": "Arashiyama — Human settlement in Japan.",
+      "condition": "District of Kyoto, Japan",
+      "summary": "Arashiyama — District of Kyoto, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arashiyama",
       "notability": 74
     },
@@ -1908,8 +1908,8 @@
       "lat": 35.68951,
       "lng": 139.69171,
       "location": "Japan, Asia",
-      "condition": "Building in Nishi-Shinjuku, Tokyo, Japan",
-      "summary": "Tokyo Metropolitan Government Building — Building in Nishi-Shinjuku, Tokyo, Japan.",
+      "condition": "Seat of the Tokyo Metropolitan Government",
+      "summary": "Tokyo Metropolitan Government Building — Seat of the Tokyo Metropolitan Government in Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tokyo_Metropolitan_Government_Building",
       "notability": 65
     },
@@ -2067,8 +2067,8 @@
       "lat": 35.691667,
       "lng": 139.696944,
       "location": "Japan, Asia",
-      "condition": "Building in Tokyo, Japan",
-      "summary": "Mode Gakuen Cocoon Tower — Building in Tokyo, Japan.",
+      "condition": "Skyscraper located in Tokyo",
+      "summary": "Mode Gakuen Cocoon Tower — Skyscraper located in Tokyo, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mode_Gakuen_Cocoon_Tower",
       "notability": 114
     },

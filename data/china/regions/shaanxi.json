@@ -117,8 +117,8 @@
       "lat": 34.219769,
       "lng": 108.959335,
       "location": "Shaanxi, Northwest China",
-      "condition": "Pagoda in Shaanxi",
-      "summary": "Giant Wild Goose Pagoda — Pagoda in Shaanxi.",
+      "condition": "Tang-dynasty Buddhist pagoda in Xi'an, China",
+      "summary": "Giant Wild Goose Pagoda — Tang-dynasty Buddhist pagoda in Xi'an, Shaanxi, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda",
       "notability": 77
     },
@@ -133,14 +133,14 @@
       "era": "medieval",
       "lat": 34.21912,
       "lng": 108.95946,
-      "condition": "Building in Shaanxi, China",
+      "condition": "Notable Buddhist temple in Xi'an, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Daci'en_Temple",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Shaanxi, Northwest China",
-      "summary": "Daci'en Temple — Building in Shaanxi, China."
+      "summary": "Daci'en Temple — Notable Buddhist temple in Xi'an, Shaanxi, China."
     },
     {
       "id": "shaanxi-guangren-temple",
@@ -296,14 +296,14 @@
       "era": "industrial",
       "lat": 34.228467,
       "lng": 108.938753,
-      "condition": "Building in Xi'an, Shaanxi, China",
+      "condition": "Notable Buddhist temple in Xi'an, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Daxingshan_Temple",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Shaanxi, Northwest China",
-      "summary": "Daxingshan Temple — Building in Xi'an, Shaanxi, China."
+      "summary": "Daxingshan Temple — Notable Buddhist temple in Xi'an, Shaanxi, China."
     },
     {
       "id": "shaanxi-drum-tower-of-xi-an",
@@ -722,14 +722,14 @@
       "era": "industrial",
       "lat": 34.125,
       "lng": 108.887778,
-      "condition": "Building in Shaanxi, China",
+      "condition": "Buddhist temple in Shaanxi, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiangji_Temple_(Shaanxi)",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Shaanxi, Northwest China",
-      "summary": "Xiangji Temple — Building in Shaanxi, China."
+      "summary": "Xiangji Temple — Buddhist temple in Shaanxi, China."
     },
     {
       "id": "shaanxi-xianyang",
@@ -782,14 +782,14 @@
       "era": "medieval",
       "lat": 34.091389,
       "lng": 109.033889,
-      "condition": "Building in Xi'an, Shaanxi, China",
+      "condition": "Buddhist temple in Xi'an, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xingjiao_Temple",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Shaanxi, Northwest China",
-      "summary": "Xingjiao Temple — Building in Xi'an, Shaanxi, China."
+      "summary": "Xingjiao Temple — Buddhist temple in Xi'an, Shaanxi, China."
     },
     {
       "id": "shaanxi-yueyang-qin",

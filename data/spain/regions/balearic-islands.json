@@ -233,7 +233,7 @@
       "era": "medieval",
       "lat": 39.152591,
       "lng": 2.931742,
-      "condition": "Cultural property in Palma de Mallorca, Balearic Islands, Spain",
+      "condition": "Castle on Cabrera, one of the Balearic Islands in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Cabrera",
       "notability": 30,
       "themes": [
@@ -241,7 +241,7 @@
       ],
       "aliases": "Castle of Cabrera",
       "location": "Balearic Islands, Spanish Islands",
-      "summary": "Castell de Cabrera — Cultural property in Palma de Mallorca, Balearic Islands, Spain."
+      "summary": "Castell de Cabrera — Castle on Cabrera, one of the Balearic Islands in Spain."
     },
     {
       "id": "balearic-islands-castle-of-santa-gueda",
@@ -319,7 +319,9 @@
       "condition": "Lighthouse in the Balearic Islands, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Formentor_Lighthouse",
       "notability": 31,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "Formentor Lighthouse",
       "location": "Balearic Islands, Spanish Islands",
       "summary": "Far de Formentor — Lighthouse in the Balearic Islands, Spain."
@@ -335,7 +337,7 @@
       "era": "medieval",
       "lat": 39.5675,
       "lng": 2.64722,
-      "condition": "Cultural property in Palma de Mallorca, Balearic Islands, Spain",
+      "condition": "Alcazar palace in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_La_Almudaina",
       "notability": 51,
       "themes": [
@@ -343,7 +345,7 @@
         "attraction"
       ],
       "location": "Balearic Islands, Spanish Islands",
-      "summary": "Royal Palace of La Almudaina — Cultural property in Palma de Mallorca, Balearic Islands, Spain."
+      "summary": "Royal Palace of La Almudaina — Alcazar palace in the Balearic Islands, Spain."
     },
     {
       "id": "balearic-islands-sanisera",

@@ -210,9 +210,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 22.0493,
       "lng": -159.336,
@@ -276,23 +274,24 @@
       "lat": 19.639006,
       "lng": -155.997586,
       "location": "Hawaii, West",
-      "condition": "Historic building in Hawaii County, Hawaii",
-      "summary": "Kamakahonu — Historic building in Hawaii County, Hawaii.",
+      "condition": "Historic Place in Hawaii County, Hawaii",
+      "summary": "Kamakahonu — Historic Place in Hawaii County, Hawaii.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kamakahonu",
       "notability": 41
     },
     {
       "id": "hawaii-n-pali-coast-state-park",
       "name": "Nā Pali Coast State Park",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "natural",
       "themes": [
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 22.183333,
       "lng": -159.641667,
       "location": "Hawaii, West",

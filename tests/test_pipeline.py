@@ -457,6 +457,21 @@ class ServedExtrasTest(unittest.TestCase):
         france = client.get("/api/atlas/world/region/france").get_json()["landmarks"]
         self.assertEqual(next(place for place in france if place["name"] == "Eiffel Tower")["yearDisplay"], "1889")
 
+    def test_better_texts_and_types_are_in_the_atlas(self) -> None:
+        fixes = json.loads(Path("data/place-fixes.json").read_text(encoding="utf-8"))
+        client, seen = app.test_client(), 0
+        for slug in ("ecuador", "united-states-of-america", "italy", "japan"):
+            for place in client.get(f"/api/atlas/world/region/{slug}").get_json()["landmarks"]:
+                fix = fixes.get(article_of(place.get("wikipediaUrl")), {})
+                seen += bool(fix)
+                for key in ("category", "themes", "status", "ruinedYear"):
+                    self.assertEqual(place[key], fix.get(key, place[key]), place["name"])
+                self.assertEqual(place["condition"], fix.get("text", place["condition"]), place["name"])
+        self.assertGreater(seen, 30)
+        islands = client.get("/api/atlas/world/region/ecuador").get_json()["landmarks"]
+        galapagos = next(place for place in islands if place["name"] == "Galapagos Islands")
+        self.assertEqual((galapagos["category"], galapagos["yearDisplay"]), ("natural", "Natural Icon"))
+
     def test_every_landmark_era_has_a_filter(self) -> None:
         for atlas in ("world", "us", "uk", *SPLIT_ATLASES):
             files = list(get_regions_dir(atlas).glob("*.json"))

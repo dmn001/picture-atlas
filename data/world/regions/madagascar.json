@@ -229,8 +229,8 @@
       "lat": -18.14685,
       "lng": 49.386108,
       "location": "Madagascar, Africa",
-      "condition": "Building in Madagascar",
-      "summary": "Barikadimy Stadium — Building in Madagascar.",
+      "condition": "Sports venue in Toamasina, Madagascar",
+      "summary": "Barikadimy Stadium — Sports venue in Toamasina, Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barikadimy_Stadium",
       "notability": 27
     },
@@ -285,7 +285,7 @@
       "lat": -22.8,
       "lng": 47.833333,
       "location": "Madagascar, Africa",
-      "condition": "Canal",
+      "condition": "Canal in Madagascar",
       "summary": "Canal des Pangalanes — Canal in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Canal_des_Pangalanes",
       "notability": 41
@@ -429,9 +429,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -19.87062,
       "lng": 47.03498,
@@ -476,24 +474,24 @@
       "lat": -15.7178,
       "lng": 46.3158,
       "location": "Madagascar, Africa",
-      "condition": "Building in Madagascar",
-      "summary": "Rabemananjara Stadium — Building in Madagascar.",
+      "condition": "Sports venue in Mahajanga, Madagascar",
+      "summary": "Rabemananjara Stadium — Sports venue in Mahajanga, Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rabemananjara_Stadium",
       "notability": 25
     },
     {
       "id": "madagascar-rainforests-of-the-atsinanana",
       "name": "Rainforests of the Atsinanana",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -14.459722,
       "lng": 49.7025,
       "location": "Madagascar, Africa",
@@ -555,8 +553,8 @@
       "lat": -18.933333,
       "lng": 47.516667,
       "location": "Madagascar, Africa",
-      "condition": "Building in Madagascar",
-      "summary": "Stade Olympique l'Emyrne — Building in Madagascar.",
+      "condition": "Sports venue in Antananarivo, Madagascar",
+      "summary": "Stade Olympique l'Emyrne — Sports venue in Antananarivo, Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Olympique_l'Emyrne",
       "notability": 22
     },
@@ -569,9 +567,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -18.905249,
       "lng": 47.523763,
@@ -632,8 +628,8 @@
       "lat": -21.4584,
       "lng": 47.0762,
       "location": "Madagascar, Africa",
-      "condition": "Building in Madagascar",
-      "summary": "Holy Name of Jesus Cathedral, Fianarantsoa — Building in Madagascar.",
+      "condition": "Catholic cathedral in Madagascar",
+      "summary": "Holy Name of Jesus Cathedral, Fianarantsoa — Catholic cathedral in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Name_of_Jesus_Cathedral,_Fianarantsoa",
       "notability": 23
     },
@@ -673,8 +669,8 @@
       "lat": -18.917852,
       "lng": 47.530654,
       "location": "Madagascar, Africa",
-      "condition": "Building in Madagascar",
-      "summary": "Immaculate Conception Cathedral, Antananarivo — Building in Madagascar.",
+      "condition": "Religious building",
+      "summary": "Immaculate Conception Cathedral, Antananarivo — Religious building in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Antananarivo",
       "notability": 30
     },
@@ -854,8 +850,8 @@
       "lat": -21.852,
       "lng": 46.8427,
       "location": "Madagascar, Africa",
-      "condition": "Notable landmark",
-      "summary": "Anja Community Reserve — Notable landmark in Madagascar.",
+      "condition": "Woodland area and freshwater lake, situated at the base a large cliff",
+      "summary": "Anja Community Reserve — Woodland area and freshwater lake, situated at the base a large cliff in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Anja_Community_Reserve",
       "notability": 26
     },
@@ -875,8 +871,8 @@
       "lat": -14.3,
       "lng": 48.666667,
       "location": "Madagascar, Africa",
-      "condition": "Mountain",
-      "summary": "Ankaizina Field — Mountain in Madagascar.",
+      "condition": "Volcanic field in Madagascar",
+      "summary": "Ankaizina Field — Volcanic field in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ankaizina_volcanic_field",
       "notability": 23
     },
@@ -1076,7 +1072,7 @@
       "lat": -21.916667,
       "lng": 43.666667,
       "location": "Madagascar, Africa",
-      "condition": "Lake",
+      "condition": "Lake in Madagascar",
       "summary": "Lake Ihotry — Lake in Madagascar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Ihotry",
       "notability": 36
@@ -1176,8 +1172,8 @@
       "lat": -19.929,
       "lng": 46.9247,
       "location": "Madagascar, Africa",
-      "condition": "Lake",
-      "summary": "Lake Tritriva — Lake in Madagascar.",
+      "condition": "Volcanic lake in southwest-central Madagascar, in the region of Vàkinankàratra",
+      "summary": "Lake Tritriva — Volcanic lake in southwest-central Madagascar, in the region of Vàkinankàratra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Tritriva",
       "notability": 40
     },

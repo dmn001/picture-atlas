@@ -275,8 +275,8 @@
       "lat": 32.779722,
       "lng": -96.808333,
       "location": "Texas, South",
-      "condition": "Building in Dallas, Texas, United States",
-      "summary": "Texas School Book Depository — Building in Dallas, Texas, United States.",
+      "condition": "Seven-floor building facing Dealey Plaza in Dallas, Texas",
+      "summary": "Texas School Book Depository — Seven-floor building facing Dealey Plaza in Dallas, Texas.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Texas_School_Book_Depository",
       "notability": 61
     },
@@ -355,8 +355,8 @@
         "attraction"
       ],
       "era": "industrial",
-      "lat": 29.755833,
-      "lng": -95.089444,
+      "lat": 29.31472,
+      "lng": -94.79556,
       "location": "Texas, South",
       "condition": "1912 New York-class battleship",
       "summary": "USS Texas — 1912 New York-class battleship in Texas.",
@@ -378,8 +378,8 @@
       "lat": 30.27267,
       "lng": -97.743134,
       "location": "Texas, South",
-      "condition": "Building in Austin, Travis County, Texas, USA",
-      "summary": "Texas Governor's Mansion — Building in Austin, Travis County, Texas, USA.",
+      "condition": "Historic house in Texas, United States",
+      "summary": "Texas Governor's Mansion — Historic house in Texas, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Texas_Governor's_Mansion",
       "notability": 56
     },
@@ -658,8 +658,8 @@
       "lat": 29.7375,
       "lng": -95.396111,
       "location": "Texas, South",
-      "condition": "Building in Houston, Harris County, Texas",
-      "summary": "Rothko Chapel — Building in Houston, Harris County, Texas.",
+      "condition": "Non-denominational chapel in Houston, Texas, founded by John and Dominique de Menil",
+      "summary": "Rothko Chapel — Non-denominational chapel in Houston, Texas, founded by John and Dominique de Menil.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rothko_Chapel",
       "notability": 58
     },
@@ -668,8 +668,8 @@
       "name": "Texas Stadium",
       "built": 1971,
       "yearDisplay": "1971",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2010,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"

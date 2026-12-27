@@ -63,6 +63,26 @@
   ],
   "landmarks": [
     {
+      "id": "palestine-tower-of-jericho",
+      "name": "Tower of Jericho",
+      "built": -8000,
+      "yearDisplay": "c. 8000 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.8708,
+      "lng": 35.4439,
+      "location": "Palestine, Asia",
+      "condition": "Archaeological site in Israel",
+      "summary": "Tower of Jericho — Archaeological site in Israel.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_of_Jericho",
+      "notability": 58
+    },
+    {
       "id": "palestine-mamre",
       "name": "Mamre",
       "built": -2600,
@@ -81,6 +101,134 @@
       "summary": "Mamre — Archaeological site in Israel.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mamre",
       "notability": 48
+    },
+    {
+      "id": "palestine-shechem",
+      "name": "Shechem",
+      "built": -1900,
+      "yearDisplay": "c. 1900 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 32.213611,
+      "lng": 35.281944,
+      "location": "Palestine, Asia",
+      "condition": "Ancient Canaanite and Israelite city in central Samaria in the West Bank",
+      "summary": "Shechem — Ancient Canaanite and Israelite city in central Samaria in the West Bank.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shechem",
+      "notability": 73
+    },
+    {
+      "id": "palestine-temple-mount",
+      "name": "Temple Mount",
+      "built": -957,
+      "yearDisplay": "957 BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 31.777778,
+      "lng": 35.235556,
+      "location": "Palestine, Asia",
+      "condition": "Religious hilltop in the Old City of Jerusalem",
+      "summary": "Temple Mount — Religious hilltop in the Old City of Jerusalem, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_Mount",
+      "notability": 120
+    },
+    {
+      "id": "palestine-temple-in-jerusalem",
+      "name": "Temple in Jerusalem",
+      "built": -950,
+      "yearDisplay": "10th century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 31.777778,
+      "lng": 35.235556,
+      "location": "Palestine, Asia",
+      "condition": "Structures on the Temple Mount in Jerusalem serving as Israelite religious centers",
+      "summary": "Temple in Jerusalem — Structures on the Temple Mount in Jerusalem serving as Israelite religious centers in Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_in_Jerusalem",
+      "notability": 120
+    },
+    {
+      "id": "palestine-samaria",
+      "name": "Samaria",
+      "built": -850,
+      "yearDisplay": "9th century BC",
+      "ruinedYear": 600,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "ancient",
+      "lat": 32.276111,
+      "lng": 35.195,
+      "location": "Palestine, Asia",
+      "condition": "Ancient city in the West Bank, Palestine",
+      "summary": "Samaria — Ancient city in the West Bank, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samaria_(ancient_city)",
+      "notability": 73
+    },
+    {
+      "id": "palestine-hezekiah-s-tunnel",
+      "name": "Hezekiah's Tunnel",
+      "aliases": "Siloam tunnel",
+      "built": -750,
+      "yearDisplay": "8th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.772358,
+      "lng": 35.235673,
+      "location": "Palestine, Asia",
+      "condition": "Ancient underground water tunnel in Jerusalem",
+      "summary": "Hezekiah's Tunnel — Ancient underground water tunnel in Jerusalem, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siloam_tunnel",
+      "notability": 60
+    },
+    {
+      "id": "palestine-pool-of-bethesda",
+      "name": "Pool of Bethesda",
+      "built": -750,
+      "yearDisplay": "8th century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "ancient",
+      "lat": 31.781389,
+      "lng": 35.235833,
+      "location": "Palestine, Asia",
+      "condition": "Reservoir in Jerusalem",
+      "summary": "Pool of Bethesda — Reservoir in Jerusalem, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
+      "notability": 72
     },
     {
       "id": "palestine-tower-of-david",
@@ -123,6 +271,47 @@
       "summary": "Qumran — Archaeological site in the Palestinian Authority, West Bank.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qumran",
       "notability": 92
+    },
+    {
+      "id": "palestine-tomb-of-the-prophets-haggai-zechariah-and-malachi",
+      "name": "Tomb of the Prophets Haggai, Zechariah and Malachi",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.776654,
+      "lng": 35.243138,
+      "location": "Palestine, Asia",
+      "condition": "Ancient burial site in Jerusalem",
+      "summary": "Tomb of the Prophets Haggai, Zechariah and Malachi — Ancient burial site in Jerusalem, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_Prophets",
+      "notability": 44
+    },
+    {
+      "aliases": "Solomon's Stables",
+      "id": "palestine-marwani-mosque",
+      "name": "Marwani Mosque",
+      "built": -50,
+      "yearDisplay": "1st century BC",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 31.776389,
+      "lng": 35.236944,
+      "condition": "Underground vaulted space within the Temple Mount of Jerusalem, currently as a Muslim prayer hall",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solomon's_Stables",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Marwani Mosque — Underground vaulted space within the Temple Mount of Jerusalem, currently as a Muslim prayer hall."
     },
     {
       "id": "palestine-walls-of-jerusalem",
@@ -186,6 +375,86 @@
       "summary": "Herodium — Mountain in the West Bank.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Herodium",
       "notability": 65
+    },
+    {
+      "id": "palestine-tomb-of-absalom",
+      "name": "Tomb of Absalom",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "themes": [
+        "historic"
+      ],
+      "era": "ancient",
+      "lat": 31.776958,
+      "lng": 35.238958,
+      "location": "Palestine, Asia",
+      "condition": "Ancient monumental rock-cut tomb in East Jerusalem",
+      "summary": "Tomb of Absalom — Ancient monumental rock-cut tomb in East Jerusalem, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Absalom",
+      "notability": 55
+    },
+    {
+      "id": "palestine-tomb-of-zechariah",
+      "name": "Tomb of Zechariah",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 31.776236,
+      "lng": 35.239119,
+      "condition": "Tomb in East Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Zechariah",
+      "notability": 43,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Tomb of Zechariah — Tomb in East Jerusalem."
+    },
+    {
+      "id": "palestine-monastery-of-saint-mark",
+      "name": "Monastery of Saint Mark",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "ancient",
+      "lat": 31.775952,
+      "lng": 35.230478,
+      "condition": "Church building in East Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Mark",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Monastery of Saint Mark — Church building in East Jerusalem."
+    },
+    {
+      "id": "palestine-tombs-of-the-kings",
+      "name": "Tombs of the Kings",
+      "built": 50,
+      "yearDisplay": "1st century",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 31.78852,
+      "lng": 35.22919,
+      "condition": "Burial site belonging to France in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tombs_of_the_Kings_(Jerusalem)",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Tombs of the Kings — Burial site belonging to France in Jerusalem."
     },
     {
       "id": "palestine-church-of-the-nativity",
@@ -292,6 +561,69 @@
       "summary": "Gaza synagogue — Ancient synagogue in Palestine."
     },
     {
+      "id": "palestine-golden-gate",
+      "name": "Golden Gate",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 31.778889,
+      "lng": 35.236944,
+      "location": "Palestine, Asia",
+      "condition": "Architectural structure; Gate of ancient city wall of Jerusalem",
+      "summary": "Golden Gate — Architectural structure; Gate of ancient city wall of Jerusalem in Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Gate_(Jerusalem)",
+      "notability": 66
+    },
+    {
+      "id": "palestine-monastery-of-the-temptation",
+      "name": "Monastery of the Temptation",
+      "built": 550,
+      "yearDisplay": "6th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 31.874642,
+      "lng": 35.43215,
+      "location": "Palestine, Asia",
+      "condition": "Orthodox Christian monastery located in the West Bank",
+      "summary": "Monastery of the Temptation — Orthodox Christian monastery located in the West Bank.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_the_Temptation",
+      "notability": 49
+    },
+    {
+      "id": "palestine-cavern-of-the-patriarchs",
+      "name": "Cave of the Patriarchs",
+      "aliases": "Cavern of the Patriarchs",
+      "built": 650,
+      "yearDisplay": "7th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction",
+        "nature"
+      ],
+      "era": "medieval",
+      "lat": 31.524672,
+      "lng": 35.110758,
+      "location": "Palestine, Asia",
+      "condition": "Series of caves located in the heart of the old city of Hebron",
+      "summary": "Cave of the Patriarchs — Series of caves located in the heart of the old city of Hebron in Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs",
+      "notability": 96
+    },
+    {
       "id": "palestine-dome-of-the-rock",
       "name": "Dome of the Rock",
       "built": 691,
@@ -311,6 +643,27 @@
       "summary": "Dome of the Rock — UNESCO World Heritage Site · Islamic building in Al-Aqsa, Jerusalem, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dome_of_the_Rock",
       "notability": 157
+    },
+    {
+      "id": "palestine-masjid-al-aqsa",
+      "name": "Masjid Al-Aqsa",
+      "built": 705,
+      "yearDisplay": "705",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 31.778,
+      "lng": 35.236,
+      "location": "Palestine, Asia",
+      "condition": "UNESCO World Heritage Site · Islamic religious complex atop the Temple Mount in Jerusalem",
+      "summary": "Masjid Al-Aqsa — UNESCO World Heritage Site · Islamic religious complex atop the Temple Mount in Jerusalem, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Aqsa",
+      "notability": 89
     },
     {
       "id": "palestine-al-aqsa-mosque",
@@ -374,26 +727,6 @@
       "summary": "Huldah Gates — Gate of the Old City of Jerusalem."
     },
     {
-      "id": "palestine-church-of-saint-porphyrius",
-      "name": "Church of Saint Porphyrius",
-      "built": 1150,
-      "yearDisplay": "1101–1150",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 31.503959,
-      "lng": 34.46203,
-      "location": "Palestine, Asia",
-      "condition": "Church building in Gaza City, State of Palestine",
-      "summary": "Church of Saint Porphyrius — Church building in Gaza City, State of Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Porphyrius",
-      "notability": 63
-    },
-    {
       "id": "palestine-saint-anne-s-church",
       "name": "Saint Anne's Church",
       "aliases": "Church of Saint Anne, Jerusalem",
@@ -436,6 +769,26 @@
       "notability": 50
     },
     {
+      "id": "palestine-church-of-saint-porphyrius",
+      "name": "Church of Saint Porphyrius",
+      "built": 1150,
+      "yearDisplay": "1101–1150",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic"
+      ],
+      "era": "medieval",
+      "lat": 31.503959,
+      "lng": 34.46203,
+      "location": "Palestine, Asia",
+      "condition": "Church building in Gaza City, State of Palestine",
+      "summary": "Church of Saint Porphyrius — Church building in Gaza City, State of Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Porphyrius",
+      "notability": 63
+    },
+    {
       "id": "palestine-chapel-of-the-ascension",
       "name": "Chapel of the Ascension",
       "built": 1150,
@@ -454,6 +807,26 @@
       "summary": "Chapel of the Ascension — Shrine in Jerusalem, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_the_Ascension",
       "notability": 58
+    },
+    {
+      "id": "palestine-chapel-of-saint-helena-jerusalem",
+      "name": "Chapel of Saint Helena, Jerusalem",
+      "built": 1150,
+      "yearDisplay": "12th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "medieval",
+      "lat": 31.778444,
+      "lng": 35.22975,
+      "condition": "Church building in Jerusalem",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_Saint_Helena,_Jerusalem",
+      "notability": 42,
+      "themes": [
+        "historic"
+      ],
+      "location": "Palestine, Asia",
+      "summary": "Chapel of Saint Helena, Jerusalem — Church building in Jerusalem."
     },
     {
       "id": "palestine-mosque-of-omar",
@@ -494,26 +867,6 @@
       "summary": "Damascus Gate — One of seven open Gates in Jerusalem's Old City Walls, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Damascus_Gate",
       "notability": 69
-    },
-    {
-      "id": "palestine-dung-gate",
-      "name": "Dung Gate",
-      "built": 1541,
-      "yearDisplay": "1541",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "renaissance",
-      "lat": 31.774722,
-      "lng": 35.233889,
-      "location": "Palestine, Asia",
-      "condition": "One of seven open Gates in Jerusalem's Old City Walls",
-      "summary": "Dung Gate — One of seven open Gates in Jerusalem's Old City Walls, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dung_Gate",
-      "notability": 54
     },
     {
       "id": "palestine-jaffa-gate",
@@ -576,6 +929,26 @@
       "summary": "Zion Gate — One of seven open Gates in Jerusalem's Old City Walls."
     },
     {
+      "id": "palestine-dung-gate",
+      "name": "Dung Gate",
+      "built": 1541,
+      "yearDisplay": "1541",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "themes": [
+        "historic"
+      ],
+      "era": "renaissance",
+      "lat": 31.774722,
+      "lng": 35.233889,
+      "location": "Palestine, Asia",
+      "condition": "One of seven open Gates in Jerusalem's Old City Walls",
+      "summary": "Dung Gate — One of seven open Gates in Jerusalem's Old City Walls, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Dung_Gate",
+      "notability": 54
+    },
+    {
       "id": "palestine-christ-church-jerusalem",
       "name": "Christ Church, Jerusalem",
       "built": 1849,
@@ -614,49 +987,6 @@
       "summary": "Aelia Capitolina — Former Roman colony in Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aelia_Capitolina",
       "notability": 69
-    },
-    {
-      "id": "palestine-cavern-of-the-patriarchs",
-      "name": "Cave of the Patriarchs",
-      "aliases": "Cavern of the Patriarchs",
-      "built": 650,
-      "yearDisplay": "7th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "medieval",
-      "lat": 31.524672,
-      "lng": 35.110758,
-      "location": "Palestine, Asia",
-      "condition": "Series of caves located in the heart of the old city of Hebron",
-      "summary": "Cave of the Patriarchs — Series of caves located in the heart of the old city of Hebron in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_the_Patriarchs",
-      "notability": 96
-    },
-    {
-      "id": "palestine-faisal-al-husseini-international-stadium",
-      "name": "Faisal Al-Husseini International Stadium",
-      "built": 2008,
-      "yearDisplay": "2008",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.8475,
-      "lng": 35.230278,
-      "location": "Palestine, Asia",
-      "condition": "Football stadium in Al-Ram",
-      "summary": "Faisal Al-Husseini International Stadium — Football stadium in Al-Ram, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Faisal_Al-Husseini_International_Stadium",
-      "notability": 44
     },
     {
       "id": "palestine-gethsemane",
@@ -720,68 +1050,6 @@
       "notability": 57
     },
     {
-      "id": "palestine-golden-gate",
-      "name": "Golden Gate",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 31.778889,
-      "lng": 35.236944,
-      "location": "Palestine, Asia",
-      "condition": "Architectural structure; Gate of ancient city wall of Jerusalem",
-      "summary": "Golden Gate — Architectural structure; Gate of ancient city wall of Jerusalem in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Golden_Gate_(Jerusalem)",
-      "notability": 66
-    },
-    {
-      "id": "palestine-hezekiah-s-tunnel",
-      "name": "Hezekiah's Tunnel",
-      "aliases": "Siloam tunnel",
-      "built": -750,
-      "yearDisplay": "8th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.772358,
-      "lng": 35.235673,
-      "location": "Palestine, Asia",
-      "condition": "Ancient underground water tunnel in Jerusalem",
-      "summary": "Hezekiah's Tunnel — Ancient underground water tunnel in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Siloam_tunnel",
-      "notability": 60
-    },
-    {
-      "id": "palestine-israeli-west-bank-barrier",
-      "name": "Israeli West Bank barrier",
-      "built": 2002,
-      "yearDisplay": "2002",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "modern",
-      "lat": 31.89074,
-      "lng": 35.161673,
-      "location": "Palestine, Asia",
-      "condition": "Wall separating Israel, settlements and West Bank",
-      "summary": "Israeli West Bank barrier — Wall separating Israel, settlements and West Bank.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Bank_barrier",
-      "notability": 76
-    },
-    {
       "id": "palestine-jacob-s-well",
       "name": "Jacob's Well",
       "built": 1850,
@@ -800,47 +1068,6 @@
       "summary": "Jacob's Well — Biblical place at the West Bank.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jacob's_Well",
       "notability": 61
-    },
-    {
-      "id": "palestine-masjid-al-aqsa",
-      "name": "Masjid Al-Aqsa",
-      "built": 705,
-      "yearDisplay": "705",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 31.778,
-      "lng": 35.236,
-      "location": "Palestine, Asia",
-      "condition": "UNESCO World Heritage Site · Islamic religious complex atop the Temple Mount in Jerusalem",
-      "summary": "Masjid Al-Aqsa — UNESCO World Heritage Site · Islamic religious complex atop the Temple Mount in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Aqsa",
-      "notability": 89
-    },
-    {
-      "id": "palestine-monastery-of-the-temptation",
-      "name": "Monastery of the Temptation",
-      "built": 550,
-      "yearDisplay": "6th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic"
-      ],
-      "era": "medieval",
-      "lat": 31.874642,
-      "lng": 35.43215,
-      "location": "Palestine, Asia",
-      "condition": "Orthodox Christian monastery located in the West Bank",
-      "summary": "Monastery of the Temptation — Orthodox Christian monastery located in the West Bank.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_the_Temptation",
-      "notability": 49
     },
     {
       "id": "palestine-mukataa-ramallah",
@@ -884,28 +1111,6 @@
       "notability": 75
     },
     {
-      "id": "palestine-pool-of-bethesda",
-      "name": "Pool of Bethesda",
-      "built": -750,
-      "yearDisplay": "8th century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 31.781389,
-      "lng": 35.235833,
-      "location": "Palestine, Asia",
-      "condition": "Reservoir in Jerusalem",
-      "summary": "Pool of Bethesda — Reservoir in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pool_of_Bethesda",
-      "notability": 72
-    },
-    {
       "id": "palestine-qasr-al-yahud",
       "name": "Qasr al-Yahud",
       "built": 1850,
@@ -946,27 +1151,6 @@
       "notability": 58
     },
     {
-      "id": "palestine-samaria",
-      "name": "Samaria",
-      "built": -850,
-      "yearDisplay": "9th century BC",
-      "ruinedYear": 600,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 32.276111,
-      "lng": 35.195,
-      "location": "Palestine, Asia",
-      "condition": "Ancient city in the West Bank, Palestine",
-      "summary": "Samaria — Ancient city in the West Bank, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Samaria_(ancient_city)",
-      "notability": 73
-    },
-    {
       "id": "palestine-sebastia",
       "name": "Sebastia",
       "aliases": "Sebastia, Nablus",
@@ -987,27 +1171,6 @@
       "summary": "Sebastia — UNESCO World Heritage Site · Municipality in Nablus, West Bank, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sebastia,_Nablus",
       "notability": 78
-    },
-    {
-      "id": "palestine-shechem",
-      "name": "Shechem",
-      "built": -1900,
-      "yearDisplay": "c. 1900 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 32.213611,
-      "lng": 35.281944,
-      "location": "Palestine, Asia",
-      "condition": "Ancient Canaanite and Israelite city in central Samaria in the West Bank",
-      "summary": "Shechem — Ancient Canaanite and Israelite city in central Samaria in the West Bank.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Shechem",
-      "notability": 73
     },
     {
       "id": "palestine-shiloh",
@@ -1071,49 +1234,6 @@
       "notability": 63
     },
     {
-      "id": "palestine-temple-mount",
-      "name": "Temple Mount",
-      "built": -957,
-      "yearDisplay": "957 BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction",
-        "nature"
-      ],
-      "era": "ancient",
-      "lat": 31.777778,
-      "lng": 35.235556,
-      "location": "Palestine, Asia",
-      "condition": "Religious hilltop in the Old City of Jerusalem",
-      "summary": "Temple Mount — Religious hilltop in the Old City of Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_Mount",
-      "notability": 120
-    },
-    {
-      "id": "palestine-temple-in-jerusalem",
-      "name": "Temple in Jerusalem",
-      "built": -950,
-      "yearDisplay": "10th century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "ancient",
-      "lat": 31.777778,
-      "lng": 35.235556,
-      "location": "Palestine, Asia",
-      "condition": "Structures on the Temple Mount in Jerusalem serving as Israelite religious centers",
-      "summary": "Temple in Jerusalem — Structures on the Temple Mount in Jerusalem serving as Israelite religious centers in Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_in_Jerusalem",
-      "notability": 120
-    },
-    {
       "id": "palestine-tirzah",
       "name": "Tirzah",
       "built": 1850,
@@ -1132,66 +1252,6 @@
       "summary": "Tirzah — Ancient Samarian town in Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tirzah_(Tell_el-Farah_North)",
       "notability": 46
-    },
-    {
-      "id": "palestine-tomb-of-absalom",
-      "name": "Tomb of Absalom",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.776958,
-      "lng": 35.238958,
-      "location": "Palestine, Asia",
-      "condition": "Ancient monumental rock-cut tomb in East Jerusalem",
-      "summary": "Tomb of Absalom — Ancient monumental rock-cut tomb in East Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Absalom",
-      "notability": 55
-    },
-    {
-      "id": "palestine-tomb-of-the-prophets-haggai-zechariah-and-malachi",
-      "name": "Tomb of the Prophets Haggai, Zechariah and Malachi",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.776654,
-      "lng": 35.243138,
-      "location": "Palestine, Asia",
-      "condition": "Ancient burial site in Jerusalem",
-      "summary": "Tomb of the Prophets Haggai, Zechariah and Malachi — Ancient burial site in Jerusalem, Palestine.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_Prophets",
-      "notability": 44
-    },
-    {
-      "id": "palestine-tower-of-jericho",
-      "name": "Tower of Jericho",
-      "built": -8000,
-      "yearDisplay": "c. 8000 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "themes": [
-        "historic"
-      ],
-      "era": "ancient",
-      "lat": 31.8708,
-      "lng": 35.4439,
-      "location": "Palestine, Asia",
-      "condition": "Archaeological site in Israel",
-      "summary": "Tower of Jericho — Archaeological site in Israel.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tower_of_Jericho",
-      "notability": 58
     },
     {
       "id": "palestine-betar",
@@ -1252,67 +1312,6 @@
       ],
       "location": "Palestine, Asia",
       "summary": "Western Wall Plaza — Public square in the Old City of Jerusalem."
-    },
-    {
-      "aliases": "Solomon's Stables",
-      "id": "palestine-marwani-mosque",
-      "name": "Marwani Mosque",
-      "built": -50,
-      "yearDisplay": "1st century BC",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "ancient",
-      "lat": 31.776389,
-      "lng": 35.236944,
-      "condition": "Underground vaulted space within the Temple Mount of Jerusalem, currently as a Muslim prayer hall",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Solomon's_Stables",
-      "notability": 43,
-      "themes": [
-        "historic"
-      ],
-      "location": "Palestine, Asia",
-      "summary": "Marwani Mosque — Underground vaulted space within the Temple Mount of Jerusalem, currently as a Muslim prayer hall."
-    },
-    {
-      "id": "palestine-tomb-of-zechariah",
-      "name": "Tomb of Zechariah",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 31.776236,
-      "lng": 35.239119,
-      "condition": "Tomb in East Jerusalem",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Zechariah",
-      "notability": 43,
-      "themes": [
-        "historic"
-      ],
-      "location": "Palestine, Asia",
-      "summary": "Tomb of Zechariah — Tomb in East Jerusalem."
-    },
-    {
-      "id": "palestine-chapel-of-saint-helena-jerusalem",
-      "name": "Chapel of Saint Helena, Jerusalem",
-      "built": 1150,
-      "yearDisplay": "12th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "medieval",
-      "lat": 31.778444,
-      "lng": 35.22975,
-      "condition": "Church building in Jerusalem",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_Saint_Helena,_Jerusalem",
-      "notability": 42,
-      "themes": [
-        "historic"
-      ],
-      "location": "Palestine, Asia",
-      "summary": "Chapel of Saint Helena, Jerusalem — Church building in Jerusalem."
     },
     {
       "id": "palestine-sayed-al-hashim-mosque",
@@ -1377,27 +1376,6 @@
       "summary": "Dothan — Biblical city and archaeological site in Palestine."
     },
     {
-      "aliases": "Chapel of the Shepherds' Field",
-      "id": "palestine-shepherds-field-chapel",
-      "name": "Shepherds' Field Chapel",
-      "built": 1953,
-      "yearDisplay": "1953",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "modern",
-      "lat": 31.707306,
-      "lng": 35.230111,
-      "condition": "Roman Catholic chapel in Bethlehem, Palestine",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_the_Shepherds'_Field",
-      "notability": 41,
-      "themes": [
-        "historic"
-      ],
-      "location": "Palestine, Asia",
-      "summary": "Shepherds' Field Chapel — Roman Catholic chapel in Bethlehem, Palestine."
-    },
-    {
       "id": "palestine-tomb-of-lazarus",
       "name": "Tomb of Lazarus",
       "built": 1850,
@@ -1419,26 +1397,6 @@
       "summary": "Tomb of Lazarus — Place of pilgrimage in Palestine."
     },
     {
-      "id": "palestine-monastery-of-saint-mark",
-      "name": "Monastery of Saint Mark",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "ancient",
-      "lat": 31.775952,
-      "lng": 35.230478,
-      "condition": "Church building in East Jerusalem",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Saint_Mark",
-      "notability": 40,
-      "themes": [
-        "historic"
-      ],
-      "location": "Palestine, Asia",
-      "summary": "Monastery of Saint Mark — Church building in East Jerusalem."
-    },
-    {
       "id": "palestine-national-headquarters-of-the-israel-police",
       "name": "National Headquarters of the Israel Police",
       "built": 1850,
@@ -1455,26 +1413,6 @@
       "themes": [],
       "location": "Palestine, Asia",
       "summary": "National Headquarters of the Israel Police — Building in Jerusalem."
-    },
-    {
-      "id": "palestine-tombs-of-the-kings",
-      "name": "Tombs of the Kings",
-      "built": 50,
-      "yearDisplay": "1st century",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 31.78852,
-      "lng": 35.22919,
-      "condition": "Burial site belonging to France in Jerusalem",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tombs_of_the_Kings_(Jerusalem)",
-      "notability": 40,
-      "themes": [
-        "historic"
-      ],
-      "location": "Palestine, Asia",
-      "summary": "Tombs of the Kings — Burial site belonging to France in Jerusalem."
     },
     {
       "id": "palestine-mosque-of-omar-q2667420",
@@ -2023,6 +1961,25 @@
       "summary": "Mount Nabi Yunis — Hill in Palestine."
     },
     {
+      "aliases": "Chapel of the Shepherds' Field",
+      "id": "palestine-shepherds-field-chapel",
+      "name": "Shepherds' Field Chapel",
+      "built": 1953,
+      "yearDisplay": "1953",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 31.707306,
+      "lng": 35.230111,
+      "condition": "Roman Catholic chapel in Bethlehem, Palestine",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_the_Shepherds'_Field",
+      "notability": 41,
+      "themes": [],
+      "location": "Palestine, Asia",
+      "summary": "Shepherds' Field Chapel — Roman Catholic chapel in Bethlehem, Palestine."
+    },
+    {
       "id": "palestine-dominus-flevit-church",
       "name": "Dominus Flevit Church",
       "built": 1955,
@@ -2080,6 +2037,47 @@
       "summary": "The Temple Institute — Organization in Jerusalem, Palestine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_Institute",
       "notability": 108
+    },
+    {
+      "id": "palestine-israeli-west-bank-barrier",
+      "name": "Israeli West Bank barrier",
+      "built": 2002,
+      "yearDisplay": "2002",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.89074,
+      "lng": 35.161673,
+      "location": "Palestine, Asia",
+      "condition": "Wall separating Israel, settlements and West Bank",
+      "summary": "Israeli West Bank barrier — Wall separating Israel, settlements and West Bank.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/West_Bank_barrier",
+      "notability": 76
+    },
+    {
+      "id": "palestine-faisal-al-husseini-international-stadium",
+      "name": "Faisal Al-Husseini International Stadium",
+      "built": 2008,
+      "yearDisplay": "2008",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "themes": [
+        "attraction"
+      ],
+      "era": "modern",
+      "lat": 31.8475,
+      "lng": 35.230278,
+      "location": "Palestine, Asia",
+      "condition": "Football stadium in Al-Ram",
+      "summary": "Faisal Al-Husseini International Stadium — Football stadium in Al-Ram, Palestine.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Faisal_Al-Husseini_International_Stadium",
+      "notability": 44
     },
     {
       "id": "palestine-allenby-bridge",

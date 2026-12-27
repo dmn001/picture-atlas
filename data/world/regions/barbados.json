@@ -192,15 +192,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 13.065278,
       "lng": -59.538222,
       "location": "Barbados, North America",
-      "condition": "Church",
-      "summary": "Christ Church Parish Church — Church in Barbados.",
+      "condition": "Church in Christ Church, Barbados",
+      "summary": "Christ Church Parish Church — Church in Christ Church, Barbados.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Christ_Church_Parish_Church",
       "notability": 21
     },
@@ -219,8 +217,8 @@
       "lat": 13.096667,
       "lng": -59.613889,
       "location": "Barbados, North America",
-      "condition": "UNESCO World Heritage Site · Old town",
-      "summary": "Garrison Historic Area — UNESCO World Heritage Site · Old town in Barbados.",
+      "condition": "UNESCO World Heritage Site · Small district located in the country of Barbados",
+      "summary": "Garrison Historic Area — UNESCO World Heritage Site · Small district located in the country of Barbados.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Garrison_Historic_Area",
       "notability": 61
     },
@@ -253,9 +251,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 13.102028,
       "lng": -59.622556,
@@ -293,9 +289,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 13.101389,
       "lng": -59.616,
@@ -313,7 +307,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 13.04713,
       "lng": -59.52941,
@@ -557,8 +553,8 @@
       "lat": 13.25,
       "lng": -59.63333,
       "location": "Barbados, North America",
-      "condition": "Place in St. Peter, Barbados",
-      "summary": "Heywoods Beach — Place in St. Peter, Barbados.",
+      "condition": "Beach in Saint Peter, Barbados",
+      "summary": "Heywoods Beach — Beach in Saint Peter, Barbados.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heywoods_Beach",
       "notability": 16
     },
@@ -577,8 +573,8 @@
       "lat": 13.059722,
       "lng": -59.539722,
       "location": "Barbados, North America",
-      "condition": "Miami Beach",
-      "summary": "Miami Beach, Barbados — Miami Beach in Barbados.",
+      "condition": "Beach in Barbados",
+      "summary": "Miami Beach, Barbados — Beach in Barbados.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Miami_Beach,_Barbados",
       "notability": 24
     },

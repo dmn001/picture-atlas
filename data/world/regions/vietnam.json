@@ -109,8 +109,8 @@
       "name": "Citadel of Saigon (1790)",
       "built": 1790,
       "yearDisplay": "1790",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1859,
+      "status": "gone",
       "category": "castle",
       "themes": [
         "historic"
@@ -266,16 +266,16 @@
     {
       "id": "vietnam-c-t-b-island",
       "name": "Cát Bà Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 20.8,
       "lng": 106.999722,
       "location": "Vietnam, Asia",
@@ -292,7 +292,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 21.038164,
       "lng": 105.850031,
@@ -459,16 +461,16 @@
     {
       "id": "vietnam-h-long-bay",
       "name": "Hạ Long Bay",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 20.9,
       "lng": 107.2,
       "location": "Vietnam, Asia",
@@ -743,9 +745,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 21.039444,
       "lng": 105.834444,
@@ -846,8 +846,8 @@
       "lat": 20.4358,
       "lng": 106.18,
       "location": "Vietnam, Asia",
-      "condition": "Stadium",
-      "summary": "Thien Truong Stadium — Stadium in Vietnam.",
+      "condition": "Stadium in Ninh Binh, Vietnam",
+      "summary": "Thien Truong Stadium — Stadium in Ninh Binh, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thiên_Trường_Stadium",
       "notability": 39
     },
@@ -1405,8 +1405,8 @@
       "lat": 20.2185,
       "lng": 105.916,
       "location": "Vietnam, Asia",
-      "condition": "Cave",
-      "summary": "Tam Cốc-Bích Động — Cave in Vietnam.",
+      "condition": "Popular tourist destination in north Vietnam",
+      "summary": "Tam Cốc-Bích Động — Popular tourist destination in north Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tam_Cốc_–_Bích_Động",
       "notability": 41
     },
@@ -1426,7 +1426,7 @@
       "lat": 17.519514,
       "lng": 106.222972,
       "location": "Vietnam, Asia",
-      "condition": "Cave",
+      "condition": "Cave in Vietnam",
       "summary": "Thien Duong Cave — Cave in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thiên_Đường_Cave",
       "notability": 92
@@ -1466,8 +1466,8 @@
       "lat": 21.045556,
       "lng": 105.838056,
       "location": "Vietnam, Asia",
-      "condition": "Lake",
-      "summary": "Trúc Bạch Lake — Lake in Vietnam.",
+      "condition": "Lake in Hanoi, Vietnam",
+      "summary": "Trúc Bạch Lake — Lake in Hanoi, Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Trúc_Bạch_Lake",
       "notability": 35
     },
@@ -1699,8 +1699,8 @@
       "lat": 20.811111,
       "lng": 105.325,
       "location": "Vietnam, Asia",
-      "condition": "Dam",
-      "summary": "Hoa Binh Dam — Dam in Vietnam.",
+      "condition": "Largest hydroelectric dam in Vietnam from 1994 to 2012",
+      "summary": "Hoa Binh Dam — Largest hydroelectric dam in Vietnam from 1994 to 2012.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hòa_Bình_Dam",
       "notability": 35
     },
@@ -1953,8 +1953,8 @@
       "lat": 10.771667,
       "lng": 106.704444,
       "location": "Vietnam, Asia",
-      "condition": "Architectural structure",
-      "summary": "Bitexco Financial Tower — Architectural structure in Vietnam.",
+      "condition": "Shopping mall, office, restaurant in district 1, Ho Chi Minh City",
+      "summary": "Bitexco Financial Tower — Shopping mall, office, restaurant in district 1, Ho Chi Minh City in Vietnam.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bitexco_Financial_Tower",
       "notability": 66
     },

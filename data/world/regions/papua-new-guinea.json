@@ -70,9 +70,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -9.4585,
       "lng": 147.17725,
@@ -218,8 +216,8 @@
       "lat": -9.465,
       "lng": 147.191667,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Stadium",
-      "summary": "PMRL Stadium — Stadium in Papua New Guinea.",
+      "condition": "Football stadium in Port Moresby, Papua New Guinea",
+      "summary": "PMRL Stadium — Football stadium in Port Moresby, Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/PMRL_Stadium",
       "notability": 19
     },
@@ -297,8 +295,8 @@
       "lat": -7.2,
       "lng": 146.646667,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Gold mine",
-      "summary": "Bulolo — Gold mine in Papua New Guinea.",
+      "condition": "Town in Bulolo Urban LLG, Morobe Province, Papua New Guinea",
+      "summary": "Bulolo — Town in Bulolo Urban LLG, Morobe Province, Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bulolo",
       "notability": 37
     },
@@ -357,8 +355,8 @@
       "lat": -6.14,
       "lng": 155.195,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Mountain",
-      "summary": "Bagana — Mountain in Papua New Guinea.",
+      "condition": "Volcanic cone in the country of Papua New Guinea",
+      "summary": "Bagana — Volcanic cone in the country of Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bagana",
       "notability": 38
     },
@@ -439,8 +437,8 @@
       "lat": -5.196111,
       "lng": 151.241111,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Volcano",
-      "summary": "Bamus — Volcano in Papua New Guinea.",
+      "condition": "Volcano on New Britain near Ulawun",
+      "summary": "Bamus — Volcano on New Britain near Ulawun, Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bamus_Volcano",
       "notability": 24
     },
@@ -719,8 +717,8 @@
       "lat": -4.633333,
       "lng": 145.966667,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Mountain",
-      "summary": "Karkar Island — Mountain in Papua New Guinea.",
+      "condition": "Volcanic island in New Guinea",
+      "summary": "Karkar Island — Volcanic island in New Guinea, Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Karkar_Island",
       "notability": 44
     },
@@ -941,7 +939,7 @@
       "lat": -6.614167,
       "lng": 142.826667,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Mountain",
+      "condition": "Mountain in Papua New Guinea",
       "summary": "Mount Bosavi — Mountain in Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Bosavi",
       "notability": 47
@@ -1281,8 +1279,8 @@
       "lat": -5.575069,
       "lng": 150.5156,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Mountain",
-      "summary": "Pago — Mountain in Papua New Guinea.",
+      "condition": "Volcano in Papua New Guinea",
+      "summary": "Pago — Volcano in Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pago_(Papua_New_Guinea)",
       "notability": 29
     },
@@ -1301,8 +1299,8 @@
       "lat": -4.270833,
       "lng": 152.202778,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Mountain",
-      "summary": "Rabaul caldera — Mountain in Papua New Guinea.",
+      "condition": "Volcano in Papua New Guinea",
+      "summary": "Rabaul caldera — Volcano in Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rabaul_caldera",
       "notability": 45
     },
@@ -1401,8 +1399,8 @@
       "lat": -4.239,
       "lng": 152.21,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Mountain",
-      "summary": "Tavurvur — Mountain in Papua New Guinea.",
+      "condition": "Active stratovolcano near Rabaul, on the island of New Britain, in Papua New Guinea",
+      "summary": "Tavurvur — Active stratovolcano near Rabaul, on the island of New Britain, in Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tavurvur",
       "notability": 53
     },
@@ -1521,8 +1519,8 @@
       "lat": -9.466944,
       "lng": 147.156667,
       "location": "Papua New Guinea, Oceania",
-      "condition": "Stadium",
-      "summary": "Sir Hubert Murray Stadium — Stadium in Papua New Guinea.",
+      "condition": "Multi-sports stadium in Papua New Guinea",
+      "summary": "Sir Hubert Murray Stadium — Multi-sports stadium in Papua New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sir_Hubert_Murray_Stadium",
       "notability": 32
     },

@@ -114,7 +114,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -141,7 +140,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_de_España_(Melilla)",
       "notability": 36,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Melilla, Southern Spain",

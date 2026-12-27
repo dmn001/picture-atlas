@@ -91,6 +91,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "frontier",
@@ -275,7 +276,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 44.376,
       "lng": -103.725,
@@ -417,7 +420,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -565,8 +567,8 @@
       "lat": 44.080393,
       "lng": -103.227527,
       "location": "South Dakota, Midwest",
-      "condition": "Building in Rapid City, South Dakota",
-      "summary": "Hotel Alex Johnson — Building in Rapid City, South Dakota.",
+      "condition": "Historic hotel in Rapid City, South Dakota",
+      "summary": "Hotel Alex Johnson — Historic hotel in Rapid City, South Dakota.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Alex_Johnson",
       "notability": 35
     },
@@ -993,8 +995,8 @@
       "lat": 43.505,
       "lng": -96.5564,
       "location": "South Dakota, Midwest",
-      "condition": "Architectural structure",
-      "summary": "KDLT tower — Architectural structure in South Dakota.",
+      "condition": "TV broadcast tower in South Dakota, U.S",
+      "summary": "KDLT tower — TV broadcast tower in South Dakota, U.S.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/KDLT_tower",
       "notability": 36
     },

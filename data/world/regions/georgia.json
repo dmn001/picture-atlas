@@ -260,8 +260,8 @@
       "lat": 41.6068,
       "lng": 45.9331,
       "location": "Georgia, Asia",
-      "condition": "Monastery",
-      "summary": "Bodbe Monastery — Monastery in Georgia.",
+      "condition": "Georgian Orthodox monastery near Sighnaghi, Georgia",
+      "summary": "Bodbe Monastery — Georgian Orthodox monastery near Sighnaghi, Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bodbe_Monastery",
       "notability": 54
     },
@@ -573,15 +573,15 @@
     {
       "id": "georgia-gremi",
       "name": "Gremi",
-      "built": 1500,
-      "yearDisplay": "1500",
+      "built": 1577,
+      "yearDisplay": "1577",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "renaissance",
       "lat": 42.013611,
       "lng": 45.670278,
       "location": "Georgia, Asia",
@@ -757,6 +757,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -776,9 +777,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 41.696876,
       "lng": 44.798383,
@@ -803,8 +802,8 @@
       "lat": 41.573056,
       "lng": 41.573611,
       "location": "Georgia, Asia",
-      "condition": "Fortress",
-      "summary": "Gonio — Fortress in Georgia.",
+      "condition": "Roman fortress in Adjara, Georgia",
+      "summary": "Gonio — Roman fortress in Adjara, Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gonio_(fortress)",
       "notability": 54
     },
@@ -943,8 +942,8 @@
       "lat": 42.255142,
       "lng": 42.683086,
       "location": "Georgia, Asia",
-      "condition": "Stadium",
-      "summary": "Ramaz Shengelia Stadium — Stadium in Georgia.",
+      "condition": "Stadium in Kutaisi, Georgia",
+      "summary": "Ramaz Shengelia Stadium — Stadium in Kutaisi, Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramaz_Shengelia_Stadium",
       "notability": 45
     },
@@ -1000,8 +999,8 @@
       "lat": 41.810778,
       "lng": 45.153611,
       "location": "Georgia, Asia",
-      "condition": "Fortress",
-      "summary": "Ujarma Fortress — Fortress in Georgia.",
+      "condition": "Medieval fortress-town at the Outer Kakheti region, in the municipality of Sagarejo Municipality, Georgia",
+      "summary": "Ujarma Fortress — Medieval fortress-town at the Outer Kakheti region, in the municipality of Sagarejo Municipality, Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ujarma_fortress",
       "notability": 39
     },
@@ -1303,8 +1302,8 @@
       "lat": 41.695833,
       "lng": 44.788889,
       "location": "Georgia, Asia",
-      "condition": "Cemetery",
-      "summary": "Mtatsminda Pantheon — Cemetery in Georgia.",
+      "condition": "Cemetery in Tbilisi, Georgia",
+      "summary": "Mtatsminda Pantheon — Cemetery in Tbilisi, Georgia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mtatsminda_Pantheon",
       "notability": 51
     },

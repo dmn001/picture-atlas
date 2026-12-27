@@ -740,7 +740,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.35829,
       "lng": -1.62529,
@@ -886,8 +888,8 @@
       "lat": 51.093333,
       "lng": -1.804722,
       "location": "Wiltshire, England",
-      "condition": "Site of the earliest settlement of Salisbury in England",
-      "summary": "Old Sarum — Site of the earliest settlement of Salisbury in Wiltshire, England.",
+      "condition": "Ruined and deserted site of the earliest settlement of Salisbury",
+      "summary": "Old Sarum — Ruined and deserted site of the earliest settlement of Salisbury in Wiltshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Sarum",
       "notability": 56
     },

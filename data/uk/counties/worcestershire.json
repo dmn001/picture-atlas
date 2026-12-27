@@ -208,15 +208,15 @@
     {
       "id": "worcestershire-st-swithun-s-church-worcester",
       "name": "St Swithun's Church, Worcester",
-      "built": 1401,
-      "yearDisplay": "1401",
+      "built": 1736,
+      "yearDisplay": "1736",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "georgian",
       "lat": 52.1926,
       "lng": -2.2202,
       "location": "Worcestershire, England",

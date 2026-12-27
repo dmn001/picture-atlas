@@ -120,8 +120,8 @@
     {
       "id": "aberdeenshire-balmoral-castle",
       "name": "Balmoral Castle",
-      "built": 1390,
-      "yearDisplay": "1390",
+      "built": 1856,
+      "yearDisplay": "1856",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -129,7 +129,7 @@
         "historic",
         "attraction"
       ],
-      "era": "medieval",
+      "era": "victorian",
       "lat": 57.0407,
       "lng": -3.23016,
       "location": "Aberdeenshire, Scotland",

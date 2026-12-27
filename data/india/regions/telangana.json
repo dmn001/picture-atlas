@@ -217,15 +217,15 @@
       "status": "standing",
       "category": "modern",
       "era": "modern",
-      "lat": 17.45,
-      "lng": 78.5,
-      "condition": "Building in Hyderabad, Telangana, India",
+      "lat": 17.41002,
+      "lng": 78.46998,
+      "condition": "Government building in Hyderabad, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Telangana_Secretariat",
       "notability": 36,
       "themes": [],
       "aliases": "Telangana Secretariat",
       "location": "Telangana, South India",
-      "summary": "Dr. B.R. Ambedkar Telangana State Secretariat — Building in Hyderabad, Telangana, India."
+      "summary": "Dr. B.R. Ambedkar Telangana State Secretariat — Government building in Hyderabad, Telangana, India."
     },
     {
       "id": "telangana-gnana-saraswati-temple",
@@ -279,14 +279,14 @@
       "era": "modern",
       "lat": 17.415148,
       "lng": 78.426232,
-      "condition": "Building in Telangana, India",
+      "condition": "Hindu Jagannath temple in Hyderabad, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Hyderabad",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Telangana, South India",
-      "summary": "Jagannath Temple, Hyderabad — Building in Telangana, India."
+      "summary": "Jagannath Temple, Hyderabad — Hindu Jagannath temple in Hyderabad, Telangana, India."
     },
     {
       "id": "telangana-kakatiya-kala-thoranam",
@@ -299,12 +299,14 @@
       "era": "medieval",
       "lat": 17.9563,
       "lng": 79.6161,
-      "condition": "Building in Telangana, India",
+      "condition": "Historical arch in the Warangal district, of the Indian state of Telangana",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kakatiya_Kala_Thoranam",
       "notability": 38,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Telangana, South India",
-      "summary": "Kakatiya Kala Thoranam — Building in Telangana, India."
+      "summary": "Kakatiya Kala Thoranam — Historical arch in the Warangal district, of the Indian state of Telangana."
     },
     {
       "id": "telangana-karmanghat-hanuman-temple",
@@ -355,14 +357,14 @@
       "era": "industrial",
       "lat": 17.9202,
       "lng": 78.9732,
-      "condition": "Building in Telangana, India",
+      "condition": "Hindu temple in Telangana, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Komrelly_Mallanna_Temple",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Telangana, South India",
-      "summary": "Komrelly Mallanna Temple — Building in Telangana, India."
+      "summary": "Komrelly Mallanna Temple — Hindu temple in Telangana, India."
     },
     {
       "id": "telangana-kondagattu-anjaneya-swamy-temple",
@@ -395,7 +397,7 @@
       "era": "industrial",
       "lat": 17.430646,
       "lng": 78.40499,
-      "condition": "Building in Telangana, India",
+      "condition": "Hindu temple located at Jubilee Hills in Hyderabad, Telangana, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sri_Peddamma_Thalli_Temple",
       "notability": 37,
       "themes": [
@@ -403,7 +405,7 @@
       ],
       "aliases": "Sri Peddamma Thalli Temple",
       "location": "Telangana, South India",
-      "summary": "Peddamma temple — Building in Telangana, India."
+      "summary": "Peddamma temple — Hindu temple located at Jubilee Hills in Hyderabad, Telangana, India."
     },
     {
       "id": "telangana-prasads-imax",
@@ -459,9 +461,7 @@
       "condition": "Mosque in Telangana, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Spanish_Mosque",
       "notability": 39,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Telangana, South India",
       "summary": "Spanish Mosque — Mosque in Telangana, India."
     },
@@ -496,14 +496,14 @@
       "era": "medieval",
       "lat": 17.957222,
       "lng": 79.614444,
-      "condition": "Building in Telangana, India",
+      "condition": "Capital city of Kakatiya dynasty and the Musunuri Nayakas",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Warangal_Fort",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Telangana, South India",
-      "summary": "Warangal Fort — Building in Telangana, India."
+      "summary": "Warangal Fort — Capital city of Kakatiya dynasty and the Musunuri Nayakas in Telangana."
     },
     {
       "id": "telangana-yadagirigutta-temple",
@@ -577,14 +577,14 @@
       "era": "industrial",
       "lat": 17.365507,
       "lng": 78.482675,
-      "condition": "Building in Telangana, India",
+      "condition": "Haveli located in Hyderabad, Telangana, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Purani_Haveli",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Telangana, South India",
-      "summary": "Purani Haveli — Building in Telangana, India."
+      "summary": "Purani Haveli — Haveli located in Hyderabad, Telangana, India."
     },
     {
       "id": "telangana-falaknuma-palace",
@@ -856,8 +856,8 @@
       "status": "standing",
       "category": "ancient",
       "era": "modern",
-      "lat": 17.38,
-      "lng": 78.4,
+      "lat": 17.40619,
+      "lng": 78.46906,
       "condition": "Hindu temple in Hyderabad, Telangana, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Birla_Mandir,_Hyderabad",
       "notability": 46,
@@ -898,14 +898,14 @@
       "era": "modern",
       "lat": 17.415556,
       "lng": 78.475,
-      "condition": "Historic site in Telangana, India",
+      "condition": "Monolith located in Hyderabad, Telangana, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Buddha_Statue_of_Hyderabad",
       "notability": 45,
       "themes": [
         "attraction"
       ],
       "location": "Telangana, South India",
-      "summary": "Buddha Statue of Hyderabad — Historic site in Telangana, India."
+      "summary": "Buddha Statue of Hyderabad — Monolith located in Hyderabad, Telangana, India."
     },
     {
       "id": "telangana-ramoji-film-city",

@@ -147,8 +147,8 @@
     {
       "id": "auvergne-rhone-alpes-lyon-cathedral",
       "name": "Lyon Cathedral",
-      "built": 1175,
-      "yearDisplay": "1175",
+      "built": 1180,
+      "yearDisplay": "1180–1480",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -304,7 +304,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Halle_Tony_Garnier",
       "notability": 47,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Auvergne-Rhône-Alpes, Eastern France",
@@ -482,14 +481,14 @@
       "era": "industrial",
       "lat": 45.762292,
       "lng": 4.822556,
-      "condition": "Building in Lyon, France (1872-)",
+      "condition": "Minor basilica in Lyon",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Notre-Dame_de_Fourvière",
       "notability": 67,
       "themes": [
         "historic"
       ],
       "location": "Auvergne-Rhône-Alpes, Eastern France",
-      "summary": "Basilica of Notre-Dame de Fourvière — Building in Lyon, France (1872-)."
+      "summary": "Basilica of Notre-Dame de Fourvière — Minor basilica in Lyon, Auvergne-Rhône-Alpes."
     },
     {
       "id": "auvergne-rhone-alpes-garabit-viaduct",
@@ -649,8 +648,8 @@
       "lat": 45.878889,
       "lng": 6.8875,
       "location": "Auvergne-Rhône-Alpes, Eastern France",
-      "condition": "Mountain in Auvergne-Rhône-Alpes",
-      "summary": "Aiguille du Midi — Mountain in Auvergne-Rhône-Alpes.",
+      "condition": "Mountain in the French Alps",
+      "summary": "Aiguille du Midi — Mountain in the French Alps, Auvergne-Rhône-Alpes.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiguille_du_Midi",
       "notability": 78
     },
@@ -1029,8 +1028,8 @@
       "lat": 45.765224,
       "lng": 4.982131,
       "location": "Auvergne-Rhône-Alpes, Eastern France",
-      "condition": "Stadium in Auvergne-Rhône-Alpes",
-      "summary": "Parc Olympique Lyonnais — Stadium in Auvergne-Rhône-Alpes.",
+      "condition": "Multi-purpose stadium in Lyon, France",
+      "summary": "Parc Olympique Lyonnais — Multi-purpose stadium in Lyon, Auvergne-Rhône-Alpes, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais",
       "notability": 86
     }

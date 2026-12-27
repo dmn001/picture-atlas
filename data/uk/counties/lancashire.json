@@ -77,8 +77,8 @@
       "lat": 53.8103,
       "lng": -2.53403,
       "location": "Lancashire, England",
-      "condition": "Human settlement in Ribchester, Ribble Valley, Lancashire, England, UK",
-      "summary": "Bremetennacum — Human settlement in Ribchester, Ribble Valley, Lancashire, England, UK.",
+      "condition": "Ruins of a Roman fort in Ribchester, England",
+      "summary": "Bremetennacum — Ruins of a Roman fort in Ribchester, Lancashire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bremetennacum",
       "notability": 36
     },
@@ -393,6 +393,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",
@@ -479,8 +480,8 @@
       "lat": 53.816629,
       "lng": -2.674505,
       "location": "Lancashire, England",
-      "condition": "Building in Whittingham, Preston, Lancashire, England, UK",
-      "summary": "Chingle Hall — Building in Whittingham, Preston, Lancashire, England, UK.",
+      "condition": "Grade II listed manor house in the township of Whittingham near Preston, England",
+      "summary": "Chingle Hall — Grade II listed manor house in the township of Whittingham near Preston, Lancashire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chingle_Hall",
       "notability": 33
     },
@@ -701,6 +702,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",
@@ -973,8 +975,8 @@
       "lat": 53.789064,
       "lng": -2.230225,
       "location": "Lancashire, England",
-      "condition": "Stadium",
-      "summary": "Turf Moor — Stadium in Lancashire.",
+      "condition": "Football stadium in Burnley, Lancashire, England",
+      "summary": "Turf Moor — Football stadium in Burnley, Lancashire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Turf_Moor",
       "notability": 79
     },
@@ -1140,8 +1142,8 @@
       "lat": 53.95,
       "lng": -2.59,
       "location": "Lancashire, England",
-      "condition": "Area in northeast Lancashire, England",
-      "summary": "Forest of Bowland — Area in northeast Lancashire, England.",
+      "condition": "Upland conservation area in Lancashire, England",
+      "summary": "Forest of Bowland — Upland conservation area in Lancashire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Forest_of_Bowland",
       "notability": 45
     },

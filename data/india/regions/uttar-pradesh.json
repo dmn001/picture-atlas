@@ -42,8 +42,8 @@
     {
       "id": "uttar-pradesh-atala-masjid-jaunpur",
       "name": "Atala Masjid, Jaunpur",
-      "built": 1155,
-      "yearDisplay": "1155",
+      "built": 1408,
+      "yearDisplay": "1376–1408",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -154,7 +154,7 @@
       "era": "renaissance",
       "lat": 27.1925,
       "lng": 78.031389,
-      "condition": "Building in Uttar Pradesh, India",
+      "condition": "Mughal monument in Agra, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Itmad_Ud_Daulah",
       "notability": 66,
       "themes": [
@@ -162,7 +162,7 @@
       ],
       "aliases": "Itmad Ud Daulah",
       "location": "Uttar Pradesh, North India",
-      "summary": "Tomb of I'timād-ud-Daulah — Building in Uttar Pradesh, India."
+      "summary": "Tomb of I'timād-ud-Daulah — Mughal monument in Agra, Uttar Pradesh, India."
     },
     {
       "id": "uttar-pradesh-taj-mahal",
@@ -457,14 +457,14 @@
       "era": "industrial",
       "lat": 27.507222,
       "lng": 82.043889,
-      "condition": "Building in Uttar Pradesh, India",
+      "condition": "Buddhist monastery in Uttar Pradesh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jetavana",
       "notability": 48,
       "themes": [
         "historic"
       ],
       "location": "Uttar Pradesh, North India",
-      "summary": "Jetavana — Building in Uttar Pradesh, India."
+      "summary": "Jetavana — Buddhist monastery in Uttar Pradesh, India."
     },
     {
       "id": "uttar-pradesh-jhansi-fort",
@@ -643,9 +643,7 @@
       "condition": "Hindu temple in Vrindavan, Uttar Pradesh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan",
       "notability": 45,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Prem Mandir, Vrindavan",
       "location": "Uttar Pradesh, North India",
       "summary": "Prem Mandir — Hindu temple in Vrindavan, Uttar Pradesh, India."
@@ -664,7 +662,9 @@
       "condition": "A repository of Indo-Islamic cultural heritage and a treasure-house of knowledge in Uttar Pradesh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Raza_Library",
       "notability": 42,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Uttar Pradesh, North India",
       "summary": "Raza Library — A repository of Indo-Islamic cultural heritage and a treasure-house of knowledge in Uttar Pradesh, India."
     },
@@ -762,14 +762,14 @@
       "era": "renaissance",
       "lat": 26.8618,
       "lng": 80.9257,
-      "condition": "Building complex in Lucknow, Uttar Pradesh, India",
+      "condition": "Group of several buildings in a common precinct in the city of Lucknow, Uttar Pradesh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Residency,_Lucknow",
       "notability": 43,
       "themes": [
         "historic"
       ],
       "location": "Uttar Pradesh, North India",
-      "summary": "The Residency Lucknow — Building complex in Lucknow, Uttar Pradesh, India."
+      "summary": "The Residency Lucknow — Group of several buildings in a common precinct in the city of Lucknow, Uttar Pradesh, India."
     },
     {
       "id": "uttar-pradesh-tomb-of-mariam-uz-zamani",
@@ -802,14 +802,14 @@
       "era": "industrial",
       "lat": 27.095152,
       "lng": 77.662744,
-      "condition": "Notable landmark in Uttar Pradesh, India",
+      "condition": "Mausoleum with tomb of Salim Chishti in Fatehpur Sikri in India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Salim_Chishti",
       "notability": 47,
       "themes": [
         "historic"
       ],
       "location": "Uttar Pradesh, North India",
-      "summary": "Tomb of Salim Chishti — Notable landmark in Uttar Pradesh, India."
+      "summary": "Tomb of Salim Chishti — Mausoleum with tomb of Salim Chishti in Fatehpur Sikri in Uttar Pradesh, India."
     },
     {
       "id": "uttar-pradesh-vishalakshi-temple",

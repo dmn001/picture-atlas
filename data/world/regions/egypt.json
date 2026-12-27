@@ -1214,6 +1214,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "ancient",
@@ -1647,7 +1648,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 30.705,
       "lng": 32.344167,
@@ -1734,8 +1737,8 @@
       "lat": 24.451944,
       "lng": 32.928056,
       "location": "Egypt, Africa",
-      "condition": "Building in Egypt",
-      "summary": "Temple of Kom Ombo — Building in Egypt.",
+      "condition": "Unusual double temple in the town of Kom Ombo in Aswan Governorate, Upper Egypt",
+      "summary": "Temple of Kom Ombo — Unusual double temple in the town of Kom Ombo in Aswan Governorate, Upper Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo",
       "notability": 64
     },
@@ -1755,8 +1758,8 @@
       "lat": 25.733333,
       "lng": 32.6,
       "location": "Egypt, Africa",
-      "condition": "Area in Egypt, west of the Nile near Thebes",
-      "summary": "Theban Necropolis — Area in Egypt, west of the Nile near Thebes.",
+      "condition": "Necropolis on the west bank of the Nile, opposite Thebes in Upper Egypt",
+      "summary": "Theban Necropolis — Necropolis on the west bank of the Nile, opposite Thebes in Upper Egypt.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Theban_Necropolis",
       "notability": 81
     },

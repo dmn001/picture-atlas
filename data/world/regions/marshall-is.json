@@ -70,9 +70,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 7.107833,
       "lng": 171.374167,
@@ -85,16 +83,16 @@
     {
       "id": "marshall-is-bikini-atoll",
       "name": "Bikini Atoll",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 11.6,
       "lng": 165.4,
       "location": "Marshall Is., Oceania",

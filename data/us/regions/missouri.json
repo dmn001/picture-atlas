@@ -259,8 +259,8 @@
       "lat": 39.091944,
       "lng": -94.605833,
       "location": "Missouri, Midwest",
-      "condition": "Architectural structure",
-      "summary": "Hy-Vee Arena — Architectural structure in Missouri.",
+      "condition": "Arena in Missouri, United States",
+      "summary": "Hy-Vee Arena — Arena in Missouri, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hy-Vee_Arena",
       "notability": 49
     },
@@ -272,9 +272,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 39.090833,
       "lng": -94.426389,
@@ -377,8 +375,8 @@
       "lat": 39.099714,
       "lng": -94.583729,
       "location": "Missouri, Midwest",
-      "condition": "Building in Kansas City, Missouri, United States",
-      "summary": "One Kansas City Place — Building in Kansas City, Missouri, United States.",
+      "condition": "Tallest building in the U.S. state of Missouri",
+      "summary": "One Kansas City Place — Tallest building in the U.S. state of Missouri.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/One_Kansas_City_Place",
       "notability": 38
     },
@@ -425,8 +423,8 @@
       "name": "Sportsman's Park",
       "built": 1850,
       "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1966,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -738,8 +736,8 @@
       "lat": 39.0975,
       "lng": -94.5847,
       "location": "Missouri, Midwest",
-      "condition": "Historic building in Kansas City",
-      "summary": "Kansas City Power and Light Building — Historic building in Kansas City, Missouri.",
+      "condition": "Landmark skyscraper located in Downtown Kansas City, Missouri",
+      "summary": "Kansas City Power and Light Building — Landmark skyscraper located in Downtown Kansas City, Missouri.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kansas_City_Power_and_Light_Building",
       "notability": 41
     },

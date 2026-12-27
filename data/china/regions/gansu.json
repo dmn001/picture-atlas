@@ -152,14 +152,14 @@
       "era": "medieval",
       "lat": 38.93,
       "lng": 100.454167,
-      "condition": "Building in Zhangye, Gansu, China",
+      "condition": "Buddhist temple in Zhangye, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dafo_Temple_(Zhangye)",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Gansu, Northwest China",
-      "summary": "Dafo Temple — Building in Zhangye, Gansu, China."
+      "summary": "Dafo Temple — Buddhist temple in Zhangye, Gansu, China."
     },
     {
       "id": "gansu-fangmatan",
@@ -298,7 +298,7 @@
       "era": "industrial",
       "lat": 37.565556,
       "lng": 102.740278,
-      "condition": "Building in Tiantishan Grottoes, Gansu, China",
+      "condition": "Buddhist site in Wuwei, Gansu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiantishan_Caves",
       "notability": 31,
       "themes": [
@@ -306,7 +306,7 @@
       ],
       "aliases": "Tiantishan Caves",
       "location": "Gansu, Northwest China",
-      "summary": "Tiantishan Grottoes — Building in Tiantishan Grottoes, Gansu, China."
+      "summary": "Tiantishan Grottoes — Buddhist site in Wuwei, Gansu, China."
     },
     {
       "id": "gansu-western-thousand-buddha-caves",
@@ -339,14 +339,14 @@
       "era": "ancient",
       "lat": 40.1308,
       "lng": 94.6485,
-      "condition": "Notable landmark in Gansu, China",
+      "condition": "Echo of the neighing of the horse",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Horse_Pagoda,_Dunhuang",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Gansu, Northwest China",
-      "summary": "White Horse Pagoda, Dunhuang — Notable landmark in Gansu, China."
+      "summary": "White Horse Pagoda, Dunhuang — Echo of the neighing of the horse in Gansu."
     },
     {
       "id": "gansu-xiguan-mosque",
@@ -362,9 +362,7 @@
       "condition": "Mosque in Gansu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xiguan_Mosque",
       "notability": 32,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Gansu, Northwest China",
       "summary": "Xiguan Mosque — Mosque in Gansu, China."
     },

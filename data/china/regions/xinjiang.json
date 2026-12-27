@@ -71,14 +71,14 @@
       "era": "industrial",
       "lat": 39.490765,
       "lng": 76.02295,
-      "condition": "Building in Kashgar City, Xinjiang, China",
+      "condition": "Holiest Muslim site in Xinjiang, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Afaq_Khoja_Mausoleum",
       "notability": 47,
       "themes": [
         "historic"
       ],
       "location": "Xinjiang, Northwest China",
-      "summary": "Afaq Khoja Mausoleum — Building in Kashgar City, Xinjiang, China."
+      "summary": "Afaq Khoja Mausoleum — Holiest Muslim site in Xinjiang, China."
     },
     {
       "id": "xinjiang-astana-cemetery",
@@ -813,8 +813,8 @@
       "lat": 38.278333,
       "lng": 75.115833,
       "location": "Xinjiang, Northwest China",
-      "condition": "Mountain in Xinjiang",
-      "summary": "Muztagh Ata — Mountain in Xinjiang.",
+      "condition": "Mountain in the Pamir range, located in China",
+      "summary": "Muztagh Ata — Mountain in the Pamir range, located in Xinjiang, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Muztagh_Ata",
       "notability": 75
     },

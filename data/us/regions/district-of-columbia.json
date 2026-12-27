@@ -294,15 +294,15 @@
     {
       "id": "district-of-columbia-cathedral-of-st-matthew-the-apostle",
       "name": "Cathedral of St. Matthew the Apostle",
-      "built": 1840,
-      "yearDisplay": "1840",
+      "built": 1913,
+      "yearDisplay": "1913",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 38.906111,
       "lng": -77.04,
       "location": "District of Columbia, South",
@@ -403,6 +403,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "frontier",
@@ -445,8 +446,8 @@
       "lat": 38.8709,
       "lng": -77.0587,
       "location": "District of Columbia, South",
-      "condition": "Historic site",
-      "summary": "Pentagon Memorial — Historic site in the District of Columbia.",
+      "condition": "Permanent memorial to victims of 9/11",
+      "summary": "Pentagon Memorial — Permanent memorial to victims of 9/11 in the District of Columbia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pentagon_Memorial",
       "notability": 50
     },
@@ -617,8 +618,8 @@
     {
       "id": "district-of-columbia-washington-national-cathedral",
       "name": "Washington National Cathedral",
-      "built": 1910,
-      "yearDisplay": "1910",
+      "built": 1990,
+      "yearDisplay": "1907–1990",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -626,7 +627,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 38.930611,
       "lng": -77.070556,
       "location": "District of Columbia, South",

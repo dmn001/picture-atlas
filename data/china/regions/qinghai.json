@@ -81,16 +81,16 @@
     {
       "id": "qinghai-hoh-xil",
       "name": "Hoh Xil",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 35.15,
       "lng": 91.0,
       "location": "Qinghai, Northwest China",
@@ -130,15 +130,14 @@
       "era": "industrial",
       "lat": 36.61744,
       "lng": 101.80348,
-      "condition": "Building in Qinghai, People's Republic of China",
+      "condition": "Mansion in Xining, Qinghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ma_Bufang_Mansion",
       "notability": 31,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Qinghai, Northwest China",
-      "summary": "Ma Bufang Mansion — Building in Qinghai, People's Republic of China."
+      "summary": "Ma Bufang Mansion — Mansion in Xining, Qinghai, China."
     },
     {
       "id": "qinghai-amne-machin",

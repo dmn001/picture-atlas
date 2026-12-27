@@ -97,8 +97,8 @@
       "lat": 34.601667,
       "lng": -6.115556,
       "location": "Morocco, Africa",
-      "condition": "Human settlement",
-      "summary": "Iulia Valentia Banasa — Human settlement in Morocco.",
+      "condition": "Ancient Berber-Roman city in Morocco",
+      "summary": "Iulia Valentia Banasa — Ancient Berber-Roman city in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Iulia_Valentia_Banasa",
       "notability": 40
     },
@@ -367,8 +367,8 @@
       "lat": 34.0622,
       "lng": -4.9824,
       "location": "Morocco, Africa",
-      "condition": "Building in Morocco",
-      "summary": "Dar al-Magana — Building in Morocco.",
+      "condition": "14th-century building in Fes, Morocco",
+      "summary": "Dar al-Magana — 14th-century building in Fes, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_al-Magana",
       "notability": 41
     },
@@ -468,8 +468,8 @@
       "lat": 33.890821,
       "lng": -5.563315,
       "location": "Morocco, Africa",
-      "condition": "Building in Africa",
-      "summary": "Mausoleum of Moulay Ismail — Building in Africa, Morocco.",
+      "condition": "Historic monument in Meknes, Morocco",
+      "summary": "Mausoleum of Moulay Ismail — Historic monument in Meknes, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Moulay_Ismail",
       "notability": 41
     },
@@ -592,8 +592,8 @@
       "lat": 33.57878,
       "lng": -7.68774,
       "location": "Morocco, Africa",
-      "condition": "Race track",
-      "summary": "Ain-Diab Circuit — Race track in Morocco.",
+      "condition": "Motorsport venue in Morocco",
+      "summary": "Ain-Diab Circuit — Motorsport venue in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ain-Diab_Circuit",
       "notability": 61
     },
@@ -735,8 +735,8 @@
       "lat": 34.05316,
       "lng": -4.99363,
       "location": "Morocco, Africa",
-      "condition": "Building in Fez, Morocco",
-      "summary": "Dar al-Makhzen Fez — Building in Fez, Morocco.",
+      "condition": "Palace of the King of Morocco in the city of Fez, Morocco",
+      "summary": "Dar al-Makhzen Fez — Palace of the King of Morocco in the city of Fez, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Fez",
       "notability": 44
     },
@@ -1014,9 +1014,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 33.582676,
       "lng": -7.615759,
@@ -1076,9 +1074,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 35.78181,
       "lng": -5.81778,
@@ -1348,8 +1344,8 @@
       "lat": 28.741111,
       "lng": -11.073333,
       "location": "Morocco, Africa",
-      "condition": "Cape",
-      "summary": "Cape Chaunar — Cape in Morocco.",
+      "condition": "Cape in southern Morocco",
+      "summary": "Cape Chaunar — Cape in southern Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Chaunar",
       "notability": 36
     },
@@ -1368,8 +1364,8 @@
       "lat": 27.947778,
       "lng": -12.923333,
       "location": "Morocco, Africa",
-      "condition": "Cape",
-      "summary": "Cape Juby — Cape in Morocco.",
+      "condition": "Cape in southern Morocco",
+      "summary": "Cape Juby — Cape in southern Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Juby",
       "notability": 57
     },
@@ -1550,7 +1546,7 @@
       "lat": 35.898833,
       "lng": -5.413111,
       "location": "Morocco, Africa",
-      "condition": "Mountain",
+      "condition": "Mountain in Morocco",
       "summary": "Jebel Moussa — Mountain in Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jebel_Musa_(Morocco)",
       "notability": 61
@@ -1750,8 +1746,8 @@
       "lat": 32.106667,
       "lng": -6.463889,
       "location": "Morocco, Africa",
-      "condition": "Building in Morocco",
-      "summary": "Bin el Ouidane Dam — Building in Morocco.",
+      "condition": "Dam in Azilal, Morocco",
+      "summary": "Bin el Ouidane Dam — Dam in Azilal, Morocco.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bin_el_Ouidane_Dam",
       "notability": 38
     },

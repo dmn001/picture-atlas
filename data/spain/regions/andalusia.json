@@ -266,8 +266,8 @@
       "lat": 37.17599,
       "lng": -3.59904,
       "location": "Andalusia, Southern Spain",
-      "condition": "Cultural property in Granada, Andalusia, Spain",
-      "summary": "Granada Cathedral — Cultural property in Granada, Andalusia, Spain.",
+      "condition": "Roman Catholic church in Andalusia, Spain",
+      "summary": "Granada Cathedral — Roman Catholic church in Andalusia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Granada_Cathedral",
       "notability": 72
     },
@@ -323,7 +323,7 @@
       "era": "industrial",
       "lat": 37.392654,
       "lng": -6.000126,
-      "condition": "Cultural property in Sevilla, Andalusia, Spain",
+      "condition": "Main art galleries in Seville, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Fine_Arts_of_Seville",
       "notability": 53,
       "themes": [
@@ -332,7 +332,7 @@
       ],
       "aliases": "Museum of Fine Arts of Seville",
       "location": "Andalusia, Southern Spain",
-      "summary": "Museo de Bellas Artes de Sevilla — Cultural property in Sevilla, Andalusia, Spain."
+      "summary": "Museo de Bellas Artes de Sevilla — Main art galleries in Seville, Andalusia, Spain."
     },
     {
       "id": "andalusia-alcazaba-y-murallas-del-cerro-de-san-crist-bal",
@@ -408,7 +408,7 @@
       "era": "ancient",
       "lat": 36.089931,
       "lng": -5.774611,
-      "condition": "Cultural property in Tarifa, Andalusia, Spain",
+      "condition": "Ancient Roman town in Hispania",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baelo_Claudia",
       "notability": 53,
       "themes": [
@@ -416,7 +416,7 @@
         "attraction"
       ],
       "location": "Andalusia, Southern Spain",
-      "summary": "Baelo Claudia — Cultural property in Tarifa, Andalusia, Spain."
+      "summary": "Baelo Claudia — Ancient Roman town in Hispania, Andalusia."
     },
     {
       "id": "andalusia-dolmen-of-menga",
@@ -514,7 +514,9 @@
       "condition": "Bridge in Ronda, Andalusia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puente_Nuevo",
       "notability": 57,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Andalusia, Southern Spain",
       "summary": "Puente Nuevo — Bridge in Ronda, Andalusia, Spain."
     },
@@ -779,8 +781,8 @@
       "lat": 36.708333,
       "lng": -6.034167,
       "location": "Andalusia, Southern Spain",
-      "condition": "Race track in Andalusia",
-      "summary": "Jerez-Ángel Nieto Circuit — Race track in Andalusia.",
+      "condition": "Race track in Andalusia, Spain",
+      "summary": "Jerez-Ángel Nieto Circuit — Race track in Andalusia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuito_de_Jerez",
       "notability": 70
     },

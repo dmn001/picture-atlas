@@ -90,7 +90,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 43.7331,
       "lng": 7.42796,
@@ -152,7 +154,9 @@
       "condition": "Hotel in Monte-Carlo, Monaco",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Metropole,_Monte_Carlo",
       "notability": 32,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "Hotel Metropole, Monte Carlo",
       "location": "Monaco, Europe",
       "summary": "Hotel Metropole — Hotel in Monte-Carlo, Monaco."
@@ -486,12 +490,12 @@
       "era": "modern",
       "lat": 43.743611,
       "lng": 7.431667,
-      "condition": "Building in Monaco",
+      "condition": "Event venue in Monaco",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grimaldi_Forum",
       "notability": 39,
       "themes": [],
       "location": "Monaco, Europe",
-      "summary": "Grimaldi Forum — Building in Monaco."
+      "summary": "Grimaldi Forum — Event venue in Monaco."
     },
     {
       "id": "monaco-monte-carlo-bay-hotel-resort",

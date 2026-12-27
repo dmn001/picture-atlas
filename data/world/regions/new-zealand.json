@@ -149,9 +149,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -43.5324,
       "lng": 172.643,
@@ -225,12 +223,10 @@
       "name": "Linwood Islamic Centre",
       "built": 2018,
       "yearDisplay": "2018",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2023,
+      "status": "gone",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -43.532389,
       "lng": 172.6725,
@@ -243,16 +239,16 @@
     {
       "id": "new-zealand-new-zealand-subantarctic-islands",
       "name": "New Zealand Subantarctic Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -50.75,
       "lng": 166.104,
       "location": "New Zealand, Oceania",
@@ -344,16 +340,16 @@
     {
       "id": "new-zealand-te-wahipounamu",
       "name": "Te Wahipounamu",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -45.036,
       "lng": 167.32,
       "location": "New Zealand, Oceania",
@@ -555,8 +551,8 @@
       "aliases": "Cathedral of the Blessed Sacrament, Christchurch",
       "built": 1899,
       "yearDisplay": "1899",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2021,
+      "status": "gone",
       "category": "estate",
       "themes": [
         "historic"

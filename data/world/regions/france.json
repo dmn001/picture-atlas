@@ -383,8 +383,8 @@
     {
       "id": "france-chartres-cathedral",
       "name": "Chartres Cathedral",
-      "built": 1145,
-      "yearDisplay": "1145",
+      "built": 1252,
+      "yearDisplay": "1194–1252",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -488,8 +488,8 @@
     {
       "id": "france-reims-cathedral",
       "name": "Reims Cathedral",
-      "built": 1201,
-      "yearDisplay": "1201",
+      "built": 1211,
+      "yearDisplay": "1211–1345",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -606,8 +606,8 @@
       "lat": 48.842778,
       "lng": 2.435833,
       "location": "France, Europe",
-      "condition": "Castle",
-      "summary": "Château de Vincennes — Castle in France.",
+      "condition": "Former fortress and royal residence in Val-de-Marne, France",
+      "summary": "Château de Vincennes — Former fortress and royal residence in Val-de-Marne, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Vincennes",
       "notability": 85
     },
@@ -923,8 +923,8 @@
       "lat": 48.851002,
       "lng": 2.334923,
       "location": "France, Europe",
-      "condition": "Building in Paris, France (1646-)",
-      "summary": "Church of Saint-Sulpice — Building in Paris, France (1646-).",
+      "condition": "Church in the 6th arrondissement of Paris",
+      "summary": "Church of Saint-Sulpice — Church in the 6th arrondissement of Paris in France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint-Sulpice,_Paris",
       "notability": 80
     },
@@ -1331,8 +1331,8 @@
     {
       "id": "france-pont-des-arts",
       "name": "Pont des Arts",
-      "built": 1804,
-      "yearDisplay": "1804",
+      "built": 1984,
+      "yearDisplay": "1984",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -1340,7 +1340,7 @@
         "historic",
         "attraction"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 48.858333,
       "lng": 2.337778,
       "location": "France, Europe",
@@ -1776,6 +1776,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -2724,8 +2725,8 @@
       "lat": 48.86408,
       "lng": 2.29713,
       "location": "France, Europe",
-      "condition": "Building in Paris",
-      "summary": "Palais de Tokyo — Building in Paris, France.",
+      "condition": "Building dedicated to modern and contemporary art",
+      "summary": "Palais de Tokyo — Building dedicated to modern and contemporary art in France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_de_Tokyo",
       "notability": 73
     },
@@ -2744,8 +2745,8 @@
       "lat": 45.878889,
       "lng": 6.8875,
       "location": "France, Europe",
-      "condition": "Mountain",
-      "summary": "Aiguille du Midi — Mountain in France.",
+      "condition": "Mountain in the French Alps",
+      "summary": "Aiguille du Midi — Mountain in the French Alps, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aiguille_du_Midi",
       "notability": 78
     },
@@ -3189,8 +3190,8 @@
       "lat": 48.851944,
       "lng": 2.370556,
       "location": "France, Europe",
-      "condition": "Opera house",
-      "summary": "Opéra Bastille — Opera house in France.",
+      "condition": "French opera house",
+      "summary": "Opéra Bastille — French opera house in France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Opéra_Bastille",
       "notability": 78
     },
@@ -3354,8 +3355,8 @@
       "lat": 45.765224,
       "lng": 4.982131,
       "location": "France, Europe",
-      "condition": "Stadium",
-      "summary": "Parc Olympique Lyonnais — Stadium in France.",
+      "condition": "Multi-purpose stadium in Lyon, France",
+      "summary": "Parc Olympique Lyonnais — Multi-purpose stadium in Lyon, France.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Parc_Olympique_Lyonnais",
       "notability": 86
     },

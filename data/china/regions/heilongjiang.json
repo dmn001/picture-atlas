@@ -50,15 +50,13 @@
       "era": "modern",
       "lat": 45.761611,
       "lng": 126.644464,
-      "condition": "Building in Heilongjiang, People's Republic of China",
+      "condition": "Eastern Orthodox church in Harbin, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_the_Intercession,_Harbin",
       "notability": 34,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Church of the Intercession, Harbin",
       "location": "Heilongjiang, Northeast China",
-      "summary": "Church of the Intercession in Harbin — Building in Heilongjiang, People's Republic of China."
+      "summary": "Church of the Intercession in Harbin — Eastern Orthodox church in Harbin, Heilongjiang, China."
     },
     {
       "id": "heilongjiang-harbin-grand-theatre",
@@ -92,9 +90,7 @@
       "condition": "Church building in Harbin, Heilongjiang, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_of_Jesus_Cathedral,_Harbin",
       "notability": 34,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Sacred Heart of Jesus Cathedral, Harbin",
       "location": "Heilongjiang, Northeast China",
       "summary": "Sacred Heart Cathedral of Harbin — Church building in Harbin, Heilongjiang, China."
@@ -168,14 +164,14 @@
       "era": "industrial",
       "lat": 45.7764,
       "lng": 126.665,
-      "condition": "Building in Ji Le Temple, Heilongjiang, China",
+      "condition": "Buddhist temple in Harbin, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jile_Temple",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Heilongjiang, Northeast China",
-      "summary": "Ji Le Temple — Building in Ji Le Temple, Heilongjiang, China."
+      "summary": "Ji Le Temple — Buddhist temple in Harbin, Heilongjiang, China."
     },
     {
       "id": "heilongjiang-saint-sophia-cathedral-in-harbin",

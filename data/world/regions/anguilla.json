@@ -96,8 +96,8 @@
       "lat": 18.1657,
       "lng": -63.1447,
       "location": "Anguilla, North America",
-      "condition": "Building in Cap Juluca, Anguilla",
-      "summary": "Cap Juluca Hotel — Building in Cap Juluca, Anguilla.",
+      "condition": "Five-star resort located on Maundays Bay in Anguilla",
+      "summary": "Cap Juluca Hotel — Five-star resort located on Maundays Bay in Anguilla.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Belmond_Cap_Juluca",
       "notability": 23
     },
@@ -116,8 +116,8 @@
       "lat": 18.236163,
       "lng": -62.996747,
       "location": "Anguilla, North America",
-      "condition": "Notable landmark",
-      "summary": "Heritage Collection Museum — Notable landmark in Anguilla.",
+      "condition": "Museum located in the East End district of Anguilla",
+      "summary": "Heritage Collection Museum — Museum located in the East End district of Anguilla.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Heritage_Collection_Museum",
       "notability": 19
     },
@@ -154,8 +154,8 @@
       "lat": 18.216867,
       "lng": -63.050992,
       "location": "Anguilla, North America",
-      "condition": "Architectural structure",
-      "summary": "Ronald Webster Park — Architectural structure in Anguilla.",
+      "condition": "Sports venue in The Valley, Anguilla",
+      "summary": "Ronald Webster Park — Sports venue in The Valley, Anguilla.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ronald_Webster_Park",
       "notability": 26
     },
@@ -167,7 +167,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 18.5875,
       "lng": -63.425278,

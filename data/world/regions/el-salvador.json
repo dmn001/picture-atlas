@@ -65,15 +65,15 @@
     {
       "id": "el-salvador-santa-ana-cathedral-el-salvador",
       "name": "Santa Ana Cathedral, El Salvador",
-      "built": 1569,
-      "yearDisplay": "1569",
+      "built": 1913,
+      "yearDisplay": "1913",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "renaissance",
+      "era": "industrial",
       "lat": 13.994978,
       "lng": -89.555467,
       "location": "El Salvador, North America",
@@ -151,9 +151,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 13.482975,
       "lng": -88.174711,
@@ -229,9 +227,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 13.699444,
       "lng": -89.209833,
@@ -254,8 +250,8 @@
       "lat": 13.661589,
       "lng": -89.251525,
       "location": "El Salvador, North America",
-      "condition": "Building in El Salvador",
-      "summary": "Edificio Avante — Building in El Salvador.",
+      "condition": "El Salvador Skyscraper",
+      "summary": "Edificio Avante — El Salvador Skyscraper.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Edificio_Avante",
       "notability": 16
     },
@@ -455,8 +451,8 @@
       "lat": 13.704764,
       "lng": -89.198078,
       "location": "El Salvador, North America",
-      "condition": "Building in El Salvador",
-      "summary": "Government Center Tower (San Salvador) — Building in El Salvador.",
+      "condition": "Government building in El Salvador",
+      "summary": "Government Center Tower (San Salvador) — Government building in El Salvador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Government_Center_Tower_(San_Salvador)",
       "notability": 12
     },
@@ -494,8 +490,8 @@
       "lat": 13.686031,
       "lng": -89.243472,
       "location": "El Salvador, North America",
-      "condition": "Building in El Salvador",
-      "summary": "La Capilla 515 — Building in El Salvador.",
+      "condition": "Apartment complex in San Benito, San Salvador",
+      "summary": "La Capilla 515 — Apartment complex in San Benito, San Salvador, El Salvador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/La_Capilla_515",
       "notability": 16
     },
@@ -504,8 +500,8 @@
       "name": "Monument to the Reconciliation",
       "built": 2017,
       "yearDisplay": "2017",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2024,
+      "status": "gone",
       "category": "modern",
       "themes": [],
       "era": "modern",
@@ -789,8 +785,8 @@
       "lat": 13.478,
       "lng": -88.33,
       "location": "El Salvador, North America",
-      "condition": "Volcano",
-      "summary": "Chinameca — Volcano in El Salvador.",
+      "condition": "Stratovolcano in central-eastern El Salvador",
+      "summary": "Chinameca — Stratovolcano in central-eastern El Salvador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinameca_(volcano)",
       "notability": 35
     },
@@ -869,8 +865,8 @@
       "lat": 13.902219,
       "lng": -89.113631,
       "location": "El Salvador, North America",
-      "condition": "Mountain",
-      "summary": "Guazapa — Mountain in El Salvador.",
+      "condition": "Volcano in El Salvador",
+      "summary": "Guazapa — Volcano in El Salvador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guazapa_(volcano)",
       "notability": 34
     },
@@ -889,8 +885,8 @@
       "lat": 13.82125,
       "lng": -87.965136,
       "location": "El Salvador, North America",
-      "condition": "Cave",
-      "summary": "Holy Spirit Grotto — Cave in El Salvador.",
+      "condition": "Registered national monument of petroglyphs",
+      "summary": "Holy Spirit Grotto — Registered national monument of petroglyphs in El Salvador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Spirit_Grotto",
       "notability": 27
     },
@@ -1191,8 +1187,8 @@
       "lat": 13.927036,
       "lng": -89.849053,
       "location": "El Salvador, North America",
-      "condition": "Notable landmark",
-      "summary": "Estadio Simeón Magaña — Notable landmark in El Salvador.",
+      "condition": "Multi-use stadium in Ahuachapán Department, El Salvador",
+      "summary": "Estadio Simeón Magaña — Multi-use stadium in Ahuachapán Department, El Salvador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Simeón_Magaña_Stadium",
       "notability": 18
     },

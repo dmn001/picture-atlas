@@ -364,8 +364,8 @@
         "attraction"
       ],
       "era": "ancient",
-      "lat": 17.548611,
-      "lng": 103.358333,
+      "lat": 17.4069,
+      "lng": 103.2414,
       "location": "Thailand, Asia",
       "condition": "UNESCO World Heritage Site · Archaeological site in north-east Thailand",
       "summary": "Ban Chiang — UNESCO World Heritage Site · Archaeological site in north-east Thailand.",
@@ -422,7 +422,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -438,15 +437,16 @@
       "id": "thailand-mu-ko-surin-national-park",
       "name": "Mu Ko Surin National Park",
       "aliases": "Surin Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "natural",
       "themes": [
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 9.416667,
       "lng": 97.866667,
       "location": "Thailand, Asia",
@@ -743,9 +743,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 14.069167,
       "lng": 100.6475,
@@ -845,9 +843,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 19.82424,
       "lng": 99.76329,
@@ -1091,8 +1087,8 @@
       "lat": 13.771597,
       "lng": 100.513106,
       "location": "Thailand, Asia",
-      "condition": "Architectural structure in Bangkok, Thailand",
-      "summary": "Ananta Samakhom Throne Hall — Architectural structure in Bangkok, Thailand.",
+      "condition": "Throne hall in Dusit Palace, Bangkok, Thailand",
+      "summary": "Ananta Samakhom Throne Hall — Throne hall in Dusit Palace, Bangkok, Thailand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ananta_Samakhom_Throne_Hall",
       "notability": 45
     },
@@ -1208,8 +1204,8 @@
       "lat": 13.761111,
       "lng": 100.508889,
       "location": "Thailand, Asia",
-      "condition": "Sport arena",
-      "summary": "Rajadamnern Stadium — Sport arena in Thailand.",
+      "condition": "Stadium in Bangkok, Thailand",
+      "summary": "Rajadamnern Stadium — Stadium in Bangkok, Thailand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rajadamnern_Stadium",
       "notability": 49
     },
@@ -1805,8 +1801,8 @@
       "lat": 13.754103,
       "lng": 100.540956,
       "location": "Thailand, Asia",
-      "condition": "Tower block",
-      "summary": "Baiyoke Tower II — Tower block in Thailand.",
+      "condition": "Hotel skyscraper in Bangkok, Thailand",
+      "summary": "Baiyoke Tower II — Hotel skyscraper in Bangkok, Thailand.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baiyoke_Tower_II",
       "notability": 63
     },

@@ -118,8 +118,8 @@
       "lat": 32.266667,
       "lng": 45.083333,
       "location": "Iraq, Asia",
-      "condition": "Human settlement",
-      "summary": "Abu Salabikh — Human settlement in Iraq.",
+      "condition": "Archaeological site in Iraq",
+      "summary": "Abu Salabikh — Archaeological site in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Salabikh",
       "notability": 42
     },
@@ -533,8 +533,8 @@
       "lat": 33.371981,
       "lng": 44.358406,
       "location": "Iraq, Asia",
-      "condition": "Mosque",
-      "summary": "Abu Hanifa Mosque — Mosque in Iraq.",
+      "condition": "Ancient Abbasid mosque in Baghdad, Iraq",
+      "summary": "Abu Hanifa Mosque — Ancient Abbasid mosque in Baghdad, Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abu_Hanifa_Mosque",
       "notability": 56
     },
@@ -587,15 +587,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 33.284,
       "lng": 44.256083,
       "location": "Iraq, Asia",
-      "condition": "Architectural structure",
-      "summary": "Al-Faw Palace — Architectural structure in Iraq.",
+      "condition": "Palace in Baghdad, Iraq",
+      "summary": "Al-Faw Palace — Palace in Baghdad, Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Faw_Palace",
       "notability": 37
     },
@@ -675,8 +673,8 @@
       "lat": 34.368611,
       "lng": 41.981944,
       "location": "Iraq, Asia",
-      "condition": "Human settlement in Iraq",
-      "summary": "Anah — Human settlement in Iraq.",
+      "condition": "Iraqi town on the Euphrates approximately midway between the Gulf of Alexandretta and the Persian Gulf",
+      "summary": "Anah — Iraqi town on the Euphrates approximately midway between the Gulf of Alexandretta and the Persian Gulf in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Anah",
       "notability": 50
     },
@@ -728,9 +726,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 33.300848,
       "lng": 44.361334,
@@ -755,8 +751,8 @@
       "lat": 31.382778,
       "lng": 46.004444,
       "location": "Iraq, Asia",
-      "condition": "Human settlement",
-      "summary": "Bad-tibira — Human settlement in Iraq.",
+      "condition": "Ancient sumerian city",
+      "summary": "Bad-tibira — Ancient sumerian city in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bad-tibira",
       "notability": 54
     },
@@ -953,8 +949,8 @@
         "attraction"
       ],
       "era": "ancient",
-      "lat": 33.75,
-      "lng": 44.75,
+      "lat": 33.48417,
+      "lng": 44.72833,
       "location": "Iraq, Asia",
       "condition": "Sumerian city-state",
       "summary": "Eshnunna — Sumerian city-state in Iraq.",
@@ -1183,8 +1179,8 @@
       "lat": 31.285833,
       "lng": 45.853611,
       "location": "Iraq, Asia",
-      "condition": "Human settlement",
-      "summary": "Larsa — Human settlement in Iraq.",
+      "condition": "City-state in ancient Sumer",
+      "summary": "Larsa — City-state in ancient Sumer in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Larsa",
       "notability": 81
     },
@@ -1197,14 +1193,15 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "ancient",
       "lat": 36.3594,
       "lng": 43.1528,
       "location": "Iraq, Asia",
-      "condition": "Library",
-      "summary": "Library of Ashurbanipal — Library in Iraq.",
+      "condition": "7th-century-BC archaeological collection of clay tablets in Iraq",
+      "summary": "Library of Ashurbanipal — 7th-century-BC archaeological collection of clay tablets in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal",
       "notability": 89
     },
@@ -1216,13 +1213,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "ancient",
       "lat": 32.544912,
       "lng": 44.421237,
       "location": "Iraq, Asia",
-      "condition": "Sculpture",
-      "summary": "Lion of Babylon — Sculpture in Iraq.",
+      "condition": "Stone sculpture in the ancient city of Babylon, Iraq",
+      "summary": "Lion of Babylon — Stone sculpture in the ancient city of Babylon, Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lion_of_Babylon_(statue)",
       "notability": 39
     },
@@ -1316,7 +1315,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 34.521389,
       "lng": 43.784167,
@@ -1945,8 +1946,8 @@
       "lat": 34.206944,
       "lng": 42.355,
       "location": "Iraq, Asia",
-      "condition": "Dam in Iraq",
-      "summary": "Haditha Dam — Dam in Iraq.",
+      "condition": "Dam in Al Anbar, Iraq",
+      "summary": "Haditha Dam — Dam in Al Anbar, Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Haditha_Dam",
       "notability": 42
     },
@@ -1963,8 +1964,8 @@
       "lat": 36.63083,
       "lng": 42.82421,
       "location": "Iraq, Asia",
-      "condition": "Dam in Iraq",
-      "summary": "Mosul Dam — Dam in Iraq.",
+      "condition": "Largest dam in Iraq",
+      "summary": "Mosul Dam — Largest dam in Iraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosul_Dam",
       "notability": 57
     },

@@ -171,14 +171,14 @@
       "era": "renaissance",
       "lat": 40.916944,
       "lng": 8.7125,
-      "condition": "Building in Castelsardo, Sardinia, Italy",
+      "condition": "Cathedral in Sardinia, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castelsardo_Cathedral",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "Castelsardo Cathedral — Building in Castelsardo, Sardinia, Italy."
+      "summary": "Castelsardo Cathedral — Cathedral in Sardinia, Italy."
     },
     {
       "id": "sardinia-ales-cathedral",
@@ -273,14 +273,14 @@
       "era": "industrial",
       "lat": 40.297535,
       "lng": 8.504791,
-      "condition": "Building in Bosa, Sardinia, Italy",
+      "condition": "Medieval castle in Sardinia, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Serravalle",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "Castle of Serravalle — Building in Bosa, Sardinia, Italy."
+      "summary": "Castle of Serravalle — Medieval castle in Sardinia, Italy."
     },
     {
       "id": "sardinia-funtana-coberta",
@@ -374,7 +374,7 @@
       "era": "industrial",
       "lat": 40.6325,
       "lng": 8.326667,
-      "condition": "Building in Alghero, Sardinia, Italy",
+      "condition": "Archaeological site in Alghero, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Necropolis_of_Anghelu_Ruju",
       "notability": 38,
       "themes": [
@@ -382,7 +382,7 @@
         "attraction"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "Necropolis of Anghelu Ruju — Building in Alghero, Sardinia, Italy."
+      "summary": "Necropolis of Anghelu Ruju — Archaeological site in Alghero, Sardinia, Italy."
     },
     {
       "id": "sardinia-necropolis-of-pranu-muttedu",
@@ -706,7 +706,7 @@
       "era": "industrial",
       "lat": 40.421372,
       "lng": 8.846917,
-      "condition": "Building in Bonorva, Sardinia, Italy",
+      "condition": "Archaeological site in Bonorva, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Necropolis_of_Sant'Andrea_Priu",
       "notability": 32,
       "themes": [
@@ -714,7 +714,7 @@
         "attraction"
       ],
       "location": "Sardinia, Italian Islands",
-      "summary": "necropolis of Sant'Andrea Priu — Building in Bonorva, Sardinia, Italy."
+      "summary": "necropolis of Sant'Andrea Priu — Archaeological site in Bonorva, Sardinia, Italy."
     },
     {
       "id": "sardinia-nuraghe-arrubiu",

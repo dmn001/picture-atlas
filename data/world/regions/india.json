@@ -1413,16 +1413,16 @@
     {
       "id": "india-western-ghats",
       "name": "Western Ghats",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 10.169722,
       "lng": 77.061111,
       "location": "India, Asia",

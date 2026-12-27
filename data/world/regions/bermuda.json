@@ -77,8 +77,8 @@
       "lat": 32.252783,
       "lng": -64.83475,
       "location": "Bermuda, North America",
-      "condition": "Lighthouse",
-      "summary": "Gibbs Hill Lighthouse — Lighthouse in Bermuda.",
+      "condition": "Taller of two lighthouses on Bermuda",
+      "summary": "Gibbs Hill Lighthouse — Taller of two lighthouses on Bermuda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gibbs_Hill_Lighthouse",
       "notability": 28
     },
@@ -90,7 +90,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 32.2929,
       "lng": -64.7865,
@@ -166,7 +168,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 32.278559,
       "lng": -64.876593,

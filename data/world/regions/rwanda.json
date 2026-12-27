@@ -70,15 +70,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -2.10064,
       "lng": 29.751992,
       "location": "Rwanda, Africa",
-      "condition": "Building in Rwanda",
-      "summary": "Cathedral Basilica of Our Lady — Building in Rwanda.",
+      "condition": "Church in Kabgayi, Rwanda",
+      "summary": "Cathedral Basilica of Our Lady — Church in Kabgayi, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady",
       "notability": 23
     },
@@ -298,9 +296,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -2.606624,
       "lng": 29.742924,
@@ -403,8 +399,8 @@
       "lat": -1.978106,
       "lng": 30.044125,
       "location": "Rwanda, Africa",
-      "condition": "Building in Rwanda",
-      "summary": "Stade Régional Nyamirambo — Building in Rwanda.",
+      "condition": "Football stadium in Kigali, Rwanda",
+      "summary": "Stade Régional Nyamirambo — Football stadium in Kigali, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kigali_Pelé_Stadium",
       "notability": 37
     },
@@ -423,8 +419,8 @@
       "lat": -1.67544,
       "lng": 29.2626,
       "location": "Rwanda, Africa",
-      "condition": "Building in Rwanda",
-      "summary": "Umuganda Stadium — Building in Rwanda.",
+      "condition": "Multi-use stadium in Gisenyi, Rwanda",
+      "summary": "Umuganda Stadium — Multi-use stadium in Gisenyi, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Umuganda_Stadium",
       "notability": 23
     },
@@ -444,8 +440,8 @@
       "lat": -1.93964,
       "lng": 30.0821,
       "location": "Rwanda, Africa",
-      "condition": "Building in Rwanda",
-      "summary": "Urugwiro — Building in Rwanda.",
+      "condition": "Residence in Kigali, Rwanda",
+      "summary": "Urugwiro — Residence in Kigali, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Village_Urugwiro",
       "notability": 26
     },
@@ -462,8 +458,8 @@
       "lat": -1.944722,
       "lng": 30.063611,
       "location": "Rwanda, Africa",
-      "condition": "Building in Rwanda",
-      "summary": "Sainte-Famille Church — Building in Rwanda.",
+      "condition": "Church in Kigali, Rwanda",
+      "summary": "Sainte-Famille Church — Church in Kigali, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sainte-Famille_Church",
       "notability": 28
     },
@@ -823,8 +819,8 @@
       "lat": -1.3873,
       "lng": 29.6435,
       "location": "Rwanda, Africa",
-      "condition": "Mountain",
-      "summary": "Mount Gahinga — Mountain in Rwanda.",
+      "condition": "Mountain in Rwanda and Uganda",
+      "summary": "Mount Gahinga — Mountain in Rwanda and Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Gahinga",
       "notability": 40
     },
@@ -1003,8 +999,8 @@
       "lat": -1.74004,
       "lng": 29.273409,
       "location": "Rwanda, Africa",
-      "condition": "Sites on the shores of Lake Kivu, south of Gisenyi",
-      "summary": "Nyamyumba hot springs — Sites on the shores of Lake Kivu, south of Gisenyi in Rwanda.",
+      "condition": "Hot springs on the shore of Lake Kivu, Rwanda",
+      "summary": "Nyamyumba hot springs — Hot springs on the shore of Lake Kivu, Rwanda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyamyumba_Hot_Springs",
       "notability": 20
     },

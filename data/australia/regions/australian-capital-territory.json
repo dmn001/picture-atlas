@@ -151,9 +151,7 @@
       "condition": "Official residence of the Prime Minister of Australia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Lodge,_Canberra",
       "notability": 40,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "The Lodge, Canberra",
       "location": "Australian Capital Territory, Eastern Australia",
       "summary": "The Lodge — Official residence of the Prime Minister of Australia."
@@ -429,12 +427,12 @@
       "era": "modern",
       "lat": -35.2985,
       "lng": 149.142,
-      "condition": "Architectural structure in Canberra, Australian Capital Territory, Australia",
+      "condition": "Bell instrument in Canberra, Australia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Carillon",
       "notability": 35,
       "themes": [],
       "location": "Australian Capital Territory, Eastern Australia",
-      "summary": "National Carillon — Architectural structure in Canberra, Australian Capital Territory, Australia."
+      "summary": "National Carillon — Bell instrument in Canberra, Australian Capital Territory, Australia."
     },
     {
       "id": "australian-capital-territory-tidbinbilla-nature-reserve",

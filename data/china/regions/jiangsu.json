@@ -209,14 +209,14 @@
       "era": "industrial",
       "lat": 32.063056,
       "lng": 118.79,
-      "condition": "Building in Jiming Temple, Jiangsu, China",
+      "condition": "Buddhist temple in Nanjing, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jiming_Temple",
       "notability": 39,
       "themes": [
         "historic"
       ],
       "location": "Jiangsu, East China",
-      "summary": "Jiming Temple — Building in Jiming Temple, Jiangsu, China."
+      "summary": "Jiming Temple — Buddhist temple in Nanjing, Jiangsu, China."
     },
     {
       "id": "jiangsu-john-rabe-house",
@@ -269,14 +269,14 @@
       "era": "industrial",
       "lat": 32.060525,
       "lng": 118.862075,
-      "condition": "Building in Nanjing, Jiangsu, China",
+      "condition": "Buddhist temple in Nanjing, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Linggu_Temple",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Jiangsu, East China",
-      "summary": "Linggu Temple — Building in Nanjing, Jiangsu, China."
+      "summary": "Linggu Temple — Buddhist temple in Nanjing, Jiangsu, China."
     },
     {
       "id": "jiangsu-lion-grove-garden",
@@ -451,12 +451,12 @@
       "era": "modern",
       "lat": 31.318,
       "lng": 120.673,
-      "condition": "Building in Suzhou, Jiangsu, China",
+      "condition": "On hold skyscraper in Suzhou, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Suzhou_Zhongnan_Center",
       "notability": 38,
       "themes": [],
       "location": "Jiangsu, East China",
-      "summary": "Suzhou Zhongnan Center — Building in Suzhou, Jiangsu, China."
+      "summary": "Suzhou Zhongnan Center — On hold skyscraper in Suzhou, Jiangsu, China."
     },
     {
       "id": "jiangsu-tiger-hill-pagoda",
@@ -509,14 +509,14 @@
       "era": "industrial",
       "lat": 32.154167,
       "lng": 118.953889,
-      "condition": "Building in Nanjing, Jiangsu, China",
+      "condition": "Buddhist Temple in Nanjing, Jiangsu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qixia_Temple",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Jiangsu, East China",
-      "summary": "Qixia Temple — Building in Nanjing, Jiangsu, China."
+      "summary": "Qixia Temple — Buddhist Temple in Nanjing, Jiangsu, China."
     },
     {
       "id": "jiangsu-purple-mountain-observatory",
@@ -551,8 +551,8 @@
       "lat": 31.326667,
       "lng": 120.625556,
       "location": "Jiangsu, East China",
-      "condition": "UNESCO World Heritage Site · Garden in Jiangsu",
-      "summary": "Classical Gardens of Suzhou — UNESCO World Heritage Site · Garden in Jiangsu.",
+      "condition": "UNESCO World Heritage Site · Chinese Classical garden in Jiangsu province",
+      "summary": "Classical Gardens of Suzhou — UNESCO World Heritage Site · Chinese Classical garden in Jiangsu province.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Classical_Gardens_of_Suzhou",
       "notability": 95
     },
@@ -847,14 +847,14 @@
       "era": "modern",
       "lat": 31.776944,
       "lng": 119.965278,
-      "condition": "Building in Changzhou, Jiangsu, China",
+      "condition": "Buddhist temple in Changzhou, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianning_Temple_(Changzhou)",
       "notability": 45,
       "themes": [
         "historic"
       ],
       "location": "Jiangsu, East China",
-      "summary": "Tianning Temple — Building in Changzhou, Jiangsu, China."
+      "summary": "Tianning Temple — Buddhist temple in Changzhou, Jiangsu, China."
     },
     {
       "id": "jiangsu-sutong-yangtze-river-bridge",
@@ -925,12 +925,12 @@
       "era": "modern",
       "lat": 31.830278,
       "lng": 120.421944,
-      "condition": "Architectural structure in Jiangsu, China",
+      "condition": "Supertall skyscraper in Jiangyin, Wuxi, Jiangsu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Longxi_International_Hotel",
       "notability": 36,
       "themes": [],
       "location": "Jiangsu, East China",
-      "summary": "Longxi International Hotel — Architectural structure in Jiangsu, China."
+      "summary": "Longxi International Hotel — Supertall skyscraper in Jiangyin, Wuxi, Jiangsu, China."
     },
     {
       "id": "jiangsu-deji-plaza-phase-2",
@@ -943,12 +943,12 @@
       "era": "modern",
       "lat": 32.045058,
       "lng": 118.785831,
-      "condition": "Building in Jiangsu, China",
+      "condition": "Supertall skyscraper in Nanjing, Jiangsu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Deji_Plaza",
       "notability": 44,
       "themes": [],
       "location": "Jiangsu, East China",
-      "summary": "Deji Plaza Phase 2 — Building in Jiangsu, China."
+      "summary": "Deji Plaza Phase 2 — Supertall skyscraper in Nanjing, Jiangsu, China."
     },
     {
       "id": "jiangsu-nanjing-international-youth-cultural-centre",
@@ -979,12 +979,12 @@
       "era": "modern",
       "lat": 31.318889,
       "lng": 120.674722,
-      "condition": "Building in Suzhou, Jiangsu, China",
+      "condition": "Supertall skyscraper in Suzhou, Jiangsu, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gate_to_the_East",
       "notability": 52,
       "themes": [],
       "location": "Jiangsu, East China",
-      "summary": "Gate to the East — Building in Suzhou, Jiangsu, China."
+      "summary": "Gate to the East — Supertall skyscraper in Suzhou, Jiangsu, China."
     },
     {
       "id": "jiangsu-suzhou-ifs",

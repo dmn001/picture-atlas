@@ -30,7 +30,7 @@
       "era": "renaissance",
       "lat": 40.521288,
       "lng": -3.77506,
-      "condition": "Building in Madrid, Spain",
+      "condition": "Official residences of the Spanish royal family",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_El_Pardo",
       "notability": 61,
       "themes": [
@@ -38,7 +38,7 @@
         "attraction"
       ],
       "location": "Madrid, Central Spain",
-      "summary": "Royal Palace of El Pardo — Building in Madrid, Spain."
+      "summary": "Royal Palace of El Pardo — Official residences of the Spanish royal family in Madrid."
     },
     {
       "id": "madrid-convent-of-las-descalzas-reales",
@@ -241,7 +241,7 @@
       "era": "renaissance",
       "lat": 40.420024,
       "lng": -3.688727,
-      "condition": "Cultural property in Madrid Distritos: Retiro y Salamanca, Spain",
+      "condition": "Neoclassical gate in Madrid",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puerta_de_Alcalá",
       "notability": 63,
       "themes": [
@@ -249,7 +249,7 @@
       ],
       "aliases": "Puerta de Alcalá",
       "location": "Madrid, Central Spain",
-      "summary": "Alcalá Gate — Cultural property in Madrid Distritos: Retiro y Salamanca, Spain."
+      "summary": "Alcalá Gate — Neoclassical gate in Madrid."
     },
     {
       "id": "madrid-liria-palace",
@@ -404,14 +404,14 @@
       "era": "industrial",
       "lat": 40.41417,
       "lng": -3.69361,
-      "condition": "Cultural property in Madrid Distritos: Centro y Retiro, Spain",
+      "condition": "Main boulevards in Madrid, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paseo_del_Prado",
       "notability": 62,
       "themes": [
         "historic"
       ],
       "location": "Madrid, Central Spain",
-      "summary": "Paseo del Prado — Cultural property in Madrid Distritos: Centro y Retiro, Spain."
+      "summary": "Paseo del Prado — Main boulevards in Madrid, Spain."
     },
     {
       "id": "madrid-plaza-de-cibeles",
@@ -569,7 +569,7 @@
       "era": "industrial",
       "lat": 40.413556,
       "lng": -3.682056,
-      "condition": "Building in Madrid, Spain",
+      "condition": "Glass building in Madrid, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_Cristal_del_Retiro",
       "notability": 51,
       "themes": [
@@ -577,7 +577,7 @@
       ],
       "aliases": "Palacio de Cristal del Retiro",
       "location": "Madrid, Central Spain",
-      "summary": "Crystal Palace — Building in Madrid, Spain."
+      "summary": "Crystal Palace — Glass building in Madrid, Spain."
     },
     {
       "id": "madrid-cybele-palace",
@@ -646,8 +646,8 @@
       "name": "Estadio Chamartín",
       "built": 1924,
       "yearDisplay": "1924",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1946,
+      "status": "gone",
       "category": "modern",
       "era": "industrial",
       "lat": 40.4527,
@@ -691,7 +691,7 @@
       "era": "industrial",
       "lat": 40.42291,
       "lng": -3.75595,
-      "condition": "Cultural property in Madrid y Pozuelo de Alarcón, Spain",
+      "condition": "Largest public park in Madrid, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_de_Campo",
       "notability": 58,
       "themes": [
@@ -699,7 +699,7 @@
         "attraction"
       ],
       "location": "Madrid, Central Spain",
-      "summary": "Casa de Campo Park — Cultural property in Madrid y Pozuelo de Alarcón, Spain."
+      "summary": "Casa de Campo Park — Largest public park in Madrid, Spain."
     },
     {
       "id": "madrid-sorolla-museum",

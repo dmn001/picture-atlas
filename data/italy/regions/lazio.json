@@ -141,8 +141,8 @@
       "lat": 41.90611,
       "lng": 12.47639,
       "location": "Lazio, Central Italy",
-      "condition": "Building in Campo Marzio, Lazio, Italy",
-      "summary": "Mausoleum of Augustus — Building in Campo Marzio, Lazio, Italy.",
+      "condition": "Ancient Roman tomb in Rome, Italy",
+      "summary": "Mausoleum of Augustus — Ancient Roman tomb in Rome, Lazio, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Augustus",
       "notability": 79
     },
@@ -537,7 +537,7 @@
       "era": "medieval",
       "lat": 41.889444,
       "lng": 12.469722,
-      "condition": "Church in Lazio",
+      "condition": "Titular church and minor basilica located in Trastevere, Rome",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_in_Trastevere",
       "notability": 77,
       "themes": [
@@ -545,7 +545,7 @@
         "attraction"
       ],
       "location": "Lazio, Central Italy",
-      "summary": "Santa Maria in Trastevere — Church in Lazio."
+      "summary": "Santa Maria in Trastevere — Titular church and minor basilica located in Trastevere, Rome, Lazio."
     },
     {
       "id": "lazio-santa-maria-in-aracoeli",
@@ -647,8 +647,8 @@
       "lat": 41.9,
       "lng": 12.4875,
       "location": "Lazio, Central Italy",
-      "condition": "Historic building in Rome, Italy; official residence of the President of the Italian Republic",
-      "summary": "Quirinal Palace — Historic building in Rome, Italy; official residence of the President of the Italian Republic.",
+      "condition": "Official residence of the President of Italy",
+      "summary": "Quirinal Palace — Official residence of the President of Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Quirinal_Palace",
       "notability": 99
     },
@@ -876,6 +876,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",

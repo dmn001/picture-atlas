@@ -196,7 +196,9 @@
       "condition": "Bridge in Bursa, Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Irgandı_Bridge",
       "notability": 32,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Bursa, Marmara",
       "summary": "Irgandı Bridge — Bridge in Bursa, Turkey."
     },

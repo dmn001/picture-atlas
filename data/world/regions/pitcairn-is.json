@@ -65,16 +65,16 @@
     {
       "id": "pitcairn-is-henderson-island",
       "name": "Henderson Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -24.375,
       "lng": -128.325,
       "location": "Pitcairn Is., Oceania",

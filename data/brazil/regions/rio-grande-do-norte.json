@@ -43,16 +43,16 @@
     {
       "id": "rio-grande-do-norte-rocas-atoll",
       "name": "Rocas Atoll",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -3.866389,
       "lng": -33.801944,
       "location": "Rio Grande do Norte, Northeast Brazil",
@@ -157,8 +157,8 @@
       "lat": -5.82681,
       "lng": -35.21236,
       "location": "Rio Grande do Norte, Northeast Brazil",
-      "condition": "Stadium in Rio Grande do Norte",
-      "summary": "Arena das Dunas — Stadium in Rio Grande do Norte.",
+      "condition": "Football stadium in Natal, Brazil",
+      "summary": "Arena das Dunas — Football stadium in Natal, Rio Grande do Norte, Brazil.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_das_Dunas",
       "notability": 71
     }

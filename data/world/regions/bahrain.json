@@ -189,9 +189,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 26.2762,
       "lng": 50.5991,
@@ -424,8 +422,8 @@
       "name": "Pearl Roundabout",
       "built": 1982,
       "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2011,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -489,9 +487,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 26.2275,
       "lng": 50.579722,
@@ -676,8 +672,8 @@
       "lat": 26.153594,
       "lng": 50.543664,
       "location": "Bahrain, Asia",
-      "condition": "Stadium",
-      "summary": "Bahrain National Stadium — Stadium in Bahrain.",
+      "condition": "Stadium in Riffa, Bahrain",
+      "summary": "Bahrain National Stadium — Stadium in Riffa, Bahrain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahrain_National_Stadium",
       "notability": 51
     },
@@ -734,8 +730,8 @@
       "lat": 26.239759,
       "lng": 50.591542,
       "location": "Bahrain, Asia",
-      "condition": "Library",
-      "summary": "Beit Al Quran — Library in Bahrain.",
+      "condition": "Islamic museum complex in Bahrain",
+      "summary": "Beit Al Quran — Islamic museum complex in Bahrain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beit_Al_Quran",
       "notability": 50
     },
@@ -772,8 +768,8 @@
       "lat": 26.235833,
       "lng": 50.541944,
       "location": "Bahrain, Asia",
-      "condition": "Building in Manama, Bahrain",
-      "summary": "Almoayyed Tower — Building in Manama, Bahrain.",
+      "condition": "Commercial skyscraper located in the Seef neighborhood of the Bahraini capital Manama",
+      "summary": "Almoayyed Tower — Commercial skyscraper located in the Seef neighborhood of the Bahraini capital Manama in Bahrain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Almoayyed_Tower",
       "notability": 29
     },
@@ -790,8 +786,8 @@
       "lat": 26.239167,
       "lng": 50.581389,
       "location": "Bahrain, Asia",
-      "condition": "Skyscraper",
-      "summary": "Bahrain World Trade Center — Skyscraper in Bahrain.",
+      "condition": "Twin skyscraper complex in Manama, Bahrain",
+      "summary": "Bahrain World Trade Center — Twin skyscraper complex in Manama, Bahrain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahrain_World_Trade_Center",
       "notability": 57
     },

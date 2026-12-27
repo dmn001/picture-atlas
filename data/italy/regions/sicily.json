@@ -374,16 +374,16 @@
     {
       "id": "sicily-aeolian-islands",
       "name": "Aeolian Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 38.496667,
       "lng": 14.935833,
       "location": "Sicily, Italian Islands",
@@ -565,14 +565,14 @@
       "era": "ancient",
       "lat": 37.823989,
       "lng": 15.273976,
-      "condition": "Human settlement in Sicily, Italy",
+      "condition": "Ancient Greek city state in Sicily",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Naxos_(Sicily)",
       "notability": 49,
       "themes": [
         "historic"
       ],
       "location": "Sicily, Italian Islands",
-      "summary": "Naxos — Human settlement in Sicily, Italy."
+      "summary": "Naxos — Ancient Greek city state in Sicily."
     },
     {
       "id": "sicily-palazzo-dei-normanni",

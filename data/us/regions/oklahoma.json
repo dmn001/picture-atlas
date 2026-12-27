@@ -167,9 +167,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 35.468333,
       "lng": -97.516111,
@@ -303,9 +301,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 36.150889,
       "lng": -95.991989,
@@ -571,8 +567,8 @@
       "lat": 36.151944,
       "lng": -95.988611,
       "location": "Oklahoma, South",
-      "condition": "Historic building in Tulsa, Oklahoma, United States",
-      "summary": "Philtower Building — Historic building in Tulsa, Oklahoma, United States.",
+      "condition": "Historic building located at 427 South Boston Avenue in Tulsa, Oklahoma",
+      "summary": "Philtower Building — Historic building located at 427 South Boston Avenue in Tulsa, Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Philtower_Building",
       "notability": 34
     },
@@ -784,8 +780,8 @@
       "name": "Griffin Television Tower Oklahoma",
       "built": 1954,
       "yearDisplay": "1954",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2015,
+      "status": "gone",
       "category": "engineering",
       "themes": [],
       "era": "industrial",
@@ -1028,8 +1024,8 @@
       "lat": 35.466667,
       "lng": -97.5175,
       "location": "Oklahoma, South",
-      "condition": "Building in Oklahoma City",
-      "summary": "Devon Energy Center — Building in Oklahoma City.",
+      "condition": "Skyscraper in Oklahoma City, Oklahoma",
+      "summary": "Devon Energy Center — Skyscraper in Oklahoma City, Oklahoma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Devon_Energy_Center",
       "notability": 45
     },

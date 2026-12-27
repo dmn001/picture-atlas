@@ -605,7 +605,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -654,8 +653,8 @@
       "lat": 46.21929,
       "lng": 24.79332,
       "location": "Romania, Europe",
-      "condition": "Tower",
-      "summary": "Clock Tower of Sighișoara — Tower in Romania.",
+      "condition": "Clock tower in Sighisoara, Romania",
+      "summary": "Clock Tower of Sighișoara — Clock tower in Sighisoara, Romania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sighișoara_Clock_Tower",
       "notability": 43
     },
@@ -733,7 +732,7 @@
       "lat": 45.136667,
       "lng": 25.773333,
       "location": "Romania, Europe",
-      "condition": "Prison",
+      "condition": "Prison in Romania",
       "summary": "Doftana prison — Prison in Romania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Doftana_prison",
       "notability": 42
@@ -808,9 +807,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 44.42591,
       "lng": 26.08226,
@@ -836,8 +833,8 @@
       "lat": 45.016731,
       "lng": 21.833347,
       "location": "Romania, Europe",
-      "condition": "Geographical object",
-      "summary": "Peștera cu Oase — Geographical object in Romania.",
+      "condition": "Cave and archaeological site in Romania",
+      "summary": "Peștera cu Oase — Cave and archaeological site in Romania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peștera_cu_Oase",
       "notability": 51
     },
@@ -856,8 +853,8 @@
       "lat": 45.353861,
       "lng": 24.635222,
       "location": "Romania, Europe",
-      "condition": "Castle",
-      "summary": "Poenari Castle — Castle in Romania.",
+      "condition": "Ruined castle in Romania",
+      "summary": "Poenari Castle — Ruined castle in Romania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Poenari_Castle",
       "notability": 66
     },
@@ -1349,8 +1346,8 @@
       "lat": 44.173328,
       "lng": 28.659683,
       "location": "Romania, Europe",
-      "condition": "Architectural structure",
-      "summary": "Carol I Mosque — Architectural structure in Romania.",
+      "condition": "Mosque in Constanța, Romania",
+      "summary": "Carol I Mosque — Mosque in Constanța, Romania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Constanța",
       "notability": 52
     },
@@ -1774,7 +1771,7 @@
       "lat": 45.584945,
       "lng": 24.558306,
       "location": "Romania, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Romania",
       "summary": "Negoiu Peak — Mountain in Romania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Negoiu_Peak",
       "notability": 43
@@ -1923,14 +1920,14 @@
     {
       "id": "romania-danube-delta",
       "name": "Danube Delta",
-      "built": 1991,
-      "yearDisplay": "1991",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
       "era": "modern",
       "lat": 45.2,

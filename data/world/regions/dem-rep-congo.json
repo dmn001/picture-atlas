@@ -113,8 +113,8 @@
       "lat": -5.856944,
       "lng": 13.032778,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Building in Democratic Republic of the Congo",
-      "summary": "Fort de Shinkakasa — Building in Democratic Republic of the Congo.",
+      "condition": "Former fort in the Belgian Congo",
+      "summary": "Fort de Shinkakasa — Former fort in the Belgian Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_de_Shinkakasa",
       "notability": 26
     },
@@ -257,8 +257,8 @@
       "lat": -11.515287,
       "lng": 27.439299,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Notable landmark",
-      "summary": "Luiswishi Mine — Notable landmark in the Democratic Republic of the Congo.",
+      "condition": "Copper and Cobalt mine in the Democratic Republic of the Congo",
+      "summary": "Luiswishi Mine — Copper and Cobalt mine in the Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Luiswishi_Mine",
       "notability": 17
     },
@@ -278,8 +278,8 @@
       "lat": 1.193327,
       "lng": 30.008462,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Historic site in Democratic Republic of the Congo",
-      "summary": "Matupi Cave — Historic site in Democratic Republic of the Congo.",
+      "condition": "Cave in the Mount Hoyo massif of the Ituri Rainforest, Democratic Republic of the Congo",
+      "summary": "Matupi Cave — Cave in the Mount Hoyo massif of the Ituri Rainforest, Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Matupi_Cave",
       "notability": 27
     },
@@ -345,9 +345,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -5.1255,
       "lng": 15.082,
@@ -365,9 +363,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -5.8536,
       "lng": 13.05648,
@@ -385,9 +381,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -4.323833,
       "lng": 15.294444,
@@ -425,9 +419,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -4.3322,
       "lng": 15.3031,
@@ -545,8 +537,8 @@
       "lat": 0.521216,
       "lng": 25.186576,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Building in Africa",
-      "summary": "Stade Lumumba — Building in Africa, Democratic Republic of the Congo.",
+      "condition": "Stadium located in Kisangani, Democratic Republic of the Congo",
+      "summary": "Stade Lumumba — Stadium located in Kisangani, Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Lumumba",
       "notability": 24
     },
@@ -566,8 +558,8 @@
       "lat": -11.678373,
       "lng": 27.489241,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Building in Democratic Republic of the Congo",
-      "summary": "Stade TP Mazembe — Building in Democratic Republic of the Congo.",
+      "condition": "Stadium in Lubumbashi, Democratic Republic of the Congo",
+      "summary": "Stade TP Mazembe — Stadium in Lubumbashi, Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/TP_Mazembe_Stadium",
       "notability": 28
     },
@@ -627,8 +619,8 @@
       "lat": -1.67797,
       "lng": 29.227,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Building in Democratic Republic of the Congo",
-      "summary": "Stade de Virunga — Building in Democratic Republic of the Congo.",
+      "condition": "Multi-use stadium in Goma, Democratic Republic of the Congo",
+      "summary": "Stade de Virunga — Multi-use stadium in Goma, Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_l'Unité",
       "notability": 23
     },
@@ -647,8 +639,8 @@
       "lat": -2.5174,
       "lng": 28.851,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Building in Democratic Republic of the Congo",
-      "summary": "Stade de la Concorde — Building in Democratic Republic of the Congo.",
+      "condition": "Stadium in Bukavu, Democratic Republic of the Congo",
+      "summary": "Stade de la Concorde — Stadium in Bukavu, Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_de_la_Concorde",
       "notability": 16
     },
@@ -680,9 +672,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -11.665725,
       "lng": 27.479791,
@@ -901,8 +891,8 @@
       "lat": 3.70569,
       "lng": 25.39592,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Notable landmark",
-      "summary": "Api Elephant Domestication Center — Notable landmark in the Democratic Republic of the Congo.",
+      "condition": "Project of the Belgian Congo to tame African elephants",
+      "summary": "Api Elephant Domestication Center — Project of the Belgian Congo to tame African elephants.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Api_Elephant_Domestication_Center",
       "notability": 23
     },
@@ -1303,8 +1293,8 @@
       "lat": -10.260278,
       "lng": 27.606389,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Waterfall",
-      "summary": "Lofoi Falls — Waterfall in the Democratic Republic of the Congo.",
+      "condition": "Waterfall in Kundelungu National Park, Haut-Katanga Province, Democratic Republic of the Congo",
+      "summary": "Lofoi Falls — Waterfall in Kundelungu National Park, Haut-Katanga Province, Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lofoi_Falls",
       "notability": 36
     },
@@ -1464,8 +1454,8 @@
       "lat": -1.462768,
       "lng": 29.416817,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Mountain",
-      "summary": "Mount Mikeno — Mountain in the Democratic Republic of the Congo.",
+      "condition": "Extinct volcano in the Democratic Republic of Congo",
+      "summary": "Mount Mikeno — Extinct volcano in the Democratic Republic of Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mikeno",
       "notability": 46
     },
@@ -2037,8 +2027,8 @@
       "lat": -6.1452,
       "lng": 23.6052,
       "location": "Dem. Rep. Congo, Africa",
-      "condition": "Building in Africa",
-      "summary": "Stade Kashala Bonzola — Building in Africa, Democratic Republic of the Congo.",
+      "condition": "Multi-use stadium in the Kanshi suburb of Mbuji-Mayi, Democratic Republic of the Congo",
+      "summary": "Stade Kashala Bonzola — Multi-use stadium in the Kanshi suburb of Mbuji-Mayi, Democratic Republic of the Congo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Kashala_Bonzola",
       "notability": 21
     },

@@ -325,12 +325,12 @@
     {
       "id": "normandy-church-of-saint-maclou",
       "name": "Church of Saint-Maclou",
-      "built": 1401,
-      "yearDisplay": "1401",
+      "built": 1521,
+      "yearDisplay": "1436–1521",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "era": "medieval",
+      "era": "renaissance",
       "lat": 49.4398,
       "lng": 1.0983,
       "condition": "Church located in Seine-Maritime, in Normandy, France",
@@ -517,15 +517,13 @@
       "era": "modern",
       "lat": 49.075,
       "lng": 1.535556,
-      "condition": "Property of Claude Monet at Giverny (Eure) in Normandy, France",
+      "condition": "Nonprofit that preserves the estate of Claude Monet in Giverny, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fondation_Monet_in_Giverny",
       "notability": 50,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Fondation Monet in Giverny",
       "location": "Normandy, Northern France",
-      "summary": "Claude Monet Foundation — Property of Claude Monet at Giverny (Eure) in Normandy, France."
+      "summary": "Claude Monet Foundation — Nonprofit that preserves the estate of Claude Monet in Giverny, Normandy, France."
     },
     {
       "id": "normandy-coutances-cathedral",

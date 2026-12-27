@@ -85,8 +85,8 @@
     {
       "id": "austria-salzburg-cathedral",
       "name": "Salzburg Cathedral",
-      "built": 701,
-      "yearDisplay": "701",
+      "built": 1628,
+      "yearDisplay": "1628",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -94,7 +94,7 @@
         "historic",
         "attraction"
       ],
-      "era": "medieval",
+      "era": "renaissance",
       "lat": 47.797778,
       "lng": 13.046944,
       "location": "Austria, Europe",
@@ -411,8 +411,8 @@
       "lat": 47.0739,
       "lng": 15.3913,
       "location": "Austria, Europe",
-      "condition": "Building in Graz, Austria",
-      "summary": "Eggenberg Castle, Graz — Building in Graz, Austria.",
+      "condition": "Most significant Baroque palace complex in the Austrian state of Styria",
+      "summary": "Eggenberg Castle, Graz — Most significant Baroque palace complex in the Austrian state of Styria in Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eggenberg_Palace,_Graz",
       "notability": 69
     },
@@ -670,16 +670,16 @@
     {
       "id": "austria-ancient-and-primeval-beech-forests-of-the-carpathians-and-ot",
       "name": "Ancient and Primeval Beech Forests of the Carpathians and Other Regions of Europe",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 49.0,
       "lng": 15.0,
       "location": "Austria, Europe",
@@ -768,8 +768,8 @@
       "lat": 47.2686,
       "lng": 11.3933,
       "location": "Austria, Europe",
-      "condition": "Building in Innsbruck, Austria",
-      "summary": "Golden Roof — Building in Innsbruck, Austria.",
+      "condition": "Landmark building in Innsbruck, Austria",
+      "summary": "Golden Roof — Landmark building in Innsbruck, Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Goldenes_Dachl",
       "notability": 57
     },
@@ -844,6 +844,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -947,6 +948,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1243,8 +1245,8 @@
       "lat": 48.2245,
       "lng": 16.3504,
       "location": "Austria, Europe",
-      "condition": "Building in Vienna, Austria",
-      "summary": "Vienna Volksoper — Building in Vienna, Austria.",
+      "condition": "Opera house in Vienna, Austria",
+      "summary": "Vienna Volksoper — Opera house in Vienna, Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vienna_Volksoper",
       "notability": 54
     },
@@ -1265,8 +1267,8 @@
       "lat": 48.18489,
       "lng": 16.41997,
       "location": "Austria, Europe",
-      "condition": "Human settlement in Austria",
-      "summary": "Gasometer — Human settlement in Austria.",
+      "condition": "Gas storage complex in Vienna",
+      "summary": "Gasometer — Gas storage complex in Vienna, Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vienna_Gasometers",
       "notability": 61
     },
@@ -1409,8 +1411,8 @@
       "lat": 47.502778,
       "lng": 13.189722,
       "location": "Austria, Europe",
-      "condition": "Cave",
-      "summary": "Eisriesenwelt — Cave in Austria.",
+      "condition": "Limestone and ice cave in Austria",
+      "summary": "Eisriesenwelt — Limestone and ice cave in Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eisriesenwelt",
       "notability": 63
     },
@@ -1429,8 +1431,8 @@
       "lat": 47.052778,
       "lng": 9.581944,
       "location": "Austria, Europe",
-      "condition": "Mountain",
-      "summary": "Grauspitz — Mountain in Austria.",
+      "condition": "Mountain in Switzerland",
+      "summary": "Grauspitz — Mountain in Switzerland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grauspitz",
       "notability": 61
     },
@@ -1489,8 +1491,8 @@
       "lat": 47.578611,
       "lng": 13.660556,
       "location": "Austria, Europe",
-      "condition": "Lake",
-      "summary": "Hallstätter See — Lake in Austria.",
+      "condition": "Lake in Salzkammergut, Austria",
+      "summary": "Hallstätter See — Lake in Salzkammergut, Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hallstätter_See",
       "notability": 55
     },
@@ -1589,7 +1591,7 @@
       "lat": 47.198056,
       "lng": 12.171389,
       "location": "Austria, Europe",
-      "condition": "Waterfall",
+      "condition": "Waterfall in Austria",
       "summary": "Krimml Waterfalls — Waterfall in Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Krimml_Waterfalls",
       "notability": 65
@@ -1831,7 +1833,7 @@
       "lat": 46.885278,
       "lng": 10.867222,
       "location": "Austria, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Austria",
       "summary": "Wildspitze — Mountain in Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wildspitze",
       "notability": 65
@@ -2067,8 +2069,8 @@
       "lat": 46.608847,
       "lng": 14.278281,
       "location": "Austria, Europe",
-      "condition": "Stadium",
-      "summary": "Wörthersee Stadion — Stadium in Austria.",
+      "condition": "Multi-purpose stadium in Klagenfurt",
+      "summary": "Wörthersee Stadion — Multi-purpose stadium in Klagenfurt, Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wörthersee_Stadion",
       "notability": 67
     },
@@ -2105,8 +2107,8 @@
       "lat": 48.1981,
       "lng": 16.2653,
       "location": "Austria, Europe",
-      "condition": "Building in Hütteldorf, Austria",
-      "summary": "Allianz Stadion — Building in Hütteldorf, Austria.",
+      "condition": "Football stadium in Vienna, Austria",
+      "summary": "Allianz Stadion — Football stadium in Vienna, Austria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Allianz_Stadion",
       "notability": 57
     }

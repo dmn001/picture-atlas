@@ -78,8 +78,8 @@
       "lat": 40.140647,
       "lng": 44.537949,
       "location": "Armenia, Asia",
-      "condition": "Fortress",
-      "summary": "Erebuni Fortress — Fortress in Armenia.",
+      "condition": "Fortified city, located in Armenia",
+      "summary": "Erebuni Fortress — Fortified city, located in Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Erebuni_Fortress",
       "notability": 75
     },
@@ -119,7 +119,7 @@
       "lat": 40.563917,
       "lng": 45.010808,
       "location": "Armenia, Asia",
-      "condition": "Monastery",
+      "condition": "Monastery in Armenia",
       "summary": "Sevanavank — Monastery in Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sevanavank",
       "notability": 59
@@ -263,8 +263,8 @@
       "lat": 40.157494,
       "lng": 44.291922,
       "location": "Armenia, Asia",
-      "condition": "Church",
-      "summary": "Saint Gayane Church — Church in Armenia.",
+      "condition": "7th-century Armenian church in Vagharshapat",
+      "summary": "Saint Gayane Church — 7th-century Armenian church in Vagharshapat, Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Gayane_Church",
       "notability": 58
     },
@@ -284,8 +284,8 @@
       "lat": 40.167019,
       "lng": 44.309639,
       "location": "Armenia, Asia",
-      "condition": "Church",
-      "summary": "St. Hripsime — Church in Armenia.",
+      "condition": "Church in Vagharshapat, Armenia",
+      "summary": "St. Hripsime — Church in Vagharshapat, Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saint_Hripsime_Church",
       "notability": 66
     },
@@ -456,8 +456,8 @@
     {
       "id": "armenia-haghartsin-monastery",
       "name": "Haghartsin Monastery",
-      "built": 1000,
-      "yearDisplay": "1000",
+      "built": 950,
+      "yearDisplay": "10th–13th century",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -508,8 +508,8 @@
       "lat": 40.533934,
       "lng": 44.716257,
       "location": "Armenia, Asia",
-      "condition": "Monastery",
-      "summary": "Kecharis Monastery — Monastery in Armenia.",
+      "condition": "Medieval Armenian monastery complex",
+      "summary": "Kecharis Monastery — Medieval Armenian monastery complex in Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kecharis_Monastery",
       "notability": 43
     },
@@ -568,8 +568,8 @@
       "lat": 40.339428,
       "lng": 44.388653,
       "location": "Armenia, Asia",
-      "condition": "Monastery",
-      "summary": "Hovhannavank — Monastery in Armenia.",
+      "condition": "Medieval monastery in Armenia",
+      "summary": "Hovhannavank — Medieval monastery in Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hovhannavank",
       "notability": 42
     },
@@ -629,7 +629,7 @@
       "lat": 39.684863,
       "lng": 45.232868,
       "location": "Armenia, Asia",
-      "condition": "Monastery",
+      "condition": "Monastery in Armenia",
       "summary": "Noravank — Monastery in Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Noravank",
       "notability": 61
@@ -679,8 +679,8 @@
       "name": "Erivan Fortress",
       "built": 1582,
       "yearDisplay": "1582",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2013,
+      "status": "gone",
       "category": "castle",
       "themes": [
         "historic"
@@ -1011,7 +1011,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 40.3739,
       "lng": 45.1812,
@@ -1448,8 +1450,8 @@
       "lat": 40.330278,
       "lng": 44.273333,
       "location": "Armenia, Asia",
-      "condition": "Observatory",
-      "summary": "Byurakan Observatory — Observatory in Armenia.",
+      "condition": "Astronomical observatory owned and operated by the Armenian Academy of Sciences",
+      "summary": "Byurakan Observatory — Astronomical observatory owned and operated by the Armenian Academy of Sciences in Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Byurakan_Observatory",
       "notability": 58
     },
@@ -1830,8 +1832,8 @@
       "lat": 40.093625,
       "lng": 43.946703,
       "location": "Armenia, Asia",
-      "condition": "Plain",
-      "summary": "Sardarapat Memorial — Plain in Armenia.",
+      "condition": "War memorial in Araks, Armenia",
+      "summary": "Sardarapat Memorial — War memorial in Araks, Armenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardarapat_Memorial",
       "notability": 39
     },

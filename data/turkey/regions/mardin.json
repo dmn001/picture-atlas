@@ -133,7 +133,9 @@
       "condition": "Arch dam in Mardin, Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dara_Dam",
       "notability": 32,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Mardin, Southeastern Anatolia",
       "summary": "Dara Dam — Arch dam in Mardin, Turkey."
     },

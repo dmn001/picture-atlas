@@ -230,8 +230,8 @@
     {
       "id": "veneto-basilica-of-saint-anthony-of-padua",
       "name": "Basilica of Saint Anthony of Padua",
-      "built": 1238,
-      "yearDisplay": "1238",
+      "built": 1310,
+      "yearDisplay": "1232–1310",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -646,8 +646,8 @@
     {
       "id": "veneto-ponte-della-libert",
       "name": "Ponte della Libertà",
-      "built": 1841,
-      "yearDisplay": "1841",
+      "built": 1933,
+      "yearDisplay": "1933",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
@@ -657,9 +657,7 @@
       "condition": "Arched bridge in Veneto, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_della_Libertà",
       "notability": 55,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Veneto, Northeast Italy",
       "summary": "Ponte della Libertà — Arched bridge in Veneto, Italy."
     },
@@ -796,7 +794,7 @@
       "era": "medieval",
       "lat": 45.407222,
       "lng": 11.875278,
-      "condition": "Building in Padua, Veneto, Italy",
+      "condition": "Medieval market hall, town hall and palace of justice building in Padua, in the Veneto region of Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palazzo_della_Ragione,_Padua",
       "notability": 53,
       "themes": [
@@ -804,7 +802,7 @@
       ],
       "aliases": "Palazzo della Ragione, Padua",
       "location": "Veneto, Northeast Italy",
-      "summary": "Palazzo della Ragione — Building in Padua, Veneto, Italy."
+      "summary": "Palazzo della Ragione — Medieval market hall, town hall and palace of justice building in Padua, in the Veneto region of Italy."
     },
     {
       "id": "veneto-ponte-dell-accademia",
@@ -820,7 +818,9 @@
       "condition": "Bridge in Venice, Veneto, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ponte_dell'Accademia",
       "notability": 55,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Veneto, Northeast Italy",
       "summary": "Ponte dell'Accademia — Bridge in Venice, Veneto, Italy."
     },

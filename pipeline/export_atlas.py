@@ -13,10 +13,11 @@ import json
 import math
 import re
 from collections import Counter, defaultdict
+from dataclasses import replace
 from pathlib import Path
 from urllib.parse import unquote
 
-from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS, YEAR_FIXES
+from .config import DEFAULT_DEDUP_METERS, EXTRAS_DEDUP_METERS, PLACE_FIXES, YEAR_FIXES
 from .curate import CuratedLandmark, curate_from_db, find_excluded_settlements
 from .naming import other_names, place_name, place_text, summary, tidy_condition
 
@@ -147,6 +148,7 @@ def era_for_atlas(atlas: str, yr: int) -> str:
 
 # Where a place without a year is on the timeline, and what the atlas shows for it
 NO_YEAR, NO_YEAR_TEXT = 1850, "Historic"
+NATURE_YEAR, NATURE_YEAR_TEXT = 1950, "Natural Icon"
 
 
 def article_of(url: str | None) -> str:
@@ -154,6 +156,16 @@ def article_of(url: str | None) -> str:
 
 
 def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, item: CuratedLandmark) -> dict:
+    better = PLACE_FIXES.get(article_of(item.wikipedia_url), {})
+    item = replace(
+        item,
+        description=better.get("text", item.description),
+        category=better.get("category", item.category),
+        themes=better.get("themes", item.themes),
+        status=better.get("status", item.status),
+        demolished=better.get("ruinedYear", item.demolished),
+        built=None if better.get("category") == "natural" else item.built,
+    )
     fix = YEAR_FIXES.get(article_of(item.wikipedia_url))
     if item.built is not None:
         yr = item.built
@@ -161,7 +173,7 @@ def to_atlas_entry(atlas: str, region_slug: str, region_name: str, nation: str, 
         if fix and fix.get("was", {}).get("year") == yr:  # the start of building
             yr, yr_disp = fix["year"], fix["text"]
     elif item.category == "natural":
-        yr, yr_disp = 1950, "Natural Icon"
+        yr, yr_disp = NATURE_YEAR, NATURE_YEAR_TEXT
     else:
         yr, yr_disp = (fix["year"], fix["text"]) if fix else (NO_YEAR, NO_YEAR_TEXT)
     desc = item.description.strip() or ("UNESCO World Heritage Site" if item.is_unesco else "Notable landmark")

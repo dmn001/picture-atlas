@@ -280,9 +280,7 @@
       "condition": "Modernist office building in Rio de Janerio, Rio de Janeiro, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gustavo_Capanema_Palace",
       "notability": 44,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Rio de Janeiro, Southeast Brazil",
       "summary": "Gustavo Capanema Palace — Modernist office building in Rio de Janerio, Rio de Janeiro, Brazil."
     },
@@ -563,7 +561,7 @@
       "era": "industrial",
       "lat": -22.508139,
       "lng": -43.175222,
-      "condition": "Building in Petrópolis, Rio de Janeiro, Brazil",
+      "condition": "Museum in Petrópolis, Rio de Janeiro, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperial_Museum_of_Brazil",
       "notability": 42,
       "themes": [
@@ -571,7 +569,7 @@
         "attraction"
       ],
       "location": "Rio de Janeiro, Southeast Brazil",
-      "summary": "Imperial Museum of Brazil — Building in Petrópolis, Rio de Janeiro, Brazil."
+      "summary": "Imperial Museum of Brazil — Museum in Petrópolis, Rio de Janeiro, Brazil."
     },
     {
       "id": "rio-de-janeiro-arpoador",
@@ -584,14 +582,14 @@
       "era": "modern",
       "lat": -22.990556,
       "lng": -43.191667,
-      "condition": "Notable landmark in Rio de Janeiro, Brazil",
+      "condition": "Region on the southern zone of the city of Rio de Janeiro, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arpoador",
       "notability": 39,
       "themes": [
         "nature"
       ],
       "location": "Rio de Janeiro, Southeast Brazil",
-      "summary": "Arpoador — Notable landmark in Rio de Janeiro, Brazil."
+      "summary": "Arpoador — Region on the southern zone of the city of Rio de Janeiro, Brazil."
     },
     {
       "id": "rio-de-janeiro-copacabana",
@@ -842,8 +840,8 @@
       "name": "Autódromo Internacional Nelson Piquet",
       "built": 1978,
       "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2012,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"

@@ -42,16 +42,16 @@
     {
       "id": "colima-revillagigedo-islands",
       "name": "Revillagigedo Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 18.821389,
       "lng": -112.763889,
       "location": "Colima, Central Mexico",

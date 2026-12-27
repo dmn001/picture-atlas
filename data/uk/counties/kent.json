@@ -346,8 +346,8 @@
       "lat": 51.1746,
       "lng": 0.183678,
       "location": "Kent, England",
-      "condition": "Historic building near Tonbridge, Kent in England",
-      "summary": "Penshurst Place — Historic building near Tonbridge, Kent in England.",
+      "condition": "Historic medieval house in Kent, England",
+      "summary": "Penshurst Place — Historic medieval house in Kent, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Penshurst_Place",
       "notability": 52
     },
@@ -767,7 +767,6 @@
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -1053,6 +1052,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",

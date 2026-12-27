@@ -331,8 +331,8 @@
       "lat": 41.895278,
       "lng": 12.473611,
       "location": "Italy, Europe",
-      "condition": "Structure in Ancient Rome",
-      "summary": "Theatre of Pompey — Structure in Ancient Rome, Italy.",
+      "condition": "Ancient Roman theater in Rome",
+      "summary": "Theatre of Pompey — Ancient Roman theater in Rome, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Theatre_of_Pompey",
       "notability": 72
     },
@@ -352,8 +352,8 @@
       "lat": 41.90611,
       "lng": 12.47639,
       "location": "Italy, Europe",
-      "condition": "Building in Campo Marzio, Italy",
-      "summary": "Mausoleum of Augustus — Building in Campo Marzio, Italy.",
+      "condition": "Ancient Roman tomb in Rome, Italy",
+      "summary": "Mausoleum of Augustus — Ancient Roman tomb in Rome, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Augustus",
       "notability": 79
     },
@@ -973,8 +973,8 @@
     {
       "id": "italy-modena-cathedral",
       "name": "Modena Cathedral",
-      "built": 1050,
-      "yearDisplay": "1050",
+      "built": 1099,
+      "yearDisplay": "1099–1319",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1036,8 +1036,8 @@
     {
       "id": "italy-santa-maria-del-popolo",
       "name": "Santa Maria del Popolo",
-      "built": 1099,
-      "yearDisplay": "1099",
+      "built": 1477,
+      "yearDisplay": "1477",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1091,8 +1091,8 @@
       "lat": 41.889444,
       "lng": 12.469722,
       "location": "Italy, Europe",
-      "condition": "Church",
-      "summary": "Santa Maria in Trastevere — Church in Italy.",
+      "condition": "Titular church and minor basilica located in Trastevere, Rome",
+      "summary": "Santa Maria in Trastevere — Titular church and minor basilica located in Trastevere, Rome, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_Maria_in_Trastevere",
       "notability": 77
     },
@@ -1228,8 +1228,8 @@
     {
       "id": "italy-basilica-of-saint-anthony-of-padua",
       "name": "Basilica of Saint Anthony of Padua",
-      "built": 1238,
-      "yearDisplay": "1238",
+      "built": 1310,
+      "yearDisplay": "1232–1310",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1567,8 +1567,8 @@
       "id": "italy-santa-maria-delle-grazie",
       "name": "Santa Maria delle Grazie",
       "aliases": "Santa Maria delle Grazie, Milan",
-      "built": 1401,
-      "yearDisplay": "1401",
+      "built": 1497,
+      "yearDisplay": "1463–1497",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1777,8 +1777,8 @@
     {
       "id": "italy-san-luigi-dei-francesi",
       "name": "San Luigi dei Francesi",
-      "built": 1518,
-      "yearDisplay": "1518",
+      "built": 1589,
+      "yearDisplay": "1589",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -1874,8 +1874,8 @@
       "lat": 41.9,
       "lng": 12.4875,
       "location": "Italy, Europe",
-      "condition": "Historic building in Rome, Italy; official residence of the President of the Italian Republic",
-      "summary": "Quirinal Palace — Historic building in Rome, Italy; official residence of the President of the Italian Republic.",
+      "condition": "Official residence of the President of Italy",
+      "summary": "Quirinal Palace — Official residence of the President of Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Quirinal_Palace",
       "notability": 99
     },
@@ -1896,8 +1896,8 @@
       "lat": 41.901235,
       "lng": 12.479771,
       "location": "Italy, Europe",
-      "condition": "Building in Rome, Italy",
-      "summary": "Palazzo Chigi — Building in Rome, Italy.",
+      "condition": "Official residence of the prime minister of Italy",
+      "summary": "Palazzo Chigi — Official residence of the prime minister of Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chigi_Palace",
       "notability": 74
     },
@@ -2476,16 +2476,16 @@
     {
       "id": "italy-aeolian-islands",
       "name": "Aeolian Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 38.496667,
       "lng": 14.935833,
       "location": "Italy, Europe",
@@ -2603,16 +2603,16 @@
     {
       "id": "italy-blue-grotto",
       "name": "Blue Grotto",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 40.56102,
       "lng": 14.205419,
       "location": "Italy, Europe",
@@ -2630,6 +2630,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "ancient",
@@ -2884,8 +2885,8 @@
       "lat": 41.893333,
       "lng": 12.484444,
       "location": "Italy, Europe",
-      "condition": "Prison",
-      "summary": "Mamertine Prison — Prison in Italy.",
+      "condition": "Roman historical prison",
+      "summary": "Mamertine Prison — Roman historical prison in Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mamertine_Prison",
       "notability": 70
     },
@@ -2905,8 +2906,8 @@
       "lat": 44.425046,
       "lng": 12.209169,
       "location": "Italy, Europe",
-      "condition": "Mausoleum",
-      "summary": "Mausoleum of Theodoric — Mausoleum in Italy.",
+      "condition": "Ancient monument in Ravenna, Italy",
+      "summary": "Mausoleum of Theodoric — Ancient monument in Ravenna, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mausoleum_of_Theodoric",
       "notability": 75
     },
@@ -3025,6 +3026,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -3199,8 +3201,8 @@
       "lat": 40.836136,
       "lng": 14.249283,
       "location": "Italy, Europe",
-      "condition": "Building in Naples, Italy",
-      "summary": "Royal Palace of Naples — Building in Naples, Italy.",
+      "condition": "Historic building located in Piazza del Plebiscito, in the historic center of Naples, Italy",
+      "summary": "Royal Palace of Naples — Historic building located in Piazza del Plebiscito, in the historic center of Naples, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Naples",
       "notability": 70
     },
@@ -3528,6 +3530,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "medieval",

@@ -242,8 +242,8 @@
       "lat": 41.950556,
       "lng": 21.298889,
       "location": "North Macedonia, Europe",
-      "condition": "Monastery",
-      "summary": "Andreaš Monastery — Monastery in North Macedonia.",
+      "condition": "Monastery in Saraj, North Macedonia",
+      "summary": "Andreaš Monastery — Monastery in Saraj, North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Andrew's_Monastery_(Matka)",
       "notability": 32
     },
@@ -387,8 +387,8 @@
       "lat": 41.03075,
       "lng": 21.335,
       "location": "North Macedonia, Europe",
-      "condition": "Mosque",
-      "summary": "Jeni Mosque — Mosque in North Macedonia.",
+      "condition": "Former mosque in Bitola, North Macedonia",
+      "summary": "Jeni Mosque — Former mosque in Bitola, North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Mosque,_Bitola",
       "notability": 39
     },
@@ -467,8 +467,8 @@
       "lat": 42.06675,
       "lng": 21.02781,
       "location": "North Macedonia, Europe",
-      "condition": "Monastery",
-      "summary": "Lešok Monastery — Monastery in North Macedonia.",
+      "condition": "Macedonian Orthodox monastery in Lešok, North Macedonia",
+      "summary": "Lešok Monastery — Macedonian Orthodox monastery in Lešok, North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lešok_Monastery",
       "notability": 32
     },
@@ -488,8 +488,8 @@
       "lat": 41.112314,
       "lng": 20.79625,
       "location": "North Macedonia, Europe",
-      "condition": "Historic building in Ohrid, Macedonia",
-      "summary": "Robevi family house — Historic building in Ohrid, Macedonia.",
+      "condition": "Famous and historic building in Ohrid, North Macedonia",
+      "summary": "Robevi family house — Famous and historic building in Ohrid, North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Robevi_family_house",
       "notability": 39
     },
@@ -847,8 +847,8 @@
       "lat": 42.208611,
       "lng": 22.362222,
       "location": "North Macedonia, Europe",
-      "condition": "Monastery",
-      "summary": "Osogovo Monastery — Monastery in North Macedonia.",
+      "condition": "Macedonian Orthodox monastery near Kriva Palanka, North Macedonia",
+      "summary": "Osogovo Monastery — Macedonian Orthodox monastery near Kriva Palanka, North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Osogovo_Monastery",
       "notability": 36
     },
@@ -1337,7 +1337,7 @@
       "lat": 41.383333,
       "lng": 21.683333,
       "location": "North Macedonia, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in North Macedonia",
       "summary": "Babuna — Mountain in North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Babuna_(mountain)",
       "notability": 31
@@ -1438,8 +1438,8 @@
       "lat": 41.763117,
       "lng": 20.537567,
       "location": "North Macedonia, Europe",
-      "condition": "Waterfall",
-      "summary": "Korab Falls — Waterfall in North Macedonia.",
+      "condition": "Waterfall on Mount Korab, North Macedonia",
+      "summary": "Korab Falls — Waterfall on Mount Korab, North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Korab_Falls",
       "notability": 34
     },
@@ -1743,8 +1743,8 @@
       "lat": 41.991944,
       "lng": 20.798056,
       "location": "North Macedonia, Europe",
-      "condition": "Mountain",
-      "summary": "Titov Vrv — Mountain in North Macedonia.",
+      "condition": "Peak in North Macedonia",
+      "summary": "Titov Vrv — Peak in North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Titov_Vrv",
       "notability": 45
     },
@@ -1783,7 +1783,7 @@
       "lat": 41.965278,
       "lng": 21.394444,
       "location": "North Macedonia, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in North Macedonia",
       "summary": "Vodno — Mountain in North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vodno",
       "notability": 54
@@ -2003,8 +2003,8 @@
       "lat": 41.112222,
       "lng": 20.790833,
       "location": "North Macedonia, Europe",
-      "condition": "Monastery",
-      "summary": "Saint Panteleimon — Monastery in North Macedonia.",
+      "condition": "Byzantine church in North Macedonia",
+      "summary": "Saint Panteleimon — Byzantine church in North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saints_Clement_and_Panteleimon",
       "notability": 50
     },
@@ -2100,8 +2100,8 @@
       "lat": 41.979722,
       "lng": 21.466111,
       "location": "North Macedonia, Europe",
-      "condition": "Skyscraper",
-      "summary": "Cevahir Towers — Skyscraper in North Macedonia.",
+      "condition": "Tallest skyscrapers in North Macedonia",
+      "summary": "Cevahir Towers — Tallest skyscrapers in North Macedonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cevahir_Towers",
       "notability": 33
     }

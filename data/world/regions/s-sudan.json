@@ -113,8 +113,8 @@
       "lat": 9.535556,
       "lng": 31.653611,
       "location": "S. Sudan, Africa",
-      "condition": "Building in South Sudan",
-      "summary": "Malakal Stadium — Building in South Sudan.",
+      "condition": "Multi-use stadium in Malakal, South Sudan",
+      "summary": "Malakal Stadium — Multi-use stadium in Malakal, South Sudan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Malakal_Stadium",
       "notability": 14
     },
@@ -126,9 +126,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 4.82727,
       "lng": 31.6003,
@@ -153,8 +151,8 @@
       "lat": 7.717225,
       "lng": 27.991408,
       "location": "S. Sudan, Africa",
-      "condition": "Building in South Sudan",
-      "summary": "Wau Stadium — Building in South Sudan.",
+      "condition": "Football stadium in South Sudan",
+      "summary": "Wau Stadium — Football stadium in South Sudan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wau_Stadium",
       "notability": 17
     },
@@ -293,8 +291,8 @@
       "lat": 4.836801,
       "lng": 31.549932,
       "location": "S. Sudan, Africa",
-      "condition": "Notable landmark",
-      "summary": "Juba Game Reserve — Notable landmark in South Sudan.",
+      "condition": "Protected area in South Sudan, Africa",
+      "summary": "Juba Game Reserve — Protected area in South Sudan, Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Juba_Game_Reserve",
       "notability": 17
     },
@@ -431,8 +429,8 @@
       "lat": 6.8158,
       "lng": 29.6649,
       "location": "S. Sudan, Africa",
-      "condition": "Building in South Sudan",
-      "summary": "Holy Family Cathedral, Rumbek — Building in South Sudan.",
+      "condition": "Roman Catholic church in South Sudan",
+      "summary": "Holy Family Cathedral, Rumbek — Roman Catholic church in South Sudan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Family_Cathedral,_Rumbek",
       "notability": 20
     },
@@ -452,8 +450,8 @@
       "lat": 4.843056,
       "lng": 31.615833,
       "location": "S. Sudan, Africa",
-      "condition": "Building in Africa",
-      "summary": "Juba Stadium — Building in Africa, South Sudan.",
+      "condition": "Stadium in Juba, South Sudan",
+      "summary": "Juba Stadium — Stadium in Juba, South Sudan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Juba_National_Stadium",
       "notability": 45
     },

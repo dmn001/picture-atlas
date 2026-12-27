@@ -194,8 +194,8 @@
       "lat": 64.146667,
       "lng": -21.940278,
       "location": "Iceland, Europe",
-      "condition": "Building of parliament of Iceland",
-      "summary": "Alþingishúsið — Building of parliament of Iceland.",
+      "condition": "Parliament building of Iceland",
+      "summary": "Alþingishúsið — Parliament building of Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alþingishúsið",
       "notability": 52
     },
@@ -214,8 +214,8 @@
       "lat": 65.096944,
       "lng": -14.731667,
       "location": "Iceland, Europe",
-      "condition": "Place in Norður-Múlasýsla, Iceland",
-      "summary": "Hallormsstaðaskógur — Place in Norður-Múlasýsla, Iceland.",
+      "condition": "Larger forests in Iceland, covering and includes, the only village in Iceland",
+      "summary": "Hallormsstaðaskógur — Larger forests in Iceland, covering and includes, the only village in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hallormsstaðaskógur",
       "notability": 41
     },
@@ -432,8 +432,8 @@
       "lat": 65.821919,
       "lng": -16.388169,
       "location": "Iceland, Europe",
-      "condition": "Waterfall",
-      "summary": "Dettifoss — Waterfall in Iceland.",
+      "condition": "Waterfall in Vatnajökull National Park in Northeast Iceland",
+      "summary": "Dettifoss — Waterfall in Vatnajökull National Park in Northeast Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dettifoss",
       "notability": 77
     },
@@ -532,7 +532,7 @@
       "lat": 64.083333,
       "lng": -21.783333,
       "location": "Iceland, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Iceland",
       "summary": "Elliðavatn — Lake in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Elliðavatn",
       "notability": 39
@@ -632,7 +632,7 @@
       "lat": 64.395833,
       "lng": -21.241111,
       "location": "Iceland, Europe",
-      "condition": "Waterfall",
+      "condition": "Waterfall in Iceland",
       "summary": "Glymur — Waterfall in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Glymur",
       "notability": 52
@@ -772,8 +772,8 @@
       "lat": 64.085556,
       "lng": -21.313611,
       "location": "Iceland, Europe",
-      "condition": "Mountain",
-      "summary": "Hengill — Mountain in Iceland.",
+      "condition": "Mountain range in Iceland",
+      "summary": "Hengill — Mountain range in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hengill",
       "notability": 52
     },
@@ -812,8 +812,8 @@
       "lat": 64.84,
       "lng": -18.11,
       "location": "Iceland, Europe",
-      "condition": "Area in Iceland",
-      "summary": "Highlands of Iceland — Area in Iceland.",
+      "condition": "Geographical area of Iceland",
+      "summary": "Highlands of Iceland — Geographical area of Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Highlands_of_Iceland",
       "notability": 64
     },
@@ -893,7 +893,7 @@
       "lat": 64.013767,
       "lng": -16.678258,
       "location": "Iceland, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Iceland",
       "summary": "Hvannadalshnjúkur — Mountain in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hvannadalshnjúkur",
       "notability": 75
@@ -973,7 +973,7 @@
       "lat": 65.533333,
       "lng": -20.5,
       "location": "Iceland, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Iceland",
       "summary": "Hóp — Lake in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hóp_(Iceland)",
       "notability": 43
@@ -1093,8 +1093,8 @@
       "lat": 63.926833,
       "lng": -21.970223,
       "location": "Iceland, Europe",
-      "condition": "Lake",
-      "summary": "Kleifarvatn — Lake in Iceland.",
+      "condition": "Lake on the Reykjanes Peninsula in Iceland",
+      "summary": "Kleifarvatn — Lake on the Reykjanes Peninsula in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kleifarvatn",
       "notability": 47
     },
@@ -1133,8 +1133,8 @@
       "lat": 64.661112,
       "lng": -16.665428,
       "location": "Iceland, Europe",
-      "condition": "Mountain",
-      "summary": "Kverkfjöll — Mountain in Iceland.",
+      "condition": "Volcano in Iceland",
+      "summary": "Kverkfjöll — Volcano in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kverkfjöll",
       "notability": 46
     },
@@ -1173,7 +1173,7 @@
       "lat": 64.183333,
       "lng": -18.25,
       "location": "Iceland, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Iceland",
       "summary": "Langisjór — Lake in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Langisjór",
       "notability": 45
@@ -1213,8 +1213,8 @@
       "lat": 64.25971,
       "lng": -21.122772,
       "location": "Iceland, Europe",
-      "condition": "Site of the Icelandic parliament before 1300s",
-      "summary": "Lögberg — Site of the Icelandic parliament before 1300s in Iceland.",
+      "condition": "UNESCO World Heritage Site, of the Icelandic parliament before the 14th century",
+      "summary": "Lögberg — UNESCO World Heritage Site, of the Icelandic parliament before the 14th century in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lögberg",
       "notability": 40
     },
@@ -1233,7 +1233,7 @@
       "lat": 65.6,
       "lng": -17.0,
       "location": "Iceland, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Iceland",
       "summary": "Mývatn — Lake in Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mývatn",
       "notability": 81
@@ -1771,8 +1771,8 @@
       "lat": 63.433301,
       "lng": -20.248769,
       "location": "Iceland, Europe",
-      "condition": "Mountain",
-      "summary": "Eldfell — Mountain in Iceland.",
+      "condition": "Volcanic cone in Heimaey, Iceland",
+      "summary": "Eldfell — Volcanic cone in Heimaey, Iceland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eldfell",
       "notability": 70
     },

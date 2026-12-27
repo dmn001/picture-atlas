@@ -408,7 +408,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 54.0521,
       "lng": -7.80973,
@@ -487,7 +489,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 54.1333,
       "lng": -7.36667,

@@ -110,14 +110,14 @@
       "era": "renaissance",
       "lat": 29.173361,
       "lng": 121.042999,
-      "condition": "Building in Zhejiang, China",
+      "condition": "Buddhist temple on Tiantai Mountain in Zhejiang, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guoqing_Temple",
       "notability": 44,
       "themes": [
         "historic"
       ],
       "location": "Zhejiang, East China",
-      "summary": "Guoqing Temple — Building in Zhejiang, China."
+      "summary": "Guoqing Temple — Buddhist temple on Tiantai Mountain in Zhejiang, China."
     },
     {
       "id": "zhejiang-ashoka-temple",
@@ -151,14 +151,14 @@
       "era": "medieval",
       "lat": 29.982659,
       "lng": 121.516056,
-      "condition": "Building in Jiangbei District, Zhejiang, China",
+      "condition": "Buddhist temple in Zhejiang, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baoguo_Temple_(Zhejiang)",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Zhejiang, East China",
-      "summary": "Baoguo Temple — Building in Jiangbei District, Zhejiang, China."
+      "summary": "Baoguo Temple — Buddhist temple in Zhejiang, China."
     },
     {
       "id": "zhejiang-grand-canal",
@@ -492,14 +492,14 @@
       "era": "medieval",
       "lat": 29.987778,
       "lng": 122.382472,
-      "condition": "Building in Puji Temple, Zhejiang, China",
+      "condition": "Buddhist temple in Zhejiang, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puji_Temple",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Zhejiang, East China",
-      "summary": "Puji Temple — Building in Puji Temple, Zhejiang, China."
+      "summary": "Puji Temple — Buddhist temple in Zhejiang, China."
     },
     {
       "id": "zhejiang-ten-scenes-of-west-lake",
@@ -532,14 +532,14 @@
       "era": "ancient",
       "lat": 29.806667,
       "lng": 121.790833,
-      "condition": "Building in Yinzhou District, Zhejiang, China",
+      "condition": "Notable Chan Buddhist temple in Ningbo, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tiantong_Temple",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Zhejiang, East China",
-      "summary": "Tiantong Temple — Building in Yinzhou District, Zhejiang, China."
+      "summary": "Tiantong Temple — Notable Chan Buddhist temple in Ningbo, Zhejiang, China."
     },
     {
       "id": "zhejiang-xitang",
@@ -565,19 +565,19 @@
     {
       "id": "zhejiang-yijiangshan-islands",
       "name": "Yijiangshan Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 28.61,
       "lng": 121.82,
       "condition": "Island in Zhejiang, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yijiangshan_Islands",
       "notability": 42,
       "themes": [
-        "historic"
+        "nature"
       ],
       "location": "Zhejiang, East China",
       "summary": "Yijiangshan Islands — Island in Zhejiang, China."
@@ -828,11 +828,11 @@
     {
       "id": "zhejiang-qiandao-lake",
       "name": "Qiandao Lake",
-      "built": 1960,
-      "yearDisplay": "1960",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "natural",
       "era": "modern",
       "lat": 29.609167,
       "lng": 118.99,

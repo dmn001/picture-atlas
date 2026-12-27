@@ -118,8 +118,8 @@
       "lat": 35.065833,
       "lng": -107.623611,
       "location": "New Mexico, West",
-      "condition": "Human settlement in Cibola County, New Mexico, United States of America",
-      "summary": "Acomita Lake — Human settlement in Cibola County, New Mexico, United States of America.",
+      "condition": "Census-designated place in Cibola County, New Mexico, United States",
+      "summary": "Acomita Lake — Census-designated place in Cibola County, New Mexico, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Acomita_Lake,_New_Mexico",
       "notability": 40
     },
@@ -290,9 +290,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 35.6823,
       "lng": -105.94,
@@ -318,8 +316,8 @@
       "lat": 35.067778,
       "lng": -107.565278,
       "location": "New Mexico, West",
-      "condition": "Human settlement in Cibola County, New Mexico, United States of America",
-      "summary": "North Acomita Village — Human settlement in Cibola County, New Mexico, United States of America.",
+      "condition": "Census-designated place in Cibola County, New Mexico, United States",
+      "summary": "North Acomita Village — Census-designated place in Cibola County, New Mexico, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/North_Acomita_Village,_New_Mexico",
       "notability": 42
     },
@@ -338,8 +336,8 @@
       "lat": 35.687847,
       "lng": -105.938204,
       "location": "New Mexico, West",
-      "condition": "Building in Santa Fe",
-      "summary": "Palace of the Governors — Building in Santa Fe, New Mexico.",
+      "condition": "Historic house in New Mexico, United States",
+      "summary": "Palace of the Governors — Historic house in New Mexico, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Governors",
       "notability": 52
     },
@@ -378,8 +376,8 @@
       "lat": 35.9756,
       "lng": -106.228,
       "location": "New Mexico, West",
-      "condition": "Notable landmark",
-      "summary": "Puye Cliff Dwellings — Notable landmark in New Mexico.",
+      "condition": "Ruins of an abandoned pueblo",
+      "summary": "Puye Cliff Dwellings — Ruins of an abandoned pueblo in New Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puye_Cliff_Dwellings",
       "notability": 39
     },
@@ -391,9 +389,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 36.476239,
       "lng": -105.732261,
@@ -440,8 +436,8 @@
       "lat": 35.0375,
       "lng": -107.623889,
       "location": "New Mexico, West",
-      "condition": "Human settlement in Cibola County, New Mexico, United States of America",
-      "summary": "Skyline-Ganipa — Human settlement in Cibola County, New Mexico, United States of America.",
+      "condition": "Census-designated place in Cibola County, New Mexico, United States",
+      "summary": "Skyline-Ganipa — Census-designated place in Cibola County, New Mexico, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Skyline-Ganipa,_New_Mexico",
       "notability": 40
     },

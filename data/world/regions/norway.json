@@ -126,8 +126,8 @@
     {
       "id": "norway-nidaros-cathedral",
       "name": "Nidaros Cathedral",
-      "built": 1201,
-      "yearDisplay": "1201",
+      "built": 1070,
+      "yearDisplay": "c. 1070–1300",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -467,8 +467,8 @@
       "lat": 60.3196,
       "lng": 5.329478,
       "location": "Norway, Europe",
-      "condition": "Building in Bergen, Vestland, Norway",
-      "summary": "Troldhaugen — Building in Bergen, Vestland, Norway.",
+      "condition": "Former home of Edvard Grieg in Bergen, Norway",
+      "summary": "Troldhaugen — Former home of Edvard Grieg in Bergen, Norway.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Troldhaugen",
       "notability": 47
     },
@@ -528,6 +528,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gjøa",
       "notability": 53,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Norway, Europe",
@@ -569,8 +570,8 @@
       "lat": 59.665108,
       "lng": 10.765228,
       "location": "Norway, Europe",
-      "condition": "University",
-      "summary": "Norwegian University of Life Sciences — University in Norway.",
+      "condition": "University in Ås, Norway",
+      "summary": "Norwegian University of Life Sciences — University in Ås, Norway.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Norwegian_University_of_Life_Sciences",
       "notability": 53
     },
@@ -913,8 +914,8 @@
       "lat": 61.651944,
       "lng": 8.554444,
       "location": "Norway, Europe",
-      "condition": "Mountain",
-      "summary": "Glittertind — Mountain in Norway.",
+      "condition": "Mountain in Innlandet, Norway",
+      "summary": "Glittertind — Mountain in Innlandet, Norway.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Glittertind",
       "notability": 52
     },
@@ -1772,8 +1773,8 @@
       "lat": 59.37917,
       "lng": 10.52778,
       "location": "Norway, Europe",
-      "condition": "Prison",
-      "summary": "Bastøy Prison — Prison in Norway.",
+      "condition": "Prison on Bastøy Island, Norway",
+      "summary": "Bastøy Prison — Prison on Bastøy Island, Norway.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bastøy_Prison",
       "notability": 56
     },
@@ -2027,8 +2028,8 @@
       "lat": 59.140472,
       "lng": 11.286542,
       "location": "Norway, Europe",
-      "condition": "Prison",
-      "summary": "Halden Prison — Prison in Norway.",
+      "condition": "Maximum-security prison in Halden, Norway",
+      "summary": "Halden Prison — Maximum-security prison in Halden, Norway.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Halden_Prison",
       "notability": 50
     },

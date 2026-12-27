@@ -50,14 +50,14 @@
       "era": "industrial",
       "lat": 12.034719,
       "lng": 75.261428,
-      "condition": "Building in Puducherry, India",
+      "condition": "Hindu temple in Kerala, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Madayi_Kavu",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Puducherry, South India",
-      "summary": "Madayi Kavu — Building in Puducherry, India."
+      "summary": "Madayi Kavu — Hindu temple in Kerala, Puducherry, India."
     },
     {
       "id": "puducherry-manakula-vinayagar-temple",
@@ -171,14 +171,14 @@
       "era": "modern",
       "lat": 11.9325,
       "lng": 79.8358,
-      "condition": "Human settlement in Puducherry, India",
+      "condition": "Beach in Puducherry, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Promenade_Beach",
       "notability": 32,
       "themes": [
         "attraction"
       ],
       "location": "Puducherry, South India",
-      "summary": "Promenade Beach — Human settlement in Puducherry, India."
+      "summary": "Promenade Beach — Beach in Puducherry, India."
     }
   ]
 }

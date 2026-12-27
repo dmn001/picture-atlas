@@ -70,7 +70,7 @@
       "era": "medieval",
       "lat": 39.8604,
       "lng": -4.0156,
-      "condition": "Cultural property in Toledo, Castilla-La Mancha, Spain",
+      "condition": "Medieval castle in Toledo, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_San_Servando",
       "notability": 47,
       "themes": [
@@ -78,7 +78,7 @@
       ],
       "aliases": "Castle of San Servando",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Castillo de San Servando — Cultural property in Toledo, Castilla-La Mancha, Spain."
+      "summary": "Castillo de San Servando — Medieval castle in Toledo, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-church-of-santa-mar-a-de-melque",
@@ -91,14 +91,14 @@
       "era": "medieval",
       "lat": 39.750889,
       "lng": -4.373028,
-      "condition": "Cultural property in San Martín de Montalbán, Castilla-La Mancha, Spain",
+      "condition": "Church located near the town of San Martín de Montalbán in the province of Toledo in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_María_de_Melque",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "church of Santa María de Melque — Cultural property in San Martín de Montalbán, Castilla-La Mancha, Spain."
+      "summary": "church of Santa María de Melque — Church located near the town of San Martín de Montalbán in the province of Toledo in Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-sig-enza-cathedral",
@@ -111,14 +111,14 @@
       "era": "medieval",
       "lat": 41.068411,
       "lng": -2.641267,
-      "condition": "Cultural property in Sigüenza, Castilla-La Mancha, Spain",
+      "condition": "Seat of the bishop of Sigüenza, in the town of Sigüenza, in Castile-La Mancha, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sigüenza_Cathedral",
       "notability": 54,
       "themes": [
         "historic"
       ],
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Sigüenza Cathedral — Cultural property in Sigüenza, Castilla-La Mancha, Spain."
+      "summary": "Sigüenza Cathedral — Seat of the bishop of Sigüenza, in the town of Sigüenza, in Castile-La Mancha, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-synagogue-of-santa-mar-a-la-blanca",
@@ -152,14 +152,14 @@
       "era": "medieval",
       "lat": 40.07849,
       "lng": -2.12901,
-      "condition": "Cultural property in Cuenca, Castilla-La Mancha, Spain",
+      "condition": "Gothic cathedral in Castile-La Mancha, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cuenca_Cathedral",
       "notability": 52,
       "themes": [
         "historic"
       ],
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Cuenca Cathedral — Cultural property in Cuenca, Castilla-La Mancha, Spain."
+      "summary": "Cuenca Cathedral — Gothic cathedral in Castile-La Mancha, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-church-of-st-james-toledo",
@@ -234,7 +234,7 @@
       "era": "medieval",
       "lat": 38.986324,
       "lng": -3.93096,
-      "condition": "Cultural property in Ciudad Real, Castilla-La Mancha, Spain",
+      "condition": "Catholic Cathedral in Ciudad Real, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ciudad_Real_Cathedral",
       "notability": 41,
       "themes": [
@@ -242,7 +242,7 @@
       ],
       "aliases": "Ciudad Real Cathedral",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Cathedral of Ciudad Real — Cultural property in Ciudad Real, Castilla-La Mancha, Spain."
+      "summary": "Cathedral of Ciudad Real — Catholic Cathedral in Ciudad Real, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-co-cathedral-of-santa-mar-a-de-la-fuente-la-mayor",
@@ -255,7 +255,7 @@
       "era": "medieval",
       "lat": 40.634606,
       "lng": -3.162628,
-      "condition": "Cultural property in Guadalajara, Castilla-La Mancha, Spain",
+      "condition": "Catholic Co-Cathedral in Guadalajara, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guadalajara_Co-cathedral",
       "notability": 35,
       "themes": [
@@ -263,7 +263,7 @@
       ],
       "aliases": "Guadalajara Co-cathedral",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Co-cathedral of Santa María de la Fuente la Mayor — Cultural property in Guadalajara, Castilla-La Mancha, Spain."
+      "summary": "Co-cathedral of Santa María de la Fuente la Mayor — Catholic Co-Cathedral in Guadalajara, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-synagogue-of-el-transito",
@@ -276,7 +276,7 @@
       "era": "medieval",
       "lat": 39.855722,
       "lng": -4.029444,
-      "condition": "Historic building in Toledo, Castilla-La Mancha, Spain",
+      "condition": "Historic synagogue used as a church, now a museum in Toledo, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Synagogue_of_El_Tránsito",
       "notability": 54,
       "themes": [
@@ -284,7 +284,7 @@
         "attraction"
       ],
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Synagogue of El Transito — Historic building in Toledo, Castilla-La Mancha, Spain."
+      "summary": "Synagogue of El Transito — Historic synagogue used as a church, now a museum in Toledo, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-castillo-de-belmonte",
@@ -318,7 +318,7 @@
       "era": "medieval",
       "lat": 40.635933,
       "lng": -3.168742,
-      "condition": "Cultural property in Guadalajara, Castilla-La Mancha, Spain",
+      "condition": "Palace located in Guadalajara, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_del_Infantado,_Guadalajara",
       "notability": 39,
       "themes": [
@@ -326,7 +326,7 @@
       ],
       "aliases": "Palacio del Infantado, Guadalajara",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Palace of Infantado — Cultural property in Guadalajara, Castilla-La Mancha, Spain."
+      "summary": "Palace of Infantado — Palace located in Guadalajara, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-monastery-of-ucl-s",
@@ -422,7 +422,7 @@
       "era": "ancient",
       "lat": 39.864264,
       "lng": -4.029208,
-      "condition": "Cultural property in Toledo, Castilla-La Mancha, Spain",
+      "condition": "Ancient Roman circus site of Hispania",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_circus_of_Toledo",
       "notability": 36,
       "themes": [
@@ -430,7 +430,7 @@
       ],
       "aliases": "Roman circus of Toledo",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Ancient Roman circus of Toletum — Cultural property in Toledo, Castilla-La Mancha, Spain."
+      "summary": "Ancient Roman circus of Toletum — Ancient Roman circus site of Hispania in Castilla-La Mancha."
     },
     {
       "id": "castilla-la-mancha-calatrava-la-vieja",
@@ -606,7 +606,7 @@
       "era": "medieval",
       "lat": 39.856822,
       "lng": -4.028133,
-      "condition": "Cultural property in Toledo, Castilla-La Mancha, Spain",
+      "condition": "Church located in the historical center of the city of Toledo",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santo_Tomé,_Toledo",
       "notability": 45,
       "themes": [
@@ -614,7 +614,7 @@
       ],
       "aliases": "Church of Santo Tomé, Toledo",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Church of Santo Tomé — Cultural property in Toledo, Castilla-La Mancha, Spain."
+      "summary": "Church of Santo Tomé — Church located in the historical center of the city of Toledo in Castilla-La Mancha."
     },
     {
       "id": "castilla-la-mancha-circuito-de-albacete",
@@ -668,7 +668,7 @@
       "era": "industrial",
       "lat": 40.077778,
       "lng": -2.128333,
-      "condition": "Building of Cuenca in Castilla-La Mancha, Spain",
+      "condition": "Group of historic houses in Cuenca, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hanging_Houses_of_Cuenca",
       "notability": 48,
       "themes": [
@@ -676,7 +676,7 @@
       ],
       "aliases": "Hanging Houses of Cuenca",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Hanging Houses — Building of Cuenca in Castilla-La Mancha, Spain."
+      "summary": "Hanging Houses — Group of historic houses in Cuenca, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-heritage-of-mercury-almad-n-and-idrija",
@@ -710,7 +710,7 @@
       "era": "medieval",
       "lat": 39.8585,
       "lng": -4.0228,
-      "condition": "Cultural property in Toledo, Castilla-La Mancha, Spain",
+      "condition": "Former mosque in Toledo, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mosque_of_las_Tornerías",
       "notability": 38,
       "themes": [
@@ -718,7 +718,7 @@
       ],
       "aliases": "Mosque of las Tornerías",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Mezquita de las Tornerías — Cultural property in Toledo, Castilla-La Mancha, Spain."
+      "summary": "Mezquita de las Tornerías — Former mosque in Toledo, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-molina-de-arag-n-castle",
@@ -773,7 +773,7 @@
       "era": "medieval",
       "lat": 39.865295,
       "lng": -4.005081,
-      "condition": "Cultural property in Toledo, Castilla-La Mancha, Spain",
+      "condition": "Palace in Toledo",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_Galiana,_Toledo",
       "notability": 40,
       "themes": [
@@ -781,7 +781,7 @@
       ],
       "aliases": "Palacio de Galiana, Toledo",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Palacio de Galiana — Cultural property in Toledo, Castilla-La Mancha, Spain."
+      "summary": "Palacio de Galiana — Palace in Toledo, Castilla-La Mancha."
     },
     {
       "id": "castilla-la-mancha-puerta-de-bisagra",
@@ -794,14 +794,14 @@
       "era": "medieval",
       "lat": 39.8622,
       "lng": -4.0262,
-      "condition": "Notable landmark in Castilla-La Mancha, Spain",
+      "condition": "City gate of Toledo, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puerta_de_Bisagra",
       "notability": 39,
       "themes": [
         "historic"
       ],
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Puerta de Bisagra — Notable landmark in Castilla-La Mancha, Spain."
+      "summary": "Puerta de Bisagra — City gate of Toledo, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-puerta-del-cambr-n",
@@ -875,7 +875,7 @@
       "era": "industrial",
       "lat": 39.8566,
       "lng": -4.034226,
-      "condition": "Building in Toledo, Castilla-La Mancha, Spain",
+      "condition": "Medieval bridge in Toledo, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puente_de_San_Martín_(Toledo)",
       "notability": 42,
       "themes": [
@@ -883,7 +883,7 @@
       ],
       "aliases": "Puente de San Martín (Toledo)",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "San Martín bridge — Building in Toledo, Castilla-La Mancha, Spain."
+      "summary": "San Martín bridge — Medieval bridge in Toledo, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-cathedral-of-saint-john-of-albacete",
@@ -896,7 +896,7 @@
       "era": "modern",
       "lat": 38.995728,
       "lng": -1.856202,
-      "condition": "Cultural property in Albacete, Castilla-La Mancha, Spain",
+      "condition": "Cathedral in Albacete, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Albacete_Cathedral",
       "notability": 43,
       "themes": [
@@ -904,7 +904,7 @@
       ],
       "aliases": "Albacete Cathedral",
       "location": "Castilla-La Mancha, Central Spain",
-      "summary": "Cathedral of Saint John of Albacete — Cultural property in Albacete, Castilla-La Mancha, Spain."
+      "summary": "Cathedral of Saint John of Albacete — Cathedral in Albacete, Castilla-La Mancha, Spain."
     },
     {
       "id": "castilla-la-mancha-ciudad-encantada",

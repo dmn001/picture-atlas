@@ -130,9 +130,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 14.081889,
       "lng": -60.952667,
@@ -259,7 +257,7 @@
       "lat": 13.837,
       "lng": -61.066667,
       "location": "Saint Lucia, North America",
-      "condition": "Cave",
+      "condition": "Cave in Saint Lucia",
       "summary": "Bat Cave, Saint Lucia — Cave in Saint Lucia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bat_Cave_(Saint_Lucia)",
       "notability": 18
@@ -279,8 +277,8 @@
       "lat": 13.8,
       "lng": -61.066667,
       "location": "Saint Lucia, North America",
-      "condition": "Mountain",
-      "summary": "Gros Piton — Mountain in Saint Lucia.",
+      "condition": "Two mountainous volcanic plugs in Saint Lucia",
+      "summary": "Gros Piton — Two mountainous volcanic plugs in Saint Lucia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gros_Piton",
       "notability": 31
     },
@@ -399,8 +397,8 @@
       "lat": 14.070556,
       "lng": -60.931389,
       "location": "Saint Lucia, North America",
-      "condition": "Architectural structure",
-      "summary": "Daren Sammy Cricket Ground — Architectural structure in Saint Lucia.",
+      "condition": "Cricket ground",
+      "summary": "Daren Sammy Cricket Ground — Cricket ground in Saint Lucia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Daren_Sammy_Cricket_Ground",
       "notability": 39
     }

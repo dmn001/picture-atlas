@@ -205,8 +205,8 @@
       "lat": 34.219769,
       "lng": 108.959335,
       "location": "China, Asia",
-      "condition": "Pagoda",
-      "summary": "Giant Wild Goose Pagoda — Pagoda in China.",
+      "condition": "Tang-dynasty Buddhist pagoda in Xi'an, China",
+      "summary": "Giant Wild Goose Pagoda — Tang-dynasty Buddhist pagoda in Xi'an, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda",
       "notability": 77
     },
@@ -247,8 +247,8 @@
       "lat": 38.435035,
       "lng": 105.987167,
       "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Building in Western Xia mausoleums, China",
-      "summary": "Western Xia mausoleums — UNESCO World Heritage Site · Building in Western Xia mausoleums, China.",
+      "condition": "UNESCO World Heritage Site · Historical tombs in China",
+      "summary": "Western Xia mausoleums — UNESCO World Heritage Site · Historical tombs in China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums",
       "notability": 80
     },
@@ -339,16 +339,16 @@
     {
       "id": "china-badain-jaran-desert",
       "name": "Badain Jaran Desert",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 40.0725,
       "lng": 102.21,
       "location": "China, Asia",
@@ -486,16 +486,16 @@
     {
       "id": "china-china-danxia",
       "name": "China Danxia",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 28.4219,
       "lng": 106.043,
       "location": "China, Asia",
@@ -632,16 +632,16 @@
     {
       "id": "china-hoh-xil",
       "name": "Hoh Xil",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 35.15,
       "lng": 91.0,
       "location": "China, Asia",
@@ -663,8 +663,8 @@
         "attraction"
       ],
       "era": "industrial",
-      "lat": 23.117187,
-      "lng": 102.7377,
+      "lat": 23.09328,
+      "lng": 102.77997,
       "location": "China, Asia",
       "condition": "UNESCO World Heritage Site · Terraces in Honghe Prefecture, Yunnan, China",
       "summary": "Honghe Hani Rice Terraces — UNESCO World Heritage Site · Terraces in Honghe Prefecture, Yunnan, China.",
@@ -743,9 +743,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 39.901025,
       "lng": 116.391581,
@@ -971,16 +969,16 @@
     {
       "id": "china-south-china-karst",
       "name": "South China Karst",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 25.220833,
       "lng": 107.975,
       "location": "China, Asia",
@@ -1275,8 +1273,8 @@
       "lat": 31.326667,
       "lng": 120.625556,
       "location": "China, Asia",
-      "condition": "UNESCO World Heritage Site · Garden",
-      "summary": "Classical Gardens of Suzhou — UNESCO World Heritage Site · Garden in China.",
+      "condition": "UNESCO World Heritage Site · Chinese Classical garden in Jiangsu province",
+      "summary": "Classical Gardens of Suzhou — UNESCO World Heritage Site · Chinese Classical garden in Jiangsu province in China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Classical_Gardens_of_Suzhou",
       "notability": 95
     },
@@ -1842,8 +1840,8 @@
       "lat": 38.278333,
       "lng": 75.115833,
       "location": "China, Asia",
-      "condition": "Mountain",
-      "summary": "Muztagh Ata — Mountain in China.",
+      "condition": "Mountain in the Pamir range, located in China",
+      "summary": "Muztagh Ata — Mountain in the Pamir range, located in China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Muztagh_Ata",
       "notability": 75
     },
@@ -2445,8 +2443,8 @@
       "lat": 39.913842,
       "lng": 116.457981,
       "location": "China, Asia",
-      "condition": "Skyscraper",
-      "summary": "CCTV Headquarters — Skyscraper in China.",
+      "condition": "Skyscraper in the central business district of Beijing, China",
+      "summary": "CCTV Headquarters — Skyscraper in the central business district of Beijing, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/CCTV_Headquarters",
       "notability": 74
     },

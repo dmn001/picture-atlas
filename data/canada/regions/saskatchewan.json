@@ -86,14 +86,12 @@
       "era": "industrial",
       "lat": 50.4467,
       "lng": -104.611,
-      "condition": "Building in Saskatchewan, Canada",
+      "condition": "Historic hotel in downtown Regina, Saskatchewan, Canada, overlooking Victoria Park",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Saskatchewan",
       "notability": 32,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Saskatchewan, Western Canada",
-      "summary": "Hotel Saskatchewan — Building in Saskatchewan, Canada."
+      "summary": "Hotel Saskatchewan — Historic hotel in downtown Regina, Saskatchewan, Canada, overlooking Victoria Park."
     },
     {
       "id": "saskatchewan-royal-saskatchewan-museum",
@@ -126,14 +124,14 @@
       "era": "industrial",
       "lat": 50.4324,
       "lng": -104.615,
-      "condition": "Building in Regina, Saskatchewan, Canada",
+      "condition": "Government buildings in Saskatchewan, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saskatchewan_Legislative_Building",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Saskatchewan, Western Canada",
-      "summary": "Saskatchewan Legislative Building — Building in Regina, Saskatchewan, Canada."
+      "summary": "Saskatchewan Legislative Building — Government buildings in Saskatchewan, Canada."
     },
     {
       "id": "saskatchewan-prince-albert-national-park",

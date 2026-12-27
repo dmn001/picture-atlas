@@ -200,8 +200,8 @@
       "lat": 52.40103,
       "lng": -1.49475,
       "location": "West Midlands, England",
-      "condition": "Building on London Road, Coventry, in the West Midlands of England",
-      "summary": "The Charterhouse — Building on London Road, Coventry, in the West Midlands of England.",
+      "condition": "Grade I listed building in the West Midlands, England",
+      "summary": "The Charterhouse — Grade I listed building in the West Midlands, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Charterhouse,_Coventry",
       "notability": 36
     },
@@ -420,9 +420,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 52.464778,
       "lng": -1.890611,
@@ -540,9 +538,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 52.47945,
       "lng": -1.907031,
@@ -913,8 +909,8 @@
       "lat": 52.472917,
       "lng": -1.864722,
       "location": "West Midlands, England",
-      "condition": "Architectural structure",
-      "summary": "Green Lane Masjid — Architectural structure in the West Midlands.",
+      "condition": "Former public baths and library complex and current Muslim centre in Birmingham",
+      "summary": "Green Lane Masjid — Former public baths and library complex and current Muslim centre in Birmingham, West Midlands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_Lane_Masjid",
       "notability": 32
     },

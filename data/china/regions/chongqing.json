@@ -175,13 +175,13 @@
       "era": "modern",
       "lat": 29.553151,
       "lng": 106.513724,
-      "condition": "Building in Chongqing, China",
+      "condition": "11 tower development",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chongqing_International_Trade_and_Commerce_Center",
       "notability": 44,
       "themes": [],
       "aliases": "Chongqing International Trade and Commerce Center",
       "location": "Chongqing, Southwest China",
-      "summary": "International Commerce Center 1 — Building in Chongqing, China."
+      "summary": "International Commerce Center 1 — 11 tower development in Chongqing."
     },
     {
       "id": "chongqing-longxing-football-stadium",
@@ -214,14 +214,14 @@
       "era": "medieval",
       "lat": 29.5625,
       "lng": 106.577778,
-      "condition": "Building in Chongqing, China",
+      "condition": "Buddhist temple in Chongqing, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Luohan_Temple_(Chongqing)",
       "notability": 42,
       "themes": [
         "historic"
       ],
       "location": "Chongqing, Southwest China",
-      "summary": "Luohan Temple — Building in Chongqing, China."
+      "summary": "Luohan Temple — Buddhist temple in Chongqing, China."
     },
     {
       "id": "chongqing-shibaozhai",
@@ -395,7 +395,7 @@
       "era": "modern",
       "lat": 29.564459,
       "lng": 106.550293,
-      "condition": "Building in Chongqing, China",
+      "condition": "Large hall for major meetings and events",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chongqing_People's_Auditorium",
       "notability": 38,
       "themes": [
@@ -403,7 +403,7 @@
       ],
       "aliases": "Chongqing People's Auditorium",
       "location": "Chongqing, Southwest China",
-      "summary": "Great Hall of the People — Building in Chongqing, China."
+      "summary": "Great Hall of the People — Large hall for major meetings and events in Chongqing."
     },
     {
       "id": "chongqing-chongqing-zoo",
@@ -456,12 +456,12 @@
       "era": "modern",
       "lat": 29.560894,
       "lng": 106.570939,
-      "condition": "Building in Chongqing, China",
+      "condition": "Skyscraper in Chongqing, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chongqing_World_Trade_Center",
       "notability": 41,
       "themes": [],
       "location": "Chongqing, Southwest China",
-      "summary": "Chongqing World Trade Center — Building in Chongqing, China."
+      "summary": "Chongqing World Trade Center — Skyscraper in Chongqing, China."
     },
     {
       "id": "chongqing-three-gorges-museum",
@@ -552,12 +552,12 @@
       "era": "modern",
       "lat": 29.568222,
       "lng": 106.58375,
-      "condition": "Building in Chongqing, People's Republic of China",
+      "condition": "Skyscraper complex in Chongqing, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Raffles_City_Chongqing",
       "notability": 48,
       "themes": [],
       "location": "Chongqing, Southwest China",
-      "summary": "Raffles City Chongqing — Building in Chongqing, People's Republic of China."
+      "summary": "Raffles City Chongqing — Skyscraper complex in Chongqing, China."
     },
     {
       "id": "chongqing-chongqing-world-financial-center",

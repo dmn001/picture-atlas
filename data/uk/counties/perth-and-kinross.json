@@ -513,7 +513,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 56.385556,
       "lng": -3.43,
@@ -551,13 +553,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 56.6305,
       "lng": -3.85402,
       "location": "Perth and Kinross, Scotland",
-      "condition": "Building in Perth and Kinross, Scotland, UK",
-      "summary": "Killiechassie House — Building in Perth and Kinross, Scotland, UK.",
+      "condition": "Historic country estate and house in Scotland",
+      "summary": "Killiechassie House — Historic country estate and house in Perth and Kinross, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Killiechassie",
       "notability": 39
     },

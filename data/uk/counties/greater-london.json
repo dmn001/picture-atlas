@@ -128,8 +128,8 @@
       "id": "greater-london-st-margaret-s-church-westminster",
       "name": "St Margaret's Church, Westminster",
       "aliases": "St Margaret's, Westminster",
-      "built": 1050,
-      "yearDisplay": "1050",
+      "built": 1523,
+      "yearDisplay": "1523",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -224,8 +224,8 @@
       "lat": 51.515894,
       "lng": -0.091791,
       "location": "Greater London, England",
-      "condition": "Building in the City of London, England, UK",
-      "summary": "Guildhall — Building in the City of London, England, UK.",
+      "condition": "Municipal building in London, England",
+      "summary": "Guildhall — Municipal building in London, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guildhall,_London",
       "notability": 69
     },
@@ -296,8 +296,8 @@
       "name": "Globe Theatre",
       "built": 1599,
       "yearDisplay": "1599",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1644,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "historic",
@@ -734,8 +734,8 @@
       "id": "greater-london-his-majesty-s-theatre",
       "name": "His Majesty's Theatre",
       "aliases": "His Majesty's Theatre, London",
-      "built": 1705,
-      "yearDisplay": "1705",
+      "built": 1897,
+      "yearDisplay": "1897",
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
@@ -743,7 +743,7 @@
         "historic",
         "attraction"
       ],
-      "era": "georgian",
+      "era": "victorian",
       "lat": 51.5081,
       "lng": -0.132,
       "location": "Greater London, England",
@@ -1029,15 +1029,15 @@
     {
       "id": "greater-london-vauxhall-bridge",
       "name": "Vauxhall Bridge",
-      "built": 1816,
-      "yearDisplay": "1816",
+      "built": 1906,
+      "yearDisplay": "1906",
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
       "themes": [
         "historic"
       ],
-      "era": "georgian",
+      "era": "victorian",
       "lat": 51.4875,
       "lng": -0.126944,
       "location": "Greater London, England",
@@ -1546,9 +1546,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "victorian",
       "lat": 51.51215,
       "lng": -0.11595,
@@ -1609,6 +1607,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "georgian",
@@ -1670,6 +1669,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "georgian",
@@ -1770,6 +1770,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "georgian",
@@ -1796,8 +1797,8 @@
       "lat": 51.5073,
       "lng": -0.12755,
       "location": "Greater London, England",
-      "condition": "Area of London, England",
-      "summary": "Charing Cross — Area of London, England.",
+      "condition": "Point from which distances from London are measured",
+      "summary": "Charing Cross — Point from which distances from London are measured.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Charing_Cross",
       "notability": 85
     },
@@ -1809,7 +1810,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "victorian",
       "lat": 51.5075,
       "lng": -0.123611,
@@ -1827,9 +1830,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 51.484722,
       "lng": -0.15,
@@ -1990,8 +1991,8 @@
       "name": "Griffin Park",
       "built": 1904,
       "yearDisplay": "1904",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2021,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -2035,7 +2036,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -2355,7 +2355,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.506944,
       "lng": -0.133056,
@@ -2409,7 +2411,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.5094,
       "lng": -0.0373,
@@ -2519,8 +2523,8 @@
       "lat": 51.513611,
       "lng": -0.087222,
       "location": "Greater London, England",
-      "condition": "Building in the City of London, England, UK",
-      "summary": "Royal Exchange — Building in the City of London, England, UK.",
+      "condition": "Commercial building in London (built 1571, rebuilt 1844)",
+      "summary": "Royal Exchange — Commercial building in London (built 1571, rebuilt 1844).",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Exchange,_London",
       "notability": 71
     },
@@ -2553,7 +2557,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.5113,
       "lng": -0.140853,
@@ -2757,6 +2763,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "georgian",
@@ -4336,8 +4343,8 @@
       "lat": 51.504722,
       "lng": -0.078333,
       "location": "Greater London, England",
-      "condition": "Building in Southwark, London, formerly the headquarters of the Greater London Authority",
-      "summary": "Old City Hall — Building in Southwark, London, formerly the headquarters of the Greater London Authority.",
+      "condition": "Former headquarters of the Greater London Authority",
+      "summary": "Old City Hall — Former headquarters of the Greater London Authority.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/110_The_Queen's_Walk",
       "notability": 65
     },

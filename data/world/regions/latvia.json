@@ -348,8 +348,8 @@
     {
       "id": "latvia-riga-castle",
       "name": "Riga Castle",
-      "built": 1330,
-      "yearDisplay": "1330",
+      "built": 1515,
+      "yearDisplay": "1515",
       "ruinedYear": null,
       "status": "standing",
       "category": "castle",
@@ -357,7 +357,7 @@
         "historic",
         "attraction"
       ],
-      "era": "medieval",
+      "era": "renaissance",
       "lat": 56.95095,
       "lng": 24.100636,
       "location": "Latvia, Europe",
@@ -482,8 +482,8 @@
       "lat": 56.413301,
       "lng": 24.024835,
       "location": "Latvia, Europe",
-      "condition": "Château",
-      "summary": "Rundāle Palace — Château in Latvia.",
+      "condition": "Two major baroque palaces",
+      "summary": "Rundāle Palace — Two major baroque palaces in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rundāle_Palace",
       "notability": 67
     },
@@ -523,8 +523,8 @@
       "lat": 56.50503,
       "lng": 21.00754,
       "location": "Latvia, Europe",
-      "condition": "Church",
-      "summary": "Liepāja Saint Joseph Roman Catholic Cathedral — Church in Latvia.",
+      "condition": "Cathedral church of the Diocese of Liepāja located in Liepāja, Latvia",
+      "summary": "Liepāja Saint Joseph Roman Catholic Cathedral — Cathedral church of the Diocese of Liepāja located in Liepāja, Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Joseph_Cathedral,_Liepāja",
       "notability": 33
     },
@@ -632,8 +632,8 @@
     {
       "id": "latvia-st-meriena-palace",
       "name": "Stāmeriena Palace",
-      "built": 1801,
-      "yearDisplay": "1801",
+      "built": 1908,
+      "yearDisplay": "1908",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -788,7 +788,7 @@
       "lat": 56.403611,
       "lng": 24.173611,
       "location": "Latvia, Europe",
-      "condition": "Castle",
+      "condition": "Castle in Latvia",
       "summary": "Bauska Castle — Castle in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bauska_Castle",
       "notability": 45
@@ -828,8 +828,8 @@
       "lat": 56.892306,
       "lng": 24.198111,
       "location": "Latvia, Europe",
-      "condition": "Notable landmark",
-      "summary": "Jungfernhof concentration camp — Notable landmark in Latvia.",
+      "condition": "Nazi concentration camp located in Riga, Latvia from December 1941 to March 1942",
+      "summary": "Jungfernhof concentration camp — Nazi concentration camp located in Riga, Latvia from December 1941 to March 1942.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jungfernhof_concentration_camp",
       "notability": 33
     },
@@ -881,9 +881,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 56.599444,
       "lng": 25.6575,
@@ -923,7 +921,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 56.95125,
       "lng": 24.108667,
@@ -1129,8 +1129,8 @@
       "lat": 56.953914,
       "lng": 24.115547,
       "location": "Latvia, Europe",
-      "condition": "Cathedral",
-      "summary": "Nativity Cathedral, Riga — Cathedral in Latvia.",
+      "condition": "Church building in Riga, Latvia",
+      "summary": "Nativity Cathedral, Riga — Church building in Riga, Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_the_Nativity_of_Christ,_Riga",
       "notability": 50
     },
@@ -1253,8 +1253,8 @@
       "lat": 55.870833,
       "lng": 26.540833,
       "location": "Latvia, Europe",
-      "condition": "Cathedral",
-      "summary": "Martin Luther Cathedral, Daugavpils — Cathedral in Latvia.",
+      "condition": "Church building in Daugavpils, Latvia",
+      "summary": "Martin Luther Cathedral, Daugavpils — Church building in Daugavpils, Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Martin_Luther_Cathedral,_Daugavpils",
       "notability": 34
     },
@@ -1273,8 +1273,8 @@
       "lat": 56.963328,
       "lng": 24.147819,
       "location": "Latvia, Europe",
-      "condition": "Cathedral",
-      "summary": "Holy Trinity Cathedral, Riga — Cathedral in Latvia.",
+      "condition": "Church building in Riga, Latvia",
+      "summary": "Holy Trinity Cathedral, Riga — Church building in Riga, Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral,_Riga",
       "notability": 31
     },
@@ -1674,7 +1674,7 @@
       "lat": 57.266667,
       "lng": 23.1,
       "location": "Latvia, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Latvia",
       "summary": "Lake Engure — Lake in Latvia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Engure",
       "notability": 39

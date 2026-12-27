@@ -111,9 +111,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 8.915417,
       "lng": -69.772889,
@@ -217,8 +215,8 @@
       "lat": 8.62443,
       "lng": -70.207401,
       "location": "Venezuela, South America",
-      "condition": "Stadium",
-      "summary": "Estadio Agustín Tovar — Stadium in Venezuela.",
+      "condition": "Multi-purpose stadium in Barinas, Venezuela",
+      "summary": "Estadio Agustín Tovar — Multi-purpose stadium in Barinas, Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Agustín_Tovar",
       "notability": 34
     },
@@ -253,8 +251,8 @@
       "lat": 8.786389,
       "lng": -70.871889,
       "location": "Venezuela, South America",
-      "condition": "Notable landmark",
-      "summary": "Llano del Hato National Astronomical Observatory — Notable landmark in Venezuela.",
+      "condition": "Astronomical observatory in Venezuela",
+      "summary": "Llano del Hato National Astronomical Observatory — Astronomical observatory in Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Llano_del_Hato_National_Astronomical_Observatory",
       "notability": 31
     },
@@ -389,7 +387,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -988,8 +985,8 @@
       "lat": 8.540861,
       "lng": -71.0465,
       "location": "Venezuela, South America",
-      "condition": "Mountain",
-      "summary": "Pico Bolívar — Mountain in Venezuela.",
+      "condition": "Highest mountain in Venezuela",
+      "summary": "Pico Bolívar — Highest mountain in Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pico_Bolívar",
       "notability": 77
     },
@@ -1682,8 +1679,8 @@
       "lat": 7.787167,
       "lng": -72.197944,
       "location": "Venezuela, South America",
-      "condition": "Stadium",
-      "summary": "Estadio Polideportivo de Pueblo Nuevo — Stadium in Venezuela.",
+      "condition": "Stadium in San Cristóbal, Venezuela",
+      "summary": "Estadio Polideportivo de Pueblo Nuevo — Stadium in San Cristóbal, Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Polideportivo_de_Pueblo_Nuevo",
       "notability": 42
     },
@@ -1818,8 +1815,8 @@
       "lat": 8.3125,
       "lng": -62.696667,
       "location": "Venezuela, South America",
-      "condition": "Stadium",
-      "summary": "Polideportivo Cachamay — Stadium in Venezuela.",
+      "condition": "Sports venue in Venezuela",
+      "summary": "Polideportivo Cachamay — Sports venue in Venezuela.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Polideportivo_Cachamay",
       "notability": 41
     },

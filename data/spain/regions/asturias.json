@@ -71,7 +71,7 @@
       "era": "medieval",
       "lat": 43.352694,
       "lng": -5.130389,
-      "condition": "Cultural property in Cangas de Onís, Asturias, Spain",
+      "condition": "Roman Catholic chapel in Asturias, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_Cruz_de_Cangas_de_Onís",
       "notability": 32,
       "themes": [
@@ -79,7 +79,7 @@
       ],
       "aliases": "Church of Santa Cruz de Cangas de Onís",
       "location": "Asturias, Northern Spain",
-      "summary": "Santa Cruz de Cangas de Onís — Cultural property in Cangas de Onís, Asturias, Spain."
+      "summary": "Santa Cruz de Cangas de Onís — Roman Catholic chapel in Asturias, Spain."
     },
     {
       "id": "asturias-church-of-san-pedro-de-nora",
@@ -152,14 +152,14 @@
       "era": "medieval",
       "lat": 43.466972,
       "lng": -5.238806,
-      "condition": "Cultural property in Colunga, Asturias, Spain",
+      "condition": "Roman Catholic pre-romanesque church",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santiago_de_Gobiendes",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Asturias, Northern Spain",
-      "summary": "Church of Santiago de Gobiendes — Cultural property in Colunga, Asturias, Spain."
+      "summary": "Church of Santiago de Gobiendes — Roman Catholic pre-romanesque church in Asturias."
     },
     {
       "id": "asturias-san-juli-n-de-los-prados",
@@ -253,14 +253,14 @@
       "era": "medieval",
       "lat": 43.380278,
       "lng": -5.868333,
-      "condition": "Cultural property in Oviedo, Asturias, Spain",
+      "condition": "Roman Catholic church built on the Naranco mount, near the Church of Santa María del Naranco in Asturias",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Lillo",
       "notability": 51,
       "themes": [
         "historic"
       ],
       "location": "Asturias, Northern Spain",
-      "summary": "San Miguel de Lillo — Cultural property in Oviedo, Asturias, Spain."
+      "summary": "San Miguel de Lillo — Roman Catholic church built on the Naranco mount, near the Church of Santa María del Naranco in Asturias."
     },
     {
       "id": "asturias-church-of-san-salvador-de-priesca",
@@ -453,7 +453,7 @@
       "era": "industrial",
       "lat": 43.339444,
       "lng": -5.059722,
-      "condition": "Cultural property in Cangas de Onís, Asturias, Spain",
+      "condition": "Church in Asturias, Spain, in the vicinity of Covadonga",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Iglesia_de_Santa_Eulalia_(Abamia)",
       "notability": 32,
       "themes": [
@@ -461,7 +461,7 @@
       ],
       "aliases": "Iglesia de Santa Eulalia (Abamia)",
       "location": "Asturias, Northern Spain",
-      "summary": "church of Santa Eulalia (Abamia) — Cultural property in Cangas de Onís, Asturias, Spain."
+      "summary": "church of Santa Eulalia (Abamia) — Church in Asturias, Spain, in the vicinity of Covadonga."
     },
     {
       "id": "asturias-plaza-de-toros-de-el-bibio",
@@ -474,14 +474,14 @@
       "era": "industrial",
       "lat": 43.53558,
       "lng": -5.64548,
-      "condition": "Cultural property in Gijón, Asturias, Spain",
+      "condition": "Bullring located in Gijón, Asturias, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_de_Toros_de_El_Bibio",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Asturias, Northern Spain",
-      "summary": "plaza de toros de El Bibio — Cultural property in Gijón, Asturias, Spain."
+      "summary": "plaza de toros de El Bibio — Bullring located in Gijón, Asturias, Spain."
     },
     {
       "id": "asturias-basilica-of-our-lady-of-covadonga",
@@ -693,7 +693,7 @@
       "era": "modern",
       "lat": 43.383611,
       "lng": -5.328889,
-      "condition": "Geographical object in Asturias, Spain",
+      "condition": "Cave and archaeological site in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sidrón_Cave",
       "notability": 49,
       "themes": [
@@ -701,7 +701,7 @@
         "nature"
       ],
       "location": "Asturias, Northern Spain",
-      "summary": "Sidrón Cave — Geographical object in Asturias, Spain."
+      "summary": "Sidrón Cave — Cave and archaeological site in Asturias, Spain."
     },
     {
       "id": "asturias-redes-natural-park",
@@ -755,7 +755,7 @@
       "era": "modern",
       "lat": 43.035608,
       "lng": -6.681681,
-      "condition": "Cultural property in Ibias, Cangas del Narcea y Degaña, Asturias, Spain",
+      "condition": "Protected area of woodland in Asturias, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Muniellos_Nature_Reserve",
       "notability": 36,
       "themes": [
@@ -763,7 +763,7 @@
       ],
       "aliases": "Muniellos Nature Reserve",
       "location": "Asturias, Northern Spain",
-      "summary": "Muniellos — Cultural property in Ibias, Cangas del Narcea y Degaña, Asturias, Spain."
+      "summary": "Muniellos — Protected area of woodland in Asturias, Spain."
     },
     {
       "id": "asturias-playa-de-gulpiyuri",

@@ -30,7 +30,7 @@
       "era": "medieval",
       "lat": 25.3244,
       "lng": 87.2867,
-      "condition": "Building in Bihar, India",
+      "condition": "Buddhist monastic university situated in what is now modern-day Bihar in India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vikramashila",
       "notability": 68,
       "themes": [
@@ -38,7 +38,7 @@
       ],
       "aliases": "Vikramashila",
       "location": "Bihar, East India",
-      "summary": "Vikramaśīla University — Building in Bihar, India."
+      "summary": "Vikramaśīla University — Buddhist monastic university situated in what is now modern-day Bihar in India."
     },
     {
       "id": "bihar-tomb-of-sher-shah-suri",
@@ -613,14 +613,14 @@
       "era": "industrial",
       "lat": 24.6103,
       "lng": 85.0092,
-      "condition": "Building in Bihar, India",
+      "condition": "Hindu temple in Gaya, Bihar, dedicated to Vishnu",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vishnupad_Temple",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Bihar, East India",
-      "summary": "Vishnupad Temple, Gaya — Building in Bihar, India."
+      "summary": "Vishnupad Temple, Gaya — Hindu temple in Gaya, Bihar, dedicated to Vishnu."
     },
     {
       "id": "bihar-patna-museum",

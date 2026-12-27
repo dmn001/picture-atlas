@@ -191,7 +191,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 45.813133,
       "lng": -95.67175,
@@ -250,9 +252,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 44.97,
       "lng": -93.2489,
@@ -982,8 +982,8 @@
       "lat": 44.979444,
       "lng": -93.276111,
       "location": "Minnesota, Midwest",
-      "condition": "Architectural structure",
-      "summary": "Target Center — Architectural structure in Minnesota.",
+      "condition": "Arena in Minneapolis, Minnesota, U.S",
+      "summary": "Target Center — Arena in Minneapolis, Minnesota, U.S.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Target_Center",
       "notability": 65
     },

@@ -97,8 +97,8 @@
       "lat": 15.333333,
       "lng": 39.083333,
       "location": "Eritrea, Africa",
-      "condition": "Building in Africa",
-      "summary": "Debre Bizen — Building in Africa, Eritrea.",
+      "condition": "Monastery in Eritrea",
+      "summary": "Debre Bizen — Monastery in Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Debre_Bizen",
       "notability": 30
     },
@@ -133,13 +133,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 15.336163,
       "lng": 38.93143,
       "location": "Eritrea, Africa",
-      "condition": "Building in Eritrea",
-      "summary": "Asmara President's Office — Building in Eritrea.",
+      "condition": "Eritrean government building",
+      "summary": "Asmara President's Office — Eritrean government building in Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/President's_Office,_Asmara",
       "notability": 30
     },
@@ -198,8 +200,8 @@
       "lat": 15.3435,
       "lng": 38.925639,
       "location": "Eritrea, Africa",
-      "condition": "Building in Africa",
-      "summary": "Denden Stadium — Building in Africa, Eritrea.",
+      "condition": "Stadium in Asmara, Eritrea",
+      "summary": "Denden Stadium — Stadium in Asmara, Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Denden_Stadium",
       "notability": 29
     },
@@ -297,8 +299,8 @@
       "lat": 14.866,
       "lng": 39.424,
       "location": "Eritrea, Africa",
-      "condition": "Human settlement in Eritrea",
-      "summary": "Qohaito — Human settlement in Eritrea.",
+      "condition": "Major ancient city in what is now the Debub region of Eritrea",
+      "summary": "Qohaito — Major ancient city in what is now the Debub region of Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qohaito",
       "notability": 39
     },
@@ -391,12 +393,12 @@
       "era": "industrial",
       "lat": 15.336111,
       "lng": 38.941389,
-      "condition": "Building in Africa, Eritrea",
+      "condition": "City hall of Asmara, Eritrea",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Governor's_Palace,_Asmara",
       "notability": 32,
       "themes": [],
       "location": "Eritrea, Africa",
-      "summary": "Governor's Palace, Asmara — Building in Africa, Eritrea."
+      "summary": "Governor's Palace, Asmara — City hall of Asmara, Eritrea."
     },
     {
       "id": "eritrea-enda-mariam-coptic-cathedral",
@@ -414,8 +416,8 @@
       "lat": 15.339806,
       "lng": 38.944173,
       "location": "Eritrea, Africa",
-      "condition": "Building in Asmara, Eritrea",
-      "summary": "Enda Mariam Coptic Cathedral — Building in Asmara, Eritrea.",
+      "condition": "Main cathedral of Eritrea",
+      "summary": "Enda Mariam Coptic Cathedral — Main cathedral of Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Enda_Mariam_Cathedral,_Asmara",
       "notability": 46
     },
@@ -495,8 +497,8 @@
       "lat": 12.947222,
       "lng": 42.438056,
       "location": "Eritrea, Africa",
-      "condition": "Mountain",
-      "summary": "Asseb Volcano — Mountain in Eritrea.",
+      "condition": "Volcanic field in Eritrea",
+      "summary": "Asseb Volcano — Volcanic field in Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Assab_volcanic_field",
       "notability": 22
     },
@@ -556,8 +558,8 @@
       "lat": 13.578889,
       "lng": 41.809167,
       "location": "Eritrea, Africa",
-      "condition": "Mountain",
-      "summary": "Dubbi Volcano — Mountain in Eritrea.",
+      "condition": "Stratovolcano located in the Southern Red Sea Region of Eritrea",
+      "summary": "Dubbi Volcano — Stratovolcano located in the Southern Red Sea Region of Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubbi_Volcano",
       "notability": 33
     },
@@ -658,8 +660,8 @@
       "lat": 14.383333,
       "lng": 40.35,
       "location": "Eritrea, Africa",
-      "condition": "Lake",
-      "summary": "Lake Kulul — Lake in Eritrea.",
+      "condition": "Lowest point in Eritrea",
+      "summary": "Lake Kulul — Lowest point in Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Kulul",
       "notability": 29
     },
@@ -738,8 +740,8 @@
       "lat": 13.37,
       "lng": 41.7,
       "location": "Eritrea, Africa",
-      "condition": "Mountain",
-      "summary": "Nabro Volcano — Mountain in Eritrea.",
+      "condition": "Active volcano in Eritrea",
+      "summary": "Nabro Volcano — Active volcano in Eritrea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nabro_Volcano",
       "notability": 50
     },

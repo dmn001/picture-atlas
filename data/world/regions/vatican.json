@@ -466,6 +466,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -569,13 +570,13 @@
       "era": "industrial",
       "lat": 41.902381,
       "lng": 12.451225,
-      "condition": "Architectural structure in Vatican City",
+      "condition": "Seat of the Pontifical Commission for Vatican City State",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Governor's_Palace,_Vatican",
       "notability": 37,
       "themes": [],
       "aliases": "Governor's Palace, Vatican",
       "location": "Vatican, Europe",
-      "summary": "Governorate's Palace — Architectural structure in Vatican City."
+      "summary": "Governorate's Palace — Seat of the Pontifical Commission for Vatican City State."
     },
     {
       "id": "vatican-vatican-hill",

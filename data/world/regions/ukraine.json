@@ -204,8 +204,8 @@
       "lat": 51.489028,
       "lng": 31.307778,
       "location": "Ukraine, Europe",
-      "condition": "Church",
-      "summary": "Transfiguration Cathedral, Chernihiv — Church in Ukraine.",
+      "condition": "Church in Chernihiv, Ukraine",
+      "summary": "Transfiguration Cathedral, Chernihiv — Church in Chernihiv, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Chernihiv",
       "notability": 46
     },
@@ -349,8 +349,8 @@
       "lat": 48.521944,
       "lng": 26.498333,
       "location": "Ukraine, Europe",
-      "condition": "Fortress",
-      "summary": "Khotyn Fortress — Fortress in Ukraine.",
+      "condition": "Fortress complex in Chernivtsi Oblast, Ukraine",
+      "summary": "Khotyn Fortress — Fortress complex in Chernivtsi Oblast, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khotyn_Fortress",
       "notability": 77
     },
@@ -410,8 +410,8 @@
       "lat": 49.028333,
       "lng": 37.568056,
       "location": "Ukraine, Europe",
-      "condition": "Monastery",
-      "summary": "Sviatohirsk Lavra — Monastery in Ukraine.",
+      "condition": "Eastern Orthodox monastery in eastern Ukraine",
+      "summary": "Sviatohirsk Lavra — Eastern Orthodox monastery in eastern Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sviatohirsk_Lavra",
       "notability": 64
     },
@@ -493,8 +493,8 @@
       "lat": 48.622778,
       "lng": 22.302222,
       "location": "Ukraine, Europe",
-      "condition": "Cathedral",
-      "summary": "Greek Catholic Cathedral, Uzhhorod — Cathedral in Ukraine.",
+      "condition": "Cathedral in Uzhorod, Ukraine",
+      "summary": "Greek Catholic Cathedral, Uzhhorod — Cathedral in Uzhorod, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Greek_Catholic_Cathedral,_Uzhhorod",
       "notability": 46
     },
@@ -620,8 +620,8 @@
       "lat": 50.836667,
       "lng": 32.655556,
       "location": "Ukraine, Europe",
-      "condition": "Historic site",
-      "summary": "Kachanivka — Historic site in Ukraine.",
+      "condition": "Many country estates",
+      "summary": "Kachanivka — Many country estates in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kachanivka",
       "notability": 45
     },
@@ -1000,7 +1000,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -1027,8 +1026,8 @@
       "lat": 49.968336,
       "lng": 24.900556,
       "location": "Ukraine, Europe",
-      "condition": "Castle",
-      "summary": "Olesko Castle — Castle in Ukraine.",
+      "condition": "15th to 17th century castle in Lviv Oblast, Ukraine",
+      "summary": "Olesko Castle — 15th to 17th century castle in Lviv Oblast, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Olesko_Castle",
       "notability": 57
     },
@@ -1047,8 +1046,8 @@
       "lat": 50.333333,
       "lng": 26.516667,
       "location": "Ukraine, Europe",
-      "condition": "Castle",
-      "summary": "Ostroh Castle — Castle in Ukraine.",
+      "condition": "14th century castle in Ostroh, Ukraine",
+      "summary": "Ostroh Castle — 14th century castle in Ostroh, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ostroh_Castle",
       "notability": 50
     },
@@ -1149,8 +1148,8 @@
       "lat": 48.621668,
       "lng": 22.306687,
       "location": "Ukraine, Europe",
-      "condition": "Castle",
-      "summary": "Uzhhorod Castle — Castle in Ukraine.",
+      "condition": "Extensive citadel on a hill in Uzhhorod, Ukraine",
+      "summary": "Uzhhorod Castle — Extensive citadel on a hill in Uzhhorod, Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uzhhorod_Castle",
       "notability": 47
     },
@@ -1626,8 +1625,8 @@
       "lat": 50.447778,
       "lng": 30.533722,
       "location": "Ukraine, Europe",
-      "condition": "Building in Ukraine",
-      "summary": "Ukiranian Government Building — Building in Ukraine.",
+      "condition": "Administrative building for the Ukrainian government",
+      "summary": "Ukiranian Government Building — Administrative building for the Ukrainian government in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Government_Building,_Kyiv",
       "notability": 46
     },
@@ -1707,8 +1706,8 @@
       "lat": 48.160278,
       "lng": 24.5,
       "location": "Ukraine, Europe",
-      "condition": "Mountain",
-      "summary": "Hoverla — Mountain in Ukraine.",
+      "condition": "Highest mountain in Ukraine",
+      "summary": "Hoverla — Highest mountain in Ukraine.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hoverla",
       "notability": 91
     },

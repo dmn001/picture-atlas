@@ -411,9 +411,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 38.4907,
       "lng": -78.4199,
@@ -881,8 +879,8 @@
       "lat": 37.6275,
       "lng": -79.5453,
       "location": "Virginia, South",
-      "condition": "Place in Virginia listed on National Register of Historic Places",
-      "summary": "Natural Bridge — Place in Virginia listed on National Register of Historic Places.",
+      "condition": "State park in Virginia, United States",
+      "summary": "Natural Bridge — State park in Virginia, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Natural_Bridge_(Virginia)",
       "notability": 54
     },

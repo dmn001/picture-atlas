@@ -253,8 +253,8 @@
       "aliases": "Cathedral of the Nativity of Our Lady, Macau",
       "id": "macao-igreja-da-s",
       "name": "Igreja da Sé",
-      "built": 1844,
-      "yearDisplay": "1844",
+      "built": 1937,
+      "yearDisplay": "1937",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -326,8 +326,8 @@
       "lat": 22.11692,
       "lng": 113.55144,
       "location": "Macao, Asia",
-      "condition": "Building in Macau, China",
-      "summary": "Capela de São Francisco Xavier — Building in Macau, China.",
+      "condition": "Church located on the island of Coloane, Macau",
+      "summary": "Capela de São Francisco Xavier — Church located on the island of Coloane, Macau.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapel_of_St._Francis_Xavier",
       "notability": 35
     },
@@ -901,8 +901,8 @@
       "lat": 22.174444,
       "lng": 113.521667,
       "location": "Macao, Asia",
-      "condition": "Building in Zhuhai, China",
-      "summary": "Zhuhai St. Regis Hotel & Office Tower — Building in Zhuhai, China.",
+      "condition": "Supertall skyscraper in Zhuhai, Guangdong, China",
+      "summary": "Zhuhai St. Regis Hotel & Office Tower — Supertall skyscraper in Zhuhai, Guangdong, China.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zhuhai_Tower",
       "notability": 30
     }

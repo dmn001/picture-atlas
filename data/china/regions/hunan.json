@@ -88,14 +88,14 @@
       "era": "medieval",
       "lat": 27.24852,
       "lng": 112.72886,
-      "condition": "Building in Grand Temple of Mount Heng, Hunan, China",
+      "condition": "Buddhist temple in Hunan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Temple_of_Mount_Heng",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Hunan, South Central China",
-      "summary": "Grand Temple of Mount Heng — Building in Grand Temple of Mount Heng, Hunan, China."
+      "summary": "Grand Temple of Mount Heng — Buddhist temple in Hunan, China."
     },
     {
       "id": "hunan-helong-stadium",
@@ -412,14 +412,14 @@
       "era": "modern",
       "lat": 29.39418,
       "lng": 110.49478,
-      "condition": "Area in Hunan, China",
+      "condition": "Mountain in Hunan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tianzi_Mountain",
       "notability": 41,
       "themes": [
         "nature"
       ],
       "location": "Hunan, South Central China",
-      "summary": "Tianzi Mountain — Area in Hunan, China."
+      "summary": "Tianzi Mountain — Mountain in Hunan, China."
     },
     {
       "id": "hunan-wulingyuan",
@@ -550,13 +550,13 @@
       "era": "modern",
       "lat": 28.19542,
       "lng": 112.97342,
-      "condition": "Building in Hunan, China",
+      "condition": "Supertall skyscraper in Changsha, Hunan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Changsha_IFS_Tower",
       "notability": 44,
       "themes": [],
       "aliases": "Changsha IFS Tower",
       "location": "Hunan, South Central China",
-      "summary": "Changsha IFS — Building in Hunan, China."
+      "summary": "Changsha IFS — Supertall skyscraper in Changsha, Hunan, China."
     }
   ]
 }

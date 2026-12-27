@@ -117,8 +117,8 @@
       "lat": 20.463333,
       "lng": -12.366667,
       "location": "Mauritania, Africa",
-      "condition": "Building in Mauritania",
-      "summary": "Chinguetti Mosque — Building in Mauritania.",
+      "condition": "Mosque in Chinguetti, Adrar, Mauritania",
+      "summary": "Chinguetti Mosque — Mosque in Chinguetti, Adrar, Mauritania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinguetti_Mosque",
       "notability": 39
     },
@@ -173,8 +173,8 @@
       "lat": 18.087778,
       "lng": -15.964167,
       "location": "Mauritania, Africa",
-      "condition": "Building in Mauritania",
-      "summary": "Friday Mosque of Nouakchott — Building in Mauritania.",
+      "condition": "Mosque in Nouakchott, Mauritania",
+      "summary": "Friday Mosque of Nouakchott — Mosque in Nouakchott, Mauritania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Friday_Mosque_of_Nouakchott",
       "notability": 19
     },
@@ -235,8 +235,8 @@
       "lat": 18.077222,
       "lng": -15.981389,
       "location": "Mauritania, Africa",
-      "condition": "Building in Mauritania",
-      "summary": "Mosque Marocaine — Building in Mauritania.",
+      "condition": "Mosque in Nouakchott, Mauritania",
+      "summary": "Mosque Marocaine — Mosque in Nouakchott, Mauritania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marocaine_Mosque",
       "notability": 23
     },
@@ -256,8 +256,8 @@
       "lat": 18.100556,
       "lng": -15.982778,
       "location": "Mauritania, Africa",
-      "condition": "Building in Africa",
-      "summary": "Mosque Tevragh Zeina — Building in Africa, Mauritania.",
+      "condition": "Mosque in Tevragh-Zeina, Nouakchott, Mauritania",
+      "summary": "Mosque Tevragh Zeina — Mosque in Tevragh-Zeina, Nouakchott, Mauritania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tevragh_Zeina_Mosque",
       "notability": 17
     },
@@ -277,8 +277,8 @@
       "lat": 18.094167,
       "lng": -15.970833,
       "location": "Mauritania, Africa",
-      "condition": "Building in Mauritania",
-      "summary": "Presidential Palace — Building in Mauritania.",
+      "condition": "Official residence of the President of Mauritania",
+      "summary": "Presidential Palace — Official residence of the President of Mauritania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Nouakchott",
       "notability": 31
     },
@@ -290,9 +290,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 18.090417,
       "lng": -15.978217,
@@ -474,8 +472,8 @@
       "lat": 21.233333,
       "lng": -13.666667,
       "location": "Mauritania, Africa",
-      "condition": "Mountain",
-      "summary": "Ben Amera — Mountain in Mauritania.",
+      "condition": "Monolith in Mauritania",
+      "summary": "Ben Amera — Monolith in Mauritania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ben_Amera",
       "notability": 43
     },
@@ -555,8 +553,8 @@
       "lat": 16.924,
       "lng": -13.399,
       "location": "Mauritania, Africa",
-      "condition": "Lake",
-      "summary": "Lac de Mâl — Lake in Mauritania.",
+      "condition": "Lake in Mauritania's Brakna Region, east south-east of Aleg",
+      "summary": "Lac de Mâl — Lake in Mauritania's Brakna Region, east south-east of Aleg.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lac_de_Mâl",
       "notability": 17
     },
@@ -656,8 +654,8 @@
       "lat": 18.0824,
       "lng": -15.9716,
       "location": "Mauritania, Africa",
-      "condition": "Building in Nouakchott",
-      "summary": "Stade Cheikha Ould Boïdiya — Building in Nouakchott, Mauritania.",
+      "condition": "Stadium in Nouakchott, Mauritania",
+      "summary": "Stade Cheikha Ould Boïdiya — Stadium in Nouakchott, Mauritania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cheikha_Ould_Boïdiya_Stadium",
       "notability": 29
     },

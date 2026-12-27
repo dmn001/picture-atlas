@@ -51,14 +51,14 @@
       "era": "medieval",
       "lat": 42.416111,
       "lng": -2.735639,
-      "condition": "Cultural property in Nájera, La Rioja, Spain",
+      "condition": "Monastery in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santa_María_la_Real_of_Nájera",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "La Rioja, Northern Spain",
-      "summary": "Santa María la Real of Nájera — Cultural property in Nájera, La Rioja, Spain."
+      "summary": "Santa María la Real of Nájera — Monastery in La Rioja, Spain."
     },
     {
       "id": "la-rioja-hermitage-of-santa-mar-a-de-la-piscina",
@@ -91,14 +91,14 @@
       "era": "medieval",
       "lat": 42.467278,
       "lng": -2.443639,
-      "condition": "Cultural property in Logroño, La Rioja, Spain",
+      "condition": "Oldest church of Logroño, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_San_Bartolomé_(Logroño)",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "La Rioja, Northern Spain",
-      "summary": "Church of San Bartolomé — Cultural property in Logroño, La Rioja, Spain."
+      "summary": "Church of San Bartolomé — Oldest church of Logroño, La Rioja, Spain."
     },
     {
       "id": "la-rioja-cathedral-of-santa-mar-a-of-calahorra",
@@ -132,14 +132,14 @@
       "era": "industrial",
       "lat": 42.468083,
       "lng": -2.444389,
-      "condition": "Cultural property in Logroño, La Rioja, Spain",
+      "condition": "Medieval church in the Old Town of Logroño, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_María_de_Palacio_(Logroño)",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "La Rioja, Northern Spain",
-      "summary": "Church of Santa María de Palacio — Cultural property in Logroño, La Rioja, Spain."
+      "summary": "Church of Santa María de Palacio — Medieval church in the Old Town of Logroño, La Rioja, Spain."
     },
     {
       "id": "la-rioja-co-cathedral-of-santa-mar-a-de-la-redonda",
@@ -194,14 +194,14 @@
       "era": "industrial",
       "lat": 42.329389,
       "lng": -2.872694,
-      "condition": "Notable landmark in La Rioja, Spain",
+      "condition": "Older building",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Millán_de_Suso",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "La Rioja, Northern Spain",
-      "summary": "Monastery of San Millán de Suso — Notable landmark in La Rioja, Spain."
+      "summary": "Monastery of San Millán de Suso — Older building in La Rioja."
     },
     {
       "id": "la-rioja-monastery-of-santa-mar-a",
@@ -214,14 +214,14 @@
       "era": "industrial",
       "lat": 42.3925,
       "lng": -2.844444,
-      "condition": "Cultural property in Cañas, La Rioja, Spain",
+      "condition": "Cistercian nunnery located in Cañas, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Santa_María_(Cañas)",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "La Rioja, Northern Spain",
-      "summary": "Monastery of Santa María — Cultural property in Cañas, La Rioja, Spain."
+      "summary": "Monastery of Santa María — Cistercian nunnery located in Cañas, La Rioja, Spain."
     },
     {
       "id": "la-rioja-estadio-las-gaunas",

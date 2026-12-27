@@ -318,7 +318,7 @@
       "era": "industrial",
       "lat": 45.746414,
       "lng": 10.951911,
-      "condition": "Building in Avio, Trentino-Alto Adige, Italy",
+      "condition": "Medieval castle in Avio, Trentino, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Avio",
       "notability": 33,
       "themes": [
@@ -326,7 +326,7 @@
       ],
       "aliases": "Castle of Avio",
       "location": "Trentino-Alto Adige, Northeast Italy",
-      "summary": "Sabbionara Castle — Building in Avio, Trentino-Alto Adige, Italy."
+      "summary": "Sabbionara Castle — Medieval castle in Avio, Trentino, Trentino-Alto Adige, Italy."
     },
     {
       "id": "trentino-alto-adige-south-tyrol-arena",
@@ -399,14 +399,14 @@
       "era": "industrial",
       "lat": 46.500512,
       "lng": 11.345015,
-      "condition": "Architectural structure in Trentino-Alto Adige, Italy",
+      "condition": "Monument in Bolzano, northernmost Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolzano_Victory_Monument",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Trentino-Alto Adige, Northeast Italy",
-      "summary": "Bolzano Victory Monument — Architectural structure in Trentino-Alto Adige, Italy."
+      "summary": "Bolzano Victory Monument — Monument in Bolzano, northernmost Italy."
     },
     {
       "id": "trentino-alto-adige-stadio-druso",

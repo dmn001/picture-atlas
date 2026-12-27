@@ -30,14 +30,14 @@
       "era": "medieval",
       "lat": 42.650055,
       "lng": -2.0432,
-      "condition": "Cultural property in Ayegui, Navarre, Spain",
+      "condition": "Former Benedictine monastery in Ayegui, Navarre, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastery_of_Irache",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Navarre, Northern Spain",
-      "summary": "Monastery of Irache — Cultural property in Ayegui, Navarre, Spain."
+      "summary": "Monastery of Irache — Former Benedictine monastery in Ayegui, Navarre, Spain."
     },
     {
       "id": "navarre-church-of-saint-mary-of-eunate",
@@ -70,14 +70,14 @@
       "era": "medieval",
       "lat": 42.0637,
       "lng": -1.60517,
-      "condition": "Cultural property in Tudela, Navarre, Spain",
+      "condition": "Late Romanesque church, inspired by Cistercian architecture, of large dimensions",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tudela_Cathedral",
       "notability": 39,
       "themes": [
         "historic"
       ],
       "location": "Navarre, Northern Spain",
-      "summary": "Tudela Cathedral — Cultural property in Tudela, Navarre, Spain."
+      "summary": "Tudela Cathedral — Late Romanesque church, inspired by Cistercian architecture, of large dimensions in Navarre."
     },
     {
       "id": "navarre-pamplona-cathedral",
@@ -110,7 +110,7 @@
       "era": "renaissance",
       "lat": 42.811944,
       "lng": -1.649167,
-      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "condition": "Renaissance-era military bastion fort",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Citadel_of_Pamplona",
       "notability": 37,
       "themes": [
@@ -118,7 +118,7 @@
         "attraction"
       ],
       "location": "Navarre, Northern Spain",
-      "summary": "Citadel of Pamplona — Cultural property in Pamplona, Navarre, Spain."
+      "summary": "Citadel of Pamplona — Renaissance-era military bastion fort in Navarre."
     },
     {
       "id": "navarre-castle-of-xabier",
@@ -152,7 +152,7 @@
       "era": "industrial",
       "lat": 42.577037,
       "lng": -1.285301,
-      "condition": "Cultural property in Sangüesa, Navarre, Spain",
+      "condition": "Medieval church located in Sangüesa, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_María_la_Real,_Sangüesa",
       "notability": 33,
       "themes": [
@@ -160,7 +160,7 @@
       ],
       "aliases": "Church of Santa María la Real, Sangüesa",
       "location": "Navarre, Northern Spain",
-      "summary": "Church of Santa María la Real — Cultural property in Sangüesa, Navarre, Spain."
+      "summary": "Church of Santa María la Real — Medieval church located in Sangüesa, Navarre, Spain."
     },
     {
       "id": "navarre-circuito-de-navarra",
@@ -213,7 +213,7 @@
       "era": "medieval",
       "lat": 42.6694,
       "lng": -2.0297,
-      "condition": "Cultural property in Estella, Navarre, Spain",
+      "condition": "Historical building in Estella, Navarre, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Kings_of_Navarre,_Estella",
       "notability": 32,
       "themes": [
@@ -221,7 +221,7 @@
       ],
       "aliases": "Palace of the Kings of Navarre, Estella",
       "location": "Navarre, Northern Spain",
-      "summary": "Palacio de los Reyes de Navarra, Estella — Cultural property in Estella, Navarre, Spain."
+      "summary": "Palacio de los Reyes de Navarra, Estella — Historical building in Estella, Navarre, Spain."
     },
     {
       "id": "navarre-san-esteban-de-deyo",
@@ -234,14 +234,14 @@
       "era": "industrial",
       "lat": 42.633889,
       "lng": -2.106389,
-      "condition": "Cultural property in Villamayor de Monjardín, Navarre, Spain",
+      "condition": "Ruined castle on a hill overlooking Villamayor de Monjardín in Navarre",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Esteban_de_Deyo",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Navarre, Northern Spain",
-      "summary": "San Esteban de Deyo — Cultural property in Villamayor de Monjardín, Navarre, Spain."
+      "summary": "San Esteban de Deyo — Ruined castle on a hill overlooking Villamayor de Monjardín in Navarre."
     },
     {
       "id": "navarre-san-nicol-s",
@@ -254,7 +254,7 @@
       "era": "medieval",
       "lat": 42.815767,
       "lng": -1.644975,
-      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "condition": "Historical church in Pamplona, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Nicholas'_Church,_Pamplona",
       "notability": 32,
       "themes": [
@@ -262,7 +262,7 @@
       ],
       "aliases": "St Nicholas' Church, Pamplona",
       "location": "Navarre, Northern Spain",
-      "summary": "San Nicolás — Cultural property in Pamplona, Navarre, Spain."
+      "summary": "San Nicolás — Historical church in Pamplona, Navarre, Spain."
     },
     {
       "id": "navarre-fort-san-crist-bal",
@@ -275,14 +275,14 @@
       "era": "industrial",
       "lat": 42.855972,
       "lng": -1.66633,
-      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "condition": "Fort located on the top of the mount Ezcaba or San Cristóbal, 4 km from Pamplona, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_San_Cristóbal_(Spain)",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Navarre, Northern Spain",
-      "summary": "Fort San Cristóbal — Cultural property in Pamplona, Navarre, Spain."
+      "summary": "Fort San Cristóbal — Fort located on the top of the mount Ezcaba or San Cristóbal, 4 km from Pamplona, Navarre, Spain."
     },
     {
       "id": "navarre-harpea-s-cave",
@@ -355,7 +355,7 @@
       "era": "modern",
       "lat": 42.8195,
       "lng": -1.6464,
-      "condition": "Cultural property in Pamplona, Navarre, Spain",
+      "condition": "Art museum of Navarre",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museum_of_Navarre,_Pamplona",
       "notability": 36,
       "themes": [
@@ -364,7 +364,7 @@
       ],
       "aliases": "Museum of Navarre, Pamplona",
       "location": "Navarre, Northern Spain",
-      "summary": "Museum of Navarre — Cultural property in Pamplona, Navarre, Spain."
+      "summary": "Museum of Navarre — Art museum of Navarre."
     },
     {
       "id": "navarre-el-sadar-stadium",

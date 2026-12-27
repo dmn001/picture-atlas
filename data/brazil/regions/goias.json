@@ -30,28 +30,28 @@
       "era": "modern",
       "lat": -16.718389,
       "lng": -49.194217,
-      "condition": "Architectural structure in Goiás, Brazil",
+      "condition": "Motorsport circuit in Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Autódromo_Internacional_Ayrton_Senna_(Goiânia)",
       "notability": 45,
       "themes": [
         "attraction"
       ],
       "location": "Goiás, Central-West Brazil",
-      "summary": "Autódromo Internacional Ayrton Senna — Architectural structure in Goiás, Brazil."
+      "summary": "Autódromo Internacional Ayrton Senna — Motorsport circuit in Goiás, Brazil."
     },
     {
       "id": "goias-cerrado",
       "name": "Cerrado",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -14.005694,
       "lng": -47.684611,
       "location": "Goiás, Central-West Brazil",

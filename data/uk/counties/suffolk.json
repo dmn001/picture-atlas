@@ -272,8 +272,8 @@
     {
       "id": "suffolk-st-peter-and-st-paul-s-church-lavenham",
       "name": "St Peter and St Paul's Church, Lavenham",
-      "built": 1350,
-      "yearDisplay": "1350",
+      "built": 1525,
+      "yearDisplay": "1525",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -365,8 +365,8 @@
       "lat": 52.107519,
       "lng": 0.796385,
       "location": "Suffolk, England",
-      "condition": "Building in Lavenham, Suffolk, England, UK",
-      "summary": "Lavenham Wool Hall — Building in Lavenham, Suffolk, England, UK.",
+      "condition": "Timber framed building on Lady Street in Lavenham, Suffolk, England",
+      "summary": "Lavenham Wool Hall — Timber framed building on Lady Street in Lavenham, Suffolk, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lavenham_Wool_Hall",
       "notability": 32
     },

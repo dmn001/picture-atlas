@@ -499,9 +499,7 @@
       "condition": "Hotel in Provence-Alpes-Côte d'Azur, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Negresco",
       "notability": 58,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Provence-Alpes-Côte d'Azur, Southern France",
       "summary": "Hotel Negresco — Hotel in Provence-Alpes-Côte d'Azur, France."
     },
@@ -962,14 +960,14 @@
       "era": "modern",
       "lat": 43.550864,
       "lng": 7.0174,
-      "condition": "Building in Cannes, Provence-Alpes-Côte d'Azur, France",
+      "condition": "Convention centre in Cannes, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palais_des_Festivals_et_des_Congrès",
       "notability": 46,
       "themes": [
         "attraction"
       ],
       "location": "Provence-Alpes-Côte d'Azur, Southern France",
-      "summary": "Palais des Festivals et des Congrès — Building in Cannes, Provence-Alpes-Côte d'Azur, France."
+      "summary": "Palais des Festivals et des Congrès — Convention centre in Cannes, Provence-Alpes-Côte d'Azur, France."
     },
     {
       "id": "provence-alpes-cote-d-azur-allianz-riviera",

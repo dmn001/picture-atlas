@@ -440,7 +440,6 @@
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -847,8 +846,8 @@
       "name": "New Brighton Tower",
       "built": 1900,
       "yearDisplay": "1900",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1969,
+      "status": "gone",
       "category": "engineering",
       "themes": [
         "historic"

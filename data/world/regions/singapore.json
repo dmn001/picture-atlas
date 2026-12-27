@@ -85,8 +85,8 @@
     {
       "id": "singapore-yueh-hai-ching-temple",
       "name": "Yueh Hai Ching Temple",
-      "built": 1826,
-      "yearDisplay": "1826",
+      "built": 1895,
+      "yearDisplay": "1895",
       "ruinedYear": null,
       "status": "standing",
       "category": "ancient",
@@ -452,9 +452,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 1.317939,
       "lng": 103.904577,
@@ -527,7 +525,7 @@
       "built": 1923,
       "yearDisplay": "1923",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -672,8 +670,8 @@
       "lat": 1.3062,
       "lng": 103.851,
       "location": "Singapore, Asia",
-      "condition": "Building complex in Little India, Singapore",
-      "summary": "Tekka Centre — Building complex in Little India, Singapore.",
+      "condition": "Multi-use building complex comprising a wet market, food centre and shops",
+      "summary": "Tekka Centre — Multi-use building complex comprising a wet market, food centre and shops in Singapore.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tekka_Centre",
       "notability": 34
     },
@@ -913,8 +911,8 @@
       "lat": 1.28061,
       "lng": 103.85,
       "location": "Singapore, Asia",
-      "condition": "Historic building in Singapore used as a food centre",
-      "summary": "Lau Pa Sat — Historic building in Singapore used as a food centre.",
+      "condition": "Historic building located within the Downtown Core in the Central Area of Singapore",
+      "summary": "Lau Pa Sat — Historic building located within the Downtown Core in the Central Area of Singapore.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lau_Pa_Sat",
       "notability": 50
     },
@@ -951,8 +949,8 @@
       "lat": 1.297919,
       "lng": 103.840781,
       "location": "Singapore, Asia",
-      "condition": "House",
-      "summary": "38 Oxley Road — House in Singapore.",
+      "condition": "Historic bungalow in Orchard Road, Singapore",
+      "summary": "38 Oxley Road — Historic bungalow in Orchard Road, Singapore.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/38_Oxley_Road",
       "notability": 35
     },
@@ -1129,8 +1127,8 @@
       "lat": 1.2992,
       "lng": 103.846,
       "location": "Singapore, Asia",
-      "condition": "Historic building on Orchard Road in Singapore",
-      "summary": "MacDonald House — Historic building on Orchard Road in Singapore.",
+      "condition": "Office building in Orchard Road, Singapore",
+      "summary": "MacDonald House — Office building in Orchard Road, Singapore.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/MacDonald_House",
       "notability": 37
     },
@@ -1231,8 +1229,8 @@
       "lat": 1.272222,
       "lng": 103.820833,
       "location": "Singapore, Asia",
-      "condition": "Place in Singapore",
-      "summary": "Mount Faber — Place in Singapore.",
+      "condition": "Hill in Bukit Merah, Singapore",
+      "summary": "Mount Faber — Hill in Bukit Merah, Singapore.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Faber",
       "notability": 34
     },
@@ -1385,8 +1383,8 @@
       "lat": 1.30694,
       "lng": 103.829,
       "location": "Singapore, Asia",
-      "condition": "Building in Singapore",
-      "summary": "Orchard Towers — Building in Singapore.",
+      "condition": "18-story office building in Singapore located on the corner of Claymore Road and Orchard Road",
+      "summary": "Orchard Towers — 18-story office building in Singapore located on the corner of Claymore Road and Orchard Road.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orchard_Towers",
       "notability": 37
     },
@@ -1532,8 +1530,8 @@
       "lat": 1.29278,
       "lng": 103.86,
       "location": "Singapore, Asia",
-      "condition": "Skyscraper",
-      "summary": "Millenia Tower — Skyscraper in Singapore.",
+      "condition": "Office skyscraper in Singapore",
+      "summary": "Millenia Tower — Office skyscraper in Singapore.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Millenia_Tower",
       "notability": 36
     },
@@ -1590,8 +1588,8 @@
       "lat": 1.35085,
       "lng": 103.633132,
       "location": "Singapore, Asia",
-      "condition": "Bridge",
-      "summary": "Malaysia–Singapore Second Link — Bridge in Singapore.",
+      "condition": "Bridge connecting Singapore and Johor, Malaysia",
+      "summary": "Malaysia–Singapore Second Link — Bridge connecting Singapore and Johor, Malaysia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Malaysia–Singapore_Second_Link",
       "notability": 46
     },

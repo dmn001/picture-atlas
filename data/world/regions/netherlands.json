@@ -725,7 +725,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 52.428917,
       "lng": 4.755664,
@@ -786,7 +788,6 @@
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "modern",
@@ -854,8 +855,8 @@
       "lat": 52.19333,
       "lng": 5.27944,
       "location": "Netherlands, Europe",
-      "condition": "Palace",
-      "summary": "Soestdijk Palace — Palace in the Netherlands.",
+      "condition": "Royal property in the Netherlands",
+      "summary": "Soestdijk Palace — Royal property in the Netherlands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Soestdijk_Palace",
       "notability": 59
     },
@@ -890,7 +891,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",

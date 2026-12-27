@@ -30,14 +30,14 @@
       "era": "medieval",
       "lat": 42.850764,
       "lng": -2.672463,
-      "condition": "Cultural property in Vitoria, Basque Country, Spain",
+      "condition": "Cathedral in Vitoria-Gasteiz, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_Santa_María_de_Vitoria",
       "notability": 51,
       "themes": [
         "historic"
       ],
       "location": "Basque Country, Northern Spain",
-      "summary": "Cathedral of Santa María de Vitoria — Cultural property in Vitoria, Basque Country, Spain."
+      "summary": "Cathedral of Santa María de Vitoria — Cathedral in Vitoria-Gasteiz, Basque Country, Spain."
     },
     {
       "id": "basque-country-st-james-cathedral",
@@ -50,7 +50,7 @@
       "era": "medieval",
       "lat": 43.256944,
       "lng": -2.923889,
-      "condition": "Cultural property in Bilbao, Basque Country, Spain",
+      "condition": "Catholic Cathedral in Bilbao, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bilbao_Cathedral",
       "notability": 63,
       "themes": [
@@ -58,7 +58,7 @@
       ],
       "aliases": "Bilbao Cathedral",
       "location": "Basque Country, Northern Spain",
-      "summary": "St. James' Cathedral — Cultural property in Bilbao, Basque Country, Spain."
+      "summary": "St. James' Cathedral — Catholic Cathedral in Bilbao, Basque Country, Spain."
     },
     {
       "id": "basque-country-church-of-san-ant-n",
@@ -71,7 +71,7 @@
       "era": "renaissance",
       "lat": 43.255,
       "lng": -2.923333,
-      "condition": "Cultural property in Bilbao, Basque Country, Spain",
+      "condition": "Catholic church located in Bilbao, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Anthony_the_Great",
       "notability": 44,
       "themes": [
@@ -79,7 +79,7 @@
       ],
       "aliases": "Church of Saint Anthony the Great",
       "location": "Basque Country, Northern Spain",
-      "summary": "Church of San Antón — Cultural property in Bilbao, Basque Country, Spain."
+      "summary": "Church of San Antón — Catholic church located in Bilbao, Basque Country, Spain."
     },
     {
       "id": "basque-country-sanctuary-of-loyola",
@@ -92,14 +92,14 @@
       "era": "renaissance",
       "lat": 43.174437,
       "lng": -2.282365,
-      "condition": "Cultural property in Azpeitia, Basque Country, Spain",
+      "condition": "Roman Catholic shrine in Azpeitia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Loyola",
       "notability": 52,
       "themes": [
         "historic"
       ],
       "location": "Basque Country, Northern Spain",
-      "summary": "sanctuary of Loyola — Cultural property in Azpeitia, Basque Country, Spain."
+      "summary": "sanctuary of Loyola — Roman Catholic shrine in Azpeitia, Basque Country, Spain."
     },
     {
       "id": "basque-country-basilica-of-saint-mary-of-the-chorus",
@@ -112,14 +112,14 @@
       "era": "renaissance",
       "lat": 43.323991,
       "lng": -1.986693,
-      "condition": "Cultural property in San Sebastián, Basque Country, Spain",
+      "condition": "Baroque Roman Catholic parish church and minor basilica completed in 1774",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Saint_Mary_of_the_Chorus",
       "notability": 42,
       "themes": [
         "historic"
       ],
       "location": "Basque Country, Northern Spain",
-      "summary": "Basilica of Saint Mary of the Chorus — Cultural property in San Sebastián, Basque Country, Spain."
+      "summary": "Basilica of Saint Mary of the Chorus — Baroque Roman Catholic parish church and minor basilica completed in 1774 in Basque Country."
     },
     {
       "id": "basque-country-axlor-cave",
@@ -214,7 +214,7 @@
       "era": "medieval",
       "lat": 42.847695,
       "lng": -2.671408,
-      "condition": "Cultural property in Vitoria, Basque Country, Spain",
+      "condition": "Church located in Vitoria-Gasteiz, Basque Country, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_San_Vicente_Mártir,_Vitoria-Gasteiz",
       "notability": 38,
       "themes": [
@@ -222,7 +222,7 @@
       ],
       "aliases": "Church of San Vicente Mártir, Vitoria-Gasteiz",
       "location": "Basque Country, Northern Spain",
-      "summary": "Church of San Vicente Mártir — Cultural property in Vitoria, Basque Country, Spain."
+      "summary": "Church of San Vicente Mártir — Church located in Vitoria-Gasteiz, Basque Country, Spain."
     },
     {
       "id": "basque-country-iru-a-veleia",
@@ -297,7 +297,7 @@
       "era": "industrial",
       "lat": 42.79954,
       "lng": -2.985241,
-      "condition": "Cultural property in Añana, Basque Country, Spain",
+      "condition": "Salt evaporation pond in the Basque Country, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Salt_Valley_of_Añana",
       "notability": 36,
       "themes": [
@@ -305,7 +305,7 @@
       ],
       "aliases": "Salt Valley of Añana",
       "location": "Basque Country, Northern Spain",
-      "summary": "Valle Salado — Cultural property in Añana, Basque Country, Spain."
+      "summary": "Valle Salado — Salt evaporation pond in the Basque Country, Spain."
     },
     {
       "id": "basque-country-vizcaya-bridge",
@@ -378,14 +378,14 @@
       "era": "industrial",
       "lat": 43.314808,
       "lng": -1.998524,
-      "condition": "Cultural property in San Sebastián, Basque Country, Spain",
+      "condition": "Palace in San Sebastián, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Miramar_Palace",
       "notability": 45,
       "themes": [
         "historic"
       ],
       "location": "Basque Country, Northern Spain",
-      "summary": "Miramar Palace — Cultural property in San Sebastián, Basque Country, Spain."
+      "summary": "Miramar Palace — Palace in San Sebastián, Basque Country, Spain."
     },
     {
       "id": "basque-country-good-shepherd-cathedral-of-san-sebasti-n",
@@ -462,7 +462,7 @@
       "era": "industrial",
       "lat": 43.259939,
       "lng": -2.936487,
-      "condition": "Cultural property in Bilbao, Basque Country, Spain",
+      "condition": "Multi-purpose venue located in the city of Bilbao, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Azkuna_Zentroa",
       "notability": 44,
       "themes": [
@@ -471,7 +471,7 @@
       ],
       "aliases": "Azkuna Zentroa",
       "location": "Basque Country, Northern Spain",
-      "summary": "Alhóndiga Bilbao — Cultural property in Bilbao, Basque Country, Spain."
+      "summary": "Alhóndiga Bilbao — Multi-purpose venue located in the city of Bilbao, Basque Country, Spain."
     },
     {
       "id": "basque-country-funicular-de-igueldo",
@@ -500,8 +500,8 @@
       "name": "Atotxa Stadium",
       "built": 1913,
       "yearDisplay": "1913",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1999,
+      "status": "gone",
       "category": "modern",
       "era": "industrial",
       "lat": 43.319512,
@@ -767,7 +767,7 @@
       "era": "modern",
       "lat": 42.849739,
       "lng": -2.671123,
-      "condition": "Cultural property in Vitoria, Basque Country, Spain",
+      "condition": "Playing card museum located in Vitoria, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fournier_Museum_of_Playing_Cards",
       "notability": 34,
       "themes": [
@@ -775,7 +775,7 @@
         "attraction"
       ],
       "location": "Basque Country, Northern Spain",
-      "summary": "Fournier Museum of Playing Cards — Cultural property in Vitoria, Basque Country, Spain."
+      "summary": "Fournier Museum of Playing Cards — Playing card museum located in Vitoria, Basque Country, Spain."
     },
     {
       "id": "basque-country-urdaibai",
@@ -1002,12 +1002,12 @@
       "era": "modern",
       "lat": 43.2675,
       "lng": -2.938611,
-      "condition": "Building in Biscay, Basque Country, Spain",
+      "condition": "Office skyscraper in Bilbao, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Iberdrola_Tower",
       "notability": 42,
       "themes": [],
       "location": "Basque Country, Northern Spain",
-      "summary": "Iberdrola Tower — Building in Biscay, Basque Country, Spain."
+      "summary": "Iberdrola Tower — Office skyscraper in Bilbao, Basque Country, Spain."
     },
     {
       "id": "basque-country-san-mam-s-stadium",

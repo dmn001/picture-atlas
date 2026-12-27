@@ -253,7 +253,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 64.1689,
       "lng": -51.7456,
@@ -472,8 +474,8 @@
       "lat": 78.183333,
       "lng": -73.05,
       "location": "Greenland, North America",
-      "condition": "Cape",
-      "summary": "Cape Alexander, Greenland — Cape in Greenland.",
+      "condition": "Headland in Avannaata, Greenland",
+      "summary": "Cape Alexander, Greenland — Headland in Avannaata, Greenland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Alexander,_Greenland",
       "notability": 34
     },
@@ -533,8 +535,8 @@
       "lat": 83.6275,
       "lng": -32.6644,
       "location": "Greenland, North America",
-      "condition": "Cape",
-      "summary": "Cape Morris Jesup — Cape in Greenland.",
+      "condition": "Headland in northern Greenland",
+      "summary": "Cape Morris Jesup — Headland in northern Greenland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Morris_Jesup",
       "notability": 61
     },
@@ -895,8 +897,8 @@
       "lat": 61.16,
       "lng": -48.05,
       "location": "Greenland, North America",
-      "condition": "Sermersooq",
-      "summary": "Ikka Fjord — Sermersooq in Greenland.",
+      "condition": "Fjord in Greenland",
+      "summary": "Ikka Fjord — Fjord in Greenland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ikka_Fjord",
       "notability": 21
     },
@@ -1280,8 +1282,8 @@
       "lat": 66.933333,
       "lng": -36.783333,
       "location": "Greenland, North America",
-      "condition": "Mountain",
-      "summary": "Mont Forel — Mountain in Greenland.",
+      "condition": "Mountain in Sermersooq Municipality, Greenland",
+      "summary": "Mont Forel — Mountain in Sermersooq Municipality, Greenland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mont_Forel",
       "notability": 38
     },
@@ -1521,8 +1523,8 @@
       "lat": 60.775,
       "lng": -45.231667,
       "location": "Greenland, North America",
-      "condition": "Place in Greenland, Kingdom of Denmark",
-      "summary": "Qorlortorsuaq — Place in Greenland, Kingdom of Denmark.",
+      "condition": "Village in the Nanortalik district, in the Kujalleq municipality in southern Greenland",
+      "summary": "Qorlortorsuaq — Village in the Nanortalik district, in the Kujalleq municipality in southern Greenland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qorlortorsuaq",
       "notability": 29
     },
@@ -1742,7 +1744,7 @@
       "lat": 64.1642,
       "lng": -51.6394,
       "location": "Greenland, North America",
-      "condition": "Mountain",
+      "condition": "Mountain in Greenland",
       "summary": "Ukkusissat — Mountain in Greenland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ukkusissat_(mountain)",
       "notability": 22

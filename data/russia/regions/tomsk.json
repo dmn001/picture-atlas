@@ -53,7 +53,9 @@
       "condition": "Canal in Tomsk Oblast and Krasnoyarsk Krai, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ob–Yenisei_Canal",
       "notability": 32,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Tomsk, Siberia",
       "summary": "Ob–Yenisei Canal — Canal in Tomsk Oblast and Krasnoyarsk Krai, Russia."
     },

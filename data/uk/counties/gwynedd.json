@@ -834,13 +834,15 @@
     {
       "id": "gwynedd-south-stack",
       "name": "South Stack",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "themes": [],
-      "era": "victorian",
+      "category": "natural",
+      "themes": [
+        "nature"
+      ],
+      "era": "modern",
       "lat": 53.306806,
       "lng": -4.69875,
       "location": "Gwynedd, Wales",

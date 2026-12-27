@@ -70,7 +70,7 @@
       "era": "modern",
       "lat": 22.149722,
       "lng": 113.566111,
-      "condition": "Building in City of Dreams, Guangdong, China",
+      "condition": "Casino resort in Cotai, Macau",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/City_of_Dreams_Macau",
       "notability": 39,
       "themes": [
@@ -78,7 +78,7 @@
       ],
       "aliases": "City of Dreams Macau",
       "location": "Guangdong, South Central China",
-      "summary": "City of Dreams — Building in City of Dreams, Guangdong, China."
+      "summary": "City of Dreams — Casino resort in Cotai, Macau, Guangdong."
     },
     {
       "id": "guangdong-dafo-temple",
@@ -189,14 +189,14 @@
       "era": "industrial",
       "lat": 24.649167,
       "lng": 113.631389,
-      "condition": "Building in Qujiang District, Guangdong, China",
+      "condition": "Buddhist monastery in Guangdong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nanhua_Temple",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Guangdong, South Central China",
-      "summary": "Nanhua Temple — Building in Qujiang District, Guangdong, China."
+      "summary": "Nanhua Temple — Buddhist monastery in Guangdong, China."
     },
     {
       "id": "guangdong-ox-horn-campus",
@@ -270,7 +270,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sun_Yat-sen_Memorial_Hall_(Guangzhou)",
       "notability": 48,
       "themes": [
-        "historic",
         "attraction"
       ],
       "aliases": "Sun Yat-sen Memorial Hall (Guangzhou)",
@@ -288,14 +287,14 @@
       "era": "medieval",
       "lat": 23.130881,
       "lng": 113.254789,
-      "condition": "Building in Temple of the Six Banyan Trees, Guangdong, China",
+      "condition": "Buddhist temple in Guangzhou, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Guangdong, South Central China",
-      "summary": "Temple of the Six Banyan Trees — Building in Temple of the Six Banyan Trees, Guangdong, China."
+      "summary": "Temple of the Six Banyan Trees — Buddhist temple in Guangzhou, Guangdong, China."
     },
     {
       "id": "guangdong-the-londoner-macao",
@@ -326,12 +325,12 @@
       "era": "modern",
       "lat": 22.14775,
       "lng": 113.571056,
-      "condition": "Building in Macau, Guangdong, China",
+      "condition": "Luxury hotel and casino in Macau",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wynn_Palace",
       "notability": 40,
       "themes": [],
       "location": "Guangdong, South Central China",
-      "summary": "Wynn Palace — Building in Macau, Guangdong, China."
+      "summary": "Wynn Palace — Luxury hotel and casino in Macau, Guangdong."
     },
     {
       "id": "guangdong-zhuhai-international-circuit",
@@ -426,14 +425,14 @@
       "era": "industrial",
       "lat": 23.031836,
       "lng": 113.108473,
-      "condition": "Building in Foshan, Guangdong, China",
+      "condition": "Taoist temple in Foshan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Foshan_Ancestral_Temple",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Guangdong, South Central China",
-      "summary": "Foshan Ancestral Temple — Building in Foshan, Guangdong, China."
+      "summary": "Foshan Ancestral Temple — Taoist temple in Foshan, Guangdong, China."
     },
     {
       "id": "guangdong-shenzhen-railway-station",
@@ -763,12 +762,12 @@
       "era": "modern",
       "lat": 23.120347,
       "lng": 113.318075,
-      "condition": "Building in Guangzhou, Guangdong, China",
+      "condition": "Supertall skyscraper in Guangzhou, Guangdong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guangzhou_International_Finance_Center",
       "notability": 66,
       "themes": [],
       "location": "Guangdong, South Central China",
-      "summary": "Guangzhou International Finance Center — Building in Guangzhou, Guangdong, China."
+      "summary": "Guangzhou International Finance Center — Supertall skyscraper in Guangzhou, Guangdong, China."
     },
     {
       "id": "guangdong-guangzhou-opera-house",
@@ -781,14 +780,14 @@
       "era": "modern",
       "lat": 23.1175,
       "lng": 113.317222,
-      "condition": "Building in Guangzhou, Guangdong, China",
+      "condition": "Municipal opera house in Guangdong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guangzhou_Opera_House",
       "notability": 51,
       "themes": [
         "attraction"
       ],
       "location": "Guangdong, South Central China",
-      "summary": "Guangzhou Opera House — Building in Guangzhou, Guangdong, China."
+      "summary": "Guangzhou Opera House — Municipal opera house in Guangdong, China."
     },
     {
       "id": "guangdong-kingkey-100",
@@ -838,14 +837,14 @@
       "era": "modern",
       "lat": 22.520833,
       "lng": 113.945833,
-      "condition": "Building in Shenzhen Bay Sports Center, Guangdong, China",
+      "condition": "Sports venue in Shenzhen, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Sports_Center",
       "notability": 40,
       "themes": [
         "attraction"
       ],
       "location": "Guangdong, South Central China",
-      "summary": "Shenzhen Bay Sports Center — Building in Shenzhen Bay Sports Center, Guangdong, China."
+      "summary": "Shenzhen Bay Sports Center — Sports venue in Shenzhen, Guangdong, China."
     },
     {
       "id": "guangdong-shenzhen-universiade-sports-centre",
@@ -897,12 +896,12 @@
       "era": "modern",
       "lat": 23.12833,
       "lng": 113.32028,
-      "condition": "Building in Guangdong, China",
+      "condition": "Skyscraper in Guangzhou, Guangdong, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Leatop_Plaza",
       "notability": 42,
       "themes": [],
       "location": "Guangdong, South Central China",
-      "summary": "Leatop Plaza — Building in Guangdong, China."
+      "summary": "Leatop Plaza — Skyscraper in Guangzhou, Guangdong, China."
     },
     {
       "id": "guangdong-guangzhou-circle",
@@ -915,12 +914,12 @@
       "era": "modern",
       "lat": 23.0525,
       "lng": 113.254,
-      "condition": "Building in Guangdong, China",
+      "condition": "Landmark building located in Guangzhou, Guangdong province, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guangzhou_Circle",
       "notability": 48,
       "themes": [],
       "location": "Guangdong, South Central China",
-      "summary": "Guangzhou Circle — Building in Guangdong, China."
+      "summary": "Guangzhou Circle — Landmark building located in Guangzhou, Guangdong province, China."
     },
     {
       "id": "guangdong-ctf-finance-centre",

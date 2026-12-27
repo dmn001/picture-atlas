@@ -117,8 +117,8 @@
       "lat": 46.227059,
       "lng": 15.264753,
       "location": "Slovenia, Europe",
-      "condition": "Notable landmark",
-      "summary": "Celje Cathedral — Notable landmark in Slovenia.",
+      "condition": "Roman Catholic cathedral dedicated to the Prophet Daniel in Celje, Slovenia",
+      "summary": "Celje Cathedral — Roman Catholic cathedral dedicated to the Prophet Daniel in Celje, Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Celje_Cathedral",
       "notability": 33
     },
@@ -218,8 +218,8 @@
       "lat": 45.949892,
       "lng": 13.636587,
       "location": "Slovenia, Europe",
-      "condition": "Monastery",
-      "summary": "Kostanjevica Monastery — Monastery in Slovenia.",
+      "condition": "Slovenian monastery",
+      "summary": "Kostanjevica Monastery — Slovenian monastery in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kostanjevica_Monastery",
       "notability": 45
     },
@@ -258,8 +258,8 @@
       "lat": 46.050714,
       "lng": 14.508242,
       "location": "Slovenia, Europe",
-      "condition": "Cathedral",
-      "summary": "Ljubljana Cathedral — Cathedral in Slovenia.",
+      "condition": "Cathedral in Ljubljana, Slovenia",
+      "summary": "Ljubljana Cathedral — Cathedral in Ljubljana, Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ljubljana_Cathedral",
       "notability": 61
     },
@@ -279,8 +279,8 @@
       "lat": 45.949046,
       "lng": 13.626098,
       "location": "Slovenia, Europe",
-      "condition": "Building in Gorizia, Italy",
-      "summary": "Synagogue — Building in Gorizia, Italy.",
+      "condition": "Synagogue in Gorizia, Italy",
+      "summary": "Synagogue — Synagogue in Gorizia, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Synagogue_of_Gorizia",
       "notability": 31
     },
@@ -462,8 +462,8 @@
       "lat": 46.282175,
       "lng": 14.390327,
       "location": "Slovenia, Europe",
-      "condition": "Building",
-      "summary": "Brdo Castle near Kranj — Building in Slovenia.",
+      "condition": "Mansion and government venue in northwestern Slovenia",
+      "summary": "Brdo Castle near Kranj — Mansion and government venue in northwestern Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Brdo_Castle_near_Kranj",
       "notability": 37
     },
@@ -517,9 +517,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 46.657798,
       "lng": 16.169859,
@@ -552,17 +550,16 @@
     {
       "id": "slovenia-cross-cave",
       "name": "Cross Cave",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
         "attraction",
         "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 45.744167,
       "lng": 14.464444,
       "location": "Slovenia, Europe",
@@ -621,9 +618,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 46.051944,
       "lng": 14.510278,
@@ -636,17 +631,16 @@
     {
       "id": "slovenia-lake-bled",
       "name": "Lake Bled",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
         "attraction",
         "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 46.364444,
       "lng": 14.094722,
       "location": "Slovenia, Europe",
@@ -684,9 +678,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 46.060069,
       "lng": 14.502886,
@@ -740,16 +732,16 @@
     {
       "id": "slovenia-postojna-cave",
       "name": "Postojna Cave",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 45.78276,
       "lng": 14.20366,
       "location": "Slovenia, Europe",
@@ -847,9 +839,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 45.978525,
       "lng": 13.651755,
@@ -983,16 +973,16 @@
     {
       "id": "slovenia-vilenica-cave",
       "name": "Vilenica Cave",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 45.6744,
       "lng": 13.9119,
       "location": "Slovenia, Europe",
@@ -1016,8 +1006,8 @@
       "lat": 46.27638,
       "lng": 15.005251,
       "location": "Slovenia, Europe",
-      "condition": "Castle",
-      "summary": "Žovnek Castle — Castle in Slovenia.",
+      "condition": "Castle northeast of Braslovče, Slovenia",
+      "summary": "Žovnek Castle — Castle northeast of Braslovče, Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Žovnek_Castle",
       "notability": 35
     },
@@ -1148,8 +1138,8 @@
       "name": "Log pod Mangartom Mosque",
       "built": 1916,
       "yearDisplay": "1916",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1920,
+      "status": "gone",
       "category": "estate",
       "themes": [],
       "era": "industrial",
@@ -1378,7 +1368,7 @@
       "lat": 46.421554,
       "lng": 13.679998,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Slovenia",
       "summary": "Jalovec — Mountain in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jalovec_(mountain)",
       "notability": 39
@@ -1398,7 +1388,7 @@
       "lat": 46.2661,
       "lng": 13.6589,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Slovenia",
       "summary": "Krn — Mountain in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Krn",
       "notability": 40
@@ -1458,8 +1448,8 @@
       "lat": 46.000556,
       "lng": 14.4575,
       "location": "Slovenia, Europe",
-      "condition": "Geographical object",
-      "summary": "Ljubljana Marshes — Geographical object in Slovenia.",
+      "condition": "Wetlands in central Slovenia",
+      "summary": "Ljubljana Marshes — Wetlands in central Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ljubljana_Marsh",
       "notability": 49
     },
@@ -1518,8 +1508,8 @@
       "lat": 46.212222,
       "lng": 13.529167,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
-      "summary": "Matajur — Mountain in Slovenia.",
+      "condition": "Mountain in Italy",
+      "summary": "Matajur — Mountain in Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Matajur",
       "notability": 39
     },
@@ -1539,8 +1529,8 @@
       "lat": 46.5053,
       "lng": 14.7578,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
-      "summary": "Peca — Mountain in Slovenia.",
+      "condition": "Mountain on Austria–Slovenia border",
+      "summary": "Peca — Mountain on Austria–Slovenia border.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Petzen",
       "notability": 36
     },
@@ -1559,7 +1549,7 @@
       "lat": 46.411844,
       "lng": 13.791339,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Slovenia",
       "summary": "Razor — Mountain in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Razor_(mountain)",
       "notability": 32
@@ -1680,8 +1670,8 @@
       "lat": 46.35,
       "lng": 14.404167,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
-      "summary": "Storžič — Mountain in Slovenia.",
+      "condition": "Slovenian Mountain",
+      "summary": "Storžič — Slovenian Mountain in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Storžič",
       "notability": 30
     },
@@ -1883,7 +1873,7 @@
       "lat": 46.43,
       "lng": 13.82,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Slovenia",
       "summary": "Škrlatica — Mountain in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Škrlatica",
       "notability": 43
@@ -1904,8 +1894,8 @@
       "lat": 46.1297,
       "lng": 14.4636,
       "location": "Slovenia, Europe",
-      "condition": "Mountain",
-      "summary": "Šmarna gora — Mountain in Slovenia.",
+      "condition": "Inselberg in the north of Ljubljana, the capital of Slovenia",
+      "summary": "Šmarna gora — Inselberg in the north of Ljubljana, the capital of Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Saint_Mary",
       "notability": 33
     },
@@ -2084,8 +2074,8 @@
       "lat": 45.557494,
       "lng": 13.871203,
       "location": "Slovenia, Europe",
-      "condition": "Bridge",
-      "summary": "Črni Kal Viaduct — Bridge in Slovenia.",
+      "condition": "Longest and the highest viaduct in Slovenia",
+      "summary": "Črni Kal Viaduct — Longest and the highest viaduct in Slovenia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Črni_Kal_Viaduct",
       "notability": 34
     },

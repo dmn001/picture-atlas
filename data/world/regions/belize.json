@@ -247,16 +247,16 @@
     {
       "id": "belize-belize-barrier-reef",
       "name": "Belize Barrier Reef",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.2625,
       "lng": -88.052778,
       "location": "Belize, North America",
@@ -424,8 +424,8 @@
       "lat": 17.252138,
       "lng": -88.786343,
       "location": "Belize, North America",
-      "condition": "Stadium",
-      "summary": "FFB Stadium — Stadium in Belize.",
+      "condition": "Stadium in Belmopan City, Belize",
+      "summary": "FFB Stadium — Stadium in Belmopan City, Belize.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/FFB_Stadium",
       "notability": 35
     },
@@ -1163,8 +1163,8 @@
       "lat": 17.493477,
       "lng": -88.186068,
       "location": "Belize, North America",
-      "condition": "Geographical object",
-      "summary": "Bliss Institute — Geographical object in Belize.",
+      "condition": "Theatre, museum",
+      "summary": "Bliss Institute — Theatre, museum in Belize.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bliss_Institute",
       "notability": 25
     },
@@ -1201,8 +1201,8 @@
       "lat": 17.2512,
       "lng": -88.773,
       "location": "Belize, North America",
-      "condition": "Building in Belize",
-      "summary": "National Assembly Building of Belize — Building in Belize.",
+      "condition": "Home of Belize's two houses of Parliament - the House of Representatives and the Senate of Belize",
+      "summary": "National Assembly Building of Belize — Home of Belize's two houses of Parliament - the House of Representatives and the Senate of Belize.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Assembly_Building_of_Belize",
       "notability": 27
     },
@@ -1221,7 +1221,7 @@
       "lat": 17.353611,
       "lng": -88.549722,
       "location": "Belize, North America",
-      "condition": "Zoo",
+      "condition": "Zoo in Belize",
       "summary": "Belize Zoo — Zoo in Belize.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Belize_Zoo",
       "notability": 33
@@ -1560,8 +1560,8 @@
       "lat": 16.8614,
       "lng": -89.0132,
       "location": "Belize, North America",
-      "condition": "Dam in Cayo",
-      "summary": "Chalillo Dam — Dam in Cayo, Belize.",
+      "condition": "Dam in Cayo District, Belize",
+      "summary": "Chalillo Dam — Dam in Cayo District, Belize.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chalillo_Dam",
       "notability": 20
     },

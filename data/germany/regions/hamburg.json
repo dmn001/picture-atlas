@@ -140,7 +140,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cap_San_Diego",
       "notability": 46,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Hamburg, Northern Germany",
@@ -253,14 +252,14 @@
       "era": "industrial",
       "lat": 53.548889,
       "lng": 10.001667,
-      "condition": "Human settlement in Hamburg, Germany",
+      "condition": "Heritage site in Hamburg, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kontorhaus_District",
       "notability": 51,
       "themes": [
         "historic"
       ],
       "location": "Hamburg, Northern Germany",
-      "summary": "Kontorhaus District — Human settlement in Hamburg, Germany."
+      "summary": "Kontorhaus District — Heritage site in Hamburg, Germany."
     },
     {
       "id": "hamburg-neuengamme-concentration-camp-bullenhuser-damm-memorial",
@@ -334,7 +333,6 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/SS_Stettin_(1933)",
       "notability": 42,
       "themes": [
-        "historic",
         "attraction"
       ],
       "location": "Hamburg, Northern Germany",
@@ -598,7 +596,7 @@
       "era": "industrial",
       "lat": 53.55577,
       "lng": 9.98058,
-      "condition": "Architectural structure in Hamburg, Germany",
+      "condition": "Concert Hall in Hamburg",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Laeiszhalle",
       "notability": 39,
       "themes": [
@@ -606,7 +604,7 @@
         "attraction"
       ],
       "location": "Hamburg, Northern Germany",
-      "summary": "Laeiszhalle — Architectural structure in Hamburg, Germany."
+      "summary": "Laeiszhalle — Concert Hall in Hamburg."
     },
     {
       "id": "hamburg-museum-f-r-hamburgische-geschichte",
@@ -703,14 +701,14 @@
       "era": "industrial",
       "lat": 53.5482,
       "lng": 10.0016,
-      "condition": "Building in Hamburg, Germany",
+      "condition": "1924 office building in Hamburg, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chilehaus",
       "notability": 68,
       "themes": [
         "historic"
       ],
       "location": "Hamburg, Northern Germany",
-      "summary": "Chilehaus — Building in Hamburg, Germany."
+      "summary": "Chilehaus — 1924 office building in Hamburg, Germany."
     },
     {
       "id": "hamburg-speicherstadt",
@@ -904,7 +902,7 @@
       "era": "modern",
       "lat": 53.602778,
       "lng": 10.001944,
-      "condition": "Architectural structure in Hamburg, Germany",
+      "condition": "Arena in Hamburg, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alsterdorfer_Sporthalle",
       "notability": 33,
       "themes": [
@@ -912,7 +910,7 @@
         "attraction"
       ],
       "location": "Hamburg, Northern Germany",
-      "summary": "Alsterdorfer Sporthalle — Architectural structure in Hamburg, Germany."
+      "summary": "Alsterdorfer Sporthalle — Arena in Hamburg, Germany."
     },
     {
       "id": "hamburg-heinrich-hertz-tower",

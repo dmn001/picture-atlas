@@ -278,7 +278,7 @@
       "era": "industrial",
       "lat": 22.582378,
       "lng": 88.360143,
-      "condition": "Historic building in Kolkata, West Bengal, India",
+      "condition": "Palatial nineteenth-century mansion in North Kolkata",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Marble_Palace_(Kolkata)",
       "notability": 45,
       "themes": [
@@ -286,7 +286,7 @@
         "attraction"
       ],
       "location": "West Bengal, East India",
-      "summary": "Marble Palace — Historic building in Kolkata, West Bengal, India."
+      "summary": "Marble Palace — Palatial nineteenth-century mansion in North Kolkata, West Bengal."
     },
     {
       "id": "west-bengal-national-library-of-india",
@@ -425,9 +425,7 @@
       "condition": "Hindu temple dedicated to goddess Kali at Naihati, West Bengal, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Boro_Maa_Kali_Temple,_Naihati",
       "notability": 41,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "West Bengal, East India",
       "summary": "Boro Maa Kali Temple, Naihati — Hindu temple dedicated to goddess Kali at Naihati, West Bengal, India."
     },
@@ -645,12 +643,12 @@
       "era": "modern",
       "lat": 22.54835,
       "lng": 88.34975,
-      "condition": "Building in West Bengal, India",
+      "condition": "Residential skyscraper in West Bengal, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_42_(Kolkata)",
       "notability": 46,
       "themes": [],
       "location": "West Bengal, East India",
-      "summary": "The 42 — Building in West Bengal, India."
+      "summary": "The 42 — Residential skyscraper in West Bengal, India."
     },
     {
       "id": "west-bengal-writers-building",

@@ -215,14 +215,14 @@
       "era": "industrial",
       "lat": 54.821389,
       "lng": 48.735278,
-      "condition": "Human settlement in Täteş District, Tatarstan, Russia",
+      "condition": "Medieval Volga Bulgarian city",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aşlı",
       "notability": 33,
       "themes": [
         "historic"
       ],
       "location": "Tatarstan, Volga",
-      "summary": "Aşlı — Human settlement in Täteş District, Tatarstan, Russia."
+      "summary": "Aşlı — Medieval Volga Bulgarian city in Tatarstan."
     },
     {
       "id": "tatarstan-balymer-complex",
@@ -286,19 +286,19 @@
     {
       "id": "tatarstan-bolaq",
       "name": "Bolaq",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "engineering",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 55.789568,
       "lng": 49.110839,
       "condition": "River in Tatarstan, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bolaq",
       "notability": 31,
       "themes": [
-        "historic"
+        "nature"
       ],
       "location": "Tatarstan, Volga",
       "summary": "Bolaq — River in Tatarstan, Russia."
@@ -376,14 +376,14 @@
       "era": "industrial",
       "lat": 55.371029,
       "lng": 49.861072,
-      "condition": "Human settlement in Tatarstan, Russia",
+      "condition": "Medieval Volga Bulgarian city in Laishevsky District, Tatarstan, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qashan",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "Tatarstan, Volga",
-      "summary": "Qashan — Human settlement in Tatarstan, Russia."
+      "summary": "Qashan — Medieval Volga Bulgarian city in Laishevsky District, Tatarstan, Russia."
     },
     {
       "id": "tatarstan-suar",
@@ -396,7 +396,7 @@
       "era": "industrial",
       "lat": 54.703502,
       "lng": 49.569119,
-      "condition": "Human settlement in Tatarstan, Russia",
+      "condition": "Medieval Volga Bulgarian city in Spassky District, Tatarstan, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Suar,_Volga_Bulgaria",
       "notability": 38,
       "themes": [
@@ -404,7 +404,7 @@
       ],
       "aliases": "Suar, Volga Bulgaria",
       "location": "Tatarstan, Volga",
-      "summary": "Suar — Human settlement in Tatarstan, Russia."
+      "summary": "Suar — Medieval Volga Bulgarian city in Spassky District, Tatarstan, Russia."
     },
     {
       "id": "tatarstan-soltan-mosque",

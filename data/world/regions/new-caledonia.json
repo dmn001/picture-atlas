@@ -66,16 +66,16 @@
       "id": "new-caledonia-new-caledonia-barrier-reef",
       "name": "New Caledonia Barrier Reef",
       "aliases": "New Caledonian barrier reef",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -20.411944,
       "lng": 164.566389,
       "location": "New Caledonia, Oceania",
@@ -119,8 +119,8 @@
       "lat": -22.2274,
       "lng": 166.5183,
       "location": "New Caledonia, Oceania",
-      "condition": "Notable landmark",
-      "summary": "Stade Boewa — Notable landmark in New Caledonia.",
+      "condition": "Sports stadium in Boulari Bay, New Caledonia, primarily used for association football",
+      "summary": "Stade Boewa — Sports stadium in Boulari Bay, New Caledonia, primarily used for association football.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Boewa",
       "notability": 19
     },
@@ -337,8 +337,8 @@
       "lat": -22.231879,
       "lng": 166.463593,
       "location": "New Caledonia, Oceania",
-      "condition": "Notable landmark",
-      "summary": "Stade Rivière Salée — Notable landmark in New Caledonia.",
+      "condition": "Football stadium located in Noumea, New Caledonia",
+      "summary": "Stade Rivière Salée — Football stadium located in Noumea, New Caledonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Rivière_Salée",
       "notability": 16
     },
@@ -357,8 +357,8 @@
       "lat": -21.053873,
       "lng": 164.857469,
       "location": "New Caledonia, Oceania",
-      "condition": "Notable landmark",
-      "summary": "Stade Yoshida — Notable landmark in New Caledonia.",
+      "condition": "Association football stadium in Koné, the capital of New Caledonia's North Province",
+      "summary": "Stade Yoshida — Association football stadium in Koné, the capital of New Caledonia's North Province.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Yoshida",
       "notability": 16
     }

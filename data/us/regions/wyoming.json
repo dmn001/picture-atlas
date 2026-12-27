@@ -166,16 +166,15 @@
     {
       "id": "wyoming-obsidian-cliff",
       "name": "Obsidian Cliff",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
         "nature"
       ],
-      "era": "frontier",
+      "era": "industrial",
       "lat": 44.821667,
       "lng": -110.727778,
       "location": "Wyoming, West",

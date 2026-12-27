@@ -51,14 +51,14 @@
       "era": "industrial",
       "lat": 57.184782,
       "lng": 39.416551,
-      "condition": "Historic site in Rostov, Russia",
+      "condition": "Architectural ensemble of four complexes",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rostov_Kremlin",
       "notability": 42,
       "themes": [
         "historic"
       ],
       "location": "Yaroslavl, Central Russia",
-      "summary": "Rostov kremlin — Historic site in Rostov, Russia."
+      "summary": "Rostov kremlin — Architectural ensemble of four complexes in Yaroslavl."
     },
     {
       "id": "yaroslavl-sarskoye-gorodishche",
@@ -234,14 +234,14 @@
       "era": "modern",
       "lat": 57.589444,
       "lng": 39.848611,
-      "condition": "Architectural structure in Yaroslavl, Russia",
+      "condition": "Indoor arena in Yaroslavl, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_2000",
       "notability": 41,
       "themes": [
         "attraction"
       ],
       "location": "Yaroslavl, Central Russia",
-      "summary": "Arena 2000 — Architectural structure in Yaroslavl, Russia."
+      "summary": "Arena 2000 — Indoor arena in Yaroslavl, Russia."
     }
   ]
 }

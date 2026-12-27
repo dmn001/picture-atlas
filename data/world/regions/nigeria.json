@@ -77,8 +77,8 @@
       "lat": 11.9923,
       "lng": 8.516,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "Gidan Rumfa — Building in Nigeria.",
+      "condition": "Palace in Kano, Nigeria",
+      "summary": "Gidan Rumfa — Palace in Kano, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gidan_Rumfa",
       "notability": 33
     },
@@ -156,8 +156,8 @@
       "lat": 9.049444,
       "lng": 7.516389,
       "location": "Nigeria, Africa",
-      "condition": "Building in Asokoro, Abuja",
-      "summary": "Abuja Airplane House — Building in Asokoro, Abuja, Nigeria.",
+      "condition": "100-foot-long model of an airplane with a 50-foot wingspan",
+      "summary": "Abuja Airplane House — 100-foot-long model of an airplane with a 50-foot wingspan in Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abuja_Airplane_House",
       "notability": 32
     },
@@ -229,7 +229,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 7.47222,
       "lng": 4.55556,
@@ -290,8 +292,8 @@
       "lat": 5.483889,
       "lng": 7.043889,
       "location": "Nigeria, Africa",
-      "condition": "Stadium",
-      "summary": "Dan Anyiam Stadium — Stadium in Nigeria.",
+      "condition": "Sports venue in Owerri, Nigeria",
+      "summary": "Dan Anyiam Stadium — Sports venue in Owerri, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dan_Anyiam_Stadium",
       "notability": 31
     },
@@ -380,9 +382,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 6.4574,
       "lng": 3.3882,
@@ -442,8 +442,8 @@
       "lat": 6.4461,
       "lng": 3.39751,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "NITEL Building — Building in Nigeria.",
+      "condition": "Skyscraper located in Lagos",
+      "summary": "NITEL Building — Skyscraper located in Lagos, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/NECOM_House",
       "notability": 34
     },
@@ -461,8 +461,8 @@
       "lat": 9.057111,
       "lng": 7.524778,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "Nigerian Presidential Complex — Building in Nigeria.",
+      "condition": "Official residence of the Nigerian president",
+      "summary": "Nigerian Presidential Complex — Official residence of the Nigerian president in Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_State_House_(Aso_Rock_Villa)",
       "notability": 38
     },
@@ -501,8 +501,8 @@
       "lat": 6.444167,
       "lng": 7.496389,
       "location": "Nigeria, Africa",
-      "condition": "Stadium",
-      "summary": "Nnamdi Azikiwe Stadium — Stadium in Nigeria.",
+      "condition": "Sports venue in Enugu, Nigeria",
+      "summary": "Nnamdi Azikiwe Stadium — Sports venue in Enugu, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nnamdi_Azikiwe_Stadium",
       "notability": 35
     },
@@ -521,8 +521,8 @@
       "lat": 7.366111,
       "lng": 3.874167,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "Obafemi Awolowo Stadium — Building in Nigeria.",
+      "condition": "Football stadium in Ibadan, Nigeria",
+      "summary": "Obafemi Awolowo Stadium — Football stadium in Ibadan, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Obafemi_Awolowo_Stadium",
       "notability": 35
     },
@@ -549,15 +549,16 @@
     {
       "id": "nigeria-olumo-rock",
       "name": "Olumo Rock",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "natural",
       "themes": [
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 7.16726,
       "lng": 3.34261,
       "location": "Nigeria, Africa",
@@ -695,9 +696,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 6.54698,
       "lng": 3.27297,
@@ -742,8 +741,8 @@
       "lat": 5.511667,
       "lng": 5.756389,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "Warri Stadium — Building in Nigeria.",
+      "condition": "Multi-purpose stadium in Warri, Nigeria on Cemetery Road",
+      "summary": "Warri Stadium — Multi-purpose stadium in Warri, Nigeria on Cemetery Road.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Warri_Stadium",
       "notability": 32
     },
@@ -783,8 +782,8 @@
       "lat": 6.457709,
       "lng": 3.3867,
       "location": "Nigeria, Africa",
-      "condition": "Building in Africa",
-      "summary": "Shitta-Bey Mosque — Building in Africa, Nigeria.",
+      "condition": "Mosque in Lagos, Nigeria",
+      "summary": "Shitta-Bey Mosque — Mosque in Lagos, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shitta-Bey_Mosque",
       "notability": 33
     },
@@ -961,8 +960,8 @@
       "lat": 10.75,
       "lng": 12.0,
       "location": "Nigeria, Africa",
-      "condition": "Notable landmark",
-      "summary": "Biu Plateau — Notable landmark in Nigeria.",
+      "condition": "Highland area in Northeastern Nigeria containing many recently extinct volcanoes",
+      "summary": "Biu Plateau — Highland area in Northeastern Nigeria containing many recently extinct volcanoes.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Biu_Plateau",
       "notability": 31
     },
@@ -1001,7 +1000,7 @@
       "lat": 7.036111,
       "lng": 11.715,
       "location": "Nigeria, Africa",
-      "condition": "Mountain",
+      "condition": "Mountain in Nigeria",
       "summary": "Chappal Waddi — Mountain in Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chappal_Waddi",
       "notability": 59
@@ -1300,8 +1299,8 @@
       "lat": 6.431413,
       "lng": 3.407049,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "Federal Palace Hotel — Building in Nigeria.",
+      "condition": "Luxury hotel and casino in Victoria Island, Lagos, Nigeria",
+      "summary": "Federal Palace Hotel — Luxury hotel and casino in Victoria Island, Lagos, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Federal_Palace_Hotel",
       "notability": 30
     },
@@ -1377,8 +1376,8 @@
       "lat": 10.499444,
       "lng": 7.431389,
       "location": "Nigeria, Africa",
-      "condition": "Stadium",
-      "summary": "Ahmadu Bello Stadium — Stadium in Nigeria.",
+      "condition": "Multi-purpose stadium in Kaduna, Kaduna State, Nigeria",
+      "summary": "Ahmadu Bello Stadium — Multi-purpose stadium in Kaduna, Kaduna State, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ahmadu_Bello_Stadium",
       "notability": 34
     },
@@ -1395,8 +1394,8 @@
       "lat": 7.388056,
       "lng": 3.878667,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "Cocoa House — Building in Nigeria.",
+      "condition": "Skyscraper in Nigeria",
+      "summary": "Cocoa House — Skyscraper in Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cocoa_House",
       "notability": 32
     },
@@ -1548,8 +1547,8 @@
       "lat": 4.967556,
       "lng": 8.326861,
       "location": "Nigeria, Africa",
-      "condition": "Building in Nigeria",
-      "summary": "U. J. Esuene Stadium — Building in Nigeria.",
+      "condition": "Football stadium in Calabar, Nigeria",
+      "summary": "U. J. Esuene Stadium — Football stadium in Calabar, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/U._J._Esuene_Stadium",
       "notability": 30
     },
@@ -1625,8 +1624,8 @@
       "lat": 6.49944,
       "lng": 3.36083,
       "location": "Nigeria, Africa",
-      "condition": "Stadium",
-      "summary": "Teslim Balogun Stadium — Stadium in Nigeria.",
+      "condition": "Stadium in Lagos, Nigeria",
+      "summary": "Teslim Balogun Stadium — Stadium in Lagos, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teslim_Balogun_Stadium",
       "notability": 35
     },
@@ -1664,8 +1663,8 @@
       "lat": 9.135556,
       "lng": 4.787778,
       "location": "Nigeria, Africa",
-      "condition": "Dam",
-      "summary": "Jebba Hydroelectric Power Station — Dam in Nigeria.",
+      "condition": "Power station in Nigeria",
+      "summary": "Jebba Hydroelectric Power Station — Power station in Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jebba_Hydroelectric_Power_Station",
       "notability": 34
     },
@@ -1722,8 +1721,8 @@
       "lat": 6.5,
       "lng": 3.401389,
       "location": "Nigeria, Africa",
-      "condition": "Road bridge",
-      "summary": "Third Mainland Bridge — Road bridge in Nigeria.",
+      "condition": "Bridge linking Lagos Island to the mainland in Nigeria",
+      "summary": "Third Mainland Bridge — Bridge linking Lagos Island to the mainland in Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Third_Mainland_Bridge",
       "notability": 46
     },
@@ -1803,8 +1802,8 @@
       "lat": 11.999722,
       "lng": 8.529167,
       "location": "Nigeria, Africa",
-      "condition": "Stadium",
-      "summary": "Sani Abacha Stadium — Stadium in Nigeria.",
+      "condition": "Sports venue in Kano, Nigeria",
+      "summary": "Sani Abacha Stadium — Sports venue in Kano, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sani_Abacha_Stadium",
       "notability": 37
     },
@@ -1884,8 +1883,8 @@
       "lat": 4.825,
       "lng": 7.02194,
       "location": "Nigeria, Africa",
-      "condition": "Stadium",
-      "summary": "Yakubu Gowon Stadium — Stadium in Nigeria.",
+      "condition": "Football stadium in Port Harcourt, Nigeria",
+      "summary": "Yakubu Gowon Stadium — Football stadium in Port Harcourt, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yakubu_Gowon_Stadium",
       "notability": 31
     },
@@ -2002,8 +2001,8 @@
       "lat": 4.9675,
       "lng": 6.971389,
       "location": "Nigeria, Africa",
-      "condition": "Building in Africa",
-      "summary": "Adokiye Amiesimaka Stadium — Building in Africa, Nigeria.",
+      "condition": "Sports venue in Port Harcourt, Nigeria",
+      "summary": "Adokiye Amiesimaka Stadium — Sports venue in Port Harcourt, Nigeria.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Adokiye_Amiesimaka_Stadium",
       "notability": 35
     },

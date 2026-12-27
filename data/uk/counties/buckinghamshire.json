@@ -159,8 +159,8 @@
       "lat": 51.7769,
       "lng": -0.964374,
       "location": "Buckinghamshire, England",
-      "condition": "Building in Long Crendon, Buckinghamshire, England, UK",
-      "summary": "Notley Abbey — Building in Long Crendon, Buckinghamshire, England, UK.",
+      "condition": "Augustinian abbey founded in the 12th century near Long Crendon, Buckinghamshire, England",
+      "summary": "Notley Abbey — Augustinian abbey founded in the 12th century near Long Crendon, Buckinghamshire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Notley_Abbey",
       "notability": 39
     },
@@ -685,7 +685,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 51.8667,
       "lng": -0.65,

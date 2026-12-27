@@ -53,7 +53,9 @@
       "condition": "Japanese prison in Hokkaido, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abashiri_Prison",
       "notability": 49,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Hokkaido, Northern Japan",
       "summary": "Abashiri Prison — Japanese prison in Hokkaido, Japan."
     },
@@ -110,6 +112,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Japanese_frigate_Kaiyō_Maru",
       "notability": 40,
       "themes": [
+        "historic",
         "attraction"
       ],
       "aliases": "Japanese frigate Kaiyō Maru",
@@ -137,16 +140,16 @@
     {
       "id": "hokkaido-shiretoko-peninsula",
       "name": "Shiretoko Peninsula",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 44.05,
       "lng": 145.1,
       "location": "Hokkaido, Northern Japan",
@@ -166,7 +169,7 @@
       "era": "industrial",
       "lat": 41.762778,
       "lng": 140.712222,
-      "condition": "Building in Hakodate, Hokkaido Prefecture, Japan",
+      "condition": "Japanese Orthodox Church in the city of Hakodate, Hokkaido, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Resurrection_Orthodox_Church_of_Hakodate",
       "notability": 41,
       "themes": [
@@ -174,7 +177,7 @@
       ],
       "aliases": "Holy Resurrection Orthodox Church of Hakodate",
       "location": "Hokkaido, Northern Japan",
-      "summary": "Hakodate Orthodox Church — Building in Hakodate, Hokkaido Prefecture, Japan."
+      "summary": "Hakodate Orthodox Church — Japanese Orthodox Church in the city of Hakodate, Hokkaido, Japan."
     },
     {
       "id": "hokkaido-gory-kaku",
@@ -913,14 +916,14 @@
       "era": "modern",
       "lat": 42.996389,
       "lng": 141.343056,
-      "condition": "Building in Minami-ku, Hokkaido Prefecture, Japan",
+      "condition": "Multi-purpose stadium in Sapporo, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Makomanai_Open_Stadium",
       "notability": 40,
       "themes": [
         "attraction"
       ],
       "location": "Hokkaido, Northern Japan",
-      "summary": "Makomanai Open Stadium — Building in Minami-ku, Hokkaido Prefecture, Japan."
+      "summary": "Makomanai Open Stadium — Multi-purpose stadium in Sapporo, Hokkaido, Japan."
     },
     {
       "id": "hokkaido-rishiri-rebun-sarobetsu-national-park",

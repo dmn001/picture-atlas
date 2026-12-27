@@ -674,16 +674,16 @@
     {
       "id": "tunisia-djerba",
       "name": "Djerba",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 33.7837,
       "lng": 10.8833,
       "location": "Tunisia, Africa",
@@ -1166,9 +1166,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 33.509162,
       "lng": 11.106566,

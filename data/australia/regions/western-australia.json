@@ -193,7 +193,9 @@
       "condition": "Gold mine in Western Australia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Super_Pit_gold_mine",
       "notability": 46,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Western Australia, Central and West Australia",
       "summary": "Super Pit gold mine — Gold mine in Western Australia."
     },
@@ -241,7 +243,7 @@
       "id": "western-australia-st-mary-s-cathedral-perth",
       "name": "St Mary's Cathedral, Perth",
       "built": 1865,
-      "yearDisplay": "1865",
+      "yearDisplay": "1865–2009",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -941,14 +943,14 @@
       "id": "western-australia-ningaloo-reef",
       "name": "Ningaloo Reef",
       "aliases": "Ningaloo Coast",
-      "built": 2005,
-      "yearDisplay": "2005",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
       "era": "modern",
       "lat": -22.739,

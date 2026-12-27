@@ -110,9 +110,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 7.4573,
       "lng": 151.8641,
@@ -239,8 +237,8 @@
       "lat": 6.855278,
       "lng": 158.236667,
       "location": "Micronesia, Oceania",
-      "condition": "Mountain",
-      "summary": "Dolohmwar — Mountain in Micronesia.",
+      "condition": "Mountain in Pohnpei, Federal States of Micronesia",
+      "summary": "Dolohmwar — Mountain in Pohnpei, Federal States of Micronesia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dolohmwar",
       "notability": 28
     },

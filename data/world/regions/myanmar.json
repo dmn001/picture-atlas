@@ -178,8 +178,8 @@
       "lat": 21.951878,
       "lng": 96.078625,
       "location": "Myanmar, Asia",
-      "condition": "Temple",
-      "summary": "Mahamuni Buddha Temple — Temple in Myanmar.",
+      "condition": "Buddhist temple in Mandalay, Myanmar",
+      "summary": "Mahamuni Buddha Temple — Buddhist temple in Mandalay, Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahamuni_Buddha_Temple",
       "notability": 42
     },
@@ -216,8 +216,8 @@
       "lat": 21.893547,
       "lng": 96.050777,
       "location": "Myanmar, Asia",
-      "condition": "Building in Myanmar",
-      "summary": "Amarapura Palace — Building in Myanmar.",
+      "condition": "Royal palace in the old capital of Amarapura in Burma",
+      "summary": "Amarapura Palace — Royal palace in the old capital of Amarapura in Burma.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amarapura_Palace",
       "notability": 29
     },
@@ -236,8 +236,8 @@
       "lat": 21.983333,
       "lng": 96.1,
       "location": "Myanmar, Asia",
-      "condition": "Stadium",
-      "summary": "Bahtoo Stadium — Stadium in Myanmar.",
+      "condition": "Sports stadium in Mandalay, Myanmar",
+      "summary": "Bahtoo Stadium — Sports stadium in Mandalay, Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahtoo_Stadium",
       "notability": 25
     },
@@ -294,8 +294,8 @@
       "lat": 21.176111,
       "lng": 94.857917,
       "location": "Myanmar, Asia",
-      "condition": "Pagoda",
-      "summary": "Bupaya Pagoda — Pagoda in Myanmar.",
+      "condition": "Buddhist Pagoda in Bagan, Myanmar",
+      "summary": "Bupaya Pagoda — Buddhist Pagoda in Bagan, Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bupaya_Pagoda",
       "notability": 29
     },
@@ -428,7 +428,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 16.894329,
       "lng": 96.097572,
@@ -447,7 +449,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "medieval",
       "lat": 20.445361,
       "lng": 97.138806,
@@ -465,7 +469,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 17.330576,
       "lng": 96.492963,
@@ -859,8 +865,8 @@
       "lat": 20.456389,
       "lng": 98.65,
       "location": "Myanmar, Asia",
-      "condition": "Dam",
-      "summary": "TaSang Dam — Dam in Myanmar.",
+      "condition": "Planned multi-purpose dam on the Salween River in the Shan State, Myanmar",
+      "summary": "TaSang Dam — Planned multi-purpose dam on the Salween River in the Shan State, Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tasang_Dam",
       "notability": 27
     },
@@ -1008,8 +1014,8 @@
       "name": "Government House, Rangoon",
       "built": 1895,
       "yearDisplay": "1895",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1985,
+      "status": "gone",
       "category": "estate",
       "themes": [
         "historic"
@@ -1095,8 +1101,8 @@
       "lat": 16.791667,
       "lng": 96.159444,
       "location": "Myanmar, Asia",
-      "condition": "Zoo",
-      "summary": "Yangon Zoological Gardens — Zoo in Myanmar.",
+      "condition": "Oldest and the second largest zoo in Myanmar",
+      "summary": "Yangon Zoological Gardens — Oldest and the second largest zoo in Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yangon_Zoological_Gardens",
       "notability": 31
     },
@@ -1133,8 +1139,8 @@
       "lat": 16.783861,
       "lng": 96.160725,
       "location": "Myanmar, Asia",
-      "condition": "Stadium",
-      "summary": "Bogyoke Aung San Stadium — Stadium in Myanmar.",
+      "condition": "Multi-purpose sports stadium in Myanmar",
+      "summary": "Bogyoke Aung San Stadium — Multi-purpose sports stadium in Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bogyoke_Aung_San_Stadium",
       "notability": 37
     },
@@ -1191,7 +1197,7 @@
       "lat": 15.966667,
       "lng": 94.25,
       "location": "Myanmar, Asia",
-      "condition": "Cape",
+      "condition": "Cape in Myanmar",
       "summary": "Cape Negrais — Cape in Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Negrais",
       "notability": 35
@@ -1332,8 +1338,8 @@
       "lat": 16.836772,
       "lng": 96.145217,
       "location": "Myanmar, Asia",
-      "condition": "Lake",
-      "summary": "Inya Lake — Lake in Myanmar.",
+      "condition": "Largest lake in Yangon, Burma, a popular recreational area for Yangonites",
+      "summary": "Inya Lake — Largest lake in Yangon, Burma, a popular recreational area for Yangonites.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Inya_Lake",
       "notability": 36
     },
@@ -1352,8 +1358,8 @@
       "lat": 16.795486,
       "lng": 96.166561,
       "location": "Myanmar, Asia",
-      "condition": "Lake",
-      "summary": "Kandawgyi Lake — Lake in Myanmar.",
+      "condition": "Famous Karaweik, a concrete replica of a Burmese royal barge",
+      "summary": "Kandawgyi Lake — Famous Karaweik, a concrete replica of a Burmese royal barge in Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kandawgyi_Lake",
       "notability": 33
     },
@@ -1891,8 +1897,8 @@
       "lat": 19.863937,
       "lng": 96.255815,
       "location": "Myanmar, Asia",
-      "condition": "Zoo",
-      "summary": "Naypyidaw Zoological Gardens — Zoo in Myanmar.",
+      "condition": "Largest zoo in South East Asia",
+      "summary": "Naypyidaw Zoological Gardens — Largest zoo in South East Asia, Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Naypyidaw_Zoological_Gardens",
       "notability": 27
     },
@@ -1909,8 +1915,8 @@
       "lat": 19.77115,
       "lng": 96.182989,
       "location": "Myanmar, Asia",
-      "condition": "Pagoda",
-      "summary": "Uppatasanti Pagoda — Pagoda in Myanmar.",
+      "condition": "Buddhist Pagoda in Naypyidaw, Myanmar",
+      "summary": "Uppatasanti Pagoda — Buddhist Pagoda in Naypyidaw, Myanmar.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Uppatasanti_Pagoda",
       "notability": 39
     },

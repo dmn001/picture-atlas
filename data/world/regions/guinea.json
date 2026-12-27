@@ -107,15 +107,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 9.510217,
       "lng": -13.715583,
       "location": "Guinea, Africa",
-      "condition": "Building in Guinea",
-      "summary": "Cathedrale Sainte-Marie — Building in Guinea.",
+      "condition": "Church in Conakry, Guinea",
+      "summary": "Cathedrale Sainte-Marie — Church in Conakry, Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Cathedral,_Conakry",
       "notability": 26
     },
@@ -154,8 +152,8 @@
       "lat": 7.7518,
       "lng": -8.8116,
       "location": "Guinea, Africa",
-      "condition": "Building in Guinea",
-      "summary": "Immaculate Heart of Mary Cathedral, Nzérékoré — Building in Guinea.",
+      "condition": "Religious building of the Catholic Church",
+      "summary": "Immaculate Heart of Mary Cathedral, Nzérékoré — Religious building of the Catholic Church in Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Immaculate_Heart_of_Mary_Cathedral,_Nzérékoré",
       "notability": 17
     },
@@ -185,9 +183,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 9.590611,
       "lng": -13.628556,
@@ -290,8 +286,8 @@
       "lat": 9.545861,
       "lng": -13.672917,
       "location": "Guinea, Africa",
-      "condition": "Building in Guinea",
-      "summary": "Stade du 28 Septembre — Building in Guinea.",
+      "condition": "Stadium in Conakry, Guinea",
+      "summary": "Stade du 28 Septembre — Stadium in Conakry, Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/28_September_Stadium",
       "notability": 42
     },
@@ -447,8 +443,8 @@
       "lat": 10.15,
       "lng": -11.666667,
       "location": "Guinea, Africa",
-      "condition": "Notable landmark",
-      "summary": "Pinselly Classified Forest — Notable landmark in Guinea.",
+      "condition": "Home for forest elephants, hippopotamuses",
+      "summary": "Pinselly Classified Forest — Home for forest elephants, hippopotamuses in Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pinselly_Classified_Forest",
       "notability": 15
     },
@@ -505,8 +501,8 @@
       "lat": 9.505858,
       "lng": -13.718705,
       "location": "Guinea, Africa",
-      "condition": "Building in Africa",
-      "summary": "Novotel Grand Hotel de L'Independance — Building in Africa, Guinea.",
+      "condition": "Hotel in Conakry, Guinea",
+      "summary": "Novotel Grand Hotel de L'Independance — Hotel in Conakry, Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Hotel_de_L'Independance",
       "notability": 25
     },
@@ -545,8 +541,8 @@
       "lat": 9.535323,
       "lng": -13.689061,
       "location": "Guinea, Africa",
-      "condition": "Building in Guinea",
-      "summary": "Hotel Camayenne — Building in Guinea.",
+      "condition": "Hotel in Conakry, Guinea",
+      "summary": "Hotel Camayenne — Hotel in Conakry, Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Palm_Camayenne",
       "notability": 20
     },
@@ -681,8 +677,8 @@
       "lat": 9.58941,
       "lng": -13.658744,
       "location": "Guinea, Africa",
-      "condition": "Building in Guinea",
-      "summary": "Le Meridien Mariador Palace — Building in Guinea.",
+      "condition": "Hotel in Conakry, Guinea",
+      "summary": "Le Meridien Mariador Palace — Hotel in Conakry, Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_Mariador_Palace",
       "notability": 20
     },

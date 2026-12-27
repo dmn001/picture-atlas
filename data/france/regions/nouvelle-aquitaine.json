@@ -397,7 +397,9 @@
       "condition": "Canal in Nouvelle-Aquitaine, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Garonne_Canal",
       "notability": 43,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "Garonne Canal",
       "location": "Nouvelle-Aquitaine, Western France",
       "summary": "Canal de Garonne — Canal in Nouvelle-Aquitaine, France."

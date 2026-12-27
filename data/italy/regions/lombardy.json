@@ -22,12 +22,12 @@
     {
       "id": "lombardy-basilica-of-sant-ambrogio",
       "name": "Basilica of Sant'Ambrogio",
-      "built": 300,
-      "yearDisplay": "300",
+      "built": 1099,
+      "yearDisplay": "1099",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "era": "ancient",
+      "era": "medieval",
       "lat": 45.4625,
       "lng": 9.175833,
       "condition": "Romanesque church in Milan, Lombardy, Italy",
@@ -248,8 +248,8 @@
       "id": "lombardy-santa-maria-delle-grazie",
       "name": "Santa Maria delle Grazie",
       "aliases": "Santa Maria delle Grazie, Milan",
-      "built": 1401,
-      "yearDisplay": "1401",
+      "built": 1497,
+      "yearDisplay": "1463–1497",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -982,14 +982,14 @@
       "era": "modern",
       "lat": 45.484788,
       "lng": 9.201221,
-      "condition": "Building in Milan, Lombardy, Italy",
+      "condition": "32-storey, skyscraper in Milan, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pirelli_Tower",
       "notability": 64,
       "themes": [
         "historic"
       ],
       "location": "Lombardy, Northwest Italy",
-      "summary": "Pirelli Tower — Building in Milan, Lombardy, Italy."
+      "summary": "Pirelli Tower — 32-storey, skyscraper in Milan, Lombardy, Italy."
     },
     {
       "id": "lombardy-forum-di-milano",
@@ -1042,12 +1042,12 @@
       "era": "modern",
       "lat": 45.485833,
       "lng": 9.190278,
-      "condition": "Building in Milan, Lombardy, Italy",
+      "condition": "Skyscraper complex in Milan, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bosco_Verticale",
       "notability": 61,
       "themes": [],
       "location": "Lombardy, Northwest Italy",
-      "summary": "Bosco Verticale — Building in Milan, Lombardy, Italy."
+      "summary": "Bosco Verticale — Skyscraper complex in Milan, Lombardy, Italy."
     }
   ]
 }

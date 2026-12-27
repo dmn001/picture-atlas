@@ -215,8 +215,8 @@
       "lat": 32.806064,
       "lng": 130.705972,
       "location": "Kyushu, Southern Japan",
-      "condition": "Castle in Kyushu",
-      "summary": "Kumamoto Castle — Castle in Kyushu.",
+      "condition": "Castle in Kumamoto, Japan",
+      "summary": "Kumamoto Castle — Castle in Kumamoto, Kyushu, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kumamoto_Castle",
       "notability": 78
     },
@@ -525,16 +525,16 @@
     {
       "id": "kyushu-yakushima",
       "name": "Yakushima",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 30.358611,
       "lng": 130.528611,
       "location": "Kyushu, Southern Japan",

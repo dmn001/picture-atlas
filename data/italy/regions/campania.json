@@ -498,16 +498,16 @@
     {
       "id": "campania-blue-grotto",
       "name": "Blue Grotto",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 40.56102,
       "lng": 14.205419,
       "location": "Campania, Southern Italy",
@@ -527,7 +527,7 @@
       "era": "ancient",
       "lat": 40.749722,
       "lng": 14.49,
-      "condition": "Building in Pompei, Campania, Italy",
+      "condition": "Richest and most magnificent houses in ancient Pompeii in terms of architecture, decoration and contents",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_Menander",
       "notability": 50,
       "themes": [
@@ -535,7 +535,7 @@
       ],
       "aliases": "House of Menander",
       "location": "Campania, Southern Italy",
-      "summary": "Casa del Menandro — Building in Pompei, Campania, Italy."
+      "summary": "Casa del Menandro — Richest and most magnificent houses in ancient Pompeii in terms of architecture, decoration and contents in Campania."
     },
     {
       "id": "campania-castel-capuano",
@@ -670,14 +670,14 @@
       "era": "ancient",
       "lat": 40.750672,
       "lng": 14.483814,
-      "condition": "Building in Pompei, Campania, Italy",
+      "condition": "Ancient house in Pompeii, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_the_Tragic_Poet",
       "notability": 55,
       "themes": [
         "historic"
       ],
       "location": "Campania, Southern Italy",
-      "summary": "House of the Tragic Poet — Building in Pompei, Campania, Italy."
+      "summary": "House of the Tragic Poet — Ancient house in Pompeii, Campania, Italy."
     },
     {
       "id": "campania-house-of-the-vettii",
@@ -690,14 +690,14 @@
       "era": "ancient",
       "lat": 40.752083,
       "lng": 14.484583,
-      "condition": "Building in Pompei, Campania, Italy",
+      "condition": "Domus located in the Roman town Pompeii",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/House_of_the_Vettii",
       "notability": 57,
       "themes": [
         "historic"
       ],
       "location": "Campania, Southern Italy",
-      "summary": "House of the Vettii — Building in Pompei, Campania, Italy."
+      "summary": "House of the Vettii — Domus located in the Roman town Pompeii in Campania."
     },
     {
       "id": "campania-lupanar",
@@ -777,8 +777,8 @@
       "lat": 40.836136,
       "lng": 14.249283,
       "location": "Campania, Southern Italy",
-      "condition": "Building in Naples, Campania, Italy",
-      "summary": "Royal Palace of Naples — Building in Naples, Campania, Italy.",
+      "condition": "Historic building located in Piazza del Plebiscito, in the historic center of Naples, Italy",
+      "summary": "Royal Palace of Naples — Historic building located in Piazza del Plebiscito, in the historic center of Naples, Campania, Italy.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Naples",
       "notability": 70
     },
@@ -873,14 +873,14 @@
       "era": "ancient",
       "lat": 40.753694,
       "lng": 14.477444,
-      "condition": "Building in Pompei, Campania, Italy",
+      "condition": "Well-preserved suburban ancient Roman villa on the outskirts of Pompeii, southern Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_of_the_Mysteries",
       "notability": 69,
       "themes": [
         "historic"
       ],
       "location": "Campania, Southern Italy",
-      "summary": "Villa of the Mysteries — Building in Pompei, Campania, Italy."
+      "summary": "Villa of the Mysteries — Well-preserved suburban ancient Roman villa on the outskirts of Pompeii, southern Italy."
     },
     {
       "id": "campania-villa-of-the-papyri",

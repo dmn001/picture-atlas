@@ -463,14 +463,14 @@
       "era": "industrial",
       "lat": 24.576,
       "lng": 73.683,
-      "condition": "Building in Rajasthan, India",
+      "condition": "Palace complex situated in the city of Udaipur in the Indian state of Rajasthan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur",
       "notability": 49,
       "themes": [
         "historic"
       ],
       "location": "Rajasthan, North India",
-      "summary": "City Palace, Udaipur — Building in Rajasthan, India."
+      "summary": "City Palace, Udaipur — Palace complex situated in the city of Udaipur in the Indian state of Rajasthan."
     },
     {
       "id": "rajasthan-hill-forts-of-rajasthan",
@@ -624,14 +624,14 @@
       "era": "industrial",
       "lat": 24.594,
       "lng": 73.639,
-      "condition": "Building in Rajasthan, India",
+      "condition": "Palatial hilltop residence in Udaipur, Rajasthan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monsoon_Palace",
       "notability": 48,
       "themes": [
         "historic"
       ],
       "location": "Rajasthan, North India",
-      "summary": "Monsoon Palace — Building in Rajasthan, India."
+      "summary": "Monsoon Palace — Palatial hilltop residence in Udaipur, Rajasthan."
     },
     {
       "id": "rajasthan-pushkar",
@@ -668,7 +668,9 @@
       "condition": "Building in Jaipur, Rajasthan, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rambagh_Palace,_Jaipur",
       "notability": 45,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "Rambagh Palace, Jaipur",
       "location": "Rajasthan, North India",
       "summary": "Rambagh Palace — Building in Jaipur, Rajasthan, India."

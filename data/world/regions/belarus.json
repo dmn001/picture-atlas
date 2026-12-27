@@ -263,8 +263,8 @@
       "lat": 53.220604,
       "lng": 26.683803,
       "location": "Belarus, Europe",
-      "condition": "Nesvizh",
-      "summary": "Corpus Christi Church in Niasviž — Nesvizh in Belarus.",
+      "condition": "Roman Catholic church in Niasviž, Belarus",
+      "summary": "Corpus Christi Church in Niasviž — Roman Catholic church in Niasviž, Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Corpus_Christi_Church,_Nyasvizh",
       "notability": 46
     },
@@ -345,8 +345,8 @@
       "lat": 53.093586,
       "lng": 25.31766,
       "location": "Belarus, Europe",
-      "condition": "Building in Slonim, Belarus",
-      "summary": "Slonim Synagogue — Building in Slonim, Belarus.",
+      "condition": "Former synagogue in Slonim, Belarus",
+      "summary": "Slonim Synagogue — Former synagogue in Slonim, Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Slonim_Synagogue",
       "notability": 35
     },
@@ -665,7 +665,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 52.100472,
       "lng": 23.680556,
@@ -704,7 +706,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 52.057222,
       "lng": 25.651667,
@@ -782,9 +786,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 53.91723,
       "lng": 27.52628,
@@ -922,12 +924,14 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 52.270278,
       "lng": 25.930278,
       "location": "Belarus, Europe",
-      "condition": "Canal",
+      "condition": "Canal in Belarus",
       "summary": "Oginski Canal — Canal in Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Oginski_Canal",
       "notability": 40
@@ -1192,8 +1196,8 @@
       "lat": 53.593823,
       "lng": 25.826109,
       "location": "Belarus, Europe",
-      "condition": "Mosque",
-      "summary": "Mosque in Navahrudak — Mosque in Belarus.",
+      "condition": "Mosque in Novogrudok, Grodno, Belarus",
+      "summary": "Mosque in Navahrudak — Mosque in Novogrudok, Grodno, Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Navahrudak_Mosque",
       "notability": 35
     },
@@ -1562,8 +1566,8 @@
       "lat": 53.848611,
       "lng": 27.065833,
       "location": "Belarus, Europe",
-      "condition": "Hill",
-      "summary": "Dziaržynkaja hara — Hill in Belarus.",
+      "condition": "Highest point in Belarus",
+      "summary": "Dziaržynkaja hara — Highest point in Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dzyarzhynskaya_Hara",
       "notability": 71
     },
@@ -1851,7 +1855,7 @@
       "lat": 54.018611,
       "lng": 27.898333,
       "location": "Belarus, Europe",
-      "condition": "Memorial",
+      "condition": "Memorial in Belarus",
       "summary": "Mound of Glory — Memorial in Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mound_of_Glory",
       "notability": 43
@@ -1991,8 +1995,8 @@
       "lat": 53.903486,
       "lng": 27.560158,
       "location": "Belarus, Europe",
-      "condition": "Building",
-      "summary": "Palace of the Republic — Building in Belarus.",
+      "condition": "Palatial government building in Minsk, Belarus",
+      "summary": "Palace of the Republic — Palatial government building in Minsk, Belarus.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Republic,_Minsk",
       "notability": 33
     },

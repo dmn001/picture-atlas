@@ -51,7 +51,9 @@
       "condition": "Observatory in Baja California, Mexico",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Astronomical_Observatory_(Mexico)",
       "notability": 33,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "National Astronomical Observatory (Mexico)",
       "location": "Baja California, Northern Mexico",
       "summary": "National Astronomical Observatory of San Pedro Mártir — Observatory in Baja California, Mexico."

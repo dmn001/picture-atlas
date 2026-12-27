@@ -195,7 +195,7 @@
       "era": "industrial",
       "lat": 15.088611,
       "lng": 73.921944,
-      "condition": "Building in Goa, India",
+      "condition": "Medieval hillfort located in Khola village, on the coast of Canacona, Goa in India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cabo_de_Rama_Fort",
       "notability": 39,
       "themes": [
@@ -203,7 +203,7 @@
       ],
       "aliases": "Cabo de Rama Fort",
       "location": "Goa, West India",
-      "summary": "Cabo de Rama — Building in Goa, India."
+      "summary": "Cabo de Rama — Medieval hillfort located in Khola village, on the coast of Canacona, Goa in India."
     },
     {
       "id": "goa-chapora-fort",
@@ -278,14 +278,14 @@
       "era": "renaissance",
       "lat": 15.5968,
       "lng": 73.8928,
-      "condition": "Building in Goa, India",
+      "condition": "Fortress in Goa, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Corjuem_Fort",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Goa, West India",
-      "summary": "Corjuem Fort — Building in Goa, India."
+      "summary": "Corjuem Fort — Fortress in Goa, India."
     },
     {
       "id": "goa-fort-aguada",
@@ -318,14 +318,14 @@
       "era": "medieval",
       "lat": 15.439072,
       "lng": 74.252555,
-      "condition": "Building in Goa, India",
+      "condition": "12th-century Hindu temple in Goa, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mahadev_Temple,_Tambdi_Surla",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Goa, West India",
-      "summary": "Mahadev Temple, Tambdi Surla — Building in Goa, India."
+      "summary": "Mahadev Temple, Tambdi Surla — 12th-century Hindu temple in Goa, India."
     },
     {
       "id": "goa-mahalasa-narayani-temple",

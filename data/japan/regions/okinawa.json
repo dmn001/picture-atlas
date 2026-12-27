@@ -71,31 +71,31 @@
       "era": "renaissance",
       "lat": 26.218333,
       "lng": 127.714722,
-      "condition": "Building in Naha, Okinawa Prefecture, Japan",
+      "condition": "Former mausoleum of the Ryukyu Kingdom",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tamaudun",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Okinawa, Southern Japan",
-      "summary": "Tamaudun — Building in Naha, Okinawa Prefecture, Japan."
+      "summary": "Tamaudun — Former mausoleum of the Ryukyu Kingdom in Okinawa."
     },
     {
       "id": "okinawa-amami-shima-island-tokunoshima-island-northern-part-of-okina",
       "name": "Amami-Ōshima Island, Tokunoshima Island, northern part of Okinawa Island, and Iriomote Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 28.279167,
       "lng": 129.378333,
       "condition": "World Heritage site in Okinawa, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amami-Ōshima_Island,_Tokunoshima_Island,_northern_part_of_Okinawa_Island,_and_Iriomote_Island",
       "notability": 62,
       "themes": [
-        "historic"
+        "nature"
       ],
       "location": "Okinawa, Southern Japan",
       "summary": "Amami-Ōshima Island, Tokunoshima Island, northern part of Okinawa Island, and Iriomote Island — World Heritage site in Okinawa, Japan."
@@ -374,7 +374,7 @@
       "era": "modern",
       "lat": 26.308612,
       "lng": 127.820993,
-      "condition": "Building in Okinawa Prefecture, Japan",
+      "condition": "Multi-purpose stadium in Okinawa, Okinawa Prefecture, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Okinawa_Athletic_Park_Stadium",
       "notability": 32,
       "themes": [
@@ -382,7 +382,7 @@
       ],
       "aliases": "Okinawa Athletic Park Stadium",
       "location": "Okinawa, Southern Japan",
-      "summary": "Okinawa Athletic Stadium — Building in Okinawa Prefecture, Japan."
+      "summary": "Okinawa Athletic Stadium — Multi-purpose stadium in Okinawa, Okinawa Prefecture, Japan."
     },
     {
       "id": "okinawa-okinawa-churaumi-aquarium",
@@ -435,14 +435,14 @@
       "era": "modern",
       "lat": 26.332778,
       "lng": 127.783639,
-      "condition": "Notable landmark in Okinawa, Japan",
+      "condition": "Indoor arena in Okinawa, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Okinawa_Arena",
       "notability": 37,
       "themes": [
         "attraction"
       ],
       "location": "Okinawa, Southern Japan",
-      "summary": "Okinawa Arena — Notable landmark in Okinawa, Japan."
+      "summary": "Okinawa Arena — Indoor arena in Okinawa, Japan."
     },
     {
       "id": "okinawa-yanbaru-national-park",

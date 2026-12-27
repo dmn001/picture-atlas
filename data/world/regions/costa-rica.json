@@ -85,16 +85,16 @@
     {
       "id": "costa-rica-area-de-conservaci-n-guanacaste-world-heritage-site",
       "name": "Area de Conservación Guanacaste World Heritage Site",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 10.85,
       "lng": -85.616667,
       "location": "Costa Rica, North America",
@@ -298,8 +298,8 @@
       "lat": 10.0177,
       "lng": -84.1153,
       "location": "Costa Rica, North America",
-      "condition": "Notable landmark",
-      "summary": "Museo de Cultura Popular — Notable landmark in Costa Rica.",
+      "condition": "Museum in the district of Santa Lucía, just south of Barva, Costa Rica",
+      "summary": "Museo de Cultura Popular — Museum in the district of Santa Lucía, just south of Barva, Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Museo_de_Cultura_Popular",
       "notability": 16
     },
@@ -331,9 +331,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 9.86531,
       "lng": -83.92256,
@@ -352,9 +350,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 9.97766,
       "lng": -84.83486,
@@ -419,7 +415,7 @@
       "lat": 10.247222,
       "lng": -85.245833,
       "location": "Costa Rica, North America",
-      "condition": "Bridge",
+      "condition": "Bridge in Costa Rica",
       "summary": "Puente La Amistad de Taiwán — Bridge in Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puente_La_Amistad_de_Taiwán",
       "notability": 23
@@ -522,8 +518,8 @@
       "lat": 9.935397,
       "lng": -84.079986,
       "location": "Costa Rica, North America",
-      "condition": "Building in San José, Costa Rica",
-      "summary": "Post Bulding  Central Office — Building in San José, Costa Rica.",
+      "condition": "Postal center in San José, Costa Rica",
+      "summary": "Post Bulding  Central Office — Postal center in San José, Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Edificio_Correos",
       "notability": 20
     },
@@ -621,8 +617,8 @@
       "lat": 10.135,
       "lng": -84.1,
       "location": "Costa Rica, North America",
-      "condition": "Mountain",
-      "summary": "Barva Volcano — Mountain in Costa Rica.",
+      "condition": "Stratovolcano in Costa Rica",
+      "summary": "Barva Volcano — Stratovolcano in Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barva_Volcano",
       "notability": 42
     },
@@ -1067,7 +1063,7 @@
       "lat": 10.98,
       "lng": -85.473333,
       "location": "Costa Rica, North America",
-      "condition": "Mountain",
+      "condition": "Mountain in Costa Rica",
       "summary": "Orosí Volcano — Mountain in Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orosí_Volcano",
       "notability": 39
@@ -1253,7 +1249,7 @@
       "lat": 9.644444,
       "lng": -82.870278,
       "location": "Costa Rica, North America",
-      "condition": "Waterfall",
+      "condition": "Waterfall in Costa Rica",
       "summary": "Volio Waterfall — Waterfall in Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Volio_Waterfall",
       "notability": 20
@@ -1264,8 +1260,8 @@
       "aliases": "Eladio Rosabal Cordero Stadium (1949)",
       "built": 1951,
       "yearDisplay": "1951",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2020,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -1376,8 +1372,8 @@
       "lat": 10.091711,
       "lng": -84.476272,
       "location": "Costa Rica, North America",
-      "condition": "Notable landmark",
-      "summary": "Estadio Carlos Roldan — Notable landmark in Costa Rica.",
+      "condition": "Multi-use stadium in Alajuela, Costa Rica",
+      "summary": "Estadio Carlos Roldan — Multi-use stadium in Alajuela, Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Guillermo_Vargas_Roldán",
       "notability": 15
     },
@@ -1676,8 +1672,8 @@
       "lat": 9.747222,
       "lng": -84.627778,
       "location": "Costa Rica, North America",
-      "condition": "Costa Rica",
-      "summary": "Carara National Park — Costa Rica.",
+      "condition": "Park in Costa Rica",
+      "summary": "Carara National Park — Park in Costa Rica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Carara_National_Park",
       "notability": 41
     },

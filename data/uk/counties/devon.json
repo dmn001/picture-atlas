@@ -436,8 +436,8 @@
       "aliases": "Ashfield, Torquay",
       "built": 1850,
       "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1962,
+      "status": "gone",
       "category": "estate",
       "themes": [
         "historic"
@@ -717,16 +717,16 @@
     {
       "id": "devon-jurassic-coast",
       "name": "Jurassic Coast",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 50.705556,
       "lng": -2.989889,
       "location": "Devon, England",

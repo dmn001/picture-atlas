@@ -298,6 +298,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -494,16 +495,16 @@
     {
       "id": "indonesia-tropical-rainforest-heritage-of-sumatra",
       "name": "Tropical Rainforest Heritage of Sumatra",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -2.5,
       "lng": 101.5,
       "location": "Indonesia, Asia",
@@ -1356,8 +1357,8 @@
       "lat": -4.35,
       "lng": 138.65,
       "location": "Indonesia, Asia",
-      "condition": "Mountain",
-      "summary": "Puncak Trikora — Mountain in Indonesia.",
+      "condition": "Mountain in Indonesia on New Guinea",
+      "summary": "Puncak Trikora — Mountain in Indonesia on New Guinea.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Puncak_Trikora",
       "notability": 49
     },

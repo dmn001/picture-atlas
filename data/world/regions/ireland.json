@@ -262,8 +262,8 @@
       "lat": 53.343109,
       "lng": -6.267394,
       "location": "Ireland, Europe",
-      "condition": "Castle",
-      "summary": "Dublin Castle — Castle in Ireland.",
+      "condition": "Irish government complex and historical castle in Dublin",
+      "summary": "Dublin Castle — Irish government complex and historical castle in Dublin, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dublin_Castle",
       "notability": 76
     },
@@ -342,7 +342,7 @@
       "lat": 53.0281,
       "lng": -7.8085,
       "location": "Ireland, Europe",
-      "condition": "Castle",
+      "condition": "Castle in Ireland",
       "summary": "Leap Castle — Castle in Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Leap_Castle",
       "notability": 46
@@ -585,8 +585,8 @@
       "lat": 53.353889,
       "lng": -6.303889,
       "location": "Ireland, Europe",
-      "condition": "Zoo",
-      "summary": "Dublin Zoo — Zoo in Ireland.",
+      "condition": "Zoo in Dublin, Ireland",
+      "summary": "Dublin Zoo — Zoo in Dublin, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dublin_Zoo",
       "notability": 49
     },
@@ -665,8 +665,8 @@
       "lat": 53.096772,
       "lng": -7.917578,
       "location": "Ireland, Europe",
-      "condition": "Telescope",
-      "summary": "Leviathan of Parsonstown — Telescope in Ireland.",
+      "condition": "Historic Irish reflecting telescope",
+      "summary": "Leviathan of Parsonstown — Historic Irish reflecting telescope in Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Leviathan_of_Parsonstown",
       "notability": 43
     },
@@ -674,20 +674,18 @@
       "id": "ireland-st-colman-s-cathedral",
       "name": "St Colman's Cathedral",
       "aliases": "St Colman's Cathedral, Cobh",
-      "built": 1847,
-      "yearDisplay": "1847",
+      "built": 1919,
+      "yearDisplay": "1868–1919",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 51.851434,
       "lng": -8.293498,
       "location": "Ireland, Europe",
-      "condition": "Cathedral",
-      "summary": "St Colman's Cathedral — Cathedral in Ireland.",
+      "condition": "Catholic cathedral in Cobh, Ireland",
+      "summary": "St Colman's Cathedral — Catholic cathedral in Cobh, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St_Colman's_Cathedral,_Cobh",
       "notability": 44
     },
@@ -740,6 +738,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -787,8 +786,8 @@
       "lat": 53.12591,
       "lng": -9.76636,
       "location": "Ireland, Europe",
-      "condition": "Fort",
-      "summary": "Dun Aengus — Fort in Ireland.",
+      "condition": "Hill fort on Inis Mór, western Ireland",
+      "summary": "Dun Aengus — Hill fort on Inis Mór, western Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dún_Aonghasa",
       "notability": 52
     },
@@ -861,7 +860,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 53.316667,
       "lng": -8.2,
@@ -901,7 +902,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "renaissance",
       "lat": 53.344722,
       "lng": -6.26,
@@ -967,8 +970,8 @@
       "lat": 53.744672,
       "lng": -7.112483,
       "location": "Ireland, Europe",
-      "condition": "Burial site",
-      "summary": "Loughcrew — Burial site in Ireland.",
+      "condition": "Ancient cemetery in County Meath, Ireland",
+      "summary": "Loughcrew — Ancient cemetery in County Meath, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Loughcrew",
       "notability": 44
     },
@@ -1043,6 +1046,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -1145,6 +1149,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
@@ -1433,8 +1438,8 @@
       "lat": 54.366667,
       "lng": -8.466667,
       "location": "Ireland, Europe",
-      "condition": "Mountain",
-      "summary": "Ben Bulben — Mountain in Ireland.",
+      "condition": "Mountain in County Sligo, Ireland",
+      "summary": "Ben Bulben — Mountain in County Sligo, Ireland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Benbulbin",
       "notability": 56
     },

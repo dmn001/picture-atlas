@@ -83,16 +83,16 @@
     {
       "id": "fr-polynesia-marquesas-islands",
       "name": "Marquesas Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -8.9,
       "lng": -139.6,
       "location": "Fr. Polynesia, Oceania",
@@ -196,7 +196,7 @@
       "lat": -9.982222,
       "lng": -138.823889,
       "location": "Fr. Polynesia, Oceania",
-      "condition": "Island",
+      "condition": "Island in French Polynesia",
       "summary": "Mohotani — Island in French Polynesia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohotani",
       "notability": 37
@@ -398,7 +398,7 @@
       "lat": -8.844167,
       "lng": -140.165833,
       "location": "Fr. Polynesia, Oceania",
-      "condition": "Mountain",
+      "condition": "Mountain in French Polynesia",
       "summary": "Tekao — Mountain in French Polynesia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tekao",
       "notability": 28
@@ -418,8 +418,8 @@
       "lat": -9.797222,
       "lng": -139.08,
       "location": "Fr. Polynesia, Oceania",
-      "condition": "Mountain",
-      "summary": "Temetiu — Mountain in French Polynesia.",
+      "condition": "Mountain in Hiva Oa, French Polynesia",
+      "summary": "Temetiu — Mountain in Hiva Oa, French Polynesia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Temetiu",
       "notability": 25
     },
@@ -438,8 +438,8 @@
       "lat": -8.907,
       "lng": -140.166,
       "location": "Fr. Polynesia, Oceania",
-      "condition": "Waterfall",
-      "summary": "Vaipo Waterfall — Waterfall in French Polynesia.",
+      "condition": "Waterfall on the island of Nuku Hiva in the Marquesas of French Polynesia",
+      "summary": "Vaipo Waterfall — Waterfall on the island of Nuku Hiva in the Marquesas of French Polynesia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaipō_Waterfall",
       "notability": 30
     },

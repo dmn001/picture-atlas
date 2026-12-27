@@ -359,6 +359,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Brunswick_Palace",
       "notability": 39,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Lower Saxony, Northern Germany",
@@ -683,14 +684,14 @@
       "era": "industrial",
       "lat": 52.367249,
       "lng": 9.737355,
-      "condition": "Building in Hanover, Lower Saxony, Germany",
+      "condition": "Town hall in Hanover, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Town_Hall_(Hanover)",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Lower Saxony, Northern Germany",
-      "summary": "New Town Hall — Building in Hanover, Lower Saxony, Germany."
+      "summary": "New Town Hall — Town hall in Hanover, Lower Saxony, Germany."
     },
     {
       "id": "lower-saxony-eintracht-stadion",

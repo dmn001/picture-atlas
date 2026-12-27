@@ -262,7 +262,9 @@
       "condition": "Former waterway in northern Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eider_Canal",
       "notability": 44,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Schleswig-Holstein, Northern Germany",
       "summary": "Eider Canal — Former waterway in northern Germany."
     },
@@ -395,7 +397,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 53.883333,
       "lng": 9.133333,
@@ -602,7 +606,9 @@
       "condition": "Canal in Schleswig-Holstein, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stecknitz_Canal",
       "notability": 33,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Schleswig-Holstein, Northern Germany",
       "summary": "Stecknitz Canal — Canal in Schleswig-Holstein, Germany."
     },

@@ -22,19 +22,18 @@
     {
       "id": "hamadan-ali-sadr-cave",
       "name": "Ali-Sadr Cave",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 35.301608,
       "lng": 48.303881,
       "condition": "Cave in Hamadan, Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ali-Sadr_Cave",
       "notability": 45,
       "themes": [
-        "historic",
         "attraction",
         "nature"
       ],
@@ -73,14 +72,14 @@
       "era": "industrial",
       "lat": 34.516667,
       "lng": 48.066667,
-      "condition": "Human settlement in Hamadan, Iran",
+      "condition": "Archaeological site in Iran",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Godin_Tepe",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Hamadan, Western Iran",
-      "summary": "Godin Tepe — Human settlement in Hamadan, Iran."
+      "summary": "Godin Tepe — Archaeological site in Hamadan, Iran."
     },
     {
       "id": "hamadan-habakkuk-mausoleum-tuyserkan",

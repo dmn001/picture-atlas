@@ -92,14 +92,14 @@
       "era": "renaissance",
       "lat": 34.083333,
       "lng": 74.883333,
-      "condition": "Building in Srinagar, Jammu and Kashmir, India",
+      "condition": "Mughal garden in Srinagar, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pari_Mahal",
       "notability": 43,
       "themes": [
         "historic"
       ],
       "location": "Jammu and Kashmir, North India",
-      "summary": "Pari Mahal — Building in Srinagar, Jammu and Kashmir, India."
+      "summary": "Pari Mahal — Mughal garden in Srinagar, Jammu and Kashmir, India."
     },
     {
       "id": "jammu-and-kashmir-akhnoor-fort",
@@ -112,14 +112,14 @@
       "era": "industrial",
       "lat": 32.896038,
       "lng": 74.740058,
-      "condition": "Historic site in Jammu and Kashmir, India",
+      "condition": "Fort on the right bank of the Chenab River, 28 km from Jammu City",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Akhnoor_Fort",
       "notability": 41,
       "themes": [
         "historic"
       ],
       "location": "Jammu and Kashmir, North India",
-      "summary": "Akhnoor Fort — Historic site in Jammu and Kashmir, India."
+      "summary": "Akhnoor Fort — Fort on the right bank of the Chenab River, 28 km from Jammu City in Jammu and Kashmir."
     },
     {
       "id": "jammu-and-kashmir-amar-mahal-palace",
@@ -236,6 +236,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chashme_Shahi",
       "notability": 35,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Jammu and Kashmir, North India",
@@ -271,14 +272,14 @@
       "era": "industrial",
       "lat": 32.746389,
       "lng": 74.8725,
-      "condition": "Building in Jammu and Kashmir, India",
+      "condition": "Palace in Jammu, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hari_Niwas_Palace",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Jammu and Kashmir, North India",
-      "summary": "Hari Niwas Palace — Building in Jammu and Kashmir, India."
+      "summary": "Hari Niwas Palace — Palace in Jammu, Jammu and Kashmir, India."
     },
     {
       "id": "jammu-and-kashmir-hazratbal-shrine",
@@ -416,6 +417,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nishat_Bagh",
       "notability": 44,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Jammu and Kashmir, North India",
@@ -471,14 +473,14 @@
       "era": "industrial",
       "lat": 32.731,
       "lng": 74.8638,
-      "condition": "Building in Jammu and Kashmir, India",
+      "condition": "Hindu Temple in Jammu, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Raghunath_Temple",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Jammu and Kashmir, North India",
-      "summary": "Raghunath Temple — Building in Jammu and Kashmir, India."
+      "summary": "Raghunath Temple — Hindu Temple in Jammu, Jammu and Kashmir, India."
     },
     {
       "id": "jammu-and-kashmir-roza-bal",
@@ -534,6 +536,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shalimar_Bagh,_Srinagar",
       "notability": 48,
       "themes": [
+        "historic",
         "attraction"
       ],
       "aliases": "Shalimar Bagh, Srinagar",
@@ -614,9 +617,7 @@
       "condition": "Hindu temple in Jammu and Kashmir, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple",
       "notability": 58,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Jammu and Kashmir, North India",
       "summary": "Vaishno Devi Temple — Hindu temple in Jammu and Kashmir, India."
     },

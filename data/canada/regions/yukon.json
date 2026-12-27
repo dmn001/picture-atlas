@@ -28,8 +28,8 @@
       "status": "ruined",
       "category": "ancient",
       "era": "industrial",
-      "lat": 64.135278,
-      "lng": -140.518611,
+      "lat": 67.15,
+      "lng": -140.58333,
       "condition": "Archaeological site in Yukon, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bluefish_Caves",
       "notability": 47,
@@ -50,12 +50,12 @@
       "era": "industrial",
       "lat": 64.06223,
       "lng": -139.4333,
-      "condition": "Building in Yukon, Canada",
+      "condition": "Establishment at Second Avenue and Queen Street in Dawson City, Yukon, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Downtown_Hotel",
       "notability": 38,
       "themes": [],
       "location": "Yukon, Northern Canada",
-      "summary": "Downtown Hotel — Building in Yukon, Canada."
+      "summary": "Downtown Hotel — Establishment at Second Avenue and Queen Street in Dawson City, Yukon, Canada."
     },
     {
       "id": "yukon-kluane-wrangell-st-elias-glacier-bay-tatshenshini-alsek",

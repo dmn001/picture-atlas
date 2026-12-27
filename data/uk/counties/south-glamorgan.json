@@ -282,8 +282,8 @@
       "lat": 51.476667,
       "lng": -3.179444,
       "location": "South Glamorgan, Wales",
-      "condition": "Building in Cardiff, Wales",
-      "summary": "BBC Wales headquarters building — Building in Cardiff, South Glamorgan, Wales.",
+      "condition": "Television studio and office in Central Square, Cardiff",
+      "summary": "BBC Wales headquarters building — Television studio and office in Central Square, Cardiff, South Glamorgan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/BBC_Cymru_Wales_New_Broadcasting_House",
       "notability": 31
     },
@@ -316,6 +316,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",

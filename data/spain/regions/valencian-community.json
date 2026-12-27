@@ -70,14 +70,14 @@
       "era": "medieval",
       "lat": 40.3588,
       "lng": 0.407926,
-      "condition": "Cultural property in Peniscola, Valencian Community, Spain",
+      "condition": "Castle in Peniscola, Castellón, Valencian Community, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peniscola_Castle",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Peniscola Castle — Cultural property in Peniscola, Valencian Community, Spain."
+      "summary": "Peniscola Castle — Castle in Peniscola, Castellón, Valencian Community, Spain."
     },
     {
       "id": "valencian-community-segorbe-cathedral",
@@ -150,7 +150,7 @@
       "era": "medieval",
       "lat": 38.346167,
       "lng": -0.479306,
-      "condition": "Cultural property in Alicante, Valencian Community, Spain",
+      "condition": "Spanish church",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Basilica_of_Santa_Maria,_Alicante",
       "notability": 42,
       "themes": [
@@ -158,7 +158,7 @@
       ],
       "aliases": "Basilica of Santa Maria, Alicante",
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Basilica of Saint Mary — Cultural property in Alicante, Valencian Community, Spain."
+      "summary": "Basilica of Saint Mary — Spanish church in Valencian Community."
     },
     {
       "id": "valencian-community-palau-de-la-generalitat-valenciana",
@@ -171,7 +171,7 @@
       "era": "medieval",
       "lat": 39.4767,
       "lng": -0.376689,
-      "condition": "Cultural property in Valencia, Valencian Community, Spain",
+      "condition": "Historic palace and current government building in Valencia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palace_of_the_Generalitat_Valenciana",
       "notability": 40,
       "themes": [
@@ -179,7 +179,7 @@
       ],
       "aliases": "Palace of the Generalitat Valenciana",
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Palau de la Generalitat Valenciana — Cultural property in Valencia, Valencian Community, Spain."
+      "summary": "Palau de la Generalitat Valenciana — Historic palace and current government building in Valencia, Valencian Community, Spain."
     },
     {
       "id": "valencian-community-palau-del-marqu-s-de-dos-aig-es",
@@ -272,14 +272,14 @@
       "era": "industrial",
       "lat": 38.631944,
       "lng": -0.860833,
-      "condition": "Cultural property in Villena, Valencian Community, Spain",
+      "condition": "Fortress in Villena, province of Alicante, southern Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Atalaya_Castle_(Spain)",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Atalaya Castle — Cultural property in Villena, Valencian Community, Spain."
+      "summary": "Atalaya Castle — Fortress in Villena, province of Alicante, southern Spain."
     },
     {
       "id": "valencian-community-castle-of-biar",
@@ -312,7 +312,7 @@
       "era": "industrial",
       "lat": 38.982936,
       "lng": -0.518706,
-      "condition": "Cultural property in Xàtiva, Valencian Community, Spain",
+      "condition": "Castle in the province of Valencia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Xativa_Castle",
       "notability": 44,
       "themes": [
@@ -320,7 +320,7 @@
       ],
       "aliases": "Xativa Castle",
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Castle of Xàtiva — Cultural property in Xàtiva, Valencian Community, Spain."
+      "summary": "Castle of Xàtiva — Castle in the province of Valencia, Valencian Community, Spain."
     },
     {
       "id": "valencian-community-church-of-san-nicol-s",
@@ -333,7 +333,7 @@
       "era": "medieval",
       "lat": 39.476133,
       "lng": -0.378836,
-      "condition": "Cultural property in Valencia, Valencian Community, Spain",
+      "condition": "Valencian Gothic style, Catholic parish church located in Valencia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Nicolás,_Valencia",
       "notability": 43,
       "themes": [
@@ -341,7 +341,7 @@
       ],
       "aliases": "San Nicolás, Valencia",
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Church of San Nicolás — Cultural property in Valencia, Valencian Community, Spain."
+      "summary": "Church of San Nicolás — Valencian Gothic style, Catholic parish church located in Valencia, Valencian Community, Spain."
     },
     {
       "id": "valencian-community-church-of-sant-joan-del-mercat",
@@ -354,7 +354,7 @@
       "era": "medieval",
       "lat": 39.474217,
       "lng": -0.379158,
-      "condition": "Cultural property in Valencia, Valencian Community, Spain",
+      "condition": "Catholic church located in the Mercat neighborhood of the city of Valencia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santos_Juanes,_Valencia",
       "notability": 37,
       "themes": [
@@ -362,7 +362,7 @@
       ],
       "aliases": "Church of Santos Juanes, Valencia",
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Church of Sant Joan del Mercat — Cultural property in Valencia, Valencian Community, Spain."
+      "summary": "Church of Sant Joan del Mercat — Catholic church located in the Mercat neighborhood of the city of Valencia, Valencian Community, Spain."
     },
     {
       "id": "valencian-community-lonja-de-la-seda",
@@ -637,7 +637,7 @@
       "era": "industrial",
       "lat": 38.35375,
       "lng": -0.476389,
-      "condition": "Cultural property in Alicante, Valencian Community, Spain",
+      "condition": "Archaeological museum in Alicante, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Archaeological_Museum_of_Alicante",
       "notability": 41,
       "themes": [
@@ -645,7 +645,7 @@
         "attraction"
       ],
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Archaeological Museum of Alicante — Cultural property in Alicante, Valencian Community, Spain."
+      "summary": "Archaeological Museum of Alicante — Archaeological museum in Alicante, Valencian Community, Spain."
     },
     {
       "id": "valencian-community-cap-de-la-nau",
@@ -780,13 +780,13 @@
       "era": "modern",
       "lat": 39.451619,
       "lng": -0.366133,
-      "condition": "Architectural structure in Valencian Community, Spain",
+      "condition": "Indoor arena that is in Valencia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pavelló_Municipal_Font_de_Sant_Lluís",
       "notability": 38,
       "themes": [],
       "aliases": "Pavelló Municipal Font de Sant Lluís",
       "location": "Valencian Community, Eastern Spain",
-      "summary": "Pabellón Municipal Fuente San Luis — Architectural structure in Valencian Community, Spain."
+      "summary": "Pabellón Municipal Fuente San Luis — Indoor arena that is in Valencia, Valencian Community, Spain."
     },
     {
       "id": "valencian-community-la-albufera-natural-park",

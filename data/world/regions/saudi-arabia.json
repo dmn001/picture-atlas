@@ -154,9 +154,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 21.270365,
       "lng": 40.408467,
@@ -475,9 +473,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 24.630556,
       "lng": 46.710556,
@@ -747,8 +743,8 @@
       "lat": 24.413611,
       "lng": 39.542778,
       "location": "Saudi Arabia, Asia",
-      "condition": "Place in Medina, Saudi Arabia",
-      "summary": "Masjid-u-Shajarah — Place in Medina, Saudi Arabia.",
+      "condition": "One of several Miqats for Muslims on pilgrimage to Mecca for umrah or hajj",
+      "summary": "Masjid-u-Shajarah — One of several Miqats for Muslims on pilgrimage to Mecca for umrah or hajj in Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Miqat_Dhu_al-Hulayfah",
       "notability": 42
     },
@@ -839,9 +835,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 24.6647,
       "lng": 46.64,
@@ -1067,8 +1061,8 @@
       "lat": 26.569163,
       "lng": 50.068227,
       "location": "Saudi Arabia, Asia",
-      "condition": "Building in Qatif, Saudi Arabia",
-      "summary": "Tarout Castle — Building in Qatif, Saudi Arabia.",
+      "condition": "Archaeological site in Qatif, Saudi Arabia",
+      "summary": "Tarout Castle — Archaeological site in Qatif, Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tarout_Castle",
       "notability": 37
     },
@@ -1165,8 +1159,8 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": 17.491667,
-      "lng": 44.132222,
+      "lat": 17.47734,
+      "lng": 44.17931,
       "location": "Saudi Arabia, Asia",
       "condition": "Archaeological site in Najran, Saudi Arabia",
       "summary": "al-Ukhdud — Archaeological site in Najran, Saudi Arabia.",
@@ -1227,8 +1221,8 @@
       "lat": 24.6465,
       "lng": 46.7093,
       "location": "Saudi Arabia, Asia",
-      "condition": "Historic building in Riyadh",
-      "summary": "Murabba Palace — Historic building in Riyadh, Saudi Arabia.",
+      "condition": "Historic palace in the al-Murabba neighborhood of Riyadh, Saudi Arabia",
+      "summary": "Murabba Palace — Historic palace in the al-Murabba neighborhood of Riyadh, Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Murabba_Palace",
       "notability": 41
     },
@@ -1308,8 +1302,8 @@
       "lat": 27.25404,
       "lng": 37.24024,
       "location": "Saudi Arabia, Asia",
-      "condition": "Mountain",
-      "summary": "Hala-'l Badr — Mountain in Saudi Arabia.",
+      "condition": "Volcano in Saudi Arabia",
+      "summary": "Hala-'l Badr — Volcano in Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hala-'l_Badr",
       "notability": 36
     },
@@ -1390,8 +1384,8 @@
       "lat": 21.457556,
       "lng": 39.859417,
       "location": "Saudi Arabia, Asia",
-      "condition": "Cave",
-      "summary": "Hira — Cave in Saudi Arabia.",
+      "condition": "Holy mountain and peak in Saudi Arabia",
+      "summary": "Hira — Holy mountain and peak in Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_Hira",
       "notability": 75
     },
@@ -1589,8 +1583,8 @@
       "lat": 21.4214,
       "lng": 39.8728,
       "location": "Saudi Arabia, Asia",
-      "condition": "Architectural structure",
-      "summary": "Jamaraat Bridge — Architectural structure in Saudi Arabia.",
+      "condition": "Pedestrian bridge in Mina, Saudi Arabia, used by Muslims during the Hajj",
+      "summary": "Jamaraat Bridge — Pedestrian bridge in Mina, Saudi Arabia, used by Muslims during the Hajj.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jamaraat_Bridge",
       "notability": 48
     },
@@ -1649,8 +1643,8 @@
       "lat": 21.362361,
       "lng": 39.666722,
       "location": "Saudi Arabia, Asia",
-      "condition": "Landmark at Jeddah–Makkah Highway",
-      "summary": "Mecca Gate — Landmark at Jeddah–Makkah Highway, Saudi Arabia.",
+      "condition": "Arch gateway monumental on the Makkah al-Mukkarramah road of the Jeddah–Makkah Highway",
+      "summary": "Mecca Gate — Arch gateway monumental on the Makkah al-Mukkarramah road of the Jeddah–Makkah Highway in Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mecca_Gate",
       "notability": 36
     },
@@ -1925,8 +1919,8 @@
       "lat": 21.418889,
       "lng": 39.826389,
       "location": "Saudi Arabia, Asia",
-      "condition": "Building complex in Mecca, Saudi Arabia",
-      "summary": "Abraj Al Bait — Building complex in Mecca, Saudi Arabia.",
+      "condition": "Government-owned hotel complex with seven skyscraper hotels in Mecca, Saudi Arabia",
+      "summary": "Abraj Al Bait — Government-owned hotel complex with seven skyscraper hotels in Mecca, Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Clock_Towers",
       "notability": 104
     },
@@ -1963,8 +1957,8 @@
       "lat": 21.5942,
       "lng": 39.1069,
       "location": "Saudi Arabia, Asia",
-      "condition": "Building in Jeddah, Saudi Arabia",
-      "summary": "Lamar Towers — Building in Jeddah, Saudi Arabia.",
+      "condition": "Pair of skyscrapers in Jeddah, Saudi Arabia",
+      "summary": "Lamar Towers — Pair of skyscrapers in Jeddah, Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sumou_Towers",
       "notability": 34
     },
@@ -2000,8 +1994,8 @@
         "attraction"
       ],
       "era": "modern",
-      "lat": 24.570208,
-      "lng": 46.28327,
+      "lat": 24.58806,
+      "lng": 46.33861,
       "location": "Saudi Arabia, Asia",
       "condition": "Entertainment megaproject in Riyadh, Saudi Arabia",
       "summary": "Qiddiya — Entertainment megaproject in Riyadh, Saudi Arabia.",
@@ -2023,8 +2017,8 @@
       "lat": 24.71928,
       "lng": 46.72363,
       "location": "Saudi Arabia, Asia",
-      "condition": "Urban Park",
-      "summary": "King Salman Park — Urban Park in Saudi Arabia.",
+      "condition": "World's largest park under construction in Riyadh, Saudi Arabia",
+      "summary": "King Salman Park — World's largest park under construction in Riyadh, Saudi Arabia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Salman_Park",
       "notability": 41
     },

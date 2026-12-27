@@ -232,8 +232,8 @@
     {
       "id": "tuscany-santo-spirito",
       "name": "Santo Spirito",
-      "built": 1252,
-      "yearDisplay": "1252",
+      "built": 1487,
+      "yearDisplay": "1444–1487",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -805,6 +805,7 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Piazza_del_Campo",
       "notability": 62,
       "themes": [
+        "historic",
         "attraction"
       ],
       "location": "Tuscany, Central Italy",
@@ -819,6 +820,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "medieval",
@@ -883,7 +885,7 @@
       "era": "industrial",
       "lat": 43.775204,
       "lng": 11.253117,
-      "condition": "Structures at the Basilica of San Lorenzo, Florence, Tuscany, Italy",
+      "condition": "Sagrestia Nuova",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Medici_Chapels",
       "notability": 64,
       "themes": [
@@ -891,7 +893,7 @@
         "attraction"
       ],
       "location": "Tuscany, Central Italy",
-      "summary": "Medici Chapels — Structures at the Basilica of San Lorenzo, Florence, Tuscany, Italy."
+      "summary": "Medici Chapels — Sagrestia Nuova in Tuscany."
     },
     {
       "id": "tuscany-museum-of-san-marco",

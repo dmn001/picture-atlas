@@ -327,8 +327,8 @@
       "name": "Kuwait Entertainment City",
       "built": 1984,
       "yearDisplay": "1984",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2020,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -389,9 +389,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 29.091944,
       "lng": 48.0675,
@@ -409,7 +407,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 29.380833,
       "lng": 47.971111,
@@ -471,8 +471,8 @@
       "lat": 29.384857,
       "lng": 47.988659,
       "location": "Kuwait, Asia",
-      "condition": "Skyscraper",
-      "summary": "Square Capital Tower — Skyscraper in Kuwait.",
+      "condition": "Skyscraper in Kuwait City, Kuwait",
+      "summary": "Square Capital Tower — Skyscraper in Kuwait City, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Square_Capital_Tower",
       "notability": 34
     },
@@ -727,8 +727,8 @@
       "lat": 29.340833,
       "lng": 48.088333,
       "location": "Kuwait, Asia",
-      "condition": "Stadium",
-      "summary": "Thamir Stadium — Stadium in Kuwait.",
+      "condition": "Stadium in Salmiya, Kuwait",
+      "summary": "Thamir Stadium — Stadium in Salmiya, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Thamir_Stadium",
       "notability": 27
     },
@@ -745,8 +745,8 @@
       "lat": 29.381667,
       "lng": 47.986944,
       "location": "Kuwait, Asia",
-      "condition": "Building in Kuwait",
-      "summary": "Dar Al-Awadhi complex — Building in Kuwait.",
+      "condition": "14th tallest in Kuwait",
+      "summary": "Dar Al-Awadhi complex — 14th tallest in Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dar_Al-Awadhi_complex",
       "notability": 20
     },
@@ -765,8 +765,8 @@
       "lat": 29.271428,
       "lng": 47.918611,
       "location": "Kuwait, Asia",
-      "condition": "Geographical object",
-      "summary": "Jaber Al-Ahmad International Stadium — Geographical object in Kuwait.",
+      "condition": "Multi-purpose stadium in Ardiya, Kuwait City, Kuwait",
+      "summary": "Jaber Al-Ahmad International Stadium — Multi-purpose stadium in Ardiya, Kuwait City, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaber_Al-Ahmad_International_Stadium",
       "notability": 49
     },
@@ -803,8 +803,8 @@
       "lat": 29.376248,
       "lng": 47.990406,
       "location": "Kuwait, Asia",
-      "condition": "Architectural structure",
-      "summary": "Arraya Tower — Architectural structure in Kuwait.",
+      "condition": "Skyscraper in Kuwait City, Kuwait",
+      "summary": "Arraya Tower — Skyscraper in Kuwait City, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arraya_Tower",
       "notability": 43
     },
@@ -882,8 +882,8 @@
       "lat": 29.291433,
       "lng": 48.068983,
       "location": "Kuwait, Asia",
-      "condition": "Notable landmark",
-      "summary": "Mishref Stadium — Notable landmark in Kuwait.",
+      "condition": "Multi-use stadium in Mishref, Kuwait",
+      "summary": "Mishref Stadium — Multi-use stadium in Mishref, Kuwait.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdullah_Alkhalifa_Alsabah_Stadium",
       "notability": 19
     }

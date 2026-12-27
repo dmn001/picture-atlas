@@ -361,8 +361,8 @@
       "lat": 59.4383,
       "lng": 24.7404,
       "location": "Estonia, Europe",
-      "condition": "Building in Tallinn, Estonia",
-      "summary": "Stenbock House — Building in Tallinn, Estonia.",
+      "condition": "Official seat of government in Tallinn, Estonia",
+      "summary": "Stenbock House — Official seat of government in Tallinn, Estonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stenbock_House",
       "notability": 60
     },
@@ -437,7 +437,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -708,8 +707,8 @@
       "lat": 59.438013,
       "lng": 24.794015,
       "location": "Estonia, Europe",
-      "condition": "Building in Tallinn, Estonia",
-      "summary": "Presidential Palace — Building in Tallinn, Estonia.",
+      "condition": "Building located in the Kadriorg Park, Tallinn, capital city of Estonia",
+      "summary": "Presidential Palace — Building located in the Kadriorg Park, Tallinn, capital city of Estonia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace_(Tallinn)",
       "notability": 39
     },

@@ -129,8 +129,8 @@
       "id": "ecuador-cathedral-of-quito",
       "name": "Cathedral of Quito",
       "aliases": "Quito Metropolitan Cathedral",
-      "built": 1565,
-      "yearDisplay": "1565",
+      "built": 1535,
+      "yearDisplay": "1535–1799",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -257,9 +257,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -1.241657,
       "lng": -78.628837,
@@ -352,16 +350,16 @@
     {
       "id": "ecuador-galapagos-islands",
       "name": "Galapagos Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -0.666667,
       "lng": -90.55,
       "location": "Ecuador, South America",
@@ -404,8 +402,8 @@
       "lat": -2.5943,
       "lng": -78.56665,
       "location": "Ecuador, South America",
-      "condition": "Architectural structure",
-      "summary": "Paute Dam — Architectural structure in Ecuador.",
+      "condition": "Hydroelectric dam in Ecuador",
+      "summary": "Paute Dam — Hydroelectric dam in Ecuador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paute_Dam",
       "notability": 25
     },
@@ -444,8 +442,8 @@
       "lat": -2.906389,
       "lng": -78.997528,
       "location": "Ecuador, South America",
-      "condition": "Human settlement",
-      "summary": "Tumebamba — Human settlement in Ecuador.",
+      "condition": "Main regional city in the Inca Empire",
+      "summary": "Tumebamba — Main regional city in the Inca Empire, Ecuador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tumebamba",
       "notability": 32
     },
@@ -502,8 +500,8 @@
       "lat": -0.214944,
       "lng": -78.502583,
       "location": "Ecuador, South America",
-      "condition": "Notable landmark",
-      "summary": "Quito Astronomical Observatory — Notable landmark in Ecuador.",
+      "condition": "Research institute of EPN, the National Polytechnic School in Quito, Ecuador",
+      "summary": "Quito Astronomical Observatory — Research institute of EPN, the National Polytechnic School in Quito, Ecuador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Quito_Astronomical_Observatory",
       "notability": 31
     },
@@ -700,7 +698,7 @@
       "lat": -0.916667,
       "lng": -91.408333,
       "location": "Ecuador, South America",
-      "condition": "Mountain",
+      "condition": "Mountain in Ecuador",
       "summary": "Cerro Azul — Mountain in Ecuador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Azul_(Ecuador_volcano)",
       "notability": 44
@@ -961,8 +959,8 @@
       "lat": -0.895,
       "lng": -89.48,
       "location": "Ecuador, South America",
-      "condition": "Lake",
-      "summary": "El Junco — Lake in Ecuador.",
+      "condition": "Lake in the highlands of San Cristóbal Island in the Galápagos Islands",
+      "summary": "El Junco — Lake in the highlands of San Cristóbal Island in the Galápagos Islands, Ecuador.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/El_Junco",
       "notability": 27
     },

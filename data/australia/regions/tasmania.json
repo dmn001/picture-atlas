@@ -166,16 +166,16 @@
     {
       "id": "tasmania-macquarie-island",
       "name": "Macquarie Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -54.63,
       "lng": 158.86,
       "location": "Tasmania, Eastern Australia",

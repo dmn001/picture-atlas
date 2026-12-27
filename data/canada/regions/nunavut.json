@@ -61,19 +61,19 @@
     {
       "id": "nunavut-igloolik-island",
       "name": "Igloolik Island",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "ruined",
-      "category": "ancient",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 69.383333,
       "lng": -81.666667,
       "condition": "Island in Qikiqtaaluk Region, Nunavut, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Igloolik_Island",
       "notability": 38,
       "themes": [
-        "historic"
+        "nature"
       ],
       "location": "Nunavut, Northern Canada",
       "summary": "Igloolik Island — Island in Qikiqtaaluk Region, Nunavut, Canada."
@@ -129,14 +129,14 @@
       "era": "industrial",
       "lat": 81.716667,
       "lng": -64.716667,
-      "condition": "Building in Nunavut, Canada",
+      "condition": "Former settlement in Nunavut, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Conger",
       "notability": 44,
       "themes": [
         "historic"
       ],
       "location": "Nunavut, Northern Canada",
-      "summary": "Fort Conger — Building in Nunavut, Canada."
+      "summary": "Fort Conger — Former settlement in Nunavut, Canada."
     },
     {
       "id": "nunavut-aberdeen-lake",

@@ -984,8 +984,8 @@
       "name": "Pleasure Island Family Theme Park",
       "built": 1993,
       "yearDisplay": "1993",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2018,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"

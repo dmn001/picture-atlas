@@ -509,8 +509,8 @@
       "name": "Colossus of Rhodes",
       "built": -284,
       "yearDisplay": "284 BC",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": -226,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "historic",
@@ -1364,6 +1364,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1638,8 +1639,8 @@
       "lat": 37.971389,
       "lng": 23.736389,
       "location": "Greece, Europe",
-      "condition": "Building in Athens, Greece",
-      "summary": "Zappeion — Building in Athens, Greece.",
+      "condition": "Large, palatial building next to the National Gardens of Athens in the heart of Athens, Greece",
+      "summary": "Zappeion — Large, palatial building next to the National Gardens of Athens in the heart of Athens, Greece.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zappeion",
       "notability": 69
     },

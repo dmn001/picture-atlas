@@ -148,7 +148,7 @@
       "era": "medieval",
       "lat": 26.631301,
       "lng": 92.757549,
-      "condition": "Building in Assam, India",
+      "condition": "Small village very close to west Tezpur, in the Indian State of Assam",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dah_Parvatiya",
       "notability": 32,
       "themes": [
@@ -156,7 +156,7 @@
       ],
       "aliases": "Dah Parvatiya",
       "location": "Assam, Northeast India",
-      "summary": "Da Parbatia — Building in Assam, India."
+      "summary": "Da Parbatia — Small village very close to west Tezpur, in the Indian State of Assam."
     },
     {
       "id": "assam-deopahar",
@@ -267,14 +267,14 @@
       "era": "renaissance",
       "lat": 26.936406,
       "lng": 94.745188,
-      "condition": "Historic building in Assam, India",
+      "condition": "Royal palace in Garhgaon, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kareng_Ghar",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Assam, Northeast India",
-      "summary": "Kareng Ghar — Historic building in Assam, India."
+      "summary": "Kareng Ghar — Royal palace in Garhgaon, Assam, India."
     },
     {
       "id": "assam-madan-kamdev",
@@ -310,9 +310,7 @@
       "condition": "Hindu temple in Nagaon,Assam, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Maha_Mrityunjay_Temple",
       "notability": 36,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Assam, Northeast India",
       "summary": "Maha Mrityunjay Temple — Hindu temple in Nagaon,Assam, India."
     },
@@ -391,7 +389,9 @@
       "condition": "Bridge in Assam, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Namdang_Stone_Bridge",
       "notability": 31,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Assam, Northeast India",
       "summary": "Namdang Stone Bridge — Bridge in Assam, India."
     },
@@ -464,14 +464,14 @@
       "era": "modern",
       "lat": 26.180556,
       "lng": 91.758,
-      "condition": "Building in Assam, India",
+      "condition": "Multi purpose stadium",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nehru_Stadium,_Guwahati",
       "notability": 33,
       "themes": [
         "attraction"
       ],
       "location": "Assam, Northeast India",
-      "summary": "Nehru Stadium, Guwahati — Building in Assam, India."
+      "summary": "Nehru Stadium, Guwahati — Multi purpose stadium in Assam."
     },
     {
       "id": "assam-panbari-mosque",

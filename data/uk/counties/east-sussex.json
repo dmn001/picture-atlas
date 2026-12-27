@@ -1003,8 +1003,8 @@
       "lat": 50.819537,
       "lng": -0.135154,
       "location": "East Sussex, England",
-      "condition": "Architectural structure in Brighton and Hove, England, UK",
-      "summary": "The Brighton Aquarium And Attached Walls And Piers And Railings And Lamps — Architectural structure in Brighton and Hove, East Sussex, England, UK.",
+      "condition": "Aquarium attraction in Brighton, part of the English seaside city of Brighton and Hove",
+      "summary": "The Brighton Aquarium And Attached Walls And Piers And Railings And Lamps — Aquarium attraction in Brighton, part of the English seaside city of Brighton and Hove in East Sussex.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sea_Life_Brighton",
       "notability": 35
     },
@@ -1013,10 +1013,11 @@
       "name": "The Royal Suspension Chain Pier",
       "built": 1823,
       "yearDisplay": "1823",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1896,
+      "status": "gone",
       "category": "engineering",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "georgian",

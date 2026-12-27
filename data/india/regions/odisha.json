@@ -315,14 +315,14 @@
       "era": "industrial",
       "lat": 19.816917,
       "lng": 85.840361,
-      "condition": "Building in Odisha, India",
+      "condition": "Hindu temple in Puri, Odisha, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gundicha_Temple",
       "notability": 41,
       "themes": [
         "historic"
       ],
       "location": "Odisha, East India",
-      "summary": "Gundicha Temple — Building in Odisha, India."
+      "summary": "Gundicha Temple — Hindu temple in Puri, Odisha, India."
     },
     {
       "id": "odisha-jagannath-temple",
@@ -377,14 +377,14 @@
       "era": "medieval",
       "lat": 21.537722,
       "lng": 86.879453,
-      "condition": "Building in Odisha, India",
+      "condition": "Hindu temple in Odisha, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khirachora_Gopinatha_Temple",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Odisha, East India",
-      "summary": "Khirachora Gopinatha Temple — Building in Odisha, India."
+      "summary": "Khirachora Gopinatha Temple — Hindu temple in Odisha, India."
     },
     {
       "id": "odisha-kichakeshwari-temple",
@@ -417,7 +417,7 @@
       "era": "medieval",
       "lat": 20.5894,
       "lng": 86.2506,
-      "condition": "Building in Odisha, India",
+      "condition": "Buddhist complex in the Indian state of Odisha",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lalitagiri",
       "notability": 43,
       "themes": [
@@ -425,7 +425,7 @@
       ],
       "aliases": "Lalitagiri",
       "location": "Odisha, East India",
-      "summary": "Lalitgiri — Building in Odisha, India."
+      "summary": "Lalitgiri — Buddhist complex in the Indian state of Odisha."
     },
     {
       "id": "odisha-leaning-temple-of-huma",
@@ -478,14 +478,14 @@
       "era": "industrial",
       "lat": 20.364629,
       "lng": 85.195096,
-      "condition": "Building in Odisha, India",
+      "condition": "Vishnu temple in Odisha",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nilamadhav_Temple",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Odisha, East India",
-      "summary": "Nilamadhav Temple — Building in Odisha, India."
+      "summary": "Nilamadhav Temple — Vishnu temple in Odisha."
     },
     {
       "id": "odisha-parsurameswara-temple",
@@ -537,8 +537,8 @@
       "status": "standing",
       "category": "estate",
       "era": "industrial",
-      "lat": 20.271287,
-      "lng": 85.783753,
+      "lat": 20.27765,
+      "lng": 85.8429,
       "condition": "Temple in Bhubaneswar, Odisha, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ram_Mandir,_Bhubaneswar",
       "notability": 34,
@@ -663,7 +663,7 @@
       "era": "industrial",
       "lat": 20.0585,
       "lng": 86.1185,
-      "condition": "Building in Odisha, India",
+      "condition": "Hindu temple of goddess Varahi in Chaurasi, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Varahi_Deula,_Chaurasi",
       "notability": 40,
       "themes": [
@@ -671,7 +671,7 @@
       ],
       "aliases": "Varahi Deula, Chaurasi",
       "location": "Odisha, East India",
-      "summary": "Varahi Deula — Building in Odisha, India."
+      "summary": "Varahi Deula — Hindu temple of goddess Varahi in Chaurasi, Odisha, India."
     },
     {
       "id": "odisha-yameshwar-temple",

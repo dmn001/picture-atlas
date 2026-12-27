@@ -366,16 +366,16 @@
     {
       "id": "tohoku-shirakami-sanchi",
       "name": "Shirakami-Sanchi",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 40.47,
       "lng": 140.13,
       "location": "Tohoku, Northern Japan",
@@ -957,14 +957,14 @@
       "era": "modern",
       "lat": 38.319167,
       "lng": 140.881944,
-      "condition": "Building in Izumi-ku, Miyagi Prefecture, Tohoku, Japan",
+      "condition": "Football stadium in Sendai, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yurtec_Stadium_Sendai",
       "notability": 40,
       "themes": [
         "attraction"
       ],
       "location": "Tohoku, Northern Japan",
-      "summary": "Yurtec Stadium Sendai — Building in Izumi-ku, Miyagi Prefecture, Tohoku, Japan."
+      "summary": "Yurtec Stadium Sendai — Football stadium in Sendai, Tohoku, Japan."
     },
     {
       "id": "tohoku-q-a-stadium-miyagi",

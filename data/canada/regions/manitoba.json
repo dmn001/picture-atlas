@@ -50,14 +50,14 @@
       "era": "renaissance",
       "lat": 49.9512,
       "lng": -98.3276,
-      "condition": "Building in Manitoba, Canada",
+      "condition": "Historic fort in Manitoba, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_La_Reine",
       "notability": 30,
       "themes": [
         "historic"
       ],
       "location": "Manitoba, Western Canada",
-      "summary": "Fort La Reine — Building in Manitoba, Canada."
+      "summary": "Fort La Reine — Historic fort in Manitoba, Canada."
     },
     {
       "id": "manitoba-esplanade-riel",
@@ -169,14 +169,14 @@
       "era": "industrial",
       "lat": 49.887778,
       "lng": -97.136667,
-      "condition": "Building in Manitoba, Canada",
+      "condition": "Historical hotel in downtown Winnipeg, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Garry_Hotel",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Manitoba, Western Canada",
-      "summary": "Fort Garry Hotel — Building in Manitoba, Canada."
+      "summary": "Fort Garry Hotel — Historical hotel in downtown Winnipeg, Manitoba, Canada."
     },
     {
       "id": "manitoba-manitoba-legislative-building",
@@ -189,14 +189,14 @@
       "era": "industrial",
       "lat": 49.884444,
       "lng": -97.146944,
-      "condition": "Building in Manitoba, Canada",
+      "condition": "Meeting place of the Legislative Assembly of Manitoba",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manitoba_Legislative_Building",
       "notability": 41,
       "themes": [
         "historic"
       ],
       "location": "Manitoba, Western Canada",
-      "summary": "Manitoba Legislative Building — Building in Manitoba, Canada."
+      "summary": "Manitoba Legislative Building — Meeting place of the Legislative Assembly of Manitoba."
     },
     {
       "id": "manitoba-international-peace-garden",

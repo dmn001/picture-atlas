@@ -170,8 +170,8 @@
     {
       "id": "spain-santiago-de-compostela-cathedral",
       "name": "Santiago de Compostela Cathedral",
-      "built": 801,
-      "yearDisplay": "801",
+      "built": 1075,
+      "yearDisplay": "1075–1211",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -268,8 +268,8 @@
       "lat": 40.3439,
       "lng": -1.10722,
       "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Cathedral",
-      "summary": "Teruel Cathedral — UNESCO World Heritage Site · Cathedral in Spain.",
+      "condition": "UNESCO World Heritage Site · Roman Catholic church in Teruel, Aragon, Spain",
+      "summary": "Teruel Cathedral — UNESCO World Heritage Site · Roman Catholic church in Teruel, Aragon, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Teruel_Cathedral",
       "notability": 73
     },
@@ -508,8 +508,8 @@
     {
       "id": "spain-cathedral-of-la-laguna",
       "name": "Cathedral of La Laguna",
-      "built": 1515,
-      "yearDisplay": "1515",
+      "built": 1915,
+      "yearDisplay": "1915",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -517,12 +517,12 @@
         "historic",
         "attraction"
       ],
-      "era": "renaissance",
+      "era": "industrial",
       "lat": 28.488889,
       "lng": -16.316111,
       "location": "Spain, Europe",
-      "condition": "Cultural property in San Cristóbal de La Laguna, Spain",
-      "summary": "Cathedral of La Laguna — Cultural property in San Cristóbal de La Laguna, Spain.",
+      "condition": "Catholic church in Tenerife, Spain",
+      "summary": "Cathedral of La Laguna — Catholic church in Tenerife, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cathedral_of_La_Laguna",
       "notability": 72
     },
@@ -607,8 +607,8 @@
       "lat": 37.17599,
       "lng": -3.59904,
       "location": "Spain, Europe",
-      "condition": "Cultural property in Granada, Spain",
-      "summary": "Granada Cathedral — Cultural property in Granada, Spain.",
+      "condition": "Roman Catholic church in Andalusia, Spain",
+      "summary": "Granada Cathedral — Roman Catholic church in Andalusia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Granada_Cathedral",
       "notability": 72
     },
@@ -859,8 +859,8 @@
       "lat": 41.65649,
       "lng": -0.89708,
       "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Cultural property in Zaragoza, Spain",
-      "summary": "Aljafería — UNESCO World Heritage Site · Cultural property in Zaragoza, Spain.",
+      "condition": "UNESCO World Heritage Site · Fortified palace in Zaragoza, Spain",
+      "summary": "Aljafería — UNESCO World Heritage Site · Fortified palace in Zaragoza, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aljafería",
       "notability": 91
     },
@@ -1091,8 +1091,8 @@
       "lat": 42.458699,
       "lng": -6.759002,
       "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Cultural property in Borrenes y Carucedo, Spain",
-      "summary": "Las Médulas — UNESCO World Heritage Site · Cultural property in Borrenes y Carucedo, Spain.",
+      "condition": "UNESCO World Heritage Site · Historic gold-mining site in León, Spain",
+      "summary": "Las Médulas — UNESCO World Heritage Site · Historic gold-mining site in León, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Las_Médulas",
       "notability": 99
     },
@@ -1147,7 +1147,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1189,7 +1188,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1259,8 +1257,8 @@
       "lat": 43.014194,
       "lng": -7.559889,
       "location": "Spain, Europe",
-      "condition": "UNESCO World Heritage Site · Cultural property in Lugo, Spain",
-      "summary": "Roman walls of Lugo — UNESCO World Heritage Site · Cultural property in Lugo, Spain.",
+      "condition": "UNESCO World Heritage Site · Defensive fortification in Lugo, Spain",
+      "summary": "Roman walls of Lugo — UNESCO World Heritage Site · Defensive fortification in Lugo, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Roman_walls_of_Lugo",
       "notability": 87
     },
@@ -1400,7 +1398,6 @@
       "status": "standing",
       "category": "modern",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1982,8 +1979,8 @@
       "lat": 36.708333,
       "lng": -6.034167,
       "location": "Spain, Europe",
-      "condition": "Race track",
-      "summary": "Jerez-Ángel Nieto Circuit — Race track in Spain.",
+      "condition": "Race track in Andalusia, Spain",
+      "summary": "Jerez-Ángel Nieto Circuit — Race track in Andalusia, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Circuito_de_Jerez",
       "notability": 70
     },

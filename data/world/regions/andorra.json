@@ -177,8 +177,8 @@
       "lat": 42.507894,
       "lng": 1.52406,
       "location": "Andorra, Europe",
-      "condition": "Building in Andorra la Vella, Andorra",
-      "summary": "Antiga Vegueria Francesa — Building in Andorra la Vella, Andorra.",
+      "condition": "Historical house located at Avinguda Meritxell, 13 in Andorra la Vella, Andorra",
+      "summary": "Antiga Vegueria Francesa — Historical house located at Avinguda Meritxell, 13 in Andorra la Vella, Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antiga_Vegueria_Francesa",
       "notability": 23
     },
@@ -197,8 +197,8 @@
       "lat": 42.51087,
       "lng": 1.546317,
       "location": "Andorra, Europe",
-      "condition": "Building in Escaldes-Engordany, Andorra",
-      "summary": "Antiga fàbrica de pells — Building in Escaldes-Engordany, Andorra.",
+      "condition": "Andorran Heritage Property",
+      "summary": "Antiga fàbrica de pells — Andorran Heritage Property in Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antiga_fàbrica_de_pells",
       "notability": 21
     },
@@ -217,8 +217,8 @@
       "lat": 42.575556,
       "lng": 1.519389,
       "location": "Andorra, Europe",
-      "condition": "Building in Ordino, Andorra",
-      "summary": "Cal Batlle — Building in Ordino, Andorra.",
+      "condition": "House in Ordino Parish, Andorra",
+      "summary": "Cal Batlle — House in Ordino Parish, Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cal_Batlle",
       "notability": 15
     },
@@ -237,8 +237,8 @@
       "lat": 42.51281,
       "lng": 1.538129,
       "location": "Andorra, Europe",
-      "condition": "Building in Escaldes-Engordany, Andorra",
-      "summary": "Cal Ribot — Building in Escaldes-Engordany, Andorra.",
+      "condition": "House in Escaldes–Engordany Parish, Andorra",
+      "summary": "Cal Ribot — House in Escaldes–Engordany Parish, Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cal_Ribot",
       "notability": 15
     },
@@ -275,8 +275,8 @@
       "lat": 42.468611,
       "lng": 1.493333,
       "location": "Andorra, Europe",
-      "condition": "Building in Sant Julià de Lòria, Andorra",
-      "summary": "Casa Balletbó — Building in Sant Julià de Lòria, Andorra.",
+      "condition": "House located at Avinguda Verge de Canòlic, 78, Sant Julià de Lòria Parish, Andorra",
+      "summary": "Casa Balletbó — House located at Avinguda Verge de Canòlic, 78, Sant Julià de Lòria Parish, Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Balletbó",
       "notability": 13
     },
@@ -316,8 +316,8 @@
       "lat": 42.508573,
       "lng": 1.537187,
       "location": "Andorra, Europe",
-      "condition": "Building in Escaldes-Engordany, Andorra",
-      "summary": "Casa Duró — Building in Escaldes-Engordany, Andorra.",
+      "condition": "House located at Avinguda Carlemany, 91, Escaldes-Engordany, Andorra",
+      "summary": "Casa Duró — House located at Avinguda Carlemany, 91, Escaldes-Engordany, Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Duró",
       "notability": 19
     },
@@ -617,8 +617,8 @@
       "lat": 42.462778,
       "lng": 1.501944,
       "location": "Andorra, Europe",
-      "condition": "Church",
-      "summary": "Església de Sant Pere d'Aixirivall — Church in Andorra.",
+      "condition": "Church in Aixirivall, Andorra",
+      "summary": "Església de Sant Pere d'Aixirivall — Church in Aixirivall, Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Església_de_Sant_Pere_d'Aixirivall",
       "notability": 19
     },
@@ -812,9 +812,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 42.532361,
       "lng": 1.514167,
@@ -837,8 +835,8 @@
       "lat": 42.5082,
       "lng": 1.51733,
       "location": "Andorra, Europe",
-      "condition": "Building in Andorra la Vella, Andorra",
-      "summary": "New Parliament of Andorra — Building in Andorra la Vella, Andorra.",
+      "condition": "Headquarters of the General Council of Andorra since 2011",
+      "summary": "New Parliament of Andorra — Headquarters of the General Council of Andorra since 2011.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Parliament_of_Andorra",
       "notability": 29
     },
@@ -910,9 +908,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 42.5008,
       "lng": 1.554,
@@ -1038,8 +1034,8 @@
       "lat": 42.533611,
       "lng": 1.516111,
       "location": "Andorra, Europe",
-      "condition": "Sispony",
-      "summary": "església de Sant Joan de Sispony — Sispony in Andorra.",
+      "condition": "Church in Sispony, Andorra",
+      "summary": "església de Sant Joan de Sispony — Church in Sispony, Andorra.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Església_de_Sant_Joan_de_Sispony",
       "notability": 24
     },

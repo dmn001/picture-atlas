@@ -399,8 +399,8 @@
       "lat": 46.975833,
       "lng": 28.883333,
       "location": "Moldova, Europe",
-      "condition": "Notable landmark",
-      "summary": "Chișinău Botanical Garden — Notable landmark in Moldova.",
+      "condition": "Botanical research institution and public garden located in the Botanica sector of Chișinău, Moldova",
+      "summary": "Chișinău Botanical Garden — Botanical research institution and public garden located in the Botanica sector of Chișinău, Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chișinău_Botanical_Garden_of_the_Academy_of_Sciences",
       "notability": 23
     },
@@ -652,9 +652,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 46.891692,
       "lng": 29.292005,
@@ -688,7 +686,7 @@
       "built": 1933,
       "yearDisplay": "1933",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "gone",
       "category": "modern",
       "themes": [],
       "era": "industrial",
@@ -734,8 +732,8 @@
       "lat": 47.021729,
       "lng": 28.836193,
       "location": "Moldova, Europe",
-      "condition": "Building in Chișinău, Moldova",
-      "summary": "National Theatre \"Mihai Eminescu\" — Building in Chișinău, Moldova.",
+      "condition": "Historical monument in Moldova",
+      "summary": "National Theatre \"Mihai Eminescu\" — Historical monument in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mihai_Eminescu_National_Theatre",
       "notability": 28
     },
@@ -970,8 +968,8 @@
       "aliases": "Republican Stadium (Chișinău)",
       "built": 1952,
       "yearDisplay": "1952",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2007,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -998,8 +996,8 @@
       "lat": 47.121389,
       "lng": 28.565,
       "location": "Moldova, Europe",
-      "condition": "Architectural structure in Moldova",
-      "summary": "Strășeni TV Mast — Architectural structure in Moldova.",
+      "condition": "Tallest architectural structures in Europe and the tallest in Moldova",
+      "summary": "Strășeni TV Mast — Tallest architectural structures in Europe and the tallest in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Strășeni_TV_Mast",
       "notability": 23
     },
@@ -1325,8 +1323,8 @@
       "lat": 47.217667,
       "lng": 28.091667,
       "location": "Moldova, Europe",
-      "condition": "Mountain",
-      "summary": "Bălănești Hill — Mountain in Moldova.",
+      "condition": "Highest point in Moldova",
+      "summary": "Bălănești Hill — Highest point in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bălănești_Hill",
       "notability": 58
     },
@@ -1572,8 +1570,8 @@
       "lat": 47.02259,
       "lng": 28.82808,
       "location": "Moldova, Europe",
-      "condition": "Museum",
-      "summary": "National Museum of History of Moldova — Museum in Moldova.",
+      "condition": "Museum in Central Chişinău, Moldova",
+      "summary": "National Museum of History of Moldova — Museum in Central Chişinău, Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_History_Museum_of_Moldova",
       "notability": 33
     },
@@ -1715,8 +1713,8 @@
       "lat": 47.0325,
       "lng": 28.856667,
       "location": "Moldova, Europe",
-      "condition": "Notable landmark",
-      "summary": "Manej Sport Arena — Notable landmark in Moldova.",
+      "condition": "Indoor arena in Chișinău, Moldova",
+      "summary": "Manej Sport Arena — Indoor arena in Chișinău, Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manej_Sport_Arena",
       "notability": 18
     },
@@ -1794,8 +1792,8 @@
       "lat": 47.0814,
       "lng": 29.1083,
       "location": "Moldova, Europe",
-      "condition": "Notable landmark",
-      "summary": "Stadionul CPSM — Notable landmark in Moldova.",
+      "condition": "Technical centre of the Moldovan Football Federation",
+      "summary": "Stadionul CPSM — Technical centre of the Moldovan Football Federation in Moldova.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stadionul_CPSM",
       "notability": 18
     },

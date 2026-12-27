@@ -210,14 +210,14 @@
       "era": "industrial",
       "lat": 21.65,
       "lng": 77.63,
-      "condition": "Human settlement in Madhya Pradesh, India",
+      "condition": "City and a Nagar Parishad in Betul district in the state of Madhya Pradesh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhainsdehi",
       "notability": 38,
       "themes": [
         "historic"
       ],
       "location": "Madhya Pradesh, Central India",
-      "summary": "Bhainsdehi — Human settlement in Madhya Pradesh, India."
+      "summary": "Bhainsdehi — City and a Nagar Parishad in Betul district in the state of Madhya Pradesh, India."
     },
     {
       "id": "madhya-pradesh-bharhut",
@@ -768,12 +768,12 @@
     {
       "id": "madhya-pradesh-taj-ul-masajid",
       "name": "Taj-ul-Masajid",
-      "built": 1871,
-      "yearDisplay": "1871",
+      "built": 1958,
+      "yearDisplay": "1887–1958",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "era": "industrial",
+      "era": "modern",
       "lat": 23.2629,
       "lng": 77.3928,
       "condition": "Mosque in Madhya Pradesh, India",

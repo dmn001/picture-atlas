@@ -77,8 +77,8 @@
       "lat": 19.6666,
       "lng": -71.8403,
       "location": "Haiti, North America",
-      "condition": "Cathedral",
-      "summary": "St. Joseph's Cathedral, Fort-Liberté — Cathedral in Haiti.",
+      "condition": "Religious building belonging to the Catholic Church",
+      "summary": "St. Joseph's Cathedral, Fort-Liberté — Religious building belonging to the Catholic Church in Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Joseph's_Cathedral,_Fort-Liberté",
       "notability": 21
     },
@@ -110,9 +110,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 18.554722,
       "lng": -72.328361,
@@ -130,9 +128,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 19.653833,
       "lng": -72.0575,
@@ -147,16 +143,16 @@
       "name": "Christopher Hotel",
       "built": 1850,
       "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2010,
+      "status": "gone",
       "category": "modern",
       "themes": [],
       "era": "industrial",
       "lat": 18.5391,
       "lng": -72.3121,
       "location": "Haiti, North America",
-      "condition": "Building",
-      "summary": "Christopher Hotel — Building in Haiti.",
+      "condition": "Hotel in Port-au-Prince, Haiti, victim of the 2010 Haiti earthquake",
+      "summary": "Christopher Hotel — Hotel in Port-au-Prince, Haiti, victim of the 2010 Haiti earthquake.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Christopher_Hotel",
       "notability": 28
     },
@@ -215,8 +211,8 @@
       "lat": 18.546667,
       "lng": -72.338611,
       "location": "Haiti, North America",
-      "condition": "Cathedral",
-      "summary": "Holy Trinity Cathedral, Port-au-Prince — Cathedral in Haiti.",
+      "condition": "Main Episcopal cathedral in Haiti until 2010",
+      "summary": "Holy Trinity Cathedral, Port-au-Prince — Main Episcopal cathedral in Haiti until 2010.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral,_Port-au-Prince",
       "notability": 26
     },
@@ -312,8 +308,8 @@
       "lat": 18.9,
       "lng": -72.039444,
       "location": "Haiti, North America",
-      "condition": "Gravity dam",
-      "summary": "Péligre Dam — Gravity dam in Haiti.",
+      "condition": "Dam in Centre, Haiti",
+      "summary": "Péligre Dam — Dam in Centre, Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Péligre_Dam",
       "notability": 29
     },
@@ -343,8 +339,8 @@
       "aliases": "Cathedral of Our Lady of the Assumption, Port-au-Prince",
       "built": 1914,
       "yearDisplay": "1884–1914",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2010,
+      "status": "gone",
       "category": "estate",
       "themes": [
         "historic"
@@ -390,8 +386,8 @@
       "lat": 18.54666,
       "lng": -72.34232,
       "location": "Haiti, North America",
-      "condition": "Library",
-      "summary": "National Library of Haiti — Library in Haiti.",
+      "condition": "Library in Port-au-Prince, Haiti",
+      "summary": "National Library of Haiti — Library in Port-au-Prince, Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Library_of_Haiti",
       "notability": 31
     },
@@ -408,7 +404,7 @@
       "lat": 18.527222,
       "lng": -72.297778,
       "location": "Haiti, North America",
-      "condition": "Hotel",
+      "condition": "Hotel in Haiti",
       "summary": "Hôtel Montana — Hotel in Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hôtel_Montana",
       "notability": 37
@@ -548,8 +544,8 @@
       "lat": 18.908333,
       "lng": -72.0,
       "location": "Haiti, North America",
-      "condition": "Lake",
-      "summary": "Lake Péligre — Lake in Haiti.",
+      "condition": "Second largest lake in Haiti",
+      "summary": "Lake Péligre — Second largest lake in Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Péligre",
       "notability": 33
     },
@@ -629,7 +625,7 @@
       "lat": 18.357,
       "lng": -72.259,
       "location": "Haiti, North America",
-      "condition": "Mountain",
+      "condition": "Mountain in Haiti",
       "summary": "Morne du Cibao — Mountain in Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Morne_du_Cibao",
       "notability": 16
@@ -828,8 +824,8 @@
       "lat": 18.5433,
       "lng": -72.3372,
       "location": "Haiti, North America",
-      "condition": "Places of historical and cultural works of Haiti",
-      "summary": "National Pantheon Museum of Haiti — Places of historical and cultural works of Haiti.",
+      "condition": "Historical museum and pantheon in Haiti",
+      "summary": "National Pantheon Museum of Haiti — Historical museum and pantheon in Haiti.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Musée_du_Panthéon_National_Haïtien",
       "notability": 35
     },

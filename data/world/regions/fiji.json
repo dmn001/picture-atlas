@@ -149,9 +149,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -17.856417,
       "lng": 177.3605,
@@ -169,9 +167,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -17.606111,
       "lng": 177.455,
@@ -249,14 +245,15 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "renaissance",
       "lat": -18.031111,
       "lng": 178.535556,
       "location": "Fiji, Oceania",
-      "condition": "Notable landmark",
-      "summary": "Ratu Cakobau Park — Notable landmark in Fiji.",
+      "condition": "Multi-use stadium located in Nausori, Fiji",
+      "summary": "Ratu Cakobau Park — Multi-use stadium located in Nausori, Fiji.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ratu_Cakobau_Park",
       "notability": 22
     },
@@ -512,7 +509,7 @@
       "lat": -16.616667,
       "lng": 179.4,
       "location": "Fiji, Oceania",
-      "condition": "Mountain",
+      "condition": "Mountain in Fiji",
       "summary": "Mount Nasorolevu — Mountain in Fiji.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Nasorolevu",
       "notability": 30

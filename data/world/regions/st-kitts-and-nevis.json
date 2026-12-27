@@ -85,8 +85,8 @@
       "name": "Château de la Montagne",
       "built": 1640,
       "yearDisplay": "1640s",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1689,
+      "status": "gone",
       "category": "castle",
       "themes": [
         "historic"

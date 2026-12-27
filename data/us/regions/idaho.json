@@ -77,8 +77,8 @@
       "lat": 43.0202,
       "lng": -112.635,
       "location": "Idaho, West",
-      "condition": "Historic site in Idaho. Former fort and trading post",
-      "summary": "Fort Hall — Historic site in Idaho. Former fort and trading post.",
+      "condition": "Fortification",
+      "summary": "Fort Hall — Fortification in Idaho.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Hall",
       "notability": 46
     },
@@ -115,8 +115,8 @@
       "lat": 42.7794,
       "lng": -112.8743,
       "location": "Idaho, West",
-      "condition": "Architectural structure in Power County, Idaho, United States",
-      "summary": "American Falls Dam — Architectural structure in Power County, Idaho, United States.",
+      "condition": "Concrete gravity-type dam in the western United States",
+      "summary": "American Falls Dam — Concrete gravity-type dam in the western United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/American_Falls_Dam",
       "notability": 31
     },
@@ -465,9 +465,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 43.2433,
       "lng": -116.379,
@@ -503,9 +501,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 43.615,
       "lng": -116.201,

@@ -139,8 +139,8 @@
       "lat": 40.517222,
       "lng": 19.4025,
       "location": "Albania, Europe",
-      "condition": "Historic site in Vlorë County , Albania",
-      "summary": "St. Mary's Monastery, Zvërnec — Historic site in Vlorë County , Albania.",
+      "condition": "13th-14th century church in Albania",
+      "summary": "St. Mary's Monastery, Zvërnec — 13th-14th century church in Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Mary's_Monastery,_Zvërnec",
       "notability": 35
     },
@@ -457,9 +457,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 42.067717,
       "lng": 19.514042,
@@ -750,8 +748,8 @@
       "lat": 41.323022,
       "lng": 19.821567,
       "location": "Albania, Europe",
-      "condition": "Building in Tirana",
-      "summary": "Pyramid of Tirana — Building in Tirana, Albania.",
+      "condition": "Structure and former museum located in Tirana, the capital of Albania",
+      "summary": "Pyramid of Tirana — Structure and former museum located in Tirana, the capital of Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pyramid_of_Tirana",
       "notability": 55
     },
@@ -973,8 +971,8 @@
       "lat": 40.708576,
       "lng": 19.944938,
       "location": "Albania, Europe",
-      "condition": "Albania",
-      "summary": "White Mosque — Albania.",
+      "condition": "Former mosque in Berat, Albania",
+      "summary": "White Mosque — Former mosque in Berat, Albania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/White_Mosque,_Berat",
       "notability": 35
     },

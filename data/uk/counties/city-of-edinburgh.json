@@ -302,8 +302,8 @@
       "lat": 55.9742,
       "lng": -3.17361,
       "location": "City of Edinburgh, Scotland",
-      "condition": "Architectural structure in City of Edinburgh, Scotland, UK",
-      "summary": "Cables Wynd House — Architectural structure in City of Edinburgh, Scotland, UK.",
+      "condition": "Nine-storey local authority housing block in Leith, Edinburgh",
+      "summary": "Cables Wynd House — Nine-storey local authority housing block in Leith, Edinburgh.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cables_Wynd_House",
       "notability": 33
     },
@@ -577,9 +577,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 55.9366,
       "lng": -3.15726,
@@ -616,6 +614,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "georgian",
@@ -673,9 +672,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 55.952222,
       "lng": -3.174722,
@@ -1229,6 +1226,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",

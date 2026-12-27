@@ -77,8 +77,8 @@
       "lat": 31.253928,
       "lng": 35.534183,
       "location": "Jordan, Asia",
-      "condition": "Human settlement",
-      "summary": "Bab edh-Dhra — Human settlement in Jordan.",
+      "condition": "Early Bronze Age city",
+      "summary": "Bab edh-Dhra — Early Bronze Age city in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bab_edh-Dhra",
       "notability": 44
     },
@@ -424,8 +424,8 @@
       "lat": 32.3325,
       "lng": 35.751667,
       "location": "Jordan, Asia",
-      "condition": "City",
-      "summary": "Ajloun — City in Jordan.",
+      "condition": "Capital town of the Ajloun Governorate, a hilly town in the north of Jordan",
+      "summary": "Ajloun — Capital town of the Ajloun Governorate, a hilly town in the north of Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ajloun",
       "notability": 69
     },
@@ -438,9 +438,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 31.949722,
       "lng": 35.934722,
@@ -627,8 +625,8 @@
       "lat": 31.237049,
       "lng": 35.868502,
       "location": "Jordan, Asia",
-      "condition": "Human settlement in Jordan",
-      "summary": "Betthorus — Human settlement in Jordan.",
+      "condition": "Roman legionary fortress on the Limes Arabicus",
+      "summary": "Betthorus — Roman legionary fortress on the Limes Arabicus, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Betthorus",
       "notability": 26
     },
@@ -721,9 +719,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 31.066595,
       "lng": 35.695396,
@@ -935,9 +931,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 32.227032,
       "lng": 35.619526,
@@ -1003,8 +997,8 @@
       "lat": 32.450001,
       "lng": 35.616669,
       "location": "Jordan, Asia",
-      "condition": "Human settlement in Jordan",
-      "summary": "Pella — Human settlement in Jordan.",
+      "condition": "Ancient city in Jordan",
+      "summary": "Pella — Ancient city in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pella,_Jordan",
       "notability": 61
     },
@@ -1056,15 +1050,13 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 32.033061,
       "lng": 35.730853,
       "location": "Jordan, Asia",
-      "condition": "Notable landmark",
-      "summary": "Prophet Jadur Shrine — Notable landmark in Jordan.",
+      "condition": "Supposed burial place of Gad, the brother of Joseph; mosque in Jordan",
+      "summary": "Prophet Jadur Shrine — Supposed burial place of Gad, the brother of Joseph; mosque in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prophet_Jadur_Shrine",
       "notability": 24
     },
@@ -1136,13 +1128,15 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "ancient",
       "lat": 31.9128,
       "lng": 35.7518,
       "location": "Jordan, Asia",
-      "condition": "Building in Iraq al-Amir, Jordan",
-      "summary": "Qasr al Abd — Building in Iraq al-Amir, Jordan.",
+      "condition": "Large Hellenistic palace from the first quarter of the second century BCE",
+      "summary": "Qasr al Abd — Large Hellenistic palace from the first quarter of the second century BCE in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qasr_al-Abd",
       "notability": 37
     },
@@ -1162,8 +1156,8 @@
       "lat": 31.9,
       "lng": 35.983333,
       "location": "Jordan, Asia",
-      "condition": "Human settlement",
-      "summary": "Rajib — Human settlement in Jordan.",
+      "condition": "Town in Greater Amman area with Cave of the Seven Sleepers",
+      "summary": "Rajib — Town in Greater Amman area with Cave of the Seven Sleepers in Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Al-Rajib",
       "notability": 31
     },
@@ -1383,9 +1377,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 32.0714,
       "lng": 35.7091,
@@ -1452,8 +1444,8 @@
       "lat": 32.326667,
       "lng": 36.369722,
       "location": "Jordan, Asia",
-      "condition": "UNESCO World Heritage Site · Human settlement in Jordan",
-      "summary": "Umm el-Jimal — UNESCO World Heritage Site · Human settlement in Jordan.",
+      "condition": "UNESCO World Heritage Site · Village in northern Jordan approximately 17 kilometers east of Mafraq",
+      "summary": "Umm el-Jimal — UNESCO World Heritage Site · Village in northern Jordan approximately 17 kilometers east of Mafraq.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Umm_el-Jimal",
       "notability": 77
     },
@@ -1532,8 +1524,8 @@
       "lat": 31.956111,
       "lng": 35.949444,
       "location": "Jordan, Asia",
-      "condition": "Building in Jordan",
-      "summary": "Raghadan Palace — Building in Jordan.",
+      "condition": "Crown palace in Amman, Jordan",
+      "summary": "Raghadan Palace — Crown palace in Amman, Jordan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Raghadan_Palace",
       "notability": 42
     },

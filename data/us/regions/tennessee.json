@@ -77,8 +77,8 @@
       "lat": 36.105556,
       "lng": -86.865,
       "location": "Tennessee, South",
-      "condition": "Human settlement in United States of America",
-      "summary": "Belle Meade Plantation — Human settlement in Tennessee, United States of America.",
+      "condition": "Historic house in Tennessee, United States",
+      "summary": "Belle Meade Plantation — Historic house in Tennessee, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Belle_Meade_Plantation",
       "notability": 41
     },
@@ -269,9 +269,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 36.1619,
       "lng": -86.7722,
@@ -310,9 +308,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "frontier",
       "lat": 36.157275,
       "lng": -86.784688,

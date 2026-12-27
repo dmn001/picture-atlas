@@ -62,8 +62,8 @@
     {
       "id": "extremadura-co-cathedral-of-saint-mary-major-of-m-rida",
       "name": "Co-cathedral of Saint Mary Major of Mérida",
-      "built": 1230,
-      "yearDisplay": "1230",
+      "built": 1239,
+      "yearDisplay": "1239–1579",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -91,14 +91,14 @@
       "era": "medieval",
       "lat": 38.878444,
       "lng": -6.969414,
-      "condition": "Cultural property in Badajoz, Extremadura, Spain",
+      "condition": "Catholic cathedral in Badajoz, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Badajoz_Cathedral",
       "notability": 49,
       "themes": [
         "historic"
       ],
       "location": "Extremadura, Central Spain",
-      "summary": "Badajoz Cathedral — Cultural property in Badajoz, Extremadura, Spain."
+      "summary": "Badajoz Cathedral — Catholic cathedral in Badajoz, Extremadura, Spain."
     },
     {
       "id": "extremadura-c-ceres-cathedral",
@@ -111,7 +111,7 @@
       "era": "medieval",
       "lat": 39.4747,
       "lng": -6.36998,
-      "condition": "Cultural property in Cáceres, Extremadura, Spain",
+      "condition": "Roman Catholic Co-cathedral in Cáceres, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cáceres_Co-cathedral",
       "notability": 35,
       "themes": [
@@ -119,7 +119,7 @@
       ],
       "aliases": "Cáceres Co-cathedral",
       "location": "Extremadura, Central Spain",
-      "summary": "Cáceres Cathedral — Cultural property in Cáceres, Extremadura, Spain."
+      "summary": "Cáceres Cathedral — Roman Catholic Co-cathedral in Cáceres, Extremadura, Spain."
     },
     {
       "id": "extremadura-catedral-de-santa-mar-a-de-la-asunci-n-de-coria",
@@ -132,7 +132,7 @@
       "era": "medieval",
       "lat": 39.982,
       "lng": -6.5371,
-      "condition": "Cultural property in Coria, Extremadura, Spain",
+      "condition": "Roman Catholic church in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Coria_Cathedral",
       "notability": 32,
       "themes": [
@@ -140,7 +140,7 @@
       ],
       "aliases": "Coria Cathedral",
       "location": "Extremadura, Central Spain",
-      "summary": "Catedral de Santa María de la Asunción de Coria — Cultural property in Coria, Extremadura, Spain."
+      "summary": "Catedral de Santa María de la Asunción de Coria — Roman Catholic church in Extremadura, Spain."
     },
     {
       "id": "extremadura-monastery-of-yuste",
@@ -193,14 +193,14 @@
       "era": "medieval",
       "lat": 38.883611,
       "lng": -6.968333,
-      "condition": "Cultural property in Badajoz, Extremadura, Spain",
+      "condition": "Citadel in Badajoz, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alcazaba_of_Badajoz",
       "notability": 42,
       "themes": [
         "historic"
       ],
       "location": "Extremadura, Central Spain",
-      "summary": "Alcazaba of Badajoz — Cultural property in Badajoz, Extremadura, Spain."
+      "summary": "Alcazaba of Badajoz — Citadel in Badajoz, Extremadura, Spain."
     },
     {
       "id": "extremadura-alcon-tar-bridge",
@@ -213,14 +213,14 @@
       "era": "ancient",
       "lat": 39.753838,
       "lng": -6.437345,
-      "condition": "Cultural property in Garrovillas de Alconétar, Extremadura, Spain",
+      "condition": "Roman segmental arch bridge in the Extremadura region, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Alconétar_Bridge",
       "notability": 43,
       "themes": [
         "historic"
       ],
       "location": "Extremadura, Central Spain",
-      "summary": "Alconétar Bridge — Cultural property in Garrovillas de Alconétar, Extremadura, Spain."
+      "summary": "Alconétar Bridge — Roman segmental arch bridge in the Extremadura region, Spain."
     },
     {
       "id": "extremadura-alc-ntara-bridge",
@@ -295,14 +295,14 @@
       "era": "medieval",
       "lat": 38.424126,
       "lng": -6.41674,
-      "condition": "Cultural property in Zafra, Extremadura, Spain",
+      "condition": "Gothic castle in Zafra, Badajoz, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Castle_of_Zafra_(Badajoz)",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Extremadura, Central Spain",
-      "summary": "Castle of Zafra — Cultural property in Zafra, Extremadura, Spain."
+      "summary": "Castle of Zafra — Gothic castle in Zafra, Badajoz, Extremadura, Spain."
     },
     {
       "id": "extremadura-dolmen-del-prado-de-l-cara",
@@ -315,14 +315,14 @@
       "era": "ancient",
       "lat": 39.049803,
       "lng": -6.420872,
-      "condition": "Cultural property in Mérida, Extremadura, Spain",
+      "condition": "Megalithic monument known as a passage tomb",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dolmen_del_prado_de_Lácara",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "Extremadura, Central Spain",
-      "summary": "Dolmen del prado de Lácara — Cultural property in Mérida, Extremadura, Spain."
+      "summary": "Dolmen del prado de Lácara — Megalithic monument known as a passage tomb in Extremadura."
     },
     {
       "id": "extremadura-el-turu-uelo",
@@ -618,14 +618,14 @@
       "era": "modern",
       "lat": 39.426111,
       "lng": -6.495,
-      "condition": "Cultural property in Malpartida de Cáceres, Extremadura, Spain",
+      "condition": "Natural monument in Malpartida de Cáceres, Extremadura, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Los_Barruecos",
       "notability": 32,
       "themes": [
         "nature"
       ],
       "location": "Extremadura, Central Spain",
-      "summary": "Los Barruecos — Cultural property in Malpartida de Cáceres, Extremadura, Spain."
+      "summary": "Los Barruecos — Natural monument in Malpartida de Cáceres, Extremadura, Spain."
     },
     {
       "id": "extremadura-estadio-nuevo-vivero",

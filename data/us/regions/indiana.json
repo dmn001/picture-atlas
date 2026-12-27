@@ -453,7 +453,6 @@
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -617,7 +616,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "frontier",
       "lat": 40.591389,
       "lng": -86.680278,
@@ -926,8 +927,8 @@
       "lat": 41.115556,
       "lng": -85.124444,
       "location": "Indiana, Midwest",
-      "condition": "Architectural structure",
-      "summary": "Allen County War Memorial Coliseum — Architectural structure in Indiana.",
+      "condition": "Multi-purpose arena in Fort Wayne, Indiana, U.S",
+      "summary": "Allen County War Memorial Coliseum — Multi-purpose arena in Fort Wayne, Indiana, U.S.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Allen_County_War_Memorial_Coliseum",
       "notability": 39
     },

@@ -126,8 +126,8 @@
     {
       "id": "south-africa-border-cave",
       "name": "Border Cave",
-      "built": 1934,
-      "yearDisplay": "1934",
+      "built": 1850,
+      "yearDisplay": "Historic",
       "ruinedYear": null,
       "status": "ruined",
       "category": "ancient",
@@ -160,24 +160,24 @@
       "lat": -33.393,
       "lng": 22.215,
       "location": "South Africa, Africa",
-      "condition": "Geographical object",
-      "summary": "Cango Caves — Geographical object in South Africa.",
+      "condition": "Limestone cave system in the Western Cape Province of South Africa",
+      "summary": "Cango Caves — Limestone cave system in the Western Cape Province of South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cango_Caves",
       "notability": 54
     },
     {
       "id": "south-africa-cape-floristic-region",
       "name": "Cape Floristic Region",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -34.166667,
       "lng": 18.375,
       "location": "South Africa, Africa",
@@ -330,16 +330,16 @@
     {
       "id": "south-africa-makhonjwa-mountains",
       "name": "Makhonjwa Mountains",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -33.4,
       "lng": 22.0,
       "location": "South Africa, Africa",
@@ -375,6 +375,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -450,16 +451,16 @@
     {
       "id": "south-africa-richtersveld",
       "name": "Richtersveld",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -28.6,
       "lng": 17.203889,
       "location": "South Africa, Africa",
@@ -505,8 +506,8 @@
       "lat": -29.522628,
       "lng": 31.085894,
       "location": "South Africa, Africa",
-      "condition": "Geographical object",
-      "summary": "Sibudu Cave — Geographical object in South Africa.",
+      "condition": "Rock shelter in KwaZulu-Natal, South Africa",
+      "summary": "Sibudu Cave — Rock shelter in KwaZulu-Natal, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sibudu_Cave",
       "notability": 44
     },
@@ -684,8 +685,8 @@
       "lat": -33.925278,
       "lng": 18.423889,
       "location": "South Africa, Africa",
-      "condition": "Building in Cape Town, South Africa",
-      "summary": "Cape Town City Hall — Building in Cape Town, South Africa.",
+      "condition": "Multi-use hall in Cape Town, South Africa",
+      "summary": "Cape Town City Hall — Multi-use hall in Cape Town, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cape_Town_City_Hall",
       "notability": 41
     },
@@ -984,8 +985,8 @@
       "lat": -34.0872,
       "lng": 18.3606,
       "location": "South Africa, Africa",
-      "condition": "Mountain",
-      "summary": "Chapman's Peak — Mountain in South Africa.",
+      "condition": "Mountain on the Cape Peninsula, South Africa",
+      "summary": "Chapman's Peak — Mountain on the Cape Peninsula, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chapman's_Peak",
       "notability": 42
     },
@@ -1004,8 +1005,8 @@
       "lat": -33.954753,
       "lng": 18.439264,
       "location": "South Africa, Africa",
-      "condition": "Mountain",
-      "summary": "Devil's Peak — Mountain in South Africa.",
+      "condition": "Mountain peak in Cape Town, South Africa",
+      "summary": "Devil's Peak — Mountain peak in Cape Town, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Devil's_Peak_(Cape_Town)",
       "notability": 42
     },
@@ -1024,8 +1025,8 @@
       "lat": -25.916667,
       "lng": 31.133333,
       "location": "South Africa, Africa",
-      "condition": "Mountain",
-      "summary": "Emlembe — Mountain in South Africa.",
+      "condition": "Highest mountain in the African country of Eswatini",
+      "summary": "Emlembe — Highest mountain in the African country of Eswatini.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Emlembe",
       "notability": 46
     },
@@ -1346,7 +1347,7 @@
       "lat": -29.117222,
       "lng": 26.208889,
       "location": "South Africa, Africa",
-      "condition": "Stadium",
+      "condition": "Stadium in South Africa",
       "summary": "Free State Stadium — Stadium in South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Free_State_Stadium",
       "notability": 81
@@ -1442,8 +1443,8 @@
       "lat": -34.068611,
       "lng": 18.432222,
       "location": "South Africa, Africa",
-      "condition": "Building in South Africa",
-      "summary": "Pollsmoor prison — Building in South Africa.",
+      "condition": "Facility in Cape Town, South Africa",
+      "summary": "Pollsmoor prison — Facility in Cape Town, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pollsmoor_Prison",
       "notability": 44
     },
@@ -1500,8 +1501,8 @@
       "lat": -33.961944,
       "lng": 18.516667,
       "location": "South Africa, Africa",
-      "condition": "Building in Africa",
-      "summary": "Athlone Stadium — Building in Africa, South Africa.",
+      "condition": "Stadium in Athlone on the Cape Flats in Cape Town, South Africa",
+      "summary": "Athlone Stadium — Stadium in Athlone on the Cape Flats in Cape Town, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Athlone_Stadium",
       "notability": 41
     },
@@ -1556,8 +1557,8 @@
       "lat": -33.765556,
       "lng": 18.9425,
       "location": "South Africa, Africa",
-      "condition": "Architectural structure",
-      "summary": "Afrikaans Language Monument — Architectural structure in South Africa.",
+      "condition": "Monument in Paarl, Western Cape, South Africa",
+      "summary": "Afrikaans Language Monument — Monument in Paarl, Western Cape, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Afrikaans_Language_Monument",
       "notability": 53
     },
@@ -1831,8 +1832,8 @@
       "lat": -25.578611,
       "lng": 27.160833,
       "location": "South Africa, Africa",
-      "condition": "Stadium",
-      "summary": "Royal Bafokeng Stadium — Stadium in South Africa.",
+      "condition": "Sports venue in Phokeng, South Africa",
+      "summary": "Royal Bafokeng Stadium — Sports venue in Phokeng, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Bafokeng_Stadium",
       "notability": 76
     },
@@ -1911,8 +1912,8 @@
       "lat": -25.461889,
       "lng": 30.929778,
       "location": "South Africa, Africa",
-      "condition": "Stadium",
-      "summary": "Mbombela Stadium — Stadium in South Africa.",
+      "condition": "Sports stadium in South Africa",
+      "summary": "Mbombela Stadium — Sports stadium in South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mbombela_Stadium",
       "notability": 78
     },
@@ -1991,8 +1992,8 @@
       "lat": -23.924689,
       "lng": 29.468765,
       "location": "South Africa, Africa",
-      "condition": "Stadium",
-      "summary": "Peter Mokaba Stadium — Stadium in South Africa.",
+      "condition": "Stadium in Polokwane, South Africa",
+      "summary": "Peter Mokaba Stadium — Stadium in Polokwane, South Africa.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peter_Mokaba_Stadium",
       "notability": 80
     },

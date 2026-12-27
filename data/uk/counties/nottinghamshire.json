@@ -637,6 +637,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",
@@ -718,6 +719,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",
@@ -737,7 +739,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "ancient",
       "lat": 53.3,
       "lng": -0.75,
@@ -1068,8 +1072,8 @@
       "lat": 53.2961,
       "lng": -1.14694,
       "location": "Nottinghamshire, England",
-      "condition": "Building in Britain",
-      "summary": "Worksop Manor — Building in Britain, Nottinghamshire.",
+      "condition": "18th-century country house in England",
+      "summary": "Worksop Manor — 18th-century country house in Nottinghamshire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Worksop_Manor",
       "notability": 45
     },

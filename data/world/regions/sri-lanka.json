@@ -318,8 +318,8 @@
       "lat": 6.918889,
       "lng": 79.854444,
       "location": "Sri Lanka, Asia",
-      "condition": "Building in Colombo, Sri Lanka",
-      "summary": "Altair — Building in Colombo, Sri Lanka.",
+      "condition": "Skyscraper in Colombo, Sri Lanka",
+      "summary": "Altair — Skyscraper in Colombo, Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Altair_(building)",
       "notability": 34
     },
@@ -368,16 +368,16 @@
     {
       "id": "sri-lanka-central-highlands-of-sri-lanka",
       "name": "Central Highlands of Sri Lanka",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 7.45245,
       "lng": 80.8021,
       "location": "Sri Lanka, Asia",
@@ -413,6 +413,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -513,7 +514,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 6.024556,
       "lng": 80.219361,
@@ -551,7 +554,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 6.981389,
       "lng": 79.872222,
@@ -657,8 +662,8 @@
       "lat": 8.5825,
       "lng": 81.245556,
       "location": "Sri Lanka, Asia",
-      "condition": "Temple",
-      "summary": "Koneswaram Temple — Temple in Sri Lanka.",
+      "condition": "Hindu temple in Sri Lanka",
+      "summary": "Koneswaram Temple — Hindu temple in Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Koneswaram_Temple",
       "notability": 45
     },
@@ -1079,8 +1084,8 @@
       "lat": 7.816667,
       "lng": 80.316667,
       "location": "Sri Lanka, Asia",
-      "condition": "Place in North Western Province, Sri Lanka",
-      "summary": "Yapahuwa — Place in North Western Province, Sri Lanka.",
+      "condition": "Ephemeral capitals of medieval Sri Lanka",
+      "summary": "Yapahuwa — Ephemeral capitals of medieval Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yapahuwa",
       "notability": 35
     },
@@ -1118,8 +1123,8 @@
         "attraction"
       ],
       "era": "industrial",
-      "lat": 6.91667,
-      "lng": 80.7667,
+      "lat": 6.92736,
+      "lng": 80.82006,
       "location": "Sri Lanka, Asia",
       "condition": "Botanical garden in Sri Lanka",
       "summary": "Hakgala Botanical Garden — Botanical garden in Sri Lanka.",
@@ -1181,8 +1186,8 @@
       "lat": 6.948056,
       "lng": 79.864444,
       "location": "Sri Lanka, Asia",
-      "condition": "Notable landmark",
-      "summary": "St. Lucia's Cathedral — Notable landmark in Sri Lanka.",
+      "condition": "Seat of the Archbishop of the Roman Catholic Archdiocese of Colombo in Sri Lanka",
+      "summary": "St. Lucia's Cathedral — Seat of the Archbishop of the Roman Catholic Archdiocese of Colombo in Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Lucia's_Cathedral",
       "notability": 35
     },
@@ -1199,8 +1204,8 @@
       "lat": 6.9385,
       "lng": 79.8518,
       "location": "Sri Lanka, Asia",
-      "condition": "Notable landmark",
-      "summary": "Jami Ul-Alfar Mosque — Notable landmark in Sri Lanka.",
+      "condition": "Mosque in Colombo, Sri Lanka and also known as the Red Mosque",
+      "summary": "Jami Ul-Alfar Mosque — Mosque in Colombo, Sri Lanka and also known as the Red Mosque.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jami_Ul-Alfar_Mosque",
       "notability": 44
     },
@@ -1336,8 +1341,8 @@
       "lat": 6.792222,
       "lng": 80.789444,
       "location": "Sri Lanka, Asia",
-      "condition": "Waterfall",
-      "summary": "Baker's Falls — Waterfall in Sri Lanka.",
+      "condition": "Famous waterfall in Horton Plains National Park in the Nuwara Eliya District of Sri Lanka",
+      "summary": "Baker's Falls — Famous waterfall in Horton Plains National Park in the Nuwara Eliya District of Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Baker's_Falls",
       "notability": 35
     },
@@ -1376,8 +1381,8 @@
       "lat": 6.929433,
       "lng": 79.854181,
       "location": "Sri Lanka, Asia",
-      "condition": "Lake",
-      "summary": "Beira Lake — Lake in Sri Lanka.",
+      "condition": "Man-made lake in the centre of the city of Colombo in Sri Lanka",
+      "summary": "Beira Lake — Man-made lake in the centre of the city of Colombo in Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Beira_Lake",
       "notability": 42
     },
@@ -1396,7 +1401,7 @@
       "lat": 6.9475,
       "lng": 80.830833,
       "location": "Sri Lanka, Asia",
-      "condition": "Waterfall",
+      "condition": "Waterfall in Sri Lanka",
       "summary": "Bomburu Ella — Waterfall in Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bomburu_Ella",
       "notability": 33
@@ -1416,7 +1421,7 @@
       "lat": 6.733282,
       "lng": 81.03147,
       "location": "Sri Lanka, Asia",
-      "condition": "Waterfall",
+      "condition": "Waterfall in Sri Lanka",
       "summary": "Diyaluma Falls — Waterfall in Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Diyaluma_Falls",
       "notability": 36
@@ -1436,8 +1441,8 @@
       "lat": 7.016667,
       "lng": 81.066667,
       "location": "Sri Lanka, Asia",
-      "condition": "Waterfall",
-      "summary": "Dunhinda Falls — Waterfall in Sri Lanka.",
+      "condition": "Waterfall located about from Badulla in the lower central hills of Sri Lanka",
+      "summary": "Dunhinda Falls — Waterfall located about from Badulla in the lower central hills of Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dunhinda_Falls",
       "notability": 33
     },
@@ -1536,8 +1541,8 @@
       "lat": 8.350594,
       "lng": 80.516945,
       "location": "Sri Lanka, Asia",
-      "condition": "Mountain",
-      "summary": "Mihintale — Mountain in Sri Lanka.",
+      "condition": "Mountain peak in Sri Lanka",
+      "summary": "Mihintale — Mountain peak in Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mihintale",
       "notability": 47
     },
@@ -1596,8 +1601,8 @@
       "lat": 7.067,
       "lng": 80.7,
       "location": "Sri Lanka, Asia",
-      "condition": "Waterfall",
-      "summary": "Ramboda Falls — Waterfall in Sri Lanka.",
+      "condition": "Tributary of Kothmale Oya",
+      "summary": "Ramboda Falls — Tributary of Kothmale Oya in Sri Lanka.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramboda_Falls",
       "notability": 34
     },

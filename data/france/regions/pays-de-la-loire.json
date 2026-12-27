@@ -71,7 +71,7 @@
       "era": "medieval",
       "lat": 47.1879,
       "lng": -0.280425,
-      "condition": "Building in Pays de la Loire, France",
+      "condition": "Motte and bailey castle in Doué-la-Fontaine, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Château_de_Doué-la-Fontaine",
       "notability": 37,
       "themes": [
@@ -79,7 +79,7 @@
       ],
       "aliases": "Château de Doué-la-Fontaine",
       "location": "Pays de la Loire, Western France",
-      "summary": "Motte castrale de Doué-la-Fontaine — Building in Pays de la Loire, France."
+      "summary": "Motte castrale de Doué-la-Fontaine — Motte and bailey castle in Doué-la-Fontaine, Pays de la Loire, France."
     },
     {
       "id": "pays-de-la-loire-solesmes-abbey",
@@ -260,7 +260,9 @@
       "condition": "Suspension bridge over the Maine River in Angers, Pays de la Loire, France",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Angers_Bridge",
       "notability": 35,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Pays de la Loire, Western France",
       "summary": "Angers Bridge — Suspension bridge over the Maine River in Angers, Pays de la Loire, France."
     },

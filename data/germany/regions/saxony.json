@@ -153,7 +153,7 @@
       "era": "renaissance",
       "lat": 51.3403,
       "lng": 12.3754,
-      "condition": "Building in Leipzig, Saxony, Germany",
+      "condition": "Town hall in Leipzig, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Leipzig)",
       "notability": 47,
       "themes": [
@@ -161,7 +161,7 @@
       ],
       "aliases": "Old Town Hall (Leipzig)",
       "location": "Saxony, Eastern Germany",
-      "summary": "Old City Hall — Building in Leipzig, Saxony, Germany."
+      "summary": "Old City Hall — Town hall in Leipzig, Saxony, Germany."
     },
     {
       "id": "saxony-gem-ldegalerie-alte-meister",
@@ -425,7 +425,7 @@
       "era": "renaissance",
       "lat": 51.059722,
       "lng": 13.7375,
-      "condition": "Building in Dresden, Saxony, Germany",
+      "condition": "Baroque building in Dresden, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Japanese_Palace",
       "notability": 39,
       "themes": [
@@ -433,7 +433,7 @@
       ],
       "aliases": "Japanese Palace",
       "location": "Saxony, Eastern Germany",
-      "summary": "Japanisches Palais — Building in Dresden, Saxony, Germany."
+      "summary": "Japanisches Palais — Baroque building in Dresden, Saxony, Germany."
     },
     {
       "id": "saxony-k-nigstein-fortress",

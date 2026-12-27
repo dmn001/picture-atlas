@@ -155,7 +155,9 @@
       "condition": "Bridge in Adana, southern Turkey",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stone_Bridge_(Adana)",
       "notability": 35,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "aliases": "Stone Bridge (Adana)",
       "location": "Adana, Mediterranean",
       "summary": "Taşköprü — Bridge in Adana, southern Turkey."

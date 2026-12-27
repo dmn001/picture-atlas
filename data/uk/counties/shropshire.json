@@ -978,8 +978,8 @@
       "name": "Tong Castle",
       "built": 1850,
       "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1954,
+      "status": "gone",
       "category": "castle",
       "themes": [
         "historic"
@@ -1099,8 +1099,8 @@
       "name": "Gay Meadow",
       "built": 1910,
       "yearDisplay": "1910",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2007,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"

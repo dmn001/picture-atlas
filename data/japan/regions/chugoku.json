@@ -301,8 +301,8 @@
       "lat": 34.40275,
       "lng": 132.459028,
       "location": "Chugoku, Southern Japan",
-      "condition": "Castle in Chugoku",
-      "summary": "Hiroshima Castle — Castle in Chugoku.",
+      "condition": "Fortress in Japan",
+      "summary": "Hiroshima Castle — Fortress in Chugoku, Japan.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hiroshima_Castle",
       "notability": 72
     },
@@ -757,7 +757,7 @@
       "era": "modern",
       "lat": 34.680714,
       "lng": 133.919494,
-      "condition": "Building in Kita-ku, Okayama Prefecture, Chugoku, Japan",
+      "condition": "Multi-purpose stadium in Okayama, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/JFE_Harenokuni_Stadium",
       "notability": 37,
       "themes": [
@@ -765,7 +765,7 @@
       ],
       "aliases": "JFE Harenokuni Stadium",
       "location": "Chugoku, Southern Japan",
-      "summary": "Kanko Stadium — Building in Kita-ku, Okayama Prefecture, Chugoku, Japan."
+      "summary": "Kanko Stadium — Multi-purpose stadium in Okayama, Chugoku, Japan."
     },
     {
       "id": "chugoku-children-s-peace-monument",
@@ -892,14 +892,14 @@
       "era": "modern",
       "lat": 34.399444,
       "lng": 132.455278,
-      "condition": "Architectural structure in Chugoku, Japan",
+      "condition": "Indoor arena located in Hiroshima, Japan",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hiroshima_Prefectural_Sports_Center",
       "notability": 34,
       "themes": [
         "attraction"
       ],
       "location": "Chugoku, Southern Japan",
-      "summary": "Hiroshima Prefectural Sports Center — Architectural structure in Chugoku, Japan."
+      "summary": "Hiroshima Prefectural Sports Center — Indoor arena located in Hiroshima, Chugoku, Japan."
     },
     {
       "id": "chugoku-tatara-bridge",

@@ -239,8 +239,8 @@
       "lat": 43.857923,
       "lng": 18.412789,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mosque",
-      "summary": "Ali Pasha's Mosque — Mosque in Bosnia and Herzegovina.",
+      "condition": "Mosque in Sarajevo, Bosnia and Herzegovina",
+      "summary": "Ali Pasha's Mosque — Mosque in Sarajevo, Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ali_Pasha_Mosque_(Sarajevo)",
       "notability": 50
     },
@@ -340,8 +340,8 @@
       "lat": 44.769944,
       "lng": 17.181778,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mosque",
-      "summary": "Arnaudija Mosque — Mosque in Bosnia and Herzegovina.",
+      "condition": "Mosque in Banja Luka, Bosnia and Herzegovina",
+      "summary": "Arnaudija Mosque — Mosque in Banja Luka, Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arnaudija_Mosque",
       "notability": 43
     },
@@ -555,9 +555,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 43.84635,
       "lng": 18.360833,
@@ -881,8 +879,8 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": 44.923333,
-      "lng": 16.873889,
+      "lat": 44.93394,
+      "lng": 16.80411,
       "location": "Bosnia and Herz., Europe",
       "condition": "Prisoners camp",
       "summary": "Trnopolje camp — Prisoners camp in Bosnia and Herzegovina.",
@@ -1030,8 +1028,8 @@
       "lat": 43.856412,
       "lng": 18.425109,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Architectural structure",
-      "summary": "Sarajevo Synagogue — Architectural structure in Bosnia and Herzegovina.",
+      "condition": "Orthodox synagogue in Sarajevo, Bosnia and Herzegovina",
+      "summary": "Sarajevo Synagogue — Orthodox synagogue in Sarajevo, Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarajevo_Synagogue",
       "notability": 51
     },
@@ -1352,7 +1350,7 @@
       "lat": 43.534806,
       "lng": 17.904303,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Bosnia and Herzegovina",
       "summary": "Prenj — Mountain in Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Prenj",
       "notability": 38
@@ -1413,8 +1411,8 @@
       "lat": 43.589722,
       "lng": 18.355556,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mountain",
-      "summary": "Treskavica — Mountain in Bosnia and Herzegovina.",
+      "condition": "Mountain range in Bosnia and Herzegovina",
+      "summary": "Treskavica — Mountain range in Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Treskavica",
       "notability": 45
     },
@@ -1474,7 +1472,7 @@
       "lat": 44.2925,
       "lng": 17.6362,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Bosnia and Herzegovina",
       "summary": "Vlašić — Mountain in Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vlašić_(Bosnia_and_Herzegovina)",
       "notability": 44
@@ -1514,8 +1512,8 @@
       "lat": 43.4225,
       "lng": 18.487778,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mountain",
-      "summary": "Zelengora — Mountain in Bosnia and Herzegovina.",
+      "condition": "Mountain range in Bosnia and Herzegovina",
+      "summary": "Zelengora — Mountain range in Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zelengora",
       "notability": 46
     },
@@ -1534,8 +1532,8 @@
       "lat": 44.310683,
       "lng": 19.139383,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Lake",
-      "summary": "Zvornik Lake — Lake in Bosnia and Herzegovina.",
+      "condition": "Artificial lake located on the border of Bosnia and Herzegovina and Serbia",
+      "summary": "Zvornik Lake — Artificial lake located on the border of Bosnia and Herzegovina and Serbia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zvornik_Lake",
       "notability": 36
     },
@@ -1554,7 +1552,7 @@
       "lat": 43.616667,
       "lng": 17.616667,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Bosnia and Herzegovina",
       "summary": "Čvrsnica — Mountain in Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Čvrsnica",
       "notability": 45
@@ -1932,8 +1930,8 @@
       "lat": 43.839722,
       "lng": 18.343333,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Mosque",
-      "summary": "King Fahd Mosque — Mosque in Bosnia and Herzegovina.",
+      "condition": "Mosque in Sarajevo, Bosnia and Herzegovina",
+      "summary": "King Fahd Mosque — Mosque in Sarajevo, Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)",
       "notability": 39
     },
@@ -1991,8 +1989,8 @@
       "lat": 43.860556,
       "lng": 18.4025,
       "location": "Bosnia and Herz., Europe",
-      "condition": "Architectural structure",
-      "summary": "Avaz Twist Tower — Architectural structure in Bosnia and Herzegovina.",
+      "condition": "Skyscraper in Sarajevo, Bosnia and Herzegovina",
+      "summary": "Avaz Twist Tower — Skyscraper in Sarajevo, Bosnia and Herzegovina.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Avaz_Twist_Tower",
       "notability": 59
     },

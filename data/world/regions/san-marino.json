@@ -262,8 +262,8 @@
       "lat": 43.928333,
       "lng": 12.452222,
       "location": "San Marino, Europe",
-      "condition": "Mountain",
-      "summary": "Monte Titano — Mountain in San Marino.",
+      "condition": "Highest mountain in San Marino",
+      "summary": "Monte Titano — Highest mountain in San Marino.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monte_Titano",
       "notability": 88
     },
@@ -298,8 +298,8 @@
       "lat": 43.942,
       "lng": 12.4583,
       "location": "San Marino, Europe",
-      "condition": "Church",
-      "summary": "Monastero di Santa Chiara — Church in San Marino.",
+      "condition": "Monastery in San Marino",
+      "summary": "Monastero di Santa Chiara — Monastery in San Marino.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Monastero_di_Santa_Chiara",
       "notability": 18
     },

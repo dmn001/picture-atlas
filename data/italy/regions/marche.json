@@ -91,14 +91,14 @@
       "era": "medieval",
       "lat": 43.942778,
       "lng": 12.774444,
-      "condition": "Building in Gradara, Marche, Italy",
+      "condition": "Medieval fortress in Gradara, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gradara_Castle",
       "notability": 37,
       "themes": [
         "historic"
       ],
       "location": "Marche, Central Italy",
-      "summary": "Gradara Castle — Building in Gradara, Marche, Italy."
+      "summary": "Gradara Castle — Medieval fortress in Gradara, Marche, Italy."
     },
     {
       "id": "marche-san-catervo",
@@ -111,7 +111,7 @@
       "era": "medieval",
       "lat": 43.2096,
       "lng": 13.28719,
-      "condition": "Building in Tolentino, Marche, Italy",
+      "condition": "Roman Catholic church located in Tolentino, Province of Macerata, Marche",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/San_Catervo,_Tolentino",
       "notability": 30,
       "themes": [
@@ -119,7 +119,7 @@
       ],
       "aliases": "San Catervo, Tolentino",
       "location": "Marche, Central Italy",
-      "summary": "San Catervo — Building in Tolentino, Marche, Italy."
+      "summary": "San Catervo — Roman Catholic church located in Tolentino, Province of Macerata, Marche."
     },
     {
       "id": "marche-fermo-cathedral",
@@ -173,7 +173,7 @@
       "era": "medieval",
       "lat": 43.724235,
       "lng": 12.635989,
-      "condition": "Building in Urbino, Marche, Italy",
+      "condition": "Renaissance building in Urbino, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ducal_Palace,_Urbino",
       "notability": 58,
       "themes": [
@@ -181,7 +181,7 @@
       ],
       "aliases": "Ducal Palace, Urbino",
       "location": "Marche, Central Italy",
-      "summary": "Palazzo Ducale — Building in Urbino, Marche, Italy."
+      "summary": "Palazzo Ducale — Renaissance building in Urbino, Marche, Italy."
     },
     {
       "id": "marche-cathedral-of-urbino",
@@ -317,14 +317,14 @@
       "era": "renaissance",
       "lat": 43.910118,
       "lng": 12.912099,
-      "condition": "Building in Pesaro, Marche, Italy",
+      "condition": "Renaissance-style palace in the city center of Pesaro, region of the Marche, Italy",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ducal_Palace_of_Pesaro",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Marche, Central Italy",
-      "summary": "Ducal Palace of Pesaro — Building in Pesaro, Marche, Italy."
+      "summary": "Ducal Palace of Pesaro — Renaissance-style palace in the city center of Pesaro, region of the Marche, Italy."
     },
     {
       "id": "marche-monastery-of-fonte-avellana",
@@ -418,7 +418,7 @@
       "era": "ancient",
       "lat": 43.4141,
       "lng": 13.67118,
-      "condition": "Human settlement in Porto Recanati, Province of Macerata, Marche, Italy",
+      "condition": "Ancient Roman coastal community",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Potentia_(ancient_city)",
       "notability": 32,
       "themes": [
@@ -426,7 +426,7 @@
         "attraction"
       ],
       "location": "Marche, Central Italy",
-      "summary": "Potentia — Human settlement in Porto Recanati, Province of Macerata, Marche, Italy."
+      "summary": "Potentia — Ancient Roman coastal community in Marche."
     },
     {
       "id": "marche-ricina",
@@ -481,14 +481,14 @@
       "era": "industrial",
       "lat": 43.41846,
       "lng": 12.85235,
-      "condition": "Human settlement in Marche, Italy",
+      "condition": "Ancient Roman town",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sentinum",
       "notability": 45,
       "themes": [
         "historic"
       ],
       "location": "Marche, Central Italy",
-      "summary": "Sentinum — Human settlement in Marche, Italy."
+      "summary": "Sentinum — Ancient Roman town in Marche."
     },
     {
       "id": "marche-teatro-dell-aquila",

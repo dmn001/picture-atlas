@@ -611,16 +611,16 @@
       "id": "outer-hebrides-eilean-siar-st-kilda",
       "name": "St Kilda",
       "aliases": "St Kilda, Scotland",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "victorian",
+      "era": "modern",
       "lat": 57.815,
       "lng": -8.5875,
       "location": "Outer Hebrides (Eilean Siar), Scotland",

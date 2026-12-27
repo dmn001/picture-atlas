@@ -299,8 +299,8 @@
       "lat": 42.453472,
       "lng": 18.555056,
       "location": "Montenegro, Europe",
-      "condition": "Monastery",
-      "summary": "Savina monastery — Monastery in Montenegro.",
+      "condition": "Serbian Orthodox monastery in Herceg Novi, Montenegro",
+      "summary": "Savina monastery — Serbian Orthodox monastery in Herceg Novi, Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Savina_Monastery_(Montenegro)",
       "notability": 31
     },
@@ -360,8 +360,8 @@
       "lat": 43.11,
       "lng": 18.818611,
       "location": "Montenegro, Europe",
-      "condition": "Monastery",
-      "summary": "Piva Monastery — Monastery in Montenegro.",
+      "condition": "Serbian Orthodox monastery near Plužine, Montenegro",
+      "summary": "Piva Monastery — Serbian Orthodox monastery near Plužine, Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Piva_Monastery",
       "notability": 31
     },
@@ -441,8 +441,8 @@
       "lat": 42.387778,
       "lng": 18.921667,
       "location": "Montenegro, Europe",
-      "condition": "Monastery",
-      "summary": "Cetinje Monastery — Monastery in Montenegro.",
+      "condition": "Serbian Orthodox monastery in Cetinje, Montenegro",
+      "summary": "Cetinje Monastery — Serbian Orthodox monastery in Cetinje, Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cetinje_Monastery",
       "notability": 42
     },
@@ -536,7 +536,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 42.731111,
       "lng": 18.960278,
@@ -662,8 +664,8 @@
       "lat": 42.441262,
       "lng": 19.262804,
       "location": "Montenegro, Europe",
-      "condition": "Square",
-      "summary": "Independence Square, Podgorica — Square in Montenegro.",
+      "condition": "Square in Podgorica, Montenegro",
+      "summary": "Independence Square, Podgorica — Square in Podgorica, Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Independence_Square_(Podgorica)",
       "notability": 29
     },
@@ -701,8 +703,8 @@
       "lat": 42.1006,
       "lng": 19.0911,
       "location": "Montenegro, Europe",
-      "condition": "Building in Bar, Montenegro",
-      "summary": "King Nicola's Palace in Bar — Building in Bar, Montenegro.",
+      "condition": "Former royal summer residence in Bar, Montenegro, owned by the Petrović-Njegoš dynasty",
+      "summary": "King Nicola's Palace in Bar — Former royal summer residence in Bar, Montenegro, owned by the Petrović-Njegoš dynasty.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bar_Royal_Palace",
       "notability": 27
     },
@@ -1040,8 +1042,8 @@
       "lat": 42.3875,
       "lng": 18.9244,
       "location": "Montenegro, Europe",
-      "condition": "Building in Cetinje, Montenegro",
-      "summary": "King Nikola's Palace — Building in Cetinje, Montenegro.",
+      "condition": "Departments in the National Museum of Montenegro",
+      "summary": "King Nikola's Palace — Departments in the National Museum of Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cetinje_Royal_Palace",
       "notability": 41
     },
@@ -1080,8 +1082,8 @@
       "lat": 42.43795,
       "lng": 19.2503,
       "location": "Montenegro, Europe",
-      "condition": "Building in Montenegro",
-      "summary": "Podgorica Royal Palace — Building in Montenegro.",
+      "condition": "Royal residence in Podgorica, Montenegro",
+      "summary": "Podgorica Royal Palace — Royal residence in Podgorica, Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Podgorica_Royal_Palace",
       "notability": 31
     },
@@ -1159,8 +1161,8 @@
       "lat": 42.769444,
       "lng": 18.951667,
       "location": "Montenegro, Europe",
-      "condition": "Building in Montenegro",
-      "summary": "Nikšić Royal Palace — Building in Montenegro.",
+      "condition": "Former royal residence in Nikšić, Montenegro",
+      "summary": "Nikšić Royal Palace — Former royal residence in Nikšić, Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nikšić_Royal_Palace",
       "notability": 23
     },
@@ -1295,8 +1297,8 @@
       "lat": 43.2325,
       "lng": 18.793056,
       "location": "Montenegro, Europe",
-      "condition": "Notable landmark",
-      "summary": "Bioč — Notable landmark in Montenegro.",
+      "condition": "Mountain in Montenegro",
+      "summary": "Bioč — Mountain in Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bioč",
       "notability": 28
     },
@@ -1415,7 +1417,7 @@
       "lat": 42.625,
       "lng": 19.88,
       "location": "Montenegro, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Montenegro",
       "summary": "Lake Visitor — Lake in Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Visitor",
       "notability": 24
@@ -1655,7 +1657,7 @@
       "lat": 42.597889,
       "lng": 18.5439,
       "location": "Montenegro, Europe",
-      "condition": "Mountain",
+      "condition": "Mountain in Montenegro",
       "summary": "Velika Jastrebica — Mountain in Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Velika_Jastrebica",
       "notability": 21
@@ -1737,8 +1739,8 @@
       "lat": 42.569722,
       "lng": 18.543333,
       "location": "Montenegro, Europe",
-      "condition": "Mountain",
-      "summary": "Zubački kabao — Mountain in Montenegro.",
+      "condition": "Mountain peak on the border of Bosnia and Herzegovina and Montenegro",
+      "summary": "Zubački kabao — Mountain peak on the border of Bosnia and Herzegovina and Montenegro.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Veliki_Kabao",
       "notability": 23
     },

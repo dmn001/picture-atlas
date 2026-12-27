@@ -210,9 +210,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 18.459847,
       "lng": -69.930805,
@@ -259,8 +257,8 @@
       "lat": 18.473,
       "lng": -69.883,
       "location": "Dominican Rep., North America",
-      "condition": "UNESCO World Heritage Site · Place in Distrito Nacional, Dominican Republic",
-      "summary": "Colonial City of Santo Domingo — UNESCO World Heritage Site · Place in Distrito Nacional, Dominican Republic.",
+      "condition": "UNESCO World Heritage Site · Historic district in Dominican Republic",
+      "summary": "Colonial City of Santo Domingo — UNESCO World Heritage Site · Historic district in Dominican Republic.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ciudad_Colonial_(Santo_Domingo)",
       "notability": 77
     },
@@ -300,8 +298,8 @@
       "lat": 19.282427,
       "lng": -70.244652,
       "location": "Dominican Rep., North America",
-      "condition": "Notable landmark",
-      "summary": "Estadio Julian Javier — Notable landmark in the Dominican Republic.",
+      "condition": "Multi-use stadium in San Francisco de Macorís, Dominican Republic",
+      "summary": "Estadio Julian Javier — Multi-use stadium in San Francisco de Macorís, Dominican Republic.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Estadio_Julian_Javier",
       "notability": 27
     },
@@ -409,9 +407,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 19.223889,
       "lng": -70.532778,
@@ -502,9 +498,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 18.474167,
       "lng": -69.897778,

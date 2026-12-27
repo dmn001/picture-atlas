@@ -70,12 +70,10 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
-      "lat": 4.02404,
-      "lng": 18.0713,
+      "lat": 4.04402,
+      "lng": 18.12262,
       "location": "Central African Rep., Africa",
       "condition": "Building in Central African Republic",
       "summary": "Berengo's Palace — Building in Central African Republic.",
@@ -97,8 +95,8 @@
       "lat": 4.7464,
       "lng": 22.8097,
       "location": "Central African Rep., Africa",
-      "condition": "Building in Central African Republic",
-      "summary": "St. Peter Claver Cathedral, Bangassou — Building in Central African Republic.",
+      "condition": "Religious building belonging to the Catholic Church",
+      "summary": "St. Peter Claver Cathedral, Bangassou — Religious building belonging to the Catholic Church in the Central African Republic.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Peter_Claver_Cathedral,_Bangassou",
       "notability": 17
     },
@@ -153,8 +151,8 @@
       "lat": 4.36667,
       "lng": 18.5833,
       "location": "Central African Rep., Africa",
-      "condition": "Building in Central African Republic",
-      "summary": "Ngaragba Central Prison — Building in Central African Republic.",
+      "condition": "Prison in Bangui, Central African Republic",
+      "summary": "Ngaragba Central Prison — Prison in Bangui, Central African Republic.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ngaragba_Central_Prison",
       "notability": 27
     },
@@ -354,8 +352,8 @@
       "lat": 4.374417,
       "lng": 18.564389,
       "location": "Central African Rep., Africa",
-      "condition": "Building in Central African Republic",
-      "summary": "Barthélemy Boganda Stadium — Building in Central African Republic.",
+      "condition": "Stadium in Bangui, Central African Republic",
+      "summary": "Barthélemy Boganda Stadium — Stadium in Bangui, Central African Republic.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Barthélemy_Boganda_Stadium",
       "notability": 36
     },

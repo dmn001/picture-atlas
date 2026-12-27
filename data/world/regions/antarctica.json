@@ -708,8 +708,8 @@
       "lat": -64.466667,
       "lng": -57.2,
       "location": "Antarctica",
-      "condition": "Island",
-      "summary": "Snow Hill Island — Island in Antarctica.",
+      "condition": "Island of Antarctica",
+      "summary": "Snow Hill Island — Island of Antarctica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Snow_Hill_Island",
       "notability": 58
     },
@@ -1071,7 +1071,7 @@
       "lat": -64.85,
       "lng": -62.9,
       "location": "Antarctica",
-      "condition": "Bay",
+      "condition": "Bay in Antarctica",
       "summary": "Paradise Harbor — Bay in Antarctica.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Paradise_Harbour",
       "notability": 39

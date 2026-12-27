@@ -210,7 +210,7 @@
       "built": 1949,
       "yearDisplay": "1949",
       "ruinedYear": null,
-      "status": "standing",
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -313,7 +313,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "colonial",
       "lat": 39.566583,
       "lng": -95.114722,

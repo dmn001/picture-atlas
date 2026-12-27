@@ -93,7 +93,9 @@
       "condition": "Canadian federal corrections facility located in the village of Dorchester, New Brunswick in Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dorchester_Penitentiary",
       "notability": 34,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "New Brunswick, Atlantic Canada",
       "summary": "Dorchester Penitentiary — Canadian federal corrections facility located in the village of Dorchester, New Brunswick in Canada."
     },
@@ -126,14 +128,14 @@
       "era": "industrial",
       "lat": 45.9593,
       "lng": -66.6361,
-      "condition": "Building in Fredericton, New Brunswick, Canada",
+      "condition": "Seat of the Legislative Assembly of New Brunswick",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/New_Brunswick_Legislative_Building",
       "notability": 32,
       "themes": [
         "historic"
       ],
       "location": "New Brunswick, Atlantic Canada",
-      "summary": "New Brunswick Legislative Building — Building in Fredericton, New Brunswick, Canada."
+      "summary": "New Brunswick Legislative Building — Seat of the Legislative Assembly of New Brunswick."
     },
     {
       "id": "new-brunswick-the-algonquin-resort",
@@ -328,14 +330,14 @@
       "era": "modern",
       "lat": 46.096243,
       "lng": -64.828905,
-      "condition": "Architectural structure in New Brunswick, Canada",
+      "condition": "Event venue in Moncton, New Brunswick, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Moncton_Coliseum",
       "notability": 32,
       "themes": [
         "attraction"
       ],
       "location": "New Brunswick, Atlantic Canada",
-      "summary": "Moncton Coliseum — Architectural structure in New Brunswick, Canada."
+      "summary": "Moncton Coliseum — Event venue in Moncton, New Brunswick, Canada."
     },
     {
       "id": "new-brunswick-td-station",

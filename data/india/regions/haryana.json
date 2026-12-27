@@ -2,7 +2,7 @@
   "slug": "haryana",
   "name": "Haryana",
   "nation": "North India",
-  "tagline": "North India · 27 Notable Landmarks",
+  "tagline": "North India · 26 Notable Landmarks",
   "bbox": [
     74.4594,
     27.6704,
@@ -19,86 +19,6 @@
     "bearing": 0
   },
   "landmarks": [
-    {
-      "id": "haryana-kabuli-bagh-mosque-with-enclosure-wall",
-      "name": "Kabuli Bagh Mosque with enclosure wall",
-      "built": 1527,
-      "yearDisplay": "1527",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "renaissance",
-      "lat": 29.396033,
-      "lng": 76.989366,
-      "condition": "Mosque in Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabuli_Bagh_Mosque",
-      "notability": 38,
-      "themes": [
-        "historic"
-      ],
-      "location": "Haryana, North India",
-      "summary": "Kabuli Bagh Mosque with enclosure wall — Mosque in Haryana, India."
-    },
-    {
-      "id": "haryana-agroha-dham",
-      "name": "Agroha Dham",
-      "built": 1984,
-      "yearDisplay": "1984",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "modern",
-      "lat": 29.554444,
-      "lng": 75.999722,
-      "condition": "Temple complex dedicated to Agrasena in Agroha, Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Agroha_Dham",
-      "notability": 30,
-      "themes": [
-        "historic"
-      ],
-      "location": "Haryana, North India",
-      "summary": "Agroha Dham — Temple complex dedicated to Agrasena in Agroha, Haryana, India."
-    },
-    {
-      "id": "haryana-asigarh-fort",
-      "name": "Asigarh Fort",
-      "built": 1050,
-      "yearDisplay": "11th century",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 29.105483,
-      "lng": 75.9632,
-      "condition": "Building in Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asigarh_Fort",
-      "notability": 40,
-      "themes": [
-        "historic"
-      ],
-      "location": "Haryana, North India",
-      "summary": "Asigarh Fort — Building in Haryana, India."
-    },
-    {
-      "id": "haryana-banawali",
-      "name": "Banawali",
-      "built": 1850,
-      "yearDisplay": "Historic",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "industrial",
-      "lat": 29.545556,
-      "lng": 75.2975,
-      "condition": "Human settlement in Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banawali",
-      "notability": 38,
-      "themes": [
-        "historic"
-      ],
-      "location": "Haryana, North India",
-      "summary": "Banawali — Human settlement in Haryana, India."
-    },
     {
       "id": "haryana-bhirrana",
       "name": "Bhirrana",
@@ -120,6 +40,46 @@
       "summary": "Bhirrana — Village in Fatehabad District, in Haryana, India."
     },
     {
+      "id": "haryana-rakhigarhi",
+      "name": "Rakhigarhi",
+      "built": -3500,
+      "yearDisplay": "c. 3500 BC",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "ancient",
+      "lat": 29.17,
+      "lng": 76.07,
+      "condition": "Largest Indus valley civilization site in Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rakhigarhi",
+      "notability": 60,
+      "themes": [
+        "historic"
+      ],
+      "location": "Haryana, North India",
+      "summary": "Rakhigarhi — Largest Indus valley civilization site in Haryana, India."
+    },
+    {
+      "id": "haryana-asigarh-fort",
+      "name": "Asigarh Fort",
+      "built": 1050,
+      "yearDisplay": "11th century",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 29.105483,
+      "lng": 75.9632,
+      "condition": "Fort in Hayana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Asigarh_Fort",
+      "notability": 40,
+      "themes": [
+        "historic"
+      ],
+      "location": "Haryana, North India",
+      "summary": "Asigarh Fort — Fort in Hayana, Haryana, India."
+    },
+    {
       "id": "haryana-firoz-shah-palace-complex",
       "name": "Firoz Shah palace complex",
       "built": 1354,
@@ -130,14 +90,94 @@
       "era": "medieval",
       "lat": 29.166911,
       "lng": 75.72029,
-      "condition": "Building in Haryana, India",
+      "condition": "Archaeological site in India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Firoz_Shah_palace_complex",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Haryana, North India",
-      "summary": "Firoz Shah palace complex — Building in Haryana, India."
+      "summary": "Firoz Shah palace complex — Archaeological site in Haryana, India."
+    },
+    {
+      "id": "haryana-khwaja-khizr-tomb",
+      "name": "Khwaja Khizr Tomb",
+      "built": 1522,
+      "yearDisplay": "1522",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "era": "renaissance",
+      "lat": 29.006783,
+      "lng": 77.014083,
+      "condition": "Historical monument in Sonipat, NCR, Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khwaja_Khizr_Tomb",
+      "notability": 34,
+      "themes": [
+        "historic"
+      ],
+      "location": "Haryana, North India",
+      "summary": "Khwaja Khizr Tomb — Historical monument in Sonipat, NCR, Haryana, India."
+    },
+    {
+      "id": "haryana-kabuli-bagh-mosque-with-enclosure-wall",
+      "name": "Kabuli Bagh Mosque with enclosure wall",
+      "built": 1527,
+      "yearDisplay": "1527",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 29.396033,
+      "lng": 76.989366,
+      "condition": "Mosque in Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Kabuli_Bagh_Mosque",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Haryana, North India",
+      "summary": "Kabuli Bagh Mosque with enclosure wall — Mosque in Haryana, India."
+    },
+    {
+      "id": "haryana-mata-mansa-devi-mandir",
+      "name": "Mata Mansa Devi Mandir",
+      "built": 1815,
+      "yearDisplay": "1811–1815",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "industrial",
+      "lat": 30.765278,
+      "lng": 76.826944,
+      "condition": "Hindu temple in Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir",
+      "notability": 33,
+      "themes": [
+        "historic"
+      ],
+      "location": "Haryana, North India",
+      "summary": "Mata Mansa Devi Mandir — Hindu temple in Haryana, India."
+    },
+    {
+      "id": "haryana-banawali",
+      "name": "Banawali",
+      "built": 1850,
+      "yearDisplay": "Historic",
+      "ruinedYear": null,
+      "status": "ruined",
+      "category": "ancient",
+      "era": "industrial",
+      "lat": 29.545556,
+      "lng": 75.2975,
+      "condition": "Archaeological site in Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Banawali",
+      "notability": 38,
+      "themes": [
+        "historic"
+      ],
+      "location": "Haryana, North India",
+      "summary": "Banawali — Archaeological site in Haryana, India."
     },
     {
       "id": "haryana-ibrahim-lodi-s-tomb",
@@ -191,110 +231,14 @@
       "era": "industrial",
       "lat": 29.961,
       "lng": 76.769,
-      "condition": "Building in Haryana, India",
+      "condition": "Hindu pilgrimage site in India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jyotisar",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Haryana, North India",
-      "summary": "Jyotisar — Building in Haryana, India."
-    },
-    {
-      "id": "haryana-khwaja-khizr-tomb",
-      "name": "Khwaja Khizr Tomb",
-      "built": 1522,
-      "yearDisplay": "1522",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "era": "renaissance",
-      "lat": 29.006783,
-      "lng": 77.014083,
-      "condition": "Historical monument in Sonipat, NCR, Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Khwaja_Khizr_Tomb",
-      "notability": 34,
-      "themes": [
-        "historic"
-      ],
-      "location": "Haryana, North India",
-      "summary": "Khwaja Khizr Tomb — Historical monument in Sonipat, NCR, Haryana, India."
-    },
-    {
-      "id": "haryana-mata-mansa-devi-mandir",
-      "name": "Mata Mansa Devi Mandir",
-      "built": 1815,
-      "yearDisplay": "1811–1815",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "industrial",
-      "lat": 30.765278,
-      "lng": 76.826944,
-      "condition": "Hindu temple in Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Mata_Mansa_Devi_Mandir",
-      "notability": 33,
-      "themes": [
-        "historic"
-      ],
-      "location": "Haryana, North India",
-      "summary": "Mata Mansa Devi Mandir — Hindu temple in Haryana, India."
-    },
-    {
-      "id": "haryana-munak-canal",
-      "name": "Munak canal",
-      "built": 2012,
-      "yearDisplay": "2012",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "engineering",
-      "era": "modern",
-      "lat": 29.520311,
-      "lng": 76.840053,
-      "condition": "Canal in Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Munak_canal",
-      "notability": 33,
-      "themes": [],
-      "location": "Haryana, North India",
-      "summary": "Munak canal — Canal in Haryana, India."
-    },
-    {
-      "id": "haryana-pataudi-palace",
-      "name": "Pataudi Palace",
-      "built": 1935,
-      "yearDisplay": "1935",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 28.322,
-      "lng": 76.783,
-      "condition": "Building in Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pataudi_Palace",
-      "notability": 49,
-      "themes": [],
-      "location": "Haryana, North India",
-      "summary": "Pataudi Palace — Building in Haryana, India."
-    },
-    {
-      "id": "haryana-rakhigarhi",
-      "name": "Rakhigarhi",
-      "built": -3500,
-      "yearDisplay": "c. 3500 BC",
-      "ruinedYear": null,
-      "status": "ruined",
-      "category": "ancient",
-      "era": "ancient",
-      "lat": 29.17,
-      "lng": 76.07,
-      "condition": "Largest Indus valley civilization site in Haryana, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rakhigarhi",
-      "notability": 60,
-      "themes": [
-        "historic"
-      ],
-      "location": "Haryana, North India",
-      "summary": "Rakhigarhi — Largest Indus valley civilization site in Haryana, India."
+      "summary": "Jyotisar — Hindu pilgrimage site in Haryana, India."
     },
     {
       "id": "haryana-sheetla-mata-mandir-gurgaon",
@@ -357,24 +301,6 @@
       "summary": "Yadavindra Gardens — Garden in Pinjore, Haryana, India."
     },
     {
-      "id": "haryana-yashobhoomi",
-      "name": "Yashobhoomi",
-      "built": 2023,
-      "yearDisplay": "2023",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 28.926667,
-      "lng": 77.066667,
-      "condition": "Convention centre in Dwarka, Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yashobhoomi",
-      "notability": 35,
-      "themes": [],
-      "location": "Haryana, North India",
-      "summary": "Yashobhoomi — Convention centre in Dwarka, Delhi, India."
-    },
-    {
       "id": "haryana-chandi-mandir",
       "name": "Chandi Mandir",
       "built": 1850,
@@ -391,6 +317,24 @@
       "themes": [],
       "location": "Haryana, North India",
       "summary": "Chandi Mandir — Hindu temple in Haryana, India."
+    },
+    {
+      "id": "haryana-pataudi-palace",
+      "name": "Pataudi Palace",
+      "built": 1935,
+      "yearDisplay": "1935",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 28.322,
+      "lng": 76.783,
+      "condition": "Palace of the former ruling Pataudi family, in the Pataudi town of the Gurgaon district in Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pataudi_Palace",
+      "notability": 49,
+      "themes": [],
+      "location": "Haryana, North India",
+      "summary": "Pataudi Palace — Palace of the former ruling Pataudi family, in the Pataudi town of the Gurgaon district in Haryana, India."
     },
     {
       "id": "haryana-badkhal-lake",
@@ -533,6 +477,24 @@
       "summary": "Sultanpur National Park — Wildlife national park in Haryana, India."
     },
     {
+      "id": "haryana-agroha-dham",
+      "name": "Agroha Dham",
+      "built": 1984,
+      "yearDisplay": "1984",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "modern",
+      "lat": 29.33167,
+      "lng": 75.62528,
+      "condition": "Temple complex dedicated to Agrasena in Agroha, Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Agroha_Dham",
+      "notability": 30,
+      "themes": [],
+      "location": "Haryana, North India",
+      "summary": "Agroha Dham — Temple complex dedicated to Agrasena in Agroha, Haryana, India."
+    },
+    {
       "id": "haryana-kalesar-national-park",
       "name": "Kalesar National Park",
       "built": 2003,
@@ -551,6 +513,24 @@
       ],
       "location": "Haryana, North India",
       "summary": "Kalesar National Park — Park in Haryana, India."
+    },
+    {
+      "id": "haryana-munak-canal",
+      "name": "Munak canal",
+      "built": 2012,
+      "yearDisplay": "2012",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "engineering",
+      "era": "modern",
+      "lat": 29.520311,
+      "lng": 76.840053,
+      "condition": "Canal in Haryana, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Munak_canal",
+      "notability": 33,
+      "themes": [],
+      "location": "Haryana, North India",
+      "summary": "Munak canal — Canal in Haryana, India."
     }
   ]
 }

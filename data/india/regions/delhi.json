@@ -2,7 +2,7 @@
   "slug": "delhi",
   "name": "Delhi",
   "nation": "North India",
-  "tagline": "North India · 51 Notable Landmarks",
+  "tagline": "North India · 52 Notable Landmarks",
   "bbox": [
     76.8337,
     28.4326,
@@ -41,6 +41,27 @@
       "notability": 108
     },
     {
+      "id": "delhi-qutb-minar",
+      "name": "Qutb Minar",
+      "built": 1220,
+      "yearDisplay": "1199–1220",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "ancient",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "medieval",
+      "lat": 28.524355,
+      "lng": 77.185248,
+      "location": "Delhi, North India",
+      "condition": "UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India",
+      "summary": "Qutb Minar — UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qutb_Minar",
+      "notability": 141
+    },
+    {
       "id": "delhi-siri-fort",
       "name": "Siri Fort",
       "built": 1303,
@@ -71,14 +92,14 @@
       "era": "medieval",
       "lat": 28.514614,
       "lng": 77.259971,
-      "condition": "Building in Delhi, India",
+      "condition": "Fort in Delhi, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tughlaqabad_Fort",
       "notability": 54,
       "themes": [
         "historic"
       ],
       "location": "Delhi, North India",
-      "summary": "Tughlaqabad Fort — Building in Delhi, India."
+      "summary": "Tughlaqabad Fort — Fort in Delhi, India."
     },
     {
       "id": "delhi-hazrat-nizamuddin-dargah",
@@ -121,6 +142,26 @@
       "summary": "Hauz Khas Complex — Site in Delhi, India."
     },
     {
+      "id": "delhi-feroz-shah-kotla",
+      "name": "Feroz Shah Kotla",
+      "built": 1354,
+      "yearDisplay": "1354",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "castle",
+      "era": "medieval",
+      "lat": 28.634963,
+      "lng": 77.242693,
+      "condition": "Fort in Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Feroz_Shah_Kotla",
+      "notability": 45,
+      "themes": [
+        "historic"
+      ],
+      "location": "Delhi, North India",
+      "summary": "Feroz Shah Kotla — Fort in Delhi, India."
+    },
+    {
       "id": "delhi-tomb-of-sikandar-lodi",
       "name": "Tomb of Sikandar Lodi",
       "built": 1517,
@@ -161,24 +202,24 @@
       "summary": "Jamali Kamali Mosque and Tomb — Medieval mosque in Delhi associated with the myth of Jamali Kamali and djinns in India."
     },
     {
-      "id": "delhi-tomb-of-isa-khan",
-      "name": "Tomb of Isa Khan",
-      "built": 1548,
-      "yearDisplay": "1547–1548",
+      "id": "delhi-purana-qila",
+      "name": "Purana Qila",
+      "built": 1538,
+      "yearDisplay": "1538",
       "ruinedYear": null,
       "status": "standing",
-      "category": "estate",
+      "category": "castle",
       "era": "renaissance",
-      "lat": 28.5922,
-      "lng": 77.2462,
-      "condition": "UNESCO World Heritage Site · Mausoleum in Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Isa_Khan",
-      "notability": 63,
+      "lat": 28.609444,
+      "lng": 77.244167,
+      "condition": "Historic fort in Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Purana_Qila",
+      "notability": 62,
       "themes": [
         "historic"
       ],
       "location": "Delhi, North India",
-      "summary": "Tomb of Isa Khan — UNESCO World Heritage Site · Mausoleum in Delhi, India."
+      "summary": "Purana Qila — Historic fort in Delhi, India."
     },
     {
       "id": "delhi-salimgarh-fort",
@@ -199,6 +240,26 @@
       ],
       "location": "Delhi, North India",
       "summary": "Salimgarh Fort — Building in Delhi, India."
+    },
+    {
+      "id": "delhi-tomb-of-isa-khan",
+      "name": "Tomb of Isa Khan",
+      "built": 1548,
+      "yearDisplay": "1547–1548",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 28.5922,
+      "lng": 77.2462,
+      "condition": "UNESCO World Heritage Site · Mausoleum in Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomb_of_Isa_Khan",
+      "notability": 63,
+      "themes": [
+        "historic"
+      ],
+      "location": "Delhi, North India",
+      "summary": "Tomb of Isa Khan — UNESCO World Heritage Site · Mausoleum in Delhi, India."
     },
     {
       "id": "delhi-humayun-s-tomb",
@@ -261,6 +322,27 @@
       "summary": "Red Fort — UNESCO World Heritage Site · Historic fortress in Delhi, India.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Red_Fort",
       "notability": 143
+    },
+    {
+      "id": "delhi-fatehpuri-masjid",
+      "name": "Fatehpuri Masjid",
+      "built": 1650,
+      "yearDisplay": "1650",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "era": "renaissance",
+      "lat": 28.656667,
+      "lng": 77.2225,
+      "condition": "Mosque in Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatehpuri_Mosque",
+      "notability": 44,
+      "themes": [
+        "historic"
+      ],
+      "aliases": "Fatehpuri Mosque",
+      "location": "Delhi, North India",
+      "summary": "Fatehpuri Masjid — Mosque in Delhi, India."
     },
     {
       "id": "delhi-jama-masjid-delhi",
@@ -347,146 +429,6 @@
       "summary": "Tomb of Safdar Jang — Sandstone and marble mausoleum in Delhi, India."
     },
     {
-      "id": "delhi-7-race-course-road",
-      "name": "7, Race Course Road",
-      "built": 1980,
-      "yearDisplay": "1980",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 28.6,
-      "lng": 77.2,
-      "condition": "Official residence and principal workplace of the Prime Minister of India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/7,_Race_Course_Road",
-      "notability": 48,
-      "themes": [],
-      "location": "Delhi, North India",
-      "summary": "7, Race Course Road — Official residence and principal workplace of the Prime Minister of India."
-    },
-    {
-      "id": "delhi-ambedkar-stadium",
-      "name": "Ambedkar Stadium",
-      "built": 2007,
-      "yearDisplay": "2007",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 28.638994,
-      "lng": 77.242353,
-      "condition": "Multi-purpose stadium in Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambedkar_Stadium",
-      "notability": 40,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Delhi, North India",
-      "summary": "Ambedkar Stadium — Multi-purpose stadium in Delhi, India."
-    },
-    {
-      "id": "delhi-bharat-mandapam",
-      "name": "Bharat Mandapam",
-      "built": 1972,
-      "yearDisplay": "1972",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 28.616813,
-      "lng": 77.243359,
-      "condition": "Venue for exhibitions and conventions, located at Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bharat_Mandapam",
-      "notability": 53,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Delhi, North India",
-      "summary": "Bharat Mandapam — Venue for exhibitions and conventions, located at Delhi, India."
-    },
-    {
-      "id": "delhi-fatehpuri-masjid",
-      "name": "Fatehpuri Masjid",
-      "built": 1650,
-      "yearDisplay": "1650",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "era": "renaissance",
-      "lat": 28.656667,
-      "lng": 77.2225,
-      "condition": "Mosque in Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Fatehpuri_Mosque",
-      "notability": 44,
-      "themes": [
-        "historic"
-      ],
-      "aliases": "Fatehpuri Mosque",
-      "location": "Delhi, North India",
-      "summary": "Fatehpuri Masjid — Mosque in Delhi, India."
-    },
-    {
-      "id": "delhi-feroz-shah-kotla",
-      "name": "Feroz Shah Kotla",
-      "built": 1354,
-      "yearDisplay": "1354",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "medieval",
-      "lat": 28.634963,
-      "lng": 77.242693,
-      "condition": "Fort in Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Feroz_Shah_Kotla",
-      "notability": 45,
-      "themes": [
-        "historic"
-      ],
-      "location": "Delhi, North India",
-      "summary": "Feroz Shah Kotla — Fort in Delhi, India."
-    },
-    {
-      "id": "delhi-hyderabad-house",
-      "name": "Hyderabad House",
-      "built": 1928,
-      "yearDisplay": "1928",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 28.616025,
-      "lng": 77.227801,
-      "condition": "Building in New Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyderabad_House",
-      "notability": 49,
-      "themes": [
-        "historic"
-      ],
-      "location": "Delhi, North India",
-      "summary": "Hyderabad House — Building in New Delhi, India."
-    },
-    {
-      "id": "delhi-indira-gandhi-indoor-stadium",
-      "name": "Indira Gandhi Indoor Stadium",
-      "built": 1982,
-      "yearDisplay": "1982",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 28.631111,
-      "lng": 77.249444,
-      "condition": "Indoor arena in Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi_Arena",
-      "notability": 42,
-      "themes": [
-        "attraction"
-      ],
-      "aliases": "Indira Gandhi Arena",
-      "location": "Delhi, North India",
-      "summary": "Indira Gandhi Indoor Stadium — Indoor arena in Delhi, India."
-    },
-    {
       "id": "delhi-kalka-mandir",
       "name": "Kalka Mandir",
       "built": 1850,
@@ -528,47 +470,6 @@
       "summary": "Lodi Gardens — City park in Delhi, India."
     },
     {
-      "id": "delhi-purana-qila",
-      "name": "Purana Qila",
-      "built": 1538,
-      "yearDisplay": "1538",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "castle",
-      "era": "renaissance",
-      "lat": 28.609444,
-      "lng": 77.244167,
-      "condition": "Building in Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Purana_Qila",
-      "notability": 62,
-      "themes": [
-        "historic"
-      ],
-      "location": "Delhi, North India",
-      "summary": "Purana Qila — Building in Delhi, India."
-    },
-    {
-      "id": "delhi-qutb-minar",
-      "name": "Qutb Minar",
-      "built": 1220,
-      "yearDisplay": "1199–1220",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "ancient",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "medieval",
-      "lat": 28.524355,
-      "lng": 77.185248,
-      "location": "Delhi, North India",
-      "condition": "UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India",
-      "summary": "Qutb Minar — UNESCO World Heritage Site · Minaret in the Mehrauli area of Delhi, India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Qutb_Minar",
-      "notability": 141
-    },
-    {
       "id": "delhi-qutb-minar-complex",
       "name": "Qutb Minar complex",
       "built": 1850,
@@ -590,44 +491,6 @@
       "notability": 91
     },
     {
-      "id": "delhi-raj-ghat-and-associated-memorials",
-      "name": "Raj Ghat and associated memorials",
-      "built": 1948,
-      "yearDisplay": "1948",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "modern",
-      "lat": 28.64055,
-      "lng": 77.249433,
-      "condition": "Memorial dedicated to Mahatma Gandhi in Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
-      "notability": 60,
-      "themes": [],
-      "location": "Delhi, North India",
-      "summary": "Raj Ghat and associated memorials — Memorial dedicated to Mahatma Gandhi in Delhi, India."
-    },
-    {
-      "id": "delhi-ramlila-maidan",
-      "name": "Ramlila Maidan",
-      "built": 1883,
-      "yearDisplay": "1883",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "modern",
-      "era": "industrial",
-      "lat": 28.641892,
-      "lng": 77.230698,
-      "condition": "Ground in New Delhi, India",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramlila_Maidan",
-      "notability": 45,
-      "themes": [
-        "attraction"
-      ],
-      "location": "Delhi, North India",
-      "summary": "Ramlila Maidan — Ground in New Delhi, India."
-    },
-    {
       "id": "delhi-diwan-i-khas",
       "name": "Diwan-i-Khas",
       "built": 1850,
@@ -644,6 +507,27 @@
       "themes": [],
       "location": "Delhi, North India",
       "summary": "Diwan-i-Khas — Hall of Public Audience in Delhi, India."
+    },
+    {
+      "id": "delhi-ramlila-maidan",
+      "name": "Ramlila Maidan",
+      "built": 1883,
+      "yearDisplay": "1883",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 28.641892,
+      "lng": 77.230698,
+      "condition": "Ground in New Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramlila_Maidan",
+      "notability": 45,
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "location": "Delhi, North India",
+      "summary": "Ramlila Maidan — Ground in New Delhi, India."
     },
     {
       "id": "delhi-old-parliament-house",
@@ -677,7 +561,7 @@
       "era": "industrial",
       "lat": 28.615,
       "lng": 77.205833,
-      "condition": "Building on Raisina Hill, New Delhi, India",
+      "condition": "Integrated administrative complex housing the new Prime Minister's Office, the Cabinet Secretariat",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Secretariat_Building,_New_Delhi",
       "notability": 52,
       "themes": [
@@ -685,7 +569,27 @@
       ],
       "aliases": "Secretariat Building, New Delhi",
       "location": "Delhi, North India",
-      "summary": "Secretariat Building — Building on Raisina Hill, New Delhi, India."
+      "summary": "Secretariat Building — Integrated administrative complex housing the new Prime Minister's Office, the Cabinet Secretariat in Delhi."
+    },
+    {
+      "id": "delhi-hyderabad-house",
+      "name": "Hyderabad House",
+      "built": 1928,
+      "yearDisplay": "1928",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "industrial",
+      "lat": 28.616025,
+      "lng": 77.227801,
+      "condition": "Official residence in New Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Hyderabad_House",
+      "notability": 49,
+      "themes": [
+        "historic"
+      ],
+      "location": "Delhi, North India",
+      "summary": "Hyderabad House — Official residence in New Delhi, India."
     },
     {
       "id": "delhi-gandhi-smriti",
@@ -707,27 +611,6 @@
       ],
       "location": "Delhi, North India",
       "summary": "Gandhi Smriti — Museum and death place of Mahatma Gandhi, in New Delhi, India."
-    },
-    {
-      "id": "delhi-rashtrapati-bhavan",
-      "name": "Rashtrapati Bhavan",
-      "built": 1931,
-      "yearDisplay": "1931",
-      "ruinedYear": null,
-      "status": "standing",
-      "category": "estate",
-      "themes": [
-        "historic",
-        "attraction"
-      ],
-      "era": "industrial",
-      "lat": 28.614342,
-      "lng": 77.199804,
-      "location": "Delhi, North India",
-      "condition": "Official residence of the President of India",
-      "summary": "Rashtrapati Bhavan — Official residence of the President of India.",
-      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rashtrapati_Bhavan",
-      "notability": 92
     },
     {
       "id": "delhi-sacred-heart-cathedral-new-delhi",
@@ -771,6 +654,27 @@
       "summary": "Teen Murti Bhavan — Former residence of the first Prime Minister of India, Jawaharlal Nehru, in New Delhi."
     },
     {
+      "id": "delhi-rashtrapati-bhavan",
+      "name": "Rashtrapati Bhavan",
+      "built": 1931,
+      "yearDisplay": "1931",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "estate",
+      "themes": [
+        "historic",
+        "attraction"
+      ],
+      "era": "industrial",
+      "lat": 28.614342,
+      "lng": 77.199804,
+      "location": "Delhi, North India",
+      "condition": "Official residence of the President of India",
+      "summary": "Rashtrapati Bhavan — Official residence of the President of India.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rashtrapati_Bhavan",
+      "notability": 92
+    },
+    {
       "id": "delhi-india-gate",
       "name": "India Gate",
       "built": 1931,
@@ -808,6 +712,24 @@
       "themes": [],
       "location": "Delhi, North India",
       "summary": "Laxminarayan Temple — Hindu temple in Delhi, India."
+    },
+    {
+      "id": "delhi-raj-ghat-and-associated-memorials",
+      "name": "Raj Ghat and associated memorials",
+      "built": 1948,
+      "yearDisplay": "1948",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.64055,
+      "lng": 77.249433,
+      "condition": "Memorial dedicated to Mahatma Gandhi in Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Raj_Ghat_and_associated_memorials",
+      "notability": 60,
+      "themes": [],
+      "location": "Delhi, North India",
+      "summary": "Raj Ghat and associated memorials — Memorial dedicated to Mahatma Gandhi in Delhi, India."
     },
     {
       "id": "delhi-national-museum",
@@ -928,6 +850,26 @@
       "summary": "Chhatarpur Temple — Hindu temple in Delhi, India."
     },
     {
+      "id": "delhi-bharat-mandapam",
+      "name": "Bharat Mandapam",
+      "built": 1972,
+      "yearDisplay": "1972",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.616813,
+      "lng": 77.243359,
+      "condition": "Venue for exhibitions and conventions, located at Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Bharat_Mandapam",
+      "notability": 53,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Delhi, North India",
+      "summary": "Bharat Mandapam — Venue for exhibitions and conventions, located at Delhi, India."
+    },
+    {
       "id": "delhi-national-rail-museum",
       "name": "National Rail Museum",
       "built": 1977,
@@ -949,6 +891,45 @@
       "summary": "National Rail Museum — Rail museum in Chanakyapuri, New Delhi, India."
     },
     {
+      "id": "delhi-7-race-course-road",
+      "name": "7, Race Course Road",
+      "built": 1980,
+      "yearDisplay": "1980",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.6,
+      "lng": 77.2,
+      "condition": "Official residence and principal workplace of the Prime Minister of India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/7,_Race_Course_Road",
+      "notability": 48,
+      "themes": [],
+      "location": "Delhi, North India",
+      "summary": "7, Race Course Road — Official residence and principal workplace of the Prime Minister of India."
+    },
+    {
+      "id": "delhi-indira-gandhi-indoor-stadium",
+      "name": "Indira Gandhi Indoor Stadium",
+      "built": 1982,
+      "yearDisplay": "1982",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.631111,
+      "lng": 77.249444,
+      "condition": "Indoor arena in Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Indira_Gandhi_Arena",
+      "notability": 42,
+      "themes": [
+        "attraction"
+      ],
+      "aliases": "Indira Gandhi Arena",
+      "location": "Delhi, North India",
+      "summary": "Indira Gandhi Indoor Stadium — Indoor arena in Delhi, India."
+    },
+    {
       "id": "delhi-jawaharlal-nehru-stadium",
       "name": "Jawaharlal Nehru Stadium",
       "built": 1983,
@@ -959,7 +940,7 @@
       "era": "modern",
       "lat": 28.582873,
       "lng": 77.23438,
-      "condition": "Building in Delhi, India",
+      "condition": "Multi-sports stadium in New Delhi, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Stadium,_Delhi",
       "notability": 64,
       "themes": [
@@ -967,7 +948,7 @@
       ],
       "aliases": "Jawaharlal Nehru Stadium, Delhi",
       "location": "Delhi, North India",
-      "summary": "Jawaharlal Nehru Stadium — Building in Delhi, India."
+      "summary": "Jawaharlal Nehru Stadium — Multi-sports stadium in New Delhi, India."
     },
     {
       "id": "delhi-lotus-temple",
@@ -1013,6 +994,26 @@
       "notability": 75
     },
     {
+      "id": "delhi-ambedkar-stadium",
+      "name": "Ambedkar Stadium",
+      "built": 2007,
+      "yearDisplay": "2007",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.638994,
+      "lng": 77.242353,
+      "condition": "Multi-purpose stadium in Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ambedkar_Stadium",
+      "notability": 40,
+      "themes": [
+        "attraction"
+      ],
+      "location": "Delhi, North India",
+      "summary": "Ambedkar Stadium — Multi-purpose stadium in Delhi, India."
+    },
+    {
       "id": "delhi-national-war-memorial",
       "name": "National War Memorial",
       "built": 2019,
@@ -1050,6 +1051,24 @@
       "aliases": "Parliament House, New Delhi",
       "location": "Delhi, North India",
       "summary": "Parliament House — Seat of the Parliament of India."
+    },
+    {
+      "id": "delhi-yashobhoomi",
+      "name": "Yashobhoomi",
+      "built": 2023,
+      "yearDisplay": "2023",
+      "ruinedYear": null,
+      "status": "standing",
+      "category": "modern",
+      "era": "modern",
+      "lat": 28.55486,
+      "lng": 77.04464,
+      "condition": "Convention centre in Dwarka, Delhi, India",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yashobhoomi",
+      "notability": 35,
+      "themes": [],
+      "location": "Delhi, North India",
+      "summary": "Yashobhoomi — Convention centre in Dwarka, Delhi, India."
     }
   ]
 }

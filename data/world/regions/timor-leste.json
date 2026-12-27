@@ -90,9 +90,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -8.549793,
       "lng": 125.560223,
@@ -166,7 +164,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": -8.553241,
       "lng": 125.579808,
@@ -184,7 +184,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": -8.568013,
       "lng": 125.588173,
@@ -285,9 +287,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -8.558376,
       "lng": 125.56762,
@@ -347,9 +347,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": -8.550955,
       "lng": 125.570587,
@@ -533,8 +531,8 @@
       "lat": -8.555267,
       "lng": 125.580566,
       "location": "Timor-Leste, Asia",
-      "condition": "Notable landmark",
-      "summary": "Chinese temple of Dili — Notable landmark in Timor-Leste.",
+      "condition": "Temple used by the Chinese diaspora of Dili, Timor-Leste",
+      "summary": "Chinese temple of Dili — Temple used by the Chinese diaspora of Dili, Timor-Leste.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinese_Temple_of_Dili",
       "notability": 23
     },
@@ -752,8 +750,8 @@
       "lat": -8.640556,
       "lng": 126.596944,
       "location": "Timor-Leste, Asia",
-      "condition": "Mountain",
-      "summary": "Matebian — Mountain in Timor-Leste.",
+      "condition": "Mountain in East Timor",
+      "summary": "Matebian — Mountain in East Timor.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Matebian",
       "notability": 26
     },
@@ -772,8 +770,8 @@
       "lat": -8.505556,
       "lng": 125.907222,
       "location": "Timor-Leste, Asia",
-      "condition": "Mountain",
-      "summary": "Mount Curi — Mountain in Timor-Leste.",
+      "condition": "Mountain in East Timor",
+      "summary": "Mount Curi — Mountain in East Timor.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Curi",
       "notability": 19
     },

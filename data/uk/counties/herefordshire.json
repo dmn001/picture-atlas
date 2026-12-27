@@ -645,8 +645,8 @@
       "lat": 52.1043,
       "lng": -3.10527,
       "location": "Herefordshire, England",
-      "condition": "Building in Herefordshire, England, UK",
-      "summary": "Clifford Castle and Barbican — Building in Herefordshire, England, UK.",
+      "condition": "Ruined castle in Herefordshire, England",
+      "summary": "Clifford Castle and Barbican — Ruined castle in Herefordshire, England.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Clifford_Castle",
       "notability": 43
     },
@@ -740,6 +740,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "victorian",

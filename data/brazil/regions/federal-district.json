@@ -215,12 +215,12 @@
       "era": "modern",
       "lat": -15.705582,
       "lng": -47.905975,
-      "condition": "Building in Brasil, Federal District, Brazil",
+      "condition": "Official residence maintained by the Presidency of Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Granja_do_Torto",
       "notability": 32,
       "themes": [],
       "location": "Federal District, Central-West Brazil",
-      "summary": "Granja do Torto — Building in Brasil, Federal District, Brazil."
+      "summary": "Granja do Torto — Official residence maintained by the Presidency of Brazil."
     },
     {
       "id": "federal-district-pal-cio-da-alvorada",
@@ -313,7 +313,7 @@
       "era": "modern",
       "lat": -15.802169,
       "lng": -47.861852,
-      "condition": "Building at Praça dos Três Poderes, Brasília, Federal District, Brazil",
+      "condition": "Historic federal government building in Brasília, Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Supreme_Federal_Court_Palace",
       "notability": 36,
       "themes": [
@@ -321,7 +321,7 @@
       ],
       "aliases": "Supreme Federal Court Palace",
       "location": "Federal District, Central-West Brazil",
-      "summary": "Supremo Tribunal Federal building — Building at Praça dos Três Poderes, Brasília, Federal District, Brazil."
+      "summary": "Supremo Tribunal Federal building — Historic federal government building in Brasília, Federal District, Brazil."
     },
     {
       "id": "federal-district-bras-lia-national-park",
@@ -436,7 +436,7 @@
       "era": "modern",
       "lat": -15.796174,
       "lng": -47.832932,
-      "condition": "Building in Brasília, Federal District, Brazil",
+      "condition": "Official residence of the vice president of Brazil",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jaburu_Palace",
       "notability": 34,
       "themes": [
@@ -444,7 +444,7 @@
       ],
       "aliases": "Jaburu Palace",
       "location": "Federal District, Central-West Brazil",
-      "summary": "Palácio do Jaburu — Building in Brasília, Federal District, Brazil."
+      "summary": "Palácio do Jaburu — Official residence of the vice president of Brazil."
     },
     {
       "id": "federal-district-juscelino-kubitschek-bridge",

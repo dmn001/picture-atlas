@@ -90,9 +90,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -26.399083,
       "lng": 31.169556,
@@ -175,8 +173,8 @@
       "lat": -26.5006,
       "lng": 31.3774,
       "location": "eSwatini, Africa",
-      "condition": "Building in Africa",
-      "summary": "Our Lady of Assumption Cathedral, Manzini — Building in Africa, Eswatini.",
+      "condition": "Religious building belonging to the Catholic Church",
+      "summary": "Our Lady of Assumption Cathedral, Manzini — Religious building belonging to the Catholic Church in Eswatini.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Assumption_Cathedral,_Manzini",
       "notability": 17
     },
@@ -195,8 +193,8 @@
       "lat": -26.443,
       "lng": 31.2055,
       "location": "eSwatini, Africa",
-      "condition": "Building in Eswatini",
-      "summary": "Somhlolo National Stadium — Building in Eswatini.",
+      "condition": "Multi-use stadium in Lobamba, Eswatini",
+      "summary": "Somhlolo National Stadium — Multi-use stadium in Lobamba, Eswatini.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Somhlolo_National_Stadium",
       "notability": 40
     },
@@ -418,8 +416,8 @@
       "lat": -26.320556,
       "lng": 31.144444,
       "location": "eSwatini, Africa",
-      "condition": "Notable landmark",
-      "summary": "Indingilizi Gallery — Notable landmark in Eswatini.",
+      "condition": "Art gallery in Mbabane, Eswatini, established in 1982",
+      "summary": "Indingilizi Gallery — Art gallery in Mbabane, Eswatini, established in 1982.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Indingilizi_Gallery",
       "notability": 19
     }

@@ -396,7 +396,7 @@
       "era": "medieval",
       "lat": 13.276944,
       "lng": 79.035278,
-      "condition": "Building in Andhra Pradesh, India",
+      "condition": "Hindu temple in India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vinayaka_Temple,_Kanipakam",
       "notability": 39,
       "themes": [
@@ -404,7 +404,7 @@
       ],
       "aliases": "Vinayaka Temple, Kanipakam",
       "location": "Andhra Pradesh, South India",
-      "summary": "Kanipakam Vinayaka Temple — Building in Andhra Pradesh, India."
+      "summary": "Kanipakam Vinayaka Temple — Hindu temple in Andhra Pradesh, India."
     },
     {
       "id": "andhra-pradesh-kollur-mine",
@@ -435,14 +435,14 @@
       "era": "industrial",
       "lat": 15.833738,
       "lng": 78.048622,
-      "condition": "Place in Andhra Pradesh, India",
+      "condition": "Fort in Kurnool, Andhra Pradesh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Konda_Reddy_Fort",
       "notability": 39,
       "themes": [
         "historic"
       ],
       "location": "Andhra Pradesh, South India",
-      "summary": "Konda Reddy Fort — Place in Andhra Pradesh, India."
+      "summary": "Konda Reddy Fort — Fort in Kurnool, Andhra Pradesh, India."
     },
     {
       "id": "andhra-pradesh-kondapalli-fort",
@@ -718,7 +718,7 @@
       "era": "ancient",
       "lat": 13.7494,
       "lng": 79.6983,
-      "condition": "Building in Andhra Pradesh, India",
+      "condition": "Shiva temple in Tirupati, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Srikalahasteeswara_temple",
       "notability": 47,
       "themes": [
@@ -726,7 +726,7 @@
       ],
       "aliases": "Srikalahasteeswara temple",
       "location": "Andhra Pradesh, South India",
-      "summary": "Srikalahasti Temple — Building in Andhra Pradesh, India."
+      "summary": "Srikalahasti Temple — Shiva temple in Tirupati, Andhra Pradesh, India."
     },
     {
       "id": "andhra-pradesh-veerabhadra-temple",

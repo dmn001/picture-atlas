@@ -231,14 +231,14 @@
       "era": "industrial",
       "lat": 34.792778,
       "lng": 114.348889,
-      "condition": "Building in Kaifeng, Henan, China",
+      "condition": "Buddhist temple in Kaifeng, Henan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Daxiangguo_Temple",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Henan, South Central China",
-      "summary": "Daxiangguo Temple — Building in Kaifeng, Henan, China."
+      "summary": "Daxiangguo Temple — Buddhist temple in Kaifeng, Henan, China."
     },
     {
       "id": "henan-dengfeng",
@@ -335,9 +335,7 @@
       "condition": "Tower in Zhengzhou, Henan, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Erqi_Memorial_Tower",
       "notability": 36,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Henan, South Central China",
       "summary": "Erqi Memorial Tower — Tower in Zhengzhou, Henan, China."
     },
@@ -653,14 +651,14 @@
       "era": "modern",
       "lat": 34.7167,
       "lng": 113.725,
-      "condition": "Building in Zhengzhou Hanghai Stadium, Henan, China",
+      "condition": "Sports venue in Zhengzhou, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hanghai_Stadium",
       "notability": 35,
       "themes": [
         "attraction"
       ],
       "location": "Henan, South Central China",
-      "summary": "Zhengzhou Hanghai Stadium — Building in Zhengzhou Hanghai Stadium, Henan, China."
+      "summary": "Zhengzhou Hanghai Stadium — Sports venue in Zhengzhou, Henan, China."
     },
     {
       "id": "henan-xiaolangdi",

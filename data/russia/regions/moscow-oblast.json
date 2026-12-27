@@ -111,14 +111,14 @@
       "era": "renaissance",
       "lat": 55.103397,
       "lng": 38.752647,
-      "condition": "Human settlement in Moscow Oblast, Russia",
+      "condition": "Historic fort in Kolomna, Moscow Oblast, Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kolomna_Kremlin",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Moscow Oblast, Central Russia",
-      "summary": "Kolomna Kremlin — Human settlement in Moscow Oblast, Russia."
+      "summary": "Kolomna Kremlin — Historic fort in Kolomna, Moscow Oblast, Russia."
     },
     {
       "id": "moscow-oblast-zaraysk-kremlin",
@@ -216,9 +216,7 @@
       "condition": "Official suburban residence of the President of Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Novo-Ogaryovo",
       "notability": 52,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Moscow Oblast, Central Russia",
       "summary": "Novo-Ogaryovo — Official suburban residence of the President of Russia."
     },
@@ -456,14 +454,14 @@
       "era": "modern",
       "lat": 55.910839,
       "lng": 37.726514,
-      "condition": "Architectural structure in Moscow Oblast, Russia",
+      "condition": "Indoor sporting arena located in Russia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mytishchi_Arena",
       "notability": 44,
       "themes": [
         "attraction"
       ],
       "location": "Moscow Oblast, Central Russia",
-      "summary": "Mytishchi Arena — Architectural structure in Moscow Oblast, Russia."
+      "summary": "Mytishchi Arena — Indoor sporting arena located in Moscow Oblast, Russia."
     },
     {
       "id": "moscow-oblast-moscow-raceway",

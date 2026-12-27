@@ -90,9 +90,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 0.313611,
       "lng": 32.581111,
@@ -198,8 +196,8 @@
       "lat": 0.316337,
       "lng": 32.567946,
       "location": "Uganda, Africa",
-      "condition": "Building in Kampala, Uganda",
-      "summary": "Fort Lugard — Building in Kampala, Uganda.",
+      "condition": "Fort and a museum in Kampala",
+      "summary": "Fort Lugard — Fort and a museum in Kampala, Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Lugard",
       "notability": 26
     },
@@ -232,9 +230,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 0.333945,
       "lng": 32.568226,
@@ -291,9 +287,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 0.63228,
       "lng": 30.64764,
@@ -355,8 +349,8 @@
       "lat": 0.299722,
       "lng": 32.640556,
       "location": "Uganda, Africa",
-      "condition": "Building in Kampala, Uganda",
-      "summary": "Luzira Maximum Security Prison — Building in Kampala, Uganda.",
+      "condition": "Prison in Kampala, Uganda",
+      "summary": "Luzira Maximum Security Prison — Prison in Kampala, Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Luzira_Maximum_Security_Prison",
       "notability": 28
     },
@@ -591,9 +585,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 0.318985,
       "lng": 32.574953,
@@ -1400,7 +1392,7 @@
       "lat": 2.525,
       "lng": 34.7725,
       "location": "Uganda, Africa",
-      "condition": "Mountain",
+      "condition": "Mountain in Uganda",
       "summary": "Mount Moroto — Mountain in Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Moroto",
       "notability": 37
@@ -1814,8 +1806,8 @@
         "historic"
       ],
       "era": "modern",
-      "lat": 0.3,
-      "lng": 32.633333,
+      "lat": 0.31554,
+      "lng": 32.56859,
       "location": "Uganda, Africa",
       "condition": "Mosque in Uganda",
       "summary": "Kampala Mosque — Mosque in Uganda.",
@@ -1956,8 +1948,8 @@
       "lat": 2.245349,
       "lng": 32.26677,
       "location": "Uganda, Africa",
-      "condition": "Building in Uganda",
-      "summary": "Karuma Power Station — Building in Uganda.",
+      "condition": "Power plant in Karuma Falls, Uganda",
+      "summary": "Karuma Power Station — Power plant in Karuma Falls, Uganda.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Karuma_Hydroelectric_Power_Station",
       "notability": 28
     },

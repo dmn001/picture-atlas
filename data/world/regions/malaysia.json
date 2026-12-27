@@ -188,9 +188,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 5.322285,
       "lng": 103.120663,
@@ -326,9 +324,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 2.178944,
       "lng": 102.249028,
@@ -795,8 +791,8 @@
       "lat": 4.3,
       "lng": 115.333333,
       "location": "Malaysia, Asia",
-      "condition": "Mountain",
-      "summary": "Bukit Pagon — Mountain in Malaysia.",
+      "condition": "Hill in Temburong District, Brunei",
+      "summary": "Bukit Pagon — Hill in Temburong District, Brunei.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bukit_Pagon",
       "notability": 50
     },
@@ -856,8 +852,8 @@
       "lat": 5.0,
       "lng": 102.8,
       "location": "Malaysia, Asia",
-      "condition": "Reservoir",
-      "summary": "Kenyir Lake — Reservoir in Malaysia.",
+      "condition": "Reservoir in Terengganu, Malaysia",
+      "summary": "Kenyir Lake — Reservoir in Terengganu, Malaysia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kenyir_Lake",
       "notability": 43
     },
@@ -976,8 +972,8 @@
       "lat": 4.05,
       "lng": 114.933,
       "location": "Malaysia, Asia",
-      "condition": "Mountain",
-      "summary": "Mount Mulu — Mountain in Malaysia.",
+      "condition": "Mountain in Sarawak, Malaysia",
+      "summary": "Mount Mulu — Mountain in Sarawak, Malaysia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Mulu",
       "notability": 42
     },
@@ -996,7 +992,7 @@
       "lat": 3.916667,
       "lng": 115.333333,
       "location": "Malaysia, Asia",
-      "condition": "Mountain",
+      "condition": "Mountain in Malaysia",
       "summary": "Mount Murud — Mountain in Malaysia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Murud",
       "notability": 43
@@ -1056,8 +1052,8 @@
       "lat": 5.55,
       "lng": 116.516667,
       "location": "Malaysia, Asia",
-      "condition": "Mountain",
-      "summary": "Mount Trus Madi — Mountain in Malaysia.",
+      "condition": "2nd tallest mountain in Malaysia, located in Sabah",
+      "summary": "Mount Trus Madi — 2nd tallest mountain in Malaysia, located in Sabah.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Trusmadi",
       "notability": 39
     },
@@ -1076,8 +1072,8 @@
       "lat": 5.422778,
       "lng": 100.265833,
       "location": "Malaysia, Asia",
-      "condition": "Mountain",
-      "summary": "Penang Hill — Mountain in Malaysia.",
+      "condition": "Hill resort in George Town, Penang, Malaysia",
+      "summary": "Penang Hill — Hill resort in George Town, Penang, Malaysia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Penang_Hill",
       "notability": 44
     },
@@ -1096,8 +1092,8 @@
       "lat": 4.071894,
       "lng": 114.876822,
       "location": "Malaysia, Asia",
-      "condition": "Cave",
-      "summary": "Sarawak Chamber — Cave in Malaysia.",
+      "condition": "Large cave chamber in Malaysia",
+      "summary": "Sarawak Chamber — Large cave chamber in Malaysia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarawak_Chamber",
       "notability": 46
     },
@@ -1804,8 +1800,8 @@
       "lat": 3.115833,
       "lng": 101.666111,
       "location": "Malaysia, Asia",
-      "condition": "Skyscraper",
-      "summary": "Telekom Tower — Skyscraper in Malaysia.",
+      "condition": "Supertall skyscraper in Kuala Lumpur, Malaysia",
+      "summary": "Telekom Tower — Supertall skyscraper in Kuala Lumpur, Malaysia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Telekom_Tower",
       "notability": 63
     },

@@ -119,8 +119,8 @@
       "lat": 54.678272,
       "lng": 25.282825,
       "location": "Lithuania, Europe",
-      "condition": "Church",
-      "summary": "St. Nicholas Church, Vilnius — Church in Lithuania.",
+      "condition": "Oldest surviving church in Lithuania",
+      "summary": "St. Nicholas Church, Vilnius — Oldest surviving church in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Saint_Nicholas,_Vilnius",
       "notability": 35
     },
@@ -189,20 +189,20 @@
       "id": "lithuania-presidential-palace-of-lithuania",
       "name": "Presidential Palace of Lithuania",
       "aliases": "Presidential Palace, Vilnius",
-      "built": 1400,
-      "yearDisplay": "1400",
+      "built": 1834,
+      "yearDisplay": "1834",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
       "themes": [
         "historic"
       ],
-      "era": "medieval",
+      "era": "industrial",
       "lat": 54.68316,
       "lng": 25.285871,
       "location": "Lithuania, Europe",
-      "condition": "Building in Vilnius Old Town",
-      "summary": "Presidential Palace of Lithuania — Building in Vilnius Old Town, Lithuania.",
+      "condition": "Official Palace of the President of Lithuania",
+      "summary": "Presidential Palace of Lithuania — Official Palace of the President of Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Presidential_Palace,_Vilnius",
       "notability": 53
     },
@@ -342,7 +342,7 @@
       "lat": 55.099,
       "lng": 22.986,
       "location": "Lithuania, Europe",
-      "condition": "Castle",
+      "condition": "Castle in Lithuania",
       "summary": "Panemunė Castle — Castle in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Panemunė_Castle",
       "notability": 32
@@ -444,8 +444,8 @@
       "lat": 54.694167,
       "lng": 25.306389,
       "location": "Lithuania, Europe",
-      "condition": "Church",
-      "summary": "Church of St. Peter and St. Paul, Vilnius — Church in Lithuania.",
+      "condition": "Roman Catholic church in Vilnius, Lithuania",
+      "summary": "Church of St. Peter and St. Paul, Vilnius — Roman Catholic church in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Sts._Peter_and_Paul,_Vilnius",
       "notability": 40
     },
@@ -497,7 +497,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 54.698787,
       "lng": 25.320954,
@@ -570,16 +572,16 @@
     {
       "id": "lithuania-curonian-spit",
       "name": "Curonian Spit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 55.274444,
       "lng": 20.970833,
       "location": "Lithuania, Europe",
@@ -623,8 +625,8 @@
       "lat": 54.674444,
       "lng": 25.289444,
       "location": "Lithuania, Europe",
-      "condition": "City gate",
-      "summary": "Gate of Dawn — City gate in Lithuania.",
+      "condition": "Historic city gate and Catholic shrine in Vilnius, Lithuania",
+      "summary": "Gate of Dawn — Historic city gate and Catholic shrine in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gate_of_Dawn",
       "notability": 59
     },
@@ -698,9 +700,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 54.894167,
       "lng": 23.928056,
@@ -843,7 +843,7 @@
       "lat": 55.315972,
       "lng": 25.563333,
       "location": "Lithuania, Europe",
-      "condition": "Observatory",
+      "condition": "Observatory in Lithuania",
       "summary": "Molėtai Astronomical Observatory — Observatory in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Molėtai_Astronomical_Observatory",
       "notability": 32
@@ -1003,8 +1003,8 @@
       "lat": 54.747778,
       "lng": 25.2925,
       "location": "Lithuania, Europe",
-      "condition": "Building in Lithuania",
-      "summary": "Verkiai Palace — Building in Lithuania.",
+      "condition": "18th-century neoclassical mansion in Verkiai, Vilnius, Lithuania",
+      "summary": "Verkiai Palace — 18th-century neoclassical mansion in Verkiai, Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Verkiai_Palace",
       "notability": 31
     },
@@ -1258,8 +1258,8 @@
       "lat": 55.722796,
       "lng": 24.356237,
       "location": "Lithuania, Europe",
-      "condition": "Cathedral",
-      "summary": "Panevėžys Cathedral — Cathedral in Lithuania.",
+      "condition": "Roman Catholic cathedral in Panevėžys, Lithuania",
+      "summary": "Panevėžys Cathedral — Roman Catholic cathedral in Panevėžys, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Panevėžys_Cathedral",
       "notability": 31
     },
@@ -1460,7 +1460,7 @@
       "lat": 55.814167,
       "lng": 25.819444,
       "location": "Lithuania, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Lithuania",
       "summary": "Sartai — Lake in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sartai",
       "notability": 32
@@ -1480,7 +1480,7 @@
       "lat": 55.4475,
       "lng": 25.890833,
       "location": "Lithuania, Europe",
-      "condition": "Lake",
+      "condition": "Lake in Lithuania",
       "summary": "Tauragnas — Lake in Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tauragnas",
       "notability": 34
@@ -1659,8 +1659,8 @@
       "lat": 54.690833,
       "lng": 25.291111,
       "location": "Lithuania, Europe",
-      "condition": "Building in Vilnius, Lithuania",
-      "summary": "Vilnius Palace of Concerts and Sports — Building in Vilnius, Lithuania.",
+      "condition": "Indoor arena in Vilnius, Lithuania",
+      "summary": "Vilnius Palace of Concerts and Sports — Indoor arena in Vilnius, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Vilnius_Palace_of_Concerts_and_Sports",
       "notability": 35
     },
@@ -1911,8 +1911,8 @@
       "lat": 54.696,
       "lng": 25.278,
       "location": "Lithuania, Europe",
-      "condition": "Building in Vilnius, tallest skyscraper in the Baltic states",
-      "summary": "Europa Tower — Building in Vilnius, tallest skyscraper in the Baltic states in Lithuania.",
+      "condition": "Skyscraper located in Vilnius CBD, Lithuania",
+      "summary": "Europa Tower — Skyscraper located in Vilnius CBD, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Europa_Tower",
       "notability": 47
     },
@@ -1950,8 +1950,8 @@
       "lat": 55.92,
       "lng": 23.282778,
       "location": "Lithuania, Europe",
-      "condition": "Architectural structure",
-      "summary": "Šiauliai Arena — Architectural structure in Lithuania.",
+      "condition": "Arena in Šiauliai, Lithuania",
+      "summary": "Šiauliai Arena — Arena in Šiauliai, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Šiauliai_Arena",
       "notability": 40
     },
@@ -2031,8 +2031,8 @@
       "lat": 55.687511,
       "lng": 21.152131,
       "location": "Lithuania, Europe",
-      "condition": "Stadium",
-      "summary": "Švyturys Arena — Stadium in Lithuania.",
+      "condition": "Sports venue in Klaipėda, Lithuania",
+      "summary": "Švyturys Arena — Sports venue in Klaipėda, Lithuania.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Švyturys_Arena",
       "notability": 42
     },

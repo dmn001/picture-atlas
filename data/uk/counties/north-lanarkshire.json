@@ -137,8 +137,8 @@
       "lat": 55.794,
       "lng": -4.027,
       "location": "North Lanarkshire, Scotland",
-      "condition": "Architectural structure in North Lanarkshire, Scotland, UK",
-      "summary": "Bothwellhaugh Roman Fort — Architectural structure in North Lanarkshire, Scotland, UK.",
+      "condition": "Site now located within Strathclyde Country Park in North Lanarkshire, Scotland",
+      "summary": "Bothwellhaugh Roman Fort — Site now located within Strathclyde Country Park in North Lanarkshire, Scotland.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bothwellhaugh_Roman_Fort",
       "notability": 31
     },
@@ -238,8 +238,8 @@
       "lat": 55.9644,
       "lng": -4.0323,
       "location": "North Lanarkshire, Scotland",
-      "condition": "Site of Roman fort on the Antonine Wall in central Scotland",
-      "summary": "Croy Hill Roman fort — Site of Roman fort on the Antonine Wall in central Scotland.",
+      "condition": "Roman fort, fortlet",
+      "summary": "Croy Hill Roman fort — Roman fort, fortlet in North Lanarkshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Croy_Hill",
       "notability": 32
     },
@@ -372,7 +372,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "georgian",
       "lat": 55.841,
       "lng": -3.973,

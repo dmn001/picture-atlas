@@ -77,8 +77,8 @@
       "lat": 16.783864,
       "lng": -62.186322,
       "location": "Montserrat, North America",
-      "condition": "Architectural structure",
-      "summary": "Blakes Estate Stadium — Architectural structure in Montserrat.",
+      "condition": "Football stadium in Montserrat",
+      "summary": "Blakes Estate Stadium — Football stadium in Montserrat.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Blakes_Estate_Stadium",
       "notability": 33
     },
@@ -110,9 +110,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 16.788622,
       "lng": -62.187988,

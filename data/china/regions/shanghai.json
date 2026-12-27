@@ -90,14 +90,14 @@
       "era": "industrial",
       "lat": 31.256633,
       "lng": 121.48785,
-      "condition": "Building in 1933 Old Millfun, Shanghai, China",
+      "condition": "Complex of restaurants and shops in Hongkou District of Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/1933_Old_Millfun",
       "notability": 41,
       "themes": [
         "historic"
       ],
       "location": "Shanghai, East China",
-      "summary": "1933 Old Millfun — Building in 1933 Old Millfun, Shanghai, China."
+      "summary": "1933 Old Millfun — Complex of restaurants and shops in Hongkou District of Shanghai, China."
     },
     {
       "id": "shanghai-city-god-temple-of-shanghai",
@@ -110,14 +110,14 @@
       "era": "medieval",
       "lat": 31.227778,
       "lng": 121.488056,
-      "condition": "Building in Shanghai, China",
+      "condition": "Folk temple in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/City_God_Temple_of_Shanghai",
       "notability": 54,
       "themes": [
         "historic"
       ],
       "location": "Shanghai, East China",
-      "summary": "City God Temple of Shanghai — Building in Shanghai, China."
+      "summary": "City God Temple of Shanghai — Folk temple in Shanghai, China."
     },
     {
       "id": "shanghai-customs-house",
@@ -130,7 +130,7 @@
       "era": "industrial",
       "lat": 31.238611,
       "lng": 121.485417,
-      "condition": "Building in Shanghai, China",
+      "condition": "Eight story building on the Bund, Shanghai",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Custom_House,_Shanghai",
       "notability": 41,
       "themes": [
@@ -138,7 +138,7 @@
       ],
       "aliases": "Custom House, Shanghai",
       "location": "Shanghai, East China",
-      "summary": "Customs House — Building in Shanghai, China."
+      "summary": "Customs House — Eight story building on the Bund, Shanghai."
     },
     {
       "id": "shanghai-hsbc-building",
@@ -151,15 +151,13 @@
       "era": "industrial",
       "lat": 31.238056,
       "lng": 121.485556,
-      "condition": "Building in the Bund, Shanghai, China",
+      "condition": "Six-floor neo-classical building in the Bund area of Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/HSBC_Building,_the_Bund",
       "notability": 43,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "HSBC Building, the Bund",
       "location": "Shanghai, East China",
-      "summary": "HSBC Building — Building in the Bund, Shanghai, China."
+      "summary": "HSBC Building — Six-floor neo-classical building in the Bund area of Shanghai, China."
     },
     {
       "id": "shanghai-jing-an-temple",
@@ -172,14 +170,12 @@
       "era": "modern",
       "lat": 31.225,
       "lng": 121.440833,
-      "condition": "Building in Jing'an Temple, Shanghai, China",
+      "condition": "Buddhist temple in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jing'an_Temple",
       "notability": 56,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Shanghai, East China",
-      "summary": "Jing'an Temple — Building in Jing'an Temple, Shanghai, China."
+      "summary": "Jing'an Temple — Buddhist temple in Shanghai, China."
     },
     {
       "id": "shanghai-longhua-temple",
@@ -436,14 +432,14 @@
       "era": "industrial",
       "lat": 31.243333,
       "lng": 121.440278,
-      "condition": "Building in Shanghai, China",
+      "condition": "Buddhist temple in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jade_Buddha_Temple",
       "notability": 55,
       "themes": [
         "historic"
       ],
       "location": "Shanghai, East China",
-      "summary": "Jade Buddha Temple — Building in Shanghai, China."
+      "summary": "Jade Buddha Temple — Buddhist temple in Shanghai, China."
     },
     {
       "id": "shanghai-peace-hotel",
@@ -456,12 +452,12 @@
       "era": "industrial",
       "lat": 31.241171,
       "lng": 121.484642,
-      "condition": "Building complex in Shanghai, China",
+      "condition": "Hotel on The Bund in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Peace_Hotel",
       "notability": 45,
       "themes": [],
       "location": "Shanghai, East China",
-      "summary": "Peace Hotel — Building complex in Shanghai, China."
+      "summary": "Peace Hotel — Hotel on The Bund in Shanghai, China."
     },
     {
       "id": "shanghai-broadway-mansions",
@@ -594,14 +590,14 @@
       "era": "modern",
       "lat": 31.183361,
       "lng": 121.43355,
-      "condition": "Building in Shanghai, People's Republic of China",
+      "condition": "Sports venue in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanghai_Indoor_Stadium",
       "notability": 40,
       "themes": [
         "attraction"
       ],
       "location": "Shanghai, East China",
-      "summary": "Shanghai Indoor Stadium — Building in Shanghai, People's Republic of China."
+      "summary": "Shanghai Indoor Stadium — Sports venue in Shanghai, China."
     },
     {
       "id": "shanghai-nanpu-bridge",
@@ -864,14 +860,14 @@
       "era": "modern",
       "lat": 31.042,
       "lng": 121.355522,
-      "condition": "Building in Shanghai, China",
+      "condition": "Tennis venue in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Qizhong_Forest_Sports_City_Arena",
       "notability": 43,
       "themes": [
         "attraction"
       ],
       "location": "Shanghai, East China",
-      "summary": "Qizhong Forest Sports City Arena — Building in Shanghai, China."
+      "summary": "Qizhong Forest Sports City Arena — Tennis venue in Shanghai, China."
     },
     {
       "id": "shanghai-plaza-66",
@@ -884,12 +880,12 @@
       "era": "modern",
       "lat": 31.229917,
       "lng": 121.449306,
-      "condition": "Building complex in Shanghai, China",
+      "condition": "Skyscraper complex in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Plaza_66",
       "notability": 41,
       "themes": [],
       "location": "Shanghai, East China",
-      "summary": "Plaza 66 — Building complex in Shanghai, China."
+      "summary": "Plaza 66 — Skyscraper complex in Shanghai, China."
     },
     {
       "id": "shanghai-shimao-international-plaza",
@@ -921,14 +917,14 @@
       "era": "industrial",
       "lat": 31.256167,
       "lng": 121.505,
-      "condition": "Building in Shanghai, People's Republic of China",
+      "condition": "Museum and former synagogue in Shanghai, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanghai_Jewish_Refugees_Museum",
       "notability": 39,
       "themes": [
         "attraction"
       ],
       "location": "Shanghai, East China",
-      "summary": "Shanghai Jewish Refugees Museum — Building in Shanghai, People's Republic of China."
+      "summary": "Shanghai Jewish Refugees Museum — Museum and former synagogue in Shanghai, China."
     },
     {
       "id": "shanghai-shanghai-world-financial-center",

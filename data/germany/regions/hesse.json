@@ -399,14 +399,14 @@
       "era": "industrial",
       "lat": 50.116944,
       "lng": 8.679722,
-      "condition": "Landmark of Frankfurt in Hesse, Germany",
+      "condition": "City gate, part of the late-medieval fortifications of Frankfurt am Main",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Eschenheimer_Turm",
       "notability": 40,
       "themes": [
         "historic"
       ],
       "location": "Hesse, Western Germany",
-      "summary": "Eschenheimer Turm — Landmark of Frankfurt in Hesse, Germany."
+      "summary": "Eschenheimer Turm — City gate, part of the late-medieval fortifications of Frankfurt am Main in Hesse."
     },
     {
       "id": "hesse-hadamar-euthanasia-centre",
@@ -441,7 +441,7 @@
       "era": "industrial",
       "lat": 50.08474,
       "lng": 8.2477,
-      "condition": "Building in Wiesbaden, Hesse, Germany",
+      "condition": "Spa house in Wiesbaden, the capital of Hesse, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurhaus,_Wiesbaden",
       "notability": 44,
       "themes": [
@@ -449,21 +449,21 @@
         "attraction"
       ],
       "location": "Hesse, Western Germany",
-      "summary": "Kurhaus Wiesbaden — Building in Wiesbaden, Hesse, Germany."
+      "summary": "Kurhaus Wiesbaden — Spa house in Wiesbaden, the capital of Hesse, Germany."
     },
     {
       "id": "hesse-messel-pit",
       "name": "Messel Pit",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 49.9175,
       "lng": 8.756667,
       "location": "Hesse, Western Germany",
@@ -503,14 +503,14 @@
       "era": "medieval",
       "lat": 50.110278,
       "lng": 8.681667,
-      "condition": "Building in Frankfurt, Hesse, Germany",
+      "condition": "City Hall of Frankfurt",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Römer",
       "notability": 53,
       "themes": [
         "historic"
       ],
       "location": "Hesse, Western Germany",
-      "summary": "Römer — Building in Frankfurt, Hesse, Germany."
+      "summary": "Römer — City Hall of Frankfurt in Hesse."
     },
     {
       "id": "hesse-zeil",
@@ -937,12 +937,12 @@
       "era": "modern",
       "lat": 49.8856,
       "lng": 8.65583,
-      "condition": "Architectural structure in Hesse, Germany",
+      "condition": "Residential building complex in Darmstadt, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Waldspirale",
       "notability": 43,
       "themes": [],
       "location": "Hesse, Western Germany",
-      "summary": "Waldspirale — Architectural structure in Hesse, Germany."
+      "summary": "Waldspirale — Residential building complex in Darmstadt, Hesse, Germany."
     },
     {
       "id": "hesse-kellerwald-edersee-national-park",

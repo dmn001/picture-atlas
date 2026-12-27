@@ -85,16 +85,16 @@
     {
       "id": "chad-ennedi-plateau",
       "name": "Ennedi Plateau",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 17.0,
       "lng": 23.0,
       "location": "Chad, Africa",
@@ -106,16 +106,16 @@
     {
       "id": "chad-lakes-of-ounianga",
       "name": "Lakes of Ounianga",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 18.983333,
       "lng": 20.666667,
       "location": "Chad, Africa",
@@ -132,9 +132,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 12.110417,
       "lng": 15.050833,
@@ -159,8 +157,8 @@
       "lat": 8.56708,
       "lng": 16.0929,
       "location": "Chad, Africa",
-      "condition": "Building in Chad",
-      "summary": "Sacred Heart Cathedral, Moundou — Building in Chad.",
+      "condition": "Religious building of the Catholic Church",
+      "summary": "Sacred Heart Cathedral, Moundou — Religious building of the Catholic Church in Chad.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Moundou",
       "notability": 16
     },
@@ -461,7 +459,7 @@
       "lat": 19.016667,
       "lng": 20.513889,
       "location": "Chad, Africa",
-      "condition": "Lake",
+      "condition": "Lake in Chad",
       "summary": "Lake Katam — Lake in Chad.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Katam",
       "notability": 29
@@ -501,7 +499,7 @@
       "lat": 19.05719,
       "lng": 20.50634,
       "location": "Chad, Africa",
-      "condition": "Lake",
+      "condition": "Lake in Chad",
       "summary": "Lake Yoa — Lake in Chad.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Yoa",
       "notability": 41
@@ -521,7 +519,7 @@
       "lat": 9.616667,
       "lng": 14.166667,
       "location": "Chad, Africa",
-      "condition": "Lake",
+      "condition": "Lake in Chad",
       "summary": "Léré Lake — Lake in Chad.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Léré_Lake",
       "notability": 23
@@ -781,8 +779,8 @@
       "lat": 12.100053,
       "lng": 15.055072,
       "location": "Chad, Africa",
-      "condition": "Building in Chad",
-      "summary": "Stade Omnisports Idriss Mahamat Ouya — Building in Chad.",
+      "condition": "Sports venue in N'Djamena, Chad",
+      "summary": "Stade Omnisports Idriss Mahamat Ouya — Sports venue in N'Djamena, Chad.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Omnisports_Idriss_Mahamat_Ouya",
       "notability": 32
     },
@@ -800,8 +798,8 @@
       "lat": 12.129722,
       "lng": 15.077778,
       "location": "Chad, Africa",
-      "condition": "Building in Chad",
-      "summary": "Kempinski Hotel N'Djamena — Building in Chad.",
+      "condition": "Luxury hotel in N'Djamena, the capital of Chad",
+      "summary": "Kempinski Hotel N'Djamena — Luxury hotel in N'Djamena, the capital of Chad.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ledger_Plaza_Hotel_N'Djamena",
       "notability": 20
     },

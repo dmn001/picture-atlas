@@ -111,9 +111,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -27.339,
       "lng": -55.8689,
@@ -409,9 +407,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -21.040096,
       "lng": -57.872135,
@@ -469,7 +465,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": -25.2927,
       "lng": -57.5894,
@@ -528,9 +526,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -25.341944,
       "lng": -57.508333,
@@ -754,8 +750,8 @@
       "lat": -25.901667,
       "lng": -56.16,
       "location": "Paraguay, South America",
-      "condition": "Mountain",
-      "summary": "Cerro Tres Kandú — Mountain in Paraguay.",
+      "condition": "Highest mountain in Paraguay",
+      "summary": "Cerro Tres Kandú — Highest mountain in Paraguay.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerro_Tres_Kandú",
       "notability": 49
     },
@@ -855,8 +851,8 @@
       "lat": -25.212,
       "lng": -54.494,
       "location": "Paraguay, South America",
-      "condition": "Notable landmark",
-      "summary": "Pikyry Refuge — Notable landmark in Paraguay.",
+      "condition": "Biological reserve in the Alto Paraná Department of Paraguay, on the right bank of the Paraná River",
+      "summary": "Pikyry Refuge — Biological reserve in the Alto Paraná Department of Paraguay, on the right bank of the Paraná River.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pikyry_Refuge",
       "notability": 12
     },
@@ -876,8 +872,8 @@
       "lat": -25.072223,
       "lng": -54.716187,
       "location": "Paraguay, South America",
-      "condition": "Notable landmark",
-      "summary": "Reserva ecológica Itabó — Notable landmark in Paraguay.",
+      "condition": "8 as sites for ecological reserve by the Itaipu dam, the largest dam in production in the world",
+      "summary": "Reserva ecológica Itabó — 8 as sites for ecological reserve by the Itaipu dam, the largest dam in production in the world in Paraguay.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Reserva_Itabó",
       "notability": 16
     },
@@ -896,8 +892,8 @@
       "lat": -25.561944,
       "lng": -54.631389,
       "location": "Paraguay, South America",
-      "condition": "Waterfall",
-      "summary": "Saltos del Monday — Waterfall in Paraguay.",
+      "condition": "Waterfall in Alto Paraná, Paraguay",
+      "summary": "Saltos del Monday — Waterfall in Alto Paraná, Paraguay.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Saltos_del_Monday",
       "notability": 32
     },
@@ -1349,8 +1345,8 @@
       "lat": -25.276088,
       "lng": -57.638021,
       "location": "Paraguay, South America",
-      "condition": "Notable landmark",
-      "summary": "Costanera de Asunción — Notable landmark in Paraguay.",
+      "condition": "Generic name for the avenues and pedestrian promenades in Asunción along the banks of the Paraguay River",
+      "summary": "Costanera de Asunción — Generic name for the avenues and pedestrian promenades in Asunción along the banks of the Paraguay River.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Costanera_de_Asunción",
       "notability": 23
     },

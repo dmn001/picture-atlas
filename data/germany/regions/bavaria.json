@@ -78,8 +78,8 @@
       "lat": 48.141049,
       "lng": 11.578714,
       "location": "Bavaria, Southern Germany",
-      "condition": "Building in Munich, Upper Bavaria, Germany",
-      "summary": "Munich Residence — Building in Munich, Upper Bavaria, Germany.",
+      "condition": "Palace in Munich, Germany",
+      "summary": "Munich Residence — Palace in Munich, Bavaria, Germany.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Munich_Residenz",
       "notability": 71
     },
@@ -777,14 +777,14 @@
       "era": "industrial",
       "lat": 49.426633,
       "lng": 11.11753,
-      "condition": "Building complex in Bavaria, Germany",
+      "condition": "Complex of structures and clearings built for political rallies in Nuremberg, Germany",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nazi_Party_rally_grounds",
       "notability": 66,
       "themes": [
         "historic"
       ],
       "location": "Bavaria, Southern Germany",
-      "summary": "Nazi party rally grounds — Building complex in Bavaria, Germany."
+      "summary": "Nazi party rally grounds — Complex of structures and clearings built for political rallies in Nuremberg, Bavaria, Germany."
     },
     {
       "id": "bavaria-haus-der-kunst",

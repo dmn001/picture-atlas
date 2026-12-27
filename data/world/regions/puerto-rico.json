@@ -358,9 +358,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 18.434028,
       "lng": -66.343889,
@@ -681,6 +679,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -1195,8 +1194,8 @@
       "lat": 18.466146,
       "lng": -66.111422,
       "location": "Puerto Rico, North America",
-      "condition": "Historic building in San Juan, Puerto Rico",
-      "summary": "Antiguo Casino de Puerto Rico — Historic building in San Juan, Puerto Rico.",
+      "condition": "Beaux Arts architecture style building",
+      "summary": "Antiguo Casino de Puerto Rico — Beaux Arts architecture style building in Puerto Rico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Antiguo_Casino_de_Puerto_Rico",
       "notability": 31
     },
@@ -1256,8 +1255,8 @@
       "lat": 18.466989,
       "lng": -66.10401,
       "location": "Puerto Rico, North America",
-      "condition": "Historic building in San Juan, Puerto Rico",
-      "summary": "Old School of Tropical Medicine Building — Historic building in San Juan, Puerto Rico.",
+      "condition": "Historic place in San Juan, Puerto Rico",
+      "summary": "Old School of Tropical Medicine Building — Historic place in San Juan, Puerto Rico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/School_of_Tropical_Medicine_(Puerto_Rico)",
       "notability": 29
     },
@@ -1769,7 +1768,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 18.463711,
       "lng": -66.092194,
@@ -1812,7 +1813,7 @@
       ],
       "era": "modern",
       "lat": 18.3925,
-      "lng": -66.974444,
+      "lng": -65.97444,
       "location": "Puerto Rico, North America",
       "condition": "Shopping mall located in Carolina, Puerto Rico",
       "summary": "Plaza Carolina — Shopping mall located in Carolina, Puerto Rico.",

@@ -1122,8 +1122,8 @@
       "name": "Eastville Stadium",
       "built": 1897,
       "yearDisplay": "1897",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 1998,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "historic",

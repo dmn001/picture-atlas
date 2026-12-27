@@ -381,8 +381,8 @@
       "lat": 29.960739,
       "lng": -90.063894,
       "location": "Louisiana, South",
-      "condition": "Building in New Orleans, USA",
-      "summary": "Lafitte's Blacksmith Shop — Building in New Orleans, Louisiana, USA.",
+      "condition": "Historic structure at the corner of Bourbon Street and St",
+      "summary": "Lafitte's Blacksmith Shop — Historic structure at the corner of Bourbon Street and St in Louisiana.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lafitte's_Blacksmith_Shop",
       "notability": 48
     },
@@ -502,8 +502,8 @@
       "lat": 30.446389,
       "lng": -91.185,
       "location": "Louisiana, South",
-      "condition": "Building in Louisiana, United States",
-      "summary": "Old Louisiana Governor's Mansion — Building in Louisiana, United States.",
+      "condition": "Historic house in Louisiana, United States",
+      "summary": "Old Louisiana Governor's Mansion — Historic house in Louisiana, United States.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Louisiana_Governor's_Mansion",
       "notability": 37
     },
@@ -656,9 +656,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 30.2225,
       "lng": -92.023889,

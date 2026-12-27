@@ -847,9 +847,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "engineering",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "victorian",
       "lat": 54.5844,
       "lng": -1.22801,
@@ -1119,8 +1117,8 @@
       "lat": 54.080833,
       "lng": -1.685556,
       "location": "North Yorkshire, England",
-      "condition": "Site of Special Scientific Interest in North Yorkshire, England",
-      "summary": "Brimham Rocks — Site of Special Scientific Interest in North Yorkshire, England.",
+      "condition": "Outcrop of Millstone Grit",
+      "summary": "Brimham Rocks — Outcrop of Millstone Grit in North Yorkshire.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Brimham_Rocks",
       "notability": 42
     },

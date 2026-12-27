@@ -232,8 +232,8 @@
     {
       "id": "mexico-mexico-city-metropolitan-cathedral",
       "name": "Mexico City Metropolitan Cathedral",
-      "built": 1570,
-      "yearDisplay": "1570",
+      "built": 1573,
+      "yearDisplay": "1573–1813",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -715,8 +715,8 @@
       "lat": 16.926389,
       "lng": -96.359444,
       "location": "Mexico, North America",
-      "condition": "Human settlement",
-      "summary": "Mitla — Human settlement in Mexico.",
+      "condition": "Archeological site in the state of Oaxaca in Mexico",
+      "summary": "Mitla — Archeological site in the state of Oaxaca in Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitla",
       "notability": 60
     },
@@ -864,16 +864,16 @@
     {
       "id": "mexico-revillagigedo-islands",
       "name": "Revillagigedo Islands",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 18.821389,
       "lng": -112.763889,
       "location": "Mexico, North America",
@@ -1180,7 +1180,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 19.420556,
       "lng": -99.181667,
@@ -1633,8 +1635,8 @@
       "lat": 19.511389,
       "lng": -103.618056,
       "location": "Mexico, North America",
-      "condition": "Mountain",
-      "summary": "Volcán de Colima — Mountain in Mexico.",
+      "condition": "Volcano in Mexico",
+      "summary": "Volcán de Colima — Volcano in Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Volcán_de_Colima",
       "notability": 77
     },

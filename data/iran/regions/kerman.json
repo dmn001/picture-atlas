@@ -87,16 +87,16 @@
       "id": "kerman-dasht-e-lut",
       "name": "Dasht-e Lut",
       "aliases": "Lut Desert",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 30.263889,
       "lng": 59.241111,
       "location": "Kerman, Eastern Iran",

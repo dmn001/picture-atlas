@@ -143,8 +143,8 @@
     {
       "id": "centre-val-de-loire-chartres-cathedral",
       "name": "Chartres Cathedral",
-      "built": 1145,
-      "yearDisplay": "1145",
+      "built": 1252,
+      "yearDisplay": "1194–1252",
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
@@ -600,14 +600,14 @@
       "era": "industrial",
       "lat": 47.9025,
       "lng": 1.909,
-      "condition": "Human settlement in Centre-Val de Loire, France",
+      "condition": "Ancient capital city of the Carnutes in Gaul",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cenabum",
       "notability": 36,
       "themes": [
         "historic"
       ],
       "location": "Centre-Val de Loire, Western France",
-      "summary": "Cenabum — Human settlement in Centre-Val de Loire, France."
+      "summary": "Cenabum — Ancient capital city of the Carnutes in Gaul, Centre-Val de Loire."
     },
     {
       "id": "centre-val-de-loire-chinon-castle",

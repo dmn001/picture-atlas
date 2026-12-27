@@ -135,9 +135,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": -1.286944,
       "lng": 36.820556,
@@ -189,16 +187,16 @@
       "id": "kenya-kenya-lake-system-in-the-great-rift-valley",
       "name": "Kenya Lake System in the Great Rift Valley",
       "aliases": "Great Rift Valley, Kenya",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 0.4425,
       "lng": 36.24,
       "location": "Kenya, Africa",
@@ -230,16 +228,16 @@
     {
       "id": "kenya-lake-turkana-national-parks",
       "name": "Lake Turkana National Parks",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 3.051306,
       "lng": 36.503667,
       "location": "Kenya, Africa",
@@ -283,8 +281,8 @@
       "lat": -4.06015,
       "lng": 39.67958,
       "location": "Kenya, Africa",
-      "condition": "Place of worship in Mombasa, Kenya",
-      "summary": "Mandhry Mosque — Place of worship in Mombasa, Kenya.",
+      "condition": "Mosque in Mombasa, Kenya",
+      "summary": "Mandhry Mosque — Mosque in Mombasa, Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandhry_Mosque",
       "notability": 30
     },
@@ -340,8 +338,8 @@
       "lat": -1.292222,
       "lng": 36.842222,
       "location": "Kenya, Africa",
-      "condition": "Building in Kenya",
-      "summary": "Nairobi City Stadium — Building in Kenya.",
+      "condition": "Stadium in Nairobi, Kenya",
+      "summary": "Nairobi City Stadium — Stadium in Nairobi, Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nairobi_City_Stadium",
       "notability": 29
     },
@@ -360,8 +358,8 @@
       "lat": 2.70661,
       "lng": 36.14191,
       "location": "Kenya, Africa",
-      "condition": "Site of possible prehistoric massacre",
-      "summary": "Nataruk — Site of possible prehistoric massacre in Kenya.",
+      "condition": "Archaeological site in Turkana County, Kenya",
+      "summary": "Nataruk — Archaeological site in Turkana County, Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nataruk",
       "notability": 33
     },
@@ -378,8 +376,8 @@
       "lat": -1.286944,
       "lng": 36.818056,
       "location": "Kenya, Africa",
-      "condition": "Building in Africa",
-      "summary": "Nyayo House — Building in Africa, Kenya.",
+      "condition": "Skyscraper in Nairobi, Kenya",
+      "summary": "Nyayo House — Skyscraper in Nairobi, Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nyayo_House",
       "notability": 30
     },
@@ -454,8 +452,8 @@
       "lat": -0.362972,
       "lng": 37.068028,
       "location": "Kenya, Africa",
-      "condition": "Building in Kenya",
-      "summary": "Sagana Lodge — Building in Kenya.",
+      "condition": "Kenyan state lodge",
+      "summary": "Sagana Lodge — Kenyan state lodge in Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sagana_Lodge",
       "notability": 32
     },
@@ -612,8 +610,8 @@
       "lat": -1.282778,
       "lng": 36.8,
       "location": "Kenya, Africa",
-      "condition": "Building in Kenya",
-      "summary": "State House — Building in Kenya.",
+      "condition": "Official residence of the President of Kenya",
+      "summary": "State House — Official residence of the President of Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/State_House,_Nairobi",
       "notability": 37
     },
@@ -932,8 +930,8 @@
       "lat": 0.633333,
       "lng": 36.083333,
       "location": "Kenya, Africa",
-      "condition": "Lake",
-      "summary": "Lake Baringo — Lake in Kenya.",
+      "condition": "Freshwater lake in Kenya",
+      "summary": "Lake Baringo — Freshwater lake in Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Baringo",
       "notability": 73
     },
@@ -1092,8 +1090,8 @@
       "lat": -0.366667,
       "lng": 36.083333,
       "location": "Kenya, Africa",
-      "condition": "Soda lake",
-      "summary": "Lake Nakuru — Soda lake in Kenya.",
+      "condition": "Rift Valley lakes",
+      "summary": "Lake Nakuru — Rift Valley lakes in Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lake_Nakuru",
       "notability": 78
     },
@@ -1192,8 +1190,8 @@
       "lat": -0.38,
       "lng": 34.5,
       "location": "Kenya, Africa",
-      "condition": "Mountain",
-      "summary": "Mount Homa — Mountain in Kenya.",
+      "condition": "Mountain located in western Kenya",
+      "summary": "Mount Homa — Mountain located in western Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Homa",
       "notability": 43
     },
@@ -1272,8 +1270,8 @@
       "lat": 2.733333,
       "lng": 36.916667,
       "location": "Kenya, Africa",
-      "condition": "Mountain",
-      "summary": "Mount Kulal — Mountain in Kenya.",
+      "condition": "Extinct volcano in northern Kenya",
+      "summary": "Mount Kulal — Extinct volcano in northern Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mount_Kulal",
       "notability": 34
     },
@@ -2044,8 +2042,8 @@
       "lat": -1.300087,
       "lng": 36.813017,
       "location": "Kenya, Africa",
-      "condition": "Building in Kenya",
-      "summary": "Britam Tower — Building in Kenya.",
+      "condition": "Commercial building in Nairobi owned by British-American Investments Company",
+      "summary": "Britam Tower — Commercial building in Nairobi owned by British-American Investments Company in Kenya.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Britam_Tower",
       "notability": 41
     }

@@ -110,6 +110,7 @@
       "status": "standing",
       "category": "modern",
       "themes": [
+        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -302,8 +303,8 @@
       "lat": 25.141944,
       "lng": 55.404739,
       "location": "United Arab Emirates, Asia",
-      "condition": "Architectural structure",
-      "summary": "Dubai International City — Architectural structure in the United Arab Emirates.",
+      "condition": "Country-themed collection of residences, businesses",
+      "summary": "Dubai International City — Country-themed collection of residences, businesses in the United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubai_International_City",
       "notability": 38
     },
@@ -478,8 +479,8 @@
       "lat": 25.132778,
       "lng": 55.184722,
       "location": "United Arab Emirates, Asia",
-      "condition": "Architectural structure",
-      "summary": "Madinat Jumeirah — Architectural structure in the United Arab Emirates.",
+      "condition": "Resort in Dubai",
+      "summary": "Madinat Jumeirah — Resort in Dubai, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Madinat_Jumeirah",
       "notability": 38
     },
@@ -535,8 +536,8 @@
       "lat": 25.054444,
       "lng": 55.131389,
       "location": "United Arab Emirates, Asia",
-      "condition": "Tower block",
-      "summary": "Nakheel Tower — Tower block in the United Arab Emirates.",
+      "condition": "Cancelled skyscraper",
+      "summary": "Nakheel Tower — Cancelled skyscraper in the United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Nakheel_Tower",
       "notability": 64
     },
@@ -568,9 +569,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 24.226,
       "lng": 55.747,
@@ -608,9 +607,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 25.240496,
       "lng": 55.317594,
@@ -713,8 +710,8 @@
       "lat": 25.4,
       "lng": 56.25,
       "location": "United Arab Emirates, Asia",
-      "condition": "UNESCO World Heritage Site · Wadi in UAE",
-      "summary": "Wadi Wurayah — UNESCO World Heritage Site · Wadi in UAE, United Arab Emirates.",
+      "condition": "UNESCO World Heritage Site · Nature preserve in the UAE",
+      "summary": "Wadi Wurayah — UNESCO World Heritage Site · Nature preserve in the UAE, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Wadi_Wurayah",
       "notability": 68
     },
@@ -972,8 +969,8 @@
       "lat": 25.225583,
       "lng": 55.288769,
       "location": "United Arab Emirates, Asia",
-      "condition": "Architectural structure",
-      "summary": "Dubai World Trade Centre — Architectural structure in the United Arab Emirates.",
+      "condition": "Convention and exhibition centre in Dubai, United Arab Emirates",
+      "summary": "Dubai World Trade Centre — Convention and exhibition centre in Dubai, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubai_World_Trade_Centre",
       "notability": 49
     },
@@ -1010,8 +1007,8 @@
       "lat": 24.452764,
       "lng": 54.392019,
       "location": "United Arab Emirates, Asia",
-      "condition": "Stadium",
-      "summary": "Mohammed Bin Zayed Stadium — Stadium in the United Arab Emirates.",
+      "condition": "Multi-purpose stadium in Abu Dhabi, UAE",
+      "summary": "Mohammed Bin Zayed Stadium — Multi-purpose stadium in Abu Dhabi, UAE, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mohammed_bin_Zayed_Stadium",
       "notability": 58
     },
@@ -1106,8 +1103,8 @@
       "lat": 25.140833,
       "lng": 55.190278,
       "location": "United Arab Emirates, Asia",
-      "condition": "Architectural structure",
-      "summary": "Jumeirah Beach Hotel — Architectural structure in the United Arab Emirates.",
+      "condition": "Hotel in Dubai, United Arab Emirates",
+      "summary": "Jumeirah Beach Hotel — Hotel in Dubai, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jumeirah_Beach_Hotel",
       "notability": 47
     },
@@ -1162,8 +1159,8 @@
       "lat": 25.2217,
       "lng": 55.3525,
       "location": "United Arab Emirates, Asia",
-      "condition": "Building complex in Emirate of Dubai, United Arab Emirates",
-      "summary": "Dubai Festival City — Building complex in Emirate of Dubai, United Arab Emirates.",
+      "condition": "Mixed-use development in Dubai, United Arab Emirates",
+      "summary": "Dubai Festival City — Mixed-use development in Dubai, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Dubai_Festival_City",
       "notability": 38
     },
@@ -1297,8 +1294,8 @@
       "lat": 25.194006,
       "lng": 55.27905,
       "location": "United Arab Emirates, Asia",
-      "condition": "Tower block",
-      "summary": "Address Downtown — Tower block in the United Arab Emirates.",
+      "condition": "Hotel tower in Dubai, United Arab Emirates",
+      "summary": "Address Downtown — Hotel tower in Dubai, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Address_Downtown",
       "notability": 54
     },
@@ -1469,8 +1466,8 @@
       "lat": 24.470244,
       "lng": 54.606075,
       "location": "United Arab Emirates, Asia",
-      "condition": "Race track",
-      "summary": "Yas Marina Circuit — Race track in the United Arab Emirates.",
+      "condition": "Motorsport race track in Abu Dhabi, United Arab Emirates",
+      "summary": "Yas Marina Circuit — Motorsport race track in Abu Dhabi, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit",
       "notability": 81
     },
@@ -1707,8 +1704,8 @@
       "lat": 24.488056,
       "lng": 54.356389,
       "location": "United Arab Emirates, Asia",
-      "condition": "Skyscraper",
-      "summary": "Central Market Project — Skyscraper in the United Arab Emirates.",
+      "condition": "Complex of two skyscrapers in Abu Dhabi, United Arab Emirates",
+      "summary": "Central Market Project — Complex of two skyscrapers in Abu Dhabi, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/World_Trade_Center_Abu_Dhabi",
       "notability": 52
     },
@@ -1745,8 +1742,8 @@
       "lat": 24.462078,
       "lng": 54.324053,
       "location": "United Arab Emirates, Asia",
-      "condition": "Tower block",
-      "summary": "ADNOC Headquarters — Tower block in the United Arab Emirates.",
+      "condition": "Skyscraper in Abu Dhabi",
+      "summary": "ADNOC Headquarters — Skyscraper in Abu Dhabi, United Arab Emirates.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/ADNOC_Headquarters",
       "notability": 38
     },

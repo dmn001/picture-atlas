@@ -48,14 +48,14 @@
       "era": "renaissance",
       "lat": 34.166278,
       "lng": 77.586389,
-      "condition": "Building in Ladakh, India",
+      "condition": "Former royal palace in Ladakh",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Leh_Palace",
       "notability": 50,
       "themes": [
         "historic"
       ],
       "location": "Ladakh, North India",
-      "summary": "Leh Palace — Building in Ladakh, India."
+      "summary": "Leh Palace — Former royal palace in Ladakh."
     },
     {
       "id": "ladakh-phuktal-monastery",
@@ -89,14 +89,14 @@
       "era": "renaissance",
       "lat": 34.075833,
       "lng": 77.635278,
-      "condition": "Building in Ladakh, India",
+      "condition": "Summer capital of Ladakh in the past",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shey_Monastery",
       "notability": 33,
       "themes": [
         "historic"
       ],
       "location": "Ladakh, North India",
-      "summary": "Shey Monastery — Building in Ladakh, India."
+      "summary": "Shey Monastery — Summer capital of Ladakh in the past."
     },
     {
       "id": "ladakh-drang-drung-glacier",
@@ -349,13 +349,13 @@
       "era": "modern",
       "lat": 34.173611,
       "lng": 77.574722,
-      "condition": "Building in Ladakh, India",
+      "condition": "Stupa in Ladakh, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Shanti_Stupa,_Ladakh",
       "notability": 43,
       "themes": [],
       "aliases": "Shanti Stupa, Ladakh",
       "location": "Ladakh, North India",
-      "summary": "Shanti Stupa — Building in Ladakh, India."
+      "summary": "Shanti Stupa — Stupa in Ladakh, India."
     }
   ]
 }

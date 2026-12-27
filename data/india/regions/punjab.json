@@ -94,14 +94,14 @@
       "era": "industrial",
       "lat": 31.620123,
       "lng": 74.877727,
-      "condition": "Building in Punjab, India",
+      "condition": "Three-storied building situated at entrance of the Golden Temple complex",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Ramgarhia_Bunga",
       "notability": 34,
       "themes": [
         "historic"
       ],
       "location": "Punjab, North India",
-      "summary": "Ramgarhia bunga — Building in Punjab, India."
+      "summary": "Ramgarhia bunga — Three-storied building situated at entrance of the Golden Temple complex in Punjab."
     },
     {
       "id": "punjab-summer-palace-of-maharaja-ranjit-singh",
@@ -155,12 +155,14 @@
       "era": "industrial",
       "lat": 31.6205,
       "lng": 74.8806,
-      "condition": "Historic site in Punjab, India",
+      "condition": "Garden and memorial in Punjab, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Jallianwala_Bagh",
       "notability": 55,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Punjab, North India",
-      "summary": "Jallianwala Bagh — Historic site in Punjab, India."
+      "summary": "Jallianwala Bagh — Garden and memorial in Punjab, India."
     },
     {
       "id": "punjab-jang-e-azadi-memorial",
@@ -212,8 +214,8 @@
       "status": "standing",
       "category": "castle",
       "era": "industrial",
-      "lat": 30.3835,
-      "lng": 76.432,
+      "lat": 30.64361,
+      "lng": 76.72417,
       "condition": "Derelict fortress located in Punjab, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Manauli_Fort",
       "notability": 32,
@@ -317,7 +319,9 @@
       "condition": "Canal in Punjab, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sirhind_Canal",
       "notability": 34,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Punjab, North India",
       "summary": "Sirhind Canal — Canal in Punjab, India."
     },
@@ -474,13 +478,13 @@
       "era": "modern",
       "lat": 31.674167,
       "lng": 74.755833,
-      "condition": "Building in Punjab, India",
+      "condition": "Ashram of the great Sage Maharishi Valmiki",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bhagwan_Valmiki_Tirath_Sthal",
       "notability": 34,
       "themes": [],
       "aliases": "Bhagwan Valmiki Tirath Sthal",
       "location": "Punjab, North India",
-      "summary": "Ram Teerath — Building in Punjab, India."
+      "summary": "Ram Teerath — Ashram of the great Sage Maharishi Valmiki in Punjab."
     }
   ]
 }

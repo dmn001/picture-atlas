@@ -295,7 +295,6 @@
       "status": "standing",
       "category": "estate",
       "themes": [
-        "historic",
         "attraction"
       ],
       "era": "industrial",
@@ -946,8 +945,8 @@
       "lat": 29.927778,
       "lng": -81.325278,
       "location": "Florida, South",
-      "condition": "Site of a former Spanish fort in St Augustine, Florida",
-      "summary": "Fort Mose Historic State Park — Site of a former Spanish fort in St Augustine, Florida.",
+      "condition": "Former Spanish fort in St",
+      "summary": "Fort Mose Historic State Park — Former Spanish fort in St, Florida.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Fort_Mose",
       "notability": 48
     },

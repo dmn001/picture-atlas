@@ -315,16 +315,16 @@
     {
       "id": "brazil-cerrado",
       "name": "Cerrado",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -14.005694,
       "lng": -47.684611,
       "location": "Brazil, South America",
@@ -378,16 +378,16 @@
     {
       "id": "brazil-pantanal",
       "name": "Pantanal",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -17.4,
       "lng": -57.5,
       "location": "Brazil, South America",
@@ -420,16 +420,16 @@
     {
       "id": "brazil-rocas-atoll",
       "name": "Rocas Atoll",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": -3.866389,
       "lng": -33.801944,
       "location": "Brazil, South America",
@@ -1172,8 +1172,8 @@
       "lat": -23.546611,
       "lng": -46.644361,
       "location": "Brazil, South America",
-      "condition": "Skyscraper",
-      "summary": "Edifício Copan — Skyscraper in Brazil.",
+      "condition": "Skyscraper in São Paulo, Brazil",
+      "summary": "Edifício Copan — Skyscraper in São Paulo, Brazil.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Edifício_Copan",
       "notability": 66
     },
@@ -1567,8 +1567,8 @@
       "name": "Autódromo Internacional Nelson Piquet",
       "built": 1978,
       "yearDisplay": "1978",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2012,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -2018,8 +2018,8 @@
       "lat": -8.040556,
       "lng": -35.008333,
       "location": "Brazil, South America",
-      "condition": "Stadium",
-      "summary": "Arena Pernambuco — Stadium in Brazil.",
+      "condition": "Stadium in São Lourenço da Mata, Brazil",
+      "summary": "Arena Pernambuco — Stadium in São Lourenço da Mata, Brazil.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_Pernambuco",
       "notability": 73
     },
@@ -2080,8 +2080,8 @@
       "lat": -5.82681,
       "lng": -35.21236,
       "location": "Brazil, South America",
-      "condition": "Stadium",
-      "summary": "Arena das Dunas — Stadium in Brazil.",
+      "condition": "Football stadium in Natal, Brazil",
+      "summary": "Arena das Dunas — Football stadium in Natal, Brazil.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Arena_das_Dunas",
       "notability": 71
     },

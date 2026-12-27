@@ -278,7 +278,9 @@
       "condition": "Gedung Batu Temple in Central Java, Indonesia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sam_Poo_Kong",
       "notability": 35,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "Central Java, Java",
       "summary": "Sam Poo Kong — Gedung Batu Temple in Central Java, Indonesia."
     },
@@ -337,9 +339,7 @@
       "condition": "Mosque in Central Java, Indonesia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sheikh_Zayed_Grand_Mosque,_Solo",
       "notability": 30,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Sheikh Zayed Grand Mosque, Solo",
       "location": "Central Java, Java",
       "summary": "Sheikh Zayed Grand Mosque, Surakarta — Mosque in Central Java, Indonesia."
@@ -396,12 +396,12 @@
       "era": "industrial",
       "lat": -6.98393,
       "lng": 110.41056,
-      "condition": "Landmark in Semarang, Central Java, Indonesia",
+      "condition": "Historical landmark in Semarang, Indonesia",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Lawang_Sewu",
       "notability": 37,
       "themes": [],
       "location": "Central Java, Java",
-      "summary": "Lawang Sewu — Landmark in Semarang, Central Java, Indonesia."
+      "summary": "Lawang Sewu — Historical landmark in Semarang, Central Java, Indonesia."
     },
     {
       "id": "central-java-dieng-volcanic-complex",

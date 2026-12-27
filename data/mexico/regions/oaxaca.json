@@ -95,8 +95,8 @@
       "lat": 16.926389,
       "lng": -96.359444,
       "location": "Oaxaca, Southern Mexico",
-      "condition": "Human settlement in Oaxaca",
-      "summary": "Mitla — Human settlement in Oaxaca.",
+      "condition": "Archeological site in the state of Oaxaca in Mexico",
+      "summary": "Mitla — Archeological site in the state of Oaxaca in Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitla",
       "notability": 60
     },
@@ -173,14 +173,14 @@
       "era": "industrial",
       "lat": 16.952667,
       "lng": -96.748833,
-      "condition": "Human settlement in Oaxaca, Mexico",
+      "condition": "Mesoamerican city",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zaachila",
       "notability": 31,
       "themes": [
         "historic"
       ],
       "location": "Oaxaca, Southern Mexico",
-      "summary": "Zaachila — Human settlement in Oaxaca, Mexico."
+      "summary": "Zaachila — Mesoamerican city in Oaxaca."
     },
     {
       "id": "oaxaca-chev-cave",

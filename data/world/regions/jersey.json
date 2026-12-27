@@ -178,8 +178,8 @@
       "lat": 49.2026,
       "lng": -2.021,
       "location": "Jersey, Europe",
-      "condition": "Building in Jersey",
-      "summary": "Victoria Tower, Jersey — Building in Jersey.",
+      "condition": "Martello tower",
+      "summary": "Victoria Tower, Jersey — Martello tower in Jersey.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Victoria_Tower,_Jersey",
       "notability": 17
     },
@@ -213,7 +213,9 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "modern",
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "era": "industrial",
       "lat": 49.194861,
       "lng": -2.094403,
@@ -259,8 +261,8 @@
       "lat": 49.201389,
       "lng": -2.026944,
       "location": "Jersey, Europe",
-      "condition": "Building in Saint Martin, Jersey, in the Channel Islands",
-      "summary": "Haut de la Garenne — Building in Saint Martin, Jersey, in the Channel Islands.",
+      "condition": "Building just north of Gorey in the parish of Saint Martin, Jersey, in the Channel Islands",
+      "summary": "Haut de la Garenne — Building just north of Gorey in the parish of Saint Martin, Jersey, in the Channel Islands.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Haut_de_la_Garenne",
       "notability": 33
     },

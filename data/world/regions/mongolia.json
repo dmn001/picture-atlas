@@ -98,8 +98,8 @@
       "lat": 47.201667,
       "lng": 102.843333,
       "location": "Mongolia, Asia",
-      "condition": "Monastery",
-      "summary": "Erdene Zuu Monastery — Monastery in Mongolia.",
+      "condition": "Buddhist monastery in Kharkhorin, Övörkhangai, Mongolia",
+      "summary": "Erdene Zuu Monastery — Buddhist monastery in Kharkhorin, Övörkhangai, Mongolia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Erdene_Zuu_Monastery",
       "notability": 59
     },
@@ -211,8 +211,8 @@
         "historic"
       ],
       "era": "industrial",
-      "lat": 48.333333,
-      "lng": 92.016667,
+      "lat": 47.3475,
+      "lng": 91.95583,
       "location": "Mongolia, Asia",
       "condition": "Cave art in Mankhan, Khovd, Mongolia",
       "summary": "Gurban Tsenkher Cave Rock Art — Cave art in Mankhan, Khovd, Mongolia.",
@@ -248,9 +248,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 47.9161,
       "lng": 106.959,
@@ -283,8 +281,8 @@
       "name": "Memorial Museum of Victims of Political Repression",
       "built": 1996,
       "yearDisplay": "1996",
-      "ruinedYear": null,
-      "status": "standing",
+      "ruinedYear": 2019,
+      "status": "gone",
       "category": "modern",
       "themes": [
         "attraction"
@@ -353,8 +351,8 @@
       "lat": 47.556667,
       "lng": 102.831389,
       "location": "Mongolia, Asia",
-      "condition": "UNESCO World Heritage Site · Valley",
-      "summary": "Orkhon Valley — UNESCO World Heritage Site · Valley in Mongolia.",
+      "condition": "UNESCO World Heritage Site · Valley in central Mongolia",
+      "summary": "Orkhon Valley — UNESCO World Heritage Site · Valley in central Mongolia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Orkhon_Valley",
       "notability": 93
     },
@@ -429,8 +427,8 @@
       "lat": 43.625,
       "lng": 105.474167,
       "location": "Mongolia, Asia",
-      "condition": "Mine",
-      "summary": "Tavan Tolgoi — Mine in Mongolia.",
+      "condition": "Coal mine in Tsogttsetsii, Ömnögovi, Mongolia",
+      "summary": "Tavan Tolgoi — Coal mine in Tsogttsetsii, Ömnögovi, Mongolia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tavan_Tolgoi",
       "notability": 36
     },
@@ -463,9 +461,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 47.913944,
       "lng": 106.884722,
@@ -730,8 +726,8 @@
       "lat": 45.5961,
       "lng": 99.142,
       "location": "Mongolia, Asia",
-      "condition": "Lake",
-      "summary": "Böön Tsagaan Lake — Lake in Mongolia.",
+      "condition": "Large endorheic lake located in southern Mongolia in the Bayankhongor province",
+      "summary": "Böön Tsagaan Lake — Large endorheic lake located in southern Mongolia in the Bayankhongor province.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Böön_Tsagaan_Lake",
       "notability": 45
     },
@@ -953,8 +949,8 @@
       "lat": 48.0353,
       "lng": 92.2695,
       "location": "Mongolia, Asia",
-      "condition": "Lake",
-      "summary": "Khar-Us Lake — Lake in Mongolia.",
+      "condition": "Lake in Khovd Province, Mongolia",
+      "summary": "Khar-Us Lake — Lake in Khovd Province, Mongolia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Khar-Us_Lake",
       "notability": 56
     },
@@ -1455,8 +1451,8 @@
       "lat": 50.166667,
       "lng": 91.0,
       "location": "Mongolia, Asia",
-      "condition": "Lake",
-      "summary": "Üüreg Lake — Lake in Mongolia.",
+      "condition": "Lake in Sagil, Uvs, Mongolia",
+      "summary": "Üüreg Lake — Lake in Sagil, Uvs, Mongolia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Üüreg_Lake",
       "notability": 46
     },
@@ -1964,8 +1960,8 @@
       "lat": 47.916361,
       "lng": 106.918833,
       "location": "Mongolia, Asia",
-      "condition": "Building in Ulaanbaatar, Mongolia",
-      "summary": "Blue Sky Tower — Building in Ulaanbaatar, Mongolia.",
+      "condition": "Skyscraper in Sükhbaatar, Ulaanbaatar, Mongolia",
+      "summary": "Blue Sky Tower — Skyscraper in Sükhbaatar, Ulaanbaatar, Mongolia.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Blue_Sky_Tower",
       "notability": 34
     },

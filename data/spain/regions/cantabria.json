@@ -133,14 +133,14 @@
       "era": "industrial",
       "lat": 43.215343,
       "lng": -4.590505,
-      "condition": "Cultural property in Cillorigo de Liébana, Cantabria, Spain",
+      "condition": "Pre-romanesque church in north of Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_María_(Lebeña)",
       "notability": 35,
       "themes": [
         "historic"
       ],
       "location": "Cantabria, Northern Spain",
-      "summary": "Church of Santa María (Lebeña) — Cultural property in Cillorigo de Liébana, Cantabria, Spain."
+      "summary": "Church of Santa María (Lebeña) — Pre-romanesque church in north of Spain."
     },
     {
       "id": "cantabria-collegiate-church-of-santa-juliana",
@@ -153,7 +153,7 @@
       "era": "industrial",
       "lat": 43.392217,
       "lng": -4.106006,
-      "condition": "Cultural property in Santillana del Mar, Cantabria, Spain",
+      "condition": "Collegiate church located in Santillana del Mar, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Collegiate_church_and_cloister_of_St_Juliana",
       "notability": 39,
       "themes": [
@@ -161,7 +161,7 @@
       ],
       "aliases": "Collegiate church and cloister of St Juliana",
       "location": "Cantabria, Northern Spain",
-      "summary": "Collegiate Church of Santa Juliana — Cultural property in Santillana del Mar, Cantabria, Spain."
+      "summary": "Collegiate Church of Santa Juliana — Collegiate church located in Santillana del Mar, Cantabria, Spain."
     },
     {
       "id": "cantabria-collegiate-church-of-san-pedro-de-cervatos",
@@ -194,7 +194,7 @@
       "era": "industrial",
       "lat": 43.2889,
       "lng": -3.9658,
-      "condition": "Cultural property in Puente Viesgo, Cantabria, Spain",
+      "condition": "Cave with prehistoric paintings in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Cave_of_La_Pasiega",
       "notability": 54,
       "themes": [
@@ -202,7 +202,7 @@
       ],
       "aliases": "Cave of La Pasiega",
       "location": "Cantabria, Northern Spain",
-      "summary": "Cueva de La Pasiega — Cultural property in Puente Viesgo, Cantabria, Spain."
+      "summary": "Cueva de La Pasiega — Cave with prehistoric paintings in Cantabria, Spain."
     },
     {
       "id": "cantabria-el-mir-n-cave",
@@ -276,14 +276,14 @@
       "era": "industrial",
       "lat": 43.150333,
       "lng": -4.654339,
-      "condition": "Cultural property in Camaleño, Cantabria, Spain",
+      "condition": "Roman Catholic monastery located in the district of Liébana, near Potes in Cantabria, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Santo_Toribio_de_Liébana",
       "notability": 46,
       "themes": [
         "historic"
       ],
       "location": "Cantabria, Northern Spain",
-      "summary": "Monastery of Santo Toribio de Liébana — Cultural property in Camaleño, Cantabria, Spain."
+      "summary": "Monastery of Santo Toribio de Liébana — Roman Catholic monastery located in the district of Liébana, near Potes in Cantabria, Spain."
     },
     {
       "id": "cantabria-el-capricho",
@@ -317,7 +317,7 @@
       "era": "industrial",
       "lat": 43.3835,
       "lng": -4.2944,
-      "condition": "Cultural property in Comillas, Cantabria, Spain",
+      "condition": "Neo-Gothic palace in Comillas, Cantabria, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_Sobrellano",
       "notability": 37,
       "themes": [
@@ -325,7 +325,7 @@
         "attraction"
       ],
       "location": "Cantabria, Northern Spain",
-      "summary": "Palacio de Sobrellano — Cultural property in Comillas, Cantabria, Spain."
+      "summary": "Palacio de Sobrellano — Neo-Gothic palace in Comillas, Cantabria, Spain."
     },
     {
       "id": "cantabria-museo-de-arte-moderno-y-contempor-neo-de-santander-y-cantabr",
@@ -359,14 +359,14 @@
       "era": "industrial",
       "lat": 43.469167,
       "lng": -3.766111,
-      "condition": "Cultural property in Santander, Cantabria, Spain",
+      "condition": "Palace in Santander, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palacio_de_la_Magdalena",
       "notability": 56,
       "themes": [
         "historic"
       ],
       "location": "Cantabria, Northern Spain",
-      "summary": "Palacio de la Magdalena — Cultural property in Santander, Cantabria, Spain."
+      "summary": "Palacio de la Magdalena — Palace in Santander, Cantabria, Spain."
     },
     {
       "id": "cantabria-gran-casino-del-sardinero",
@@ -379,14 +379,14 @@
       "era": "industrial",
       "lat": 43.471667,
       "lng": -3.782778,
-      "condition": "Human settlement in Cantabria, Spain",
+      "condition": "Casino in Santander, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Gran_Casino_del_Sardinero",
       "notability": 33,
       "themes": [
         "historic"
       ],
       "location": "Cantabria, Northern Spain",
-      "summary": "Gran Casino del Sardinero — Human settlement in Cantabria, Spain."
+      "summary": "Gran Casino del Sardinero — Casino in Santander, Cantabria, Spain."
     },
     {
       "id": "cantabria-cave-of-el-soplao",
@@ -420,14 +420,14 @@
       "era": "modern",
       "lat": 43.474167,
       "lng": -3.7875,
-      "condition": "Cultural property in Santander, Cantabria, Spain",
+      "condition": "Beach in Santander, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sardinero",
       "notability": 47,
       "themes": [
         "attraction"
       ],
       "location": "Cantabria, Northern Spain",
-      "summary": "Sardinero — Cultural property in Santander, Cantabria, Spain."
+      "summary": "Sardinero — Beach in Santander, Cantabria, Spain."
     },
     {
       "id": "cantabria-cave-of-altamira-and-paleolithic-cave-art-of-northern-spain",

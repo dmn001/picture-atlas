@@ -277,9 +277,7 @@
       "condition": "Buddhist monument at Nagpur, Maharashtra, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Deekshabhoomi",
       "notability": 61,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "location": "Maharashtra, West India",
       "summary": "Deekshabhoomi — Buddhist monument at Nagpur, Maharashtra, India."
     },
@@ -367,19 +365,19 @@
     {
       "id": "maharashtra-kaas-plateau",
       "name": "Kaas Plateau",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
-      "era": "industrial",
+      "category": "natural",
+      "era": "modern",
       "lat": 17.720161,
       "lng": 73.822792,
       "condition": "UNESCO World Heritage Site · Natural heritage site of Maharashtra, India",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kas_Plateau_Reserved_Forest",
       "notability": 63,
       "themes": [
-        "historic"
+        "nature"
       ],
       "aliases": "Kas Plateau Reserved Forest",
       "location": "Maharashtra, West India",
@@ -699,14 +697,14 @@
       "era": "industrial",
       "lat": 18.552403,
       "lng": 73.901522,
-      "condition": "Building in Pune, India, built 1892",
+      "condition": "Act of charity by the spiritual leader of the Nizari Ismaili Muslims",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aga_Khan_Palace",
       "notability": 57,
       "themes": [
         "historic"
       ],
       "location": "Maharashtra, West India",
-      "summary": "Aga Khan Palace — Building in Pune, India, built 1892."
+      "summary": "Aga Khan Palace — Act of charity by the spiritual leader of the Nizari Ismaili Muslims in Maharashtra."
     },
     {
       "id": "maharashtra-taj-mahal-palace-hotel",

@@ -42,16 +42,16 @@
     {
       "id": "british-columbia-burgess-shale",
       "name": "Burgess Shale",
-      "built": 1850,
-      "yearDisplay": "Historic",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "ancient",
+      "category": "natural",
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
-      "era": "industrial",
+      "era": "modern",
       "lat": 51.4333,
       "lng": -116.467,
       "location": "British Columbia, Western Canada",
@@ -74,7 +74,9 @@
       "condition": "Suspension bridge in North Vancouver, British Columbia, Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Capilano_Suspension_Bridge",
       "notability": 51,
-      "themes": [],
+      "themes": [
+        "historic"
+      ],
       "location": "British Columbia, Western Canada",
       "summary": "Capilano Suspension Bridge — Suspension bridge in North Vancouver, British Columbia, Canada."
     },
@@ -140,11 +142,11 @@
     {
       "id": "british-columbia-tatshenshini-alsek-provincial-park",
       "name": "Tatshenshini-Alsek Provincial Park",
-      "built": 1993,
-      "yearDisplay": "1993",
+      "built": 1950,
+      "yearDisplay": "Natural Icon",
       "ruinedYear": null,
       "status": "standing",
-      "category": "modern",
+      "category": "natural",
       "era": "modern",
       "lat": 59.65,
       "lng": -137.333333,
@@ -152,8 +154,8 @@
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Tatshenshini-Alsek_Provincial_Park",
       "notability": 54,
       "themes": [
-        "historic",
-        "attraction"
+        "attraction",
+        "nature"
       ],
       "location": "British Columbia, Western Canada",
       "summary": "Tatshenshini-Alsek Provincial Park — Provincial park in the Stikine Region of British Columbia, Canada."
@@ -169,14 +171,14 @@
       "era": "industrial",
       "lat": 50.1353,
       "lng": -123.119,
-      "condition": "Architectural structure in British Columbia, Canada",
+      "condition": "Winter sports venue in Canada",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Whistler_Olympic_Park",
       "notability": 49,
       "themes": [
         "attraction"
       ],
       "location": "British Columbia, Western Canada",
-      "summary": "Whistler Olympic Park — Architectural structure in British Columbia, Canada."
+      "summary": "Whistler Olympic Park — Winter sports venue in British Columbia, Canada."
     },
     {
       "id": "british-columbia-vancouver-public-library",

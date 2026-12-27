@@ -115,9 +115,7 @@
       "condition": "Church in Puerto Vallarta, Jalisco, Mexico",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Guadalupe_(Puerto_Vallarta)",
       "notability": 36,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Church of Our Lady of Guadalupe (Puerto Vallarta)",
       "location": "Jalisco, Central Mexico",
       "summary": "Cathedral of Our Lady of Guadalupe — Church in Puerto Vallarta, Jalisco, Mexico."
@@ -339,8 +337,8 @@
       "lat": 19.511389,
       "lng": -103.618056,
       "location": "Jalisco, Central Mexico",
-      "condition": "Mountain in Jalisco",
-      "summary": "Volcán de Colima — Mountain in Jalisco.",
+      "condition": "Volcano in Mexico",
+      "summary": "Volcán de Colima — Volcano in Jalisco, Mexico.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Volcán_de_Colima",
       "notability": 77
     },

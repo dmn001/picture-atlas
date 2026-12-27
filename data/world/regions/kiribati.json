@@ -77,8 +77,8 @@
       "lat": 1.32916,
       "lng": 172.97694,
       "location": "Kiribati, Oceania",
-      "condition": "Stadium",
-      "summary": "Bairiki National Stadium — Stadium in Kiribati.",
+      "condition": "Sports stadium in Bairiki, Kiribati",
+      "summary": "Bairiki National Stadium — Sports stadium in Bairiki, Kiribati.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Bairiki_National_Stadium",
       "notability": 40
     },
@@ -90,9 +90,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 1.864783,
       "lng": 172.988223,
@@ -158,8 +156,8 @@
       "lat": 1.759,
       "lng": -157.173,
       "location": "Kiribati, Oceania",
-      "condition": "Notable landmark",
-      "summary": "Aeon Point — Notable landmark in Kiribati.",
+      "condition": "Easternmost point of Kiritimati Island in Kiribati",
+      "summary": "Aeon Point — Easternmost point of Kiritimati Island in Kiribati.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Aeon_Point",
       "notability": 16
     },

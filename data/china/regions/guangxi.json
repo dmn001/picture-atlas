@@ -33,9 +33,7 @@
       "condition": "Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Chengyang_Bridge",
       "notability": 51,
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "aliases": "Chengyang Bridge",
       "location": "Guangxi, South Central China",
       "summary": "Chengyang Yongji Bridge — Covered bridge in Sanjiang Dong Autonomous County, Guangxi Province, China."
@@ -312,12 +310,12 @@
       "era": "modern",
       "lat": 25.02744,
       "lng": 107.04142,
-      "condition": "Building in Longtan Dam, Guangxi, China",
+      "condition": "Dam in Tian'e County, Guangxi, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Longtan_Dam",
       "notability": 39,
       "themes": [],
       "location": "Guangxi, South Central China",
-      "summary": "Longtan Dam — Building in Longtan Dam, Guangxi, China."
+      "summary": "Longtan Dam — Dam in Tian'e County, Guangxi, China."
     },
     {
       "id": "guangxi-nanning-china-resources-tower",
@@ -330,13 +328,13 @@
       "era": "modern",
       "lat": 22.814833,
       "lng": 108.391139,
-      "condition": "Building in Nanning, Guangxi, China",
+      "condition": "Supertall skyscraper in Nanning, Guangxi, China",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Guangxi_China_Resources_Tower",
       "notability": 31,
       "themes": [],
       "aliases": "Guangxi China Resources Tower",
       "location": "Guangxi, South Central China",
-      "summary": "Nanning China Resources Tower — Building in Nanning, Guangxi, China."
+      "summary": "Nanning China Resources Tower — Supertall skyscraper in Nanning, Guangxi, China."
     }
   ]
 }

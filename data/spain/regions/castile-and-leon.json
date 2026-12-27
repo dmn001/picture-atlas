@@ -72,7 +72,7 @@
       "era": "medieval",
       "lat": 42.124583,
       "lng": -3.473,
-      "condition": "Cultural property in Mambrillas de Lara, Castile and León, Spain",
+      "condition": "Visigothic church near Burgos, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermitage_of_Santa_María_de_Lara",
       "notability": 42,
       "themes": [
@@ -80,7 +80,7 @@
       ],
       "aliases": "Hermitage of Santa María de Lara",
       "location": "Castile and León, Central Spain",
-      "summary": "Santa Maria de Lara — Cultural property in Mambrillas de Lara, Castile and León, Spain."
+      "summary": "Santa Maria de Lara — Visigothic church near Burgos, Castile and León, Spain."
     },
     {
       "id": "castile-and-leon-church-of-st-john-the-baptist",
@@ -276,7 +276,7 @@
       "era": "medieval",
       "lat": 41.498889,
       "lng": -5.754444,
-      "condition": "Cultural property in Zamora, Castile and León, Spain",
+      "condition": "Catholic cathedral in Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Zamora_Cathedral",
       "notability": 55,
       "themes": [
@@ -284,7 +284,7 @@
       ],
       "aliases": "Zamora Cathedral",
       "location": "Castile and León, Central Spain",
-      "summary": "Cathedral of Zamora — Cultural property in Zamora, Castile and León, Spain."
+      "summary": "Cathedral of Zamora — Catholic cathedral in Castile and León, Spain."
     },
     {
       "id": "castile-and-leon-royal-alc-zar-of-segovia",
@@ -381,14 +381,14 @@
       "era": "medieval",
       "lat": 42.011111,
       "lng": -4.536944,
-      "condition": "Cultural property in Palencia, Castile and León, Spain",
+      "condition": "Roman Catholic church located in Palencia, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Palencia_Cathedral",
       "notability": 50,
       "themes": [
         "historic"
       ],
       "location": "Castile and León, Central Spain",
-      "summary": "Palencia Cathedral — Cultural property in Palencia, Castile and León, Spain."
+      "summary": "Palencia Cathedral — Roman Catholic church located in Palencia, Castile and León, Spain."
     },
     {
       "id": "castile-and-leon-miraflores-charterhouse",
@@ -442,14 +442,14 @@
       "era": "medieval",
       "lat": 42.457778,
       "lng": -6.056944,
-      "condition": "Cultural property in Astorga, Castile and León, Spain",
+      "condition": "Roman Catholic church in Astorga, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Astorga_Cathedral",
       "notability": 52,
       "themes": [
         "historic"
       ],
       "location": "Castile and León, Central Spain",
-      "summary": "Astorga Cathedral — Cultural property in Astorga, Castile and León, Spain."
+      "summary": "Astorga Cathedral — Roman Catholic church in Astorga, Castile and León, Spain."
     },
     {
       "id": "castile-and-leon-salamanca-new-cathedral",
@@ -503,7 +503,7 @@
       "era": "renaissance",
       "lat": 41.652678,
       "lng": -4.723415,
-      "condition": "Cultural property in Valladolid, Castile and León, Spain",
+      "condition": "Catholic church in Valladolid, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Valladolid_Cathedral",
       "notability": 55,
       "themes": [
@@ -511,7 +511,7 @@
       ],
       "aliases": "Valladolid Cathedral",
       "location": "Castile and León, Central Spain",
-      "summary": "Cathedral of Valladolid — Cultural property in Valladolid, Castile and León, Spain."
+      "summary": "Cathedral of Valladolid — Catholic church in Valladolid, Castile and León, Spain."
     },
     {
       "id": "castile-and-leon-royal-palace-of-la-granja-de-san-ildefonso",
@@ -545,7 +545,7 @@
       "era": "renaissance",
       "lat": 40.873611,
       "lng": -4.150833,
-      "condition": "Historic site in Castile and León, Spain",
+      "condition": "Residences of the Spanish royal family",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Royal_Palace_of_Riofrío",
       "notability": 42,
       "themes": [
@@ -553,7 +553,7 @@
         "attraction"
       ],
       "location": "Castile and León, Central Spain",
-      "summary": "Royal Palace of Riofrío — Historic site in Castile and León, Spain."
+      "summary": "Royal Palace of Riofrío — Residences of the Spanish royal family in Castile and León."
     },
     {
       "id": "castile-and-leon-national-museum-of-sculpture",
@@ -588,14 +588,14 @@
       "era": "industrial",
       "lat": 42.64225,
       "lng": -4.1629,
-      "condition": "Human settlement in Castile and León, Spain",
+      "condition": "Village (pop",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Amaya_(Burgos)",
       "notability": 41,
       "themes": [
         "historic"
       ],
       "location": "Castile and León, Central Spain",
-      "summary": "Amaya — Human settlement in Castile and León, Spain."
+      "summary": "Amaya — Village (pop in Castile and León."
     },
     {
       "id": "castile-and-leon-archaeological-site-of-atapuerca",
@@ -734,8 +734,8 @@
       "lat": 42.458699,
       "lng": -6.759002,
       "location": "Castile and León, Central Spain",
-      "condition": "UNESCO World Heritage Site · Cultural property in Borrenes y Carucedo, Castile and León, Spain",
-      "summary": "Las Médulas — UNESCO World Heritage Site · Cultural property in Borrenes y Carucedo, Castile and León, Spain.",
+      "condition": "UNESCO World Heritage Site · Historic gold-mining site in León, Spain",
+      "summary": "Las Médulas — UNESCO World Heritage Site · Historic gold-mining site in León, Castile and León, Spain.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Las_Médulas",
       "notability": 99
     },
@@ -832,14 +832,14 @@
       "era": "industrial",
       "lat": 40.6975,
       "lng": -6.6611,
-      "condition": "Cultural property in Villar de Argañán, Castile and León, Spain",
+      "condition": "Paleolithic archaeological site in Portugal",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Siega_Verde",
       "notability": 48,
       "themes": [
         "historic"
       ],
       "location": "Castile and León, Central Spain",
-      "summary": "Siega Verde — Cultural property in Villar de Argañán, Castile and León, Spain."
+      "summary": "Siega Verde — Paleolithic archaeological site in Portugal, Castile and León."
     },
     {
       "id": "castile-and-leon-v-a-de-la-plata",
@@ -913,7 +913,7 @@
       "era": "industrial",
       "lat": 42.598444,
       "lng": -5.570722,
-      "condition": "Cultural property in León, Castile and León, Spain",
+      "condition": "Modernista building in León, Spain",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Casa_Botines",
       "notability": 52,
       "themes": [
@@ -921,7 +921,7 @@
       ],
       "aliases": "Casa Botines",
       "location": "Castile and León, Central Spain",
-      "summary": "Casa de los Botines — Cultural property in León, Castile and León, Spain."
+      "summary": "Casa de los Botines — Modernista building in León, Castile and León, Spain."
     },
     {
       "id": "castile-and-leon-pico-almanzor",

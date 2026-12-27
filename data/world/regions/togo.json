@@ -71,9 +71,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 9.552764,
       "lng": 1.18883,
@@ -114,8 +112,8 @@
       "lat": 10.36024,
       "lng": 0.4838,
       "location": "Togo, Africa",
-      "condition": "Notable landmark",
-      "summary": "German Cemetery of Mango — Notable landmark in Togo.",
+      "condition": "Historic cemetery in Mango, in the Savanes Region of Togo",
+      "summary": "German Cemetery of Mango — Historic cemetery in Mango, in the Savanes Region of Togo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/German_Cemetery_of_Mango",
       "notability": 12
     },
@@ -127,9 +125,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "modern",
       "lat": 6.908576,
       "lng": 0.63073,
@@ -193,8 +189,8 @@
       "lat": 9.767762,
       "lng": 1.091425,
       "location": "Togo, Africa",
-      "condition": "Airport",
-      "summary": "Niamtougou International Airport — Airport in Togo.",
+      "condition": "Airport in Kara, Togo",
+      "summary": "Niamtougou International Airport — Airport in Kara, Togo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Niamtougou_International_Airport",
       "notability": 30
     },
@@ -207,9 +203,7 @@
       "ruinedYear": null,
       "status": "standing",
       "category": "estate",
-      "themes": [
-        "historic"
-      ],
+      "themes": [],
       "era": "industrial",
       "lat": 6.1204,
       "lng": 1.2121,
@@ -254,8 +248,8 @@
       "lat": 6.583333,
       "lng": 1.216667,
       "location": "Togo, Africa",
-      "condition": "Building in Togo",
-      "summary": "Stade Général Eyadema — Building in Togo.",
+      "condition": "Multi-use stadium in Lomé, Togo",
+      "summary": "Stade Général Eyadema — Multi-use stadium in Lomé, Togo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Stade_Général_Eyadema",
       "notability": 19
     },
@@ -333,8 +327,8 @@
       "lat": 6.125042,
       "lng": 1.226258,
       "location": "Togo, Africa",
-      "condition": "Cathedral",
-      "summary": "Sacred Heart Cathedral — Cathedral in Togo.",
+      "condition": "Cathedral of the Roman Catholic Archdiocese of Lomé, one of the seven Catholic church districts of Togo",
+      "summary": "Sacred Heart Cathedral — Cathedral of the Roman Catholic Archdiocese of Lomé, one of the seven Catholic church districts of Togo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Lomé",
       "notability": 29
     },
@@ -611,8 +605,8 @@
       "lat": 6.128472,
       "lng": 1.214861,
       "location": "Togo, Africa",
-      "condition": "Building in Togo",
-      "summary": "Hotel 2 Février — Building in Togo.",
+      "condition": "102m, 36-story hotel in Lomé, Togo on Place De L'Indépendance street",
+      "summary": "Hotel 2 Février — 102m, 36-story hotel in Lomé, Togo on Place De L'Indépendance street.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Hotel_2_Fevrier_Lomé",
       "notability": 24
     },
@@ -670,8 +664,8 @@
       "lat": 6.202222,
       "lng": 1.239722,
       "location": "Togo, Africa",
-      "condition": "Building in Togo",
-      "summary": "Stade de Kégué — Building in Togo.",
+      "condition": "Multi-use stadium in Lomé, Togo",
+      "summary": "Stade de Kégué — Multi-use stadium in Lomé, Togo.",
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Kégué_Stadium",
       "notability": 39
     }
