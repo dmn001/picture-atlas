@@ -1013,6 +1013,13 @@ class TestFactsAndCollections(unittest.TestCase):
         self.assertEqual(client.get(f"/facts/{SHARDS}.json").status_code, 404)
         tallest = next(one for one in made if one["slug"] == "tallest-skyscrapers")
         self.assertEqual(pages.by_id[tallest["places"][0][0]], "Burj Khalifa")
+        manifest = client.get("/manifest.webmanifest")
+        self.assertEqual(manifest.status_code, 200)
+        self.assertEqual(manifest.get_json()["name"], "Picture Atlas")
+        countries_doc = json.loads((web.BASE_DIR / "static" / "countries.json").read_text(encoding="utf-8"))
+        regions_doc = json.loads((web.BASE_DIR / "static" / "regions.json").read_text(encoding="utf-8"))
+        self.assertTrue(all(v.get("intro") for v in countries_doc.values()))
+        self.assertTrue(all(v.get("intro") for m in regions_doc.values() for v in m.values()))
 
 
 if __name__ == "__main__":

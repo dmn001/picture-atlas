@@ -10,6 +10,7 @@
   <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='icon.svg') }}?v=3" />
   <link rel="icon" type="image/png" href="{{ url_for('static', filename='icon-64.png') }}?v=3" />
   <link rel="apple-touch-icon" href="{{ url_for('static', filename='icon-180.png') }}?v=3" />
+  <link rel="manifest" href="{{ url_for('static', filename='manifest.webmanifest') }}" />
   <!-- "Add to Home Screen" on a phone or tablet opens it without the bars of the browser -->
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -58,7 +59,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=85" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=86" />
 </head>
 <body>
   <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
@@ -414,7 +415,7 @@
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='photos.js') }}?v=4"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=12"></script>
-  <script src="{{ url_for('static', filename='favorites.js') }}?v=5"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=124"></script>
+  <script src="{{ url_for('static', filename='favorites.js') }}?v=6"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=125"></script>
 </body>
 </html>

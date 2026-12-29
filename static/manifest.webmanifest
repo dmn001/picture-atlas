@@ -1,0 +1,32 @@
+{
+  "name": "Picture Atlas",
+  "short_name": "Picture Atlas",
+  "description": "Explore 54,000+ landmarks across 236 countries and territories on an interactive photo map.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1017",
+  "theme_color": "#0a1017",
+  "icons": [
+    {
+      "src": "/icon-180.png?v=3",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-192.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.svg?v=3",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -213,5 +213,5 @@ ${byCountry(places)
 </html>`;
   }
 
-  globalThis.Favorites = { isCountry, isRegion, key, fromItem, toJson, fromJson, merge, toText, toPage };
+  globalThis.Favorites = { isCountry, isRegion, isArea, key, fromItem, toJson, fromJson, merge, toText, toPage };
 })();

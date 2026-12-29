@@ -6,8 +6,8 @@
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const SMALL_AT_START = MOBILE_QUERY.matches;
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
-  const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
-  const REGIONS_URL = new URL("regions.json?v=1", document.currentScript.src);
+  const COUNTRIES_URL = new URL("countries.json?v=2", document.currentScript.src);
+  const REGIONS_URL = new URL("regions.json?v=2", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
   const COLLECTIONS_URL = new URL("collections.json?v=2", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=5", document.currentScript.src);
@@ -4952,12 +4952,14 @@
       ["Landmarks", totalPlaces && totalPlaces.toLocaleString("en")],
     ].filter(([, value]) => value);
 
+    const cachedIntro = region?.intro || "";
     detailContent.dataset.country = key;
     detailContent.innerHTML = `
       <div class="country-head"><h2 class="detail-title">${escapeHtml(name)} <button id="countryFavoriteBtn" class="heart-btn">${HEART}</button></h2></div>
       ${emblemSrc ? `<div class="country-flag"><img${isArms ? ' class="is-arms"' : ""} src="${escapeHtml(emblemSrc)}" alt="${isArms ? "Coat of arms" : "Flag"} of ${escapeHtml(name)}" /></div>` : ""}
       <p class="country-belongs">${escapeHtml(belongs)}</p>
-      <p id="countryIntro" class="detail-summary"></p>
+      <p id="countryIntro" class="detail-summary">${escapeHtml(cachedIntro)}</p>
+      <p id="countrySource" class="detail-source${cachedIntro ? "" : " hidden"}">Shortened from <a href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">Wikipedia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
       <div class="country-actions">
         <button id="countryHistoryBtn" class="county-jump-btn" type="button">History</button>
         <button id="countryQuizBtn" class="county-jump-btn" type="button">Quiz</button>
@@ -4988,10 +4990,12 @@
       });
     }
 
-    resolveWikipediaInfo({ id: `region-${atlas}-${slug}`, name, wikipediaUrl: wikiUrl }).then(({ extract }) => {
-      const intro = document.getElementById("countryIntro");
-      if (extract && intro && countryCard === key) intro.textContent = shortIntro(extract);
-    });
+    if (!cachedIntro) {
+      resolveWikipediaInfo({ id: `region-${atlas}-${slug}`, name, wikipediaUrl: wikiUrl }).then(({ extract }) => {
+        const intro = document.getElementById("countryIntro");
+        if (extract && intro && countryCard === key) intro.textContent = shortIntro(extract);
+      });
+    }
     await photoFile;
     if (countryCard !== key || state.selectedId) return;
     const best = [...(state.region.landmarks || [])]
@@ -5034,13 +5038,15 @@
       ["Money", country.money?.join(", ")],
     ].filter(([, value]) => value);
     const sound = country.anthem;
+    const cachedIntro = country.intro || "";
     detailContent.innerHTML = `
       <div class="country-head"><h2 class="detail-title">${escapeHtml(country.name)} <button id="countryFavoriteBtn" class="heart-btn">${HEART}</button></h2></div>
       ${country.flag ? `<div class="country-flag"><img src="${escapeHtml(PhotoAddress.expand(country.flag).replace("/330px-", "/960px-"))}" alt="Flag of ${escapeHtml(country.name)}" /></div>` : ""}
       ${country.belongs ? `<p class="country-belongs">${escapeHtml(country.belongs)}</p>` : ""}
       ${country.status ? `<div class="detail-disputed"><b>Status</b>${escapeHtml(country.status)}</div>` : ""}
       ${areas.map((area) => `<div class="detail-disputed"><b>Disputed territory · ${escapeHtml(area.name)}</b>${escapeHtml(area.note)}</div>`).join("")}
-      <p id="countryIntro" class="detail-summary"></p>
+      <p id="countryIntro" class="detail-summary">${escapeHtml(cachedIntro)}</p>
+      <p id="countrySource" class="detail-source${cachedIntro ? "" : " hidden"}">Shortened from <a href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">Wikipedia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
       <div class="country-actions">
         ${sound ? `<button id="anthemBtn" class="county-jump-btn" type="button" title="${escapeHtml(`${sound.name}, ${formatSeconds(sound.seconds)}`)}">▶ Anthem</button>` : ""}
         <button id="countryHistoryBtn" class="county-jump-btn" type="button">History</button>
@@ -5074,10 +5080,12 @@
     });
     syncRegionsButton();
 
-    resolveWikipediaInfo({ id: `country-${slug}`, name: country.name, wikipediaUrl: wikiUrl }).then(({ extract }) => {
-      const intro = document.getElementById("countryIntro");
-      if (extract && intro && countryCard === slug) intro.textContent = shortIntro(extract);
-    });
+    if (!cachedIntro) {
+      resolveWikipediaInfo({ id: `country-${slug}`, name: country.name, wikipediaUrl: wikiUrl }).then(({ extract }) => {
+        const intro = document.getElementById("countryIntro");
+        if (extract && intro && countryCard === slug) intro.textContent = shortIntro(extract);
+      });
+    }
     await photoFile;
     if (countryCard !== slug || state.selectedId) return;
     const best = [...(state.region.landmarks || [])]
@@ -7641,6 +7649,8 @@
   const PLACE_QUIZZES = {
     view: "There are not enough places on screen. Move the map, or clear the filters.",
     favorites: "Save at least 3 landmarks as favorites first: open a place and press the heart beside its name.",
+    "photo-view": "There are not enough places with photos on screen. Move the map, or clear the filters.",
+    "photo-favorites": "Save at least 3 landmarks with photos as favorites first.",
   };
   const QUIZ_VIEW_PLACES = 40; // only the best known places on screen are asked
   const quizBtn = document.getElementById("quizBtn");
@@ -7756,9 +7766,16 @@
         .map(([slug, name]) => `<option value="${kind}:world:${slug}">${kind === "capitals" ? "Capitals" : "Countries"} of ${name}</option>`)
         .join("");
     const regions = Object.entries(SPLIT_COUNTRIES).map(([atlas, name]) => `<option value="regions:${atlas}:all-${atlas}">Regions of ${atlas === "us" || atlas === "uk" ? "the " : ""}${name}</option>`);
-    return `<optgroup label="Places">
+    const favCount = favorites.filter((place) => !Favorites.isArea(place)).length;
+    const favPhotoCount = favorites.filter((place) => !Favorites.isArea(place) && place.photo).length;
+    return `<optgroup label="Photo quiz (guess from photo)">
+        <option value="photo:world:all-world">World famous landmarks</option>
+        <option value="photo-view">Places on screen now</option>
+        <option value="photo-favorites">My favorites (${favPhotoCount})</option>
+      </optgroup>
+      <optgroup label="Places">
         <option value="view">Places on screen now</option>
-        <option value="favorites">My favorites (${favorites.filter((place) => !Favorites.isCountry(place)).length})</option>
+        <option value="favorites">My favorites (${favCount})</option>
       </optgroup>
       <optgroup label="Countries">${places("countries")}</optgroup>
       <optgroup label="Capitals">${places("capitals")}</optgroup>
@@ -7768,21 +7785,24 @@
   // What can be asked in a quiz about places
   function quizPlaces(set) {
     const ask = (place, where, photo) => ({ name: place.name, where, photo, city: [place.lng, place.lat], feature: null });
+    const needPhoto = set.startsWith("photo");
     let places;
-    if (set === "favorites") {
-      places = favorites.filter((place) => !Favorites.isCountry(place)).map((place) => ask(place, [place.region, place.country].filter(Boolean).join(", "), place.photo));
+    if (set === "favorites" || set === "photo-favorites") {
+      places = favorites
+        .filter((place) => !Favorites.isArea(place))
+        .map((place) => ask(place, [place.region, place.country].filter(Boolean).join(", "), place.photo));
     } else if (roundMap || !mlMap) {
       return [];
     } else {
       const ids = findIdsInView();
       places = getFilteredLandmarks(true)
-        .filter((item) => ids.has(item.id))
+        .filter((item) => ids.has(item.id) && (!needPhoto || knownPhoto(item)?.img))
         .sort((a, b) => b.notability - a.notability)
         .slice(0, QUIZ_VIEW_PLACES)
         .map((item) => ask(item, state.atlas === "vegas" ? "" : item.regionName, knownPhoto(item)?.img));
     }
     const names = new Set(); // "Where is Hyde Park?" has one answer
-    return places.filter(({ name, city }) => Math.abs(city[1]) < 85 && !names.has(name) && names.add(name));
+    return places.filter(({ name, city, photo }) => (!needPhoto || photo) && Math.abs(city[1]) < 85 && !names.has(name) && names.add(name));
   }
 
   // Frame around the places, with room to spare, so that its edges do not give the outer ones away
@@ -7803,16 +7823,19 @@
   }
 
   async function startQuiz(set) {
+    const photoOnly = set.startsWith("photo");
+    const isViewSet = set === "view" || set === "photo-view";
+    const isFavSet = set === "favorites" || set === "photo-favorites";
     const places = PLACE_QUIZZES[set] && ((quizRunning() && quiz.places) || quizPlaces(set)); // the same ones when played again
     if (places?.length < 3) {
-      quiz = { phase: "setup", set, note: set === "view" && roundMap ? "This one does not work on the round map." : PLACE_QUIZZES[set] };
+      quiz = { phase: "setup", set, note: isViewSet && roundMap ? "This one does not work on the round map." : PLACE_QUIZZES[set] };
       renderQuiz();
       return;
     }
-    const [kind, atlas, slug] = set === "view" ? ["view", state.atlas, state.region.slug] : set === "favorites" ? ["favorites", "world", "all-world"] : set.split(":");
+    const [kind, atlas, slug] = isViewSet ? ["view", state.atlas, state.region.slug] : isFavSet ? ["favorites", "world", "all-world"] : set.split(":");
     countryCard = null;
     renderDetailCard();
-    const run = { places, phase: "loading", set, was3D: quizRunning() ? quiz.was3D : state.is3D };
+    const run = { places, photoOnly, phase: "loading", set, was3D: quizRunning() ? quiz.was3D : state.is3D };
     quiz = run;
     if (state.orbiting) setOrbiting(false);
     stopTour();
@@ -7828,7 +7851,12 @@
     renderQuiz();
     let capitals = null;
     try {
-      [capitals] = await Promise.all([kind === "capitals" ? loadCapitals() : null, kind === "view" ? null : goTo(atlas, slug), ensureAtlasBordersLoaded(atlas, true)]);
+      [capitals] = await Promise.all([
+        kind === "capitals" ? loadCapitals() : null,
+        kind === "view" ? null : goTo(atlas, slug),
+        ensureAtlasBordersLoaded(atlas, true),
+        kind === "photo" ? photoFile : null,
+      ]);
     } catch (e) {
       if (quiz === run) stopQuiz();
       showLoadError(e, () => startQuiz(set));
@@ -7845,10 +7873,20 @@
       state.selectedId = null;
       renderAll(); // without the pins and photos
     }
-    const { items, scaleKm } = places ? { items: places, scaleKm: 0 } : quizPool(kind, slug, borders, capitals);
-    const bounds = places ? placeBounds(items) : quizBounds(items, slug);
+    let resolvedPlaces = places;
+    if (kind === "photo") {
+      const seen = new Set();
+      resolvedPlaces = [...(state.landmarks || [])]
+        .filter((item) => Math.abs(item.lat) < 85 && knownPhoto(item)?.img && !seen.has(item.name) && seen.add(item.name))
+        .sort((a, b) => b.notability - a.notability)
+        .slice(0, 250)
+        .map((item) => ({ name: item.name, where: item.regionName, photo: knownPhoto(item).img, city: [item.lng, item.lat], feature: null }));
+      run.places = resolvedPlaces;
+    }
+    const { items, scaleKm } = resolvedPlaces ? { items: resolvedPlaces, scaleKm: 0 } : quizPool(kind, slug, borders, capitals);
+    const bounds = kind === "photo" ? quizBounds(items, slug) : resolvedPlaces ? placeBounds(items) : quizBounds(items, slug);
     const heightKm = 111 * (bounds[1][1] - bounds[0][1]);
-    Object.assign(run, { borders, bounds, scaleKm: Math.max(scaleKm, heightKm / (places ? 8 : 10)), questions: pickQuestions(items), at: -1, points: 0, exact: 0, answers: [] });
+    Object.assign(run, { borders, bounds, scaleKm: Math.max(scaleKm, heightKm / (resolvedPlaces ? 8 : 10)), questions: pickQuestions(items), at: -1, points: 0, exact: 0, answers: [] });
     applyQuizToMap();
     nextQuestion();
   }
@@ -8050,10 +8088,13 @@
         <span>${exact} of ${questions.length} exactly right</span>
         <div class="quiz-row">${button("start", "Play again")}${button("setup", "Change quiz", false)}</div>`;
     } else {
-      const { at, questions, points } = quiz;
+      const { at, questions, points, photoOnly } = quiz;
+      const prompt = photoOnly ? "Where was this photo taken?" : `Where is ${escapeHtml(questions[at].name)}?`;
       html = `<span class="quiz-progress">Question ${at + 1} of ${questions.length} · ${points} points</span>
-        <strong class="quiz-question">Where is ${escapeHtml(questions[at].name)}?</strong>`;
-      if (questions[at].photo) html = `<div class="quiz-place"><img src="${escapeHtml(questions[at].photo)}" alt="" /><div>${html}</div></div>`;
+        <strong class="quiz-question">${prompt}</strong>`;
+      if (questions[at].photo) {
+        html = `<div class="quiz-place${photoOnly ? " is-photo-only" : ""}"><img src="${escapeHtml(questions[at].photo)}" alt="" /><div>${html}</div></div>`;
+      }
       html = answer + html + (last ? "" : "<span>Click where you think it is. Drag to move the map.</span>");
     }
     quizPanel.innerHTML = `<div aria-live="polite">${html}</div>${phase === "setup" || phase === "loading" ? "" : keep}<button type="button" class="quiz-close" data-quiz="stop" title="End the quiz (Esc)" aria-label="End the quiz">×</button>`;

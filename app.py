@@ -358,7 +358,12 @@ def place_page_list():
     return jsonify(place_pages().short_list())
 
 
-@app.route("/<any('place.css', 'icon.svg', 'icon-64.png', 'icon-180.png', 'preview.jpg', 'robots.txt', 'favicon.ico'):name>")
+@app.route("/manifest.webmanifest")
+def web_manifest():
+    return send_file(BASE_DIR / "static" / "manifest.webmanifest", mimetype="application/manifest+json")
+
+
+@app.route("/<any('place.css', 'icon.svg', 'icon-64.png', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'preview.jpg', 'robots.txt', 'favicon.ico'):name>")
 def static_at_the_top(name):
     """The hosted version has the static files there, and the pages of landmarks ask for them so"""
     return app.send_static_file(name)
