@@ -1,6 +1,7 @@
 (() => {
   const STORAGE_KEY = "world_atlas_3d_state_v1";
-  const HOVER_DELAY_MS = 400;
+  const HOVER_DELAY_MS = 250;
+  const CLICK_HOVER_LOCK_MS = 3000; // grace window after clicking a pin so gliding to the card never hijacks it
   // Keep in sync with the phone media query in style.css
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const SMALL_AT_START = MOBILE_QUERY.matches;
@@ -176,6 +177,8 @@
   let lastPointerType = "mouse";
   let hoverTimer = null;
   let pendingHoverId = null;
+  let hoverLockUntil = 0;
+  let hoverLockId = null;
   const wikiImageCache = new Map(); // place id -> what Wikipedia answered
   const storedPhotos = new Map(); // place id -> photo address that came with the places, or null if it has none
   const wikiInFlight = new Map();
@@ -839,7 +842,7 @@
       item.regionName = region.name;
       item.groupName = region.group;
       item.location = [region.name, region.group].filter(Boolean).join(", ");
-      item.summary = `${item.name} — ${item.condition}${item.condition.endsWith(".") ? "" : "."}`;
+      item.summary = `${item.name} - ${item.condition}${item.condition.endsWith(".") ? "" : "."}`;
       loadedExtras.set(`${atlas}/${item.id}`, item);
       storePhoto(item.id, photos[at]);
       return item;
@@ -1155,6 +1158,7 @@
         if (!matchesPlaceFilters(item)) return false;
       }
 
+      if (state.factFilter && !state.factFilter.titles.has(articleOf(item))) return false;
       if (state.eraFilter !== "all" && item.era !== state.eraFilter) return false;
 
       if (state.timeMachine) {
@@ -2597,7 +2601,7 @@
     northNeedle.style.transform = `rotate(${-bearing}deg)`;
     appShell.classList.toggle("north-up", Math.abs(((bearing % 360) + 540) % 360 - 180) < 0.5); // a tablet then shows no compass
     const deg = ((Math.round(bearing) % 360) + 360) % 360;
-    northBtn.title = `Compass (${deg}°) — ${roundMap ? "click to turn Greenwich (0°) to the top" : "click to face North"}`;
+    northBtn.title = `Compass (${deg}°) - ${roundMap ? "click to turn Greenwich (0°) to the top" : "click to face North"}`;
   }
 
   function update3DButton() {
@@ -3282,7 +3286,11 @@
       `;
       const labelEl = el.querySelector(".atlas-pin-label");
       itemOf.set(el, item);
-      el.addEventListener("mouseenter", () => previewLandmark(itemOf.get(el).id));
+      el.addEventListener("mouseenter", () => {
+      const hoveredItem = itemOf.get(el);
+      if (hoveredItem) ensureFactShard(hoveredItem);
+      previewLandmark(hoveredItem.id);
+    });
       el.addEventListener("mouseleave", cancelHoverPreview);
       el.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -3720,7 +3728,10 @@
     [el, group].forEach((part) => {
       itemOf.set(part, item);
       part.classList.toggle("selected", item.id === state.selectedId);
+      if (part === el) part.classList.toggle("hover-locked", item.id === hoverLockId);
       part.addEventListener("mouseenter", () => {
+        const hoveredItem = itemOf.get(part);
+        if (hoveredItem) ensureFactShard(hoveredItem);
         [el, group].forEach((both) => both.classList.add("lit"));
         // On top of the other lines. Only once: moving it again while the mouse is on it would lose the click
         if (drawing.lastChild !== group) drawing.appendChild(group);
@@ -3791,7 +3802,7 @@
       return;
     }
     const el = document.createElement("div");
-    el.className = `photo-pin ${item.id === state.selectedId ? "selected" : ""}`;
+    el.className = `photo-pin ${item.id === state.selectedId ? "selected" : ""}${item.id === hoverLockId ? " hover-locked" : ""}`;
     el.style.setProperty("--pin-color", markerColor(item));
     el.title = `${item.name} (${item.yearDisplay})`;
     applyPhotoLayout(el, layout, narrow);
@@ -3806,7 +3817,11 @@
       </div>`;
     itemOf.set(el, item);
     watchPhotoError(el, src);
-    el.addEventListener("mouseenter", () => previewLandmark(itemOf.get(el).id));
+    el.addEventListener("mouseenter", () => {
+      const hoveredItem = itemOf.get(el);
+      if (hoveredItem) ensureFactShard(hoveredItem);
+      previewLandmark(hoveredItem.id);
+    });
     el.addEventListener("mouseleave", cancelHoverPreview);
     el.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -4228,21 +4243,28 @@
     return new Map(srcs.map((src) => [src, found.get(PhotoAddress.titleOf(src))]).filter(([, credit]) => credit));
   }
 
-  function showDetailPhotoCredit(reqId, src) {
-    resolvePhotoCredit(src).then((credit) => {
-      if (!credit || state.selectedId !== reqId) return;
-      const img = document.getElementById("detailPhoto");
-      const creditEl = document.getElementById("detailPhotoCredit");
-      if (!img || !creditEl || img.getAttribute("src") !== src) return;
-      const parts = [credit.author, credit.license].filter(Boolean);
-      if (!parts.length) return;
-      const text = `${PhotoAddress.labelOf(src)}: ${parts.join(" · ")}`;
-      const tip = credit.url ? `${text} (open file page)` : text;
-      creditEl.innerHTML = credit.url
-        ? `<a href="${escapeHtml(credit.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(tip)}">${escapeHtml(text)}</a>`
-        : `<span title="${escapeHtml(tip)}">${escapeHtml(text)}</span>`;
-      creditEl.classList.remove("hidden");
-    });
+  function renderPhotoCredit(reqId, src, credit) {
+    if (!credit || state.selectedId !== reqId) return;
+    const img = document.getElementById("detailPhoto");
+    const creditEl = document.getElementById("detailPhotoCredit");
+    if (!img || !creditEl || img.getAttribute("src") !== src) return;
+    const parts = [credit.author, credit.license].filter(Boolean);
+    if (!parts.length) return;
+    const text = `${PhotoAddress.labelOf(src)}: ${parts.join(" · ")}`;
+    const tip = credit.url ? `${text} (open file page)` : text;
+    creditEl.innerHTML = credit.url
+      ? `<a href="${escapeHtml(credit.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(tip)}">${escapeHtml(text)}</a>`
+      : `<span title="${escapeHtml(tip)}">${escapeHtml(text)}</span>`;
+    creditEl.classList.remove("hidden");
+  }
+
+  function showDetailPhotoCredit(reqId, src, item = null) {
+    const cached = item && knownCredit(item, src);
+    if (cached) {
+      renderPhotoCredit(reqId, src, cached);
+      return;
+    }
+    resolvePhotoCredit(src).then((credit) => renderPhotoCredit(reqId, src, credit));
   }
 
   function resolveWikipediaInfo(item) {
@@ -4363,32 +4385,226 @@
     document.title = !place && state.region.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${place || state.region.name} | Picture Atlas`;
   }
 
-  /* Height, length, architect and so on, when they are known. They are in 64 small files, by the title of the article:
-     see pipeline/facts.py, whose shard has the same sum */
-  const factFiles = new Map(); // number -> the facts in it, or the promise of them
+  /* Height, length, architect, style and pre-stored intros, when known. They live in 64 small files, by article title:
+     see pipeline/facts.py, whose shard has the same sum. Styles & architects are also searchable via /api/atlas/fact-index */
+  const factFiles = new Map(); // number -> the shard object in it, or the promise of it
+  const styleFilterEl = document.getElementById("styleFilter");
+  const factFilterChip = document.getElementById("factFilterChip");
+  const factFilterCloseBtn = document.getElementById("factFilterCloseBtn");
+  let factIndex = null;
+  let factIndexPromise = null;
+
+  function ensureFactIndex() {
+    if (factIndex) return Promise.resolve(factIndex);
+    if (!factIndexPromise) {
+      factIndexPromise = fetchJson("/api/atlas/fact-index?v=2")
+        .then((raw) => {
+          const pack = (rows, kind) =>
+            (rows || []).map(([name, titles]) => ({ kind, name, text: searchText(name), titles: new Set(titles), count: titles.length }));
+          const styles = pack(raw.styles, "style");
+          const architects = pack(raw.architects, "architect");
+          factIndex = {
+            styles,
+            architects,
+            all: [...styles, ...architects],
+            byKey: new Map([...styles, ...architects].map((entry) => [`${entry.kind}:${entry.name.toLowerCase()}`, entry])),
+          };
+          populateStyleFilter();
+          return factIndex;
+        })
+        .catch((e) => {
+          factIndexPromise = null;
+          console.warn("Fact index load error:", e);
+          return null;
+        });
+    }
+    return factIndexPromise;
+  }
+
+  function populateStyleFilter() {
+    if (!styleFilterEl || !factIndex || styleFilterEl.options.length > 1) return;
+    const top = factIndex.styles.slice(0, 45);
+    top.forEach(({ name, count }) => {
+      const opt = document.createElement("option");
+      opt.value = name;
+      opt.textContent = `${name} (${count})`;
+      styleFilterEl.appendChild(opt);
+    });
+    syncFactFilterUI();
+  }
+
+  function findFactFilters(q) {
+    if (!factIndex || q.length < 2) return [];
+    const rank = ({ text }) => (text === q ? 0 : text.startsWith(q) ? 1 : text.includes(` ${q}`) ? 2 : text.includes(q) ? 3 : 4);
+    return factIndex.all
+      .filter((entry) => rank(entry) < 4)
+      .sort((a, b) => rank(a) - rank(b) || b.count - a.count || a.name.localeCompare(b.name))
+      .slice(0, 3);
+  }
+
+  function syncFactFilterUI(visibleCount) {
+    const f = state.factFilter;
+    if (factFilterChip) {
+      factFilterChip.classList.toggle("hidden", !f);
+      if (f) {
+        const count = typeof visibleCount === "number" ? visibleCount : getFilteredLandmarks().length;
+        const label = f.kind === "architect" ? `Designed by ${f.name}` : f.name;
+        factFilterChip.querySelector("b").textContent = `${label} (${count.toLocaleString("en")})`;
+      }
+    }
+    if (styleFilterEl) {
+      const activeStyle = f?.kind === "style" ? f.name : "";
+      if (activeStyle && ![...styleFilterEl.options].some((o) => o.value === activeStyle)) {
+        const opt = document.createElement("option");
+        opt.value = activeStyle;
+        opt.textContent = activeStyle;
+        styleFilterEl.appendChild(opt);
+      }
+      styleFilterEl.value = activeStyle;
+      styleFilterEl.classList.toggle("is-active", Boolean(activeStyle));
+      styleFilterEl.classList.toggle("hidden", state.atlas === "vegas");
+    }
+  }
+
+  async function applyFactFilter(kind, name) {
+    const idx = await ensureFactIndex();
+    const entry = idx?.byKey.get(`${kind}:${name.toLowerCase()}`);
+    if (!entry) return;
+    if (activeCollection()) {
+      state.placeGroup = "all";
+      syncCollection();
+    }
+    state.factFilter = entry;
+    state.listLimit = 120;
+    // If the current small region has no matches, widen to the whole country or world so the user sees them immediately
+    if (getFilteredLandmarks().length === 0) {
+      if (state.region && state.region.slug !== state.meta.allSlug) {
+        await loadRegion(state.meta.allSlug, { keepFilters: true });
+      }
+      if (getFilteredLandmarks().length === 0 && state.atlas !== "world") {
+        await switchAtlas("world", "all-world", false, { keepFilters: true });
+      }
+    }
+    syncFactFilterUI();
+    renderAll();
+  }
+
+  function clearFactFilter() {
+    if (!state.factFilter) return;
+    state.factFilter = null;
+    syncFactFilterUI();
+    renderAll();
+  }
+
+  factFilterCloseBtn?.addEventListener("click", clearFactFilter);
+  styleFilterEl?.addEventListener("focus", () => ensureFactIndex());
+  styleFilterEl?.addEventListener("mouseenter", () => ensureFactIndex());
+  styleFilterEl?.addEventListener("change", () => {
+    const val = styleFilterEl.value;
+    if (!val) clearFactFilter();
+    else applyFactFilter("style", val);
+  });
 
   function factFileOf(item) {
     const title = item.wikipediaUrl?.includes("/wiki/") ? decodeURIComponent(item.wikipediaUrl.split("/wiki/")[1]).replaceAll("_", " ") : null;
     if (!title) return {};
     let total = 0;
     for (let i = 0; i < title.length; i++) total = (total * 31 + title.charCodeAt(i)) % 65521;
-    return { title, number: total % 64 };
+    return { title, number: total % 256 };
   }
 
-  function knownFacts(item) {
+  function factShardLoaded(item) {
+    const { title, number } = factFileOf(item);
+    if (!title) return true;
+    const file = factFiles.get(number);
+    return Boolean(file && !(file instanceof Promise));
+  }
+
+  function ensureFactShard(item) {
+    const { title, number } = factFileOf(item);
+    if (!title) return null;
+    const existing = factFiles.get(number);
+    if (existing) return existing instanceof Promise ? existing : Promise.resolve(existing);
+    const req = fetchJson(`/facts/${number}.json?v=5`)
+      .then((facts) => {
+        factFiles.set(number, facts);
+        const now = findPlace(state.selectedId);
+        if (now && factFileOf(now).number === number) {
+          const line = document.getElementById("detailFacts");
+          if (line) line.innerHTML = renderFactsHtml(now);
+          if (state.atlas !== "vegas") {
+            const intro = knownIntro(now);
+            const sumEl = detailContent.querySelector(".detail-summary");
+            if (intro) {
+              if (sumEl) sumEl.textContent = intro.replace(/\s*—\s*/g, " - ");
+              document.getElementById("detailSource")?.classList.remove("hidden");
+            } else if (sumEl && !sumEl.textContent) {
+              sumEl.textContent = (now.summary || "").replace(/\s*—\s*/g, " - ");
+            }
+          }
+        }
+        return facts;
+      })
+      .catch(() => {
+        factFiles.delete(number);
+        const now = findPlace(state.selectedId);
+        if (now && factFileOf(now).number === number && state.atlas !== "vegas") {
+          const sumEl = detailContent.querySelector(".detail-summary");
+          if (sumEl && !sumEl.textContent) sumEl.textContent = (now.summary || "").replace(/\s*—\s*/g, " - ");
+        }
+        return null;
+      });
+    factFiles.set(number, req);
+    return req;
+  }
+
+  function knownFactLines(item) {
+    const { title, number } = factFileOf(item);
+    if (!title) return [];
+    const file = factFiles.get(number);
+    if (file && !(file instanceof Promise)) return Array.isArray(file[title]) ? file[title] : [];
+    ensureFactShard(item);
+    return [];
+  }
+
+  function knownIntro(item) {
     const { title, number } = factFileOf(item);
     if (!title) return "";
     const file = factFiles.get(number);
-    if (file && !(file instanceof Promise)) return (file[title] || []).join(" · ");
-    if (!file)
-      factFiles.set(number, fetchJson(`/facts/${number}.json?v=2`)
-        .then((facts) => {
-          factFiles.set(number, facts);
-          const [line, now] = [document.getElementById("detailFacts"), findPlace(state.selectedId)];
-          if (line && now) line.textContent = knownFacts(now); // another place may be open by now
-        })
-        .catch(() => factFiles.delete(number))); // asked for again with the next card
+    if (file && !(file instanceof Promise)) return file._t?.[title] || "";
+    ensureFactShard(item);
     return "";
+  }
+
+  function knownCredit(item, src) {
+    if (!src || src !== knownPhoto(item)?.img) return null;
+    const { title, number } = factFileOf(item);
+    if (!title) return null;
+    const file = factFiles.get(number);
+    if (!file || file instanceof Promise) return null;
+    const pair = file._c?.[title];
+    if (!Array.isArray(pair) || (!pair[0] && !pair[1])) return null;
+    return { author: pair[0] || "", license: pair[1] || "", url: PhotoAddress.pageUrl(src) };
+  }
+
+  function renderFactsHtml(item) {
+    const parts = knownFactLines(item);
+    if (!parts.length) return "";
+    return parts
+      .map((part) => {
+        if (part.startsWith("designed by ")) {
+          const namesStr = part.slice("designed by ".length);
+          const names = namesStr.split(/,\s+|\s+and\s+/).filter(Boolean);
+          const btns = names.map((n) => `<button type="button" class="fact-link" data-fact-kind="architect" data-fact-name="${escapeHtml(n)}" title="Show all landmarks designed by ${escapeHtml(n)}">${escapeHtml(n)}</button>`);
+          const joined = btns.length === 1 ? btns[0] : `${btns.slice(0, -1).join(", ")} and ${btns.at(-1)}`;
+          return `designed by ${joined}`;
+        }
+        if (!/^\d|^up to /i.test(part)) {
+          return `<button type="button" class="fact-link" data-fact-kind="style" data-fact-name="${escapeHtml(part)}" title="Show all landmarks in ${escapeHtml(part)}">${escapeHtml(part)}</button>`;
+        }
+        return escapeHtml(part);
+      })
+      .join(" · ");
   }
 
   function renderDetailCard() {
@@ -4444,6 +4660,9 @@
 
     const disputed = disputedAreaOf(item)?.properties;
 
+    const storedIntro = state.atlas !== "vegas" ? knownIntro(item) : "";
+    const waitingForIntro = state.atlas !== "vegas" && !storedIntro && !factShardLoaded(item);
+    const displaySummary = waitingForIntro ? "" : (storedIntro || item.summary || "").replace(/\s*—\s*/g, " - ");
     detailContent.innerHTML = `
       <div class="detail-head">
         <div class="detail-era">${FUTURE_STATUS[item.status] && item.status !== "never-built" ? "Future" : state.atlas !== "vegas" && isNew(item) ? "Just opened" : escapeHtml(era ? era.name : item.era)}</div>
@@ -4464,8 +4683,9 @@
         ${rankLabel ? `<span class="detail-chip" title="${collection ? "Its place in this collection" : "Ranked by how well known the place is"}">★ ${escapeHtml(rankLabel)}</span>` : ""}
         ${item.rooms ? `<span class="detail-chip">${item.rooms.toLocaleString()} rooms</span>` : ""}
       </div>
-      <p id="detailFacts" class="detail-facts">${escapeHtml(knownFacts(item))}</p>
-      <p class="detail-summary">${escapeHtml(item.summary)}</p>
+      <p id="detailFacts" class="detail-facts">${renderFactsHtml(item)}</p>
+      <p class="detail-summary">${escapeHtml(displaySummary)}</p>
+      <p id="detailSource" class="detail-source${storedIntro ? "" : " hidden"}">Shortened from <a href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">Wikipedia</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p>
       ${disputed ? `<div class="detail-disputed"><b>Disputed territory · ${escapeHtml(disputed.name)}</b>${escapeHtml(disputed.note)}</div>` : ""}
       <div class="detail-grid">
         <div class="detail-row">
@@ -4521,6 +4741,10 @@
     detailContent.querySelectorAll("[data-jump-item]").forEach((btn) => {
       btn.addEventListener("click", () => selectLandmark(btn.dataset.jumpItem, true));
     });
+    document.getElementById("detailFacts")?.addEventListener("click", (e) => {
+      const btn = e.target.closest("button.fact-link");
+      if (btn) applyFactFilter(btn.dataset.factKind, btn.dataset.factName);
+    });
 
     detailCard.classList.remove("hidden");
     detailCard.scrollTop = 0;
@@ -4533,10 +4757,27 @@
       img.onload = () => wrap?.classList.add("loaded");
       img.src = stored;
       if (img.complete && img.naturalWidth) wrap?.classList.add("loaded");
-      showDetailPhotoCredit(reqId, stored);
+      const cachedCredit = knownCredit(item, stored);
+      if (cachedCredit) renderPhotoCredit(reqId, stored, cachedCredit);
     }
-    resolveWikipediaInfo(item).then(async (res) => {
-      await photoFile; // a stored one goes first, and may still be on its way
+    Promise.all([photoFile, ensureFactShard(item)]).then(async () => {
+      if (state.selectedId !== reqId) return;
+      const hasPhoto = Boolean(knownPhoto(item)?.img);
+      const hasIntro = Boolean(state.atlas !== "vegas" && knownIntro(item));
+      if (hasPhoto && hasIntro) {
+        const wrap = document.getElementById("detailPhotoWrap");
+        const img = document.getElementById("detailPhoto");
+        const photo = knownPhoto(item).img;
+        if (wrap && img) {
+          if (img.src !== photo || (img.complete && !img.naturalWidth)) {
+            img.onload = () => wrap.classList.add("loaded");
+            img.src = photo;
+          }
+          showDetailPhotoCredit(reqId, photo, item);
+        }
+        return; // photo, intro and credit are stored locally — skip live Wikipedia/Commons API calls
+      }
+      const res = await resolveWikipediaInfo(item);
       if (state.selectedId !== reqId) return;
       const photo = knownPhoto(item)?.img;
       const wrap = document.getElementById("detailPhotoWrap");
@@ -4544,7 +4785,7 @@
       const wikiBtn = document.getElementById("wikiLinkBtn");
       if (!wrap || !img) return;
       if (res.url && wikiBtn && wikiBtn.href.includes("Special:Search")) wikiBtn.href = res.url;
-      if (res.extract && item.summary.length < 130 && state.atlas !== "vegas") {
+      if (res.extract && !hasIntro && item.summary.length < 130 && state.atlas !== "vegas") {
         const sumEl = detailContent.querySelector(".detail-summary");
         if (sumEl) sumEl.textContent = res.extract;
       }
@@ -4560,8 +4801,8 @@
         if (img.src !== photo || (img.complete && !img.naturalWidth)) {
           document.getElementById("detailPhotoCredit")?.classList.add("hidden");
           img.src = photo;
-          showDetailPhotoCredit(reqId, photo);
         }
+        showDetailPhotoCredit(reqId, photo, item);
       } else {
         wrap.classList.add("hidden");
       }
@@ -4713,7 +4954,7 @@
 
     detailContent.dataset.country = key;
     detailContent.innerHTML = `
-      <div class="country-head"><h2 class="detail-title">${escapeHtml(name)}</h2></div>
+      <div class="country-head"><h2 class="detail-title">${escapeHtml(name)} <button id="countryFavoriteBtn" class="heart-btn">${HEART}</button></h2></div>
       ${emblemSrc ? `<div class="country-flag"><img${isArms ? ' class="is-arms"' : ""} src="${escapeHtml(emblemSrc)}" alt="${isArms ? "Coat of arms" : "Flag"} of ${escapeHtml(name)}" /></div>` : ""}
       <p class="country-belongs">${escapeHtml(belongs)}</p>
       <p id="countryIntro" class="detail-summary"></p>
@@ -4731,6 +4972,9 @@
     detailCard.classList.remove("hidden");
     detailCard.scrollTop = 0;
     syncAnthem();
+    const asFavorite = regionFavorite(atlas, slug, region, parentName);
+    document.getElementById("countryFavoriteBtn").addEventListener("click", () => toggleFavorite(asFavorite, () => regionFavorite(atlas, slug, region, parentName)));
+    syncHeart(asFavorite, document.getElementById("countryFavoriteBtn"));
     document.getElementById("countryHistoryBtn").addEventListener("click", () => startHistory());
     document.getElementById("countryQuizBtn").addEventListener("click", () => startQuiz("view"));
     document.getElementById("countryParentBtn").addEventListener("click", () => goTo(atlas, state.meta.allSlug, { keepFilters: true }));
@@ -5071,6 +5315,24 @@
     };
   }
 
+  function regionFavorite(atlas, slug, region, parentName) {
+    const id = `region-${atlas}-${slug}`;
+    const [lng, lat] = state.region.camera.center;
+    const extract = wikiImageCache.get(id)?.extract;
+    const name = region?.name || state.region?.name || slug;
+    const wikipediaUrl = countryArticle(region?.article || name);
+    const emblem = region?.flag || region?.arms;
+    return {
+      kind: "region", atlas, slug, id, name, lat, lng,
+      country: parentName,
+      ...(state.region?.group && state.region.group !== parentName && { region: state.region.group }),
+      article: wikipediaUrl, wikipediaUrl,
+      ...(extract && { text: shortIntro(extract) }),
+      ...(emblem && { photo: PhotoAddress.expand(emblem) }),
+      added: new Date().toISOString(),
+    };
+  }
+
   // The picture of a place may have changed since it was saved
   const withPhoto = (place) => (storedPhotos.has(place.id) ? { ...place, photo: storedPhotos.get(place.id) || undefined } : place);
 
@@ -5149,12 +5411,13 @@
   }
 
   function favoriteUrl({ kind, atlas, slug, id, tile, lat, lng }) {
+    const area = kind === "country" || kind === "region";
     const hash = AtlasLinks.build({
       atlas,
       regionSlug: atlas === "vegas" ? null : slug,
-      selectedId: kind === "country" ? null : id,
+      selectedId: area ? null : id,
       placeTile: tile,
-      camera: kind !== "country" && lat > PolarMap.EDGE ? { center: [lng, lat], zoom: 13, pitch: 0, bearing: 0 } : null,
+      camera: !area && lat > PolarMap.EDGE ? { center: [lng, lat], zoom: 13, pitch: 0, bearing: 0 } : null,
     });
     return location.origin + location.pathname + hash;
   }
@@ -5164,7 +5427,12 @@
     const known = findPlace(state.selectedId);
     syncHeart(known);
     syncFavoriteHearts();
-    if (countryCard && !isRegionCard(countryCard)) syncHeart({ kind: "country", slug: countryCard }, document.getElementById("countryFavoriteBtn"));
+    if (countryCard) {
+      const target = isRegionCard(countryCard)
+        ? { kind: "region", atlas: countryCard.split("/")[0], slug: countryCard.split("/")[1] }
+        : { kind: "country", slug: countryCard };
+      syncHeart(target, document.getElementById("countryFavoriteBtn"));
+    }
     favoritesBtn.classList.toggle("is-favorite", favorites.length > 0);
     document.getElementById("favoritesCount").textContent = favorites.length || "";
     favoritesBtn.setAttribute("aria-label", `Favorites: ${favorites.length}`);
@@ -5180,11 +5448,16 @@
       .reverse() // the latest first
       .map(({ place, on }) => {
         const id = escapeHtml(favoriteKey(place));
-        const where = Favorites.isCountry(place) ? "Country" : [place.region, place.country, place.year].filter(Boolean).join(" · ");
+        const isFlag = Favorites.isCountry(place) || Favorites.isRegion(place);
+        const where = Favorites.isCountry(place)
+          ? "Country"
+          : Favorites.isRegion(place)
+          ? [place.country, "Region"].filter(Boolean).join(" · ")
+          : [place.region, place.country, place.year].filter(Boolean).join(" · ");
         const heartTitle = `${on ? "Remove from" : "Put back in"} favorites`;
         return `<div class="favorite${on ? "" : " removed"}">
           <button type="button" class="favorite-open" data-key="open ${id}" data-open="${id}">
-            <span class="favorite-photo${Favorites.isCountry(place) ? " is-flag" : ""}">${place.photo ? `<img src="${escapeHtml(place.photo)}" alt="" loading="lazy" />` : ""}</span>
+            <span class="favorite-photo${isFlag ? " is-flag" : ""}">${place.photo ? `<img src="${escapeHtml(place.photo)}" alt="" loading="lazy" />` : ""}</span>
             <span><b>${escapeHtml(place.name)}</b><small>${escapeHtml(where)}</small></span>
           </button>
           <button type="button" class="heart-btn${on ? " is-favorite" : ""}" data-key="heart ${id}" data-heart="${id}" title="${heartTitle}" aria-label="${heartTitle}">${HEART}</button>
@@ -5196,7 +5469,7 @@
       <h2>Favorites</h2>
       <button type="button" class="quiz-close" data-favorites="close" title="Close (Esc)" aria-label="Close favorites">×</button>
       ${favoritesMessage ? `<p class="favorites-message" role="status">${escapeHtml(favoritesMessage)}</p>` : ""}
-      ${rows ? `<div class="favorites-list">${rows}</div>` : "<p>None yet. Open a place or a country and press the heart beside its name.</p>"}
+      ${rows ? `<div class="favorites-list">${rows}</div>` : "<p>None yet. Open a place, region or country and press the heart beside its name.</p>"}
       <div class="favorites-foot">
         <p>Kept in this browser only. Export them as JSON to have a copy, or to load them on another computer.</p>
         <div>
@@ -5232,10 +5505,10 @@
   // Stays in the region on show if the place is listed there, also under the id of another atlas
   async function openFavorite(place) {
     closeFavorites();
-    if (Favorites.isCountry(place)) {
+    if (Favorites.isCountry(place) || Favorites.isRegion(place)) {
       if (!(await goToPlace(place.atlas, place.slug, {}))) return;
       state.selectedId = null;
-      countryCard = place.slug; // also where cards of countries do not open by themselves
+      countryCard = Favorites.isRegion(place) ? `${place.atlas}/${place.slug}` : place.slug; // also where cards do not open by themselves
       savePrefs();
       renderAll();
       return;
@@ -5368,7 +5641,7 @@
     const elsewhere = state.atlas !== "world" || state.region?.slug !== "all-world";
     if (slug && elsewhere && !(await goToPlace("world", "all-world", {}))) return;
     [...photoPins.keys()].forEach(removePhotoPin); // they are made again with, or without, a number
-    Object.assign(state, { placeGroup: slug ? `c-${slug}` : "all", filter: "all", eraFilter: "all", sortMode: slug ? "rank" : state.sortMode, listLimit: 120 });
+    Object.assign(state, { placeGroup: slug ? `c-${slug}` : "all", filter: "all", eraFilter: "all", factFilter: null, sortMode: slug ? "rank" : state.sortMode, listLimit: 120 });
     renderFilterPills();
     syncToolbarFromState();
     savePrefs();
@@ -5561,6 +5834,31 @@
 
   /* ---------------- HOVER (SHORT DWELL) & SELECTION ---------------- */
 
+  function clearHoverLock(keepBorder = false) {
+    hoverLockUntil = 0;
+    if (!keepBorder) {
+      hoverLockId = null;
+      photoPins.forEach((pin) => pin.el.classList.remove("hover-locked"));
+    }
+  }
+
+  function applyHoverLockPin(id) {
+    if (!id) return;
+    const pin = photoPins.get(id);
+    if (!pin) return;
+    pin.el.classList.remove("hover-locked");
+    void pin.el.offsetWidth;
+    pin.el.classList.add("hover-locked");
+  }
+
+  function startHoverLock(id) {
+    clearHoverLock();
+    if (!id || !state.hoverCards || tourActive || !HOVER_QUERY.matches || lastPointerType === "touch") return;
+    hoverLockUntil = performance.now() + CLICK_HOVER_LOCK_MS;
+    hoverLockId = id;
+    applyHoverLockPin(id);
+  }
+
   function cancelHoverPreview() {
     if (hoverTimer) {
       clearTimeout(hoverTimer);
@@ -5581,16 +5879,20 @@
     }
     if (pendingHoverId === id) return;
     cancelHoverPreview();
+    const previewItem = findPlace(id);
+    if (previewItem) ensureFactShard(previewItem);
+    const wait = Math.max(HOVER_DELAY_MS, hoverLockUntil - performance.now());
     pendingHoverId = id;
     hoverTimer = setTimeout(() => {
       hoverTimer = null;
       pendingHoverId = null;
       if (id === state.selectedId) return;
+      clearHoverLock();
       state.selectedId = hovered = id;
       updateSelectionVisualsOnly();
       renderDetailCard();
       updateAddress();
-    }, HOVER_DELAY_MS);
+    }, wait);
   }
 
   function updateSelectionVisualsOnly() {
@@ -5627,6 +5929,8 @@
     syncThumbStripSelection();
     scheduleLabelLayout();
     renderDetailCard();
+    if (id && !fromTour) startHoverLock(id);
+    else clearHoverLock();
     schedulePhotoPins();
     if (item && shouldFly) flyToLandmark(item, !roundMap); // the round map first shows where it is
   }
@@ -5662,6 +5966,7 @@
     updateAddress();
     syncFiltersButton();
     const visible = getFilteredLandmarks();
+    syncFactFilterUI(visible.length);
     renderLandmarkList(visible);
     renderThumbStrip(visible);
     const onMap = state.viewOnly || state.extras.length ? getMapLandmarks() : visible;
@@ -5678,7 +5983,7 @@
 
   const bordersOnTheWay = new Map();
   const roughBorders = new Set(); // atlases of which only the light borders are there
-  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=11`;
+  const bordersUrl = (atlas, light = roughBorders.has(atlas)) => `/api/atlas/${encodeURIComponent(atlas)}/borders${light ? "-light" : ""}?v=12`;
   const DETAIL_ZOOM = 3.5; // from here on the difference shows. See LIGHT_DEGREES in scripts/build_borders.py
 
   // The detailed borders of the world are 3.4 MB, so they wait until they are needed
@@ -6043,8 +6348,10 @@
   });
 
   detailCard.addEventListener("mouseenter", cancelHoverPreview);
+  detailCard.addEventListener("mouseleave", () => clearHoverLock(true));
   closeDetailBtn.addEventListener("click", () => {
     cancelHoverPreview();
+    clearHoverLock();
     countryCard = state.selectedId && smallCountryCards() ? chosenAreaCard() : null; // back from a place to its country or region
     state.selectedId = null;
     savePrefs();
@@ -6239,7 +6546,7 @@
       hideGlobalSearch();
       return;
     }
-    const rows = await ensureGlobalSearchIndex();
+    const [rows] = await Promise.all([ensureGlobalSearchIndex(), ensureFactIndex()]);
     if (searchInput.value !== typed) return; // changed or cleared while the index loaded
     const matches = [];
     for (let i = 0; i < rows.length && matches.length < 8; i++) {
@@ -6249,12 +6556,26 @@
       if (other || name.includes(q) || region.includes(q)) matches.push({ row, other: other?.alias });
     }
     const regions = findRegions(q);
-    if (!matches.length && !regions.length) {
+    const facts = findFactFilters(q);
+    if (!matches.length && !regions.length && !facts.length) {
       hideGlobalSearch();
       return;
     }
     const atlasLabels = { world: "World", ...SPLIT_COUNTRIES, vegas: "Vegas" };
     globalSearchResultsEl.innerHTML =
+      (facts.length ? '<div class="global-search-header">Styles and architects</div>' : "") +
+      facts
+        .map(
+          ({ kind, name, count }, idx) => `
+          <button type="button" class="global-search-item" data-fact="${idx}" role="option">
+            <span class="global-search-main">
+              <span class="global-search-name">${escapeHtml(name)}</span>
+              <span class="global-search-sub">${count.toLocaleString("en")} landmarks</span>
+            </span>
+            <span class="global-search-badge">${kind === "architect" ? "Architect" : "Style"}</span>
+          </button>`
+        )
+        .join("") +
       (regions.length ? '<div class="global-search-header">Countries and regions</div>' : "") +
       regions
         .map(
@@ -6282,6 +6603,15 @@
 
     globalSearchResultsEl.querySelectorAll(".global-search-item").forEach((btn) => {
       btn.addEventListener("click", async () => {
+        const fact = facts[btn.dataset.fact];
+        if (fact) {
+          searchInput.value = "";
+          state.search = "";
+          hideGlobalSearch();
+          searchInput.blur();
+          await applyFactFilter(fact.kind, fact.name);
+          return;
+        }
         const region = regions[btn.dataset.region];
         if (region) {
           searchInput.blur();
@@ -7989,11 +8319,12 @@
   // Says how many filters are on, as they are out of sight while folded in
   const panelFiltersBtn = document.getElementById("panelFiltersBtn");
   function syncFiltersButton() {
-    const on = [state.filter !== "all", state.placeGroup !== "all", state.rankMode !== "auto" && state.rankMode !== "all", state.viewOnly].filter(Boolean).length;
+    const on = [state.filter !== "all", state.placeGroup !== "all", Boolean(state.factFilter), state.rankMode !== "auto" && state.rankMode !== "all", state.viewOnly].filter(Boolean).length;
     appShell.classList.toggle("filters-open", state.filtersOpen);
     panelFiltersBtn.textContent = `Filters${on ? ` · ${on}` : ""} ${state.filtersOpen ? "▴" : "▾"}`;
     panelFiltersBtn.classList.toggle("is-active", on > 0);
     panelFiltersBtn.setAttribute("aria-expanded", String(state.filtersOpen));
+    if (state.filtersOpen || state.sidebarOpen) ensureFactIndex();
   }
 
   panelFiltersBtn.addEventListener("click", () => {

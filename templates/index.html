@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0a1017" />
   <title>Picture Atlas | World Landmarks Photo Map</title>
-  <meta name="description" content="Explore 54,000+ world landmarks on a free interactive map in 2D, 3D, and globe view—with photos, history timeline, country and region cards, collections, and quizzes." />
+  <meta name="description" content="Explore 54,000+ world landmarks on a free interactive map in 2D, 3D, and globe view - with photos, history timeline, country and region cards, collections, and quizzes." />
   <link rel="canonical" href="https://pictureatlas.org/" />
   <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='icon.svg') }}?v=3" />
   <link rel="icon" type="image/png" href="{{ url_for('static', filename='icon-64.png') }}?v=3" />
@@ -19,7 +19,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Picture Atlas" />
   <meta property="og:title" content="Picture Atlas | 3D World Landmarks Map" />
-  <meta property="og:description" content="Explore 54,000+ world landmarks on a free interactive map in 2D, 3D, and globe view—with photos, history timeline, country and region cards, collections, and quizzes." />
+  <meta property="og:description" content="Explore 54,000+ world landmarks on a free interactive map in 2D, 3D, and globe view - with photos, history timeline, country and region cards, collections, and quizzes." />
   <meta property="og:url" content="https://pictureatlas.org/" />
   <meta property="og:image" content="https://pictureatlas.org/preview.jpg?v=3" />
   <meta property="og:image:width" content="1200" />
@@ -27,7 +27,7 @@
   <meta property="og:image:alt" content="Picture Atlas: a globe full of landmarks, with photos of five of them joined to their places" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Picture Atlas | 3D World Landmarks Map" />
-  <meta name="twitter:description" content="Explore 54,000+ world landmarks on a free interactive map in 2D, 3D, and globe view—with photos, history timeline, country and region cards, collections, and quizzes." />
+  <meta name="twitter:description" content="Explore 54,000+ world landmarks on a free interactive map in 2D, 3D, and globe view - with photos, history timeline, country and region cards, collections, and quizzes." />
   <meta name="twitter:image" content="https://pictureatlas.org/preview.jpg?v=3" />
 
   <script>
@@ -58,7 +58,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=81" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=85" />
 </head>
 <body>
   <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
@@ -126,6 +126,9 @@
           <button type="button" data-group="future" role="radio" aria-checked="false" title="What is being built now, and when it should be ready">Future</button>
         </div>
         <div id="filterPills" class="filter-pills" role="tablist" aria-label="Filter category"></div>
+        <select id="styleFilter" class="style-filter" aria-label="Filter by architectural style">
+          <option value="">All architectural styles</option>
+        </select>
 
         <div class="notability-bar">
           <div class="notability-header">
@@ -278,7 +281,7 @@
 
       <!-- 3D Camera HUD (N on TOP!) -->
       <div class="camera-hud" aria-label="3D camera controls">
-        <button id="northBtn" class="hud-btn north-btn" title="Compass — click to face North (0°)">
+        <button id="northBtn" class="hud-btn north-btn" title="Compass - click to face North (0°)">
           <span class="north-label">N</span>
           <span id="northNeedle" class="north-needle" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20">
@@ -322,6 +325,7 @@
       <!-- Lists of places by theme, and the one that is on -->
       <section id="collectionsPanel" class="favorites-panel collections-panel hidden" aria-label="Collections"></section>
       <div id="collectionChip" class="collection-chip hidden"><b></b><button id="collectionPlayBtn" type="button" title="Play: go around all photos, one after the other. Or use the arrow keys" aria-label="Play this collection">▶</button><button id="collectionCloseBtn" type="button" title="Show all places again" aria-label="Close this collection">×</button></div>
+      <div id="factFilterChip" class="collection-chip fact-chip hidden"><b></b><button id="factFilterCloseBtn" type="button" title="Show all places again" aria-label="Clear style or architect filter">×</button></div>
 
       <!-- Today's landmark, until it has been visited or closed. After that it is still in the bar -->
       <section id="todayCard" class="today-card hidden" aria-label="Today's landmark"></section>
@@ -408,9 +412,9 @@
 
   <script src="{{ url_for('static', filename='links.js') }}?v=6"></script>
   <script src="{{ url_for('static', filename='polar.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='photos.js') }}?v=3"></script>
+  <script src="{{ url_for('static', filename='photos.js') }}?v=4"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=12"></script>
-  <script src="{{ url_for('static', filename='favorites.js') }}?v=3"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=115"></script>
+  <script src="{{ url_for('static', filename='favorites.js') }}?v=5"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=124"></script>
 </body>
 </html>

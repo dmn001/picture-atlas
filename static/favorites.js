@@ -8,13 +8,16 @@
   const LINKS = ["article", "photo"];
 
   // The same place has another id in the atlas of its country, but the same article
-  // A country is not the landmark that shares its article, such as Vatican City
+  // A country or region is not the landmark that shares its article, such as Vatican City
   const isCountry = ({ kind }) => kind === "country";
-  const key = ({ kind, slug, atlas, id, article, wikipediaUrl }) => (isCountry({ kind }) ? `country/${slug}` : article || wikipediaUrl || `${atlas}/${id}`);
+  const isRegion = ({ kind }) => kind === "region";
+  const isArea = (place) => isCountry(place) || isRegion(place);
+  const key = ({ kind, slug, atlas, id, article, wikipediaUrl }) =>
+    isCountry({ kind }) ? `country/${slug}` : isRegion({ kind }) ? `region/${atlas}/${slug}` : article || wikipediaUrl || `${atlas}/${id}`;
 
   // From a place on the map. text and photo are what its card shows
   function fromItem(item, { atlas, atlasName, text, photo, tile, added }) {
-    const intro = `${item.name} — `;
+    const intro = [`${item.name} - `, `${item.name} — `].find((prefix) => text.startsWith(prefix));
     const place = {
       atlas,
       slug: item.regionSlug,
@@ -25,7 +28,7 @@
       country: COUNTRIES[atlas] || (atlas === "world" ? item.regionName : atlasName),
       region: atlas === "world" ? null : item.regionName,
       year: item.yearDisplay,
-      text: text.startsWith(intro) ? text.slice(intro.length) : text,
+      text: (intro ? text.slice(intro.length) : text).replace(/\s*—\s*/g, " - "),
       article: item.wikipediaUrl,
       photo,
       tile,
@@ -49,7 +52,7 @@
     if (![atlas, slug, id, name].every((value) => typeof value === "string" && value)) return null;
     if (![atlas, slug].every((value) => /^[a-z0-9-]+$/.test(value))) return null;
     if (!Number.isFinite(lat) || !Number.isFinite(lng) || Math.abs(lat) > 90 || Math.abs(lng) > 180) return null;
-    const place = { ...(isCountry(rest) && { kind: "country" }), atlas, slug, id, name, lat, lng };
+    const place = { ...(isCountry(rest) && { kind: "country" }), ...(isRegion(rest) && { kind: "region" }), atlas, slug, id, name, lat, lng };
     TEXTS.forEach((field) => {
       const value = rest[field];
       if (typeof value === "string" && value && (!LINKS.includes(field) || value.startsWith("https://"))) place[field] = value;
@@ -75,7 +78,7 @@
   function byCountry(places) {
     const groups = new Map();
     [...places]
-      .sort((a, b) => isCountry(b) - isCountry(a) || a.name.localeCompare(b.name)) // the country itself before its places
+      .sort((a, b) => isCountry(b) - isCountry(a) || isRegion(b) - isRegion(a) || a.name.localeCompare(b.name)) // the country, then its regions, then its places
       .forEach((place) => {
         const country = place.country || "Elsewhere";
         groups.set(country, [...(groups.get(country) || []), place]);
@@ -85,13 +88,15 @@
 
   function count(places) {
     const countries = places.filter(isCountry).length;
+    const regions = places.filter(isRegion).length;
+    const landmarks = places.length - countries - regions;
     const amount = (n, one, more) => `${n.toLocaleString("en")} ${n === 1 ? one : more}`;
-    return [
-      (places.length > countries || !countries) && amount(places.length - countries, "place", "places"),
+    const parts = [
+      (landmarks > 0 || (!countries && !regions)) && amount(landmarks, "place", "places"),
       countries > 0 && amount(countries, "country", "countries"),
-    ]
-      .filter(Boolean)
-      .join(" and ");
+      regions > 0 && amount(regions, "region", "regions"),
+    ].filter(Boolean);
+    return parts.length > 2 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts.join(" and ");
   }
   const dateText = (date) => date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   const SOURCES = "Descriptions from Wikipedia (CC BY-SA 4.0) and Wikidata.";
@@ -105,7 +110,7 @@
           `${place.name}${place.year ? ` (${place.year})` : ""}`,
           place.region,
           place.text,
-          !isCountry(place) && `${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}`,
+          !isArea(place) && `${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}`,
           place.article,
           urlOf(place),
         ]
@@ -148,13 +153,13 @@
     };
     const card = (place) => `
       <article>
-        ${place.photo ? `<figure${isCountry(place) ? ' class="flag"' : ""}><img src="${escape(place.photo)}" alt="" />${creditText(place)}</figure>` : ""}
+        ${place.photo ? `<figure${isArea(place) ? ' class="flag"' : ""}><img src="${escape(place.photo)}" alt="" />${creditText(place)}</figure>` : ""}
         <div>
           <h3><a href="${escape(urlOf(place))}">${escape(place.name)}</a></h3>
           <p class="facts">${[place.year, place.region].filter(Boolean).map(escape).join(" · ")}</p>
           <p>${escape(shorten(place.text))}</p>
           <p class="facts">${[
-            !isCountry(place) && `${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}`,
+            !isArea(place) && `${place.lat.toFixed(5)}, ${place.lng.toFixed(5)}`,
             place.article && `<a href="${escape(place.article)}">${escape(readable(place.article))}</a>`,
           ]
             .filter(Boolean)
@@ -208,5 +213,5 @@ ${byCountry(places)
 </html>`;
   }
 
-  globalThis.Favorites = { isCountry, key, fromItem, toJson, fromJson, merge, toText, toPage };
+  globalThis.Favorites = { isCountry, isRegion, key, fromItem, toJson, fromJson, merge, toText, toPage };
 })();

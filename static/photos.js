@@ -39,6 +39,11 @@
     return found && apiUrl(hostOf(found), [found.file]);
   }
 
+  function pageUrl(url) {
+    const found = fileOf(url);
+    return found ? `https://${hostOf(found)}/wiki/File:${encodeURIComponent(found.file)}` : null;
+  }
+
   // For many photos at once: each request asks for up to 25. The answer names them as titleOf does
   const FILES_PER_REQUEST = 25;
   const titleOf = (url) => fileOf(url)?.file.replace(/_/g, " ") ?? null;
@@ -98,5 +103,5 @@
     return { author, license, url };
   }
 
-  globalThis.PhotoAddress = { expand, fileOf, titleOf, labelOf, creditApiUrl, creditRequests, parseCredit, parseCredits };
+  globalThis.PhotoAddress = { expand, fileOf, titleOf, labelOf, pageUrl, creditApiUrl, creditRequests, parseCredit, parseCredits };
 })();

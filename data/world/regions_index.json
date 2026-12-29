@@ -454,7 +454,7 @@
       "nation": "Africa",
       "tagline": "Africa · 20 Notable Landmarks",
       "count": 20,
-      "area": 21900
+      "area": 21800
     },
     {
       "slug": "dominica",
@@ -590,7 +590,7 @@
       "nation": "Africa",
       "tagline": "Africa · 60 Notable Landmarks",
       "count": 60,
-      "area": 10500
+      "area": 10800
     },
     {
       "slug": "georgia",
@@ -798,7 +798,7 @@
       "nation": "Asia",
       "tagline": "Asia · 118 Notable Landmarks",
       "count": 118,
-      "area": 20900
+      "area": 20800
     },
     {
       "slug": "italy",
@@ -878,7 +878,7 @@
       "nation": "Asia",
       "tagline": "Asia · 43 Notable Landmarks",
       "count": 43,
-      "area": 17500
+      "area": 17400
     },
     {
       "slug": "kyrgyzstan",
@@ -910,7 +910,7 @@
       "nation": "Asia",
       "tagline": "Asia · 101 Notable Landmarks",
       "count": 101,
-      "area": 10000
+      "area": 10200
     },
     {
       "slug": "lesotho",
@@ -1678,7 +1678,7 @@
       "nation": "Asia",
       "tagline": "Asia · 51 Notable Landmarks",
       "count": 51,
-      "area": 15100
+      "area": 15000
     },
     {
       "slug": "togo",
@@ -1886,7 +1886,7 @@
       "nation": "Africa",
       "tagline": "Africa · 18 Notable Landmarks",
       "count": 18,
-      "area": 17100
+      "area": 17400
     },
     {
       "slug": "land",

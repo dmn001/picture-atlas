@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import unquote
 from flask import Flask, Response, jsonify, redirect, render_template, request, send_file
 
-from pipeline.facts import shards as facts_shards
+from pipeline.facts import fact_index, shards as facts_shards
 from pipeline.place_pages import place_pages
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -316,9 +316,19 @@ def place_page(slug):
 
 @app.route("/facts/<int:shard>.json")
 def facts_file(shard):
-    """The facts of one in 64 places, for the card: see pipeline/facts.py"""
-    files = facts_shards()
-    return jsonify(files[shard]) if shard < len(files) else ("Not found", 404)
+    """The facts and stored intros of one in 256 places, for the card: see pipeline/facts.py"""
+    if "facts-shards" not in _CACHE:
+        _CACHE["facts-shards"] = [json.dumps(part, ensure_ascii=False, separators=(",", ":")) for part in facts_shards()]
+    files = _CACHE["facts-shards"]
+    return Response(files[shard], mimetype="application/json") if shard < len(files) else ("Not found", 404)
+
+
+@app.route("/api/atlas/fact-index")
+def api_atlas_fact_index():
+    """Searchable index of architectural styles and architects: see pipeline/facts.py"""
+    if "fact-index" not in _CACHE:
+        _CACHE["fact-index"] = json.dumps(fact_index(), ensure_ascii=False, separators=(",", ":"))
+    return Response(_CACHE["fact-index"], mimetype="application/json")
 
 
 @app.route("/country/<slug>")

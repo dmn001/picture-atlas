@@ -35,12 +35,13 @@ OUTLINES = DATA_DIR / "small-outlines.geojson"
 NAMES = {  # our slug: how its name starts in the file
     "andorra": "Andorra", "antigua-and-barb": "Antigua", "aruba": "Aruba", "bahrain": "Bahrain", "barbados": "Barbados",
     "bermuda": "Bermuda", "brunei": "Brunei", "cabo-verde": "Cabo Verde", "cayman-is": "Cayman", "comoros": "Comoros", "cook-is": "Cook",
-    "dominica": "Dominica$", "falkland-is": "Falkland", "faeroe-is": "Fa.?roe", "grenada": "Grenada", "guam": "Guam", "hong-kong": "Hong Kong",
-    "isle-of-man": "Isle of Man", "jamaica": "Jamaica", "jersey": "Jersey", "kiribati": "Kiribati", "liechtenstein": "Liechtenstein",
-    "luxembourg": "Luxembourg", "malta": "Malta", "mauritius": "Mauritius", "micronesia": "Micronesia", "monaco": "Monaco",
+    "djibouti": "Djibouti", "dominica": "Dominica$", "eswatini": "Swaziland", "falkland-is": "Falkland", "faeroe-is": "Fa.?roe",
+    "gambia": "Gambia", "grenada": "Grenada", "guam": "Guam", "hong-kong": "Hong Kong",
+    "isle-of-man": "Isle of Man", "jamaica": "Jamaica", "jersey": "Jersey", "kiribati": "Kiribati", "kuwait": "Kuwait", "lebanon": "Lebanon",
+    "liechtenstein": "Liechtenstein", "luxembourg": "Luxembourg", "malta": "Malta", "mauritius": "Mauritius", "micronesia": "Micronesia", "monaco": "Monaco",
     "montserrat": "Montserrat", "niue": "Niue", "palau": "Palau", "qatar": "Qatar", "s-o-tom-and-principe": "S.o Tom", "saint-lucia": "St Lucia",
     "san-marino": "San Marino", "singapore": "Singapore", "sint-maarten": "Sint Maarten", "st-kitts-and-nevis": "St Kitts",
-    "st-martin": "St Martin", "st-vin-and-gren": "St Vincent", "tonga": "Tonga", "trinidad-and-tobago": "Trinidad", "turks-and-caicos-is": "Turks",
+    "st-martin": "St Martin", "st-vin-and-gren": "St Vincent", "timor-leste": "Timor-Leste", "tonga": "Tonga", "trinidad-and-tobago": "Trinidad", "turks-and-caicos-is": "Turks",
     "u-s-virgin-is": "U.?S.? Virgin|Virgin Is.*US", "vatican": "Vatican", "wallis-and-futuna-is": "Wallis",
 }
 FINE = {"monaco", "san-marino", "vatican"}  # to a metre; the others to 11, like the rest of the borders

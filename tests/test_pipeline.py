@@ -757,13 +757,15 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertTrue(point_in_geom(7.4018, 43.7448, shapes["france"]), "La Turbie, above Monaco")
         better = json.loads(Path("data/small-outlines.geojson").read_text(encoding="utf-8"))["features"]
         points = lambda geometry: str(geometry["coordinates"]).count("[")  # noqa: E731
-        self.assertEqual(len(better), 45)
+        self.assertEqual(len(better), 51)
         rough = [f["properties"]["slug"] for f in better if abs(points(shapes[f["properties"]["slug"]]) - points(f["geometry"])) > 3]
         self.assertEqual(rough, [], "run scripts/build_small_outlines.py")
         for lng, lat, slug, what in (
             (1.7335, 42.5425, "andorra", "Pas de la Casa"), (103.9915, 1.3644, "singapore", "Changi Airport"),
             (6.0, 49.505, "luxembourg", "Esch-sur-Alzette"), (14.5189, 35.8997, "malta", "Fort St Elmo"),
             (51.5531, 25.3691, "qatar", "The Pearl"), (-76.7936, 17.997, "jamaica", "Kingston"), (114.9407, 4.8895, "brunei", "Bandar Seri Begawan"),
+            (35.5018, 33.8938, "lebanon", "Beirut"), (47.9774, 29.3759, "kuwait", "Kuwait City"), (125.5736, -8.5569, "timor-leste", "Dili"),
+            (31.1367, -26.3054, "eswatini", "Mbabane"), (43.1456, 11.5886, "djibouti", "Djibouti City"), (-16.579, 13.4549, "gambia", "Banjul"),
         ):
             self.assertTrue(point_in_geom(lng, lat, shapes[slug]), what)
 
@@ -896,7 +898,7 @@ class NamingTest(unittest.TestCase):
             self.assertEqual(place_text(text, region, atlas), text, "a second run changes nothing")
         self.assertEqual(tidy_condition("Park in Ohio, USA, USA, USA"), "Park in Ohio, USA")
         self.assertEqual(tidy_condition("Street in Luxembourg, Luxembourg"), "Street in Luxembourg, Luxembourg")
-        self.assertEqual(summary("Fort", "Fort in the U.S."), "Fort — Fort in the U.S.")
+        self.assertEqual(summary("Fort", "Fort in the U.S."), "Fort - Fort in the U.S.")
 
     def test_photo_addresses(self) -> None:
         # The same examples are in test/photos.test.ts
@@ -962,6 +964,20 @@ class TestFactsAndCollections(unittest.TestCase):
         files = shards()
         self.assertEqual(len(files), SHARDS)
         self.assertEqual(files[shard("Eiffel Tower")]["Eiffel Tower"][0], "330 m high")
+        self.assertIn("Paris", files[shard("Eiffel Tower")]["_t"]["Eiffel Tower"])
+        self.assertTrue(any(files[shard("Eiffel Tower")]["_c"]["Eiffel Tower"]))
+        client = app.test_client()
+        idx = client.get("/api/atlas/fact-index").get_json()
+        styles = dict(idx["styles"])
+        self.assertGreater(len(idx["styles"]), 100)
+        self.assertGreater(len(idx["architects"]), 500)
+        self.assertIn("Gothic architecture", styles)
+        self.assertIn("Baroque", styles)
+        self.assertNotIn("Baroque architecture", styles)
+        self.assertIn("Art Deco", styles)
+        self.assertNotIn("Art Deco architecture", styles)
+        self.assertGreater(len(styles["Art Deco"]), 200)
+        self.assertIn("Christopher Wren", dict(idx["architects"]))
         for title, fact in load_facts().items():
             self.assertLessEqual(fact.get("height", 0), 1000, title)
             self.assertLessEqual(fact.get("elevation", 0), 8849, title)
@@ -993,7 +1009,8 @@ class TestFactsAndCollections(unittest.TestCase):
         for old, kept in {"giza-necropolis": "giza-pyramid-complex", "royal-botanic-gardens-kew": "kew-gardens"}.items():
             answer = client.get(f"/place/{old}?map=world/egypt")
             self.assertEqual((answer.status_code, answer.headers["Location"]), (301, f"/place/{kept}?map=world/egypt"))
-        self.assertEqual(client.get("/facts/64.json").status_code, 404)
+        from pipeline.facts import SHARDS
+        self.assertEqual(client.get(f"/facts/{SHARDS}.json").status_code, 404)
         tallest = next(one for one in made if one["slug"] == "tallest-skyscrapers")
         self.assertEqual(pages.by_id[tallest["places"][0][0]], "Burj Khalifa")
 

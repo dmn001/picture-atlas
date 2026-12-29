@@ -309,4 +309,4 @@ def place_text(condition: str, region: str, atlas: str, also: Iterable[str] = ()
 
 
 def summary(name: str, text: str) -> str:
-    return f"{name} — {text}" if text.endswith(".") else f"{name} — {text}."
+    return f"{name} - {text}" if text.endswith(".") else f"{name} - {text}."
