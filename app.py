@@ -358,6 +358,11 @@ def place_page_list():
     return jsonify(place_pages().short_list())
 
 
+@app.route("/quiz")
+def quiz_page():
+    return app.send_static_file("quiz.html")
+
+
 @app.route("/manifest.webmanifest")
 def web_manifest():
     return send_file(BASE_DIR / "static" / "manifest.webmanifest", mimetype="application/manifest+json")

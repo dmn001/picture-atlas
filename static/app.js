@@ -346,6 +346,7 @@
     return AtlasLinks.build({
       ...state,
       quizSet: quizRunning() && !PLACE_QUIZZES[quiz.set] ? quiz.set : null, // the others are only here
+      quizMode: quizRunning() ? quiz.mode : null,
       regionSlug: atlas === "vegas" || region.slug === meta.allSlug ? null : region.slug,
       camera: historyRun ? null : movedCamera(), // the show has a view of its own
       history: Boolean(historyRun),
@@ -7985,7 +7986,7 @@
       const maxPts = run.questions.length * 100;
       const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
       const streakStr = run.dailyRecord?.streak >= 2 ? ` · 🔥${run.dailyRecord.streak}` : "";
-      return `Picture Atlas Daily · ${dayLabel}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})${streakStr}\n${emojis}\n${nums}\nhttps://pictureatlas.org`;
+      return `Picture Atlas Daily · ${dayLabel}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})${streakStr}\n${emojis}\n${nums}\nhttps://pictureatlas.org/quiz`;
     }
     if (run.mode === "endless") {
       const tail = run.answers.slice(-20);
@@ -7993,12 +7994,12 @@
       const nums = `[${tail.map((a) => a.points).join(", ")}]`;
       const survived = run.answers.filter((a) => !a.bust).length;
       const cleared = run.cleared ? " (Cleared!)" : "";
-      return `Picture Atlas · ${quizSetLabel(run.set)} (Endless ${run.bankStart.toLocaleString("en")} km)\nSurvived ${survived} ${survived === 1 ? "round" : "rounds"}${cleared} (${endlessRank(survived, run.cleared)})\n${emojis}\n${nums}\nhttps://pictureatlas.org`;
+      return `Picture Atlas · ${quizSetLabel(run.set)} (Endless ${run.bankStart.toLocaleString("en")} km)\nSurvived ${survived} ${survived === 1 ? "round" : "rounds"}${cleared} (${endlessRank(survived, run.cleared)})\n${emojis}\n${nums}\nhttps://pictureatlas.org/quiz`;
     }
     const emojis = run.answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
     const nums = `[${run.answers.map((a) => a.points).join(", ")}]`;
     const maxPts = run.questions.length * 100;
-    return `Picture Atlas · ${quizSetLabel(run.set)}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})\n${emojis}\n${nums}\nhttps://pictureatlas.org`;
+    return `Picture Atlas · ${quizSetLabel(run.set)}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})\n${emojis}\n${nums}\nhttps://pictureatlas.org/quiz`;
   }
   const CONTINENTS = ["Africa", "Asia", "Europe", "North America", "Oceania", "South America"];
   // Not asked: Antarctica, disputed areas, and regions an ocean away from the rest of their country
@@ -8891,7 +8892,7 @@
         const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
         const dStreak = dailyStreakNow(daily);
         const nums = Array.isArray(done.scores) ? `\n[${done.scores.join(", ")}]` : "";
-        const text = `Picture Atlas Daily · ${dayLabel}\n${done.points}/${done.total * 100} (${quizRank(done.points, done.total * 100)})${dStreak >= 2 ? ` · 🔥${dStreak}` : ""}\n${done.emojis}${nums}\nhttps://pictureatlas.org`;
+        const text = `Picture Atlas Daily · ${dayLabel}\n${done.points}/${done.total * 100} (${quizRank(done.points, done.total * 100)})${dStreak >= 2 ? ` · 🔥${dStreak}` : ""}\n${done.emojis}${nums}\nhttps://pictureatlas.org/quiz`;
         try {
           await navigator.clipboard.writeText(text);
           btn.textContent = "Copied ✓";
@@ -9414,6 +9415,6 @@
   }
   loadToday();
   if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {
-    firstLoad.then(() => state.region && !quiz && startQuiz(link.quizSet));
+    firstLoad.then(() => state.region && !quiz && startQuiz(link.quizSet, link.quizMode || "classic"));
   }
 })();

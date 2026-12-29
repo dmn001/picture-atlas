@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script>
+    (() => {
+      const params = new URLSearchParams(location.search);
+      const target = params.get("q");
+      if (target && /^[a-z0-9/=?&-]+$/i.test(target)) {
+        location.replace(`/#${target}`);
+      } else if (params.get("mode") === "endless") {
+        location.replace("/#quiz/photo?mode=endless");
+      } else {
+        location.replace("/#quiz/daily");
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Photo Quiz | Picture Atlas</title>
+  <meta name="description" content="Guess where 5 iconic world landmarks were photographed - plus 10-Round and Endless distance-bank geography quizzes across countries, capitals, and regions." />
+  <link rel="canonical" href="https://pictureatlas.org/quiz" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg?v=3" />
+  <link rel="icon" type="image/png" href="/icon-64.png?v=3" />
+  <link rel="apple-touch-icon" href="/icon-180.png?v=3" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#0a1017" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Picture Atlas" />
+  <meta property="og:title" content="Daily Photo Quiz | Picture Atlas" />
+  <meta property="og:description" content="Guess where 5 iconic world landmarks were photographed - plus 10-Round and Endless distance-bank geography quizzes." />
+  <meta property="og:url" content="https://pictureatlas.org/quiz" />
+  <meta property="og:image" content="https://pictureatlas.org/preview.jpg?v=3" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Daily Photo Quiz | Picture Atlas" />
+  <meta name="twitter:description" content="Guess where 5 iconic world landmarks were photographed - plus 10-Round and Endless distance-bank geography quizzes." />
+  <meta name="twitter:image" content="https://pictureatlas.org/preview.jpg?v=3" />
+</head>
+<body style="margin:0;padding:32px;background:#0a1017;color:#f8fafc;font-family:Inter,system-ui,sans-serif">
+  <p>Opening the Picture Atlas Quiz… <a href="/#quiz/daily" style="color:#f2c461">Start today's 5 landmarks</a></p>
+</body>
+</html>

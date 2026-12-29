@@ -20,8 +20,10 @@
   // Chat apps end a link at some punctuation, so that is encoded too
   const encode = (text) => encodeURIComponent(text).replace(/[!'()*.~]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`);
 
-  function quizPath(set) {
+  function quizPath(set, mode) {
+    if (mode === "daily") return "quiz/daily";
     const [kind, atlas, slug] = set.split(":");
+    if (kind === "photo") return "quiz/photo";
     if (kind === "regions") return `quiz/${atlas}`;
     return `quiz/${kind}${slug.startsWith("group-") ? `/${slug.slice(6)}` : ""}`;
   }
@@ -37,7 +39,12 @@
   }
 
   function build(view) {
-    if (view.quizSet) return `#${quizPath(view.quizSet)}${MAP_NAMES[view.mapStyle] ? `?map=${MAP_NAMES[view.mapStyle]}` : ""}`;
+    if (view.quizSet) {
+      const q = [];
+      if (view.quizMode === "endless") q.push("mode=endless");
+      if (MAP_NAMES[view.mapStyle]) q.push(`map=${MAP_NAMES[view.mapStyle]}`);
+      return `#${quizPath(view.quizSet, view.quizMode)}${q.length ? `?${q.join("&")}` : ""}`;
+    }
     const params = [];
     const add = (name, value) => params.push(`${name}=${value}`);
     if (view.camera) add("at", cameraText(view.camera));
@@ -69,12 +76,26 @@
     const params = new URLSearchParams(query);
     let [atlas, regionSlug = null] = path.split("/");
     let quizSet = null;
+    let quizMode = null;
     if (atlas === "quiz") {
       const [, kind = "", continent] = path.split("/");
-      const world = kind === "countries" || kind === "capitals";
-      atlas = world ? "world" : kind;
-      regionSlug = world && continent ? `group-${continent}` : null;
-      quizSet = world ? `${kind}:world:${regionSlug || "all-world"}` : `regions:${kind}:all-${kind}`;
+      if (kind === "daily") {
+        atlas = "world";
+        regionSlug = null;
+        quizSet = "photo:world:all-world";
+        quizMode = "daily";
+      } else if (kind === "photo") {
+        atlas = "world";
+        regionSlug = null;
+        quizSet = "photo:world:all-world";
+        quizMode = params.get("mode") === "endless" ? "endless" : "classic";
+      } else {
+        const world = kind === "countries" || kind === "capitals";
+        atlas = world ? "world" : kind;
+        regionSlug = world && continent ? `group-${continent}` : null;
+        quizSet = world ? `${kind}:world:${regionSlug || "all-world"}` : `regions:${kind}:all-${kind}`;
+        quizMode = params.get("mode") === "endless" ? "endless" : null;
+      }
     }
     const camera = quizSet ? null : parseCamera(params.get("at"));
     const year = /^-?\d{1,5}$/.test(params.get("year") || "") ? Number(params.get("year")) : null;
@@ -82,6 +103,7 @@
       atlas,
       regionSlug,
       quizSet,
+      quizMode,
       camera,
       flat: params.get("flat") === "1",
       selectedId: params.get("place") || null,
