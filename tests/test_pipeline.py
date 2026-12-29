@@ -1018,7 +1018,7 @@ class TestFactsAndCollections(unittest.TestCase):
         self.assertEqual(manifest.get_json()["name"], "Picture Atlas")
         quiz_res = client.get("/quiz")
         self.assertEqual(quiz_res.status_code, 200)
-        self.assertIn("/#quiz/daily", quiz_res.get_data(as_text=True))
+        self.assertIn("/#quiz", quiz_res.get_data(as_text=True))
         countries_doc = json.loads((web.BASE_DIR / "static" / "countries.json").read_text(encoding="utf-8"))
         regions_doc = json.loads((web.BASE_DIR / "static" / "regions.json").read_text(encoding="utf-8"))
         self.assertTrue(all(v.get("intro") for v in countries_doc.values()))

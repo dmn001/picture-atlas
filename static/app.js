@@ -8181,10 +8181,10 @@
     return [[wide ? -168 : west - padLng, Math.max(-82, south - padLat)], [wide ? 180 : east + padLng, Math.min(84, north + padLat)]];
   }
 
-  function openQuizSetup() {
+  function openQuizSetup(forceMode = null) {
     const set = quiz?.set || (state.atlas in SPLIT_COUNTRIES ? `regions:${state.atlas}:all-${state.atlas}` : "photo:world:all-world");
     const todayDone = Boolean(readDailyState().results?.[localDateIso(0)]);
-    const mode = quiz?.mode || preferredQuizMode || (todayDone ? "classic" : "daily");
+    const mode = forceMode || quiz?.mode || preferredQuizMode || (todayDone ? "classic" : "daily");
     stopQuiz();
     setOptionsOpen(false);
     quiz = { phase: "setup", set, mode };
@@ -9414,7 +9414,9 @@
     });
   }
   loadToday();
-  if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {
+  if (link?.quizSetup) {
+    firstLoad.then(() => state.region && !quiz && openQuizSetup("daily"));
+  } else if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {
     firstLoad.then(() => state.region && !quiz && startQuiz(link.quizSet, link.quizMode || "classic"));
   }
 })();

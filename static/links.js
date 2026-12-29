@@ -77,9 +77,14 @@
     let [atlas, regionSlug = null] = path.split("/");
     let quizSet = null;
     let quizMode = null;
+    let quizSetup = false;
     if (atlas === "quiz") {
       const [, kind = "", continent] = path.split("/");
-      if (kind === "daily") {
+      if (!kind) {
+        atlas = "world";
+        regionSlug = null;
+        quizSetup = true;
+      } else if (kind === "daily") {
         atlas = "world";
         regionSlug = null;
         quizSet = "photo:world:all-world";
@@ -104,6 +109,7 @@
       regionSlug,
       quizSet,
       quizMode,
+      quizSetup,
       camera,
       flat: params.get("flat") === "1",
       selectedId: params.get("place") || null,
