@@ -6,6 +6,7 @@
   const SMALL_AT_START = MOBILE_QUERY.matches;
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
   const COUNTRIES_URL = new URL("countries.json?v=1", document.currentScript.src);
+  const REGIONS_URL = new URL("regions.json?v=1", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
   const COLLECTIONS_URL = new URL("collections.json?v=2", document.currentScript.src);
   const DAYS_URL = new URL("days.json?v=5", document.currentScript.src);
@@ -434,7 +435,7 @@
     if (arrived && view.history) reopenHistory(view, progress);
     else if (arrived) {
       state.selectedId = findPlace(view.selectedId) ? view.selectedId : null;
-      countryCard = !state.selectedId && smallCountryCards() ? chosenCountry() : null;
+      countryCard = !state.selectedId && smallCountryCards() ? chosenAreaCard() : null;
       const { center, zoom, pitch, bearing } = view.camera || ownCamera;
       mlMap.flyTo({
         center: view.camera && roundMap ? PolarMap.project(center) : center,
@@ -473,8 +474,20 @@
   const copyLinkBtn = document.getElementById("copyLinkBtn");
   copyLinkBtn.addEventListener("click", async () => {
     if (!mlMap || !state.region) return;
+    const bare = currentLink().replace(/^#/, "");
     const slug = !historyRun && !quizRunning() && state.selectedId ? pageOf(findPlace(state.selectedId)) : null;
-    const page = slug ? AtlasLinks.pageLink(slug, currentLink()) : activeCollection() && !historyRun && !quizRunning() ? `/collection/${collectionSlug()}?map=${currentLink().replace(/^#/, "")}` : currentLink();
+    const regionKey = !historyRun && !quizRunning() && !state.selectedId ? chosenRegion() : null;
+    const regionCount = regionKey ? state.meta?.grouped?.flatMap((g) => g.items).find((r) => r.slug === state.region.slug)?.count ?? state.region.total : 0;
+    const countrySlug = !historyRun && !quizRunning() && !state.selectedId ? chosenCountry() : null;
+    const page = slug
+      ? AtlasLinks.pageLink(slug, currentLink())
+      : activeCollection() && !historyRun && !quizRunning()
+      ? `/collection/${collectionSlug()}?map=${bare}`
+      : regionKey && regionCount >= 3
+      ? `/region/${regionKey}?map=${bare}`
+      : countrySlug
+      ? `/country/${countrySlug}?map=${bare}`
+      : currentLink();
     const url = new URL(page, location.href).href;
     try {
       await navigator.clipboard.writeText(url);
@@ -740,7 +753,7 @@
     else if (step?.id === "aboutCountryBtn") {
       const open = countryCard && !state.selectedId;
       state.selectedId = null;
-      countryCard = open ? null : chosenCountry();
+      countryCard = open ? null : chosenAreaCard();
       renderAll();
     }
     else if (step) goTo(step.dataset.atlas, step.dataset.slug, { keepFilters: true });
@@ -777,7 +790,7 @@
       .join('<span aria-hidden="true">›</span>');
     const regions = regionsSwitch();
     if (regions) mapTrail.innerHTML += `<button type="button" class="map-trail-more" data-atlas="${regions.atlas}" data-slug="${regions.slug}">${regions.label}</button>`;
-    if (chosenCountry()) mapTrail.innerHTML += '<button type="button" id="aboutCountryBtn" class="map-trail-more">About</button>';
+    if (chosenAreaCard()) mapTrail.innerHTML += '<button type="button" id="aboutCountryBtn" class="map-trail-more">About</button>';
     if (hasRoundMap() && !roundMap) mapTrail.innerHTML += '<button type="button" id="roundMapBtn" class="map-trail-more">Round map</button>';
   }
 
@@ -2310,6 +2323,10 @@
             goTo(atlas, `all-${atlas}`, { focus: true, keepFilters: true });
           } else if (clickedSlug && (!state.region || clickedSlug !== state.region.slug)) {
             loadRegion(clickedSlug, { focus: true });
+          } else if (hitName.length && chosenAreaCard()) {
+            state.selectedId = null;
+            countryCard = chosenAreaCard();
+            renderAll();
           }
         } else {
           const seq = navSeq;
@@ -4426,17 +4443,19 @@
     const disputed = disputedAreaOf(item)?.properties;
 
     detailContent.innerHTML = `
+      <div class="detail-head">
+        <div class="detail-era">${FUTURE_STATUS[item.status] && item.status !== "never-built" ? "Future" : state.atlas !== "vegas" && isNew(item) ? "Just opened" : escapeHtml(era ? era.name : item.era)}</div>
+        <h2 class="detail-title">${escapeHtml(item.name)}${
+          canSpeak
+            ? `<button id="speakBtn" class="speak-btn"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" /><path d="M15 9.5a4 4 0 0 1 0 5M17.8 7a8 8 0 0 1 0 10" /></svg></button>`
+            : ""
+        }<button id="favoriteBtn" class="heart-btn">${HEART}</button></h2>
+      </div>
       <div id="detailPhotoWrap" class="detail-photo-wrap">
         <img id="detailPhoto" class="detail-photo" alt="${escapeHtml(item.name)}" />
         <div id="detailPhotoCredit" class="detail-photo-credit hidden"></div>
       </div>
       ${today?.id === item.id ? `<div class="detail-day"><b>Today's landmark · ${escapeHtml(today.dateText)}</b>${escapeHtml(today.text || "")}</div>` : ""}
-      <div class="detail-era">${FUTURE_STATUS[item.status] && item.status !== "never-built" ? "Future" : state.atlas !== "vegas" && isNew(item) ? "Just opened" : escapeHtml(era ? era.name : item.era)}</div>
-      <h2 class="detail-title">${escapeHtml(item.name)}${
-        canSpeak
-          ? `<button id="speakBtn" class="speak-btn"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" /><path d="M15 9.5a4 4 0 0 1 0 5M17.8 7a8 8 0 0 1 0 10" /></svg></button>`
-          : ""
-      }<button id="favoriteBtn" class="heart-btn">${HEART}</button></h2>
       <div class="detail-badges">
         <span class="status-tag ${tag.cls}">${tag.text}</span>
         ${item.yearDisplay === tag.text ? "" : `<span class="detail-chip">${escapeHtml(item.yearDisplay)}</span>`}
@@ -4502,13 +4521,16 @@
     });
 
     detailCard.classList.remove("hidden");
+    detailCard.scrollTop = 0;
 
     const reqId = item.id;
     const stored = knownPhoto(item)?.img;
     if (stored) {
+      const wrap = document.getElementById("detailPhotoWrap");
       const img = document.getElementById("detailPhoto");
-      img.onload = () => document.getElementById("detailPhotoWrap")?.classList.add("loaded");
+      img.onload = () => wrap?.classList.add("loaded");
       img.src = stored;
+      if (img.complete && img.naturalWidth) wrap?.classList.add("loaded");
       showDetailPhotoCredit(reqId, stored);
     }
     resolveWikipediaInfo(item).then(async (res) => {
@@ -4544,12 +4566,15 @@
     });
   }
 
-  /* ---------------- CARD OF A COUNTRY ---------------- */
+  /* ---------------- CARD OF A COUNTRY OR REGION ---------------- */
 
-  // static/countries.json has the facts, see scripts/build_countries.py. The introduction comes from Wikipedia, as for places
-  let countryCard = null; // the country whose card is open
+  // static/countries.json and static/regions.json have the facts, see scripts/build_countries.py and scripts/build_regions.py.
+  // The introduction comes from Wikipedia, as for places
+  let countryCard = null; // the country slug ("france") or region key ("france/brittany") whose card is open
   let countriesFile = null;
+  let regionsFile = null;
   let anthem = null; // what is playing: { audio, sound, slug, dragging }
+  const isRegionCard = (key) => Boolean(key && key.includes("/"));
 
   // The country on screen, also when it is shown by region
   function chosenCountry() {
@@ -4558,6 +4583,15 @@
     if (atlas === "world") return region.isOverview ? null : region.slug;
     return region.slug === meta.allSlug ? HOME_COUNTRY[atlas] : null;
   }
+
+  // A region inside a split country (not the whole country or a multi-region group)
+  function chosenRegion() {
+    const { atlas, region } = state;
+    if (!region || !(atlas in SPLIT_COUNTRIES) || region.isOverview) return null;
+    return `${atlas}/${region.slug}`;
+  }
+
+  const chosenAreaCard = () => chosenCountry() || chosenRegion();
 
   // Also while one of its regions is on screen
   const countryOnScreen = () => chosenCountry() || HOME_COUNTRY[state.atlas] || null;
@@ -4588,8 +4622,110 @@
     return countriesFile;
   }
 
+  function loadRegions() {
+    regionsFile ||= fetchJson(REGIONS_URL).catch((e) => {
+      console.warn("Regions not loaded:", e);
+      regionsFile = null;
+      return null;
+    });
+    return regionsFile;
+  }
+
+  async function renderRegionCard(key) {
+    const [atlas, slug] = key.split("/");
+    if (detailContent.dataset.country === key && !detailCard.classList.contains("hidden")) {
+      syncAnthem();
+      return;
+    }
+    const [regions, countries] = await Promise.all([loadRegions(), loadCountries()]);
+    if (countryCard !== key || state.selectedId) return;
+    const region = regions?.[atlas]?.[slug];
+    const parentSlug = HOME_COUNTRY[atlas];
+    const parent = countries?.[parentSlug];
+    const metaItem = state.meta?.grouped?.flatMap((g) => g.items).find((r) => r.slug === slug);
+    const name = region?.name || state.region?.name || slug;
+    const article = region?.article || name;
+    const area = region?.area ?? metaItem?.area;
+    const unit = state.meta?.unit || "region";
+    const unitWord = unit.charAt(0).toUpperCase() + unit.slice(1);
+    const parentName = parent?.name || SPLIT_COUNTRIES[atlas] || atlas;
+    const ofParent = /^(United Kingdom|United States)/.test(parentName) ? `the ${parentName}` : parentName;
+    const belongs =
+      state.region?.group && state.region.group !== parentName
+        ? `${unitWord} of ${ofParent} · ${state.region.group}`
+        : `${unitWord} of ${ofParent}`;
+    const wikiUrl = countryArticle(article);
+    const emblem = region?.flag || region?.arms;
+    const isArms = Boolean(!region?.flag && region?.arms);
+    const emblemSrc = emblem
+      ? emblem.toLowerCase().endsWith(".svg")
+        ? PhotoAddress.expand(emblem).replace("/330px-", "/960px-")
+        : PhotoAddress.expand(emblem)
+      : null;
+    const totalPlaces = metaItem?.count || state.region?.total || 0;
+    const facts = [
+      ["Capital", region?.capital],
+      ["People", region?.people && `${countWords(region.people[0])}${region.people[1] ? ` <small>(${region.people[1]})</small>` : ""}`, true],
+      ["Size", area && `${area.toLocaleString("en")} km²`],
+      ["Landmarks", totalPlaces && totalPlaces.toLocaleString("en")],
+    ].filter(([, value]) => value);
+
+    detailContent.dataset.country = key;
+    detailContent.innerHTML = `
+      <div class="country-head"><h2 class="detail-title">${escapeHtml(name)}</h2></div>
+      ${emblemSrc ? `<div class="country-flag"><img${isArms ? ' class="is-arms"' : ""} src="${escapeHtml(emblemSrc)}" alt="${isArms ? "Coat of arms" : "Flag"} of ${escapeHtml(name)}" /></div>` : ""}
+      <p class="country-belongs">${escapeHtml(belongs)}</p>
+      <p id="countryIntro" class="detail-summary"></p>
+      <div class="country-actions">
+        <button id="countryHistoryBtn" class="county-jump-btn" type="button">History</button>
+        <button id="countryQuizBtn" class="county-jump-btn" type="button">Quiz</button>
+        <button id="countryParentBtn" class="county-jump-btn" type="button">All ${escapeHtml(SPLIT_COUNTRIES[atlas] || parentName)}</button>
+      </div>
+      <dl class="country-facts">${facts.map(([label, value, isHtml]) => `<dt>${label}</dt><dd>${isHtml ? value : escapeHtml(value)}</dd>`).join("")}</dl>
+      <div id="countryBest" class="country-best"></div>
+      <div class="detail-links">
+        <a class="ext-link-btn wiki-btn" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">Wikipedia ↗</a>
+        <a class="ext-link-btn google-btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name}, ${parentName}`)}" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+      </div>`;
+    detailCard.classList.remove("hidden");
+    detailCard.scrollTop = 0;
+    syncAnthem();
+    document.getElementById("countryHistoryBtn").addEventListener("click", () => startHistory());
+    document.getElementById("countryQuizBtn").addEventListener("click", () => startQuiz("view"));
+    document.getElementById("countryParentBtn").addEventListener("click", () => goTo(atlas, state.meta.allSlug, { keepFilters: true }));
+
+    const flagImg = detailContent.querySelector(".country-flag img");
+    if (flagImg && emblem) {
+      flagImg.addEventListener("error", () => {
+        const fallback = PhotoAddress.expand(emblem);
+        if (flagImg.src !== fallback) flagImg.src = fallback;
+        else flagImg.closest(".country-flag")?.remove();
+      });
+    }
+
+    resolveWikipediaInfo({ id: `region-${atlas}-${slug}`, name, wikipediaUrl: wikiUrl }).then(({ extract }) => {
+      const intro = document.getElementById("countryIntro");
+      if (extract && intro && countryCard === key) intro.textContent = shortIntro(extract);
+    });
+    await photoFile;
+    if (countryCard !== key || state.selectedId) return;
+    const best = [...(state.region.landmarks || [])]
+      .filter((item) => knownPhoto(item)?.img)
+      .sort((a, b) => b.notability - a.notability)
+      .slice(0, 6);
+    const holder = document.getElementById("countryBest");
+    holder.innerHTML = best
+      .map((item) => `<button type="button" data-id="${escapeHtml(item.id)}" title="${escapeHtml(item.name)}"><img src="${escapeHtml(knownPhoto(item).img)}" alt="" loading="lazy" /><span>${escapeHtml(item.name)}</span></button>`)
+      .join("");
+    holder.querySelectorAll("button").forEach((button) => {
+      button.querySelector("img").addEventListener("error", () => button.remove());
+      button.addEventListener("click", () => selectLandmark(button.dataset.id, true));
+    });
+  }
+
   async function renderCountryCard() {
     const slug = countryCard;
+    if (isRegionCard(slug)) return renderRegionCard(slug);
     if (detailContent.dataset.country === slug && !detailCard.classList.contains("hidden")) {
       syncRegionsButton();
       syncAnthem();
@@ -4751,7 +4887,7 @@
   async function syncAnthem() {
     const now = anthem;
     const cardOpen = !state.selectedId && Boolean(countryCard);
-    const button = cardOpen && detailContent.dataset.country === countryCard && document.getElementById("anthemBtn");
+    const button = cardOpen && !isRegionCard(countryCard) && detailContent.dataset.country === countryCard && document.getElementById("anthemBtn");
     if (button) {
       const note = document.getElementById("anthemNote");
       button.textContent = now ? "■ Stop" : "▶ Anthem";
@@ -4765,35 +4901,51 @@
     if (now && !now.dragging) showAnthemTime(now.audio.currentTime);
 
     const wanted = () => {
+      if (quizRunning()) return null;
       const slug = countryOnScreen();
-      return slug && !(countryCard && !state.selectedId) && !quizRunning() && (anthemOf === slug || smallCountryCards()) ? slug : null;
+      if (slug && anthemOf === slug && !(countryCard === slug && !state.selectedId)) return { kind: "country", slug };
+      const area = chosenAreaCard();
+      if (!area || (countryCard === area && !state.selectedId) || !smallCountryCards()) return null;
+      return isRegionCard(area) ? { kind: "region", key: area } : { kind: "country", slug: area };
     };
-    const slug = wanted();
-    const country = slug && (await loadCountries())?.[slug];
-    if (slug !== wanted() || now !== anthem) return; // a later call shows what is right by now
-    if (country) {
-      const flag = countryMiniCard.querySelector("img");
-      flag.classList.toggle("hidden", !country.flag);
-      if (country.flag) flag.src = PhotoAddress.expand(country.flag).replace("/330px-", "/120px-");
-      countryMiniCard.querySelector("b").textContent = country.name;
-      countryMiniCard.disabled = Boolean(historyRun); // the show has cards of its own
-      countryMiniAnthem.textContent = now ? "■ Stop" : "▶ Anthem";
-      countryMiniAnthem.classList.toggle("hidden", !country.anthem);
-      countryMiniAnthem.onclick = () => (anthem ? stopAnthem() : playAnthem(slug, country.anthem));
-      countryMini.querySelector(".anthem-player").classList.toggle("hidden", !now);
+    const target = wanted();
+    let mini = null;
+    if (target?.kind === "country") {
+      const country = (await loadCountries())?.[target.slug];
+      if (country) mini = { kind: "country", id: target.slug, name: country.name, emblem: country.flag, anthem: country.anthem };
+    } else if (target?.kind === "region") {
+      const [atlas, slug] = target.key.split("/");
+      const region = (await loadRegions())?.[atlas]?.[slug];
+      mini = { kind: "region", id: target.key, name: region?.name || state.region?.name || slug, emblem: region?.flag || region?.arms, anthem: null };
     }
-    countryMini.classList.toggle("hidden", !country);
-    const shows = country ? `${slug} ${Boolean(now)}` : "";
+    const after = wanted();
+    if ((after?.key || after?.slug || null) !== (target?.key || target?.slug || null) || now !== anthem) return; // a later call shows what is right by now
+    if (mini) {
+      const flag = countryMiniCard.querySelector("img");
+      flag.classList.toggle("hidden", !mini.emblem);
+      if (mini.emblem) flag.src = PhotoAddress.expand(mini.emblem).replace("/330px-", "/120px-");
+      countryMiniCard.querySelector("b").textContent = mini.name;
+      countryMiniCard.disabled = Boolean(historyRun); // the show has cards of its own
+      countryMiniCard.title = mini.kind === "region" ? "Show the card of this region" : "Show the card of the country";
+      countryMiniAnthem.textContent = now ? "■ Stop" : "▶ Anthem";
+      countryMiniAnthem.classList.toggle("hidden", !mini.anthem);
+      countryMiniAnthem.onclick = mini.anthem ? () => (anthem ? stopAnthem() : playAnthem(mini.id, mini.anthem)) : null;
+      countryMini.querySelector(".anthem-player").classList.toggle("hidden", !(now && mini.kind === "country"));
+      countryMini.dataset.target = mini.id;
+    }
+    countryMini.classList.toggle("hidden", !mini);
+    const shows = mini ? `${mini.id} ${Boolean(now)}` : "";
     if (shows === miniShown) return;
     miniShown = shows;
     if (photosAtEdge && !historyRun) schedulePhotoPins(0); // they make room for it
   }
 
   countryMiniCard.addEventListener("click", () => {
-    const slug = countryOnScreen();
-    if (chosenCountry() !== slug) return goTo(state.atlas, state.meta.allSlug); // from one of its regions
+    const target = countryMini.dataset.target;
+    if (!target) return;
+    if (!isRegionCard(target) && chosenCountry() !== target) return goTo(state.atlas, state.meta.allSlug); // from one of its regions
     state.selectedId = null;
-    countryCard = slug;
+    countryCard = target;
     savePrefs();
     renderAll();
   });
@@ -4971,7 +5123,7 @@
     const known = findPlace(state.selectedId);
     syncHeart(known);
     syncFavoriteHearts();
-    if (countryCard) syncHeart({ kind: "country", slug: countryCard }, document.getElementById("countryFavoriteBtn"));
+    if (countryCard && !isRegionCard(countryCard)) syncHeart({ kind: "country", slug: countryCard }, document.getElementById("countryFavoriteBtn"));
     favoritesBtn.classList.toggle("is-favorite", favorites.length > 0);
     document.getElementById("favoritesCount").textContent = favorites.length || "";
     favoritesBtn.setAttribute("aria-label", `Favorites: ${favorites.length}`);
@@ -5722,7 +5874,7 @@
     state.viewIds = state.viewOnly && !mlMap.isMoving() ? findIdsInView() : null;
     if (isInitialLoad && link) linkShown = { ...state };
     // On a phone it would cover the map, and is one tap away
-    if (!isInitialLoad) countryCard = state.countryCards && !replay && !MOBILE_QUERY.matches ? chosenCountry() : null;
+    if (!isInitialLoad) countryCard = state.countryCards && !replay && !MOBILE_QUERY.matches ? chosenAreaCard() : null;
     savePrefs();
     renderAll();
     if (replay) startHistory(replay);
@@ -5853,7 +6005,7 @@
   detailCard.addEventListener("mouseenter", cancelHoverPreview);
   closeDetailBtn.addEventListener("click", () => {
     cancelHoverPreview();
-    countryCard = state.selectedId && smallCountryCards() ? chosenCountry() : null; // back from a place to its country
+    countryCard = state.selectedId && smallCountryCards() ? chosenAreaCard() : null; // back from a place to its country or region
     state.selectedId = null;
     savePrefs();
     renderAll();
@@ -5904,7 +6056,7 @@
   document.getElementById("countryCardsBtn").addEventListener("click", () => {
     state.countryCards = !state.countryCards;
     syncCountryCards();
-    openCountryCard(state.countryCards ? chosenCountry() : null); // shows at once what the switch does
+    openCountryCard(state.countryCards ? chosenAreaCard() : null); // shows at once what the switch does
     savePrefs();
   });
 
@@ -6777,7 +6929,7 @@
   function stopHistory() {
     if (!historyRun) return;
     const { card } = clearHistory();
-    if (card && !state.selectedId) countryCard = chosenCountry();
+    if (card && !state.selectedId) countryCard = chosenAreaCard();
     historyShow.classList.add("hidden");
     showPauseButton("Pause");
     appShell.classList.remove("history-on", "history-framed");

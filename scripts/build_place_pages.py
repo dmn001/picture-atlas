@@ -25,6 +25,10 @@ def main() -> None:
     (out / "country").mkdir(exist_ok=True)
     for slug in pages.countries:
         (out / "country" / f"{slug}.html").write_text(pages.render_country(slug), encoding="utf-8", newline="\n")
+    for atlas, slug in pages.regions:
+        reg_dir = out / "region" / atlas
+        reg_dir.mkdir(parents=True, exist_ok=True)
+        (reg_dir / f"{slug}.html").write_text(pages.render_region(atlas, slug), encoding="utf-8", newline="\n")
     (out / "collection").mkdir(exist_ok=True)
     for one in pages.collections:
         (out / "collection" / f"{one['slug']}.html").write_text(pages.render_collection(one["slug"]), encoding="utf-8", newline="\n")
@@ -37,7 +41,7 @@ def main() -> None:
     for number, facts in enumerate(shards()):
         (out / "facts" / f"{number}.json").write_text(json.dumps(facts, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
     (out / "place-pages.json").write_text(json.dumps(pages.short_list(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"Built {len(pages.by_slug):,} pages of landmarks and {len(pages.countries)} of countries")
+    print(f"Built {len(pages.by_slug):,} pages of landmarks, {len(pages.countries)} of countries, and {len(pages.regions)} of regions")
 
 
 if __name__ == "__main__":

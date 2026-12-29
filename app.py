@@ -327,6 +327,12 @@ def country_page(slug):
     return Response(page, mimetype="text/html") if page else ("There is no page for this country", 404)
 
 
+@app.route("/region/<atlas>/<slug>")
+def region_page(atlas, slug):
+    page = place_pages().render_region(atlas, slug)
+    return Response(page, mimetype="text/html") if page else ("There is no page for this region", 404)
+
+
 @app.route("/countries")
 def countries_page():
     return Response(place_pages().render_countries(), mimetype="text/html")

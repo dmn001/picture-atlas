@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/place.css?v=3" />
+  <link rel="stylesheet" href="/place.css?v=4" />
   <script type="application/ld+json">{{ data }}</script>
 </head>
 <body>
@@ -41,7 +41,7 @@
     <article>
       {{ photo }}
       <div class="about">
-        <p class="where"><a href="/country/{{ region }}">{{ country }}</a></p>
+        <p class="where">{{ where_links }}</p>
         <h1>{{ name }}</h1>
         <p class="facts"><span>{{ year }}</span><span title="Ranked by how well known the place is">★ #{{ rank }} in {{ where }}</span></p>
         {{ facts }}<p class="what">{{ what }}</p>

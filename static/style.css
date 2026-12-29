@@ -1265,32 +1265,44 @@ html, body {
   .app-shell.photo-border:not(.history-on, .quiz-on) .detail-card.on-left { top: var(--border-left-top); right: auto; left: var(--border-side); max-height: calc(100% - var(--border-left-top) - var(--border-bottom)); }
 }
 
+.detail-head, .country-head { display: flex; flex-direction: column; justify-content: center; min-height: 52px; margin: -18px -18px 0; padding: 8px 48px 8px 18px; background: var(--photo-a); }
+.detail-head:has(+ .detail-photo-wrap.hidden), .country-head:not(:has(+ .country-flag)) { margin-bottom: 14px; border-bottom: 1px solid var(--border); }
+.detail-head .detail-title { margin: 3px 0 0; }
+.country-head .detail-title { margin: 0; }
+
 .detail-photo-wrap {
   position: relative;
-  width: calc(100% + 36px);
-  margin: -18px -18px 14px;
-  height: 164px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 164px;
+  margin: 0 -18px 14px;
+  padding: 0 12px 10px;
   background: linear-gradient(110deg, var(--photo-a) 25%, var(--photo-b) 50%, var(--photo-a) 75%);
   background-size: 200% 100%;
   animation: shimmer 1.4s ease infinite;
-  overflow: hidden;
   border-bottom: 1px solid var(--border);
 }
-.detail-photo-wrap.loaded { animation: none; background: var(--photo-a); }
+.detail-photo-wrap.loaded { animation: none; background: var(--photo-a); min-height: 0; }
 .detail-photo-wrap.hidden { display: none; }
-.detail-photo { width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity 0.25s ease; }
+.detail-photo {
+  display: block;
+  max-width: 100%;
+  max-height: min(280px, 34vh);
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
 .detail-photo-wrap.loaded .detail-photo { opacity: 1; }
 .detail-photo-credit {
-  position: absolute;
-  right: 8px;
-  bottom: 6px;
-  max-width: calc(100% - 16px);
-  padding: 2px 7px;
-  border-radius: 5px;
-  background: rgba(8, 15, 22, 0.72);
-  backdrop-filter: blur(4px);
-  color: rgba(240, 246, 252, 0.92);
-  font-size: 12px;
+  max-width: 100%;
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 11.5px;
   line-height: 1.35;
   white-space: nowrap;
   overflow: hidden;
@@ -1321,15 +1333,14 @@ html, body {
 }
 .close-btn:hover { background: rgba(var(--tint), 0.16); }
 
-/* The card of a country */
+/* The card of a country or region */
 /* The name and, on its right, the button that closes the card: so that this is not on the flag */
-.country-head { display: flex; align-items: center; min-height: 52px; margin: -18px -18px 0; padding: 6px 48px 6px 18px; background: var(--photo-a); }
-.country-head .detail-title { margin: 0; }
 .favorite-photo.is-flag img { object-fit: contain; }
 /* Favorites on the map: a heart in the corner of the photo */
 .is-saved :is(.photo-pin-card, .frame-photo-card)::after { content: ""; position: absolute; top: 3px; right: 3px; width: 18px; height: 18px; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20.5 4.4 13a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.6.6.6-.6a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7z" fill="%23ef4461" stroke="white" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke"/></svg>') center / contain no-repeat; pointer-events: none; }
 .country-flag { display: grid; place-items: center; min-height: 140px; margin: 0 -18px 14px; padding: 0 12px 12px; border-bottom: 1px solid var(--border); background: var(--photo-a); text-align: center; }
 .country-flag img { display: block; max-width: 100%; max-height: min(220px, 26vh); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25); } /* its own shape, with square corners */
+.country-flag img.is-arms { max-height: min(160px, 20vh); box-shadow: none; }
 .country-belongs { margin: 2px 0 10px; font-size: 0.82rem; color: var(--text-muted); }
 .country-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
 .anthem-player { display: flex; align-items: center; gap: 10px; margin: -2px 0 10px; }
@@ -2369,8 +2380,10 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .app-shell.ipad-fullscreen .map-trail { top: 80px; }
   .tour-bar button { width: 40px; height: 40px; }
   .tour-bar select { height: 40px; font-size: 16px; }
-  .detail-photo-wrap { width: calc(100% + 28px); margin: -14px -14px 10px; height: 110px; }
-  .country-head { min-height: 56px; margin: -14px -14px 0; padding: 8px 56px 8px 14px; }
+  .detail-head, .country-head { min-height: 56px; margin: -14px -14px 0; padding: 8px 56px 8px 14px; }
+  .detail-photo-wrap { min-height: 110px; margin: 0 -14px 10px; padding: 0 10px 8px; }
+  .detail-photo-wrap.loaded { min-height: 0; }
+  .detail-photo { max-height: min(180px, 22dvh); }
   .country-flag { min-height: 0; margin: 0 -14px 10px; padding: 0 10px 10px; }
   .country-flag img { max-height: 100px; }
   .close-btn { width: 40px; height: 40px; top: 8px; right: 8px; }
@@ -2409,7 +2422,9 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .thumb-count-label, .era-caption { display: none; }
   .timeline-header { flex-wrap: nowrap; }
   .timeline-controls { width: auto; }
-  .detail-photo-wrap { height: 72px; }
+  .detail-photo-wrap { min-height: 72px; }
+  .detail-photo-wrap.loaded { min-height: 0; }
+  .detail-photo { max-height: 120px; }
   .detail-card {
     left: auto;
     top: 56px;
@@ -2509,7 +2524,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-trail button { min-height: 40px; padding-inline: 11px; }
   .map-trail .map-trail-more { margin-left: 6px; }
   .place-groups button, .pill, .rank-pill, .sort-chip, #sortChronoBtn, #sortRankBtn { min-height: 40px; }
-  .country-head { min-height: 68px; padding-right: 64px; }
+  .detail-head, .country-head { min-height: 68px; padding-right: 64px; }
   .anthem-player input { height: 40px; }
   .app-shell.flat .map-stage { --hud-h: 55px; }
   .app-shell.compact-panel .atlas-switcher { grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.3fr) 40px; }

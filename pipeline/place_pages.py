@@ -30,6 +30,27 @@ LIST_TEMPLATE = ROOT / "templates" / "places.html"  # of a country, and of all c
 SITE = "https://pictureatlas.org"  # the address that search engines and link previews get
 PHOTO_WIDTHS = (960, 330)  # sizes that Wikimedia has ready
 COLLECTIONS_FILE = ROOT / "static" / "collections.json"
+REGIONS_FILE = ROOT / "static" / "regions.json"
+MIN_REGION_PLACES = 3  # skip empty or 1-2 landmark provinces so search engines never see thin pages
+REGION_UNITS = {
+    "australia": "By state & territory",
+    "brazil": "By state",
+    "canada": "By province & territory",
+    "china": "By province",
+    "france": "By region",
+    "germany": "By state",
+    "india": "By state & territory",
+    "indonesia": "By province",
+    "iran": "By province",
+    "italy": "By region",
+    "japan": "By region",
+    "mexico": "By state",
+    "russia": "By region",
+    "spain": "By region",
+    "turkey": "By province",
+    "uk": "By county",
+    "us": "By state",
+}
 NEAR = 6
 SAME_TIME = 6  # built around the same time in the country, within so many years:
 SAME_TIME_YEARS = 60
@@ -134,13 +155,21 @@ def how_far(distance: float) -> str:
     return f"{distance:.1f} km away" if distance < 10 else f"{distance:,.0f} km away"
 
 
-def map_link(place: dict) -> str:
+def map_link(place: dict, atlas: str = "world") -> str:
     """Into the map, with the card of the place open. The format is in static/links.js"""
     tile = ""
-    if place["extra"]:
+    if place.get("extra"):
         x = min(71, math.floor((place["lng"] + 180) / TILE_DEGREES))
         tile = f"&tile={x}_{min(35, math.floor((place['lat'] + 90) / TILE_DEGREES))}"
-    return f"/#world/{place['regionSlug']}?at={place['lat']:.4f},{place['lng']:.4f},11&place={urllib.parse.quote(place['id'], safe='')}{tile}"
+    return f"/#{atlas}/{place['regionSlug']}?at={place['lat']:.4f},{place['lng']:.4f},11&place={urllib.parse.quote(place['id'], safe='')}{tile}"
+
+
+def count_words(n: int) -> str:
+    if n >= 1_000_000_000:
+        return f"{n / 1_000_000_000:.2f} billion"
+    if n >= 1_000_000:
+        return f"{n / 1_000_000:.0f} million" if n >= 10_000_000 else f"{n / 1_000_000:.1f} million"
+    return f"{n:,}"
 
 
 class PlacePages:
@@ -172,6 +201,64 @@ class PlacePages:
             by_country[place["regionSlug"]].append((-place["notability"], place["built"], title))
         for ranked in by_country.values():
             self.ranks |= {title: number for number, (*_, title) in enumerate(sorted(ranked), 1)}
+        self.regions: dict[tuple[str, str], dict] = {}
+        self.regions_by_country: dict[str, list[tuple[str, str, str, int]]] = defaultdict(list)
+        self.place_region: dict[str, tuple[str, str, str]] = {}
+        self._load_regions()
+
+    def _load_regions(self) -> None:
+        if not REGIONS_FILE.exists():
+            return
+        meta_all = json.loads(REGIONS_FILE.read_text(encoding="utf-8"))
+        for atlas, reg_map in sorted(meta_all.items()):
+            country_slug = {"us": "united-states-of-america", "uk": "united-kingdom"}.get(atlas, atlas)
+            idx_path = DATA_DIR / "uk" / "counties_index.json" if atlas == "uk" else DATA_DIR / atlas / "regions_index.json"
+            if not idx_path.exists():
+                continue
+            idx_doc = json.loads(idx_path.read_text(encoding="utf-8"))
+            groups = {r["slug"]: r.get("nation", "") for r in (idx_doc.get("counties") if atlas == "uk" else idx_doc.get("regions"))}
+            reg_dir = DATA_DIR / "uk" / "counties" if atlas == "uk" else DATA_DIR / atlas / "regions"
+            by_slug: dict[str, list[dict]] = defaultdict(list)
+            seen: dict[str, set[str]] = defaultdict(set)
+            for path in sorted(reg_dir.glob("*.json")):
+                doc = json.loads(path.read_text(encoding="utf-8"))
+                rslug = doc["slug"]
+                for lm in doc.get("landmarks", []):
+                    key = title_of(lm.get("wikipediaUrl")) or lm["id"]
+                    if key not in seen[rslug]:
+                        seen[rslug].add(key)
+                        by_slug[rslug].append({**lm, "regionSlug": rslug, "extra": False})
+            extras_path = DATA_DIR / atlas / "extras.json"
+            if extras_path.exists():
+                ex_doc = json.loads(extras_path.read_text(encoding="utf-8"))
+                fields = ex_doc["fields"]
+                for row in ex_doc["places"]:
+                    lm = dict(zip(fields, row))
+                    rslug = lm.get("regionSlug")
+                    if not rslug:
+                        continue
+                    key = title_of(lm.get("wikipediaUrl")) or lm["id"]
+                    if key not in seen[rslug]:
+                        seen[rslug].add(key)
+                        by_slug[rslug].append({**lm, "extra": True})
+            for rslug, info in sorted(reg_map.items()):
+                landmarks = sorted(by_slug.get(rslug, []), key=lambda x: (-x.get("notability", 0), x["name"]))
+                if len(landmarks) < MIN_REGION_PLACES:
+                    continue
+                name = info["name"]
+                self.regions[(atlas, rslug)] = {
+                    "atlas": atlas,
+                    "slug": rslug,
+                    "country_slug": country_slug,
+                    "name": name,
+                    "group": groups.get(rslug, ""),
+                    "meta": info,
+                    "landmarks": landmarks,
+                }
+                self.regions_by_country[country_slug].append((atlas, rslug, name, len(landmarks)))
+                for lm in landmarks:
+                    if title := title_of(lm.get("wikipediaUrl")):
+                        self.place_region.setdefault(title, (atlas, rslug, name))
 
     @staticmethod
     def cell(place: dict) -> tuple[int, int]:
@@ -216,7 +303,15 @@ class PlacePages:
 
     def addresses(self) -> list[str]:
         """Every page, for the list that search engines get"""
-        return ["/", "/countries", "/collections", *(f"/collection/{one['slug']}" for one in self.collections), *(f"/country/{slug}" for slug in sorted(self.countries)), *(f"/place/{slug}" for slug in sorted(self.by_slug))]
+        return [
+            "/",
+            "/countries",
+            "/collections",
+            *(f"/collection/{one['slug']}" for one in self.collections),
+            *(f"/country/{slug}" for slug in sorted(self.countries)),
+            *(f"/region/{atlas}/{slug}" for atlas, slug in sorted(self.regions)),
+            *(f"/place/{slug}" for slug in sorted(self.by_slug)),
+        ]
 
     def sitemap(self) -> str:
         rows = "\n".join(f"<url><loc>{SITE}{address}</loc></url>" for address in self.addresses())
@@ -233,6 +328,13 @@ class PlacePages:
         e, country = html.escape, self.places[titles[0]]["country"]
         cards = "\n        ".join(self.card(title, self.places[title]["yearDisplay"]) for title in titles[:COUNTRY_CARDS])
         lists = f'<section>\n      <h2>The best known</h2>\n      <ul class="cards">\n        {cards}\n      </ul>\n    </section>'
+        if subregions := self.regions_by_country.get(slug):
+            heading = REGION_UNITS.get(subregions[0][0], "By region")
+            reg_links = "\n        ".join(
+                f'<li><a href="/region/{atlas}/{rslug}">{e(rname)}</a> <small>{count:,}</small></li>'
+                for atlas, rslug, rname, count in sorted(subregions, key=lambda x: x[2].lower())
+            )
+            lists += f'\n    <section>\n      <h2>{e(heading)}</h2>\n      <ul class="names">\n        {reg_links}\n      </ul>\n    </section>'
         if rest := titles[COUNTRY_CARDS:]:
             names = "\n        ".join(
                 f'<li><a href="/place/{self.pages[title]["slug"]}">{e(self.places[title]["name"])}</a></li>' for title in sorted(rest, key=lambda title: self.places[title]["name"].lower())
@@ -249,7 +351,69 @@ class PlacePages:
                 f"The best-known landmarks in {where}, such as {known}, with photos. The map has {total:,} places there." if len(titles) > 3
                 else f"{known} in {where}, with photos and on the map."
             ),
-            "address": f"{SITE}/country/{slug}", "image": e(image), "map": f"/#world/{slug}", "lists": lists,
+            "address": f"{SITE}/country/{slug}", "image": e(image), "map": f"/#world/{slug}", "before": "", "after": "", "lists": lists,
+        })
+
+    def render_region(self, atlas: str, slug: str) -> str | None:
+        reg = self.regions.get((atlas, slug))
+        if not reg:
+            return None
+        e = html.escape
+        name, country_slug, group, meta, landmarks = reg["name"], reg["country_slug"], reg["group"], reg["meta"], reg["landmarks"]
+        country_titles = self.countries.get(country_slug) or []
+        country = self.places[country_titles[0]]["country"] if country_titles else FULL_REGION_NAMES.get(country_slug, country_slug.replace("-", " ").title())
+        with_page, map_only = [], []
+        for lm in landmarks:
+            title = title_of(lm.get("wikipediaUrl"))
+            if title and title in self.pages:
+                with_page.append((title, lm))
+            else:
+                map_only.append(lm)
+        sections = []
+        if with_page:
+            cards = "\n        ".join(self.card(title, lm.get("yearDisplay") or "") for title, lm in with_page[:COUNTRY_CARDS])
+            sections.append(f'<section>\n      <h2>The best known</h2>\n      <ul class="cards">\n        {cards}\n      </ul>\n    </section>')
+        rest_items = [
+            (lm["name"], f'/place/{self.pages[title]["slug"]}') for title, lm in with_page[COUNTRY_CARDS:]
+        ] + [
+            (lm["name"], map_link(lm, atlas)) for lm in map_only
+        ]
+        if rest_items:
+            heading = "More landmarks" if with_page else "Landmarks"
+            names = "\n        ".join(
+                f'<li><a href="{e(href)}">{e(place_name)}</a></li>'
+                for place_name, href in sorted(rest_items, key=lambda x: x[0].lower())
+            )
+            sections.append(f'<section>\n      <h2>{heading}</h2>\n      <ul class="names">\n        {names}\n      </ul>\n    </section>')
+        first = [lm["name"] for lm in landmarks[:3]]
+        known = " and ".join(filter(None, [", ".join(first[:-1]), first[-1]]))
+        total = len(landmarks)
+        desc = (
+            f"The best-known landmarks in {name}, {country}, such as {known}, with photos. The map has {total:,} places there."
+            if total > 3
+            else f"{known} in {name}, {country}, on the map."
+        )
+        image = next((url for title, _ in with_page if (url := photo_url(self.pages[title], PHOTO_WIDTHS[0]))), f"{SITE}/preview.jpg?v=2")
+        fact_items = []
+        if meta.get("capital"):
+            fact_items.append(f"Capital: {meta['capital']}")
+        if meta.get("people"):
+            fact_items.append(f"{count_words(meta['people'][0])} people")
+        if meta.get("area"):
+            fact_items.append(f"{meta['area']:,} km²")
+        fact_items.append(f"{total:,} landmarks")
+        where_tail = f" · {e(group)}" if group and group != country else ""
+        before = f'<p class="where"><a href="/country/{country_slug}">{e(country)}</a>{where_tail}</p>\n      '
+        after = '\n      <p class="facts">' + "".join(f"<span>{e(item)}</span>" for item in fact_items) + "</p>"
+        return self.fill(self.list_template, {
+            "title": e(f"Landmarks in {name}, {country}"),
+            "description": e(desc),
+            "address": f"{SITE}/region/{atlas}/{slug}",
+            "image": e(image),
+            "map": f"/#{atlas}/{slug}",
+            "before": before,
+            "after": after,
+            "lists": "\n    ".join(sections),
         })
 
     def render_collection(self, slug: str) -> str | None:
@@ -269,6 +433,7 @@ class PlacePages:
         return self.fill(self.list_template, {
             "title": html.escape(one["name"]), "description": html.escape(one["text"]), "address": f"{SITE}/collection/{slug}",
             "image": html.escape(photo_url(self.pages[self.by_id[one["coverId"]]], PHOTO_WIDTHS[0])), "map": f"/#world?kind=c-{slug}",
+            "before": "", "after": "",
             "lists": f'<section>\n      <ul class="cards">\n        {rows}\n      </ul>\n    </section>',
         })
 
@@ -282,7 +447,7 @@ class PlacePages:
         lists = "\n    ".join(f'<section>\n      <h2>{html.escape(name)}</h2>\n      <ul class="cards">\n        ' + "\n        ".join(cards) + "\n      </ul>\n    </section>" for name, cards in groups.items())
         return self.fill(self.list_template, {
             "title": "Collections of landmarks", "description": "The tallest, the highest, the oldest, and the most remarkable places in the world, with photos and on the map.",
-            "address": f"{SITE}/collections", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "lists": lists,
+            "address": f"{SITE}/collections", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "before": "", "after": "", "lists": lists,
         })
 
     def render_countries(self) -> str:
@@ -297,7 +462,7 @@ class PlacePages:
         )
         return self.fill(self.list_template, {
             "title": "Landmarks by country", "description": f"The best-known landmarks of {len(self.countries)} countries and territories, with photos.",
-            "address": f"{SITE}/countries", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "lists": lists,
+            "address": f"{SITE}/countries", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "before": "", "after": "", "lists": lists,
         })
 
     def short_list(self) -> dict:
@@ -344,10 +509,17 @@ class PlacePages:
             **({"image": large} if large else {}),
         }
         what = place["condition"].rstrip(".")
+        sub = self.place_region.get(title)
+        where_links = (
+            f'<a href="/region/{sub[0]}/{sub[1]}">{e(sub[2])}</a> · <a href="/country/{place["regionSlug"]}">{e(country)}</a>'
+            if sub
+            else f'<a href="/country/{place["regionSlug"]}">{e(country)}</a>'
+        )
         values = {
             "title": e(f"{name}, {country}" if country.lower() not in name.lower() else name),
             "name": e(name),
             "country": e(country),
+            "where_links": where_links,
             "year": e(year or ""),
             "rank": f"{self.ranks[title]:,}",
             "what": e(what[:1].upper() + what[1:]),
