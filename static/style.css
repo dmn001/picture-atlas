@@ -227,15 +227,22 @@ html, body {
 .brand-mark {
   width: 36px;
   height: 36px;
-  border-radius: 10px;
-  background: linear-gradient(135deg, #2563eb, #e8b95c);
-  color: #0b1116;
+  border-radius: 9px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+.brand-mark img { display: block; width: 100%; height: 100%; }
+.brand-mark.has-flag {
   display: grid;
   place-items: center;
-  font-size: 19px;
-  font-weight: 700;
-  flex-shrink: 0;
+  padding: 4px;
+  background: linear-gradient(135deg, #173352, #0b1523);
+  border: 1.5px solid rgba(232, 185, 92, 0.48);
 }
+.brand-mark.has-flag img { object-fit: contain; }
+.brand-mark.is-clickable { cursor: pointer; }
+.brand-mark.is-clickable:hover { border-color: var(--accent); }
 
 .brand-text { min-width: 0; flex: 1; }
 

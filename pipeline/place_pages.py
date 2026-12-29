@@ -344,7 +344,7 @@ class PlacePages:
         known = " and ".join(filter(None, [", ".join(first[:-1]), first[-1]]))
         where = in_country(country)
         total = sum(place["regionSlug"] == slug for place in self.places.values())
-        image = next((url for title in titles if (url := photo_url(self.pages[title], PHOTO_WIDTHS[0]))), f"{SITE}/preview.jpg?v=2")
+        image = next((url for title in titles if (url := photo_url(self.pages[title], PHOTO_WIDTHS[0]))), f"{SITE}/preview.jpg?v=3")
         return self.fill(self.list_template, {
             "title": e(f"Landmarks in {where}"),
             "description": e(
@@ -393,7 +393,7 @@ class PlacePages:
             if total > 3
             else f"{known} in {name}, {country}, on the map."
         )
-        image = next((url for title, _ in with_page if (url := photo_url(self.pages[title], PHOTO_WIDTHS[0]))), f"{SITE}/preview.jpg?v=2")
+        image = next((url for title, _ in with_page if (url := photo_url(self.pages[title], PHOTO_WIDTHS[0]))), f"{SITE}/preview.jpg?v=3")
         fact_items = []
         if meta.get("capital"):
             fact_items.append(f"Capital: {meta['capital']}")
@@ -447,7 +447,7 @@ class PlacePages:
         lists = "\n    ".join(f'<section>\n      <h2>{html.escape(name)}</h2>\n      <ul class="cards">\n        ' + "\n        ".join(cards) + "\n      </ul>\n    </section>" for name, cards in groups.items())
         return self.fill(self.list_template, {
             "title": "Collections of landmarks", "description": "The tallest, the highest, the oldest, and the most remarkable places in the world, with photos and on the map.",
-            "address": f"{SITE}/collections", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "before": "", "after": "", "lists": lists,
+            "address": f"{SITE}/collections", "image": f"{SITE}/preview.jpg?v=3", "map": "/", "before": "", "after": "", "lists": lists,
         })
 
     def render_countries(self) -> str:
@@ -462,7 +462,7 @@ class PlacePages:
         )
         return self.fill(self.list_template, {
             "title": "Landmarks by country", "description": f"The best-known landmarks of {len(self.countries)} countries and territories, with photos.",
-            "address": f"{SITE}/countries", "image": f"{SITE}/preview.jpg?v=2", "map": "/", "before": "", "after": "", "lists": lists,
+            "address": f"{SITE}/countries", "image": f"{SITE}/preview.jpg?v=3", "map": "/", "before": "", "after": "", "lists": lists,
         })
 
     def short_list(self) -> dict:
@@ -528,7 +528,7 @@ class PlacePages:
             "facts": f'<p class="measures">{e(" · ".join(facts))}</p>\n        ' if (facts := fact_lines(self.facts.get(title, {}))) else "",
             "wikipedia": e(place["wikipediaUrl"]),
             "address": f"{SITE}/place/{slug}",
-            "image": e(large or f"{SITE}/preview.jpg?v=2"),
+            "image": e(large or f"{SITE}/preview.jpg?v=3"),
             "photo": f'<figure><img src="{e(large)}" alt="{e(name)}" /><figcaption>{credit}</figcaption></figure>' if large else "",
             "map": e(map_link(place)),
             "near": "\n        ".join(cards),

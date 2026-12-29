@@ -1,11 +1,23 @@
 # Picture Atlas
 
 [![CI](https://github.com/dmn001/picture-atlas/actions/workflows/ci.yml/badge.svg)](https://github.com/dmn001/picture-atlas/actions/workflows/ci.yml)
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
+[![Website](https://img.shields.io/badge/website-pictureatlas.org-2563eb)](https://pictureatlas.org)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-0369a1)](LICENSE)
+[![MapLibre GL JS](https://img.shields.io/badge/MapLibre_GL_JS-396CB2?logo=maplibre&logoColor=white)](https://maplibre.org/)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?logo=javascript&logoColor=F7DF1E)](static/app.js)
 
-Explore 54,000 landmarks in 236 countries and territories, on a map full of photos. Free, open source, and without an account.
+[![Picture Atlas: 54,000+ landmarks on an interactive photo map](docs/banner.jpg)](https://pictureatlas.org)
 
-**[Open the map: pictureatlas.org](https://pictureatlas.org)**
+**An interactive world landmarks atlas full of photos, right in your browser.**
+
+Explore 54,000+ landmarks across 236 countries and territories in 2D, 3D, or globe view—with photos pinned to the map, a chronological timeline from 3500 BC to 2036, country and region cards, curated collections, and quizzes. Free and open source.
+
+**Website:** https://pictureatlas.org
+
+> **Best on a large screen.** Picture Atlas works on tablets and phones, but on a computer the map fills with photos and side-by-side cards.
+
+## Example
 
 [![Lower Manhattan side by side: Google Maps shows streets and businesses, Picture Atlas shows landmarks with their photos](docs/manhattan.jpg)](https://pictureatlas.org/#world/united-states-of-america?at=40.72285,-74.00473,13&map=topo&view=1)
 
@@ -18,16 +30,14 @@ Explore 54,000 landmarks in 236 countries and territories, on a map full of phot
 - **Collections.** 36 lists, such as the tallest skyscrapers, the deepest lakes, castles, abandoned towns, and the buildings of Gaudí. Each has an address of its own to share.
 - **New.** Some 250 places that opened this year or last year, such as the Grand Egyptian Museum.
 - **Future.** About 400 places that are being built now, such as Jeddah Tower and High Speed 2, and when each should be ready. Railways and tunnels show their whole route.
-- **Country cards.** Flag, facts and best-known landmarks of each country, and the national anthem of most.
+- **Country & region cards.** Flag or coat of arms, capital, population, area, introduction and best-known landmarks for every country and 601 states, counties and provinces—plus national anthems for countries.
 - **Quiz.** Find countries, capitals, regions or landmarks on the map, and score by how close you were.
 - **Regions.** The USA, the UK and 15 other countries, such as Japan and Italy, by state, county or province.
 - **Las Vegas Strip.** Its hotels and sights from 1941 to 2028, building by building.
 - **Today's landmark.** A different one for each day of the year, with what happened there on that date.
 - **Ways to wander.** A guided tour of the top 10, or of a whole collection, and a button that flies to a surprise.
 - **2D, 3D and a globe,** with dark, light, topographic and satellite maps.
-- **Yours to keep and share.** Save favorites in your browser and export them, or copy a link to exactly what you see. For the 12,000 best-known places it shows their photo and name where you share it.
-
-It is made for a large screen, and also works on tablets and phones.
+- **Yours to keep and share.** Save favorites in your browser and export them, or copy a link to exactly what you see. Landmark, country, region and collection links show rich previews where you share them.
 
 ## Run it yourself
 

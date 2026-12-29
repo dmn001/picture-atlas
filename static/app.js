@@ -183,6 +183,8 @@
 
   // DOM refs
   const brandMark = document.getElementById("brandMark");
+  const brandMarkImg = brandMark?.querySelector("img");
+  const BRAND_ICON_SRC = brandMarkImg?.getAttribute("src") || "";
   const regionTitleEl = document.getElementById("regionTitle");
   const regionTotalPill = document.getElementById("regionTotalPill");
   const regionTaglineEl = document.getElementById("regionTagline");
@@ -4622,6 +4624,45 @@
     return countriesFile;
   }
 
+  let brandMarkSeq = 0;
+  async function syncBrandMark() {
+    if (!brandMark || !brandMarkImg) return;
+    const seq = ++brandMarkSeq;
+    const area = chosenAreaCard();
+    let emblem = null;
+    if (area) {
+      if (isRegionCard(area)) {
+        const [atlas, slug] = area.split("/");
+        const region = (await loadRegions())?.[atlas]?.[slug];
+        emblem = region?.flag || region?.arms || null;
+      } else {
+        const country = (await loadCountries())?.[area];
+        emblem = country?.flag || null;
+      }
+    }
+    if (seq !== brandMarkSeq) return;
+    const clickable = Boolean(area);
+    brandMark.classList.toggle("is-clickable", clickable);
+    brandMark.title = clickable ? (isRegionCard(area) ? "Show the card of this region" : "Show the card of this country") : "";
+    if (emblem) {
+      brandMarkImg.src = PhotoAddress.expand(emblem).replace("/330px-", "/120px-");
+      brandMark.classList.add("has-flag");
+    } else {
+      brandMarkImg.src = BRAND_ICON_SRC;
+      brandMark.classList.remove("has-flag");
+    }
+  }
+
+  brandMark?.addEventListener("click", () => {
+    const area = chosenAreaCard();
+    if (!area || quizRunning() || historyRun) return;
+    const open = countryCard === area && !state.selectedId;
+    state.selectedId = null;
+    countryCard = open ? null : area;
+    savePrefs();
+    renderAll();
+  });
+
   function loadRegions() {
     regionsFile ||= fetchJson(REGIONS_URL).catch((e) => {
       console.warn("Regions not loaded:", e);
@@ -5766,8 +5807,6 @@
     state.year = isInitialLoad && link && link.year !== null ? link.year : posToYear(state.sliderPos);
 
     // Update Atlas-specific UI labels
-    const icons = { world: "✦", us: "★", uk: "♜", vegas: "♦" };
-    brandMark.textContent = icons[atlas] || "❖";
     regionTotalPill.textContent =
       atlas === "vegas" ? `${meta.totalLandmarks} Sites` : `${meta.regionCount} ${meta.unitPlural}`;
 
@@ -5850,6 +5889,7 @@
     const otherMap = setRoundMap(hasRoundMap() && !flatCloseUp);
     updateAtlasTabsUI();
     updateTrail();
+    syncBrandMark();
     if (countryOnScreen() !== anthemOf) {
       anthemOf = null;
       stopAnthem();
