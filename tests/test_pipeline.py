@@ -1020,6 +1020,9 @@ class TestFactsAndCollections(unittest.TestCase):
         regions_doc = json.loads((web.BASE_DIR / "static" / "regions.json").read_text(encoding="utf-8"))
         self.assertTrue(all(v.get("intro") for v in countries_doc.values()))
         self.assertTrue(all(v.get("intro") for m in regions_doc.values() for v in m.values()))
+        photo_quiz_ids = json.loads((web.BASE_DIR / "static" / "photo-quiz.json").read_text(encoding="utf-8"))
+        self.assertGreaterEqual(len(photo_quiz_ids), 200)
+        self.assertFalse(set(photo_quiz_ids) - main)
 
 
 if __name__ == "__main__":

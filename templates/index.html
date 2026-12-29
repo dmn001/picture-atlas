@@ -59,7 +59,7 @@
   />
   <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=86" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=92" />
 </head>
 <body>
   <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
@@ -254,6 +254,10 @@
       <nav id="mapTrail" class="map-trail hidden" aria-label="Where you are"></nav>
 
       <section id="quizPanel" class="quiz-panel hidden" aria-label="Quiz"></section>
+      <div id="quizLightbox" class="quiz-lightbox hidden" role="dialog" aria-modal="true" aria-label="Enlarged quiz photo">
+        <img alt="" />
+        <button id="quizLightboxClose" class="close-btn" type="button" aria-label="Close enlarged photo">×</button>
+      </div>
 
       <section id="favoritesPanel" class="favorites-panel hidden" aria-label="Favorite places"></section>
 
@@ -416,6 +420,6 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=4"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=12"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=6"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=125"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=131"></script>
 </body>
 </html>

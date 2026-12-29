@@ -6,6 +6,7 @@
   const MOBILE_QUERY = window.matchMedia("(max-width: 900px), (max-height: 500px)");
   const SMALL_AT_START = MOBILE_QUERY.matches;
   const CAPITALS_URL = new URL("capitals.json?v=3", document.currentScript.src);
+  const PHOTO_QUIZ_URL = new URL("photo-quiz.json?v=1", document.currentScript.src);
   const COUNTRIES_URL = new URL("countries.json?v=2", document.currentScript.src);
   const REGIONS_URL = new URL("regions.json?v=2", document.currentScript.src);
   const DISPUTED_URL = new URL("disputed.json?v=1", document.currentScript.src);
@@ -152,6 +153,8 @@
     showRegionNames: Boolean(saved.showRegionNames), // of the countries in the world atlas
     showPartNames: saved.showPartNames !== false, // of the states or provinces in a country
     quizKeepsAnswers: saved.quizKeepsAnswers !== false, // earlier guesses stay on the map
+    quizAutoNext: saved.quizAutoNext !== false, // auto-advance after feedback border finishes
+    quizSound: saved.quizSound !== false, // soft synth chimes on quiz guesses
     orbiting: false,
     orbitRaf: null,
     bordersByAtlas: new Map(),
@@ -283,6 +286,8 @@
         showRegionNames: state.showRegionNames,
         showPartNames: state.showPartNames,
         quizKeepsAnswers: state.quizKeepsAnswers,
+        quizAutoNext: state.quizAutoNext,
+        quizSound: state.quizSound,
         filter: state.filter,
         placeGroup: state.placeGroup,
         eraFilter: state.eraFilter,
@@ -7653,8 +7658,348 @@
     "photo-favorites": "Save at least 3 landmarks with photos as favorites first.",
   };
   const QUIZ_VIEW_PLACES = 40; // only the best known places on screen are asked
+  const QUIZ_SCORES_KEY = "picture_atlas_quiz_scores_v1";
+  const QUIZ_DAILY_KEY = "picture_atlas_daily_v1";
+  const DAILY_ROUNDS = 5;
   const quizBtn = document.getElementById("quizBtn");
   const quizPanel = document.getElementById("quizPanel");
+  const quizLightbox = document.getElementById("quizLightbox");
+  const quizLightboxImg = quizLightbox?.querySelector("img");
+  const quizLightboxClose = document.getElementById("quizLightboxClose");
+  const hiResPhoto = (url) => (url ? url.replace("/330px-", "/960px-") : url);
+  let photoQuizPromise = null;
+  let preferredQuizMode = null;
+  let quizAudioCtx = null;
+
+  function playQuizTone(kind) {
+    if (!state.quizSound) return;
+    try {
+      const Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      quizAudioCtx ||= new Ctx();
+      if (quizAudioCtx.state === "suspended") quizAudioCtx.resume();
+      const now = quizAudioCtx.currentTime;
+      const notes =
+        kind === "fanfare"
+          ? [[523.25, 0, 0.13], [659.25, 0.09, 0.13], [783.99, 0.18, 0.14], [1046.5, 0.28, 0.28]]
+          : kind === "gold"
+          ? [[523.25, 0, 0.11], [659.25, 0.08, 0.12], [783.99, 0.16, 0.22]]
+          : kind === "good"
+          ? [[587.33, 0, 0.1], [783.99, 0.09, 0.18]]
+          : kind === "ok"
+          ? [[493.88, 0, 0.15]]
+          : [[246.94, 0, 0.13], [196.0, 0.1, 0.2]];
+      notes.forEach(([freq, offset, dur]) => {
+        const osc = quizAudioCtx.createOscillator();
+        const gain = quizAudioCtx.createGain();
+        osc.type = kind === "miss" ? "triangle" : "sine";
+        osc.frequency.setValueAtTime(freq, now + offset);
+        gain.gain.setValueAtTime(0.0001, now + offset);
+        gain.gain.exponentialRampToValueAtTime(kind === "miss" ? 0.055 : 0.07, now + offset + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + offset + dur);
+        osc.connect(gain);
+        gain.connect(quizAudioCtx.destination);
+        osc.start(now + offset);
+        osc.stop(now + offset + dur + 0.02);
+      });
+    } catch (_) {}
+  }
+
+  function localDateIso(daysOffset = 0) {
+    const d = new Date();
+    d.setDate(d.getDate() + daysOffset);
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function readDailyState() {
+    try {
+      return JSON.parse(localStorage.getItem(QUIZ_DAILY_KEY) || "{}") || {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function dailyStreakNow(daily = readDailyState()) {
+    const today = localDateIso(0);
+    const yest = localDateIso(-1);
+    return daily.lastDate === today || daily.lastDate === yest ? daily.streak || 0 : 0;
+  }
+
+  function recordDailyScore(dateStr, points, exact, answers) {
+    const daily = readDailyState();
+    const results = daily.results || {};
+    const already = Boolean(results[dateStr]);
+    const emojis = answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
+    const scores = answers.map((a) => a.points);
+    if (!already) {
+      const yest = localDateIso(-1);
+      const streak = daily.lastDate === yest ? (daily.streak || 0) + 1 : 1;
+      daily.streak = streak;
+      daily.bestStreak = Math.max(daily.bestStreak || 0, streak);
+      daily.lastDate = dateStr;
+      results[dateStr] = { points, exact, total: answers.length, emojis, scores };
+      daily.results = results;
+      try {
+        localStorage.setItem(QUIZ_DAILY_KEY, JSON.stringify(daily));
+      } catch (_) {}
+    }
+    return { official: !already, saved: results[dateStr], streak: daily.streak || 1, bestStreak: daily.bestStreak || 1 };
+  }
+
+  function seededRandom(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
+    return () => {
+      h += 0x6d2b79f5;
+      let t = Math.imul(h ^ (h >>> 15), 1 | h);
+      t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function pickDailyQuestions(items, dateStr) {
+    const rng = seededRandom(`picture-atlas-daily-${dateStr}`);
+    const list = [...items];
+    for (let i = list.length - 1; i > 0; i--) {
+      const j = Math.floor(rng() * (i + 1));
+      [list[i], list[j]] = [list[j], list[i]];
+    }
+    // Prefer distinct continents so every Daily Challenge tours the globe
+    const picked = [];
+    const seenCont = new Set();
+    for (const item of list) {
+      if (picked.length >= DAILY_ROUNDS) break;
+      if (item.continent && !seenCont.has(item.continent)) {
+        seenCont.add(item.continent);
+        picked.push(item);
+      }
+    }
+    for (const item of list) {
+      if (picked.length >= DAILY_ROUNDS) break;
+      if (!picked.includes(item)) picked.push(item);
+    }
+    return picked;
+  }
+
+  const quizScoreKey = (set, mode) => (mode === "endless" ? `${set}|endless` : set);
+
+  function loadPhotoQuizIds() {
+    photoQuizPromise ||= fetchJson(PHOTO_QUIZ_URL).catch(() => {
+      photoQuizPromise = null;
+      return null;
+    });
+    return photoQuizPromise;
+  }
+
+  function openQuizLightbox(src, fallbackSrc) {
+    if (!quizLightbox || !quizLightboxImg || !src) return;
+    quizLightboxImg.onerror = () => {
+      if (fallbackSrc && quizLightboxImg.src !== fallbackSrc) quizLightboxImg.src = fallbackSrc;
+      else closeQuizLightbox();
+    };
+    quizLightboxImg.src = src;
+    quizLightbox.classList.remove("hidden");
+  }
+
+  function closeQuizLightbox() {
+    if (!quizLightbox) return;
+    quizLightbox.classList.add("hidden");
+    if (quizLightboxImg) quizLightboxImg.removeAttribute("src");
+  }
+
+  quizLightbox?.addEventListener("click", (e) => {
+    if (e.target === quizLightbox || e.target === quizLightboxClose) closeQuizLightbox();
+  });
+
+  function readQuizScores() {
+    try {
+      return JSON.parse(localStorage.getItem(QUIZ_SCORES_KEY) || "{}") || {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function recordQuizScore(set, mode, { points, exact, total, survived, avgKm }) {
+    const key = quizScoreKey(set, mode);
+    const scores = readQuizScores();
+    const prev = scores[key] || { best: -1, plays: 0, top: [] };
+    const metric = mode === "endless" ? survived : points;
+    const isNewBest = metric > prev.best;
+    const todayStr = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+    const runId = Date.now();
+    const entry =
+      mode === "endless"
+        ? { id: runId, survived, exact, points, avgKm: Math.round(avgKm), date: todayStr }
+        : { id: runId, points, exact, total, date: todayStr };
+    const top = [...(prev.top || []), entry]
+      .sort((a, b) => (mode === "endless" ? b.survived - a.survived || b.points - a.points : b.points - a.points || b.exact - a.exact))
+      .slice(0, 5);
+    const next = {
+      best: Math.max(prev.best, metric),
+      plays: (prev.plays || 0) + 1,
+      top,
+    };
+    scores[key] = next;
+    try {
+      localStorage.setItem(QUIZ_SCORES_KEY, JSON.stringify(scores));
+    } catch (_) {}
+    return { ...next, isNewBest: prev.plays > 0 && isNewBest, firstRun: prev.plays === 0, runId };
+  }
+
+  function quizSetLabel(set) {
+    if (set === "photo:world:all-world") return "World Photo Quiz";
+    if (set === "photo-view") return "Photo Quiz (on screen)";
+    if (set === "photo-favorites") return "Photo Quiz (favorites)";
+    if (set === "view") return "Places on screen";
+    if (set === "favorites") return "Favorite places";
+    const [kind, atlas, slug] = set.split(":");
+    if (kind === "regions") return `Regions of ${atlas === "us" || atlas === "uk" ? "the " : ""}${SPLIT_COUNTRIES[atlas] || atlas}`;
+    const area = slug === "all-world" ? "the World" : CONTINENTS.find((c) => `group-${c.toLowerCase().replace(" ", "-")}` === slug) || slug;
+    return `${kind === "capitals" ? "Capitals" : "Countries"} of ${area}`;
+  }
+
+  function quizRank(points, maxPoints) {
+    const pct = maxPoints ? (points / maxPoints) * 100 : 0;
+    if (pct >= 94) return "Master Cartographer";
+    if (pct >= 84) return "World Explorer";
+    if (pct >= 70) return "Seasoned Navigator";
+    if (pct >= 52) return "Curious Traveler";
+    if (pct >= 32) return "Armchair Wanderer";
+    return "First-Time Voyager";
+  }
+
+  function endlessRank(survived, cleared) {
+    if (cleared) return "Map Conqueror";
+    if (survived >= 24) return "Endless Legend";
+    if (survived >= 16) return "Master Cartographer";
+    if (survived >= 10) return "World Explorer";
+    if (survived >= 6) return "Seasoned Navigator";
+    if (survived >= 3) return "Curious Traveler";
+    return "First-Time Voyager";
+  }
+
+  function difficultyLabel(d) {
+    return d < 0.28 ? "Easy" : d < 0.56 ? "Medium" : d < 0.8 ? "Hard" : "Expert";
+  }
+
+  function endlessBankKm(scaleKm, slug, set) {
+    if (slug === "all-world" || set === "favorites" || set === "photo-favorites" || set === "photo:world:all-world") return 10000;
+    return Math.max(500, Math.round((scaleKm * 12) / 500) * 500);
+  }
+
+  function endlessSafeKm(scaleKm, bankStart) {
+    return bankStart >= 10000 ? 250 : Math.max(25, Math.round(scaleKm * 0.25));
+  }
+
+  function sortPoolByDifficulty(items) {
+    return [...items].sort((a, b) => {
+      if (a.notability != null && b.notability != null && a.notability !== b.notability) return b.notability - a.notability;
+      if (a.level != null && b.level != null && a.level !== b.level) return a.level - b.level;
+      if (a.km2 != null && b.km2 != null && a.km2 !== b.km2) return b.km2 - a.km2;
+      return 0;
+    });
+  }
+
+  function pickNextAdaptive(run) {
+    const remaining = run.pool.filter((item) => !run.used.has(item.name));
+    if (!remaining.length) return null;
+    const center = Math.round(run.difficulty * (remaining.length - 1));
+    const spread = Math.max(2, Math.round(remaining.length * 0.18));
+    const lo = Math.max(0, center - spread);
+    const hi = Math.min(remaining.length - 1, center + spread);
+    const pick = remaining[lo + Math.floor(Math.random() * (hi - lo + 1))];
+    run.used.add(pick.name);
+    return pick;
+  }
+
+  const ADJECTIVE = {
+    australia: "Australian", brazil: "Brazilian", canada: "Canadian", china: "Chinese", france: "French",
+    germany: "German", india: "Indian", indonesia: "Indonesian", iran: "Iranian", italy: "Italian",
+    japan: "Japanese", mexico: "Mexican", russia: "Russian", spain: "Spanish", turkey: "Turkish",
+    uk: "UK", us: "US", Africa: "African", Asia: "Asian", Europe: "European",
+    "North America": "North American", "South America": "South American", Oceania: "Oceanian",
+  };
+
+  function quizVerdict(run) {
+    const { set, points, questions, answers } = run;
+    const pct = questions.length ? points / questions.length : 0;
+    const [kind, atlas, slug] = set.split(":");
+    const bestAns = [...answers].sort((a, b) => b.points - a.points || a.km - b.km)[0];
+    const worstAns = [...answers].sort((a, b) => a.points - b.points || b.km - a.km)[0];
+
+    let lead = "";
+    if (kind === "regions") {
+      const adj = ADJECTIVE[atlas] || SPLIT_COUNTRIES[atlas] || atlas;
+      lead = pct >= 82 ? `You really know your ${adj} geography!` : pct >= 58 ? `Solid knowledge of ${adj} regions.` : `Good warm-up across ${SPLIT_COUNTRIES[atlas] || atlas}.`;
+    } else if ((kind === "countries" || kind === "capitals") && slug !== "all-world") {
+      const cont = CONTINENTS.find((c) => `group-${c.toLowerCase().replace(" ", "-")}` === slug);
+      const adj = ADJECTIVE[cont] || cont || "world";
+      const noun = kind === "capitals" ? "capitals" : "geography";
+      lead = pct >= 82 ? `You know your ${adj} ${noun} cold!` : pct >= 58 ? `Nice instincts across ${cont || "the map"}.` : `Plenty of corners of ${cont || "the map"} left to discover.`;
+    } else {
+      const byCont = new Map();
+      answers.forEach((a) => {
+        const c = a.question.continent;
+        if (!c) return;
+        const arr = byCont.get(c) || [];
+        arr.push(a.points);
+        byCont.set(c, arr);
+      });
+      const rankedCont = [...byCont.entries()]
+        .filter(([, arr]) => arr.length >= 2)
+        .map(([c, arr]) => [c, Math.round(arr.reduce((s, n) => s + n, 0) / arr.length)])
+        .sort((a, b) => b[1] - a[1]);
+      if (rankedCont.length && rankedCont[0][1] >= 75) {
+        lead = `Sharpest in ${rankedCont[0][0]} (avg ${rankedCont[0][1]} pts).`;
+      } else {
+        lead = pct >= 82 ? "Impressive eye for world landmarks!" : pct >= 58 ? "Strong run across the globe." : "Tough set - try clicking photos to zoom in or using a hint.";
+      }
+    }
+
+    const detail = bestAns && bestAns.points >= 70
+      ? ` Closest: ${bestAns.question.name} (${bestAns.exact ? "spot on!" : distanceText(bestAns.km)}).`
+      : worstAns && worstAns.km > 100
+      ? ` Trickiest: ${worstAns.question.name} (${distanceText(worstAns.km)} away).`
+      : "";
+    return `${lead}${detail}`;
+  }
+
+  function quizPipClass(pts) {
+    return pts >= 90 ? "is-gold" : pts >= 60 ? "is-good" : pts >= 25 ? "is-ok" : "is-miss";
+  }
+
+  function quizPipsHtml(answers, total, activeIdx) {
+    return `<div class="quiz-pips" aria-hidden="true">${Array.from({ length: total }, (_, i) => {
+      const cls = i < answers.length ? quizPipClass(answers[i].points) : i === activeIdx ? "is-now" : "";
+      return `<span class="quiz-pip ${cls}"></span>`;
+    }).join("")}</div>`;
+  }
+
+  function quizShareText(run) {
+    if (run.mode === "daily") {
+      const emojis = run.answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
+      const nums = `[${run.answers.map((a) => a.points).join(", ")}]`;
+      const maxPts = run.questions.length * 100;
+      const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+      const streakStr = run.dailyRecord?.streak >= 2 ? ` · 🔥${run.dailyRecord.streak}` : "";
+      return `Picture Atlas Daily · ${dayLabel}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})${streakStr}\n${emojis}\n${nums}\nhttps://pictureatlas.org`;
+    }
+    if (run.mode === "endless") {
+      const tail = run.answers.slice(-20);
+      const emojis = tail.map((a) => (a.bust ? "🟥" : a.safe ? "🟨" : a.points >= 60 ? "🟩" : "🟧")).join("");
+      const nums = `[${tail.map((a) => a.points).join(", ")}]`;
+      const survived = run.answers.filter((a) => !a.bust).length;
+      const cleared = run.cleared ? " (Cleared!)" : "";
+      return `Picture Atlas · ${quizSetLabel(run.set)} (Endless ${run.bankStart.toLocaleString("en")} km)\nSurvived ${survived} ${survived === 1 ? "round" : "rounds"}${cleared} (${endlessRank(survived, run.cleared)})\n${emojis}\n${nums}\nhttps://pictureatlas.org`;
+    }
+    const emojis = run.answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
+    const nums = `[${run.answers.map((a) => a.points).join(", ")}]`;
+    const maxPts = run.questions.length * 100;
+    return `Picture Atlas · ${quizSetLabel(run.set)}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})\n${emojis}\n${nums}\nhttps://pictureatlas.org`;
+  }
   const CONTINENTS = ["Africa", "Asia", "Europe", "North America", "Oceania", "South America"];
   // Not asked: Antarctica, disputed areas, and regions an ocean away from the rest of their country
   const QUIZ_SKIP = new Set(["antarctica", "siachen-glacier", "guadeloupe", "martinique", "french-guiana", "reunion", "mayotte"]);
@@ -7667,10 +8012,12 @@
   const fullName = ({ slug, name }) =>
     state.atlas === "world" ? FULL_NAMES[slug] || name.replace(/\b\w+\./g, (word) => FULL_WORDS[word] || word) : name;
 
-  // The next question comes at once, with the answer to the previous one still on the map
-  const QUIZ_LOOK_MS = 1600; // after zooming in: time to see the answer before the whole area shows again
-  const QUIZ_PAUSE_MS = 500; // a double click is not an answer to the next question
+  // After each guess, show a brief animated feedback border before moving to the next question
+  const QUIZ_LOOK_MS = 1600; // time to inspect the answer on the map before zooming back out
+  const QUIZ_REVEAL_MS = 1600; // feedback border duration before auto-advancing
+  const QUIZ_PAUSE_MS = 320; // ignore accidental double clicks right after answering
   let quizAreaTimer = null;
+  let quizRevealTimer = null;
   let quizMarkers = [];
   let quizHiddenLayers = [];
   let capitalsPromise = null;
@@ -7746,7 +8093,7 @@
   function quizPool(kind, slug, borders, capitals) {
     const areas = borders
       .filter((f) => slug === state.meta.allSlug || slug === `group-${f.properties.nation.toLowerCase().replaceAll(" ", "-")}`)
-      .map((feature) => ({ feature, name: fullName(feature.properties), km2: areaKm2(feature) }));
+      .map((feature) => ({ feature, name: fullName(feature.properties), continent: feature.properties.nation || "", km2: areaKm2(feature) }));
     // Leave out what is too small to click
     const smallest = state.atlas === "world" ? 2000 : 0.00005 * areas.reduce((sum, a) => sum + a.km2, 0);
     const clickable = areas.filter((a) => a.km2 >= smallest && !QUIZ_SKIP.has(a.feature.properties.slug));
@@ -7784,22 +8131,41 @@
 
   // What can be asked in a quiz about places
   function quizPlaces(set) {
-    const ask = (place, where, photo) => ({ name: place.name, where, photo, city: [place.lng, place.lat], feature: null });
+    const ask = (place, where, photo, extra = {}) => ({
+      name: place.name,
+      where,
+      photo,
+      city: [place.lng, place.lat],
+      feature: null,
+      continent: extra.continent || "",
+      year: extra.year || "",
+      category: extra.category || "",
+      note: extra.note || "",
+      notability: extra.notability || 0,
+    });
     const needPhoto = set.startsWith("photo");
     let places;
     if (set === "favorites" || set === "photo-favorites") {
       places = favorites
         .filter((place) => !Favorites.isArea(place))
-        .map((place) => ask(place, [place.region, place.country].filter(Boolean).join(", "), place.photo));
+        .map((place) => ask(place, [place.region, place.country].filter(Boolean).join(", "), place.photo, { year: place.year || "", note: place.text || "" }));
     } else if (roundMap || !mlMap) {
       return [];
     } else {
       const ids = findIdsInView();
       places = getFilteredLandmarks(true)
-        .filter((item) => ids.has(item.id) && (!needPhoto || knownPhoto(item)?.img))
+        .filter((item) => ids.has(item.id) && (!needPhoto || (knownPhoto(item)?.img && PhotoAddress.labelOf(knownPhoto(item).img) === "Photo")))
         .sort((a, b) => b.notability - a.notability)
         .slice(0, QUIZ_VIEW_PLACES)
-        .map((item) => ask(item, state.atlas === "vegas" ? "" : item.regionName, knownPhoto(item)?.img));
+        .map((item) =>
+          ask(item, state.atlas === "vegas" ? "" : item.regionName, knownPhoto(item)?.img, {
+            continent: state.atlas === "world" ? item.groupName || "" : "",
+            year: item.yearDisplay || "",
+            category: tagInfo(item).text || "",
+            note: (item.condition || "").replace(/\s*—\s*/g, " - "),
+            notability: item.notability || 0,
+          })
+        );
     }
     const names = new Set(); // "Where is Hyde Park?" has one answer
     return places.filter(({ name, city, photo }) => (!needPhoto || photo) && Math.abs(city[1]) < 85 && !names.has(name) && names.add(name));
@@ -7815,27 +8181,32 @@
   }
 
   function openQuizSetup() {
-    const set = quiz?.set || (state.atlas in SPLIT_COUNTRIES ? `regions:${state.atlas}:all-${state.atlas}` : "countries:world:all-world");
+    const set = quiz?.set || (state.atlas in SPLIT_COUNTRIES ? `regions:${state.atlas}:all-${state.atlas}` : "photo:world:all-world");
+    const todayDone = Boolean(readDailyState().results?.[localDateIso(0)]);
+    const mode = quiz?.mode || preferredQuizMode || (todayDone ? "classic" : "daily");
     stopQuiz();
     setOptionsOpen(false);
-    quiz = { phase: "setup", set };
+    quiz = { phase: "setup", set, mode };
     renderQuiz();
   }
 
-  async function startQuiz(set) {
-    const photoOnly = set.startsWith("photo");
-    const isViewSet = set === "view" || set === "photo-view";
-    const isFavSet = set === "favorites" || set === "photo-favorites";
-    const places = PLACE_QUIZZES[set] && ((quizRunning() && quiz.places) || quizPlaces(set)); // the same ones when played again
+  async function startQuiz(set, mode = quiz?.mode || preferredQuizMode || "classic") {
+    preferredQuizMode = mode === "endless" ? "endless" : mode === "daily" ? "daily" : "classic";
+    const isDaily = preferredQuizMode === "daily";
+    const effectiveSet = isDaily ? "photo:world:all-world" : set;
+    const photoOnly = effectiveSet.startsWith("photo");
+    const isViewSet = effectiveSet === "view" || effectiveSet === "photo-view";
+    const isFavSet = effectiveSet === "favorites" || effectiveSet === "photo-favorites";
+    const places = PLACE_QUIZZES[effectiveSet] && ((quizRunning() && quiz.places) || quizPlaces(effectiveSet)); // the same ones when played again
     if (places?.length < 3) {
-      quiz = { phase: "setup", set, note: isViewSet && roundMap ? "This one does not work on the round map." : PLACE_QUIZZES[set] };
+      quiz = { phase: "setup", set: effectiveSet, mode: preferredQuizMode, note: isViewSet && roundMap ? "This one does not work on the round map." : PLACE_QUIZZES[effectiveSet] };
       renderQuiz();
       return;
     }
-    const [kind, atlas, slug] = isViewSet ? ["view", state.atlas, state.region.slug] : isFavSet ? ["favorites", "world", "all-world"] : set.split(":");
+    const [kind, atlas, slug] = isViewSet ? ["view", state.atlas, state.region.slug] : isFavSet ? ["favorites", "world", "all-world"] : effectiveSet.split(":");
     countryCard = null;
     renderDetailCard();
-    const run = { places, photoOnly, phase: "loading", set, was3D: quizRunning() ? quiz.was3D : state.is3D };
+    const run = { places, photoOnly, mode: preferredQuizMode, dailyDate: isDaily ? localDateIso(0) : null, phase: "loading", set: effectiveSet, was3D: quizRunning() ? quiz.was3D : state.is3D };
     quiz = run;
     if (state.orbiting) setOrbiting(false);
     stopTour();
@@ -7850,12 +8221,14 @@
     mlMap?.resize();
     renderQuiz();
     let capitals = null;
+    let curatedIds = null;
     try {
-      [capitals] = await Promise.all([
+      [capitals, , , , curatedIds] = await Promise.all([
         kind === "capitals" ? loadCapitals() : null,
         kind === "view" ? null : goTo(atlas, slug),
         ensureAtlasBordersLoaded(atlas, true),
         kind === "photo" ? photoFile : null,
+        kind === "photo" ? loadPhotoQuizIds() : null,
       ]);
     } catch (e) {
       if (quiz === run) stopQuiz();
@@ -7875,30 +8248,124 @@
     }
     let resolvedPlaces = places;
     if (kind === "photo") {
+      const allow = Array.isArray(curatedIds) && curatedIds.length ? new Set(curatedIds) : null;
       const seen = new Set();
       resolvedPlaces = [...(state.landmarks || [])]
-        .filter((item) => Math.abs(item.lat) < 85 && knownPhoto(item)?.img && !seen.has(item.name) && seen.add(item.name))
+        .filter((item) => (!allow || allow.has(item.id)) && Math.abs(item.lat) < 85 && knownPhoto(item)?.img && PhotoAddress.labelOf(knownPhoto(item).img) === "Photo" && !seen.has(item.name) && seen.add(item.name))
         .sort((a, b) => b.notability - a.notability)
-        .slice(0, 250)
-        .map((item) => ({ name: item.name, where: item.regionName, photo: knownPhoto(item).img, city: [item.lng, item.lat], feature: null }));
+        .slice(0, allow ? 260 : 180)
+        .map((item) => ({
+          name: item.name,
+          where: item.regionName,
+          continent: item.groupName || "",
+          year: item.yearDisplay || "",
+          category: tagInfo(item).text || "",
+          note: (item.condition || "").replace(/\s*—\s*/g, " - "),
+          notability: item.notability || 0,
+          photo: knownPhoto(item).img,
+          city: [item.lng, item.lat],
+          feature: null,
+        }));
       run.places = resolvedPlaces;
     }
     const { items, scaleKm } = resolvedPlaces ? { items: resolvedPlaces, scaleKm: 0 } : quizPool(kind, slug, borders, capitals);
     const bounds = kind === "photo" ? quizBounds(items, slug) : resolvedPlaces ? placeBounds(items) : quizBounds(items, slug);
     const heightKm = 111 * (bounds[1][1] - bounds[0][1]);
-    Object.assign(run, { borders, bounds, scaleKm: Math.max(scaleKm, heightKm / (resolvedPlaces ? 8 : 10)), questions: pickQuestions(items), at: -1, points: 0, exact: 0, answers: [] });
+    const finalScale = Math.max(scaleKm, heightKm / (resolvedPlaces ? 8 : 10));
+    const isEndless = run.mode === "endless";
+    const bankStart = isEndless ? endlessBankKm(finalScale, slug, effectiveSet) : 0;
+    const safeKm = isEndless ? endlessSafeKm(finalScale, bankStart) : 0;
+    Object.assign(run, {
+      borders,
+      bounds,
+      scaleKm: finalScale,
+      pool: isEndless ? sortPoolByDifficulty(items) : null,
+      used: isEndless ? new Set() : null,
+      difficulty: 0.15,
+      bankStart,
+      bankKm: bankStart,
+      safeKm,
+      skipsLeft: isEndless ? 2 : 0,
+      skippedNote: "",
+      cleared: false,
+      questions: isEndless ? [] : run.mode === "daily" ? pickDailyQuestions(items, run.dailyDate) : pickQuestions(items),
+      at: -1,
+      points: 0,
+      exact: 0,
+      streak: 0,
+      bestStreak: 0,
+      hintLevel: 0,
+      answers: [],
+    });
     applyQuizToMap();
     nextQuestion();
   }
 
+  function finishQuizRun() {
+    quiz.phase = "done";
+    if (!quiz.recorded) {
+      const avgKm = quiz.answers.length ? quiz.answers.reduce((s, a) => s + a.km, 0) / quiz.answers.length : 0;
+      const survived = quiz.answers.filter((a) => !a.bust).length;
+      if (quiz.mode === "daily") {
+        quiz.dailyRecord = recordDailyScore(quiz.dailyDate, quiz.points, quiz.exact, quiz.answers);
+        quiz.recorded = { isNewBest: quiz.dailyRecord.official, top: [] };
+      } else {
+        quiz.recorded = recordQuizScore(quiz.set, quiz.mode, {
+          points: quiz.points,
+          exact: quiz.exact,
+          total: quiz.questions.length,
+          survived,
+          avgKm,
+        });
+      }
+      if (quiz.recorded?.isNewBest || quiz.cleared) playQuizTone("fanfare");
+    }
+  }
+
+  function clearQuizFeedbackBorder() {
+    clearTimeout(quizRevealTimer);
+    quizRevealTimer = null;
+    quizPanel.classList.remove("quiz-fb", "quiz-fb-static", "quiz-fb-gold", "quiz-fb-good", "quiz-fb-ok", "quiz-fb-miss");
+  }
+
   function nextQuestion() {
+    closeQuizLightbox();
+    clearQuizFeedbackBorder();
     quiz.at += 1;
-    quiz.phase = quiz.at < quiz.questions.length ? "ask" : "done";
+    quiz.hintLevel = 0;
+    if (quiz.mode === "endless") {
+      if (quiz.bankKm <= 0) {
+        finishQuizRun();
+      } else {
+        const nextItem = pickNextAdaptive(quiz);
+        if (!nextItem) {
+          quiz.cleared = true;
+          finishQuizRun();
+        } else {
+          quiz.questions.push(nextItem);
+          quiz.phase = "ask";
+        }
+      }
+    } else if (quiz.at < quiz.questions.length) {
+      quiz.phase = "ask";
+    } else {
+      finishQuizRun();
+    }
     drawQuizAnswer();
     clearTimeout(quizAreaTimer);
-    if (quiz.answers.length) quizAreaTimer = setTimeout(showQuizArea, QUIZ_LOOK_MS);
-    else showQuizArea();
+    showQuizArea();
     renderQuiz();
+  }
+
+  function skipQuizQuestion() {
+    if (!quiz || quiz.phase !== "ask" || quiz.mode !== "endless" || quiz.skipsLeft <= 0) return;
+    const skipped = quiz.questions[quiz.at];
+    quiz.skipsLeft -= 1;
+    quiz.difficulty = Math.max(0, quiz.difficulty - 0.08);
+    quiz.skippedNote = `Skipped ${skipped.name}${skipped.where ? ` (${skipped.where})` : ""} - 0 km lost`;
+    quiz.questions.pop();
+    quiz.at -= 1;
+    nextQuestion();
   }
 
   // West, south, east and north of the main piece of land
@@ -7930,16 +8397,41 @@
   function showQuizArea() {
     if (!quizRunning() || !quiz.bounds) return;
     const side = MOBILE_QUERY.matches ? 14 : 60;
-    mlMap.fitBounds(quiz.bounds, { padding: { top: 60, bottom: 215, left: side, right: side }, pitch: 0, bearing: 0, duration: 700 });
+    const bottom = quiz.phase === "done" ? 340 : quiz.photoOnly ? 320 : 215;
+    mlMap.fitBounds(quiz.bounds, { padding: { top: 60, bottom, left: side, right: side }, pitch: 0, bearing: 0, duration: 700 });
   }
 
   // The same place in the copy of the world on screen
   const nearView = ([lng, lat]) => [lng - 360 * Math.round((lng - mlMap.getCenter().lng) / 360), lat];
 
+  function frameQuizReveal(ans) {
+    if (!mlMap || !ans?.from || !ans?.to) return;
+    if (ans.bust || ans.km > Math.max(3800, quiz.scaleKm * 3.2)) return;
+    const [fx, fy] = ans.from;
+    const [tx, ty] = [ans.to[0] - 360 * Math.round((ans.to[0] - fx) / 360), ans.to[1]];
+    const west = Math.min(fx, tx);
+    const east = Math.max(fx, tx);
+    const south = Math.min(fy, ty);
+    const north = Math.max(fy, ty);
+    const padX = Math.max(1.2, (east - west) * 0.45);
+    const padY = Math.max(0.8, (north - south) * 0.45);
+    const side = MOBILE_QUERY.matches ? 24 : 80;
+    mlMap.fitBounds(
+      [
+        [west - padX, Math.max(-82, south - padY)],
+        [east + padX, Math.min(84, north + padY)],
+      ],
+      { padding: { top: 80, bottom: 265, left: side, right: side }, maxZoom: 6.2, pitch: 0, bearing: 0, duration: 550 }
+    );
+  }
+
   function answerQuestion({ lng, lat }) {
+    if (quiz.phase === "reveal") {
+      if (performance.now() - (quiz.answeredAt ?? -Infinity) >= QUIZ_PAUSE_MS) nextQuestion();
+      return;
+    }
     if (quiz.phase !== "ask") return;
     if (performance.now() - (quiz.answeredAt ?? -Infinity) < QUIZ_PAUSE_MS) {
-      quizAreaTimer = setTimeout(showQuizArea, QUIZ_LOOK_MS); // pressing the button stopped it
       return;
     }
     const from = [lng, lat];
@@ -7949,13 +8441,72 @@
     let km = city ? kmBetween(from, city) : 0;
     let exact = city ? km <= quiz.scaleKm * 0.1 : findFeatureAt({ features: [feature] }, { lng, lat }) !== undefined;
     if (!city && !exact) ({ point: to, km } = nearestOnOutline(feature, from));
-    const points = exact ? 100 : Math.min(95, Math.round(100 * Math.exp(-km / quiz.scaleKm)));
+    const rawPoints = exact ? 100 : Math.min(95, Math.round(100 * Math.exp(-km / quiz.scaleKm)));
+    const mult = quiz.mode === "endless" ? 1 : quiz.hintLevel === 1 ? 0.85 : quiz.hintLevel >= 2 ? 0.65 : 1;
+    const points = Math.round(rawPoints * mult);
     const clicked = findFeatureAt({ features: quiz.borders }, { lng, lat });
-    quiz.answers.push({ question, from, to, km, exact, points, clicked: clicked && clicked !== feature ? fullName(clicked.properties) : "" });
-    quiz.points += points;
+    let safe = false;
+    let deltaKm = 0;
+    let capped = false;
+    let bust = false;
+    let checkpoint = null;
+    if (quiz.mode === "endless") {
+      quiz.skippedNote = "";
+      if (exact || km <= quiz.safeKm) {
+        safe = true;
+        if (exact) {
+          const bonus = Math.round(quiz.bankStart * 0.025);
+          deltaKm = Math.min(bonus, quiz.bankStart - quiz.bankKm);
+          quiz.bankKm = Math.min(quiz.bankStart, quiz.bankKm + bonus);
+        }
+      } else {
+        const maxLoss = Math.round(quiz.bankStart * 0.45);
+        const rawLoss = Math.round(km);
+        const loss = Math.min(rawLoss, maxLoss);
+        capped = rawLoss > maxLoss;
+        deltaKm = -loss;
+        quiz.bankKm = Math.max(0, quiz.bankKm - loss);
+        bust = quiz.bankKm <= 0;
+      }
+      if (!bust) {
+        const survivedNow = quiz.answers.filter((a) => !a.bust).length + 1;
+        if (survivedNow % 5 === 0) {
+          const refill = Math.round(quiz.bankStart * 0.15);
+          const gainedKm = Math.min(refill, quiz.bankStart - quiz.bankKm);
+          quiz.bankKm = Math.min(quiz.bankStart, quiz.bankKm + refill);
+          const gainedSkip = quiz.skipsLeft < 3 ? 1 : 0;
+          quiz.skipsLeft = Math.min(3, quiz.skipsLeft + gainedSkip);
+          checkpoint = { round: survivedNow, refill: gainedKm || refill, gainedSkip };
+        }
+      }
+      if (exact || points >= 80) quiz.difficulty = Math.min(1, quiz.difficulty + 0.14);
+      else if (points < 40) quiz.difficulty = Math.max(0, quiz.difficulty - 0.18);
+    }
+    quiz.streak = points >= 70 ? (quiz.streak || 0) + 1 : 0;
+    quiz.bestStreak = Math.max(quiz.bestStreak || 0, quiz.streak);
+    const streakBonus = quiz.mode === "classic" && quiz.streak > 0 && quiz.streak % 3 === 0 ? 10 : 0;
+    quiz.answers.push({ question, from, to, km, exact, points, streakBonus, safe, deltaKm, capped, bust, checkpoint, hints: quiz.hintLevel || 0, clicked: clicked && clicked !== feature ? fullName(clicked.properties) : "" });
+    quiz.points += points + streakBonus;
     if (exact) quiz.exact += 1;
     quiz.answeredAt = performance.now();
-    nextQuestion();
+    quiz.phase = "reveal";
+    closeQuizLightbox();
+    drawQuizAnswer();
+    const last = quiz.answers.at(-1);
+    frameQuizReveal(last);
+    renderQuiz();
+    const tier = last.bust ? "miss" : last.exact || last.points >= 90 ? "gold" : last.safe || last.points >= 60 ? "good" : last.points >= 25 ? "ok" : "miss";
+    playQuizTone(last.checkpoint ? "fanfare" : tier);
+    clearQuizFeedbackBorder();
+    void quizPanel.offsetWidth;
+    quizPanel.classList.add("quiz-fb", `quiz-fb-${tier}`);
+    if (state.quizAutoNext) {
+      quizRevealTimer = setTimeout(() => {
+        if (quiz?.phase === "reveal") nextQuestion();
+      }, last.checkpoint ? QUIZ_REVEAL_MS + 700 : QUIZ_REVEAL_MS);
+    } else {
+      quizPanel.classList.add("quiz-fb-static");
+    }
   }
 
   function labelPointOf(feature) {
@@ -8034,6 +8585,8 @@
   }
 
   function stopQuiz() {
+    closeQuizLightbox();
+    clearQuizFeedbackBorder();
     const running = quizRunning();
     const was3D = quiz?.was3D;
     quiz = null;
@@ -8071,49 +8624,327 @@
     quizBtn.classList.toggle("is-active", Boolean(quiz));
     if (!quiz) return;
     const { phase } = quiz;
+    const isEndless = quiz.mode === "endless";
+    const isDaily = quiz.mode === "daily";
     const button = (action, text, main = true) => `<button type="button" class="action-btn${main ? " is-active" : ""}" data-quiz="${action}">${text}</button>`;
-    const keep = `<label class="quiz-keep"><input type="checkbox"${state.quizKeepsAnswers ? " checked" : ""} /> Keep all guesses on the map</label>`;
+    const keep = `<div class="quiz-opts">
+      <label class="quiz-keep"><input type="checkbox"${state.quizKeepsAnswers ? " checked" : ""} /> Keep guesses</label>
+      <label class="quiz-auto"><input type="checkbox"${state.quizAutoNext ? " checked" : ""} /> Auto-next</label>
+      <label class="quiz-sound"><input type="checkbox"${state.quizSound ? " checked" : ""} /> Sound</label>
+    </div>`;
     const last = quiz.answers?.at(-1);
-    const answer = last ? `<div class="quiz-last"><span><strong>${escapeHtml(last.question.name)}</strong> <b class="quiz-points">+${last.points}</b></span><span>${escapeHtml(resultText())}</span></div>` : "";
+    let answer = "";
+    if (isEndless && quiz.skippedNote) {
+      answer = `<div class="quiz-last"><span><strong>${escapeHtml(quiz.skippedNote)}</strong></span></div>`;
+    } else if (last) {
+      const badge = isEndless
+        ? last.safe
+          ? `<b class="quiz-delta-safe">${last.deltaKm > 0 ? `+${last.deltaKm.toLocaleString("en")} km bonus` : "Safe! 0 km"}</b>`
+          : `<b class="quiz-delta-loss">-${Math.abs(last.deltaKm).toLocaleString("en")} km${last.capped ? " (capped)" : ""}</b>`
+        : `<b class="quiz-points">+${last.points}${last.streakBonus ? ` (+${last.streakBonus})` : ""}</b>`;
+      answer = `<div class="quiz-last"><span><strong>${escapeHtml(last.question.name)}</strong> ${badge}</span><span>${escapeHtml(resultText())}</span></div>`;
+    }
     let html = "";
     if (phase === "setup") {
-      html = `<strong>What do you want to be tested on?</strong>
-        <div class="quiz-row"><select id="quizSet" class="county-select" aria-label="Quiz subject">${quizSetOptions()}</select>${button("start", "Start")}</div>
-        ${quiz.note ? `<span role="status">${quiz.note}</span>` : ""}`;
+      const modeTabs = `<div class="quiz-mode-toggle" role="group" aria-label="Quiz mode">
+        <button type="button" class="quiz-mode-btn${isDaily ? " is-active" : ""}" data-quiz-mode="daily">Daily · 5</button>
+        <button type="button" class="quiz-mode-btn${quiz.mode === "classic" ? " is-active" : ""}" data-quiz-mode="classic">10 Rounds</button>
+        <button type="button" class="quiz-mode-btn${isEndless ? " is-active" : ""}" data-quiz-mode="endless">Endless · km</button>
+      </div>`;
+      if (isDaily) {
+        const daily = readDailyState();
+        const today = localDateIso(0);
+        const done = daily.results?.[today];
+        const dStreak = dailyStreakNow(daily);
+        const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+        html = `<strong>Daily Photo Challenge</strong>
+          ${modeTabs}
+          <div class="quiz-daily-card">
+            <div class="quiz-daily-head"><strong>${escapeHtml(dayLabel)} · 5 world landmarks</strong>${dStreak ? `<span class="quiz-streak">🔥 ${dStreak}-day streak</span>` : ""}</div>
+            ${
+              done
+                ? `<span class="quiz-best-note">Completed today: <b>${done.points} / ${done.total * 100}</b> (${done.exact}/${done.total} exact) · ${done.emojis}</span>
+                   <div class="quiz-row">${button("start", "Replay for practice", false)}${button("copy-daily", "Copy today's score")}</div>`
+                : `<span class="quiz-best-note">Everyone gets the same 5 iconic photos today. Click any photo to enlarge.</span>
+                   <div class="quiz-row">${button("start", "Play today's 5")}</div>`
+            }
+          </div>`;
+      } else {
+        const savedScore = readQuizScores()[quizScoreKey(quiz.set, quiz.mode)];
+        const bestLine = savedScore
+          ? isEndless
+            ? `<span class="quiz-best-note">Personal best: <b>${savedScore.best} ${savedScore.best === 1 ? "round" : "rounds"}</b> · ${savedScore.plays} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
+            : `<span class="quiz-best-note">Personal best: <b>${savedScore.best.toLocaleString("en")}</b> / 1,000 · ${savedScore.plays} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
+          : isEndless
+          ? `<span class="quiz-best-note">10,000 km bank on World (max 4,500 km loss/miss). Refill +1,500 km & +1 Skip every 5 rounds.</span>`
+          : "";
+        html = `<strong>What do you want to be tested on?</strong>
+          ${modeTabs}
+          <div class="quiz-row"><select id="quizSet" class="county-select" aria-label="Quiz subject">${quizSetOptions()}</select>${button("start", "Start")}</div>
+          ${bestLine}
+          ${quiz.note ? `<span role="status">${quiz.note}</span>` : ""}`;
+      }
     } else if (phase === "loading") {
       html = "<strong>Loading…</strong>";
+    } else if (phase === "reveal" && last) {
+      const tier = last.bust ? "is-miss" : last.exact || last.points >= 90 ? "is-gold" : last.safe || last.points >= 60 ? "is-good" : last.points >= 25 ? "is-ok" : "is-miss";
+      const badgeText = isEndless
+        ? last.safe
+          ? last.deltaKm > 0
+            ? `+${last.deltaKm.toLocaleString("en")} km bonus`
+            : "Safe! 0 km"
+          : `-${Math.abs(last.deltaKm).toLocaleString("en")} km${last.capped ? " (max)" : ""}`
+        : `+${last.points}${last.streakBonus ? ` (+${last.streakBonus})` : ""} pts`;
+      const isFinal = isEndless ? quiz.bankKm <= 0 : quiz.at + 1 >= quiz.questions.length;
+      const topBar = isEndless
+        ? (() => {
+            const pct = Math.max(0, Math.min(100, (quiz.bankKm / quiz.bankStart) * 100));
+            const fillCls = pct <= 20 ? " is-low" : pct <= 45 ? " is-warn" : "";
+            return `<div class="quiz-bank-wrap">
+              <div class="quiz-bank-head">
+                <span>Round ${quiz.at + 1} · <span class="quiz-diff-pill">${difficultyLabel(quiz.difficulty)}</span></span>
+                <span><b>${Math.round(quiz.bankKm).toLocaleString("en")}</b> / ${quiz.bankStart.toLocaleString("en")} km</span>
+              </div>
+              <div class="quiz-bank-bar"><span class="quiz-bank-fill${fillCls}" style="width:${pct.toFixed(1)}%"></span></div>
+            </div>`;
+          })()
+        : quizPipsHtml(quiz.answers, quiz.questions.length, -1);
+      const streakTag = quiz.streak >= 2 ? `<span class="quiz-streak">🔥 ${quiz.streak} streak${last.streakBonus ? " +10" : ""}</span>` : "";
+      const noteText = [last.question.note, last.question.year && !String(last.question.note || "").includes(last.question.year) ? last.question.year : ""].filter(Boolean).join(" · ");
+      const checkpointBanner = last.checkpoint
+        ? `<div class="quiz-checkpoint">★ Checkpoint Round ${last.checkpoint.round}! +${last.checkpoint.refill.toLocaleString("en")} km${last.checkpoint.gainedSkip ? " & +1 Skip" : ""}</div>`
+        : "";
+      html = `${topBar}
+        ${checkpointBanner}
+        <div class="quiz-reveal-head">
+          <strong class="quiz-question">${escapeHtml(last.question.name)}</strong>
+          <span class="quiz-reveal-badge ${tier}">${escapeHtml(badgeText)}</span>
+        </div>
+        <span>${escapeHtml(resultText())}</span>
+        ${noteText ? `<span class="quiz-reveal-note">${escapeHtml(noteText)}</span>` : ""}
+        <div class="quiz-reveal-foot">
+          ${streakTag || `<span class="quiz-progress">${state.quizAutoNext ? (isFinal ? "Finishing up…" : "Next question…") : "Click map or Next to continue"}</span>`}
+          ${button("next", isFinal ? "See results →" : "Next →")}
+        </div>`;
     } else if (phase === "done") {
-      const { points, exact, questions } = quiz;
-      html = `${answer}<strong class="quiz-question">${points} out of ${(questions.length * 100).toLocaleString("en")} points</strong>
-        <span>${exact} of ${questions.length} exactly right</span>
-        <div class="quiz-row">${button("start", "Play again")}${button("setup", "Change quiz", false)}</div>`;
+      const { points, exact, questions, answers, recorded, bestStreak, dailyRecord } = quiz;
+      const avgKm = answers.length ? answers.reduce((s, a) => s + a.km, 0) / answers.length : 0;
+      const survived = answers.filter((a) => !a.bust).length;
+      const maxPts = questions.length * 100;
+      const rank = isEndless ? endlessRank(survived, quiz.cleared) : quizRank(points, maxPts);
+      const verdict = quiz.cleared ? `Incredible - you cleared all ${answers.length} landmarks in the pool!` : quizVerdict(quiz);
+      const headline = isEndless
+        ? `Survived ${survived} ${survived === 1 ? "round" : "rounds"}`
+        : `${points.toLocaleString("en")} / ${maxPts.toLocaleString("en")} points`;
+      const dailyBadge = isDaily && dailyRecord
+        ? `<span class="quiz-new-best">🔥 ${dailyRecord.streak}-day streak${dailyRecord.official ? "" : " (practice)"}</span>`
+        : "";
+      const boardRows = (recorded?.top || [])
+        .map((row, i) =>
+          isEndless
+            ? `<div class="quiz-board-row${row.id === recorded.runId ? " is-current" : ""}"><span>#${i + 1} · ${row.survived} ${row.survived === 1 ? "round" : "rounds"} <small>(avg ${distanceText(row.avgKm || 0)})</small></span><small>${escapeHtml(row.date)}</small></div>`
+            : `<div class="quiz-board-row${row.id === recorded.runId ? " is-current" : ""}"><span>#${i + 1} · ${row.points.toLocaleString("en")} pts <small>(${row.exact}/${row.total} exact)</small></span><small>${escapeHtml(row.date)}</small></div>`
+        )
+        .join("");
+      const roundRows = answers
+        .map((a, i) => {
+          const right = isEndless ? (a.safe ? "Safe" : `-${Math.abs(a.deltaKm).toLocaleString("en")} km`) : `+${a.points}`;
+          return `<button type="button" class="quiz-round-item" data-quiz-fly="${i}"><span>${i + 1}. ${escapeHtml(a.question.name)}<small>${a.exact ? "spot on" : distanceText(a.km)}</small></span><b>${right}</b></button>`;
+        })
+        .join("");
+      html = `<div class="quiz-summary">
+        ${isEndless && last ? answer : ""}
+        <div class="quiz-rank-row">
+          <span class="quiz-rank-pill">${escapeHtml(rank)}</span>
+          ${dailyBadge || (recorded?.isNewBest ? '<span class="quiz-new-best">★ New personal best!</span>' : "")}
+        </div>
+        <strong class="quiz-question">${headline}</strong>
+        ${!isEndless ? quizPipsHtml(answers, questions.length, -1) : ""}
+        <p class="quiz-verdict">${escapeHtml(verdict)}</p>
+        <span class="quiz-stats-line">${exact} spot on · avg ${distanceText(avgKm)}${bestStreak >= 2 ? ` · 🔥 ${bestStreak} best streak` : ""}</span>
+        ${boardRows ? `<div class="quiz-board"><div class="quiz-board-title">${isEndless ? "Your longest runs" : "Your top scores"} · ${escapeHtml(quizSetLabel(quiz.set))}</div><div class="quiz-board-list">${boardRows}</div></div>` : ""}
+        <details class="quiz-rounds"><summary>${answers.length === 1 ? "Review 1 round" : `Review all ${answers.length} rounds`}</summary><div class="quiz-round-list">${roundRows}</div></details>
+        <div class="quiz-row">${button("start", isDaily ? "Replay" : "Play again")}${button("copy", "Copy score", false)}${button("setup", "Change quiz", false)}</div>
+      </div>`;
     } else {
-      const { at, questions, points, photoOnly } = quiz;
-      const prompt = photoOnly ? "Where was this photo taken?" : `Where is ${escapeHtml(questions[at].name)}?`;
-      html = `<span class="quiz-progress">Question ${at + 1} of ${questions.length} · ${points} points</span>
-        <strong class="quiz-question">${prompt}</strong>`;
-      if (questions[at].photo) {
-        html = `<div class="quiz-place${photoOnly ? " is-photo-only" : ""}"><img src="${escapeHtml(questions[at].photo)}" alt="" /><div>${html}</div></div>`;
+      const { at, questions, points, photoOnly, answers, streak, hintLevel } = quiz;
+      const q = questions[at];
+      const prompt = photoOnly ? "Where was this photo taken?" : `Where is ${escapeHtml(q.name)}?`;
+      const streakTag = streak >= 2 ? `<span class="quiz-streak">🔥 ${streak} streak</span>` : "";
+      const [quizKind, , quizSlug] = quiz.set.split(":");
+      let clue1 = "";
+      let clue2 = "";
+      let clue2Label = "Country";
+      if (photoOnly || quiz.places) {
+        clue1 = [q.continent, q.category, q.year].filter(Boolean).join(" · ");
+        clue2 = q.where && !clue1.includes(q.where) ? q.where : "";
+      } else if (quizKind === "capitals") {
+        if (quizSlug === "all-world" && q.continent) clue1 = q.continent;
+        if (q.country && q.country !== q.name) {
+          if (clue1) clue2 = `Capital of ${q.country}`;
+          else clue1 = `Capital of ${q.country}`;
+        }
+      } else if ((quizKind === "countries" && quizSlug === "all-world") || quizKind === "regions") {
+        clue1 = q.continent || "";
       }
-      html = answer + html + (last ? "" : "<span>Click where you think it is. Drag to move the map.</span>");
+      const hint1Cost = Math.max(50, Math.round((quiz.bankStart * 0.03) / 50) * 50);
+      const hint2Cost = Math.max(100, Math.round((quiz.bankStart * 0.06) / 50) * 50);
+      const shownHint =
+        clue1 || clue2
+          ? hintLevel >= 2 && clue2
+            ? [clue1, clue2].filter(Boolean).join(" · ")
+            : hintLevel >= 1
+            ? clue1 || clue2
+            : ""
+          : "";
+      const hintBtn =
+        clue1 || clue2
+          ? hintLevel === 0
+            ? `<button type="button" class="quiz-hint-btn" data-quiz="hint">${isEndless ? `Hint (-${hint1Cost} km)` : "Hint (-15%)"}</button>`
+            : hintLevel === 1 && clue1 && clue2
+            ? `<button type="button" class="quiz-hint-btn" data-quiz="hint">${isEndless ? `${clue2Label} (-${hint2Cost} km)` : `${clue2Label} (-35%)`}</button>`
+            : ""
+          : "";
+      const skipBtn = isEndless && quiz.skipsLeft > 0 ? `<button type="button" class="quiz-hint-btn" data-quiz="skip" title="Skip this landmark without losing km">Skip (${quiz.skipsLeft})</button>` : "";
+      const clueRow = shownHint || hintBtn || skipBtn
+        ? `<div class="quiz-clue-row"><span class="quiz-hint-text">${escapeHtml(shownHint)}</span><span class="quiz-clue-actions">${hintBtn}${skipBtn}</span></div>`
+        : "";
+      let topStrip = "";
+      if (isEndless) {
+        const pct = Math.max(0, Math.min(100, (quiz.bankKm / quiz.bankStart) * 100));
+        const fillCls = pct <= 20 ? " is-low" : pct <= 45 ? " is-warn" : "";
+        topStrip = `<div class="quiz-bank-wrap">
+          <div class="quiz-bank-head">
+            <span>Round ${at + 1} · <span class="quiz-diff-pill">${difficultyLabel(quiz.difficulty)}</span></span>
+            <span><b>${Math.round(quiz.bankKm).toLocaleString("en")}</b> / ${quiz.bankStart.toLocaleString("en")} km</span>
+          </div>
+          <div class="quiz-bank-bar" role="progressbar" aria-valuenow="${Math.round(quiz.bankKm)}" aria-valuemax="${quiz.bankStart}"><span class="quiz-bank-fill${fillCls}" style="width:${pct.toFixed(1)}%"></span></div>
+        </div>
+        ${streakTag ? `<div class="quiz-meta-row"><span class="quiz-progress">Within ${quiz.safeKm} km = safe</span>${streakTag}</div>` : `<div class="quiz-meta-row"><span class="quiz-progress">Within ${quiz.safeKm} km = safe · Bullseye = +${Math.round(quiz.bankStart * 0.025)} km</span></div>`}`;
+      } else {
+        topStrip = `${quizPipsHtml(answers, questions.length, at)}<div class="quiz-meta-row"><span class="quiz-progress">Question ${at + 1} of ${questions.length} · ${points.toLocaleString("en")} pts</span>${streakTag}</div>`;
+      }
+      html = `${topStrip}<strong class="quiz-question">${prompt}</strong>${clueRow}`;
+      if (q.photo) {
+        const src = photoOnly ? hiResPhoto(q.photo) : q.photo;
+        const zoomTag = photoOnly ? '<span class="quiz-zoom-tag">Click to enlarge</span>' : "";
+        html = `<div class="quiz-place${photoOnly ? " is-photo-only" : ""}">
+          <button type="button" class="quiz-photo-btn" data-quiz="zoom" data-src="${escapeHtml(src)}" data-fallback="${escapeHtml(q.photo)}" title="Click to enlarge photo">
+            <img src="${escapeHtml(src)}" data-fallback="${escapeHtml(q.photo)}" alt="" />${zoomTag}
+          </button>
+          <div>${html}</div>
+        </div>`;
+      }
+      html = answer + html + (last || quiz.skippedNote ? "" : "<span>Click where you think it is. Drag to move the map.</span>");
     }
     quizPanel.innerHTML = `<div aria-live="polite">${html}</div>${phase === "setup" || phase === "loading" ? "" : keep}<button type="button" class="quiz-close" data-quiz="stop" title="End the quiz (Esc)" aria-label="End the quiz">×</button>`;
-    if (phase === "setup") document.getElementById("quizSet").value = quiz.set;
-    quizPanel.querySelector(".quiz-place img")?.addEventListener("error", (e) => e.target.remove());
-    quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true }); // so that Enter goes on
+    if (phase === "setup" && document.getElementById("quizSet")) document.getElementById("quizSet").value = quiz.set;
+    const quizImg = quizPanel.querySelector(".quiz-place img");
+    quizImg?.addEventListener("error", () => {
+      const fb = quizImg.dataset.fallback;
+      if (fb && quizImg.src !== fb) quizImg.src = fb;
+      else quizImg.closest(".quiz-photo-btn")?.remove();
+    });
+    if (phase !== "ask") quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true }); // so that Enter goes on
   }
 
   quizBtn.addEventListener("click", () => (quiz ? stopQuiz() : openQuizSetup()));
-  quizPanel.addEventListener("click", (e) => {
-    const action = e.target.closest("[data-quiz]")?.dataset.quiz;
-    if (action === "start") startQuiz(document.getElementById("quizSet")?.value || quiz.set);
+  quizPanel.addEventListener("click", async (e) => {
+    const modeBtn = e.target.closest("[data-quiz-mode]");
+    if (modeBtn && quiz?.phase === "setup") {
+      quiz.mode = preferredQuizMode = modeBtn.dataset.quizMode;
+      quiz.note = "";
+      renderQuiz();
+      return;
+    }
+    const fly = e.target.closest("[data-quiz-fly]");
+    if (fly && quiz?.answers) {
+      const a = quiz.answers[Number(fly.dataset.quizFly)];
+      if (a) {
+        clearTimeout(quizAreaTimer);
+        const pt = a.to || a.question.city || (a.question.feature && labelPointOf(a.question.feature));
+        if (pt) mlMap?.easeTo({ center: pt, zoom: Math.max(mlMap.getZoom(), a.question.city ? 5.5 : 4.2), duration: 600 });
+      }
+      return;
+    }
+    const btn = e.target.closest("[data-quiz]");
+    const action = btn?.dataset.quiz;
+    if (action === "start") startQuiz(document.getElementById("quizSet")?.value || quiz.set, quiz?.mode || preferredQuizMode);
+    if (action === "next" && quiz?.phase === "reveal") nextQuestion();
     if (action === "setup") openQuizSetup();
     if (action === "stop") stopQuiz();
+    if (action === "zoom") openQuizLightbox(btn.dataset.src, btn.dataset.fallback);
+    if (action === "skip") skipQuizQuestion();
+    if (action === "hint" && quiz?.phase === "ask") {
+      const nextLevel = (quiz.hintLevel || 0) + 1;
+      if (quiz.mode === "endless") {
+        const cost = nextLevel === 1 ? Math.max(50, Math.round((quiz.bankStart * 0.03) / 50) * 50) : Math.max(100, Math.round((quiz.bankStart * 0.06) / 50) * 50);
+        quiz.bankKm = Math.max(1, quiz.bankKm - cost);
+      }
+      quiz.hintLevel = nextLevel;
+      renderQuiz();
+    }
+    if (action === "copy-daily") {
+      const daily = readDailyState();
+      const done = daily.results?.[localDateIso(0)];
+      if (done) {
+        const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+        const dStreak = dailyStreakNow(daily);
+        const nums = Array.isArray(done.scores) ? `\n[${done.scores.join(", ")}]` : "";
+        const text = `Picture Atlas Daily · ${dayLabel}\n${done.points}/${done.total * 100} (${quizRank(done.points, done.total * 100)})${dStreak >= 2 ? ` · 🔥${dStreak}` : ""}\n${done.emojis}${nums}\nhttps://pictureatlas.org`;
+        try {
+          await navigator.clipboard.writeText(text);
+          btn.textContent = "Copied ✓";
+          setTimeout(() => { if (btn.isConnected) btn.textContent = "Copy today's score"; }, 2000);
+        } catch (_) {
+          window.prompt("Copy your daily score:", text);
+        }
+      }
+    }
+    if (action === "copy" && quiz?.phase === "done") {
+      const text = quizShareText(quiz);
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = "Copied ✓";
+        setTimeout(() => { if (btn.isConnected) btn.textContent = "Copy score"; }, 2000);
+      } catch (_) {
+        window.prompt("Copy your quiz score:", text);
+      }
+    }
   });
   ["mousedown", "wheel", "touchstart"].forEach((evt) => {
     document.getElementById("map").addEventListener(evt, () => clearTimeout(quizAreaTimer), { passive: true, capture: true }); // the visitor moves the map
   });
   quizPanel.addEventListener("change", (e) => {
+    if (e.target.id === "quizSet" && quiz?.phase === "setup") {
+      quiz.set = e.target.value;
+      quiz.note = "";
+      renderQuiz();
+      return;
+    }
+    if (e.target.closest(".quiz-sound")) {
+      state.quizSound = e.target.checked;
+      savePrefs();
+      if (state.quizSound) playQuizTone("good");
+      quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true });
+      return;
+    }
+    if (e.target.closest(".quiz-auto")) {
+      state.quizAutoNext = e.target.checked;
+      savePrefs();
+      if (quiz?.phase === "reveal") {
+        clearTimeout(quizRevealTimer);
+        quizRevealTimer = null;
+        quizPanel.classList.toggle("quiz-fb-static", !state.quizAutoNext);
+        if (state.quizAutoNext) {
+          quizRevealTimer = setTimeout(() => {
+            if (quiz?.phase === "reveal") nextQuestion();
+          }, QUIZ_REVEAL_MS);
+        }
+      }
+      quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true });
+      return;
+    }
     if (!e.target.closest(".quiz-keep")) return;
     state.quizKeepsAnswers = e.target.checked;
     savePrefs();
@@ -8523,7 +9354,8 @@
     if (e.key !== "Escape") return;
     const optionsOpen = mapActionsEl.classList.contains("open") || Boolean(mapActionsEl.querySelector(".action-menu.open"));
     setOptionsOpen(false);
-    if (historyRun && !state.selectedId) stopHistory();
+    if (quizLightbox && !quizLightbox.classList.contains("hidden")) closeQuizLightbox();
+    else if (historyRun && !state.selectedId) stopHistory();
     else if (historyRun) closeDetailBtn.click();
     else if (collectionsOpen()) closeCollections();
     else if (favoritesShown) closeFavorites();
