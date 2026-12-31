@@ -500,7 +500,8 @@ class ServedExtrasTest(unittest.TestCase):
         sitemap = client.get("/sitemap.xml").get_data(as_text=True)
         self.assertEqual(sitemap.count("<loc>https://pictureatlas.org/"), len(pages.pages) + len(pages.countries) + len(pages.regions) + len(pages.collections) + 3)
         self.assertLess(sitemap.count("<loc>"), 50_000)  # the most that a search engine takes in one file
-        self.assertIn("https://pictureatlas.org/sitemap.xml", client.get("/robots.txt").get_data(as_text=True))
+        with client.get("/robots.txt") as res:
+            self.assertIn("https://pictureatlas.org/sitemap.xml", res.get_data(as_text=True))
         listed = client.get("/place-pages.json").get_json()
         self.assertEqual(set(listed), {"also", "without", "other"})
         self.assertFalse(set(listed["also"]) & set(listed["without"]))
@@ -586,7 +587,8 @@ class ServedExtrasTest(unittest.TestCase):
     def test_country_and_state_borders_are_detailed(self) -> None:
         shapes = {}
         for atlas, count in (("world", 238), ("us", 51)):
-            borders = app.test_client().get(f"/api/atlas/{atlas}/borders").get_json()["features"]
+            with app.test_client().get(f"/api/atlas/{atlas}/borders") as res:
+                borders = res.get_json()["features"]
             self.assertEqual(len(borders), count)
             for name, point in (("Michigan", (-87, 43.5)), ("Superior", (-88, 47.8)), ("Victoria", (33, -1))):
                 inside = [f["properties"]["name"] for f in borders if point_in_geom(*point, f["geometry"])]
@@ -617,7 +619,8 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertEqual(len(set(UN_MEMBERS)), 193)
         client = app.test_client()
         regions = {r["slug"]: r for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
-        shapes = {f["properties"]["slug"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        with client.get("/api/atlas/world/borders") as res:
+            shapes = {f["properties"]["slug"] for f in res.get_json()["features"]}
         self.assertEqual([slug for slug in UN_MEMBERS if not regions.get(slug, {}).get("count") or slug not in shapes], [])
 
     def test_corrected_locations_are_in_every_atlas(self) -> None:
@@ -641,7 +644,8 @@ class ServedExtrasTest(unittest.TestCase):
         places = client.get("/api/atlas/world/region/gibraltar").get_json()["landmarks"]
         self.assertEqual(len(places), 20)
         self.assertEqual([p["name"] for p in places if "Gibraltar" not in p["condition"] or "Spain" in p["summary"]], [])
-        shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        with client.get("/api/atlas/world/borders") as res:
+            shapes = {f["properties"]["slug"]: f["geometry"] for f in res.get_json()["features"]}
         self.assertEqual([p["name"] for p in places if not point_in_geom(p["lng"], p["lat"], shapes["gibraltar"])], [])
         self.assertEqual([p["name"] for p in places if point_in_geom(p["lng"], p["lat"], shapes["spain"])], [])
         self.assertTrue(point_in_geom(-5.3475, 36.1680, shapes["spain"]), "La Línea")
@@ -687,7 +691,8 @@ class ServedExtrasTest(unittest.TestCase):
     def test_disputed_areas_follow_one_rule(self) -> None:
         """The position of the United Nations and most countries, for the outlines and the places alike"""
         client = app.test_client()
-        shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        with client.get("/api/atlas/world/borders") as res:
+            shapes = {f["properties"]["slug"]: f["geometry"] for f in res.get_json()["features"]}
         for what, lng, lat, slug in (
             ("Crimea", 34.1, 44.95, "ukraine"), ("Golan Heights", 35.69, 32.99, "syria"), ("Old City of Jerusalem", 35.2345, 31.7767, "palestine"),
             ("West Jerusalem", 35.205, 31.777, "israel"), ("Hebron", 35.1, 31.53, "palestine"), ("Haifa", 35.0, 32.8, "israel"),
@@ -704,7 +709,8 @@ class ServedExtrasTest(unittest.TestCase):
 
     def test_disputed_areas_name_both_countries(self) -> None:
         client = app.test_client()
-        areas = client.get("/static/disputed.json").get_json()["features"]
+        with client.get("/static/disputed.json") as res:
+            areas = res.get_json()["features"]
         self.assertEqual([a["properties"]["name"] for a in areas], ["Crimea", "Golan Heights", "East Jerusalem"])
         slugs = {r["slug"] for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
         for area in areas:
@@ -717,7 +723,8 @@ class ServedExtrasTest(unittest.TestCase):
 
     def test_every_country_has_a_card(self) -> None:
         client = app.test_client()
-        cards = client.get("/static/countries.json").get_json()
+        with client.get("/static/countries.json") as res:
+            cards = res.get_json()
         slugs = {r["slug"] for g in client.get("/api/atlas/world/meta").get_json()["grouped"] for r in g["items"]}
         self.assertEqual(slugs - cards.keys(), set(), "run scripts/build_countries.py")
         for slug, card in cards.items():
@@ -732,7 +739,8 @@ class ServedExtrasTest(unittest.TestCase):
         self.assertEqual(max(members, key=lambda c: c["people"][0])["name"], "India")
 
     def test_png_photos_are_stored_ones(self) -> None:
-        listed = app.test_client().get("/static/png-photos.json").get_json()
+        with app.test_client().get("/static/png-photos.json") as res:
+            listed = res.get_json()
         stored = set(json.loads((ROOT / "data" / "photos.json").read_text(encoding="utf-8"))["photos"].values())
         self.assertEqual([photo for photo in listed if not photo.lower().endswith(".png")], [])
         self.assertEqual(len(listed), len(set(listed)))
@@ -747,7 +755,8 @@ class ServedExtrasTest(unittest.TestCase):
 
     def test_small_countries_have_true_outlines(self) -> None:
         client = app.test_client()
-        shapes = {f["properties"]["slug"]: f["geometry"] for f in client.get("/api/atlas/world/borders").get_json()["features"]}
+        with client.get("/api/atlas/world/borders") as res:
+            shapes = {f["properties"]["slug"]: f["geometry"] for f in res.get_json()["features"]}
         for slug, country in (("monaco", "france"), ("san-marino", "italy"), ("vatican", "italy")):
             places = client.get(f"/api/atlas/world/region/{slug}").get_json()["landmarks"]
             places = [p for p in places if p["name"] != "Chemin des Révoires"]  # lies on the border itself
@@ -792,7 +801,8 @@ class ServedExtrasTest(unittest.TestCase):
         for name in ("K2", "Cho Oyu", "Mount Paektu"):
             self.assertIn(name, places, "on the border")
         self.assertNotIn("Grand Lisboa", places, "in Macau")
-        borders = client.get("/api/atlas/china/borders").get_json()["features"]
+        with client.get("/api/atlas/china/borders") as res:
+            borders = res.get_json()["features"]
         self.assertEqual({f["properties"]["slug"] for f in borders}, {r["slug"] for g in meta["grouped"] for r in g["items"]})
         for name, point in (("Hong Kong", (114.17, 22.3)), ("Taipei", (121.55, 25.04))):
             self.assertFalse([f for f in borders if point_in_geom(*point, f["geometry"])], name)
@@ -811,7 +821,8 @@ class ServedExtrasTest(unittest.TestCase):
             self.assertEqual(set(regions), {n for names in country["groups"].values() for n in names}, atlas)
             self.assertEqual(len(set(regions.values())), len(regions), atlas)
             self.assertEqual(meta["allSlug"], f"all-{atlas}")
-            borders = client.get(f"/api/atlas/{atlas}/borders").get_json()["features"]
+            with client.get(f"/api/atlas/{atlas}/borders") as res:
+                borders = res.get_json()["features"]
             self.assertEqual({f["properties"]["slug"] for f in borders}, set(regions.values()), atlas)
             for overview in meta["overviews"]:
                 response = client.get(f"/api/atlas/{atlas}/region/{overview['slug']}")
@@ -856,7 +867,8 @@ class ServedExtrasTest(unittest.TestCase):
             "nigeria": "Abuja", "kazakhstan": "Astana", "cyprus": "Nicosia", "south-africa": "Pretoria",
         }
         self.assertEqual({slug: capitals[slug]["name"] for slug in expected}, expected)
-        borders = app.test_client().get("/api/atlas/world/borders").get_json()["features"]
+        with app.test_client().get("/api/atlas/world/borders") as res:
+            borders = res.get_json()["features"]
         shapes = {f["properties"]["slug"]: f["geometry"] for f in borders}
         self.assertLessEqual(capitals.keys(), shapes.keys())
         level = {row["name"]: row["level"] for row in rows}
@@ -935,7 +947,8 @@ class NamingTest(unittest.TestCase):
 
     def test_light_borders_have_the_same_countries(self) -> None:
         client = app.test_client()
-        full, light = (client.get(f"/api/atlas/world/{name}").get_json()["features"] for name in ("borders", "borders-light"))
+        with client.get("/api/atlas/world/borders") as r1, client.get("/api/atlas/world/borders-light") as r2:
+            full, light = r1.get_json()["features"], r2.get_json()["features"]
         self.assertEqual([f["properties"] for f in light], [f["properties"] for f in full])
         self.assertTrue(all(f["geometry"]["coordinates"] for f in light))
         shapes = {f["properties"]["slug"]: f["geometry"] for f in light}
@@ -1013,12 +1026,12 @@ class TestFactsAndCollections(unittest.TestCase):
         self.assertEqual(client.get(f"/facts/{SHARDS}.json").status_code, 404)
         tallest = next(one for one in made if one["slug"] == "tallest-skyscrapers")
         self.assertEqual(pages.by_id[tallest["places"][0][0]], "Burj Khalifa")
-        manifest = client.get("/manifest.webmanifest")
-        self.assertEqual(manifest.status_code, 200)
-        self.assertEqual(manifest.get_json()["name"], "Picture Atlas")
-        quiz_res = client.get("/quiz")
-        self.assertEqual(quiz_res.status_code, 200)
-        self.assertIn("/#quiz", quiz_res.get_data(as_text=True))
+        with client.get("/manifest.webmanifest") as manifest:
+            self.assertEqual(manifest.status_code, 200)
+            self.assertEqual(manifest.get_json()["name"], "Picture Atlas")
+        with client.get("/quiz") as quiz_res:
+            self.assertEqual(quiz_res.status_code, 200)
+            self.assertIn("/#quiz", quiz_res.get_data(as_text=True))
         countries_doc = json.loads((web.BASE_DIR / "static" / "countries.json").read_text(encoding="utf-8"))
         regions_doc = json.loads((web.BASE_DIR / "static" / "regions.json").read_text(encoding="utf-8"))
         self.assertTrue(all(v.get("intro") for v in countries_doc.values()))

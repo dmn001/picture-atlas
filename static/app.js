@@ -119,6 +119,7 @@
     filter: saved.filter && saved.filter !== "natural" ? saved.filter : "all",
     placeGroup: saved.filter === "natural" ? "nature" : ["historic", "attraction", "nature", "new", "future"].includes(saved.placeGroup) || /^c-[a-z0-9-]+$/.test(saved.placeGroup) ? saved.placeGroup : "all",
     eraFilter: saved.eraFilter || "all",
+    factFilter: null,
     dockTab: saved.dockTab === "timeline" ? "timeline" : "thumbnails",
     // Hidden until asked for: the photos are on the map. A phone has no room for that: there they are in the strip, unless
     // asked for on the map. Kept apart, so that each screen remembers its own
@@ -539,43 +540,9 @@
 
   /* ---------------- TIMELINE MATH ---------------- */
 
-  function posToYear(pos) {
-    const stops = state.timelineStops;
-    if (!stops || stops.length < 2) return 2026;
-    const clamped = Math.max(0, Math.min(1000, pos));
-    for (let i = 0; i < stops.length - 1; i++) {
-      const a = stops[i];
-      const b = stops[i + 1];
-      if (clamped >= a.pos && clamped <= b.pos) {
-        const t = (clamped - a.pos) / (b.pos - a.pos);
-        return Math.round(a.year + t * (b.year - a.year));
-      }
-    }
-    return stops[stops.length - 1].year;
-  }
-
-  function yearToPos(year) {
-    const stops = state.timelineStops;
-    if (!stops || stops.length < 2) return 1000;
-    if (year <= stops[0].year) return 0;
-    const last = stops[stops.length - 1];
-    if (year >= last.year) return 1000;
-    for (let i = 0; i < stops.length - 1; i++) {
-      const a = stops[i];
-      const b = stops[i + 1];
-      if (year >= a.year && year <= b.year) {
-        const t = (year - a.year) / (b.year - a.year);
-        return a.pos + t * (b.pos - a.pos);
-      }
-    }
-    return 1000;
-  }
-
-  function formatYear(y) {
-    if (y < 0) return `${Math.abs(y)} BC`;
-    if (y < 1000) return `${y} AD`;
-    return String(y);
-  }
+  const posToYear = (pos) => AtlasTimeline.posToYear(pos, state.timelineStops);
+  const yearToPos = (year) => AtlasTimeline.yearToPos(year, state.timelineStops);
+  const formatYear = AtlasTimeline.formatYear;
 
   /* ---------------- CATEGORY & STYLING HELPERS ---------------- */
 
@@ -4048,7 +4015,7 @@
           const selectedCls = item.id === state.selectedId ? "selected" : "";
           const sub = [numberOf(item), item.yearDisplay, spansRegions() && item.regionName].filter(Boolean).join(" · ");
           return `
-            <article class="landmark-item ${selectedCls}" data-id="${item.id}" role="listitem" tabindex="0">
+            <article class="landmark-item ${selectedCls}" data-id="${escapeHtml(item.id)}" role="listitem" tabindex="0">
               ${thumbImageHtml(item, showRankBadge ? item._displayRank : null, "landmark-thumb")}
               <div class="landmark-meta">
                 <div class="landmark-title-row">
@@ -4093,7 +4060,7 @@
     const chips = state.eras
       .map(
         (e) =>
-          `<button class="era-chip ${state.eraFilter === e.id ? "active" : ""}" data-era="${e.id}">${escapeHtml(
+          `<button class="era-chip ${state.eraFilter === e.id ? "active" : ""}" data-era="${escapeHtml(e.id)}">${escapeHtml(
             e.name
           )}</button>`
       )
@@ -4137,7 +4104,7 @@
         const active = item.id === state.selectedId ? "active" : "";
         return `<button class="t-dot ${active}" style="left:${pct.toFixed(2)}%;background:${markerColor(
           item
-        )}" title="${escapeHtml(item.name)} (${escapeHtml(item.yearDisplay)})" data-id="${item.id}"></button>`;
+        )}" title="${escapeHtml(item.name)} (${escapeHtml(item.yearDisplay)})" data-id="${escapeHtml(item.id)}"></button>`;
       })
       .join("");
 
@@ -4391,7 +4358,7 @@
     document.title = !place && state.region.slug === "all-world" ? "Picture Atlas | 3D World Landmarks Map" : `${place || state.region.name} | Picture Atlas`;
   }
 
-  /* Height, length, architect, style and pre-stored intros, when known. They live in 64 small files, by article title:
+  /* Height, length, architect, style and pre-stored intros, when known. They live in 256 small files, by article title:
      see pipeline/facts.py, whose shard has the same sum. Styles & architects are also searchable via /api/atlas/fact-index */
   const factFiles = new Map(); // number -> the shard object in it, or the promise of it
   const styleFilterEl = document.getElementById("styleFilter");
@@ -4511,13 +4478,7 @@
     else applyFactFilter("style", val);
   });
 
-  function factFileOf(item) {
-    const title = item.wikipediaUrl?.includes("/wiki/") ? decodeURIComponent(item.wikipediaUrl.split("/wiki/")[1]).replaceAll("_", " ") : null;
-    if (!title) return {};
-    let total = 0;
-    for (let i = 0; i < title.length; i++) total = (total * 31 + title.charCodeAt(i)) % 65521;
-    return { title, number: total % 256 };
-  }
+  const factFileOf = AtlasFacts.factFileOf;
 
   function factShardLoaded(item) {
     const { title, number } = factFileOf(item);
@@ -4531,7 +4492,7 @@
     if (!title) return null;
     const existing = factFiles.get(number);
     if (existing) return existing instanceof Promise ? existing : Promise.resolve(existing);
-    const req = fetchJson(`/facts/${number}.json?v=5`)
+    const req = fetchJson(`/facts/${number}.json?v=6`)
       .then((facts) => {
         factFiles.set(number, facts);
         const now = findPlace(state.selectedId);
@@ -4593,24 +4554,16 @@
     return { author: pair[0] || "", license: pair[1] || "", url: PhotoAddress.pageUrl(src) };
   }
 
+  function knownArchitects(item) {
+    const { title, number } = factFileOf(item);
+    if (!title) return null;
+    const file = factFiles.get(number);
+    if (file && !(file instanceof Promise)) return Array.isArray(file._a?.[title]) ? file._a[title] : null;
+    return null;
+  }
+
   function renderFactsHtml(item) {
-    const parts = knownFactLines(item);
-    if (!parts.length) return "";
-    return parts
-      .map((part) => {
-        if (part.startsWith("designed by ")) {
-          const namesStr = part.slice("designed by ".length);
-          const names = namesStr.split(/,\s+|\s+and\s+/).filter(Boolean);
-          const btns = names.map((n) => `<button type="button" class="fact-link" data-fact-kind="architect" data-fact-name="${escapeHtml(n)}" title="Show all landmarks designed by ${escapeHtml(n)}">${escapeHtml(n)}</button>`);
-          const joined = btns.length === 1 ? btns[0] : `${btns.slice(0, -1).join(", ")} and ${btns.at(-1)}`;
-          return `designed by ${joined}`;
-        }
-        if (!/^\d|^up to /i.test(part)) {
-          return `<button type="button" class="fact-link" data-fact-kind="style" data-fact-name="${escapeHtml(part)}" title="Show all landmarks in ${escapeHtml(part)}">${escapeHtml(part)}</button>`;
-        }
-        return escapeHtml(part);
-      })
-      .join(" · ");
+    return AtlasFacts.renderFactsHtml(knownFactLines(item), knownArchitects(item));
   }
 
   function renderDetailCard() {
@@ -4713,14 +4666,14 @@
         ${
           item.replaces
             ? `<div class="detail-row"><strong>Built On Site Of</strong><span>${escapeHtml(item.replaces)}</span>${
-                pred ? `<div><button class="county-jump-btn" data-jump-item="${pred.id}">← Inspect ${escapeHtml(pred.name)}</button></div>` : ""
+                pred ? `<div><button class="county-jump-btn" data-jump-item="${escapeHtml(pred.id)}">← Inspect ${escapeHtml(pred.name)}</button></div>` : ""
               }</div>`
             : ""
         }
         ${
           item.replacedBy
             ? `<div class="detail-row"><strong>Replaced By</strong><span>${escapeHtml(item.replacedBy)}</span>${
-                succ ? `<div><button class="county-jump-btn" data-jump-item="${succ.id}">Inspect ${escapeHtml(succ.name)} →</button></div>` : ""
+                succ ? `<div><button class="county-jump-btn" data-jump-item="${escapeHtml(succ.id)}">Inspect ${escapeHtml(succ.name)} →</button></div>` : ""
               }</div>`
             : ""
         }
@@ -5634,7 +5587,7 @@
       <div class="collections-list">${groups
         .map((group) => `<h3>${escapeHtml(group)}</h3><div class="collections-grid">${[...collections.values()]
           .filter((one) => one.group === group)
-          .map((one) => `<button type="button" class="collection-card${one.slug === collectionSlug() ? " active" : ""}" data-slug="${one.slug}" title="${escapeHtml(one.text)}">
+          .map((one) => `<button type="button" class="collection-card${one.slug === collectionSlug() ? " active" : ""}" data-slug="${escapeHtml(one.slug)}" title="${escapeHtml(one.text)}">
             <span class="collection-photo"><img src="${escapeHtml(PhotoAddress.expand(one.cover))}" alt="" loading="lazy" /></span>
             <b>${escapeHtml(one.name)}</b><small>${one.places.length} places</small></button>`)
           .join("")}</div>`)
@@ -6115,9 +6068,14 @@
       state.filter = "all";
       state.placeGroup = "all";
       state.eraFilter = "all";
+      state.factFilter = null;
       state.selectedId = null;
       state.search = "";
       searchInput.value = "";
+      syncFactFilterUI();
+    } else if (atlas === "vegas" && state.factFilter) {
+      state.factFilter = null;
+      syncFactFilterUI();
     }
 
     state.meta = meta;
@@ -6245,13 +6203,7 @@
     }
   }
 
-  function escapeHtml(str) {
-    return String(str ?? "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
+  const escapeHtml = AtlasFacts.escapeHtml;
 
   /* ---------------- EVENT LISTENERS ---------------- */
 
@@ -6663,12 +6615,14 @@
     state.filter = "all";
     state.placeGroup = "all";
     state.eraFilter = "all";
+    state.factFilter = null;
     if (state.rankMode !== "all") state.rankMode = "auto";
     state.timeMachine = false;
     state.sliderPos = 1000;
     state.year = posToYear(1000);
     renderFilterPills();
     syncToolbarFromState();
+    syncFactFilterUI();
     if (state.atlas !== targetAtlas) {
       await switchAtlas(targetAtlas, targetSlug, false, opts);
     } else if (!state.region || state.region.slug !== targetSlug) {
@@ -7750,42 +7704,25 @@
     return { official: !already, saved: results[dateStr], streak: daily.streak || 1, bestStreak: daily.bestStreak || 1 };
   }
 
-  function seededRandom(str) {
-    let h = 2166136261;
-    for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
-    return () => {
-      h += 0x6d2b79f5;
-      let t = Math.imul(h ^ (h >>> 15), 1 | h);
-      t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-  }
-
-  function pickDailyQuestions(items, dateStr) {
-    const rng = seededRandom(`picture-atlas-daily-${dateStr}`);
-    const list = [...items];
-    for (let i = list.length - 1; i > 0; i--) {
-      const j = Math.floor(rng() * (i + 1));
-      [list[i], list[j]] = [list[j], list[i]];
-    }
-    // Prefer distinct continents so every Daily Challenge tours the globe
-    const picked = [];
-    const seenCont = new Set();
-    for (const item of list) {
-      if (picked.length >= DAILY_ROUNDS) break;
-      if (item.continent && !seenCont.has(item.continent)) {
-        seenCont.add(item.continent);
-        picked.push(item);
-      }
-    }
-    for (const item of list) {
-      if (picked.length >= DAILY_ROUNDS) break;
-      if (!picked.includes(item)) picked.push(item);
-    }
-    return picked;
-  }
-
-  const quizScoreKey = (set, mode) => (mode === "endless" ? `${set}|endless` : set);
+  const {
+    kmBetween,
+    polygonsOf,
+    areaKm2,
+    nearestOnOutline,
+    pickDailyQuestions: _pickDailyQuestions,
+    pickQuestions: _pickQuestions,
+    quizScoreKey,
+    quizRank,
+    endlessRank,
+    difficultyLabel,
+    endlessBankKm,
+    endlessSafeKm,
+    sortPoolByDifficulty,
+    pickNextAdaptive,
+    quizPipsHtml,
+  } = QuizLogic;
+  const pickDailyQuestions = (items, dateStr) => _pickDailyQuestions(items, dateStr, DAILY_ROUNDS);
+  const pickQuestions = (items) => _pickQuestions(items, QUIZ_QUESTIONS);
 
   function loadPhotoQuizIds() {
     photoQuizPromise ||= fetchJson(PHOTO_QUIZ_URL).catch(() => {
@@ -7862,60 +7799,6 @@
     return `${kind === "capitals" ? "Capitals" : "Countries"} of ${area}`;
   }
 
-  function quizRank(points, maxPoints) {
-    const pct = maxPoints ? (points / maxPoints) * 100 : 0;
-    if (pct >= 94) return "Master Cartographer";
-    if (pct >= 84) return "World Explorer";
-    if (pct >= 70) return "Seasoned Navigator";
-    if (pct >= 52) return "Curious Traveler";
-    if (pct >= 32) return "Armchair Wanderer";
-    return "First-Time Voyager";
-  }
-
-  function endlessRank(survived, cleared) {
-    if (cleared) return "Map Conqueror";
-    if (survived >= 24) return "Endless Legend";
-    if (survived >= 16) return "Master Cartographer";
-    if (survived >= 10) return "World Explorer";
-    if (survived >= 6) return "Seasoned Navigator";
-    if (survived >= 3) return "Curious Traveler";
-    return "First-Time Voyager";
-  }
-
-  function difficultyLabel(d) {
-    return d < 0.28 ? "Easy" : d < 0.56 ? "Medium" : d < 0.8 ? "Hard" : "Expert";
-  }
-
-  function endlessBankKm(scaleKm, slug, set) {
-    if (slug === "all-world" || set === "favorites" || set === "photo-favorites" || set === "photo:world:all-world") return 10000;
-    return Math.max(500, Math.round((scaleKm * 12) / 500) * 500);
-  }
-
-  function endlessSafeKm(scaleKm, bankStart) {
-    return bankStart >= 10000 ? 250 : Math.max(25, Math.round(scaleKm * 0.25));
-  }
-
-  function sortPoolByDifficulty(items) {
-    return [...items].sort((a, b) => {
-      if (a.notability != null && b.notability != null && a.notability !== b.notability) return b.notability - a.notability;
-      if (a.level != null && b.level != null && a.level !== b.level) return a.level - b.level;
-      if (a.km2 != null && b.km2 != null && a.km2 !== b.km2) return b.km2 - a.km2;
-      return 0;
-    });
-  }
-
-  function pickNextAdaptive(run) {
-    const remaining = run.pool.filter((item) => !run.used.has(item.name));
-    if (!remaining.length) return null;
-    const center = Math.round(run.difficulty * (remaining.length - 1));
-    const spread = Math.max(2, Math.round(remaining.length * 0.18));
-    const lo = Math.max(0, center - spread);
-    const hi = Math.min(remaining.length - 1, center + spread);
-    const pick = remaining[lo + Math.floor(Math.random() * (hi - lo + 1))];
-    run.used.add(pick.name);
-    return pick;
-  }
-
   const ADJECTIVE = {
     australia: "Australian", brazil: "Brazilian", canada: "Canadian", china: "Chinese", france: "French",
     germany: "German", india: "Indian", indonesia: "Indonesian", iran: "Iranian", italy: "Italian",
@@ -7968,17 +7851,6 @@
     return `${lead}${detail}`;
   }
 
-  function quizPipClass(pts) {
-    return pts >= 90 ? "is-gold" : pts >= 60 ? "is-good" : pts >= 25 ? "is-ok" : "is-miss";
-  }
-
-  function quizPipsHtml(answers, total, activeIdx) {
-    return `<div class="quiz-pips" aria-hidden="true">${Array.from({ length: total }, (_, i) => {
-      const cls = i < answers.length ? quizPipClass(answers[i].points) : i === activeIdx ? "is-now" : "";
-      return `<span class="quiz-pip ${cls}"></span>`;
-    }).join("")}</div>`;
-  }
-
   function quizShareText(run) {
     if (run.mode === "daily") {
       const emojis = run.answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
@@ -8029,65 +7901,6 @@
       throw e;
     });
     return capitalsPromise;
-  }
-
-  const EARTH_KM = 6371;
-  const rad = (deg) => (deg * Math.PI) / 180;
-
-  function kmBetween([lng1, lat1], [lng2, lat2]) {
-    const a = Math.sin(rad(lat2 - lat1) / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(rad(lng2 - lng1) / 2) ** 2;
-    return 2 * EARTH_KM * Math.asin(Math.min(1, Math.sqrt(a)));
-  }
-
-  const polygonsOf = ({ geometry: { type, coordinates } }) => (type === "Polygon" ? [coordinates] : coordinates);
-
-  function areaKm2(feature) {
-    const ringArea = (ring) => {
-      let sum = 0;
-      for (let i = 1; i < ring.length; i++) {
-        sum += rad(ring[i][0] - ring[i - 1][0]) * (2 + Math.sin(rad(ring[i][1])) + Math.sin(rad(ring[i - 1][1])));
-      }
-      return Math.abs(sum / 2) * EARTH_KM ** 2;
-    };
-    return polygonsOf(feature).reduce((sum, [outer, ...holes]) => sum + ringArea(outer) - holes.reduce((s, h) => s + ringArea(h), 0), 0);
-  }
-
-  // Point of the outline nearest to a position. Long straight borders are measured every half degree.
-  function nearestOnOutline(feature, from) {
-    let point = null;
-    let km = Infinity;
-    polygonsOf(feature).flat().forEach((ring) => {
-      for (let i = 1; i < ring.length; i++) {
-        const [ax, ay] = ring[i - 1];
-        const [bx, by] = ring[i];
-        const steps = Math.max(1, Math.ceil(Math.max(Math.abs(bx - ax), Math.abs(by - ay)) * 2));
-        for (let n = 1; n <= steps; n++) {
-          const at = [ax + ((bx - ax) * n) / steps, ay + ((by - ay) * n) / steps];
-          const away = kmBetween(from, at);
-          if (away < km) [point, km] = [at, away];
-        }
-      }
-    });
-    return { point, km };
-  }
-
-  function shuffled(items) {
-    const list = [...items];
-    for (let i = list.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [list[i], list[j]] = [list[j], list[i]];
-    }
-    return list;
-  }
-
-  // From easy to hard where the items have a level: one question from each of ten groups, which get larger as they
-  // get harder, so that the obscure ones come near the end. Else at random
-  function pickQuestions(items) {
-    const list = shuffled(items);
-    if (!items[0]?.level || items.length <= QUIZ_QUESTIONS) return list.sort((a, b) => a.level - b.level || 0).slice(0, QUIZ_QUESTIONS);
-    list.sort((a, b) => a.level - b.level);
-    const from = (part) => Math.max(part, Math.round((part / QUIZ_QUESTIONS) ** 1.5 * list.length));
-    return Array.from({ length: QUIZ_QUESTIONS }, (_, part) => list[from(part) + Math.floor(Math.random() * (from(part + 1) - from(part)))]);
   }
 
   // Everything that can be asked, and how many km off costs about two thirds of the points
@@ -8228,7 +8041,7 @@
         kind === "capitals" ? loadCapitals() : null,
         kind === "view" ? null : goTo(atlas, slug),
         ensureAtlasBordersLoaded(atlas, true),
-        kind === "photo" ? photoFile : null,
+        kind === "photo" ? fetchStoredPhotos(atlas, slug) : null,
         kind === "photo" ? loadPhotoQuizIds() : null,
       ]);
     } catch (e) {
@@ -8270,6 +8083,11 @@
       run.places = resolvedPlaces;
     }
     const { items, scaleKm } = resolvedPlaces ? { items: resolvedPlaces, scaleKm: 0 } : quizPool(kind, slug, borders, capitals);
+    if (!items.length) {
+      stopQuiz();
+      showLoadError(new Error("Quiz data not loaded"), () => startQuiz(set, mode));
+      return;
+    }
     const bounds = kind === "photo" ? quizBounds(items, slug) : resolvedPlaces ? placeBounds(items) : quizBounds(items, slug);
     const heightKm = 111 * (bounds[1][1] - bounds[0][1]);
     const finalScale = Math.max(scaleKm, heightKm / (resolvedPlaces ? 8 : 10));
@@ -8664,7 +8482,7 @@
             <div class="quiz-daily-head"><strong>${escapeHtml(dayLabel)} · 5 world landmarks</strong>${dStreak ? `<span class="quiz-streak">🔥 ${dStreak}-day streak</span>` : ""}</div>
             ${
               done
-                ? `<span class="quiz-best-note">Completed today: <b>${done.points} / ${done.total * 100}</b> (${done.exact}/${done.total} exact) · ${done.emojis}</span>
+                ? `<span class="quiz-best-note">Completed today: <b>${escapeHtml(done.points)} / ${escapeHtml(Number(done.total) * 100)}</b> (${escapeHtml(done.exact)}/${escapeHtml(done.total)} exact) · ${escapeHtml(done.emojis)}</span>
                    <div class="quiz-row">${button("start", "Replay for practice", false)}${button("copy-daily", "Copy today's score")}</div>`
                 : `<span class="quiz-best-note">Everyone gets the same 5 iconic photos today. Click any photo to enlarge.</span>
                    <div class="quiz-row">${button("start", "Play today's 5")}</div>`
@@ -8674,8 +8492,8 @@
         const savedScore = readQuizScores()[quizScoreKey(quiz.set, quiz.mode)];
         const bestLine = savedScore
           ? isEndless
-            ? `<span class="quiz-best-note">Personal best: <b>${savedScore.best} ${savedScore.best === 1 ? "round" : "rounds"}</b> · ${savedScore.plays} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
-            : `<span class="quiz-best-note">Personal best: <b>${savedScore.best.toLocaleString("en")}</b> / 1,000 · ${savedScore.plays} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
+            ? `<span class="quiz-best-note">Personal best: <b>${escapeHtml(savedScore.best)} ${savedScore.best === 1 ? "round" : "rounds"}</b> · ${escapeHtml(savedScore.plays)} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
+            : `<span class="quiz-best-note">Personal best: <b>${escapeHtml(Number(savedScore.best).toLocaleString("en"))}</b> / 1,000 · ${escapeHtml(savedScore.plays)} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
           : isEndless
           ? `<span class="quiz-best-note">10,000 km bank on World (max 4,500 km loss/miss). Refill +1,500 km & +1 Skip every 5 rounds.</span>`
           : "";
@@ -8683,7 +8501,7 @@
           ${modeTabs}
           <div class="quiz-row"><select id="quizSet" class="county-select" aria-label="Quiz subject">${quizSetOptions()}</select>${button("start", "Start")}</div>
           ${bestLine}
-          ${quiz.note ? `<span role="status">${quiz.note}</span>` : ""}`;
+          ${quiz.note ? `<span role="status">${escapeHtml(quiz.note)}</span>` : ""}`;
       }
     } else if (phase === "loading") {
       html = "<strong>Loading…</strong>";
@@ -9075,7 +8893,7 @@
         const selectedCls = item.id === state.selectedId ? "selected" : "";
         const sub = numberOf(item) || [spansRegions() && item.regionName, item.yearDisplay].filter(Boolean).join(" · ");
         return `
-          <button type="button" class="thumb-card ${selectedCls}" data-id="${item.id}" role="listitem" title="${escapeHtml(item.name)}">
+          <button type="button" class="thumb-card ${selectedCls}" data-id="${escapeHtml(item.id)}" role="listitem" title="${escapeHtml(item.name)}">
             ${thumbImageHtml(item, state.sortMode === "rank" && !follows ? item._displayRank : null)}
             <div class="thumb-body">
               <span class="thumb-title">${escapeHtml(item.name)}</span>
@@ -9414,6 +9232,9 @@
     });
   }
   loadToday();
+  if (link?.factFilter && state.atlas !== "vegas") {
+    firstLoad.then(() => state.region && applyFactFilter(link.factFilter.kind, link.factFilter.name));
+  }
   if (link?.quizSetup) {
     firstLoad.then(() => state.region && !quiz && openQuizSetup("daily"));
   } else if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {

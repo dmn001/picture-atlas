@@ -481,6 +481,8 @@ def api_world_borders_light():
 
 @app.route("/api/atlas/<atlas>/borders")
 def api_atlas_borders(atlas):
+    if atlas not in ATLAS_CONFIG:
+        return jsonify({"error": "Unknown atlas"}), 404
     if atlas == "vegas":
         return jsonify({"type": "FeatureCollection", "features": []})
     path = DATA_DIR / "uk" / "uk_borders.geojson" if atlas == "uk" else DATA_DIR / atlas / "borders.geojson"
@@ -563,28 +565,17 @@ def api_atlas_dated(atlas, slug):
     return jsonify({"fields": fields, "places": rows, "photos": [photo_of(row[link]) for row in rows]})
 
 
-@app.route("/api/atlas/<atlas>/photos/<slug>")
-def api_atlas_photos(atlas, slug):
-    """Photo addresses of the places in a region, apart from the places so that these load first"""
-    response = api_atlas_region(atlas, slug)
-    if isinstance(response, tuple):
-        return response
-    photos = {lm["id"]: photo_of(lm.get("wikipediaUrl")) for lm in response.get_json()["landmarks"]}
-    return jsonify({place: photo for place, photo in photos.items() if photo is not None})
-
-
-@app.route("/api/atlas/<atlas>/region/<slug>")
-def api_atlas_region(atlas, slug):
+def _build_atlas_region(atlas, slug):
     if atlas not in ATLAS_CONFIG:
-        return jsonify({"error": "Unknown atlas"}), 404
+        return None, (jsonify({"error": "Unknown atlas"}), 404)
     if atlas == "vegas":
-        return jsonify(load_vegas_region())
+        return load_vegas_region(), None
 
     cfg = ATLAS_CONFIG[atlas]
     if slug == cfg["allSlug"]:
         items = load_all_landmarks(atlas)
         full_count = sum(r["count"] for r in get_index_list(atlas))
-        return jsonify({
+        return {
             "atlas": atlas,
             "slug": slug,
             "name": cfg["title"],
@@ -596,7 +587,7 @@ def api_atlas_region(atlas, slug):
             "eras": cfg["eras"],
             "landmarks": items,
             "total": len(items),
-        })
+        }, None
 
     if slug.startswith("group-"):
         target_slug = slug[len("group-"):]
@@ -604,7 +595,7 @@ def api_atlas_region(atlas, slug):
         if matched_group:
             items = [x for x in load_all_landmarks(atlas) if x["groupName"] == matched_group]
             full_count = sum(r["count"] for r in get_index_list(atlas) if r.get("nation") == matched_group)
-            return jsonify({
+            return {
                 "atlas": atlas,
                 "slug": slug,
                 "name": matched_group,
@@ -616,12 +607,12 @@ def api_atlas_region(atlas, slug):
                 "eras": cfg["eras"],
                 "landmarks": items,
                 "total": len(items),
-            })
+            }, None
 
     safe_slug = "".join(ch for ch in slug.lower() if ch.isalnum() or ch in ("-", "_"))
     path = get_regions_dir(atlas) / f"{safe_slug}.json"
     if not path.exists():
-        return jsonify({"error": "Region not found"}), 404
+        return None, (jsonify({"error": "Region not found"}), 404)
     doc = json.loads(path.read_text(encoding="utf-8"))
     for lm in doc["landmarks"]:
         lm["regionSlug"] = doc["slug"]
@@ -635,7 +626,7 @@ def api_atlas_region(atlas, slug):
         doc.get("tagline", ""),
         flags=re.IGNORECASE,
     )
-    return jsonify({
+    return {
         "atlas": atlas,
         "slug": doc["slug"],
         "name": doc["name"],
@@ -647,10 +638,28 @@ def api_atlas_region(atlas, slug):
         "eras": doc.get("eras", cfg["eras"]),
         "landmarks": doc["landmarks"],
         "total": len(doc["landmarks"]),
-    })
+    }, None
+
+
+@app.route("/api/atlas/<atlas>/photos/<slug>")
+def api_atlas_photos(atlas, slug):
+    """Photo addresses of the places in a region, apart from the places so that these load first"""
+    region, err = _build_atlas_region(atlas, slug)
+    if err is not None:
+        return err
+    photos = {lm["id"]: photo_of(lm.get("wikipediaUrl")) for lm in region["landmarks"]}
+    return jsonify({place: photo for place, photo in photos.items() if photo is not None})
+
+
+@app.route("/api/atlas/<atlas>/region/<slug>")
+def api_atlas_region(atlas, slug):
+    region, err = _build_atlas_region(atlas, slug)
+    if err is not None:
+        return err
+    return jsonify(region)
 
 
 if __name__ == "__main__":
     port = int(os.environ.get("PORT", 5000))
-    debug = os.environ.get("FLASK_DEBUG", "1") == "1"
+    debug = os.environ.get("FLASK_DEBUG", "0") == "1"
     app.run(host="127.0.0.1", port=port, debug=debug)

@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from scripts.collect_place_pages import WIKIPEDIA, Asker, by_title, shorten  # noqa: E402
+from scripts.common import write_countries_json, write_regions_json  # noqa: E402
 
 COUNTRIES_FILE = ROOT / "static" / "countries.json"
 REGIONS_FILE = ROOT / "static" / "regions.json"
@@ -86,8 +87,8 @@ def main() -> None:
         if text := fetched.get(article):
             entry["intro"] = text
 
-    COUNTRIES_FILE.write_text(json.dumps(countries, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
-    REGIONS_FILE.write_text(json.dumps(regions, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
+    write_countries_json(COUNTRIES_FILE, countries)
+    write_regions_json(REGIONS_FILE, regions)
     c_ok = sum(bool(v.get("intro")) for v in countries.values())
     r_ok = sum(bool(v.get("intro")) for m in regions.values() for v in m.values())
     print(

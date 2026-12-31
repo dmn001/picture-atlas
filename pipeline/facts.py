@@ -117,7 +117,10 @@ def shards() -> list[dict]:
     files = defaultdict(dict)
     for title, fact in load_facts().items():
         if words := lines(fact):
-            files[shard(title)][title] = words
+            bucket = files[shard(title)]
+            bucket[title] = words
+            if (architects := fact.get("architects")) and any(w.startswith("designed by ") for w in words):
+                bucket.setdefault("_a", {})[title] = architects
     for title, text in load_intros().items():
         if text:
             files[shard(title)].setdefault("_t", {})[title] = text

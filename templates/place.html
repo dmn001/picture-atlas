@@ -7,7 +7,14 @@
     // this, and find the photo and name of the place below
     (() => {
       const map = location.search.match(/[?&]map=(.+)/)?.[1];
-      if (map) location.replace(`/#${/%2F/i.test(map) ? decodeURIComponent(map) : map}`);
+      if (!map) return;
+      let target = map;
+      if (/%2F/i.test(map)) {
+        try {
+          target = decodeURIComponent(map);
+        } catch (_) {}
+      }
+      location.replace(`/#${target}`);
     })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />

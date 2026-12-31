@@ -10,8 +10,8 @@
      place  id of the open place; tile is where to find it if it is one of the lesser places
      history  1 while Play history is open. How far it is stays out: whoever gets the link sees it from the start
      map    topo or satellite
-     kind, type, era, top, sort, view, year, q   the group, category, era, highlight, order, "current view
-            only", Time Machine year and search text */
+     kind, type, era, top, sort, view, year, q, style, architect   the group, category, era, highlight, order,
+            "current view only", Time Machine year, search text, and architectural style or architect filter */
 (() => {
   const MAP_NAMES = { road: "topo", satellite: "satellite" };
   // Setting -> its name in the address, and its default
@@ -59,6 +59,8 @@
     if (view.viewOnly) add("view", 1);
     if (typeof view.year === "number") add("year", view.year);
     if (view.search) add("q", encode(view.search));
+    if (view.factFilter?.kind === "style" && view.factFilter?.name) add("style", encode(view.factFilter.name));
+    else if (view.factFilter?.kind === "architect" && view.factFilter?.name) add("architect", encode(view.factFilter.name));
     return `#${view.atlas}${view.regionSlug ? `/${view.regionSlug}` : ""}${params.length ? `?${params.join("&")}` : ""}`;
   }
 
@@ -104,6 +106,8 @@
     }
     const camera = quizSet ? null : parseCamera(params.get("at"));
     const year = /^-?\d{1,5}$/.test(params.get("year") || "") ? Number(params.get("year")) : null;
+    const style = params.get("style");
+    const architect = params.get("architect");
     const view = {
       atlas,
       regionSlug,
@@ -119,6 +123,7 @@
       timeMachine: year !== null,
       sliderPos: 1000, // set from the year once the atlas is known
       search: params.get("q") || "",
+      factFilter: style ? { kind: "style", name: style } : architect ? { kind: "architect", name: architect } : null,
     };
     Object.entries(FILTERS).forEach(([key, [name, normal]]) => {
       view[key] = params.get(name) || normal;

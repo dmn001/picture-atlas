@@ -430,9 +430,10 @@ class PlacePages:
             else:
                 cards.append(f'<li><a href="{html.escape(map_link(place))}"><span><b>{html.escape(place["name"])}</b><small>{html.escape(note)}</small></span></a></li>')
         rows = "\n        ".join(cards)
+        cover_image = photo_url(self.pages[self.by_id[one["coverId"]]], PHOTO_WIDTHS[0]) or f"{SITE}/preview.jpg?v=3"
         return self.fill(self.list_template, {
             "title": html.escape(one["name"]), "description": html.escape(one["text"]), "address": f"{SITE}/collection/{slug}",
-            "image": html.escape(photo_url(self.pages[self.by_id[one["coverId"]]], PHOTO_WIDTHS[0])), "map": f"/#world?kind=c-{slug}",
+            "image": html.escape(cover_image), "map": f"/#world?kind=c-{slug}",
             "before": "", "after": "",
             "lists": f'<section>\n      <ul class="cards">\n        {rows}\n      </ul>\n    </section>',
         })
@@ -441,8 +442,9 @@ class PlacePages:
         groups = defaultdict(list)
         for one in self.collections:
             photo = photo_url(self.pages[self.by_id[one["coverId"]]], PHOTO_WIDTHS[1])
+            img = f'<img src="{html.escape(photo)}" alt="" loading="lazy" />' if photo else ""
             groups[one["group"]].append(
-                f'<li><a href="/collection/{one["slug"]}"><img src="{html.escape(photo)}" alt="" loading="lazy" /><span><b>{html.escape(one["name"])}</b><small>{len(one["places"])} places</small></span></a></li>'
+                f'<li><a href="/collection/{one["slug"]}">{img}<span><b>{html.escape(one["name"])}</b><small>{len(one["places"])} places</small></span></a></li>'
             )
         lists = "\n    ".join(f'<section>\n      <h2>{html.escape(name)}</h2>\n      <ul class="cards">\n        ' + "\n        ".join(cards) + "\n      </ul>\n    </section>" for name, cards in groups.items())
         return self.fill(self.list_template, {

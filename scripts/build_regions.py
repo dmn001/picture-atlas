@@ -3,8 +3,8 @@ from Wikipedia and Wikidata (CC0).
 
 For every region of the 17 split countries (US states, UK counties, Canadian provinces, French
 regions, German states, etc.): its name, Wikipedia article, flag (or coat of arms), capital,
-population with its year, and area. The introduction is not stored: the app asks Wikipedia for it,
-just like for countries and landmarks.
+population with its year, and area. Cached `intro` texts written by scripts/build_area_intros.py
+are preserved when re-running this script.
 
     python scripts/build_regions.py [--dry-run]
 """
@@ -12,18 +12,18 @@ just like for countries and landmarks.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
-import re
+import sys
 import time
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from scripts.common import ask, best, commons_path, entities, preserve_intros, value, write_regions_json, year  # noqa: E402
+
 DATA_DIR = ROOT / "data"
 OUT = ROOT / "static" / "regions.json"
-AGENT = "PictureAtlas/1.0 (https://pictureatlas.org)"
 
 # Expected Wikidata country QIDs (P17) for validation
 COUNTRY_QIDS = {
@@ -191,22 +191,6 @@ def guess_article(atlas: str, slug: str, name: str) -> str:
     return name
 
 
-def ask(host: str, **query) -> dict:
-    url = f"https://{host}/w/api.php?format=json&maxlag=5&{urllib.parse.urlencode(query)}"
-    for wait in (2, 5, 10, None):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=60) as answer:
-                doc = json.loads(answer.read())
-            if "error" not in doc:
-                return doc
-            problem = doc["error"].get("info")
-        except OSError as error:
-            problem = error
-        if wait is None:
-            raise SystemExit(f"Nothing written: {host} does not answer: {problem}")
-        time.sleep(wait)
-
-
 def resolve_wiki(titles: list[str]) -> dict[str, tuple[str, str | None, bool]]:
     """Map requested title -> (canonical enwiki title, Wikidata QID, is_disambiguation)."""
     found: dict[str, tuple[str, str | None, bool]] = {}
@@ -237,48 +221,6 @@ def resolve_wiki(titles: list[str]) -> dict[str, tuple[str, str | None, bool]]:
                 found[req] = (cur, pages[cur][0], pages[cur][1])
         time.sleep(0.35)
     return found
-
-
-def entities(ids: list[str], props: str) -> dict:
-    found = {}
-    ids = sorted(set(ids))
-    for i in range(0, len(ids), 50):
-        found |= ask(
-            "www.wikidata.org",
-            action="wbgetentities",
-            ids="|".join(ids[i : i + 50]),
-            props=props,
-            languages="en",
-            sitefilter="enwiki",
-        )["entities"]
-        time.sleep(0.25)
-    return found
-
-
-def best(claims: dict, prop: str) -> list:
-    rows = [
-        c
-        for c in claims.get(prop, [])
-        if c["rank"] != "deprecated"
-        and "P582" not in c.get("qualifiers", {})
-        and c["mainsnak"].get("datavalue")
-    ]
-    return [c for c in rows if c["rank"] == "preferred"] or rows
-
-
-def value(claim: dict):
-    return claim["mainsnak"]["datavalue"]["value"]
-
-
-def year(claim: dict) -> int:
-    times = claim.get("qualifiers", {}).get("P585", [])
-    return int(times[0]["datavalue"]["value"]["time"][1:5]) if times and times[0].get("datavalue") else 0
-
-
-def commons_path(name: str) -> str:
-    name = name.replace(" ", "_")
-    sum_ = hashlib.md5(name.encode()).hexdigest()
-    return f"{sum_[:2]}/{urllib.parse.quote(name)}"
 
 
 def load_all_regions() -> list[tuple[str, dict]]:
@@ -388,15 +330,9 @@ def main() -> None:
         print("Dry run: nothing written")
         return
 
-    parts = []
-    for atlas, reg_map in out.items():
-        inner = ",\n".join(
-            f"  {json.dumps(slug)}: {json.dumps(row, ensure_ascii=False, separators=(',', ':'))}"
-            for slug, row in reg_map.items()
-        )
-        parts.append(f"{json.dumps(atlas)}: {{\n{inner}\n}}")
-    args.out.write_text("{\n" + ",\n".join(parts) + "\n}\n", encoding="utf-8", newline="\n")
-    print(f"Wrote {args.out} ({args.out.stat().st_size:,} bytes)")
+    preserved = preserve_intros(out, args.out, nested=True)
+    write_regions_json(args.out, out)
+    print(f"Wrote {args.out} ({args.out.stat().st_size:,} bytes; preserved {preserved} cached intros)")
 
 
 if __name__ == "__main__":

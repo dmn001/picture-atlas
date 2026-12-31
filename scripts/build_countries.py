@@ -2,9 +2,9 @@
 population from the World Bank (CC BY 4.0) where it has one.
 
 For each country and territory of the world atlas: its full name, article, flag, capital, population with its year, official
-languages, currency, and a recording of its anthem with maker and licence. The introduction is not stored: the app asks
-Wikipedia for it, as for places. Numbers of Wikidata come from Natural Earth. What Wikidata has wrong, or what needs a
-word of explanation, is in OWN and STATUS below.
+languages, currency, and a recording of its anthem with maker and licence. Cached `intro` texts written by
+scripts/build_area_intros.py are preserved when re-running this script. Numbers of Wikidata come from Natural Earth. What
+Wikidata has wrong, or what needs a word of explanation, is in OWN and STATUS below.
 
     python scripts/build_countries.py --borders ne_10m_admin_0_countries_lakes.geojson [--dry-run]
 
@@ -14,19 +14,20 @@ It asks Wikidata and Commons for 50 at a time, and takes about a minute.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import html
 import json
 import re
-import time
-import urllib.parse
+import sys
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from scripts.common import AGENT, ask, best, commons_path, entities, preserve_intros, value, write_countries_json, year  # noqa: E402
+
 WORLD_BANK = "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&mrnev=1&per_page=400"
 OUT = ROOT / "static" / "countries.json"
-AGENT = "PictureAtlas/1.0 (https://pictureatlas.pages.dev)"
 FREE = re.compile(r"public domain|^PD|CC0|CC[ -]BY(?:[ -]SA)?[ -]\d|^CC BY|GFDL|free|attribution|copyrighted free use", re.I)
 QIDS = {"gibraltar": "Q1410", "palestine": "Q219060"}  # added by hand, or the region instead of the state in Natural Earth
 
@@ -94,53 +95,6 @@ BELONGS = {  # else "Territory of ..."
     "falkland-is": None, "gibraltar": None, "palestine": None, "siachen-glacier": None,
 }
 NO_FACTS = {"siachen-glacier", "indian-ocean-ter"}  # not one thing on Wikidata
-
-
-def ask(host: str, **query) -> dict:
-    url = f"https://{host}/w/api.php?format=json&maxlag=5&{urllib.parse.urlencode(query)}"
-    for wait in (2, 5, 10, None):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=60) as answer:
-                doc = json.loads(answer.read())
-            if "error" not in doc:
-                return doc
-            problem = doc["error"].get("info")
-        except OSError as error:
-            problem = error
-        if wait is None:
-            raise SystemExit(f"Nothing written: {host} does not answer: {problem}")
-        time.sleep(wait)
-
-
-def entities(ids: list[str], props: str) -> dict:
-    found = {}
-    ids = sorted(set(ids))
-    for i in range(0, len(ids), 50):
-        found |= ask("www.wikidata.org", action="wbgetentities", ids="|".join(ids[i:i + 50]), props=props, languages="en", sitefilter="enwiki")["entities"]
-        time.sleep(0.3)
-    return found
-
-
-def best(claims: dict, prop: str) -> list:
-    """The values that hold now: the preferred ones if there are any, and none that have ended"""
-    rows = [c for c in claims.get(prop, []) if c["rank"] != "deprecated" and "P582" not in c.get("qualifiers", {}) and c["mainsnak"].get("datavalue")]
-    return [c for c in rows if c["rank"] == "preferred"] or rows
-
-
-def value(claim: dict):
-    return claim["mainsnak"]["datavalue"]["value"]
-
-
-def year(claim: dict) -> int:
-    times = claim.get("qualifiers", {}).get("P585", [])
-    return int(times[0]["datavalue"]["value"]["time"][1:5]) if times and times[0].get("datavalue") else 0
-
-
-def commons_path(name: str) -> str:
-    """Where Commons keeps a file: a folder from its checksum, then the name, as in data/photos.json"""
-    name = name.replace(" ", "_")
-    sum_ = hashlib.md5(name.encode()).hexdigest()
-    return f"{sum_[:2]}/{urllib.parse.quote(name)}"
 
 
 def files(names: list[str]) -> dict:
@@ -231,8 +185,9 @@ def main() -> None:
     if args.dry_run:
         print("Dry run: nothing written")
         return
-    text = ",\n".join(f"{json.dumps(slug)}: {json.dumps(row, ensure_ascii=False, separators=(',', ':'))}" for slug, row in rows.items())
-    args.out.write_text("{\n" + text + "\n}\n", encoding="utf-8", newline="\n")
+    preserved = preserve_intros(rows, args.out, nested=False)
+    write_countries_json(args.out, rows)
+    print(f"Wrote {args.out} (preserved {preserved} cached intros)")
 
 
 if __name__ == "__main__":

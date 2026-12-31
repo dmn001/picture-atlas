@@ -10,6 +10,7 @@ import math
 import os
 import re
 import shutil
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -19,11 +20,14 @@ from pathlib import Path
 from build_borders import COUNTRIES_FILE, SOURCE_URL, STATES_FILE, round_geometry
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE_DIR))
+
+from pipeline.export_atlas import point_in_geom, point_in_ring  # noqa: E402
+from scripts.common import AGENT as USER_AGENT  # noqa: E402
+
 DATA_DIR = BASE_DIR / "data"
 UK_SRC = Path(os.environ.get("UK_DATA_SRC", BASE_DIR / "data" / "uk"))
 VEGAS_SRC = Path(os.environ.get("VEGAS_DATA_SRC", BASE_DIR / "data" / "vegas"))
-
-USER_AGENT = "WorldLandmarksAtlas/1.0 (educational)"
 
 WORLD_ERAS = [
     {
@@ -253,28 +257,6 @@ def geom_bbox_and_camera(geom, is_world=False):
         "pitch": 44 if is_world else 48,
         "bearing": 0,
     }
-
-
-def point_in_ring(lng, lat, ring):
-    inside = False
-    n = len(ring)
-    j = n - 1
-    for i in range(n):
-        xi, yi = ring[i][0], ring[i][1]
-        xj, yj = ring[j][0], ring[j][1]
-        if ((yi > lat) != (yj > lat)) and (lng < (xj - xi) * (lat - yi) / (yj - yi + 1e-15) + xi):
-            inside = not inside
-        j = i
-    return inside
-
-
-def point_in_geom(lng, lat, geom):
-    polys = [geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]
-    for poly in polys:
-        if point_in_ring(lng, lat, poly[0]):
-            if not any(point_in_ring(lng, lat, h) for h in poly[1:]):
-                return True
-    return False
 
 
 # Natural Earth files these countries under "Seven seas (open ocean)"

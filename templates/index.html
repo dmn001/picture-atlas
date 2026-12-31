@@ -56,8 +56,14 @@
   <link
     href="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.css"
     rel="stylesheet"
+    integrity="sha384-mnM9NG1099tBMNxdDQNDKIxYcn/fmqQXFJvbT5l1MsrWvzfxBEffceBsw75/cW2R"
+    crossorigin="anonymous"
   />
-  <script src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"></script>
+  <script
+    src="https://unpkg.com/maplibre-gl@5.13.0/dist/maplibre-gl.js"
+    integrity="sha384-Nvz6wITR4vEzcMz/FWUFgkrmKDhnaQbjYxIIbwwbAFha9kWiRhmR4QjJ3zhrlnR8"
+    crossorigin="anonymous"
+  ></script>
 
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=92" />
 </head>
@@ -420,6 +426,9 @@
   <script src="{{ url_for('static', filename='photos.js') }}?v=4"></script>
   <script src="{{ url_for('static', filename='photo-layout.js') }}?v=12"></script>
   <script src="{{ url_for('static', filename='favorites.js') }}?v=6"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=133"></script>
+  <script src="{{ url_for('static', filename='facts.js') }}?v=1"></script>
+  <script src="{{ url_for('static', filename='timeline.js') }}?v=1"></script>
+  <script src="{{ url_for('static', filename='quiz-logic.js') }}?v=1"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=135"></script>
 </body>
 </html>

@@ -193,20 +193,29 @@ def deduplicate_nearby(
     if radius_meters <= 0:
         return candidates
 
-    # Grid cell size in degrees (~radius_meters at equator; check 3x3 neighbor cells)
+    # Grid cell size in degrees (~radius_meters at equator).
+    # Longitude degrees shrink by cos(lat), so expand east-west neighbor search at high latitudes and wrap across +/-180.
     cell_deg = max(radius_meters / 111_000.0, 1e-4)
+    lng_cells = max(1, int(math.floor(360.0 / cell_deg)))
+    lng_cell_deg = 360.0 / lng_cells
     grid: dict[tuple[int, int], list[CuratedLandmark]] = defaultdict(list)
     kept: list[CuratedLandmark] = []
 
     ordered = sorted(candidates, key=lambda x: (-x.score, -x.sitelinks, x.name))
     for item in ordered:
         cx = int(math.floor(item.lat / cell_deg))
-        cy = int(math.floor(item.lng / cell_deg))
+        cy = int(math.floor((item.lng + 180.0) / lng_cell_deg)) % lng_cells
+        cos_lat = math.cos(math.radians(item.lat))
+        if cos_lat < 1e-3:
+            dy_span = lng_cells // 2
+        else:
+            dy_span = min(lng_cells // 2, max(1, int(math.ceil(cell_deg / (lng_cell_deg * cos_lat)))))
         duplicate_of: CuratedLandmark | None = None
 
         for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
-                for existing in grid.get((cx + dx, cy + dy), ()):
+            for dy in range(-dy_span, dy_span + 1):
+                ny = (cy + dy) % lng_cells
+                for existing in grid.get((cx + dx, ny), ()):
                     if haversine_meters(item.lat, item.lng, existing.lat, existing.lng) <= radius_meters:
                         duplicate_of = existing
                         break
