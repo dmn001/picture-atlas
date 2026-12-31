@@ -179,6 +179,7 @@
   let mlMarkers = new Map();
   let navSeq = 0; // bumped on every navigation so a slow, superseded load is dropped
   let lastPointerType = "mouse";
+  let lastPointerMoveAt = 0;
   let hoverTimer = null;
   let pendingHoverId = null;
   let hoverLockUntil = 0;
@@ -2332,21 +2333,33 @@
     mlMap.on("mouseenter", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = "pointer"));
     mlMap.on("mouseleave", "atlas-region-names", () => (mlMap.getCanvas().style.cursor = ""));
 
+    const gpuHoverId = { "atlas-gpu-points": null, "atlas-gpu-labels": null };
     ["atlas-gpu-points", "atlas-gpu-labels"].forEach((layerId) => {
+      const otherLayer = layerId === "atlas-gpu-points" ? "atlas-gpu-labels" : "atlas-gpu-points";
       mlMap.on("mouseenter", layerId, (e) => {
         mlMap.getCanvas().style.cursor = "pointer";
-        if (e.features && e.features.length && e.features[0].properties && e.features[0].properties.id) {
-          previewLandmark(e.features[0].properties.id);
+        const id = e.features?.[0]?.properties?.id;
+        if (id) {
+          gpuHoverId[layerId] = id;
+          previewLandmark(id);
         }
       });
       mlMap.on("mousemove", layerId, (e) => {
-        if (e.features && e.features.length && e.features[0].properties && e.features[0].properties.id) {
-          previewLandmark(e.features[0].properties.id);
+        const id = e.features?.[0]?.properties?.id;
+        if (id) {
+          gpuHoverId[layerId] = id;
+          previewLandmark(id);
         }
       });
       mlMap.on("mouseleave", layerId, () => {
-        mlMap.getCanvas().style.cursor = "";
-        cancelHoverPreview();
+        const leftId = gpuHoverId[layerId];
+        gpuHoverId[layerId] = null;
+        if (gpuHoverId[otherLayer]) {
+          previewLandmark(gpuHoverId[otherLayer]);
+        } else {
+          mlMap.getCanvas().style.cursor = "";
+          if (leftId) cancelHoverPreview(leftId);
+        }
       });
     });
 
@@ -3264,7 +3277,7 @@
       if (hoveredItem) ensureFactShard(hoveredItem);
       previewLandmark(hoveredItem.id);
     });
-      el.addEventListener("mouseleave", cancelHoverPreview);
+      el.addEventListener("mouseleave", () => cancelHoverPreview(itemOf.get(el)?.id));
       el.addEventListener("click", (e) => {
         e.stopPropagation();
         pickOnMap(itemOf.get(el).id);
@@ -3708,12 +3721,13 @@
         [el, group].forEach((both) => both.classList.add("lit"));
         // On top of the other lines. Only once: moving it again while the mouse is on it would lose the click
         if (drawing.lastChild !== group) drawing.appendChild(group);
+        // Only preview on mouseenter if the pointer was actively moving (not when a photo glides under a resting mouse)
+        if (hoveredItem && performance.now() - lastPointerMoveAt < 120) previewLandmark(hoveredItem.id);
       });
-      // Not on mouseenter: that also happens when a photo glides under a mouse that rests
       part.addEventListener("mousemove", () => previewLandmark(itemOf.get(part).id));
       part.addEventListener("mouseleave", () => {
         [el, group].forEach((both) => both.classList.remove("lit"));
-        cancelHoverPreview();
+        cancelHoverPreview(itemOf.get(part)?.id);
       });
       part.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -3795,7 +3809,7 @@
       if (hoveredItem) ensureFactShard(hoveredItem);
       previewLandmark(hoveredItem.id);
     });
-    el.addEventListener("mouseleave", cancelHoverPreview);
+    el.addEventListener("mouseleave", () => cancelHoverPreview(itemOf.get(el)?.id));
     el.addEventListener("click", (e) => {
       e.stopPropagation();
       pickOnMap(itemOf.get(el).id);
@@ -4035,7 +4049,7 @@
 
     landmarkListEl.querySelectorAll(".landmark-item").forEach((el) => {
       el.addEventListener("mouseenter", () => previewLandmark(el.dataset.id));
-      el.addEventListener("mouseleave", cancelHoverPreview);
+      el.addEventListener("mouseleave", () => cancelHoverPreview(el.dataset.id));
       el.addEventListener("click", () => pickFromList(el.dataset.id));
       el.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
@@ -5826,7 +5840,8 @@
     applyHoverLockPin(id);
   }
 
-  function cancelHoverPreview() {
+  function cancelHoverPreview(onlyId = null) {
+    if (onlyId && pendingHoverId !== onlyId) return;
     if (hoverTimer) {
       clearTimeout(hoverTimer);
       hoverTimer = null;
@@ -8907,7 +8922,7 @@
     thumbObserver = observeThumbs(thumbObserver, thumbStripEl, ".thumb-card", slice, "0px 240px");
     thumbStripEl.querySelectorAll(".thumb-card").forEach((card) => {
       card.addEventListener("mouseenter", () => previewLandmark(card.dataset.id));
-      card.addEventListener("mouseleave", cancelHoverPreview);
+      card.addEventListener("mouseleave", () => cancelHoverPreview(card.dataset.id));
       card.addEventListener("click", () => {
         stripHeld = true;
         selectLandmark(card.dataset.id, true);
@@ -9199,6 +9214,13 @@
 
   // Anything stacked above the dock (card, hint, attribution) is positioned from its real height
   document.addEventListener("pointerdown", (e) => (lastPointerType = e.pointerType), { capture: true });
+  document.addEventListener(
+    "pointermove",
+    (e) => {
+      if (e.pointerType !== "touch") lastPointerMoveAt = performance.now();
+    },
+    { capture: true, passive: true }
+  );
 
   new ResizeObserver(() => {
     bottomDockEl.parentElement.style.setProperty("--dock-h", `${bottomDockEl.offsetHeight}px`);
