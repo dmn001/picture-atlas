@@ -1786,7 +1786,8 @@ body.resizing-dock {
   opacity: 1 !important;
   z-index: 10;
 }
-.photo-pin:hover, .photo-pin.selected { z-index: 40; }
+.photo-pin.selected { z-index: 40; }
+.photo-pin:hover { z-index: 45; }
 .photo-pin-box {
   position: absolute;
   left: var(--x);
@@ -1843,7 +1844,7 @@ body.resizing-dock {
   flex-shrink: 0;
   width: max-content;
   max-width: 310px; /* only the rare very long name wraps */
-  margin-top: 2px;
+  padding-top: 2px;
   color: var(--label-text);
   font-size: 0.75rem;
   font-weight: 600;

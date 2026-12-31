@@ -180,7 +180,10 @@
   let navSeq = 0; // bumped on every navigation so a slow, superseded load is dropped
   let lastPointerType = "mouse";
   let lastPointerMoveAt = 0;
+  let lastClientX = NaN;
+  let lastClientY = NaN;
   let hoverTimer = null;
+  let hoverRecheckTimer = null;
   let pendingHoverId = null;
   let hoverLockUntil = 0;
   let hoverLockId = null;
@@ -2336,7 +2339,9 @@
     const gpuHoverId = { "atlas-gpu-points": null, "atlas-gpu-labels": null };
     ["atlas-gpu-points", "atlas-gpu-labels"].forEach((layerId) => {
       const otherLayer = layerId === "atlas-gpu-points" ? "atlas-gpu-labels" : "atlas-gpu-points";
+      const onCanvas = (e) => !e.originalEvent?.target || e.originalEvent.target === mlMap.getCanvas();
       mlMap.on("mouseenter", layerId, (e) => {
+        if (!onCanvas(e)) return;
         mlMap.getCanvas().style.cursor = "pointer";
         const id = e.features?.[0]?.properties?.id;
         if (id) {
@@ -2345,6 +2350,12 @@
         }
       });
       mlMap.on("mousemove", layerId, (e) => {
+        if (!onCanvas(e)) {
+          const leftId = gpuHoverId[layerId];
+          gpuHoverId[layerId] = null;
+          if (leftId) cancelHoverPreview(leftId);
+          return;
+        }
         const id = e.features?.[0]?.properties?.id;
         if (id) {
           gpuHoverId[layerId] = id;
@@ -3273,10 +3284,11 @@
       const labelEl = el.querySelector(".atlas-pin-label");
       itemOf.set(el, item);
       el.addEventListener("mouseenter", () => {
-      const hoveredItem = itemOf.get(el);
-      if (hoveredItem) ensureFactShard(hoveredItem);
-      previewLandmark(hoveredItem.id);
-    });
+        const hoveredItem = itemOf.get(el);
+        if (hoveredItem) ensureFactShard(hoveredItem);
+        previewLandmark(hoveredItem.id);
+      });
+      el.addEventListener("mousemove", () => previewLandmark(itemOf.get(el)?.id));
       el.addEventListener("mouseleave", () => cancelHoverPreview(itemOf.get(el)?.id));
       el.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -3809,6 +3821,7 @@
       if (hoveredItem) ensureFactShard(hoveredItem);
       previewLandmark(hoveredItem.id);
     });
+    el.addEventListener("mousemove", () => previewLandmark(itemOf.get(el)?.id));
     el.addEventListener("mouseleave", () => cancelHoverPreview(itemOf.get(el)?.id));
     el.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -5840,13 +5853,45 @@
     applyHoverLockPin(id);
   }
 
+  function checkHoverUnderCursor() {
+    if (!state.hoverCards || tourActive || !HOVER_QUERY.matches || lastPointerType === "touch") return;
+    if (pendingHoverId || !Number.isFinite(lastClientX) || !Number.isFinite(lastClientY)) return;
+    const hit = document.elementFromPoint(lastClientX, lastClientY);
+    if (!hit || hit.closest("#detailCard")) return;
+    const pinEl = hit.closest(".photo-pin, .frame-photo, .atlas-marker, .landmark-item, .thumb-card");
+    if (pinEl) {
+      const id = itemOf.get(pinEl)?.id || pinEl.dataset?.id;
+      if (id && id !== state.selectedId) previewLandmark(id);
+      return;
+    }
+    if (state.usingGpuPoints && mlMap && hit === mlMap.getCanvas()) {
+      const rect = hit.getBoundingClientRect();
+      const layers = ["atlas-gpu-points", "atlas-gpu-labels"].filter((l) => mlMap.getLayer(l));
+      if (!layers.length) return;
+      const feats = mlMap.queryRenderedFeatures([lastClientX - rect.left, lastClientY - rect.top], { layers });
+      const id = feats?.[0]?.properties?.id;
+      if (id && id !== state.selectedId) previewLandmark(id);
+    }
+  }
+
+  function scheduleHoverRecheck(delay = 160) {
+    clearTimeout(hoverRecheckTimer);
+    hoverRecheckTimer = setTimeout(() => {
+      hoverRecheckTimer = null;
+      checkHoverUnderCursor();
+    }, delay);
+  }
+
   function cancelHoverPreview(onlyId = null) {
-    if (onlyId && pendingHoverId !== onlyId) return;
+    if (typeof onlyId === "string" && pendingHoverId !== onlyId) return;
     if (hoverTimer) {
       clearTimeout(hoverTimer);
       hoverTimer = null;
     }
     pendingHoverId = null;
+    if (typeof onlyId === "string" && performance.now() - lastPointerMoveAt < 350) {
+      scheduleHoverRecheck(160);
+    }
   }
 
   function previewLandmark(id) {
@@ -6328,7 +6373,10 @@
     renderAll();
   });
 
-  detailCard.addEventListener("mouseenter", cancelHoverPreview);
+  detailCard.addEventListener("mouseenter", () => {
+    clearTimeout(hoverRecheckTimer);
+    cancelHoverPreview();
+  });
   detailCard.addEventListener("mouseleave", () => clearHoverLock(true));
   closeDetailBtn.addEventListener("click", () => {
     cancelHoverPreview();
@@ -9217,10 +9265,21 @@
   document.addEventListener(
     "pointermove",
     (e) => {
-      if (e.pointerType !== "touch") lastPointerMoveAt = performance.now();
+      if (e.pointerType !== "touch") {
+        lastPointerType = e.pointerType;
+        lastPointerMoveAt = performance.now();
+        lastClientX = e.clientX;
+        lastClientY = e.clientY;
+      }
     },
     { capture: true, passive: true }
   );
+  // If a shrinking photo-pin card finishes animating out from under a stationary cursor, pick up the pin beneath it
+  document.addEventListener("transitionend", (e) => {
+    if (e.propertyName === "transform" && e.target?.matches?.(".photo-pin-card, .frame-photo-card")) {
+      checkHoverUnderCursor();
+    }
+  });
 
   new ResizeObserver(() => {
     bottomDockEl.parentElement.style.setProperty("--dock-h", `${bottomDockEl.offsetHeight}px`);
