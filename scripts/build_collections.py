@@ -60,6 +60,13 @@ ARCHITECTS = [
 STONE_AGE = -2600  # when the first pyramids of Giza were built
 
 
+def kept_trending(path: Path) -> list[dict]:
+    """The Trending collections are made by scripts/build_trends.py, so they are kept as they are"""
+    if not path.exists():
+        return []
+    return [one for one in json.loads(path.read_text(encoding="utf-8")) if one["slug"].startswith("trending-")]
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--raw", type=Path, required=True)
@@ -106,6 +113,7 @@ def main() -> None:
         titles = sorted((title for title in places if title not in leave_out.get(slug, ()) and architect in facts.get(title, {}).get("architects", [])), key=lambda title: -places[title]["notability"])
         add(slug, architect, MAKERS, f"Buildings by {architect}.", titles)
 
+    made = kept_trending(COLLECTIONS_FILE) + made
     lines = ",\n".join(json.dumps(one, ensure_ascii=False, separators=(",", ":")) for one in made)
     COLLECTIONS_FILE.write_text(f"[\n{lines}\n]\n", encoding="utf-8", newline="\n")
     print(f"\n{len(made)} collections, {sum(len(one['places']) for one in made):,} places")

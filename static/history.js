@@ -42,6 +42,7 @@
       updateAddress,
       updateBordersAndOverlays,
     } = ctx;
+    const { kmBetween } = QuizLogic;
 
 
   /* ---------------- PLAY HISTORY ---------------- */

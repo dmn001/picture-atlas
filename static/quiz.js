@@ -1222,6 +1222,9 @@
       start: startQuiz,
       stop: stopQuiz,
       applyToMap: applyQuizToMap,
+      forgetHiddenLayers: () => {
+        quizHiddenLayers = [];
+      },
       drawAnswer: drawQuizAnswer,
       answer: answerQuestion,
       setOptions: quizSetOptions,

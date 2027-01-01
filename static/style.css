@@ -1076,7 +1076,7 @@ html, body {
 /* Favorite places */
 .heart { display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
 .is-favorite .heart { fill: #ef4461; stroke: #ef4461; }
-.favorites-btn, .surprise-btn, .collections-btn, .today-btn:not(.hidden) { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
+.favorites-btn, .surprise-btn, .collections-btn, .trending-btn, .today-btn:not(.hidden) { display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
 .favorites-btn span:empty { display: none; }
 .fullscreen-btn:not(.hidden) { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; min-height: 30px; pointer-events: auto; }
 .app-shell.quiz-on .fullscreen-btn { display: none; }
@@ -1144,7 +1144,7 @@ html, body {
 .favorites-foot p { padding: 0 0 9px; font-size: 0.75rem; }
 .favorites-foot div { display: flex; flex-wrap: wrap; gap: 6px; }
 .favorites-foot .action-btn { flex: 1; padding: 8px 9px; box-shadow: none; }
-.app-shell.quiz-on :is(.favorites-btn, .favorites-panel, .surprise-btn, .today-btn, .collections-btn, .collection-chip), .app-shell.history-on .collection-chip { display: none; }
+.app-shell.quiz-on :is(.favorites-btn, .favorites-panel, .surprise-btn, .today-btn, .collections-btn, .trending-btn, .collection-chip), .app-shell.history-on .collection-chip { display: none; }
 
 /* Collections: a panel with a photo of each, and the name of the one that is on above the map */
 .collections-panel { width: 640px; }
@@ -2489,7 +2489,8 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .map-top-bar .surprise-btn { position: absolute; top: 142px; right: 0; min-width: 40px; }
   .map-top-bar .today-btn { position: absolute; top: 188px; right: 0; min-width: 40px; }
   .map-top-bar .collections-btn { position: absolute; top: 234px; right: 0; min-width: 40px; }
-  .map-top-bar .fullscreen-btn { position: absolute; top: 280px; right: 0; min-width: 40px; }
+  .map-top-bar .trending-btn { position: absolute; top: 280px; right: 0; min-width: 40px; }
+  .map-top-bar .fullscreen-btn { position: absolute; top: 326px; right: 0; min-width: 40px; }
   .collection-chip { top: calc(106px + var(--system-top, 0px)); }
   .map-stage:has(.tour-bar:not(.hidden)) .collection-chip { display: none; }
   .today-card {
@@ -2710,7 +2711,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
   .close-btn, .speak-btn, .heart-btn, .maplibregl-ctrl-group button { width: 44px; height: 44px; }
   .map-trail button { min-height: 40px; padding-inline: 11px; }
   .map-trail .map-trail-more { margin-left: 6px; }
-  .place-groups button, .pill, .rank-pill, .sort-chip, #sortChronoBtn, #sortRankBtn { min-height: 40px; }
+  .place-groups button, .pill, .rank-pill, .sort-chip, #sortChronoBtn, #sortRankBtn, #sortTrendingBtn { min-height: 40px; }
   .detail-head, .country-head { min-height: 68px; padding-right: 64px; }
   .anthem-player input { height: 40px; }
   .app-shell.flat .map-stage { --hud-h: 55px; }
@@ -2730,4 +2731,74 @@ button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible
 
 @media (prefers-reduced-motion: reduce) {
   .app-shell .sidebar, .sidebar-backdrop, .photo-pin-card, .photo-pin-box, .photo-pin-line, .pick-ring span::after, .heart-btn .heart, .history-ring::after { transition: none !important; animation: none !important; }
+}
+
+/* Optional monthly Wikipedia interest sparkline on landmark cards (see static/trends.js) */
+.detail-trends {
+  margin: 10px 0 12px;
+  padding: 8px 10px 6px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-inset);
+}
+.detail-trends-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 4px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+.detail-trends-head b {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.detail-trends-why { margin: -4px 0 12px; font-size: 0.8rem; line-height: 1.45; color: var(--text-muted); }
+.detail-trends-why b { color: var(--text-main); }
+.detail-trends-why a { color: var(--accent); white-space: nowrap; }
+.detail-trends-svg {
+  display: block;
+  width: 100%;
+  height: 64px;
+  overflow: visible;
+}
+.detail-trends-grid {
+  stroke: rgba(var(--tint), 0.09);
+  stroke-width: 1;
+  stroke-dasharray: 2 3;
+}
+.detail-trends-axis {
+  stroke: rgba(var(--tint), 0.18);
+  stroke-width: 1;
+}
+.detail-trends-tick {
+  fill: var(--text-muted);
+  font-size: 9px;
+  font-family: inherit;
+}
+.detail-trends-area {
+  fill: var(--accent-soft);
+}
+.detail-trends-line {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.detail-trends-guide {
+  stroke: rgba(var(--accent-rgb), 0.4);
+  stroke-width: 1;
+  stroke-dasharray: 2 2;
+}
+.detail-trends-peak {
+  fill: var(--accent);
+  stroke: var(--bg-card);
+  stroke-width: 1.5;
+}
+.detail-trends-hit {
+  fill: transparent;
+  cursor: crosshair;
 }

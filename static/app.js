@@ -126,7 +126,7 @@
     dockShown: MOBILE_QUERY.matches ? saved.phoneStrip !== false || saved.timeMachine === true : saved.dockShown === true,
     thumbHeight: typeof saved.thumbHeight === "number" ? Math.max(52, Math.min(240, saved.thumbHeight)) : 84,
     rankMode: VALID_RANK_MODES.includes(saved.rankMode) ? saved.rankMode : "auto",
-    sortMode: saved.sortMode === "chrono" ? "chrono" : "rank",
+    sortMode: ["rank", "chrono", "trending"].includes(saved.sortMode) ? saved.sortMode : "rank",
     regionsBySize: Boolean(saved.regionsBySize), // the list of countries, from the smallest
     viewOnly: Boolean(saved.viewOnly),
     textSize: saved.textSize >= 80 && saved.textSize <= 160 ? saved.textSize : 100, // percent
@@ -716,6 +716,12 @@
     document.querySelectorAll(".sort-chip").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.sort === state.sortMode);
     });
+    const trendingBtn = document.getElementById("trendingBtn");
+    if (trendingBtn) {
+      const on = state.sortMode === "trending";
+      trendingBtn.classList.toggle("is-active", on);
+      trendingBtn.setAttribute("aria-pressed", String(on));
+    }
     update3DButton();
   }
 
@@ -1123,6 +1129,14 @@
     return state.filter === "ruins" ? item.status === "ruined" : item.category === state.filter;
   }
 
+  let trendingLoad = null; // one at a time, so that the page is drawn once when it is there
+  function loadTrending() {
+    trendingLoad ||= AtlasTrends.ensureLoaded().then(() => {
+      trendingLoad = null;
+      if (state.sortMode === "trending" && state.region) renderAll();
+    });
+  }
+
   function getFilteredLandmarks(wholeRegionForMap = false) {
     const query = searchText(state.search);
     const viewIds = state.viewOnly && !wholeRegionForMap ? state.viewIds : null;
@@ -1152,10 +1166,31 @@
     };
     // While the map flies to a region there is no view yet, so list that region
     const flying = state.viewOnly && !state.viewIds && !wholeRegionForMap;
-    const base = (flying ? state.region.landmarks : state.viewOnly || wantsShortList() ? allPlaces() : state.landmarks).filter(matches);
+    let base = (flying ? state.region.landmarks : state.viewOnly || wantsShortList() ? allPlaces() : state.landmarks).filter(matches);
 
-    // Rank by notability (Wikipedia sitelinks)
-    const byRank = [...base].sort((a, b) => (b.notability || 0) - (a.notability || 0) || a.built - b.built);
+    const trendingMode = state.sortMode === "trending" && Boolean(globalThis.AtlasTrends);
+    const spikeMap = new Map();
+    if (trendingMode) {
+      if (!AtlasTrends.isLoaded()) {
+        if (!AtlasTrends.hasFailed()) loadTrending();
+        return [];
+      }
+      base = base.filter((item) => {
+        const sp = AtlasTrends.spikeOf(item);
+        if (sp) spikeMap.set(item.id, sp);
+        return Boolean(sp);
+      });
+    }
+
+    // Rank by spike ratio in Trending mode, otherwise by notability (Wikipedia sitelinks)
+    const byRank = [...base].sort((a, b) => {
+      if (trendingMode) {
+        const sa = spikeMap.get(a.id);
+        const sb = spikeMap.get(b.id);
+        return sb.ratio - sa.ratio || sb.views - sa.views || (b.notability || 0) - (a.notability || 0);
+      }
+      return (b.notability || 0) - (a.notability || 0) || a.built - b.built;
+    });
     const viewRankMap = new Map();
     const unitCounts = new Map();
     const unitRankMap = new Map();
@@ -1183,6 +1218,7 @@
 
     const enriched = result.map((item) => ({
       ...item,
+      _spike: trendingMode ? spikeMap.get(item.id) : null,
       _viewRank: viewRankMap.get(item.id),
       _unitRank: unitRankMap.get(item.id),
       _displayRank: state.rankMode === "top3-unit" ? unitRankMap.get(item.id) : viewRankMap.get(item.id),
@@ -1192,7 +1228,7 @@
     if (collection && state.sortMode === "rank") {
       enriched.sort((a, b) => spotIn(a)[0] - spotIn(b)[0]);
       enriched.forEach((item) => (item._displayRank = collection.ranked ? spotIn(item)[0] + 1 : null));
-    } else if (state.sortMode === "rank") {
+    } else if (state.sortMode === "rank" || trendingMode) {
       enriched.sort((a, b) => a._viewRank - b._viewRank);
     } else {
       const newest = wantsShortList() && state.placeGroup === "new"; // most are of the same two years, so the best known of each goes first
@@ -1200,7 +1236,9 @@
     }
     if (wholeRegionForMap && !state.viewOnly && !wantsShortList()) {
       state.extras.filter(matches).forEach((item) => {
-        enriched.push({ ...item, _viewRank: byRank.length + 1000 - item.notability, _displayRank: null });
+        const spike = trendingMode ? AtlasTrends.spikeOf(item) : null;
+        if (trendingMode && !spike) return;
+        enriched.push({ ...item, _spike: spike, _viewRank: byRank.length + 1000 - item.notability, _displayRank: null });
       });
     }
     return enriched;
@@ -2184,7 +2222,7 @@
       applyGlobe();
       ensureOverlaysOnMap();
       loadDetailedBorders();
-      quizHiddenLayers = []; // a new style starts with all its names
+      quizCtrl?.forgetHiddenLayers(); // a new style starts with all its names
       if (quizRunning()) applyQuizToMap();
       renderMapMarkers(getMapLandmarks());
       schedulePhotoPins();
@@ -4029,6 +4067,28 @@
       document.getElementById("leaveViewBtn").addEventListener("click", () => setViewOnly(false));
       return;
     }
+    if (!visible.length && state.sortMode === "trending") {
+      if (globalThis.AtlasTrends && !AtlasTrends.isLoaded()) {
+        if (!AtlasTrends.hasFailed()) {
+          landmarkListEl.innerHTML = `<div class="empty-state">Loading trending data…</div>`;
+          return;
+        }
+        landmarkListEl.innerHTML = `
+          <div class="empty-state">
+            The trending data could not be loaded.
+            <button id="retryTrendingBtn" class="load-more-btn" type="button">Try again</button>
+          </div>`;
+        document.getElementById("retryTrendingBtn").addEventListener("click", () => setSortMode("trending"));
+        return;
+      }
+      landmarkListEl.innerHTML = `
+        <div class="empty-state">
+          No major recent Wikipedia traffic surges in this area.
+          <button id="leaveTrendingBtn" class="load-more-btn" type="button">Show best-known places</button>
+        </div>`;
+      document.getElementById("leaveTrendingBtn").addEventListener("click", () => setSortMode("rank"));
+      return;
+    }
     if (!visible.length) {
       landmarkListEl.innerHTML = `<div class="empty-state">No landmarks match the current filter or era.</div>`;
       return;
@@ -4036,14 +4096,14 @@
 
     const slice = visible.slice(0, state.listLimit);
     const hasMore = visible.length > slice.length;
-    const showRankBadge = state.sortMode === "rank"; // in any other order the numbers would say nothing
+    const showRankBadge = state.sortMode === "rank" || state.sortMode === "trending"; // in chrono order the numbers would say nothing
 
     landmarkListEl.innerHTML =
       slice
         .map((item) => {
           const tag = tagInfo(item);
           const selectedCls = item.id === state.selectedId ? "selected" : "";
-          const sub = [numberOf(item), item.yearDisplay, spansRegions() && item.regionName].filter(Boolean).join(" · ");
+          const sub = [item._spike?.badge, numberOf(item), item.yearDisplay, spansRegions() && item.regionName].filter(Boolean).join(" · ");
           return `
             <article class="landmark-item ${selectedCls}" data-id="${escapeHtml(item.id)}" role="listitem" tabindex="0">
               ${thumbImageHtml(item, showRankBadge ? item._displayRank : null, "landmark-thumb")}
@@ -4708,6 +4768,7 @@
             : ""
         }
       </div>
+      <div id="detailTrends">${globalThis.AtlasTrends?.sparklineHtml(item) || ""}</div>
       <div class="detail-links">
         <a id="wikiLinkBtn" class="ext-link-btn wiki-btn" href="${escapeHtml(wikiUrl)}" target="_blank" rel="noopener noreferrer">
           Wikipedia ↗
@@ -4734,6 +4795,16 @@
       const btn = e.target.closest("button.fact-link");
       if (btn) applyFactFilter(btn.dataset.factKind, btn.dataset.factName);
     });
+    if (globalThis.AtlasTrends) {
+      const trendsEl = document.getElementById("detailTrends");
+      if (trendsEl?.innerHTML) globalThis.AtlasTrends.bindHover(trendsEl);
+      globalThis.AtlasTrends.ensureForItem(item).then(() => {
+        if (state.selectedId !== item.id) return;
+        const el = document.getElementById("detailTrends");
+        if (el && !el.innerHTML) el.innerHTML = globalThis.AtlasTrends.sparklineHtml(item);
+        if (el) globalThis.AtlasTrends.bindHover(el);
+      });
+    }
 
     detailCard.classList.remove("hidden");
     detailCard.scrollTop = 0;
@@ -6324,10 +6395,21 @@
     renderAll();
   });
 
+  function setSortMode(mode, { openSidebar = false } = {}) {
+    state.sortMode = mode;
+    if (mode === "trending") {
+      if (globalThis.AtlasTrends && !AtlasTrends.isLoaded()) loadTrending(); // also after a failure
+      if (openSidebar && !isSidebarShown()) setSidebarOpen(true);
+    }
+    syncToolbarFromState();
+    savePrefs();
+    renderAll();
+  }
+
   document.querySelectorAll(".rank-pill").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.rankMode = btn.dataset.rank;
-      if (state.rankMode !== "all") state.sortMode = "rank";
+      if (state.rankMode !== "all" && state.sortMode === "chrono") state.sortMode = "rank";
       state.listLimit = 120;
       syncToolbarFromState();
       savePrefs();
@@ -6336,13 +6418,15 @@
   });
 
   document.querySelectorAll(".sort-chip").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.sortMode = btn.dataset.sort;
-      syncToolbarFromState();
-      savePrefs();
-      renderAll();
-    });
+    btn.addEventListener("click", () => setSortMode(btn.dataset.sort));
   });
+
+  const trendingBtn = document.getElementById("trendingBtn");
+  if (trendingBtn) {
+    trendingBtn.addEventListener("click", () => {
+      setSortMode(state.sortMode === "trending" ? "rank" : "trending", { openSidebar: true });
+    });
+  }
 
   async function setViewOnly(on) {
     viewHeld = false;
@@ -6682,6 +6766,7 @@
     state.placeGroup = "all";
     state.eraFilter = "all";
     state.factFilter = null;
+    if (state.sortMode === "trending") state.sortMode = "rank"; // it leaves out the places without a surge
     if (state.rankMode !== "all") state.rankMode = "auto";
     state.timeMachine = false;
     state.sliderPos = 1000;
@@ -7228,10 +7313,10 @@
     thumbStripEl.innerHTML = slice
       .map((item) => {
         const selectedCls = item.id === state.selectedId ? "selected" : "";
-        const sub = numberOf(item) || [spansRegions() && item.regionName, item.yearDisplay].filter(Boolean).join(" · ");
+        const sub = item._spike?.badge || numberOf(item) || [spansRegions() && item.regionName, item.yearDisplay].filter(Boolean).join(" · ");
         return `
           <button type="button" class="thumb-card ${selectedCls}" data-id="${escapeHtml(item.id)}" role="listitem" title="${escapeHtml(item.name)}">
-            ${thumbImageHtml(item, state.sortMode === "rank" && !follows ? item._displayRank : null)}
+            ${thumbImageHtml(item, (state.sortMode === "rank" || state.sortMode === "trending") && !follows ? item._displayRank : null)}
             <div class="thumb-body">
               <span class="thumb-title">${escapeHtml(item.name)}</span>
               <span class="thumb-meta">${escapeHtml(sub)}</span>

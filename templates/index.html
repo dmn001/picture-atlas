@@ -65,7 +65,7 @@
     crossorigin="anonymous"
   ></script>
 
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=93" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=96" />
 </head>
 <body>
   <noscript><p style="padding: 24px">The map needs JavaScript. The best-known places also have <a href="/countries">pages by country</a>.</p></noscript>
@@ -143,6 +143,7 @@
             <div class="sort-toggle" role="group" aria-label="Sort list">
               <button id="sortRankBtn" class="sort-chip active" data-sort="rank" title="Best-known places first">Best known</button>
               <button id="sortChronoBtn" class="sort-chip" data-sort="chrono" title="Oldest places first">Oldest</button>
+              <button id="sortTrendingBtn" class="sort-chip" data-sort="trending" title="Places with the biggest recent Wikipedia traffic surges">Trending</button>
             </div>
           </div>
           <div class="rank-pills" role="radiogroup" aria-label="Show top landmarks">
@@ -237,6 +238,10 @@
         <button id="collectionsBtn" class="action-btn collections-btn" type="button" aria-controls="collectionsPanel" aria-expanded="false" aria-label="Collections" title="Tallest skyscrapers, natural wonders, castles and more">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg>
           <span class="bar-label">Collections</span>
+        </button>
+        <button id="trendingBtn" class="action-btn switch trending-btn" type="button" aria-pressed="false" aria-label="Trending" title="Show landmarks with the biggest recent Wikipedia traffic surges in this area">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8" /><path d="M15 7h6v6" /></svg>
+          <span class="bar-label">Trending</span>
         </button>
         <button id="todayBtn" class="action-btn today-btn hidden" type="button">
           <span class="today-tile" aria-hidden="true"></span>
@@ -429,8 +434,9 @@
   <script src="{{ url_for('static', filename='facts.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='timeline.js') }}?v=1"></script>
   <script src="{{ url_for('static', filename='quiz-logic.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='quiz.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='history.js') }}?v=1"></script>
-  <script src="{{ url_for('static', filename='app.js') }}?v=139"></script>
+  <script src="{{ url_for('static', filename='quiz.js') }}?v=2"></script>
+  <script src="{{ url_for('static', filename='history.js') }}?v=2"></script>
+  <script src="{{ url_for('static', filename='trends.js') }}?v=5"></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=143"></script>
 </body>
 </html>
