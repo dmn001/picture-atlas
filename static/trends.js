@@ -4,8 +4,8 @@
 (() => {
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const SCRIPT_SRC = typeof document !== "undefined" && document.currentScript?.src ? document.currentScript.src : null;
-  const DATA_URL = SCRIPT_SRC ? new URL("trending.json?v=5", SCRIPT_SRC).href : "/static/trending.json?v=5";
-  const SHARD_URL = (key) => (SCRIPT_SRC ? new URL(`trends/${key}.json?v=2`, SCRIPT_SRC).href : `/static/trends/${key}.json?v=2`);
+  const DATA_URL = SCRIPT_SRC ? new URL("trending.json?v=6", SCRIPT_SRC).href : "/static/trending.json?v=6";
+  const SHARD_URL = (key) => (SCRIPT_SRC ? new URL(`trends/${key}.json?v=3`, SCRIPT_SRC).href : `/static/trends/${key}.json?v=3`);
 
   let trendData = null;
   let trendPromise = null;
@@ -105,7 +105,8 @@
     if (maxVal <= 0) return "";
 
     const nonZero = values.filter((v) => v > 0).sort((a, b) => a - b);
-    const medianVal = nonZero.length ? nonZero[Math.floor(nonZero.length / 2)] : 0;
+    const mid = nonZero.length / 2;
+    const medianVal = nonZero.length ? Math.round((nonZero[Math.ceil(mid) - 1] + nonZero[Math.floor(mid)]) / 2) : 0;
     // When a single spike dwarfs the baseline (>= 6x median), use a sqrt y-scale so baseline months don't flatten to 0
     const useSqrt = medianVal > 0 && maxVal / medianVal >= 6;
     const norm = (v) => (useSqrt ? Math.sqrt(Math.max(0, v) / maxVal) : Math.max(0, v) / maxVal);
