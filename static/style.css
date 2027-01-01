@@ -992,6 +992,7 @@ html, body {
 .app-shell.history-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .dock-show, .map-top-bar, .map-trail, .mouse-hint, .today-card, .favorites-panel, .camera-hud, .maplibregl-ctrl-top-left, .photo-pin, .frame-photo, .frame-lines:not(#historyLines), .atlas-marker, .pick-ring) { display: none; }
 .app-shell.history-on .detail-card { z-index: 570; }
 .app-shell.history-on #zoomSiteBtn { display: none; }
+#historyBtn[aria-busy="true"] { opacity: 0.6; cursor: progress; }
 .history-show { position: absolute; inset: 0; z-index: var(--z-overlay); pointer-events: none; }
 .history-show.hidden { display: none; }
 .history-foot {

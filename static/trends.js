@@ -212,8 +212,9 @@
   const isLoaded = () => Boolean(trendData);
   const hasFailed = () => trendFailed;
 
+  // As format_ratio in scripts/build_trends.py. toFixed would make 8.8 of 8.85
   function formatRatio(ratio) {
-    return ratio >= 10 ? `${Math.round(ratio)}×` : `${Number(ratio).toFixed(1).replace(/\.0$/, "")}×`;
+    return `${ratio >= 10 ? Math.round(ratio) : Math.round(ratio * 10) / 10}×`;
   }
 
   function spikeOf(item, customData = trendData) {

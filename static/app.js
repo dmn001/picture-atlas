@@ -2227,6 +2227,7 @@
       renderMapMarkers(getMapLandmarks());
       schedulePhotoPins();
       refreshExtras();
+      historyCtrl?.mapReady();
     });
 
     setupCustomMouseControls(mlMap);
@@ -4103,7 +4104,8 @@
         .map((item) => {
           const tag = tagInfo(item);
           const selectedCls = item.id === state.selectedId ? "selected" : "";
-          const sub = [item._spike?.badge, numberOf(item), item.yearDisplay, spansRegions() && item.regionName].filter(Boolean).join(" · ");
+          const facts = [item._spike?.badge, numberOf(item), item.yearDisplay, spansRegions() && item.regionName].filter(Boolean);
+          const sub = [...new Set(facts)].join(" · "); // in a Trending collection the first two are the same
           return `
             <article class="landmark-item ${selectedCls}" data-id="${escapeHtml(item.id)}" role="listitem" tabindex="0">
               ${thumbImageHtml(item, showRankBadge ? item._displayRank : null, "landmark-thumb")}

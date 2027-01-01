@@ -396,9 +396,28 @@
 
   const hideLayersForHistory = () => HISTORY_HIDDEN.forEach((id) => ctx.getMap().getLayer(id) && ctx.getMap().setLayoutProperty(id, "visibility", "none"));
 
+  // A click on History while the map loads is kept, and the show starts once the map is there: see mapReady
+  let startWanted = false;
+
+  function wantStart(on) {
+    startWanted = on;
+    historyBtn.setAttribute("aria-busy", String(on));
+  }
+
+  function mapReady() {
+    if (!startWanted) return;
+    wantStart(false);
+    if (!currentQuiz()) startHistory();
+  }
+
   // "replay": another region was picked during the show. It then starts again there, or, if it was paused, stays at that year
   async function startHistory(replay = null) {
-    if (!ctx.getMap() || historyRun || !(state.styleReady || replay)) return;
+    if (historyRun) return;
+    if (!ctx.getMap() || !(state.styleReady || replay)) {
+      if (!replay) wantStart(true);
+      return;
+    }
+    wantStart(false);
     if (currentQuiz()) stopQuiz();
     if (state.orbiting) setOrbiting(false);
     stopTour();
@@ -723,6 +742,7 @@
     return {
       current: () => historyRun,
       start: startHistory,
+      mapReady,
       stop: stopHistory,
       clear: clearHistory,
       toggle: toggleHistory,
