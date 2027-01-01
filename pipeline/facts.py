@@ -21,17 +21,9 @@ MIN_STYLE_PLACES = 5
 MIN_ARCHITECT_PLACES = 3
 
 # Wikidata splits a handful of styles between "<Name>" and "<Name> architecture".
-# Merge the colliding pairs into one canonical name while keeping standalone "... architecture" labels unambiguous.
-STYLE_MERGES = {
-    "Baroque architecture": "Baroque",
-    "Renaissance architecture": "Renaissance",
-    "Art Deco architecture": "Art Deco",
-    "Rococo architecture": "Rococo",
-    "Streamline Moderne architecture": "Streamline Moderne",
-    "French Renaissance architecture": "French Renaissance",
-    "Italian Renaissance architecture": "Italian Renaissance",
-    "Hindu temple": "Hindu temple architecture",
-}
+# Shared with scripts/build-worker-assets.mjs via data/atlas-config.json.
+ATLAS_CONFIG_FILE = Path(__file__).resolve().parent.parent / "data" / "atlas-config.json"
+STYLE_MERGES: dict[str, str] = json.loads(ATLAS_CONFIG_FILE.read_text(encoding="utf-8"))["styleMerges"]
 
 
 def canonical_style(raw: str) -> str:

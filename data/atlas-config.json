@@ -1,0 +1,129 @@
+{
+  "newYears": 1,
+  "styleMerges": {
+    "Baroque architecture": "Baroque",
+    "Renaissance architecture": "Renaissance",
+    "Art Deco architecture": "Art Deco",
+    "Rococo architecture": "Rococo",
+    "Streamline Moderne architecture": "Streamline Moderne",
+    "French Renaissance architecture": "French Renaissance",
+    "Italian Renaissance architecture": "Italian Renaissance",
+    "Hindu temple": "Hindu temple architecture"
+  },
+  "atlases": {
+    "world": {
+      "title": "Picture Atlas",
+      "unit": "country",
+      "unitPlural": "countries and territories",
+      "groups": ["Europe", "Asia", "Africa", "North America", "South America", "Oceania", "Antarctica"],
+      "allSlug": "all-world",
+      "allName": "All World",
+      "allCamera": { "center": [12.0, 26.0], "zoom": 1.85, "pitch": 25, "bearing": 0 },
+      "groupCameras": {
+        "Europe": { "center": [14.0, 50.0], "zoom": 3.7, "pitch": 38, "bearing": 0 },
+        "Asia": { "center": [95.0, 32.0], "zoom": 2.9, "pitch": 34, "bearing": 0 },
+        "Africa": { "center": [20.0, 4.0], "zoom": 2.8, "pitch": 32, "bearing": 0 },
+        "North America": { "center": [-96.0, 40.0], "zoom": 2.9, "pitch": 34, "bearing": 0 },
+        "South America": { "center": [-60.0, -18.0], "zoom": 2.9, "pitch": 34, "bearing": 0 },
+        "Oceania": { "center": [140.0, -24.0], "zoom": 3.4, "pitch": 36, "bearing": 0 },
+        "Antarctica": { "center": [-125.0, -76.0], "zoom": 1.7, "pitch": 0, "bearing": 0 }
+      },
+      "timelineStops": [
+        { "pos": 0, "year": -3500, "label": "3500 BC" },
+        { "pos": 170, "year": 500, "label": "500 AD" },
+        { "pos": 370, "year": 1500, "label": "1500" },
+        { "pos": 560, "year": 1800, "label": "1800" },
+        { "pos": 780, "year": 1945, "label": "1945" },
+        { "pos": 1000, "year": 2026, "label": "Present" }
+      ],
+      "eras": [
+        { "id": "ancient", "name": "Ancient & Classical", "start": -3500, "end": 500, "label": "3500 BC–500 AD", "summary": "Pyramids, megaliths, classical temples, amphitheatres, and early civilizations." },
+        { "id": "medieval", "name": "Medieval & Dynastic", "start": 501, "end": 1500, "label": "501–1500", "summary": "Cathedrals, castles, grand mosques, temple complexes, and fortress cities." },
+        { "id": "renaissance", "name": "Renaissance & Imperial", "start": 1501, "end": 1800, "label": "1501–1800", "summary": "Royal palaces, Baroque domes, Mughal monuments, and colonial architecture." },
+        { "id": "industrial", "name": "Industrial & Belle Époque", "start": 1801, "end": 1945, "label": "1801–1945", "summary": "Iron towers, suspension bridges, grand museums, and early skyscrapers." },
+        { "id": "modern", "name": "Modern & Natural Wonders", "start": 1946, "end": 2026, "label": "1946–Present", "summary": "Contemporary architectural icons, cultural venues, and natural wonders." }
+      ]
+    },
+    "us": {
+      "title": "United States",
+      "unit": "state",
+      "unitPlural": "States & DC",
+      "groups": ["Northeast", "Midwest", "South", "West"],
+      "allSlug": "all-us",
+      "allName": "All United States",
+      "allCamera": { "center": [-96.5, 38.8], "zoom": 3.7, "pitch": 38, "bearing": 0 },
+      "groupCameras": {
+        "Northeast": { "center": [-73.8, 42.3], "zoom": 5.6, "pitch": 44, "bearing": 0 },
+        "Midwest": { "center": [-89.5, 42.0], "zoom": 4.8, "pitch": 42, "bearing": 0 },
+        "South": { "center": [-88.0, 33.2], "zoom": 4.7, "pitch": 42, "bearing": 0 },
+        "West": { "center": [-115.0, 40.2], "zoom": 4.4, "pitch": 44, "bearing": 0 }
+      },
+      "timelineStops": [
+        { "pos": 0, "year": -1500, "label": "Pre-1492" },
+        { "pos": 170, "year": 1492, "label": "1492" },
+        { "pos": 360, "year": 1800, "label": "1800" },
+        { "pos": 580, "year": 1900, "label": "1900" },
+        { "pos": 800, "year": 1959, "label": "1959" },
+        { "pos": 1000, "year": 2026, "label": "Present" }
+      ],
+      "eras": [
+        { "id": "ancient", "name": "Pre-Columbian", "start": -3000, "end": 1492, "label": "Pre-1492", "summary": "Cliff dwellings, earthen mounds, and Indigenous heritage sites." },
+        { "id": "colonial", "name": "Colonial & Founding", "start": 1493, "end": 1800, "label": "1493–1800", "summary": "Spanish missions, colonial forts, and Revolutionary War landmarks." },
+        { "id": "frontier", "name": "19th c. & Frontier", "start": 1801, "end": 1900, "label": "1801–1900", "summary": "Civil War battlefields, pioneering bridges, lighthouses, and monuments." },
+        { "id": "industrial", "name": "Early 20th Century", "start": 1901, "end": 1959, "label": "1901–1959", "summary": "Art Deco skyscrapers, iconic dams, golden-age bridges, and national parks." },
+        { "id": "modern", "name": "Modern & Natural Parks", "start": 1960, "end": 2026, "label": "1960–Present", "summary": "Space-age icons, contemporary towers, museums, and America's great parks." }
+      ]
+    },
+    "uk": {
+      "title": "United Kingdom",
+      "unit": "county",
+      "unitPlural": "Counties",
+      "groups": ["England", "Scotland", "Wales", "Northern Ireland"],
+      "allSlug": "all-uk",
+      "allName": "All United Kingdom",
+      "allCamera": { "center": [-2.85, 54.45], "zoom": 5.35, "pitch": 42, "bearing": 0 },
+      "groupCameras": {
+        "England": { "center": [-1.75, 52.75], "zoom": 6.1, "pitch": 44, "bearing": 0 },
+        "Scotland": { "center": [-4.1, 56.95], "zoom": 6.2, "pitch": 46, "bearing": 0 },
+        "Wales": { "center": [-3.75, 52.4], "zoom": 7.4, "pitch": 48, "bearing": 0 },
+        "Northern Ireland": { "center": [-6.75, 54.62], "zoom": 7.9, "pitch": 48, "bearing": 0 }
+      },
+      "timelineStops": [
+        { "pos": 0, "year": -2500, "label": "2500 BC" },
+        { "pos": 170, "year": 850, "label": "850 AD" },
+        { "pos": 360, "year": 1300, "label": "1300" },
+        { "pos": 540, "year": 1600, "label": "1600" },
+        { "pos": 740, "year": 1837, "label": "1837" },
+        { "pos": 880, "year": 1919, "label": "1919" },
+        { "pos": 1000, "year": 2026, "label": "Present" }
+      ],
+      "eras": [
+        { "id": "ancient", "name": "Prehistoric & Roman", "start": -3500, "end": 1000, "label": "3500 BC–1000", "summary": "Neolithic stone circles, henges, hillforts, and Roman forts." },
+        { "id": "medieval", "name": "Medieval & Castles", "start": 1001, "end": 1605, "label": "1001–1605", "summary": "Norman keeps, gothic cathedrals, monastic abbeys, and Tudor strongholds." },
+        { "id": "georgian", "name": "Baronial & Georgian", "start": 1606, "end": 1836, "label": "1606–1836", "summary": "Country estates, Palladian palaces, lighthouses, and pioneering bridges." },
+        { "id": "victorian", "name": "Victorian & Industrial", "start": 1837, "end": 1918, "label": "1837–1918", "summary": "Railway viaducts, grand civic architecture, piers, and museums." },
+        { "id": "modern", "name": "Modern & Natural Icons", "start": 1919, "end": 2026, "label": "1919–Present", "summary": "Contemporary architectural landmarks and timeless natural wonders." }
+      ]
+    },
+    "vegas": {
+      "title": "Las Vegas Strip",
+      "unit": "strip",
+      "unitPlural": "Resorts & Landmarks",
+      "groups": [],
+      "allSlug": "strip",
+      "allName": "Las Vegas Strip (1941–2028)",
+      "allCamera": { "center": [-115.1715, 36.1155], "zoom": 14.7, "pitch": 58, "bearing": 0 },
+      "groupCameras": {},
+      "timelineStops": [
+        { "pos": 0, "year": 1941, "label": "1941" },
+        { "pos": 160, "year": 1955, "label": "1955" },
+        { "pos": 333, "year": 1970, "label": "1970" },
+        { "pos": 552, "year": 1989, "label": "1989" },
+        { "pos": 678, "year": 2000, "label": "2000" },
+        { "pos": 793, "year": 2010, "label": "2010" },
+        { "pos": 1000, "year": 2028, "label": "2028" }
+      ],
+      "eras": []
+    }
+  }
+}

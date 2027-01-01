@@ -276,7 +276,7 @@
         sidebarOpen: state.sidebarOpen,
         filtersOpen: state.filtersOpen,
         panelHidden: state.panelHidden,
-        is3D: quizRunning() ? quiz.was3D : state.is3D,
+        is3D: quizRunning() ? currentQuiz().was3D : state.is3D,
         terrainOn: state.terrainOn,
         showLabels: state.showLabels,
         ...(SMALL_AT_START ? { showPhotos: ownPrefs.showPhotos, phonePhotos: state.showPhotos } : { showPhotos: state.showPhotos, phonePhotos: ownPrefs.phonePhotos }),
@@ -350,11 +350,11 @@
     const place = selectedId && findPlace(selectedId);
     return AtlasLinks.build({
       ...state,
-      quizSet: quizRunning() && !PLACE_QUIZZES[quiz.set] ? quiz.set : null, // the others are only here
-      quizMode: quizRunning() ? quiz.mode : null,
+      quizSet: quizRunning() && !PLACE_QUIZZES[currentQuiz().set] ? currentQuiz().set : null, // the others are only here
+      quizMode: quizRunning() ? currentQuiz().mode : null,
       regionSlug: atlas === "vegas" || region.slug === meta.allSlug ? null : region.slug,
-      camera: historyRun ? null : movedCamera(), // the show has a view of its own
-      history: Boolean(historyRun),
+      camera: currentHistory() ? null : movedCamera(), // the show has a view of its own
+      history: Boolean(currentHistory()),
       flat: hasRoundMap() && !roundMap,
       selectedId: place ? selectedId : null,
       placeTile: place?.isExtra ? extraTileKey(place.lng, place.lat) : null,
@@ -372,15 +372,15 @@
   let hovered = null; // the place whose card opened by resting the mouse on it
 
   function stepNow() {
-    const brief = Boolean(tourActive || historyRun || quizRunning() || (hovered && hovered === state.selectedId));
-    const region = quizRunning() ? `quiz ${quiz.set}` : `${state.atlas}/${state.region.slug}${historyRun ? " history" : ""}`;
-    return { region, place: `${region} ${state.selectedId || ""}`, open: Boolean(state.selectedId), brief, history: Boolean(historyRun) };
+    const brief = Boolean(tourActive || currentHistory() || quizRunning() || (hovered && hovered === state.selectedId));
+    const region = quizRunning() ? `quiz ${currentQuiz().set}` : `${state.atlas}/${state.region.slug}${currentHistory() ? " history" : ""}`;
+    return { region, place: `${region} ${state.selectedId || ""}`, open: Boolean(state.selectedId), brief, history: Boolean(currentHistory()) };
   }
 
   const sameShow = (a, b) => a.brief && b.brief && (a.region === b.region || !(a.history || b.history));
 
   // Kept with the step and not in the link: after a refresh, or Back, Play history goes on where it was
-  const historyProgress = () => historyRun && { at: historyRun.at, paused: historyRun.at === 1 || (historyRun.paused && !historyRun.resume) };
+  const historyProgress = () => currentHistory() && { at: currentHistory().at, paused: currentHistory().at === 1 || (currentHistory().paused && !currentHistory().resume) };
 
   function reopenHistory(view, progress) {
     return startHistory({ ...progress, card: smallCountryCards(), place: view.selectedId, jump: true });
@@ -440,8 +440,8 @@
     cancelHoverPreview();
     hovered = null;
     closeFavorites();
-    if (historyRun) stopHistory();
-    if (quiz) stopQuiz();
+    if (currentHistory()) stopHistory();
+    if (currentQuiz()) stopQuiz();
     stopTour();
     const slug = view.regionSlug || (view.atlas === "vegas" ? "strip" : `all-${view.atlas}`);
     if (state.atlas !== view.atlas || state.region?.slug !== slug) await goTo(view.atlas, slug, { keepFilters: true, keepCamera: Boolean(view.camera) });
@@ -491,13 +491,13 @@
   copyLinkBtn.addEventListener("click", async () => {
     if (!mlMap || !state.region) return;
     const bare = currentLink().replace(/^#/, "");
-    const slug = !historyRun && !quizRunning() && state.selectedId ? pageOf(findPlace(state.selectedId)) : null;
-    const regionKey = !historyRun && !quizRunning() && !state.selectedId ? chosenRegion() : null;
+    const slug = !currentHistory() && !quizRunning() && state.selectedId ? pageOf(findPlace(state.selectedId)) : null;
+    const regionKey = !currentHistory() && !quizRunning() && !state.selectedId ? chosenRegion() : null;
     const regionCount = regionKey ? state.meta?.grouped?.flatMap((g) => g.items).find((r) => r.slug === state.region.slug)?.count ?? state.region.total : 0;
-    const countrySlug = !historyRun && !quizRunning() && !state.selectedId ? chosenCountry() : null;
+    const countrySlug = !currentHistory() && !quizRunning() && !state.selectedId ? chosenCountry() : null;
     const page = slug
       ? AtlasLinks.pageLink(slug, currentLink())
-      : activeCollection() && !historyRun && !quizRunning()
+      : activeCollection() && !currentHistory() && !quizRunning()
       ? `/collection/${collectionSlug()}?map=${bare}`
       : regionKey && regionCount >= 3
       ? `/region/${regionKey}?map=${bare}`
@@ -661,9 +661,12 @@
     });
   });
 
-  // The quiz being set up or played: see QUIZ
-  let quiz = null;
-  const quizRunning = () => Boolean(quiz) && quiz.phase !== "setup";
+  // The quiz being set up or played: see static/quiz.js
+  let quizCtrl = null;
+  const currentQuiz = () => quizCtrl?.current() || null;
+  const quizRunning = () => Boolean(quizCtrl?.isRunning());
+  let historyCtrl = null;
+  const currentHistory = () => historyCtrl?.current() || null;
 
   const namesSetting = () => (state.atlas === "world" ? "showRegionNames" : "showPartNames");
 
@@ -1464,7 +1467,7 @@
 
   // The tilt decides between 2D and 3D, except on the globe, which is also 3D seen from straight above, and in Play history, which always looks straight down
   function readTilt() {
-    if (!spinsGlobe() && !historyRun) state.is3D = mlMap.getPitch() > 15;
+    if (!spinsGlobe() && !currentHistory()) state.is3D = mlMap.getPitch() > 15;
     update3DButton();
   }
 
@@ -1972,7 +1975,7 @@
     const isOverview = Boolean(state.region && state.region.isOverview);
     const groupFilter = state.region ? state.region.groupFilter : null;
     const activeSlug = state.region ? state.region.slug : "";
-    const inShow = Boolean(historyRun); // Play history always has borders and names, faint ones around the chosen region
+    const inShow = Boolean(currentHistory()); // Play history always has borders and names, faint ones around the chosen region
     const vis = !isVegas && (state.showBorders || quizRunning() || inShow) ? "visible" : "none";
     const pal = getBorderPalette();
 
@@ -2033,7 +2036,7 @@
       mlMap.setPaintProperty("atlas-region-names", "text-halo-color", pal.labelHalo);
     }
     syncFavoriteHearts();
-    if (historyRun) hideLayersForHistory();
+    if (currentHistory()) hideLayersForHistory();
     showDisputedAreas();
     showRoutes();
   }
@@ -2085,7 +2088,7 @@
       disputedFile.then(() => disputedAreas && mlMap && state.styleReady && showDisputedAreas());
       return;
     }
-    const wanted = state.atlas !== "vegas" && !roundMap && !quizRunning() && (state.showBorders || Boolean(historyRun));
+    const wanted = state.atlas !== "vegas" && !roundMap && !quizRunning() && (state.showBorders || Boolean(currentHistory()));
     if (!mlMap.getSource("disputed")) {
       const line = isLightBasemap() ? [30, 41, 59] : [226, 232, 240];
       const size = 12;
@@ -2250,7 +2253,7 @@
       updateNorthCompass(mlMap.getBearing());
       if (showsGlobe()) hidePinsBehindGlobe();
       if (photosAtEdge) drawFrameLines();
-      if (historyRun?.framed) drawHistoryLines();
+      if (currentHistory()?.framed) drawHistoryLines();
       scheduleLabelLayout();
     });
     mlMap.on("resize", () => {
@@ -2258,9 +2261,9 @@
       setTimeout(() => {
         mapResizing = false;
         refitRoundMap();
-        if (!historyRun?.framed || !historyRun.frame) return;
-        frameHistory(historyRun);
-        drawHistory(historyRun.at);
+        if (!currentHistory()?.framed || !currentHistory().frame) return;
+        frameHistory(currentHistory());
+        drawHistory(currentHistory().at);
       }, 0);
       scheduleLabelLayout();
       schedulePhotoPins();
@@ -2542,7 +2545,7 @@
         return;
       }
       // With a card open in a collection the arrows go to the next one, and not across the map
-      if (activeCollection() && state.selectedId && !historyRun && !quizRunning() && !roundMap && !MOBILE_QUERY.matches && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+      if (activeCollection() && state.selectedId && !currentHistory() && !quizRunning() && !roundMap && !MOBILE_QUERY.matches && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
         e.preventDefault();
         if (!e.repeat) startTour(e.key === "ArrowLeft" ? -1 : 1);
         return;
@@ -2558,7 +2561,7 @@
         startGlide();
         return;
       }
-      if (historyRun) {
+      if (currentHistory()) {
         if (e.key === " " && !e.target.closest?.("button")) {
           e.preventDefault();
           toggleHistory();
@@ -2704,7 +2707,7 @@
   function showRoutes() {
     if (!mlMap || !state.styleReady) return;
     const item = state.selectedId ? findPlace(state.selectedId) : null;
-    const all = wantsFuture() && !historyRun && !quizRunning();
+    const all = wantsFuture() && !currentHistory() && !quizRunning();
     const one = mayHaveRoute(item) && !quizRunning();
     if ((all || one) && !routes) {
       loadRoutes().then(() => routes && showRoutes());
@@ -3233,7 +3236,7 @@
         }
         showSelectionOnPins();
         if (mlMap.getLayer("atlas-gpu-labels")) {
-          mlMap.setLayoutProperty("atlas-gpu-labels", "visibility", state.showLabels && !historyRun ? "visible" : "none");
+          mlMap.setLayoutProperty("atlas-gpu-labels", "visibility", state.showLabels && !currentHistory() ? "visible" : "none");
         }
       }
       return;
@@ -3574,7 +3577,7 @@
   }
 
   function placeCardInBorder(item) {
-    if (historyRun) return; // that has a rule of its own
+    if (currentHistory()) return; // that has a rule of its own
     const pin = photoPins.get(item?.id);
     if (!pin?.box) {
       detailCard.classList.remove("on-left");
@@ -4882,7 +4885,7 @@
 
   brandMark?.addEventListener("click", () => {
     const area = chosenAreaCard();
-    if (!area || quizRunning() || historyRun) return;
+    if (!area || quizRunning() || currentHistory()) return;
     const open = countryCard === area && !state.selectedId;
     state.selectedId = null;
     countryCard = open ? null : area;
@@ -5159,7 +5162,7 @@
   const countryMini = document.getElementById("countryMini");
   const countryMiniCard = document.getElementById("countryMiniCard");
   const countryMiniAnthem = document.getElementById("countryMiniAnthem");
-  const smallCountryCards = () => state.countryCards && !historyRun && !MOBILE_QUERY.matches;
+  const smallCountryCards = () => state.countryCards && !currentHistory() && !MOBILE_QUERY.matches;
   let anthemOf = null; // the country on screen, if its anthem was started
   let miniShown = "";
 
@@ -5204,7 +5207,7 @@
       flag.classList.toggle("hidden", !mini.emblem);
       if (mini.emblem) flag.src = PhotoAddress.expand(mini.emblem).replace("/330px-", "/120px-");
       countryMiniCard.querySelector("b").textContent = mini.name;
-      countryMiniCard.disabled = Boolean(historyRun); // the show has cards of its own
+      countryMiniCard.disabled = Boolean(currentHistory()); // the show has cards of its own
       countryMiniCard.title = mini.kind === "region" ? "Show the card of this region" : "Show the card of the country";
       countryMiniAnthem.textContent = now ? "■ Stop" : "▶ Anthem";
       countryMiniAnthem.classList.toggle("hidden", !mini.anthem);
@@ -5216,7 +5219,7 @@
     const shows = mini ? `${mini.id} ${Boolean(now)}` : "";
     if (shows === miniShown) return;
     miniShown = shows;
-    if (photosAtEdge && !historyRun) schedulePhotoPins(0); // they make room for it
+    if (photosAtEdge && !currentHistory()) schedulePhotoPins(0); // they make room for it
   }
 
   countryMiniCard.addEventListener("click", () => {
@@ -5393,7 +5396,7 @@
       setSourceData("atlas-favorites", { type: "FeatureCollection", features });
       sentHearts = sent;
     }
-    mlMap.setLayoutProperty("atlas-favorites", "visibility", historyRun || quizRunning() ? "none" : "visible");
+    mlMap.setLayoutProperty("atlas-favorites", "visibility", currentHistory() || quizRunning() ? "none" : "visible");
   }
 
   // A favorite can lie outside the country on screen, and then has a heart but no dot
@@ -5483,7 +5486,7 @@
   }
 
   function openFavorites() {
-    if (quiz) stopQuiz();
+    if (currentQuiz()) stopQuiz();
     setOptionsOpen(false);
     favoritesShown ||= [];
     showFavorites();
@@ -5602,7 +5605,7 @@
   }
 
   async function openCollections() {
-    if (quiz) stopQuiz();
+    if (currentQuiz()) stopQuiz();
     setOptionsOpen(false);
     if (favoritesShown) closeFavorites();
     await loadCollections();
@@ -5972,7 +5975,7 @@
     if (mayHaveRoute(item)) {
       // Zooms out where the line is longer than the map shows, and never in
       loadRoutes().then(() => {
-        const route = state.selectedId === id && !historyRun && routeOf(item);
+        const route = state.selectedId === id && !currentHistory() && routeOf(item);
         if (route && !routeInView(route)) flyToLandmark(item, false, true);
       });
       return;
@@ -6197,7 +6200,7 @@
     const tiles = isInitialLoad ? [] : await extraTilesInView();
     if (seq !== navSeq) return;
     loadErrorEl.classList.add("hidden");
-    const replay = historyRun && clearHistory(); // Play history goes on with the places of the new region
+    const replay = currentHistory() && clearHistory(); // Play history goes on with the places of the new region
     state.region = data;
     state.landmarks = (state.viewOnly && whole) || data.landmarks || [];
     state.extras = [];
@@ -6385,7 +6388,7 @@
     state.selectedId = null;
     savePrefs();
     renderAll();
-    if (historyRun) closeHistoryCard();
+    if (currentHistory()) closeHistoryCard();
   });
 
   regionNamesBtn.addEventListener("click", () => {
@@ -6713,681 +6716,65 @@
   document.addEventListener("click", (e) => {
     if (!e.target.closest(".search-box")) hideGlobalSearch();
   });
-
-  /* ---------------- PLAY HISTORY ---------------- */
-
-  // The places of the region appear in the order in which they were built. Only those with a known year: natural
-  // places and the ones that are just "historic" have a stand-in year.
-  const HISTORY_MS = 34000; // at least
-  const HISTORY_PHOTO_MS = 1150; // for each photo around the map, so that a wide screen with more of them takes longer
-  const HISTORY_STEPS = 48; // groups of places that light up together, each a layer: changing one number of a layer is cheap
-  const HISTORY_FACES = 18; // best-known places that are shown with their photo
-  const HISTORY_HIDDEN = ["atlas-favorites", "atlas-gpu-points", "atlas-gpu-labels", "vegas-strip-core"];
-  const HISTORY_NEAR_KM = 7200;
-  const GRIM = /camp\b|massacre|genocide|holocaust|prison|execution|extermination/i;
-  const historyShow = document.getElementById("historyShow");
-  const historyPlace = document.getElementById("historyPlace");
-  const historyPauseBtn = document.getElementById("historyPauseBtn");
-  const historyTrack = document.getElementById("historyTrack");
-  let historyRun = null; // the running show
-
-  const historyLines = document.getElementById("historyLines");
-  const HISTORY_LINE_MS = 2500; // a new photo keeps its line at least so long, also when the next one comes right after it
-  const HISTORY_LEAD = 0.02; // the show starts this much of the timeline before the first place
-  const HISTORY_PHOTOS = 50; // at most, around the edge of the map: as many as fit, some 25 on a laptop
-
-  const historyLayer = (i) => `history-${i}`;
-
-  // Where the globe is turned to: over all the time from the first to the last year
-  const historyCenter = (at) => [70 - 160 * at, 26 + 8 * Math.sin(Math.PI * at)];
-
-  // The lesser places with a year, of one country or region: all of them at once, not by area as on the map. With them
-  // the ring is full in most countries. A continent and the world have enough without
-  const datedExtras = new Map(); // "atlas/region" -> places
-  const DATED_WAIT_MS = 5000;
-
-  async function loadDatedExtras() {
-    const { atlas, meta, region } = state;
-    const key = `${atlas}/${region.slug}`;
-    if (atlas === "vegas" || region.slug === "all-world" || region.slug.startsWith("group-") || datedExtras.has(key)) return;
-    try {
-      const url = `/api/atlas/${encodeURIComponent(atlas)}/dated/${encodeURIComponent(region.slug)}?v=9`;
-      const file = await Promise.race([fetchJson(url), new Promise((_, stop) => setTimeout(stop, DATED_WAIT_MS, new Error("Too slow")))]);
-      datedExtras.set(key, readExtras(file, atlas, meta));
-    } catch (e) {
-      console.warn("Lesser places not loaded:", e); // the show has the best-known ones, and asks again next time
-    }
-  }
-
-  /* Where something is being built, the last part of the timeline is the future: up to the year when the last of it should
-     be ready. The past then has the same timeline as always, only that much shorter */
-  const HISTORY_TODAY = 875; // of 1000. With 48 steps that leaves 6 whole ones
-  const HISTORY_AHEAD = 4; // years at least, so that a single place of next year does not take all of that part
-  let historyToday = 1000; // where today is in this show
-  let historyEnd = 0; // its last year
-
-  const isToCome = (item) => item.status === "building" && /\d/.test(item.yearDisplay);
-  const thisYear = () => posToYear(1000);
-
-  function historyPos(item) {
-    if (!isToCome(item)) return Math.min((yearToPos(item.built) / 1000) * historyToday, historyToday < 1000 ? historyToday - 0.1 : 1000); // before today
-    const ahead = (item.built - thisYear()) / (historyEnd - thisYear());
-    return historyToday + Math.min(1, ahead) * (1000 - historyToday);
-  }
-
-  function historyYearAt(pos) {
-    if (pos <= historyToday) return posToYear((pos / historyToday) * 1000);
-    return Math.floor(thisYear() + ((pos - historyToday) / (1000 - historyToday)) * (historyEnd - thisYear()));
-  }
-
-  function historyPlaces(future) {
-    const { region } = state;
-    const isHere = (item) => (region.isOverview ? !region.groupFilter || item.groupName === region.groupFilter : item.regionSlug === region.slug);
-    const items = (region?.landmarks || [])
-      .concat(datedExtras.get(`${state.atlas}/${region?.slug}`) || [], future.filter(isHere))
-      .filter((item) => item.category !== "natural" && (!FUTURE_STATUS[item.status] || isToCome(item)) && /\d/.test(item.yearDisplay) && !(roundMap && item.lat > PolarMap.EDGE));
-    const years = items.filter(isToCome).map((item) => item.built);
-    historyToday = years.length ? HISTORY_TODAY : 1000;
-    historyEnd = Math.max(thisYear() + HISTORY_AHEAD, ...years);
-    return items.map((item) => ({ item, pos: historyPos(item) })).sort((a, b) => a.pos - b.pos);
-  }
-
-  const historyStep = (pos) => Math.min(HISTORY_STEPS - 1, Math.floor((pos / 1000) * HISTORY_STEPS));
-  const isAhead = (step) => historyToday < 1000 && step >= historyStep(historyToday);
-
-  // How many places come from each stretch of the timeline. It is the timeline of the slider, where recent
-  // centuries get more room than ancient ones
-  function drawHistoryChart(places) {
-    const counts = Array(HISTORY_STEPS).fill(0);
-    places.forEach(({ pos }) => (counts[historyStep(pos)] += 1));
-    const most = Math.max(...counts, 1);
-    const bars = counts
-      .map((count, i) => {
-        const height = count && Math.max(3, (count / most) * 100); // even one place can be seen
-        return `<rect ${isAhead(i) ? 'class="ahead" ' : ""}x="${i + 0.1}" y="${100 - height}" width="0.8" height="${height}" />`;
-      })
-      .join("");
-    for (const id of ["historyChart", "historyBar"]) {
-      const svg = document.getElementById(id);
-      svg.setAttribute("viewBox", `0 0 ${HISTORY_STEPS} 100`);
-      svg.innerHTML = bars;
-    }
-    const marks = [0, 250, 500, 750, 1000].map((pos) => (pos / 1000) * historyToday);
-    if (historyToday < 1000) marks.push(1000);
-    document.getElementById("historyScale").innerHTML = marks
-      .map((pos) => `<span ${pos > historyToday ? 'class="ahead" ' : ""}style="left:${pos / 10}%">${escapeHtml(formatYear(historyYearAt(pos)))}</span>`)
-      .join("");
-  }
-
-  // The country or region on screen, in Mercator coordinates: its mainland, the islands near it, and other parts with many
-  // of its landmarks. So with Hokkaido, but without Alaska and Svalbard. Null for the world and groups of countries
-  const NEAR_MAINLAND = 0.15; // as a share of the size of what is already in
-  const MANY_LANDMARKS = 0.15; // of all
-
-  function outlineBox(own, landmarks) {
-    const { atlas, region, meta } = state;
-    const all = state.bordersByAtlas.get(atlas)?.features || [];
-    const features = atlas !== "world" && region.slug === meta.allSlug ? all : all.filter((f) => f.properties.slug === region.slug);
-    const center = maplibregl.MercatorCoordinate.fromLngLat(own.center);
-    const parts = features
-      .flatMap(({ geometry }) => (geometry.type === "Polygon" ? [geometry.coordinates] : geometry.coordinates))
-      .map(([outer]) => {
-        const xs = [], ys = [];
-        let twiceArea = 0;
-        outer.forEach((at, i) => {
-          const { x, y } = maplibregl.MercatorCoordinate.fromLngLat(at);
-          xs.push(x);
-          ys.push(y);
-          if (i) twiceArea += xs[i - 1] * y - x * ys[i - 1];
-        });
-        const bounds = (values) => values.reduce(([low, high], value) => [Math.min(low, value), Math.max(high, value)], [Infinity, -Infinity]);
-        const [x, y] = [bounds(xs), bounds(ys)];
-        const turn = Math.round(center.x - (x[0] + x[1]) / 2); // the copy of the world that is in view
-        return { x: x.map((value) => value + turn), y, area: Math.abs(twiceArea) };
-      });
-    if (!parts.length) return null;
-    const main = parts.reduce((a, b) => (b.area > a.area ? b : a));
-    const holds = ({ x, y }, spot) => spot.x >= x[0] && spot.x <= x[1] && spot.y >= y[0] && spot.y <= y[1];
-    const box = { x: [...main.x], y: [...main.y] };
-    const add = (part) => ["x", "y"].forEach((axis) => (box[axis] = [Math.min(box[axis][0], part[axis][0]), Math.max(box[axis][1], part[axis][1])]));
-    const isNear = (part) => {
-      const gap = (axis) => Math.max(0, part[axis][0] - box[axis][1], box[axis][0] - part[axis][1]);
-      return Math.hypot(gap("x"), gap("y")) < NEAR_MAINLAND * Math.max(box.x[1] - box.x[0], box.y[1] - box.y[0]);
-    };
-    let others = parts.filter((part) => part !== main && part.area > main.area / 100);
-    others.filter((part) => landmarks.filter((spot) => holds(part, spot)).length > landmarks.length * MANY_LANDMARKS).forEach(add);
-    // From island to island, as in Indonesia
-    for (let found = others; found.length; ) {
-      found = others.filter(isNear);
-      found.forEach(add);
-      others = others.filter((part) => !found.includes(part));
-    }
-    return box;
-  }
-
-  // A country that would have to shrink by more than this many levels leaves out what is empty, like the far north of
-  // Canada: where its landmarks take up less than this share of its height or width, only their part is shown, and this much around it
-  const HISTORY_SHRINK = 0.7;
-  const HISTORY_EMPTY = 0.55;
-  const HISTORY_AROUND = 0.25;
-
-  // Room around the edge for the photos. In what is left the whole country, or, where that would be too small, the part
-  // of it with the places
-  function historyFrameCamera(places, foot) {
-    const { width, height } = PhotoLayout.tileFor(mlMap.getContainer().clientWidth);
-    const padding = { top: height + 34, right: width + 34, bottom: foot + 14, left: width + 34 };
-    const free = { x: mlMap.getContainer().clientWidth - padding.left - padding.right, y: mlMap.getContainer().clientHeight - padding.top - padding.bottom };
-    const own = regionCamera(state.region);
-    const world = state.region.slug === "all-world";
-    const spotOf = (item) => maplibregl.MercatorCoordinate.fromLngLat(nearestCopy(onMap(item), own.center[0]));
-    const spots = places
-      .filter(({ item }) => !world || (item.lat > -48 && item.lat < 68)) // the far north and south would make the rest small
-      .map(({ item }) => spotOf(item));
-    const fit = (cut, among = spots) => {
-      const range = (axis) => {
-        const values = among.map((spot) => spot[axis]).sort((a, b) => a - b);
-        const left = Math.ceil(values.length * cut);
-        return [values[left], values.at(-1 - left)];
-      };
-      const [x, y] = [range("x"), range("y")];
-      return { x, y, zoom: zoomFor({ x, y }) };
-    };
-    const zoomFor = ({ x, y }) => Math.log2(Math.min(free.x / (x[1] - x[0]), free.y / (y[1] - y[0])) / 512);
-    const middle = ([low, high]) => (low + high) / 2;
-    const at = (x, y) => Object.values(new maplibregl.MercatorCoordinate(x, y).toLngLat());
-    // Few places say little about the size of a country, and some islands far away should not make the rest tiny
-    const fits = spots.length < 4 ? [] : [0, 0.04].map((cut) => fit(cut));
-    const best = world || state.atlas === "vegas" ? fits[0] : fits.find(({ zoom }) => zoom > own.zoom - 1.2) || null;
-    // All landmarks, also those without a year, but a few far away do not count
-    const listed = (state.region.landmarks || []).map(spotOf);
-    const most = listed.length < 4 ? null : fit(0.04, listed);
-    const outline = world || state.atlas === "vegas" ? null : outlineBox(own, listed);
-    if (!outline) return best ? { center: at(middle(best.x), middle(best.y)), zoom: Math.min(best.zoom, own.zoom + 1.2), padding } : { center: own.center, zoom: own.zoom - 0.6, padding };
-
-    // In the middle of the free part, as large as in the normal view or else as large as fits
-    const country = state.atlas === "world" || state.region.slug === state.meta.allSlug; // a state or province always shows whole
-    const shrinks = zoomFor(outline) < own.zoom - HISTORY_SHRINK;
-    const shown = (axis) => {
-      const [low, high] = outline[axis];
-      if (!most || !shrinks || !country) return [low, high];
-      const [from, to] = most[axis];
-      const around = (to - from) * HISTORY_AROUND;
-      return to - from < (high - low) * HISTORY_EMPTY ? [Math.max(low, from - around), Math.min(high, to + around)] : [low, high];
-    };
-    const view = { x: shown("x"), y: shown("y") };
-    return { center: at(middle(view.x), middle(view.y)), zoom: Math.min(own.zoom, zoomFor(view)), padding };
-  }
-
-  // Many PNG files are maps, plans or logos. png-photos.json has those that are photos, looked at one by one
-  let pngPhotos = null;
-
-  async function loadPngPhotos() {
-    if (pngPhotos) return;
-    try {
-      pngPhotos = new Set((await fetchJson(PNG_PHOTOS_URL)).map((short) => PhotoAddress.expand(short)));
-    } catch (e) {
-      console.warn("List of PNG photos not loaded:", e); // the show goes on without them, and asks again next time
-    }
-  }
-
-  function canShowInHistory({ item }) {
-    const photo = storedPhotos.get(item.id) || "";
-    return (/\.jpe?g/i.test(photo) || Boolean(pngPhotos?.has(photo))) && !GRIM.test(`${item.name} ${item.condition}`);
-  }
-
-  // The panel and the cards stay inside the photos
-  function sizeHistoryRing() {
-    const { width, height } = PhotoLayout.tileFor(mlMap.getContainer().clientWidth - 24);
-    appShell.style.setProperty("--ring-w", `${width + 24}px`);
-    appShell.style.setProperty("--ring-h", `${height + 24}px`);
-  }
-
-  // The photos that will be around the map at the end, in the order of time, like the hours of a clock. All get their
-  // spot now, so that none has to move, and each appears when its year comes. They are the best-known places of every
-  // stretch of the timeline, and where that leaves room, the lesser places of the country from the best known down
-  function frameHistory(show) {
-    sizeHistoryRing();
-    const map = mlMap.getContainer().getBoundingClientRect();
-    const boxOf = (el) => {
-      const rect = el?.getBoundingClientRect();
-      return rect?.width ? { x1: rect.left - map.left, x2: rect.right - map.left, y1: rect.top - map.top, y2: rect.bottom - map.top } : null;
-    };
-    const corner = boxOf(document.querySelector(".system-corner"));
-    const area = { x1: 12, x2: map.width - 12, y1: corner ? 28 : 12, y2: map.height - 12 }; // below the clock
-    const panel = boxOf(historyShow.querySelector(".history-foot"));
-    const taken = [panel, corner, boxOf(document.querySelector(".maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib"))].filter(Boolean);
-    const most = PhotoLayout.clock({ area, taken, max: HISTORY_PHOTOS }).length;
-    const { width, height } = PhotoLayout.tileFor(area.x2 - area.x1);
-    const stretches = Array.from({ length: most }, () => []);
-    const lesser = [];
-    const centerLng = mlMap.getCenter().lng;
-    show.places.filter(canShowInHistory).forEach(({ item, pos }) => {
-      const at = nearestCopy(onMap(item), centerLng);
-      const { x, y } = mlMap.project(at);
-      // Not a place that is itself under the photos or the panel
-      if (x < area.x1 + width + 10 || x > area.x2 - width - 10 || y < area.y1 + height + 10 || y > area.y2 - height - 10) return;
-      if (boxesOverlap({ x1: x - 8, x2: x + 8, y1: y - 8, y2: y + 8 }, panel)) return;
-      const list = item.isExtra && !isToCome(item) ? lesser : stretches[Math.min(most - 1, Math.floor((pos / 1000) * most))];
-      list.push({ id: item.id, item, pos, at });
-    });
-    [...stretches, lesser].forEach((list) => list.sort((a, b) => b.item.notability - a.item.notability));
-    const pictures = new Set(); // a city and its palace can have the same one
-    const places = [];
-    const add = (place) => {
-      const picture = place && storedPhotos.get(place.id);
-      if (!place || places.length === most || pictures.has(picture)) return;
-      pictures.add(picture);
-      places.push(place);
-    };
-    for (let round = 0; places.length < most && stretches.some((list) => list.length > round); round++) {
-      stretches.map((list) => list[round]).forEach(add);
-    }
-    lesser.forEach(add);
-    places.sort((a, b) => a.pos - b.pos);
-    const spots = PhotoLayout.clock({ area, taken, max: places.length });
-    clearHistoryPhotos();
-    show.faces = places.map((place, i) => makeHistoryPhoto(place, spots[i]));
-    show.face = -1;
-    markHistoryCard();
-    show.ms = Math.max(HISTORY_MS, (places.length * HISTORY_PHOTO_MS) / (1 - Math.min(0.9, show.from))); // for the whole timeline
-    drawHistoryLines();
-  }
-
-  function makeHistoryPhoto(place, box) {
-    const { item } = place;
-    const el = document.createElement("button");
-    el.type = "button";
-    el.className = `history-photo ${isToCome(item) ? "ahead" : ""}`;
-    el.title = `${item.name} (${item.yearDisplay})`;
-    Object.assign(el.style, { left: `${box.x1}px`, top: `${box.y1}px`, width: `${box.x2 - box.x1}px`, height: `${box.y2 - box.y1}px` });
-    el.innerHTML = `<div class="frame-photo-card"><img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" draggable="false" /><i>${escapeHtml(item.yearDisplay.replace(/^Expected /, ""))}</i><span><b>${escapeHtml(item.name)}</b></span></div>`;
-    const group = document.createElementNS(SVG, "g");
-    group.style.setProperty("--pin-color", markerColor(item));
-    group.innerHTML = '<line class="edge" /><line /><g><circle r="6" /></g>';
-    el.querySelector("img").addEventListener("error", () => [el, group].forEach((part) => part.remove()));
-    el.addEventListener("click", () => openHistoryCard(item));
-    [["mouseenter", true], ["mouseleave", false], ["focus", true], ["blur", false]].forEach(([type, on]) =>
-      el.addEventListener(type, () => group.classList.toggle("lit", on || hasHistoryLine(el)))
-    );
-    historyLines.appendChild(group);
-    historyLines.after(el); // under the panel
-    return { ...place, box, el, group, lines: [...group.querySelectorAll("line")], dot: group.querySelector("g") };
-  }
-
-  /* The card of a place, over the show. The show waits, and goes on when the card closes */
-
-  function openHistoryCard(item) {
-    const show = historyRun;
-    if (!state.selectedId) show.resume = !show.paused;
-    pauseHistory(true);
-    // On the side of its photo; one in the middle opens on the right
-    const middle = mlMap.getContainer().clientWidth / 2;
-    const box = show.faces?.find((face) => face.item.id === item.id && face.box)?.box;
-    const end = box ? box.x2 : mlMap.project(nearestCopy(onMap(item), mlMap.getCenter().lng)).x;
-    detailCard.classList.toggle("on-left", show.framed && end <= middle);
-    selectLandmark(item.id);
-    detailCard.scrollTop = 0;
-    markHistoryCard();
-  }
-
-  function closeHistoryCard() {
-    markHistoryCard();
-    if (historyRun.resume && historyRun.at < 1) pauseHistory(false);
-    historyRun.resume = false;
-  }
-
-  // These have a line without pointing at them: the one of the open card, or else the new ones
-  const hasHistoryLine = (el) => el.matches(state.selectedId ? ".open" : ".latest");
-
-  function markHistoryCard() {
-    historyRun.faces.forEach(({ item, el, group }) => {
-      if (!el) return;
-      el.classList.toggle("open", item.id === state.selectedId);
-      group.classList.toggle("lit", hasHistoryLine(el) || el.matches(":hover"));
-    });
-  }
-
-  function drawHistoryLines() {
-    const { clientWidth, clientHeight } = mlMap.getContainer();
-    historyRun.faces.forEach((face) => {
-      drawFrameLine(face, face.box);
-      const { x, y } = mlMap.project(face.at);
-      const away = x < 0 || y < 0 || x > clientWidth || y > clientHeight || isBehindGlobe(face.at);
-      face.group.classList.toggle("behind-globe", away);
-      face.el.classList.toggle("far-side", away);
-    });
-  }
-
-  function clearHistoryPhotos() {
-    historyLines.replaceChildren();
-    historyShow.querySelectorAll(".history-photo").forEach((el) => el.remove());
-  }
-
-  const hideLayersForHistory = () => HISTORY_HIDDEN.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "none"));
-
-  // "replay": another region was picked during the show. It then starts again there, or, if it was paused, stays at that year
-  async function startHistory(replay = null) {
-    if (!mlMap || historyRun || !(state.styleReady || replay)) return;
-    if (quiz) stopQuiz();
-    if (state.orbiting) setOrbiting(false);
-    stopTour();
-    stopSpeaking();
-    closeFavorites();
-    setOptionsOpen(false);
-    const card = replay ? replay.card : Boolean(countryCard || (state.selectedId && smallCountryCards())); // comes back when the show closes
-    if (state.selectedId || countryCard) {
-      state.selectedId = null;
-      countryCard = null;
-      renderAll();
-    }
-    const show = { places: [], from: 0, card, at: replay?.at || 0, ms: HISTORY_MS, clock: 0, last: null, paused: Boolean(replay?.paused), lit: -1, counted: 0, face: -1, frame: 0, marker: null, faces: [], camera: null };
-    historyRun = show;
-    updateAddress();
-    syncAnthem();
-    appShell.classList.add("history-on");
-    historyShow.classList.remove("hidden");
-    ["historyYear", "historyEra", "historyCount"].forEach((id) => (document.getElementById(id).textContent = "\u00a0")); // until the places are there
-    historyToday = 1000;
-    drawHistoryChart([]);
-    const whole = state.region.slug === "all-world";
-    document.getElementById("historyWhere").textContent = whole ? "The whole world" : state.region.name;
-    document.getElementById("historyWorldBtn").classList.toggle("hidden", whole);
-    pauseHistory(show.paused);
-    mlMap.resize();
-    const soon = state.atlas === "vegas" ? [] : Promise.race([loadShortList("future"), new Promise((done) => setTimeout(done, DATED_WAIT_MS, []))]);
-    const [future] = await Promise.all([soon, loadDatedExtras(), state.styleReady || new Promise((done) => mlMap.once("style.load", done))]); // Antarctica has a map of its own
-    if (historyRun !== show) return;
-    const places = historyPlaces(future);
-    const opened = replay?.place && places.find(({ item }) => item.id === replay.place); // its card was open
-    show.places = places;
-    show.from = places.length ? Math.max(0, places[0].pos / 1000 - HISTORY_LEAD) : 0; // no empty centuries first
-    show.at ||= opened ? opened.pos / 1000 : show.from;
-    drawHistoryChart(places);
-
-    const world = state.region.slug === "all-world";
-    // In 3D the globe turns from the ancient Near East by way of Europe to the Americas
-    show.turns = world && state.is3D && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const cam = regionCamera(state.region);
-    // One card in the corner while the globe turns, as places come and go there, and on small screens
-    show.framed = !show.turns && mlMap.getContainer().clientWidth >= 700 && mlMap.getContainer().clientHeight >= 620;
-    if (show.framed) sizeHistoryRing();
-    appShell.classList.toggle("history-framed", show.framed);
-    const { offsetHeight, offsetTop } = historyShow.querySelector(".history-foot");
-    const foot = Math.max(offsetHeight + 34, mlMap.getContainer().clientHeight - offsetTop + 4);
-    const view = show.framed && !roundMap ? { ...historyFrameCamera(places.filter(({ item }) => !item.isExtra), foot), pitch: 0, bearing: 0 } : { center: show.turns ? historyCenter(show.at) : cam.center, zoom: cam.zoom - (world ? 0.25 : 0.35), pitch: 0, bearing: 0, padding: { top: 0, right: 0, left: 0, bottom: foot } };
-    // "tour": looking straight down does not switch 3D off
-    if (replay && !replay.jump && !show.turns && !roundMap) mlMap.flyTo({ ...view, duration: 900 }, { tour: true });
-    else mlMap.jumpTo(view, { tour: true });
-    show.radius = view.zoom < 3 ? 2.3 : 3.6;
-
-    updateBordersAndOverlays(); // hides what the show does without
-    mlMap.addSource("history", {
-      type: "geojson",
-      data: {
-        type: "FeatureCollection",
-        features: places.map(({ item, pos }) => ({
-          type: "Feature",
-          geometry: { type: "Point", coordinates: onMap(item) },
-          properties: { step: historyStep(pos), color: isToCome(item) ? "#ffffff" : markerColor(item) },
-        })),
-      },
-    });
-    for (let i = 0; i < HISTORY_STEPS; i++) {
-      mlMap.addLayer({
-        id: historyLayer(i),
-        type: "circle",
-        source: "history",
-        filter: ["==", ["get", "step"], i],
-        paint: {
-          "circle-color": ["get", "color"],
-          "circle-opacity": 0,
-          "circle-opacity-transition": { duration: 250 },
-          "circle-radius": 11,
-          "circle-radius-transition": { duration: 1100 },
-          "circle-blur": 0.9,
-          "circle-blur-transition": { duration: 1100 },
-          // What is to come is a ring, as on the map
-          ...(isAhead(i) && { "circle-stroke-color": COLORS.future, "circle-stroke-width": 2, "circle-stroke-opacity": 0, "circle-stroke-opacity-transition": { duration: 600 } }),
-        },
-      });
-    }
-
-    drawHistory(show.at);
-    await Promise.all([photoFile, loadPngPhotos()]);
-    if (historyRun !== show) return;
-    if (replay && mlMap.isMoving()) await new Promise((done) => mlMap.once("moveend", done));
-    if (historyRun !== show) return;
-    if (show.framed) frameHistory(show);
-    // Else one face for each stretch of the timeline: its best-known place that has a photo
-    for (let i = 0; i < HISTORY_FACES && !show.framed; i++) {
-      const from = (i / HISTORY_FACES) * 1000;
-      const best = places
-        .filter(({ pos }) => pos >= from && pos < from + 1000 / HISTORY_FACES)
-        .filter(canShowInHistory)
-        .filter(({ item, pos }) => !show.turns || kmBetween([item.lng, item.lat], historyCenter(pos / 1000)) < HISTORY_NEAR_KM) // on the side in view
-        .reduce((a, b) => (!a || b.item.notability > a.item.notability ? b : a), null);
-      if (!best) continue;
-      new Image().src = storedPhotos.get(best.item.id); // so that it is there in time
-      show.faces.push(best);
-    }
-    drawHistory(show.at);
-    show.frame = requestAnimationFrame(playHistory);
-    if (opened) openHistoryCard(opened.item);
-  }
-
-  function playHistory(now) {
-    const show = historyRun;
-    if (!show) return;
-    const passed = show.last === null ? 0 : Math.min(100, now - show.last); // a hidden tab does not skip ahead
-    if (!show.paused || show.at === 1) fadeHistoryLines(passed);
-    if (!show.paused && !show.dragged) {
-      const second = Math.floor(show.clock / 1000);
-      show.at = Math.min(1, show.at + passed / show.ms);
-      drawHistory(show.at);
-      if (second !== show.second) updateAddress(); // Safari only allows so many changes of the address
-      show.second = second;
-      if (show.at === 1) pauseHistory(true);
-    }
-    show.last = now;
-    show.frame = requestAnimationFrame(playHistory);
-  }
-
-  // The lines of photos that have had their time go. That of the newest one stays until the next, or the end of the show
-  function fadeHistoryLines(passed) {
-    const show = historyRun;
-    show.clock += passed;
-    const over = show.faces.filter(({ until }) => until && until <= show.clock);
-    if (!over.length) return;
-    over.forEach((face) => (face.until = 0));
-    markHistoryPhotos();
-  }
-
-  function markHistoryPhotos() {
-    const show = historyRun;
-    show.faces.forEach(({ el, group, until }, i) => {
-      if (!el) return;
-      [el, group].forEach((part) => part.classList.toggle("shown", i <= show.face));
-      el.classList.toggle("latest", (i === show.face && !show.ended) || Boolean(until));
-    });
-    markHistoryCard();
-  }
-
-  function drawHistory(at, jump = false) {
-    const show = historyRun;
-    const pos = at * 1000;
-    const year = historyYearAt(pos);
-    const ahead = pos > historyToday;
-    historyShow.classList.toggle("ahead", ahead);
-    document.getElementById("historyYear").textContent = formatYear(year);
-    const era = state.eras.find((e) => year >= e.start && year <= e.end) || state.eras.at(-1);
-    document.getElementById("historyEra").textContent = ahead ? "What is being built now" : era?.name || "";
-    document.getElementById("historyBar").style.clipPath = `inset(0 ${100 - at * 100}% 0 0)`;
-    document.getElementById("historyHead").style.left = `${at * 100}%`;
-    historyTrack.setAttribute("aria-valuenow", Math.round(at * 100));
-    historyTrack.setAttribute("aria-valuetext", formatYear(year));
-    if (show.turns) mlMap.jumpTo({ center: historyCenter(at) });
-
-    const step = at === 1 ? HISTORY_STEPS - 1 : Math.floor(at * HISTORY_STEPS) - 1;
-    while (show.lit < step) {
-      show.lit += 1;
-      const id = historyLayer(show.lit);
-      mlMap.setPaintProperty(id, "circle-opacity", 0.95);
-      if (isAhead(show.lit)) mlMap.setPaintProperty(id, "circle-stroke-opacity", 1);
-      mlMap.setPaintProperty(id, "circle-radius", show.radius);
-      mlMap.setPaintProperty(id, "circle-blur", 0);
-    }
-    while (show.lit > step) { // dragged back in time
-      const id = historyLayer(show.lit);
-      mlMap.setPaintProperty(id, "circle-opacity", 0);
-      if (isAhead(show.lit)) mlMap.setPaintProperty(id, "circle-stroke-opacity", 0);
-      mlMap.setPaintProperty(id, "circle-radius", 11);
-      mlMap.setPaintProperty(id, "circle-blur", 0.9);
-      show.lit -= 1;
-    }
-    while (show.counted && at < 1 && show.places[show.counted - 1].pos > pos) show.counted -= 1;
-    while (show.counted < show.places.length && (at === 1 || show.places[show.counted].pos <= pos)) show.counted += 1;
-    const count = show.places.length ? `${show.counted.toLocaleString("en")} of ${show.places.length.toLocaleString("en")}` : "no";
-    const withPhoto = show.framed && show.faces.length < show.places.length ? ` · ${show.faces.length} shown with a photo` : ""; // the others are only dots
-    document.getElementById("historyCount").textContent = `${count} places with a known year${withPhoto}`;
-
-    let face = show.face;
-    while (face + 1 < show.faces.length && show.faces[face + 1].pos <= pos) face += 1;
-    while (face >= 0 && show.faces[face].pos > pos) face -= 1;
-    const ended = at === 1;
-    if (show.framed && (face !== show.face || ended !== show.ended)) {
-      if (face - show.face > 4) jump = true; // begins in the middle, or the window changed size
-      show.faces.forEach((one, i) => {
-        if (jump || i > face) one.until = 0;
-        else if (i > show.face) one.until = show.clock + HISTORY_LINE_MS;
-      });
-      if (ended && !show.ended && face >= 0) show.faces[face].until = show.clock + HISTORY_LINE_MS;
-      show.face = face;
-      show.ended = ended;
-      markHistoryPhotos();
-    } else if (!show.framed && face !== show.face) {
-      show.face = face;
-      if (face >= 0) showHistoryFace(show.faces[face].item);
-      else {
-        historyPlace.classList.remove("shown");
-        show.marker?.remove();
-      }
-    }
-  }
-
-  function showHistoryFace(item) {
-    const show = historyRun;
-    historyPlace.classList.remove("shown");
-    show.marker?.remove();
-    const element = document.createElement("div");
-    element.className = "history-ring";
-    show.marker = new maplibregl.Marker({ element }).setLngLat(onMap(item)).addTo(mlMap);
-    setTimeout(() => {
-      if (historyRun !== show || show.faces[show.face]?.item !== item) return;
-      historyPlace.innerHTML = `<img src="${escapeHtml(storedPhotos.get(item.id))}" alt="" /><span><b>${escapeHtml(item.name)}</b><small>${escapeHtml([item.yearDisplay, item.regionName].filter(Boolean).join(" · "))}</small></span>`;
-      historyPlace.classList.add("shown");
-    }, 180);
-  }
-
-  // The button has a picture for each of the three things it does
-  function showPauseButton(does) {
-    historyPauseBtn.dataset.does = historyPauseBtn.title = does;
-    historyPauseBtn.setAttribute("aria-label", does);
-  }
-
-  function pauseHistory(on) {
-    if (!historyRun) return;
-    historyRun.paused = on;
-    showPauseButton(!on ? "Pause" : historyRun.at === 1 ? "Play again" : "Continue");
-    updateAddress();
-  }
-
-  function toggleHistory() {
-    if (historyRun.at === 1) {
-      stopHistory();
-      startHistory();
-    } else if (state.selectedId) {
-      historyRun.resume = true;
-      closeDetailBtn.click();
-    } else pauseHistory(!historyRun.paused);
-  }
-
-  // Takes the show off the map, and tells how to go on with it in another region
-  function clearHistory() {
-    const show = historyRun;
-    historyRun = null;
-    cancelAnimationFrame(show.frame);
-    show.marker?.remove();
-    clearHistoryPhotos();
-    historyPlace.classList.remove("shown");
-    if (state.styleReady) {
-      for (let i = 0; i < HISTORY_STEPS; i++) if (mlMap.getLayer(historyLayer(i))) mlMap.removeLayer(historyLayer(i));
-      if (mlMap.getSource("history")) mlMap.removeSource("history");
-    }
-    const paused = show.paused && !show.resume && show.at < 1;
-    return { paused, at: paused ? show.at : 0, card: show.card };
-  }
-
-  function stopHistory() {
-    if (!historyRun) return;
-    const { card } = clearHistory();
-    if (card && !state.selectedId) countryCard = chosenAreaCard();
-    historyShow.classList.add("hidden");
-    showPauseButton("Pause");
-    appShell.classList.remove("history-on", "history-framed");
-    if (state.styleReady) {
-      if (mlMap.getLayer("atlas-gpu-points")) mlMap.setLayoutProperty("atlas-gpu-points", "visibility", "visible");
-      updateBordersAndOverlays();
-    }
-    mlMap.resize();
-    applySidebar();
-    const cam = regionCamera(state.region);
-    mlMap.jumpTo({ center: cam.center, zoom: cam.zoom, pitch: state.is3D ? cam.pitch ?? 44 : 0, bearing: 0, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
-    renderAll();
-  }
-
-  /* Drag along the bars, or use the arrow keys, to go back and forth in time */
-
-  function seekHistory(at) {
-    if (!historyRun.frame) return; // still getting ready
-    historyRun.at = Math.max(0, Math.min(1, at));
-    drawHistory(historyRun.at, true);
-    if (historyRun.paused || historyRun.at === 1) pauseHistory(true); // its button depends on where we are
-    updateAddress();
-  }
-
-  const seekHistoryTo = (e) => {
-    const { left, width } = historyTrack.getBoundingClientRect();
-    seekHistory((e.clientX - left) / width);
-  };
-
-  historyTrack.addEventListener("pointerdown", (e) => {
-    if (!historyRun || e.button) return;
-    historyTrack.setPointerCapture(e.pointerId);
-    historyRun.dragged = true;
-    seekHistoryTo(e);
+  /* ---------------- PLAY HISTORY (see static/history.js) ---------------- */
+  historyCtrl = createHistoryController({
+    COLORS,
+    FUTURE_STATUS,
+    PNG_PHOTOS_URL,
+    SVG,
+    appShell,
+    detailCard,
+    closeDetailBtn,
+    state,
+    storedPhotos,
+    escapeHtml,
+    formatYear,
+    posToYear,
+    yearToPos,
+    fetchJson,
+    readExtras,
+    loadShortList,
+    goTo,
+    markerColor,
+    boxesOverlap,
+    drawFrameLine,
+    isBehindGlobe,
+    nearestCopy,
+    onMap,
+    regionCamera,
+    chosenAreaCard,
+    smallCountryCards,
+    selectLandmark,
+    applySidebar,
+    setOptionsOpen,
+    setOrbiting,
+    closeFavorites,
+    currentQuiz,
+    stopQuiz,
+    stopSpeaking,
+    stopTour,
+    syncAnthem,
+    renderAll,
+    updateAddress,
+    updateBordersAndOverlays,
+    getMap: () => mlMap,
+    isRoundMap: () => roundMap,
+    getPhotoFile: () => photoFile,
+    getCountryCard: () => countryCard,
+    setCountryCard: (val) => {
+      countryCard = val;
+    },
   });
-  historyTrack.addEventListener("pointermove", (e) => historyRun?.dragged && seekHistoryTo(e));
-  ["pointerup", "pointercancel"].forEach((type) => historyTrack.addEventListener(type, () => historyRun && (historyRun.dragged = false)));
-  historyTrack.addEventListener("keydown", (e) => {
-    const move = { ArrowLeft: -1, ArrowDown: -1, ArrowRight: 1, ArrowUp: 1 }[e.key];
-    if (!historyRun || !move) return;
-    e.preventDefault();
-    e.stopPropagation(); // they move the map otherwise
-    seekHistory(historyRun.at + move / HISTORY_STEPS);
-  });
+  function startHistory(...a) { return historyCtrl.start(...a); }
+  function stopHistory(...a) { return historyCtrl.stop(...a); }
+  function clearHistory(...a) { return historyCtrl.clear(...a); }
+  function toggleHistory(...a) { return historyCtrl.toggle(...a); }
+  function closeHistoryCard(...a) { return historyCtrl.closeCard(...a); }
+  function hideLayersForHistory(...a) { return historyCtrl.hideLayers(...a); }
+  function drawHistoryLines(...a) { return historyCtrl.drawLines(...a); }
+  function frameHistory(...a) { return historyCtrl.frame(...a); }
+  function drawHistory(...a) { return historyCtrl.draw(...a); }
 
-  const historyBtn = document.getElementById("historyBtn");
-  historyBtn.addEventListener("click", () => startHistory());
-  historyPauseBtn.addEventListener("click", toggleHistory);
-  document.getElementById("historyWorldBtn").addEventListener("click", () => goTo("world", "all-world"));
-  historyPlace.addEventListener("click", () => {
-    const item = historyRun?.faces[historyRun.face]?.item;
-    if (item) openHistoryCard(item);
-  });
-  document.getElementById("historyCloseBtn").addEventListener("click", () => {
-    stopHistory();
-    historyBtn.focus({ preventScroll: true });
-  });
 
   /* ---------------- GUIDED TOUR ---------------- */
 
@@ -7665,1174 +7052,61 @@
     btn.addEventListener("click", pauseTour, { capture: true });
   });
 
-  /* ---------------- QUIZ ---------------- */
-
-  const QUIZ_QUESTIONS = 10;
-  // Quizzes about places, and what to do when there are fewer than three
-  const PLACE_QUIZZES = {
-    view: "There are not enough places on screen. Move the map, or clear the filters.",
-    favorites: "Save at least 3 landmarks as favorites first: open a place and press the heart beside its name.",
-    "photo-view": "There are not enough places with photos on screen. Move the map, or clear the filters.",
-    "photo-favorites": "Save at least 3 landmarks with photos as favorites first.",
-  };
-  const QUIZ_VIEW_PLACES = 40; // only the best known places on screen are asked
-  const QUIZ_SCORES_KEY = "picture_atlas_quiz_scores_v1";
-  const QUIZ_DAILY_KEY = "picture_atlas_daily_v1";
-  const DAILY_ROUNDS = 5;
-  const quizBtn = document.getElementById("quizBtn");
-  const quizPanel = document.getElementById("quizPanel");
-  const quizLightbox = document.getElementById("quizLightbox");
-  const quizLightboxImg = quizLightbox?.querySelector("img");
-  const quizLightboxClose = document.getElementById("quizLightboxClose");
-  const hiResPhoto = (url) => (url ? url.replace("/330px-", "/960px-") : url);
-  let photoQuizPromise = null;
-  let preferredQuizMode = null;
-  let quizAudioCtx = null;
-
-  function playQuizTone(kind) {
-    if (!state.quizSound) return;
-    try {
-      const Ctx = window.AudioContext || window.webkitAudioContext;
-      if (!Ctx) return;
-      quizAudioCtx ||= new Ctx();
-      if (quizAudioCtx.state === "suspended") quizAudioCtx.resume();
-      const now = quizAudioCtx.currentTime;
-      const notes =
-        kind === "fanfare"
-          ? [[523.25, 0, 0.13], [659.25, 0.09, 0.13], [783.99, 0.18, 0.14], [1046.5, 0.28, 0.28]]
-          : kind === "gold"
-          ? [[523.25, 0, 0.11], [659.25, 0.08, 0.12], [783.99, 0.16, 0.22]]
-          : kind === "good"
-          ? [[587.33, 0, 0.1], [783.99, 0.09, 0.18]]
-          : kind === "ok"
-          ? [[493.88, 0, 0.15]]
-          : [[246.94, 0, 0.13], [196.0, 0.1, 0.2]];
-      notes.forEach(([freq, offset, dur]) => {
-        const osc = quizAudioCtx.createOscillator();
-        const gain = quizAudioCtx.createGain();
-        osc.type = kind === "miss" ? "triangle" : "sine";
-        osc.frequency.setValueAtTime(freq, now + offset);
-        gain.gain.setValueAtTime(0.0001, now + offset);
-        gain.gain.exponentialRampToValueAtTime(kind === "miss" ? 0.055 : 0.07, now + offset + 0.02);
-        gain.gain.exponentialRampToValueAtTime(0.0001, now + offset + dur);
-        osc.connect(gain);
-        gain.connect(quizAudioCtx.destination);
-        osc.start(now + offset);
-        osc.stop(now + offset + dur + 0.02);
-      });
-    } catch (_) {}
-  }
-
-  function localDateIso(daysOffset = 0) {
-    const d = new Date();
-    d.setDate(d.getDate() + daysOffset);
-    const y = d.getFullYear();
-    const m = String(d.getMonth() + 1).padStart(2, "0");
-    const day = String(d.getDate()).padStart(2, "0");
-    return `${y}-${m}-${day}`;
-  }
-
-  function readDailyState() {
-    try {
-      return JSON.parse(localStorage.getItem(QUIZ_DAILY_KEY) || "{}") || {};
-    } catch (_) {
-      return {};
-    }
-  }
-
-  function dailyStreakNow(daily = readDailyState()) {
-    const today = localDateIso(0);
-    const yest = localDateIso(-1);
-    return daily.lastDate === today || daily.lastDate === yest ? daily.streak || 0 : 0;
-  }
-
-  function recordDailyScore(dateStr, points, exact, answers) {
-    const daily = readDailyState();
-    const results = daily.results || {};
-    const already = Boolean(results[dateStr]);
-    const emojis = answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
-    const scores = answers.map((a) => a.points);
-    if (!already) {
-      const yest = localDateIso(-1);
-      const streak = daily.lastDate === yest ? (daily.streak || 0) + 1 : 1;
-      daily.streak = streak;
-      daily.bestStreak = Math.max(daily.bestStreak || 0, streak);
-      daily.lastDate = dateStr;
-      results[dateStr] = { points, exact, total: answers.length, emojis, scores };
-      daily.results = results;
-      try {
-        localStorage.setItem(QUIZ_DAILY_KEY, JSON.stringify(daily));
-      } catch (_) {}
-    }
-    return { official: !already, saved: results[dateStr], streak: daily.streak || 1, bestStreak: daily.bestStreak || 1 };
-  }
-
-  const {
-    kmBetween,
-    polygonsOf,
-    areaKm2,
-    nearestOnOutline,
-    pickDailyQuestions: _pickDailyQuestions,
-    pickQuestions: _pickQuestions,
-    quizScoreKey,
-    quizRank,
-    endlessRank,
-    difficultyLabel,
-    endlessBankKm,
-    endlessSafeKm,
-    sortPoolByDifficulty,
-    pickNextAdaptive,
-    quizPipsHtml,
-  } = QuizLogic;
-  const pickDailyQuestions = (items, dateStr) => _pickDailyQuestions(items, dateStr, DAILY_ROUNDS);
-  const pickQuestions = (items) => _pickQuestions(items, QUIZ_QUESTIONS);
-
-  function loadPhotoQuizIds() {
-    photoQuizPromise ||= fetchJson(PHOTO_QUIZ_URL).catch(() => {
-      photoQuizPromise = null;
-      return null;
-    });
-    return photoQuizPromise;
-  }
-
-  function openQuizLightbox(src, fallbackSrc) {
-    if (!quizLightbox || !quizLightboxImg || !src) return;
-    quizLightboxImg.onerror = () => {
-      if (fallbackSrc && quizLightboxImg.src !== fallbackSrc) quizLightboxImg.src = fallbackSrc;
-      else closeQuizLightbox();
-    };
-    quizLightboxImg.src = src;
-    quizLightbox.classList.remove("hidden");
-  }
-
-  function closeQuizLightbox() {
-    if (!quizLightbox) return;
-    quizLightbox.classList.add("hidden");
-    if (quizLightboxImg) quizLightboxImg.removeAttribute("src");
-  }
-
-  quizLightbox?.addEventListener("click", (e) => {
-    if (e.target === quizLightbox || e.target === quizLightboxClose) closeQuizLightbox();
+  /* ---------------- QUIZ (see static/quiz.js) ---------------- */
+  quizCtrl = createQuizController({
+    CAPITALS_URL,
+    PHOTO_QUIZ_URL,
+    SPLIT_COUNTRIES,
+    MOBILE_QUERY,
+    NO_FEATURES,
+    appShell,
+    state,
+    escapeHtml,
+    getMap: () => mlMap,
+    getFavorites: () => favorites,
+    isRoundMap: () => roundMap,
+    clearCountryCard: () => {
+      countryCard = null;
+    },
+    setOwnCamera: (cam) => {
+      ownCamera = cam;
+    },
+    fetchJson,
+    fetchStoredPhotos,
+    goTo,
+    ensureAtlasBordersLoaded,
+    knownPhoto,
+    tagInfo,
+    findIdsInView,
+    getFilteredLandmarks,
+    computeRegionLabelGeoJson,
+    findFeatureAt,
+    outerRings,
+    setSourceData,
+    isLightBasemap,
+    spinsGlobe,
+    regionCamera,
+    applySidebar,
+    setOptionsOpen,
+    setOrbiting,
+    stopTour,
+    stopSpeaking,
+    stopAnthem,
+    update3DButton,
+    updateBordersAndOverlays,
+    renderDetailCard,
+    renderAll,
+    savePrefs,
+    showLoadError,
   });
-
-  function readQuizScores() {
-    try {
-      return JSON.parse(localStorage.getItem(QUIZ_SCORES_KEY) || "{}") || {};
-    } catch (_) {
-      return {};
-    }
-  }
-
-  function recordQuizScore(set, mode, { points, exact, total, survived, avgKm }) {
-    const key = quizScoreKey(set, mode);
-    const scores = readQuizScores();
-    const prev = scores[key] || { best: -1, plays: 0, top: [] };
-    const metric = mode === "endless" ? survived : points;
-    const isNewBest = metric > prev.best;
-    const todayStr = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-    const runId = Date.now();
-    const entry =
-      mode === "endless"
-        ? { id: runId, survived, exact, points, avgKm: Math.round(avgKm), date: todayStr }
-        : { id: runId, points, exact, total, date: todayStr };
-    const top = [...(prev.top || []), entry]
-      .sort((a, b) => (mode === "endless" ? b.survived - a.survived || b.points - a.points : b.points - a.points || b.exact - a.exact))
-      .slice(0, 5);
-    const next = {
-      best: Math.max(prev.best, metric),
-      plays: (prev.plays || 0) + 1,
-      top,
-    };
-    scores[key] = next;
-    try {
-      localStorage.setItem(QUIZ_SCORES_KEY, JSON.stringify(scores));
-    } catch (_) {}
-    return { ...next, isNewBest: prev.plays > 0 && isNewBest, firstRun: prev.plays === 0, runId };
-  }
-
-  function quizSetLabel(set) {
-    if (set === "photo:world:all-world") return "World Photo Quiz";
-    if (set === "photo-view") return "Photo Quiz (on screen)";
-    if (set === "photo-favorites") return "Photo Quiz (favorites)";
-    if (set === "view") return "Places on screen";
-    if (set === "favorites") return "Favorite places";
-    const [kind, atlas, slug] = set.split(":");
-    if (kind === "regions") return `Regions of ${atlas === "us" || atlas === "uk" ? "the " : ""}${SPLIT_COUNTRIES[atlas] || atlas}`;
-    const area = slug === "all-world" ? "the World" : CONTINENTS.find((c) => `group-${c.toLowerCase().replace(" ", "-")}` === slug) || slug;
-    return `${kind === "capitals" ? "Capitals" : "Countries"} of ${area}`;
-  }
-
-  const ADJECTIVE = {
-    australia: "Australian", brazil: "Brazilian", canada: "Canadian", china: "Chinese", france: "French",
-    germany: "German", india: "Indian", indonesia: "Indonesian", iran: "Iranian", italy: "Italian",
-    japan: "Japanese", mexico: "Mexican", russia: "Russian", spain: "Spanish", turkey: "Turkish",
-    uk: "UK", us: "US", Africa: "African", Asia: "Asian", Europe: "European",
-    "North America": "North American", "South America": "South American", Oceania: "Oceanian",
-  };
-
-  function quizVerdict(run) {
-    const { set, points, questions, answers } = run;
-    const pct = questions.length ? points / questions.length : 0;
-    const [kind, atlas, slug] = set.split(":");
-    const bestAns = [...answers].sort((a, b) => b.points - a.points || a.km - b.km)[0];
-    const worstAns = [...answers].sort((a, b) => a.points - b.points || b.km - a.km)[0];
-
-    let lead = "";
-    if (kind === "regions") {
-      const adj = ADJECTIVE[atlas] || SPLIT_COUNTRIES[atlas] || atlas;
-      lead = pct >= 82 ? `You really know your ${adj} geography!` : pct >= 58 ? `Solid knowledge of ${adj} regions.` : `Good warm-up across ${SPLIT_COUNTRIES[atlas] || atlas}.`;
-    } else if ((kind === "countries" || kind === "capitals") && slug !== "all-world") {
-      const cont = CONTINENTS.find((c) => `group-${c.toLowerCase().replace(" ", "-")}` === slug);
-      const adj = ADJECTIVE[cont] || cont || "world";
-      const noun = kind === "capitals" ? "capitals" : "geography";
-      lead = pct >= 82 ? `You know your ${adj} ${noun} cold!` : pct >= 58 ? `Nice instincts across ${cont || "the map"}.` : `Plenty of corners of ${cont || "the map"} left to discover.`;
-    } else {
-      const byCont = new Map();
-      answers.forEach((a) => {
-        const c = a.question.continent;
-        if (!c) return;
-        const arr = byCont.get(c) || [];
-        arr.push(a.points);
-        byCont.set(c, arr);
-      });
-      const rankedCont = [...byCont.entries()]
-        .filter(([, arr]) => arr.length >= 2)
-        .map(([c, arr]) => [c, Math.round(arr.reduce((s, n) => s + n, 0) / arr.length)])
-        .sort((a, b) => b[1] - a[1]);
-      if (rankedCont.length && rankedCont[0][1] >= 75) {
-        lead = `Sharpest in ${rankedCont[0][0]} (avg ${rankedCont[0][1]} pts).`;
-      } else {
-        lead = pct >= 82 ? "Impressive eye for world landmarks!" : pct >= 58 ? "Strong run across the globe." : "Tough set - try clicking photos to zoom in or using a hint.";
-      }
-    }
-
-    const detail = bestAns && bestAns.points >= 70
-      ? ` Closest: ${bestAns.question.name} (${bestAns.exact ? "spot on!" : distanceText(bestAns.km)}).`
-      : worstAns && worstAns.km > 100
-      ? ` Trickiest: ${worstAns.question.name} (${distanceText(worstAns.km)} away).`
-      : "";
-    return `${lead}${detail}`;
-  }
-
-  function quizShareText(run) {
-    if (run.mode === "daily") {
-      const emojis = run.answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
-      const nums = `[${run.answers.map((a) => a.points).join(", ")}]`;
-      const maxPts = run.questions.length * 100;
-      const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-      const streakStr = run.dailyRecord?.streak >= 2 ? ` · 🔥${run.dailyRecord.streak}` : "";
-      return `Picture Atlas Daily · ${dayLabel}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})${streakStr}\n${emojis}\n${nums}\nhttps://pictureatlas.org/quiz`;
-    }
-    if (run.mode === "endless") {
-      const tail = run.answers.slice(-20);
-      const emojis = tail.map((a) => (a.bust ? "🟥" : a.safe ? "🟨" : a.points >= 60 ? "🟩" : "🟧")).join("");
-      const nums = `[${tail.map((a) => a.points).join(", ")}]`;
-      const survived = run.answers.filter((a) => !a.bust).length;
-      const cleared = run.cleared ? " (Cleared!)" : "";
-      return `Picture Atlas · ${quizSetLabel(run.set)} (Endless ${run.bankStart.toLocaleString("en")} km)\nSurvived ${survived} ${survived === 1 ? "round" : "rounds"}${cleared} (${endlessRank(survived, run.cleared)})\n${emojis}\n${nums}\nhttps://pictureatlas.org/quiz`;
-    }
-    const emojis = run.answers.map((a) => (a.points >= 90 ? "🟨" : a.points >= 60 ? "🟩" : a.points >= 25 ? "🟧" : "⬜")).join("");
-    const nums = `[${run.answers.map((a) => a.points).join(", ")}]`;
-    const maxPts = run.questions.length * 100;
-    return `Picture Atlas · ${quizSetLabel(run.set)}\n${run.points}/${maxPts.toLocaleString("en")} (${quizRank(run.points, maxPts)})\n${emojis}\n${nums}\nhttps://pictureatlas.org/quiz`;
-  }
-  const CONTINENTS = ["Africa", "Asia", "Europe", "North America", "Oceania", "South America"];
-  // Not asked: Antarctica, disputed areas, and regions an ocean away from the rest of their country
-  const QUIZ_SKIP = new Set(["antarctica", "siachen-glacier", "guadeloupe", "martinique", "french-guiana", "reunion", "mayotte"]);
-  // The map shortens long names
-  const FULL_WORDS = {
-    "Barb.": "Barbuda", "Dem.": "Democratic", "Eq.": "Equatorial", "Fr.": "French", "Gren.": "the Grenadines",
-    "Herz.": "Herzegovina", "Is.": "Islands", "N.": "Northern", "Rep.": "Republic", "S.": "South", "Vin.": "Vincent", "W.": "Western",
-  };
-  const FULL_NAMES = { congo: "Republic of the Congo", "dem-rep-congo": "Democratic Republic of the Congo" };
-  const fullName = ({ slug, name }) =>
-    state.atlas === "world" ? FULL_NAMES[slug] || name.replace(/\b\w+\./g, (word) => FULL_WORDS[word] || word) : name;
-
-  // After each guess, show a brief animated feedback border before moving to the next question
-  const QUIZ_LOOK_MS = 1600; // time to inspect the answer on the map before zooming back out
-  const QUIZ_REVEAL_MS = 1600; // feedback border duration before auto-advancing
-  const QUIZ_PAUSE_MS = 320; // ignore accidental double clicks right after answering
-  let quizAreaTimer = null;
-  let quizRevealTimer = null;
-  let quizMarkers = [];
-  let quizHiddenLayers = [];
-  let capitalsPromise = null;
-
-  function loadCapitals() {
-    capitalsPromise ||= fetchJson(CAPITALS_URL).catch((e) => {
-      capitalsPromise = null; // try again next time
-      throw e;
-    });
-    return capitalsPromise;
-  }
-
-  // Everything that can be asked, and how many km off costs about two thirds of the points
-  function quizPool(kind, slug, borders, capitals) {
-    const areas = borders
-      .filter((f) => slug === state.meta.allSlug || slug === `group-${f.properties.nation.toLowerCase().replaceAll(" ", "-")}`)
-      .map((feature) => ({ feature, name: fullName(feature.properties), continent: feature.properties.nation || "", km2: areaKm2(feature) }));
-    // Leave out what is too small to click
-    const smallest = state.atlas === "world" ? 2000 : 0.00005 * areas.reduce((sum, a) => sum + a.km2, 0);
-    const clickable = areas.filter((a) => a.km2 >= smallest && !QUIZ_SKIP.has(a.feature.properties.slug));
-    const sizes = clickable.map((a) => a.km2).sort((a, b) => a - b);
-    const scaleKm = 1.5 * Math.sqrt(sizes[Math.floor(sizes.length / 2)]);
-    if (kind !== "capitals") return { items: clickable, scaleKm };
-    const items = capitals.flatMap((city) => {
-      const country = areas.find((a) => a.feature.properties.slug === city.country);
-      return country ? [{ ...country, name: city.name, country: country.name, city: [city.lng, city.lat], level: city.level }] : [];
-    });
-    return { items, scaleKm };
-  }
-
-  function quizSetOptions() {
-    const places = (kind) =>
-      [["all-world", "the world"], ...CONTINENTS.map((name) => [`group-${name.toLowerCase().replace(" ", "-")}`, name])]
-        .map(([slug, name]) => `<option value="${kind}:world:${slug}">${kind === "capitals" ? "Capitals" : "Countries"} of ${name}</option>`)
-        .join("");
-    const regions = Object.entries(SPLIT_COUNTRIES).map(([atlas, name]) => `<option value="regions:${atlas}:all-${atlas}">Regions of ${atlas === "us" || atlas === "uk" ? "the " : ""}${name}</option>`);
-    const favCount = favorites.filter((place) => !Favorites.isArea(place)).length;
-    const favPhotoCount = favorites.filter((place) => !Favorites.isArea(place) && place.photo).length;
-    return `<optgroup label="Photo quiz (guess from photo)">
-        <option value="photo:world:all-world">World famous landmarks</option>
-        <option value="photo-view">Places on screen now</option>
-        <option value="photo-favorites">My favorites (${favPhotoCount})</option>
-      </optgroup>
-      <optgroup label="Places">
-        <option value="view">Places on screen now</option>
-        <option value="favorites">My favorites (${favCount})</option>
-      </optgroup>
-      <optgroup label="Countries">${places("countries")}</optgroup>
-      <optgroup label="Capitals">${places("capitals")}</optgroup>
-      <optgroup label="Regions of a country">${regions.join("")}</optgroup>`;
-  }
-
-  // What can be asked in a quiz about places
-  function quizPlaces(set) {
-    const ask = (place, where, photo, extra = {}) => ({
-      name: place.name,
-      where,
-      photo,
-      city: [place.lng, place.lat],
-      feature: null,
-      continent: extra.continent || "",
-      year: extra.year || "",
-      category: extra.category || "",
-      note: extra.note || "",
-      notability: extra.notability || 0,
-    });
-    const needPhoto = set.startsWith("photo");
-    let places;
-    if (set === "favorites" || set === "photo-favorites") {
-      places = favorites
-        .filter((place) => !Favorites.isArea(place))
-        .map((place) => ask(place, [place.region, place.country].filter(Boolean).join(", "), place.photo, { year: place.year || "", note: place.text || "" }));
-    } else if (roundMap || !mlMap) {
-      return [];
-    } else {
-      const ids = findIdsInView();
-      places = getFilteredLandmarks(true)
-        .filter((item) => ids.has(item.id) && (!needPhoto || (knownPhoto(item)?.img && PhotoAddress.labelOf(knownPhoto(item).img) === "Photo")))
-        .sort((a, b) => b.notability - a.notability)
-        .slice(0, QUIZ_VIEW_PLACES)
-        .map((item) =>
-          ask(item, state.atlas === "vegas" ? "" : item.regionName, knownPhoto(item)?.img, {
-            continent: state.atlas === "world" ? item.groupName || "" : "",
-            year: item.yearDisplay || "",
-            category: tagInfo(item).text || "",
-            note: (item.condition || "").replace(/\s*—\s*/g, " - "),
-            notability: item.notability || 0,
-          })
-        );
-    }
-    const names = new Set(); // "Where is Hyde Park?" has one answer
-    return places.filter(({ name, city, photo }) => (!needPhoto || photo) && Math.abs(city[1]) < 85 && !names.has(name) && names.add(name));
-  }
-
-  // Frame around the places, with room to spare, so that its edges do not give the outer ones away
-  function placeBounds(items) {
-    const [[west, south], [east, north]] = quizBounds(items, null, [-85, 85]);
-    const padLat = Math.max(0.002, (north - south) * 0.15);
-    const padLng = Math.max(0.002, (east - west) * 0.15);
-    const wide = east - west + 2 * padLng > 340;
-    return [[wide ? -168 : west - padLng, Math.max(-82, south - padLat)], [wide ? 180 : east + padLng, Math.min(84, north + padLat)]];
-  }
-
-  function openQuizSetup(forceMode = null) {
-    const set = quiz?.set || (state.atlas in SPLIT_COUNTRIES ? `regions:${state.atlas}:all-${state.atlas}` : "photo:world:all-world");
-    const todayDone = Boolean(readDailyState().results?.[localDateIso(0)]);
-    const mode = forceMode || quiz?.mode || preferredQuizMode || (todayDone ? "classic" : "daily");
-    stopQuiz();
-    setOptionsOpen(false);
-    quiz = { phase: "setup", set, mode };
-    renderQuiz();
-  }
-
-  async function startQuiz(set, mode = quiz?.mode || preferredQuizMode || "classic") {
-    preferredQuizMode = mode === "endless" ? "endless" : mode === "daily" ? "daily" : "classic";
-    const isDaily = preferredQuizMode === "daily";
-    const effectiveSet = isDaily ? "photo:world:all-world" : set;
-    const photoOnly = effectiveSet.startsWith("photo");
-    const isViewSet = effectiveSet === "view" || effectiveSet === "photo-view";
-    const isFavSet = effectiveSet === "favorites" || effectiveSet === "photo-favorites";
-    const places = PLACE_QUIZZES[effectiveSet] && ((quizRunning() && quiz.places) || quizPlaces(effectiveSet)); // the same ones when played again
-    if (places?.length < 3) {
-      quiz = { phase: "setup", set: effectiveSet, mode: preferredQuizMode, note: isViewSet && roundMap ? "This one does not work on the round map." : PLACE_QUIZZES[effectiveSet] };
-      renderQuiz();
-      return;
-    }
-    const [kind, atlas, slug] = isViewSet ? ["view", state.atlas, state.region.slug] : isFavSet ? ["favorites", "world", "all-world"] : effectiveSet.split(":");
-    countryCard = null;
-    renderDetailCard();
-    const run = { places, photoOnly, mode: preferredQuizMode, dailyDate: isDaily ? localDateIso(0) : null, phase: "loading", set: effectiveSet, was3D: quizRunning() ? quiz.was3D : state.is3D };
-    quiz = run;
-    if (state.orbiting) setOrbiting(false);
-    stopTour();
-    // Flat, with north up: a drag then moves the map, and nobody gets lost
-    state.is3D = false;
-    update3DButton();
-    state.sheetOpen = false;
-    appShell.classList.add("quiz-on");
-    stopSpeaking();
-    stopAnthem();
-    applySidebar();
-    mlMap?.resize();
-    renderQuiz();
-    let capitals = null;
-    let curatedIds = null;
-    try {
-      [capitals, , , , curatedIds] = await Promise.all([
-        kind === "capitals" ? loadCapitals() : null,
-        kind === "view" ? null : goTo(atlas, slug),
-        ensureAtlasBordersLoaded(atlas, true),
-        kind === "photo" ? fetchStoredPhotos(atlas, slug) : null,
-        kind === "photo" ? loadPhotoQuizIds() : null,
-      ]);
-    } catch (e) {
-      if (quiz === run) stopQuiz();
-      showLoadError(e, () => startQuiz(set));
-      return;
-    }
-    if (quiz !== run) return;
-    const borders = atlas === "vegas" ? [] : state.bordersByAtlas.get(atlas)?.features;
-    if (state.atlas !== atlas || state.region?.slug !== slug || !borders) {
-      stopQuiz();
-      showLoadError(new Error("Quiz map not loaded"), () => startQuiz(set));
-      return;
-    }
-    if (kind === "view") {
-      state.selectedId = null;
-      renderAll(); // without the pins and photos
-    }
-    let resolvedPlaces = places;
-    if (kind === "photo") {
-      const allow = Array.isArray(curatedIds) && curatedIds.length ? new Set(curatedIds) : null;
-      const seen = new Set();
-      resolvedPlaces = [...(state.landmarks || [])]
-        .filter((item) => (!allow || allow.has(item.id)) && Math.abs(item.lat) < 85 && knownPhoto(item)?.img && PhotoAddress.labelOf(knownPhoto(item).img) === "Photo" && !seen.has(item.name) && seen.add(item.name))
-        .sort((a, b) => b.notability - a.notability)
-        .slice(0, allow ? 260 : 180)
-        .map((item) => ({
-          name: item.name,
-          where: item.regionName,
-          continent: item.groupName || "",
-          year: item.yearDisplay || "",
-          category: tagInfo(item).text || "",
-          note: (item.condition || "").replace(/\s*—\s*/g, " - "),
-          notability: item.notability || 0,
-          photo: knownPhoto(item).img,
-          city: [item.lng, item.lat],
-          feature: null,
-        }));
-      run.places = resolvedPlaces;
-    }
-    const { items, scaleKm } = resolvedPlaces ? { items: resolvedPlaces, scaleKm: 0 } : quizPool(kind, slug, borders, capitals);
-    if (!items.length) {
-      stopQuiz();
-      showLoadError(new Error("Quiz data not loaded"), () => startQuiz(set, mode));
-      return;
-    }
-    const bounds = kind === "photo" ? quizBounds(items, slug) : resolvedPlaces ? placeBounds(items) : quizBounds(items, slug);
-    const heightKm = 111 * (bounds[1][1] - bounds[0][1]);
-    const finalScale = Math.max(scaleKm, heightKm / (resolvedPlaces ? 8 : 10));
-    const isEndless = run.mode === "endless";
-    const bankStart = isEndless ? endlessBankKm(finalScale, slug, effectiveSet) : 0;
-    const safeKm = isEndless ? endlessSafeKm(finalScale, bankStart) : 0;
-    Object.assign(run, {
-      borders,
-      bounds,
-      scaleKm: finalScale,
-      pool: isEndless ? sortPoolByDifficulty(items) : null,
-      used: isEndless ? new Set() : null,
-      difficulty: 0.15,
-      bankStart,
-      bankKm: bankStart,
-      safeKm,
-      skipsLeft: isEndless ? 2 : 0,
-      skippedNote: "",
-      cleared: false,
-      questions: isEndless ? [] : run.mode === "daily" ? pickDailyQuestions(items, run.dailyDate) : pickQuestions(items),
-      at: -1,
-      points: 0,
-      exact: 0,
-      streak: 0,
-      bestStreak: 0,
-      hintLevel: 0,
-      answers: [],
-    });
-    applyQuizToMap();
-    nextQuestion();
-  }
-
-  function finishQuizRun() {
-    quiz.phase = "done";
-    if (!quiz.recorded) {
-      const avgKm = quiz.answers.length ? quiz.answers.reduce((s, a) => s + a.km, 0) / quiz.answers.length : 0;
-      const survived = quiz.answers.filter((a) => !a.bust).length;
-      if (quiz.mode === "daily") {
-        quiz.dailyRecord = recordDailyScore(quiz.dailyDate, quiz.points, quiz.exact, quiz.answers);
-        quiz.recorded = { isNewBest: quiz.dailyRecord.official, top: [] };
-      } else {
-        quiz.recorded = recordQuizScore(quiz.set, quiz.mode, {
-          points: quiz.points,
-          exact: quiz.exact,
-          total: quiz.questions.length,
-          survived,
-          avgKm,
-        });
-      }
-      if (quiz.recorded?.isNewBest || quiz.cleared) playQuizTone("fanfare");
-    }
-  }
-
-  function clearQuizFeedbackBorder() {
-    clearTimeout(quizRevealTimer);
-    quizRevealTimer = null;
-    quizPanel.classList.remove("quiz-fb", "quiz-fb-static", "quiz-fb-gold", "quiz-fb-good", "quiz-fb-ok", "quiz-fb-miss");
-  }
-
-  function nextQuestion() {
-    closeQuizLightbox();
-    clearQuizFeedbackBorder();
-    quiz.at += 1;
-    quiz.hintLevel = 0;
-    if (quiz.mode === "endless") {
-      if (quiz.bankKm <= 0) {
-        finishQuizRun();
-      } else {
-        const nextItem = pickNextAdaptive(quiz);
-        if (!nextItem) {
-          quiz.cleared = true;
-          finishQuizRun();
-        } else {
-          quiz.questions.push(nextItem);
-          quiz.phase = "ask";
-        }
-      }
-    } else if (quiz.at < quiz.questions.length) {
-      quiz.phase = "ask";
-    } else {
-      finishQuizRun();
-    }
-    drawQuizAnswer();
-    clearTimeout(quizAreaTimer);
-    showQuizArea();
-    renderQuiz();
-  }
-
-  function skipQuizQuestion() {
-    if (!quiz || quiz.phase !== "ask" || quiz.mode !== "endless" || quiz.skipsLeft <= 0) return;
-    const skipped = quiz.questions[quiz.at];
-    quiz.skipsLeft -= 1;
-    quiz.difficulty = Math.max(0, quiz.difficulty - 0.08);
-    quiz.skippedNote = `Skipped ${skipped.name}${skipped.where ? ` (${skipped.where})` : ""} - 0 km lost`;
-    quiz.questions.pop();
-    quiz.at -= 1;
-    nextQuestion();
-  }
-
-  // West, south, east and north of the main piece of land
-  function mainBox(feature) {
-    const boxes = outerRings(feature).map((ring) => {
-      const lngs = ring.map((pt) => pt[0]);
-      const lats = ring.map((pt) => pt[1]);
-      return [Math.min(...lngs), Math.min(...lats), Math.max(...lngs), Math.max(...lats)];
-    });
-    return boxes.reduce((a, b) => ((b[2] - b[0]) * (b[3] - b[1]) > (a[2] - a[0]) * (a[3] - a[1]) ? b : a));
-  }
-
-  // Frame around everything that can be asked, so that no answer lies out of view
-  function quizBounds(items, slug, [lowest, highest] = [-56, 74]) {
-    if (slug === "all-world") return [[-168, -56], [180, 76]];
-    const boxes = items
-      .filter(({ feature, city }) => city || slug !== "group-europe" || feature.properties.slug !== "russia") // would shrink Europe
-      .map(({ feature, city }) => (city ? [...city, ...city] : mainBox(feature)));
-    // The Pacific islands lie on both sides of the date line
-    const frame = (shift) => {
-      const moved = boxes.map(([w, s, e, n]) => (shift && w < 0 ? [w + 360, s, e + 360, n] : [w, s, e, n]));
-      const edge = (pick, i) => pick(...moved.map((box) => box[i]));
-      return [[edge(Math.min, 0), Math.max(lowest, edge(Math.min, 1))], [edge(Math.max, 2), Math.min(highest, edge(Math.max, 3))]];
-    };
-    const [plain, shifted] = [frame(false), frame(true)];
-    return shifted[1][0] - shifted[0][0] < plain[1][0] - plain[0][0] ? shifted : plain;
-  }
-
-  function showQuizArea() {
-    if (!quizRunning() || !quiz.bounds) return;
-    const side = MOBILE_QUERY.matches ? 14 : 60;
-    const bottom = quiz.phase === "done" ? 340 : quiz.photoOnly ? 320 : 215;
-    mlMap.fitBounds(quiz.bounds, { padding: { top: 60, bottom, left: side, right: side }, pitch: 0, bearing: 0, duration: 700 });
-  }
-
-  // The same place in the copy of the world on screen
-  const nearView = ([lng, lat]) => [lng - 360 * Math.round((lng - mlMap.getCenter().lng) / 360), lat];
-
-  function frameQuizReveal(ans) {
-    if (!mlMap || !ans?.from || !ans?.to) return;
-    if (ans.bust || ans.km > Math.max(3800, quiz.scaleKm * 3.2)) return;
-    const [fx, fy] = ans.from;
-    const [tx, ty] = [ans.to[0] - 360 * Math.round((ans.to[0] - fx) / 360), ans.to[1]];
-    const west = Math.min(fx, tx);
-    const east = Math.max(fx, tx);
-    const south = Math.min(fy, ty);
-    const north = Math.max(fy, ty);
-    const padX = Math.max(1.2, (east - west) * 0.45);
-    const padY = Math.max(0.8, (north - south) * 0.45);
-    const side = MOBILE_QUERY.matches ? 24 : 80;
-    mlMap.fitBounds(
-      [
-        [west - padX, Math.max(-82, south - padY)],
-        [east + padX, Math.min(84, north + padY)],
-      ],
-      { padding: { top: 80, bottom: 265, left: side, right: side }, maxZoom: 6.2, pitch: 0, bearing: 0, duration: 550 }
-    );
-  }
-
-  function answerQuestion({ lng, lat }) {
-    if (quiz.phase === "reveal") {
-      if (performance.now() - (quiz.answeredAt ?? -Infinity) >= QUIZ_PAUSE_MS) nextQuestion();
-      return;
-    }
-    if (quiz.phase !== "ask") return;
-    if (performance.now() - (quiz.answeredAt ?? -Infinity) < QUIZ_PAUSE_MS) {
-      return;
-    }
-    const from = [lng, lat];
-    const question = quiz.questions[quiz.at];
-    const { feature, city } = question;
-    let to = city;
-    let km = city ? kmBetween(from, city) : 0;
-    let exact = city ? km <= quiz.scaleKm * 0.1 : findFeatureAt({ features: [feature] }, { lng, lat }) !== undefined;
-    if (!city && !exact) ({ point: to, km } = nearestOnOutline(feature, from));
-    const rawPoints = exact ? 100 : Math.min(95, Math.round(100 * Math.exp(-km / quiz.scaleKm)));
-    const mult = quiz.mode === "endless" ? 1 : quiz.hintLevel === 1 ? 0.85 : quiz.hintLevel >= 2 ? 0.65 : 1;
-    const points = Math.round(rawPoints * mult);
-    const clicked = findFeatureAt({ features: quiz.borders }, { lng, lat });
-    let safe = false;
-    let deltaKm = 0;
-    let capped = false;
-    let bust = false;
-    let checkpoint = null;
-    if (quiz.mode === "endless") {
-      quiz.skippedNote = "";
-      if (exact || km <= quiz.safeKm) {
-        safe = true;
-        if (exact) {
-          const bonus = Math.round(quiz.bankStart * 0.025);
-          deltaKm = Math.min(bonus, quiz.bankStart - quiz.bankKm);
-          quiz.bankKm = Math.min(quiz.bankStart, quiz.bankKm + bonus);
-        }
-      } else {
-        const maxLoss = Math.round(quiz.bankStart * 0.45);
-        const rawLoss = Math.round(km);
-        const loss = Math.min(rawLoss, maxLoss);
-        capped = rawLoss > maxLoss;
-        deltaKm = -loss;
-        quiz.bankKm = Math.max(0, quiz.bankKm - loss);
-        bust = quiz.bankKm <= 0;
-      }
-      if (!bust) {
-        const survivedNow = quiz.answers.filter((a) => !a.bust).length + 1;
-        if (survivedNow % 5 === 0) {
-          const refill = Math.round(quiz.bankStart * 0.15);
-          const gainedKm = Math.min(refill, quiz.bankStart - quiz.bankKm);
-          quiz.bankKm = Math.min(quiz.bankStart, quiz.bankKm + refill);
-          const gainedSkip = quiz.skipsLeft < 3 ? 1 : 0;
-          quiz.skipsLeft = Math.min(3, quiz.skipsLeft + gainedSkip);
-          checkpoint = { round: survivedNow, refill: gainedKm || refill, gainedSkip };
-        }
-      }
-      if (exact || points >= 80) quiz.difficulty = Math.min(1, quiz.difficulty + 0.14);
-      else if (points < 40) quiz.difficulty = Math.max(0, quiz.difficulty - 0.18);
-    }
-    quiz.streak = points >= 70 ? (quiz.streak || 0) + 1 : 0;
-    quiz.bestStreak = Math.max(quiz.bestStreak || 0, quiz.streak);
-    const streakBonus = quiz.mode === "classic" && quiz.streak > 0 && quiz.streak % 3 === 0 ? 10 : 0;
-    quiz.answers.push({ question, from, to, km, exact, points, streakBonus, safe, deltaKm, capped, bust, checkpoint, hints: quiz.hintLevel || 0, clicked: clicked && clicked !== feature ? fullName(clicked.properties) : "" });
-    quiz.points += points + streakBonus;
-    if (exact) quiz.exact += 1;
-    quiz.answeredAt = performance.now();
-    quiz.phase = "reveal";
-    closeQuizLightbox();
-    drawQuizAnswer();
-    const last = quiz.answers.at(-1);
-    frameQuizReveal(last);
-    renderQuiz();
-    const tier = last.bust ? "miss" : last.exact || last.points >= 90 ? "gold" : last.safe || last.points >= 60 ? "good" : last.points >= 25 ? "ok" : "miss";
-    playQuizTone(last.checkpoint ? "fanfare" : tier);
-    clearQuizFeedbackBorder();
-    void quizPanel.offsetWidth;
-    quizPanel.classList.add("quiz-fb", `quiz-fb-${tier}`);
-    if (state.quizAutoNext) {
-      quizRevealTimer = setTimeout(() => {
-        if (quiz?.phase === "reveal") nextQuestion();
-      }, last.checkpoint ? QUIZ_REVEAL_MS + 700 : QUIZ_REVEAL_MS);
-    } else {
-      quizPanel.classList.add("quiz-fb-static");
-    }
-  }
-
-  function labelPointOf(feature) {
-    const label = computeRegionLabelGeoJson({ features: [feature] }).features[0];
-    return label.geometry.coordinates;
-  }
-
-  function addQuizMarker(className, at, text, anchor) {
-    const element = document.createElement("div");
-    element.className = className;
-    element.textContent = text;
-    quizMarkers.push(new maplibregl.Marker({ element, anchor }).setLngLat(at).addTo(mlMap));
-  }
-
-  // For each answer so far: the right place, the pin that was dropped, and a line between them.
-  // Earlier ones stay on the map, fainter than the latest, unless they are switched off.
-  function drawQuizAnswer() {
-    quizMarkers.forEach((marker) => marker.remove());
-    quizMarkers = [];
-    const shapes = [];
-    (quizRunning() ? quiz.answers || [] : []).forEach(({ question, from, to, exact }, i) => {
-      const { feature, city, name } = question;
-      const past = i < quiz.answers.length - 1;
-      if (past && !state.quizKeepsAnswers) return;
-      const faded = past ? " is-past" : "";
-      const properties = { past };
-      if (feature) shapes.push({ type: "Feature", properties, geometry: feature.geometry });
-      if (!exact) {
-        // The short way round, also across the Pacific
-        const lng = to[0] - 360 * Math.round((to[0] - from[0]) / 360);
-        shapes.push({ type: "Feature", properties, geometry: { type: "LineString", coordinates: [from, [lng, to[1]]] } });
-      }
-      if (city) {
-        addQuizMarker("quiz-city" + faded, city, "", "center");
-        addQuizMarker("quiz-name" + faded, city, name, "top");
-      } else {
-        // Above the area when it is too small to hold the name
-        const [west, south, east, north] = mainBox(feature);
-        const [a, b] = [mlMap.project([west, north]), mlMap.project([east, south])];
-        const fits = b.x - a.x > 25 + (past ? 6 : 8) * name.length && b.y - a.y > (past ? 32 : 45);
-        if (fits) addQuizMarker("quiz-name" + faded, labelPointOf(feature), name, "center");
-        else addQuizMarker("quiz-name" + faded, [(west + east) / 2, north], name, "bottom");
-      }
-      addQuizMarker("quiz-pin" + faded, from, "📍", "bottom");
-    });
-    if (mlMap && state.styleReady) setSourceData("quiz-answer", { type: "FeatureCollection", features: shapes });
-  }
-
-  // Hides every name on the map, which would give the answers away, or brings them back
-  function applyQuizToMap() {
-    if (!mlMap || !state.styleReady) return;
-    if (quizRunning()) {
-      mlMap.getStyle().layers.forEach(({ id, type, layout }) => {
-        if (type !== "symbol" || id.startsWith("atlas-") || layout?.visibility === "none") return;
-        mlMap.setLayoutProperty(id, "visibility", "none");
-        quizHiddenLayers.push(id);
-      });
-      if (!mlMap.getSource("quiz-answer")) {
-        // Unlike the borders, which are gold, or red on the light map
-        const onLight = isLightBasemap();
-        const byAge = (past, latest) => ["case", ["get", "past"], past, latest];
-        mlMap.addSource("quiz-answer", { type: "geojson", data: NO_FEATURES });
-        const areas = ["==", ["geometry-type"], "Polygon"];
-        const line = ["==", ["geometry-type"], "LineString"];
-        mlMap.addLayer({ id: "quiz-area", type: "fill", source: "quiz-answer", filter: areas, paint: { "fill-color": "#22c55e", "fill-opacity": byAge(0.2, 0.42) } });
-        mlMap.addLayer({ id: "quiz-outline", type: "line", source: "quiz-answer", filter: areas, paint: { "line-color": "#22c55e", "line-width": byAge(1.2, 2), "line-opacity": byAge(0.7, 1) } });
-        mlMap.addLayer({ id: "quiz-line-edge", type: "line", source: "quiz-answer", filter: line, paint: { "line-color": onLight ? "#ffffff" : "#04121f", "line-width": byAge(3.5, 6), "line-opacity": byAge(0.45, 0.85) } });
-        mlMap.addLayer({ id: "quiz-line", type: "line", source: "quiz-answer", filter: line, paint: { "line-color": onLight ? "#6d28d9" : "#22d3ee", "line-width": byAge(1.6, 3), "line-opacity": byAge(0.65, 1), "line-dasharray": [2, 1.5] } });
-      }
-    } else {
-      quizHiddenLayers.forEach((id) => mlMap.getLayer(id) && mlMap.setLayoutProperty(id, "visibility", "visible"));
-      quizHiddenLayers = [];
-    }
-    updateBordersAndOverlays();
-    drawQuizAnswer();
-  }
-
-  function stopQuiz() {
-    closeQuizLightbox();
-    clearQuizFeedbackBorder();
-    const running = quizRunning();
-    const was3D = quiz?.was3D;
-    quiz = null;
-    renderQuiz();
-    if (!running) return;
-    state.is3D = was3D;
-    update3DButton();
-    appShell.classList.remove("quiz-on");
-    applySidebar();
-    applyQuizToMap();
-    savePrefs();
-    if (!mlMap) return;
-    mlMap.resize();
-    if (spinsGlobe() && state.region) {
-      ownCamera = regionCamera(state.region);
-      mlMap.easeTo({ ...ownCamera, bearing: 0, duration: 600 });
-    } else if (was3D) mlMap.easeTo({ pitch: 50, duration: 600 });
-    if (state.region) renderAll();
-  }
-
-  function distanceText(km) {
-    return km < 1 ? "less than 1 km" : `${km < 10 ? km.toFixed(1) : Math.round(km).toLocaleString("en")} km`;
-  }
-
-  function resultText() {
-    const { question, exact, km, clicked } = quiz.answers.at(-1);
-    const { city, name, country, where } = question;
-    if (quiz.places) return `${exact ? "Spot on!" : `${km < 1 ? `${Math.max(10, Math.round(km * 100) * 10)} m` : distanceText(km)} away.`}${where ? ` ${where}.` : ""}`;
-    if (city) return `${exact ? "Spot on!" : `${distanceText(km)} away.`} ${name === country ? "" : `${name} is the capital of ${country}.`}`;
-    return exact ? "Correct!" : `${distanceText(km)} away.${clicked ? ` You clicked ${clicked}.` : ""}`;
-  }
-
-  function renderQuiz() {
-    quizPanel.classList.toggle("hidden", !quiz);
-    quizBtn.classList.toggle("is-active", Boolean(quiz));
-    if (!quiz) return;
-    const { phase } = quiz;
-    const isEndless = quiz.mode === "endless";
-    const isDaily = quiz.mode === "daily";
-    const button = (action, text, main = true) => `<button type="button" class="action-btn${main ? " is-active" : ""}" data-quiz="${action}">${text}</button>`;
-    const keep = `<div class="quiz-opts">
-      <label class="quiz-keep"><input type="checkbox"${state.quizKeepsAnswers ? " checked" : ""} /> Keep guesses</label>
-      <label class="quiz-auto"><input type="checkbox"${state.quizAutoNext ? " checked" : ""} /> Auto-next</label>
-      <label class="quiz-sound"><input type="checkbox"${state.quizSound ? " checked" : ""} /> Sound</label>
-    </div>`;
-    const last = quiz.answers?.at(-1);
-    let answer = "";
-    if (isEndless && quiz.skippedNote) {
-      answer = `<div class="quiz-last"><span><strong>${escapeHtml(quiz.skippedNote)}</strong></span></div>`;
-    } else if (last) {
-      const badge = isEndless
-        ? last.safe
-          ? `<b class="quiz-delta-safe">${last.deltaKm > 0 ? `+${last.deltaKm.toLocaleString("en")} km bonus` : "Safe! 0 km"}</b>`
-          : `<b class="quiz-delta-loss">-${Math.abs(last.deltaKm).toLocaleString("en")} km${last.capped ? " (capped)" : ""}</b>`
-        : `<b class="quiz-points">+${last.points}${last.streakBonus ? ` (+${last.streakBonus})` : ""}</b>`;
-      answer = `<div class="quiz-last"><span><strong>${escapeHtml(last.question.name)}</strong> ${badge}</span><span>${escapeHtml(resultText())}</span></div>`;
-    }
-    let html = "";
-    if (phase === "setup") {
-      const modeTabs = `<div class="quiz-mode-toggle" role="group" aria-label="Quiz mode">
-        <button type="button" class="quiz-mode-btn${isDaily ? " is-active" : ""}" data-quiz-mode="daily">Daily · 5</button>
-        <button type="button" class="quiz-mode-btn${quiz.mode === "classic" ? " is-active" : ""}" data-quiz-mode="classic">10 Rounds</button>
-        <button type="button" class="quiz-mode-btn${isEndless ? " is-active" : ""}" data-quiz-mode="endless">Endless · km</button>
-      </div>`;
-      if (isDaily) {
-        const daily = readDailyState();
-        const today = localDateIso(0);
-        const done = daily.results?.[today];
-        const dStreak = dailyStreakNow(daily);
-        const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long" });
-        html = `<strong>Daily Photo Challenge</strong>
-          ${modeTabs}
-          <div class="quiz-daily-card">
-            <div class="quiz-daily-head"><strong>${escapeHtml(dayLabel)} · 5 world landmarks</strong>${dStreak ? `<span class="quiz-streak">🔥 ${dStreak}-day streak</span>` : ""}</div>
-            ${
-              done
-                ? `<span class="quiz-best-note">Completed today: <b>${escapeHtml(done.points)} / ${escapeHtml(Number(done.total) * 100)}</b> (${escapeHtml(done.exact)}/${escapeHtml(done.total)} exact) · ${escapeHtml(done.emojis)}</span>
-                   <div class="quiz-row">${button("start", "Replay for practice", false)}${button("copy-daily", "Copy today's score")}</div>`
-                : `<span class="quiz-best-note">Everyone gets the same 5 iconic photos today. Click any photo to enlarge.</span>
-                   <div class="quiz-row">${button("start", "Play today's 5")}</div>`
-            }
-          </div>`;
-      } else {
-        const savedScore = readQuizScores()[quizScoreKey(quiz.set, quiz.mode)];
-        const bestLine = savedScore
-          ? isEndless
-            ? `<span class="quiz-best-note">Personal best: <b>${escapeHtml(savedScore.best)} ${savedScore.best === 1 ? "round" : "rounds"}</b> · ${escapeHtml(savedScore.plays)} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
-            : `<span class="quiz-best-note">Personal best: <b>${escapeHtml(Number(savedScore.best).toLocaleString("en"))}</b> / 1,000 · ${escapeHtml(savedScore.plays)} ${savedScore.plays === 1 ? "play" : "plays"}</span>`
-          : isEndless
-          ? `<span class="quiz-best-note">10,000 km bank on World (max 4,500 km loss/miss). Refill +1,500 km & +1 Skip every 5 rounds.</span>`
-          : "";
-        html = `<strong>What do you want to be tested on?</strong>
-          ${modeTabs}
-          <div class="quiz-row"><select id="quizSet" class="county-select" aria-label="Quiz subject">${quizSetOptions()}</select>${button("start", "Start")}</div>
-          ${bestLine}
-          ${quiz.note ? `<span role="status">${escapeHtml(quiz.note)}</span>` : ""}`;
-      }
-    } else if (phase === "loading") {
-      html = "<strong>Loading…</strong>";
-    } else if (phase === "reveal" && last) {
-      const tier = last.bust ? "is-miss" : last.exact || last.points >= 90 ? "is-gold" : last.safe || last.points >= 60 ? "is-good" : last.points >= 25 ? "is-ok" : "is-miss";
-      const badgeText = isEndless
-        ? last.safe
-          ? last.deltaKm > 0
-            ? `+${last.deltaKm.toLocaleString("en")} km bonus`
-            : "Safe! 0 km"
-          : `-${Math.abs(last.deltaKm).toLocaleString("en")} km${last.capped ? " (max)" : ""}`
-        : `+${last.points}${last.streakBonus ? ` (+${last.streakBonus})` : ""} pts`;
-      const isFinal = isEndless ? quiz.bankKm <= 0 : quiz.at + 1 >= quiz.questions.length;
-      const topBar = isEndless
-        ? (() => {
-            const pct = Math.max(0, Math.min(100, (quiz.bankKm / quiz.bankStart) * 100));
-            const fillCls = pct <= 20 ? " is-low" : pct <= 45 ? " is-warn" : "";
-            return `<div class="quiz-bank-wrap">
-              <div class="quiz-bank-head">
-                <span>Round ${quiz.at + 1} · <span class="quiz-diff-pill">${difficultyLabel(quiz.difficulty)}</span></span>
-                <span><b>${Math.round(quiz.bankKm).toLocaleString("en")}</b> / ${quiz.bankStart.toLocaleString("en")} km</span>
-              </div>
-              <div class="quiz-bank-bar"><span class="quiz-bank-fill${fillCls}" style="width:${pct.toFixed(1)}%"></span></div>
-            </div>`;
-          })()
-        : quizPipsHtml(quiz.answers, quiz.questions.length, -1);
-      const streakTag = quiz.streak >= 2 ? `<span class="quiz-streak">🔥 ${quiz.streak} streak${last.streakBonus ? " +10" : ""}</span>` : "";
-      const noteText = [last.question.note, last.question.year && !String(last.question.note || "").includes(last.question.year) ? last.question.year : ""].filter(Boolean).join(" · ");
-      const checkpointBanner = last.checkpoint
-        ? `<div class="quiz-checkpoint">★ Checkpoint Round ${last.checkpoint.round}! +${last.checkpoint.refill.toLocaleString("en")} km${last.checkpoint.gainedSkip ? " & +1 Skip" : ""}</div>`
-        : "";
-      html = `${topBar}
-        ${checkpointBanner}
-        <div class="quiz-reveal-head">
-          <strong class="quiz-question">${escapeHtml(last.question.name)}</strong>
-          <span class="quiz-reveal-badge ${tier}">${escapeHtml(badgeText)}</span>
-        </div>
-        <span>${escapeHtml(resultText())}</span>
-        ${noteText ? `<span class="quiz-reveal-note">${escapeHtml(noteText)}</span>` : ""}
-        <div class="quiz-reveal-foot">
-          ${streakTag || `<span class="quiz-progress">${state.quizAutoNext ? (isFinal ? "Finishing up…" : "Next question…") : "Click map or Next to continue"}</span>`}
-          ${button("next", isFinal ? "See results →" : "Next →")}
-        </div>`;
-    } else if (phase === "done") {
-      const { points, exact, questions, answers, recorded, bestStreak, dailyRecord } = quiz;
-      const avgKm = answers.length ? answers.reduce((s, a) => s + a.km, 0) / answers.length : 0;
-      const survived = answers.filter((a) => !a.bust).length;
-      const maxPts = questions.length * 100;
-      const rank = isEndless ? endlessRank(survived, quiz.cleared) : quizRank(points, maxPts);
-      const verdict = quiz.cleared ? `Incredible - you cleared all ${answers.length} landmarks in the pool!` : quizVerdict(quiz);
-      const headline = isEndless
-        ? `Survived ${survived} ${survived === 1 ? "round" : "rounds"}`
-        : `${points.toLocaleString("en")} / ${maxPts.toLocaleString("en")} points`;
-      const dailyBadge = isDaily && dailyRecord
-        ? `<span class="quiz-new-best">🔥 ${dailyRecord.streak}-day streak${dailyRecord.official ? "" : " (practice)"}</span>`
-        : "";
-      const boardRows = (recorded?.top || [])
-        .map((row, i) =>
-          isEndless
-            ? `<div class="quiz-board-row${row.id === recorded.runId ? " is-current" : ""}"><span>#${i + 1} · ${row.survived} ${row.survived === 1 ? "round" : "rounds"} <small>(avg ${distanceText(row.avgKm || 0)})</small></span><small>${escapeHtml(row.date)}</small></div>`
-            : `<div class="quiz-board-row${row.id === recorded.runId ? " is-current" : ""}"><span>#${i + 1} · ${row.points.toLocaleString("en")} pts <small>(${row.exact}/${row.total} exact)</small></span><small>${escapeHtml(row.date)}</small></div>`
-        )
-        .join("");
-      const roundRows = answers
-        .map((a, i) => {
-          const right = isEndless ? (a.safe ? "Safe" : `-${Math.abs(a.deltaKm).toLocaleString("en")} km`) : `+${a.points}`;
-          return `<button type="button" class="quiz-round-item" data-quiz-fly="${i}"><span>${i + 1}. ${escapeHtml(a.question.name)}<small>${a.exact ? "spot on" : distanceText(a.km)}</small></span><b>${right}</b></button>`;
-        })
-        .join("");
-      html = `<div class="quiz-summary">
-        ${isEndless && last ? answer : ""}
-        <div class="quiz-rank-row">
-          <span class="quiz-rank-pill">${escapeHtml(rank)}</span>
-          ${dailyBadge || (recorded?.isNewBest ? '<span class="quiz-new-best">★ New personal best!</span>' : "")}
-        </div>
-        <strong class="quiz-question">${headline}</strong>
-        ${!isEndless ? quizPipsHtml(answers, questions.length, -1) : ""}
-        <p class="quiz-verdict">${escapeHtml(verdict)}</p>
-        <span class="quiz-stats-line">${exact} spot on · avg ${distanceText(avgKm)}${bestStreak >= 2 ? ` · 🔥 ${bestStreak} best streak` : ""}</span>
-        ${boardRows ? `<div class="quiz-board"><div class="quiz-board-title">${isEndless ? "Your longest runs" : "Your top scores"} · ${escapeHtml(quizSetLabel(quiz.set))}</div><div class="quiz-board-list">${boardRows}</div></div>` : ""}
-        <details class="quiz-rounds"><summary>${answers.length === 1 ? "Review 1 round" : `Review all ${answers.length} rounds`}</summary><div class="quiz-round-list">${roundRows}</div></details>
-        <div class="quiz-row">${button("start", isDaily ? "Replay" : "Play again")}${button("copy", "Copy score", false)}${button("setup", "Change quiz", false)}</div>
-      </div>`;
-    } else {
-      const { at, questions, points, photoOnly, answers, streak, hintLevel } = quiz;
-      const q = questions[at];
-      const prompt = photoOnly ? "Where was this photo taken?" : `Where is ${escapeHtml(q.name)}?`;
-      const streakTag = streak >= 2 ? `<span class="quiz-streak">🔥 ${streak} streak</span>` : "";
-      const [quizKind, , quizSlug] = quiz.set.split(":");
-      let clue1 = "";
-      let clue2 = "";
-      let clue2Label = "Country";
-      if (photoOnly || quiz.places) {
-        clue1 = [q.continent, q.category, q.year].filter(Boolean).join(" · ");
-        clue2 = q.where && !clue1.includes(q.where) ? q.where : "";
-      } else if (quizKind === "capitals") {
-        if (quizSlug === "all-world" && q.continent) clue1 = q.continent;
-        if (q.country && q.country !== q.name) {
-          if (clue1) clue2 = `Capital of ${q.country}`;
-          else clue1 = `Capital of ${q.country}`;
-        }
-      } else if ((quizKind === "countries" && quizSlug === "all-world") || quizKind === "regions") {
-        clue1 = q.continent || "";
-      }
-      const hint1Cost = Math.max(50, Math.round((quiz.bankStart * 0.03) / 50) * 50);
-      const hint2Cost = Math.max(100, Math.round((quiz.bankStart * 0.06) / 50) * 50);
-      const shownHint =
-        clue1 || clue2
-          ? hintLevel >= 2 && clue2
-            ? [clue1, clue2].filter(Boolean).join(" · ")
-            : hintLevel >= 1
-            ? clue1 || clue2
-            : ""
-          : "";
-      const hintBtn =
-        clue1 || clue2
-          ? hintLevel === 0
-            ? `<button type="button" class="quiz-hint-btn" data-quiz="hint">${isEndless ? `Hint (-${hint1Cost} km)` : "Hint (-15%)"}</button>`
-            : hintLevel === 1 && clue1 && clue2
-            ? `<button type="button" class="quiz-hint-btn" data-quiz="hint">${isEndless ? `${clue2Label} (-${hint2Cost} km)` : `${clue2Label} (-35%)`}</button>`
-            : ""
-          : "";
-      const skipBtn = isEndless && quiz.skipsLeft > 0 ? `<button type="button" class="quiz-hint-btn" data-quiz="skip" title="Skip this landmark without losing km">Skip (${quiz.skipsLeft})</button>` : "";
-      const clueRow = shownHint || hintBtn || skipBtn
-        ? `<div class="quiz-clue-row"><span class="quiz-hint-text">${escapeHtml(shownHint)}</span><span class="quiz-clue-actions">${hintBtn}${skipBtn}</span></div>`
-        : "";
-      let topStrip = "";
-      if (isEndless) {
-        const pct = Math.max(0, Math.min(100, (quiz.bankKm / quiz.bankStart) * 100));
-        const fillCls = pct <= 20 ? " is-low" : pct <= 45 ? " is-warn" : "";
-        topStrip = `<div class="quiz-bank-wrap">
-          <div class="quiz-bank-head">
-            <span>Round ${at + 1} · <span class="quiz-diff-pill">${difficultyLabel(quiz.difficulty)}</span></span>
-            <span><b>${Math.round(quiz.bankKm).toLocaleString("en")}</b> / ${quiz.bankStart.toLocaleString("en")} km</span>
-          </div>
-          <div class="quiz-bank-bar" role="progressbar" aria-valuenow="${Math.round(quiz.bankKm)}" aria-valuemax="${quiz.bankStart}"><span class="quiz-bank-fill${fillCls}" style="width:${pct.toFixed(1)}%"></span></div>
-        </div>
-        ${streakTag ? `<div class="quiz-meta-row"><span class="quiz-progress">Within ${quiz.safeKm} km = safe</span>${streakTag}</div>` : `<div class="quiz-meta-row"><span class="quiz-progress">Within ${quiz.safeKm} km = safe · Bullseye = +${Math.round(quiz.bankStart * 0.025)} km</span></div>`}`;
-      } else {
-        topStrip = `${quizPipsHtml(answers, questions.length, at)}<div class="quiz-meta-row"><span class="quiz-progress">Question ${at + 1} of ${questions.length} · ${points.toLocaleString("en")} pts</span>${streakTag}</div>`;
-      }
-      html = `${topStrip}<strong class="quiz-question">${prompt}</strong>${clueRow}`;
-      if (q.photo) {
-        const src = photoOnly ? hiResPhoto(q.photo) : q.photo;
-        const zoomTag = photoOnly ? '<span class="quiz-zoom-tag">Click to enlarge</span>' : "";
-        html = `<div class="quiz-place${photoOnly ? " is-photo-only" : ""}">
-          <button type="button" class="quiz-photo-btn" data-quiz="zoom" data-src="${escapeHtml(src)}" data-fallback="${escapeHtml(q.photo)}" title="Click to enlarge photo">
-            <img src="${escapeHtml(src)}" data-fallback="${escapeHtml(q.photo)}" alt="" />${zoomTag}
-          </button>
-          <div>${html}</div>
-        </div>`;
-      }
-      html = answer + html + (last || quiz.skippedNote ? "" : "<span>Click where you think it is. Drag to move the map.</span>");
-    }
-    quizPanel.innerHTML = `<div aria-live="polite">${html}</div>${phase === "setup" || phase === "loading" ? "" : keep}<button type="button" class="quiz-close" data-quiz="stop" title="End the quiz (Esc)" aria-label="End the quiz">×</button>`;
-    if (phase === "setup" && document.getElementById("quizSet")) document.getElementById("quizSet").value = quiz.set;
-    const quizImg = quizPanel.querySelector(".quiz-place img");
-    quizImg?.addEventListener("error", () => {
-      const fb = quizImg.dataset.fallback;
-      if (fb && quizImg.src !== fb) quizImg.src = fb;
-      else quizImg.closest(".quiz-photo-btn")?.remove();
-    });
-    if (phase !== "ask") quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true }); // so that Enter goes on
-  }
-
-  quizBtn.addEventListener("click", () => (quiz ? stopQuiz() : openQuizSetup()));
-  quizPanel.addEventListener("click", async (e) => {
-    const modeBtn = e.target.closest("[data-quiz-mode]");
-    if (modeBtn && quiz?.phase === "setup") {
-      quiz.mode = preferredQuizMode = modeBtn.dataset.quizMode;
-      quiz.note = "";
-      renderQuiz();
-      return;
-    }
-    const fly = e.target.closest("[data-quiz-fly]");
-    if (fly && quiz?.answers) {
-      const a = quiz.answers[Number(fly.dataset.quizFly)];
-      if (a) {
-        clearTimeout(quizAreaTimer);
-        const pt = a.to || a.question.city || (a.question.feature && labelPointOf(a.question.feature));
-        if (pt) mlMap?.easeTo({ center: pt, zoom: Math.max(mlMap.getZoom(), a.question.city ? 5.5 : 4.2), duration: 600 });
-      }
-      return;
-    }
-    const btn = e.target.closest("[data-quiz]");
-    const action = btn?.dataset.quiz;
-    if (action === "start") startQuiz(document.getElementById("quizSet")?.value || quiz.set, quiz?.mode || preferredQuizMode);
-    if (action === "next" && quiz?.phase === "reveal") nextQuestion();
-    if (action === "setup") openQuizSetup();
-    if (action === "stop") stopQuiz();
-    if (action === "zoom") openQuizLightbox(btn.dataset.src, btn.dataset.fallback);
-    if (action === "skip") skipQuizQuestion();
-    if (action === "hint" && quiz?.phase === "ask") {
-      const nextLevel = (quiz.hintLevel || 0) + 1;
-      if (quiz.mode === "endless") {
-        const cost = nextLevel === 1 ? Math.max(50, Math.round((quiz.bankStart * 0.03) / 50) * 50) : Math.max(100, Math.round((quiz.bankStart * 0.06) / 50) * 50);
-        quiz.bankKm = Math.max(1, quiz.bankKm - cost);
-      }
-      quiz.hintLevel = nextLevel;
-      renderQuiz();
-    }
-    if (action === "copy-daily") {
-      const daily = readDailyState();
-      const done = daily.results?.[localDateIso(0)];
-      if (done) {
-        const dayLabel = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-        const dStreak = dailyStreakNow(daily);
-        const nums = Array.isArray(done.scores) ? `\n[${done.scores.join(", ")}]` : "";
-        const text = `Picture Atlas Daily · ${dayLabel}\n${done.points}/${done.total * 100} (${quizRank(done.points, done.total * 100)})${dStreak >= 2 ? ` · 🔥${dStreak}` : ""}\n${done.emojis}${nums}\nhttps://pictureatlas.org/quiz`;
-        try {
-          await navigator.clipboard.writeText(text);
-          btn.textContent = "Copied ✓";
-          setTimeout(() => { if (btn.isConnected) btn.textContent = "Copy today's score"; }, 2000);
-        } catch (_) {
-          window.prompt("Copy your daily score:", text);
-        }
-      }
-    }
-    if (action === "copy" && quiz?.phase === "done") {
-      const text = quizShareText(quiz);
-      try {
-        await navigator.clipboard.writeText(text);
-        btn.textContent = "Copied ✓";
-        setTimeout(() => { if (btn.isConnected) btn.textContent = "Copy score"; }, 2000);
-      } catch (_) {
-        window.prompt("Copy your quiz score:", text);
-      }
-    }
-  });
-  ["mousedown", "wheel", "touchstart"].forEach((evt) => {
-    document.getElementById("map").addEventListener(evt, () => clearTimeout(quizAreaTimer), { passive: true, capture: true }); // the visitor moves the map
-  });
-  quizPanel.addEventListener("change", (e) => {
-    if (e.target.id === "quizSet" && quiz?.phase === "setup") {
-      quiz.set = e.target.value;
-      quiz.note = "";
-      renderQuiz();
-      return;
-    }
-    if (e.target.closest(".quiz-sound")) {
-      state.quizSound = e.target.checked;
-      savePrefs();
-      if (state.quizSound) playQuizTone("good");
-      quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true });
-      return;
-    }
-    if (e.target.closest(".quiz-auto")) {
-      state.quizAutoNext = e.target.checked;
-      savePrefs();
-      if (quiz?.phase === "reveal") {
-        clearTimeout(quizRevealTimer);
-        quizRevealTimer = null;
-        quizPanel.classList.toggle("quiz-fb-static", !state.quizAutoNext);
-        if (state.quizAutoNext) {
-          quizRevealTimer = setTimeout(() => {
-            if (quiz?.phase === "reveal") nextQuestion();
-          }, QUIZ_REVEAL_MS);
-        }
-      }
-      quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true });
-      return;
-    }
-    if (!e.target.closest(".quiz-keep")) return;
-    state.quizKeepsAnswers = e.target.checked;
-    savePrefs();
-    drawQuizAnswer();
-    quizPanel.querySelector(".action-btn")?.focus({ preventScroll: true }); // so that Enter still goes on
-  });
+  const PLACE_QUIZZES = quizCtrl.PLACE_QUIZZES;
+  function openQuizSetup(...a) { return quizCtrl.openSetup(...a); }
+  function startQuiz(...a) { return quizCtrl.start(...a); }
+  function stopQuiz(...a) { return quizCtrl.stop(...a); }
+  function applyQuizToMap(...a) { return quizCtrl.applyToMap(...a); }
+  function drawQuizAnswer(...a) { return quizCtrl.drawAnswer(...a); }
+  function answerQuestion(...a) { return quizCtrl.answer(...a); }
+  function quizSetOptions(...a) { return quizCtrl.setOptions(...a); }
 
   /* ---------------- BOTTOM DOCK TABS & SCROLLABLE THUMBNAILS ---------------- */
   const dockPanelThumbnails = document.getElementById("dockPanelThumbnails");
@@ -9236,12 +7510,12 @@
     if (e.key !== "Escape") return;
     const optionsOpen = mapActionsEl.classList.contains("open") || Boolean(mapActionsEl.querySelector(".action-menu.open"));
     setOptionsOpen(false);
-    if (quizLightbox && !quizLightbox.classList.contains("hidden")) closeQuizLightbox();
-    else if (historyRun && !state.selectedId) stopHistory();
-    else if (historyRun) closeDetailBtn.click();
+    if (quizCtrl?.isLightboxOpen()) quizCtrl.closeLightbox();
+    else if (currentHistory() && !state.selectedId) stopHistory();
+    else if (currentHistory()) closeDetailBtn.click();
     else if (collectionsOpen()) closeCollections();
     else if (favoritesShown) closeFavorites();
-    else if (quiz) stopQuiz();
+    else if (currentQuiz()) stopQuiz();
     else if (tourActive) stopTour();
     else if (!optionsOpen && (state.selectedId || countryCard) && e.target !== searchInput) closeDetailBtn.click();
     if (MOBILE_QUERY.matches && state.sheetOpen) setSidebarOpen(false);
@@ -9309,7 +7583,7 @@
   if (link?.history) {
     firstLoad.finally(() => {
       backUnderWay = false;
-      if (state.region && !historyRun) reopenHistory(link, progressBefore);
+      if (state.region && !currentHistory()) reopenHistory(link, progressBefore);
     });
   }
   loadToday();
@@ -9317,8 +7591,8 @@
     firstLoad.then(() => state.region && applyFactFilter(link.factFilter.kind, link.factFilter.name));
   }
   if (link?.quizSetup) {
-    firstLoad.then(() => state.region && !quiz && openQuizSetup("daily"));
+    firstLoad.then(() => state.region && !currentQuiz() && openQuizSetup("daily"));
   } else if (link?.quizSet && quizSetOptions().includes(`value="${link.quizSet}"`)) {
-    firstLoad.then(() => state.region && !quiz && startQuiz(link.quizSet, link.quizMode || "classic"));
+    firstLoad.then(() => state.region && !currentQuiz() && startQuiz(link.quizSet, link.quizMode || "classic"));
   }
 })();

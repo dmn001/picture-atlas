@@ -40,6 +40,22 @@
   --label-text: #edf3f8;
   --label-text-active: #ffffff;
   --dock-h: 170px;
+  /* Layering tiers (bottom to top) */
+  --z-pin-lines: 9;
+  --z-pin: 10;
+  --z-pin-frame: 11;
+  --z-pin-marker: 12;
+  --z-pin-selected: 40;
+  --z-pin-frame-hover: 41;
+  --z-pin-hover: 45;
+  --z-hud: 500;
+  --z-card: 550;
+  --z-overlay: 560;
+  --z-quiz: 565;
+  --z-panel: 575;
+  --z-menu: 600;
+  --z-sheet: 1000;
+  --z-modal: 1200;
   color-scheme: dark;
 }
 
@@ -808,7 +824,7 @@ html, body {
   bottom: calc(var(--dock-h, 0px) + 34px); /* above the map credits */
   left: 50%;
   transform: translateX(-50%);
-  z-index: 565;
+  z-index: var(--z-quiz);
   width: max-content;
   min-width: 290px;
   max-width: min(460px, calc(100% - 16px));
@@ -920,10 +936,10 @@ html, body {
 .quiz-round-item:hover { background: var(--bg-hover); color: var(--text-main); }
 .quiz-round-item b { color: var(--accent); flex-shrink: 0; }
 .quiz-round-item small { color: var(--text-muted); margin-left: 6px; }
-.quiz-lightbox { position: fixed; inset: 0; z-index: 1200; display: grid; place-items: center; padding: 24px; background: rgba(7, 11, 17, 0.84); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); cursor: zoom-out; }
+.quiz-lightbox { position: fixed; inset: 0; z-index: var(--z-modal); display: grid; place-items: center; padding: 24px; background: rgba(7, 11, 17, 0.84); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); cursor: zoom-out; }
 .quiz-lightbox.hidden { display: none; }
 .quiz-lightbox img { max-width: min(90vw, 960px); max-height: 84vh; border-radius: 12px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65); cursor: default; }
-.quiz-lightbox .close-btn { position: fixed; top: 18px; right: 18px; z-index: 1201; }
+.quiz-lightbox .close-btn { position: fixed; top: 18px; right: 18px; z-index: calc(var(--z-modal) + 1); }
 .quiz-panel > .quiz-opts { flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 7px; }
 .quiz-keep, .quiz-auto, .quiz-sound { display: flex; align-items: center; gap: 5px; width: max-content; font-size: 0.75rem; cursor: pointer; }
 .quiz-keep input, .quiz-auto input, .quiz-sound input { margin: 0; accent-color: var(--accent); }
@@ -976,7 +992,7 @@ html, body {
 .app-shell.history-on :is(.atlas-switcher, .sidebar, .sidebar-backdrop, .timeline-dock, .dock-show, .map-top-bar, .map-trail, .mouse-hint, .today-card, .favorites-panel, .camera-hud, .maplibregl-ctrl-top-left, .photo-pin, .frame-photo, .frame-lines:not(#historyLines), .atlas-marker, .pick-ring) { display: none; }
 .app-shell.history-on .detail-card { z-index: 570; }
 .app-shell.history-on #zoomSiteBtn { display: none; }
-.history-show { position: absolute; inset: 0; z-index: 560; pointer-events: none; }
+.history-show { position: absolute; inset: 0; z-index: var(--z-overlay); pointer-events: none; }
 .history-show.hidden { display: none; }
 .history-foot {
   position: absolute;
@@ -1718,7 +1734,7 @@ body.resizing-dock {
 .maplibregl-ctrl-attrib { background: var(--bg-float) !important; color: var(--text-muted) !important; border-radius: 6px !important; font-size: 0.75rem !important; }
 .maplibregl-ctrl-attrib a { color: var(--accent) !important; }
 
-.atlas-marker { cursor: pointer; opacity: 1 !important; z-index: 12; } /* above the photos */
+.atlas-marker { cursor: pointer; opacity: 1 !important; z-index: var(--z-pin-marker); } /* above the photos */
 .atlas-marker.selected { z-index: 20; }
 .atlas-marker:hover { z-index: 30; }
 .atlas-marker-inner { position: relative; display: flex; flex-direction: column; align-items: center; }
@@ -1784,10 +1800,10 @@ body.resizing-dock {
   height: 0;
   cursor: pointer;
   opacity: 1 !important;
-  z-index: 10;
+  z-index: var(--z-pin);
 }
-.photo-pin.selected { z-index: 40; }
-.photo-pin:hover { z-index: 45; }
+.photo-pin.selected { z-index: var(--z-pin-selected); }
+.photo-pin:hover { z-index: var(--z-pin-hover); }
 .photo-pin-box {
   position: absolute;
   left: var(--x);
@@ -1901,7 +1917,7 @@ body.resizing-dock {
   border-radius: inherit;
 }
 /* Photos around the edge of the map. TILE in photo-layout.js has their size */
-.frame-lines { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; z-index: 9; pointer-events: none; }
+.frame-lines { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; z-index: var(--z-pin-lines); pointer-events: none; }
 .frame-lines line { stroke: #ffffff; stroke-width: 1.2; opacity: calc(0.6 * var(--near, 1)); transition: opacity 0.14s ease; } /* the longer, the fainter, until the mouse is on the photo or the dot */
 .frame-lines line.edge { stroke: #090e14; stroke-width: 2.6; opacity: calc(0.28 * var(--near, 1)); }
 .frame-lines:has(.lit) > g:not(.lit, .selected) line { opacity: 0.1; }
@@ -1915,13 +1931,13 @@ body.resizing-dock {
   position: absolute;
   left: 0;
   top: 0;
-  z-index: 11;
+  z-index: var(--z-pin-frame);
   width: 112px;
   height: 78px;
   cursor: pointer;
   transition: opacity 0.2s ease;
 }
-.frame-photo:is(:hover, .lit) { z-index: 41; }
+.frame-photo:is(:hover, .lit) { z-index: var(--z-pin-frame-hover); }
 .frame-photo.arriving { animation: photo-pin-in 0.3s ease; }
 .frame-photo.far-side { opacity: 0.45; }
 .frame-photo-card {

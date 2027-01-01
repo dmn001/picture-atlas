@@ -24,10 +24,10 @@ class TestWorldLandmarksAtlas(unittest.TestCase):
     def test_atlas_borders(self):
         for atlas in ("world", "us", "uk", "vegas"):
             with self.subTest(atlas=atlas):
-                res = self.client.get(f"/api/atlas/{atlas}/borders")
-                self.assertEqual(res.status_code, 200)
-                data = res.get_json()
-                self.assertEqual(data["type"], "FeatureCollection")
+                with self.client.get(f"/api/atlas/{atlas}/borders") as res:
+                    self.assertEqual(res.status_code, 200)
+                    data = res.get_json()
+                    self.assertEqual(data["type"], "FeatureCollection")
 
     def test_atlas_regions(self):
         cases = [

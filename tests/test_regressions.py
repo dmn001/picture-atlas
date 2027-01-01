@@ -142,6 +142,17 @@ class TestFlaskAndTemplateHardening(unittest.TestCase):
             self.assertIn("try {", text, name)
             self.assertIn("decodeURIComponent(map)", text, name)
 
+    def test_shared_atlas_config_loaded_by_app_and_facts(self):
+        import app as web
+        from pipeline.facts import STYLE_MERGES
+
+        cfg = json.loads((web.DATA_DIR / "atlas-config.json").read_text(encoding="utf-8"))
+        for atlas in ("world", "us", "uk", "vegas"):
+            self.assertIn(atlas, web.ATLAS_CONFIG)
+            self.assertEqual(web.ATLAS_CONFIG[atlas]["title"], cfg["atlases"][atlas]["title"])
+        self.assertEqual(STYLE_MERGES, cfg["styleMerges"])
+        self.assertEqual(web.NEW_YEARS, cfg["newYears"])
+
 
 class TestScriptIntroPreservation(unittest.TestCase):
     def test_preserve_intros_flat_and_nested(self):
